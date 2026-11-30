@@ -1,0 +1,15 @@
+(function(){const P=window.NBS_PACK=window.NBS_PACK||{};
+const ph=(f,c)=>'<figure class="nbs-ph"><img loading="lazy" src="'+f+'" alt=""><figcaption>'+c+'</figcaption></figure>';
+P.ch_c4l5={photos:1,after:{"0":[ph('img/plating.jpg','نحاس ترسّب على قطب في خلية تحليل كهربي (الترسيب الكهربي)')]}};
+P.ch_c2l3={photos:1,after:{"0":[ph('img/burette.jpg','سحاحة مثبتة على حامل فوق دورق المعايرة: تُضاف منها المحلول القياسي نقطة نقطة')]}};
+P.bi_c3l5={photos:1,after:{"0":[ph('img/pollen.jpg','حبوب لقاح من أنواع نباتات مختلفة بالمجهر الإلكتروني: لاحظ اختلاف أشكال الأسطح')]}};
+P.bi_c5l2={photos:1,after:{"0":[ph('img/dna.jpg','نموذج حاسوبي لجزيء DNA: اللولب المزدوج')]}};
+P.ph_c3l5={photos:1,after:{"0":[ph('img/transformer.jpg','محول كهربي كبير في محطة محولات: ملفان على قلب حديدي')]}};
+P.bi_c7l5={photos:1,after:{"0":[ph('img/granite.jpg','صخرة من الجرانيت: صخر ناري جوفي خشن التبلور')]}};
+P.bi_c7l6={photos:1,after:{"0":[ph('img/sandstone.jpg','صخرة من الحجر الرملي: صخر رسوبي')]}};
+P.ch_c1l5={photos:1,after:{"0":[ph('img/magnetite.jpg','عينة من خام الحديد (ماجنيتيت)')]}};
+P.ph_c2l1={photos:1,after:{"0":[ph('img/magnet.jpg','برادة الحديد تكشف شكل خطوط المجال المغناطيسي حول مغناطيس')]}};
+P.ph_c2l4={photos:1,after:{"0":[ph('img/galvo.jpg','جهازا قياس بملف متحرك: المؤشر يدور حسب شدة التيار')]}};
+P.ph_c7l2={photos:1,after:{"0":[ph('img/hene.jpg','جهاز ليزر هيليوم نيون: شعاع أحمر ضيق')]}};
+P.ph_c8l2={photos:1,after:{"0":[ph('img/led.jpg','دايود باعث للضوء (LED) على لوحة دائرة')]}};
+})();

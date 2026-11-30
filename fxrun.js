@@ -1,0 +1,1 @@
+window.applyFixes&&applyFixes();

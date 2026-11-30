@@ -1,0 +1,2 @@
+// Depth pass helper: replaces a lesson's explanation with a full one, in book order. Numbers in the array reuse the lesson's old paragraph with that index.
+window.DP=function(subj,ui,li,arr,extra){const s=window['SUBJ_'+subj.toUpperCase()];if(!s)return;const L=ui<0?(s.foundation||[])[li]:((s.units||[])[ui]||{lessons:[]}).lessons[li];if(!L)return;const old=L.long;L.long=arr.map(x=>typeof x=='number'?old[x]:x);L.full=true;if(extra){if(extra.sum)L.sum=extra.sum;if(extra.q)L.q=(L.q||[]).concat(extra.q);if(extra.gaps)L.gaps=extra.gaps}};
