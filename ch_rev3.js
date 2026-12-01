@@ -7,7 +7,7 @@ if(U.lessons.some(l=>l.rev))return;
 const box=(k,t,h)=>`<div class="nbs-box ${k}"><b class="t">${t}</b>${h}</div>`;
 const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map((x,i)=>i?`<td>${x}</td>`:`<td><b>${x}</b></td>`).join('')}</tr>`).join('')}</table></div>`;
 const iso=h=>h.split(/(<[^>]+>)/).map(x=>x[0]=='<'?x:x.replace(/[A-Za-z0-9_₀-ₜ⁰-⁹⁻⁺·.,\/×=+−√() ]+/g,m=>m.trim()?'<span style="direction:ltr;unicode-bidi:isolate;display:inline-block">'+m+'</span>':m)).join('');
-const laws=a=>`<div class="nbs-laws">${a.map((l,i)=>`<div class="nbs-law"><div class="lh"><i>${i+1}</i>القانون ${i+1}</div><div>${iso(l)}</div></div>`).join('')}</div>`;
+const laws=a=>`<div class="nbs-laws">${a.map((l,i)=>`<div class="nbs-law"><div class="lh"><i>${i+1}</i>القانون ${i+1}</div><div style="unicode-bidi:plaintext;text-align:start">${l}</div></div>`).join('')}</div>`;
 const L=[];
 L.push(box('b','خريطة الباب في سطور',
  '<ul style="margin:6px 0;padding-inline-start:20px">'+
