@@ -10,8 +10,10 @@ S.forEach(function(s){(s.units||[]).forEach(function(u){(u.lessons||[]).forEach(
  if(pos.test(q.o.join(' | '))||pos.test(q.q||''))return;
  var n=q.o.length,target=h(String(q.q||'')+'|'+n)%n;
  if(target===q.a)return;
- var correct=q.o[q.a],rest=q.o.filter(function(_,i){return i!==q.a});
- rest.splice(target,0,correct);q.o=rest;q.a=target;moved++;
+ var rest=q.o.map(function(_,i){return i}).filter(function(i){return i!==q.a});
+ rest.splice(target,0,q.a);var oo=q.o,ox=q.ox;q.o=rest.map(function(i){return oo[i]});
+ if(ox&&ox.length==n)q.ox=rest.map(function(i){return ox[i]});
+ q.a=target;moved++;
 })})})})});
 window.__optShuffled={moved:moved,total:total};
 }catch(e){console.error('shuffle_opts',e)}
