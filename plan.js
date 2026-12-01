@@ -26,7 +26,7 @@ function gen(exam,rest,keepToday){
   n++}
  plan.days[dk(ex)]=[{rev:'last'}];
  return plan}
-function ensure(){var p=getPlan();if(!p){p=gen(defExam(),5);setPlan(p)}return p}
+function ensure(){var p=getPlan();if(!p){p=gen(defExam(),5);p.v=2;setPlan(p)}else if(p.v!==2){var ex=p.exam,rs=p.rest;if(fromKey(ex)<=new Date(today0().getTime()+30*DAYMS))ex=defExam();var np=gen(ex,rs);np.v=2;if(p.rdone)np.rdone={};p=np;setPlan(p)}return p}
 function subj(id){return ALL.find(function(s){return s.id==id})}
 function itemView(o,ix,k){
  if(o.rev){var sb=o.s&&subj(o.s);var txt=o.rev=='exam'?'امتحان تجريبي: '+(sb?sb.name:''):o.rev=='last'?'يوم الامتحان: راجع ملخصاتك ونم مبكرًا':'مراجعة: '+(sb?sb.name:'');var dn=!!(getPlan().rdone||{})[k+'#'+ix];
@@ -40,8 +40,8 @@ function row(v,from){var tok=v.rev?"'"+v.tok+"'":"'"+v.k+"'";
 var T=window.TOOLS;function head(i,t,sub){return '<div class="card"><h3 style="margin:0 0 4px">'+(typeof icm=='function'?icm(i,'vertical-align:-5px;color:var(--cy)')+' ':'')+t+'</h3><div class="mut">'+sub+'</div></div>'}
 T.planTog=function(tok,rev){var p=ensure();if(rev){p.rdone=p.rdone||{};if(p.rdone[tok])delete p.rdone[tok];else p.rdone[tok]=1;setPlan(p);R()}else{toggleDone(tok)}};
 T.planSet=function(){var e=document.getElementById('pl_ex').value,r=+document.getElementById('pl_rest').value;if(!e){NBx.toast('اختر تاريخ الامتحان');return}var ex=fromKey(e);if(ex<=today0()){NBx.toast('تاريخ الامتحان يجب أن يكون بعد اليوم');return}
- NBx.dialog({title:'إعادة بناء الخطة؟',body:'ستُعاد جدولة الدروس غير المنتهية من اليوم حتى تاريخ الامتحان. الدروس المكتملة لا تتأثر.',okText:'أعد البناء',ok:function(){setPlan(gen(e,r));T.sched();NBx.toast('تم بناء الخطة')}})};
-T.planRe=function(){var p=ensure();setPlan(gen(p.exam,p.rest));T.sched();NBx.toast('أُعيد توزيع الدروس المتبقية')};
+ NBx.dialog({title:'إعادة بناء الخطة؟',body:'ستُعاد جدولة الدروس غير المنتهية من اليوم حتى تاريخ الامتحان. الدروس المكتملة لا تتأثر.',okText:'أعد البناء',ok:function(){var np=gen(e,r);np.v=2;setPlan(np);T.sched();NBx.toast('تم بناء الخطة')}})};
+T.planRe=function(){var p=ensure();var np=gen(p.exam,p.rest);np.v=2;setPlan(np);T.sched();NBx.toast('أُعيد توزيع الدروس المتبقية')};
 function overdue(){var p=ensure(),t=dk(today0()),out=[];Object.keys(p.days).sort().forEach(function(k){if(k>=t)return;p.days[k].forEach(function(o,ix){if(o.rev)return;if(!S.done[o.k])out.push(Object.assign(itemView(o,ix,k),{day:k}))})});return out}
 T.sched=function(){
  var p=ensure(),td=dk(today0()),ex=fromKey(p.exam),left=Math.max(0,Math.ceil((ex-today0())/DAYMS));
