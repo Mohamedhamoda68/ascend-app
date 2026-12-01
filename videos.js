@@ -9,9 +9,7 @@ var inp=document.createElement('input');inp.type='file';inp.accept='video/mp4,vi
 inp.onchange=function(){var f=inp.files&&inp.files[0];if(!f)return;var n=document.createElement('video');n.controls=true;n.setAttribute('playsinline','');n.style.cssText='width:100%;border-radius:12px;background:#000;margin-top:8px';n.src=URL.createObjectURL(f);box.appendChild(n);n.play&&n.play().catch(function(){})};
 box.appendChild(inp);v.replaceWith(box)}catch(e){v.outerHTML='<span class=mut>ملف الفيديو غير موجود بجانب التطبيق. ضع مجلد videos بجوار index.html.</span>'}};
 (function(){
-window.VIDEOS_DATA=[
-{file:'videos/bi_c4.mp4',subj:'bi',title:'المناعة في النبات والإنسان (الفصل الرابع كامل)',mins:12,lessons:['bi_c4l1','bi_c4l2','bi_c4l3','bi_c4l4','bi_c4l5'],note:'فيديو واحد يغطي دروس الفصل الخمسة'}
-];
+window.VIDEOS_DATA=[];
 const V=window.VIDEOS_DATA;
 // attach chapter videos to their lessons (lesson page shows them)
 function attach(){V.forEach(v=>v.lessons.forEach(k=>{const m=k.match(/^(ph|ch|bi|ar|en)_c(\d+)l(\d+)$/);if(!m)return;const S={ph:window.SUBJ_PH,ch:window.SUBJ_CH,bi:window.SUBJ_BI,ar:window.SUBJ_AR,en:window.SUBJ_EN}[m[1]];const u=S&&S.units&&S.units[m[2]-1];const L=u&&u.lessons[m[3]-1];if(L&&!L.vid){L.vid=v.file;L.vidNote=v.lessons.length>1?'هذا الفيديو يغطي الفصل كاملًا: '+v.title:''}}))}
