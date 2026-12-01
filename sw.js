@@ -1,5 +1,5 @@
 /* ASCEND offline app shell. Videos and user PDF blobs are deliberately excluded. */
-const CACHE='ascend-shell-v8-vid';
+const CACHE='ascend-shell-v9-docs';
 const BASE='./';
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
