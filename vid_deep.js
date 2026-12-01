@@ -1,0 +1,1 @@
+(function(){var V=window.VIDEOS_DATA=window.VIDEOS_DATA||[];[{"file": "https://mohamedhamoda68.github.io/ascend-media2/videos/DP_ph_c1l1.mp4", "subj": "ph", "title": "شرح موسّع: شدة التيار الكهربي وقوانينها", "mins": 15.8, "lessons": ["ph_c1l1"], "note": "شرح موسّع من الكتاب"}].forEach(function(v){if(!V.some(function(x){return x.file==v.file}))V.unshift(v)})})();
