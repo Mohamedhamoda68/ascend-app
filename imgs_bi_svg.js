@@ -100,3 +100,4 @@ bi_c7l6:[[rock,'دورة الصخور']]
 };
 Object.keys(M).forEach(k=>{const p=P[k]=P[k]||{top:'',after:{}};p.top=(p.top||'')+M[k].map(x=>fig(x[0],x[1])).join('');});
 })();
+

@@ -51,3 +51,4 @@ sum:['5 أجزاء: Intro، Body 1، Body 2، Opposing view، Conclusion.','عب
 q:[{q:'Which phrase introduces the other side?',o:['In conclusion','On the other hand','Firstly','I believe that'],a:1},{q:'The opposing view paragraph should ___.',o:['mention the other side and explain why you disagree','repeat the title','list vocabulary','be omitted'],a:0}]}
 ];
 })();
+

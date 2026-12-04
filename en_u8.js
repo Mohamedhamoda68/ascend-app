@@ -54,3 +54,4 @@ sum:['5 حواس.','simile = like/as؛ metaphor = is.','مقدمة + فقرات 
 q:[{q:'"The moon was like a glowing pearl" is a ___.',o:['simile','metaphor','question','rule'],a:0},{q:'"His voice was a velvet blanket" is a ___.',o:['metaphor','simile','fact','date'],a:0}]}
 ];
 })();
+

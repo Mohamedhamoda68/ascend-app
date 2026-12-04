@@ -55,3 +55,4 @@ NB.applyBackup=function(d){const pre=NB.exportData();try{localStorage.setItem('n
  if(d.mh27!=null)localStorage.setItem(K.prog,typeof d.mh27=='string'?d.mh27:JSON.stringify(d.mh27));if(d.tools!=null)localStorage.setItem(K.tools,typeof d.tools=='string'?d.tools:JSON.stringify(d.tools));if(d.backlog!=null)localStorage.setItem('nib_backlog',typeof d.backlog=='string'?d.backlog:JSON.stringify(d.backlog));if(d.sched!=null)localStorage.setItem(K.sched,typeof d.sched=='string'?d.sched:JSON.stringify(d.sched));if(d.settings!=null)localStorage.setItem(K.set,typeof d.settings=='string'?d.settings:JSON.stringify(d.settings))};
 window.addEventListener('error',e=>{try{NB.errs=(NB.errs||0)+1}catch(_){}});
 })();
+

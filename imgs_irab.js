@@ -20,3 +20,4 @@ ar_c9l3:['ما أجملَ السماءَ',[['ما','تعجبية مبنية في
 };
 Object.keys(M).forEach(k=>{const p=P[k]=P[k]||{top:'',after:{}};p.top=(p.top||'')+card(M[k][0],M[k][1]);});
 })();
+

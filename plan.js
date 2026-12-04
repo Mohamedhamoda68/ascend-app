@@ -63,3 +63,4 @@ T.sched=function(){
 window.schedInfo=function(){var p=ensure(),t=dk(today0()),ti=dayItems(t);window.__planToday=ti;var od=overdue();return{items:ti,today:ti.map(function(v,i){return{t:'',s:v.sub,note:v.title,m:v.m,done:v.done,i:i}}),overdue:od.map(function(v){return{d:dname(v.day),t:'',s:v.sub+': '+v.title}})}};
 T.togS=function(i,from){var v=(window.__planToday||[])[i];if(!v)return;if(v.rev)T.planTog(v.tok,1);else toggleDone(v.k)};
 })();
+

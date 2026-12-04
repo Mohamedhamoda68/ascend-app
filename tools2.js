@@ -113,3 +113,4 @@ T.settings=function(){window.settings()};
 window.addEventListener('pagehide',()=>{try{const t=ST();if(t.exam&&t.exam.end){t.exam.left=Math.max(0,t.exam.end-Date.now());SV(t)}}catch(e){}});
 document.addEventListener('visibilitychange',()=>{try{if(document.hidden){const t=ST();if(t.exam&&t.exam.end){t.exam.left=Math.max(0,t.exam.end-Date.now());SV(t)}}else if(window.st&&st.tool=='run'){const t=ST();if(t.exam&&t.exam.left!=null){t.exam.end=Date.now()+t.exam.left;delete t.exam.left;SV(t)}}}catch(e){}});
 })();
+

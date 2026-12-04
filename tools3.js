@@ -51,3 +51,4 @@ $('#main').innerHTML=head('تدريب الأسئلة المقالية',`نصف �
 T.esub=function(v){T._e={s:v,k:null,show:0,txt:''};T.essay()};
 T.er=function(r){const e=T._e,t=ST();t.es=t.es||{};t.es[e.k]=r;SV(t);T._e={s:e.s,k:null,show:0,txt:''};T.essay()};
 })();
+

@@ -55,3 +55,4 @@ sum:['Expository: يشرح ولا يقنع ولا يحكي قصة.','intro + bod
 q:[{q:'The goal of an expository essay is to ___.',o:['inform the reader','tell a story','give your opinion','entertain'],a:0},{q:'The conclusion should:',o:['summarize without new information','add new facts','start a new argument','list unrelated facts'],a:0}]}
 ];
 })();
+

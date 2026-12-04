@@ -52,3 +52,4 @@ Q(3,'Hind likes her classmates because they:',['share her passion and work as a 
 Q(3,'Rana\'s course includes:',['12 weeks of work experience in a digital agency','a diving exam','a year in Egypt','ancient languages only'],0,['Correct.','Wrong: that is Hind\'s field.','Wrong: that is Adel\'s third year.','Wrong: not part of Rana\'s course.'],'practical.')
 ]);
 })();
+

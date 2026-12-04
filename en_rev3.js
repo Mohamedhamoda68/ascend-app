@@ -14,3 +14,4 @@ K('E. Writing','1 b | 2 a | 3 c | 4 b | 5 a | 6 b | 7 b | 8 d | 9 a | 10 d | 11 
 sum:['مراجعة 7-9: Past Perfect، Passive، to-inf/gerund، قصة غموض، مقال وصفي وشارح.'],q:[{q:'By the time we arrived, the train ___.',o:['had left','left','has left','was leaving'],a:0},{q:'A new bridge ___ built.',o:['is being','are being','is being build','being'],a:0}]}];
 
 })();
+

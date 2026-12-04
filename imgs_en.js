@@ -10,3 +10,4 @@ en_c14l1:[['img/en_poetry.jpg','William Shakespeare']]
 };
 Object.keys(M).forEach(k=>{const p=P[k]=P[k]||{top:'',after:{}};p.top=(p.top||'')+M[k].map(x=>ph(x[0],x[1])).join('');});
 })();
+

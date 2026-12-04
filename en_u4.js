@@ -53,3 +53,4 @@ sum:['3 أجزاء: بداية، وسط، نهاية.','أزمنة: past simple/
 q:[{q:'The middle of a story shows:',o:['the action or conflict','only the title','the setting only','the moral only'],a:0},{q:'A linking word for a story is:',o:['suddenly','banana','blue','because of'],a:0}]}
 ];
 })();
+

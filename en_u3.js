@@ -50,3 +50,4 @@ sum:['5 خصائص: رأي، أدلة، عاطفة، لغة إقناعية، د�
 q:[{q:'Which is a feature of persuasive writing?',o:['Call to action','Only dates','No opinion','Random words'],a:0},{q:'A rhetorical question is used to ___.',o:['make the reader think and feel','give the date','ask for money','end the essay'],a:0}]}
 ];
 })();
+

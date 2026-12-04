@@ -46,3 +46,4 @@ sum:['Date + Dear diary + intro + body + conclusion.','ضمير I، زمن ما�
 q:[{q:'A diary usually starts with:',o:['date and Dear diary','a title in capitals','a poem','a table'],a:0},{q:'Grateful means ___.',o:['thankful','angry','tired','surprised only'],a:0}]}
 ];
 })();
+

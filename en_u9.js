@@ -49,3 +49,4 @@ sum:['4 خطوات: لغز، محقق، أدلة + red herring، حل.','2-3 أ�
 q:[{q:'A red herring is ___.',o:['a fake clue','a real clue','a detective','a solution'],a:0},{q:'How many real clues does the book suggest?',o:['2-3','10','0','1 only'],a:0}]}
 ];
 })();
+

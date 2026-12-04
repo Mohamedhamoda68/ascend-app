@@ -21,3 +21,4 @@ window.NBF={screen(){
  const exCard=exb?`<details class="card" open><summary style="cursor:pointer;font-weight:800;font-size:16px">امتحانات الوحدات (اختيار من متعدد)</summary>${exb}</details>`:'';
  document.getElementById('main').innerHTML=`<div class="card"><h3 style="margin:0">ملفاتك كلها هنا</h3><div class="mut" style="margin-top:4px">كل مادة، وملفات كل درس بترتيب الدروس: ملزمة شرح منظمة، مراجعة سريعة، قوانين مشروحة، تعريفات مهمة، وأسئلة وتدريبات. ${window.NB_PART?`<b>هذه النسخة تحتوي ملفات PDF لـ: ${esc(window.NB_PART)}</b>. باقي الملفات في النسخ الأخرى. `:''}المعروض هو الملفات الجاهزة فعلًا (${tot} ملف حاليًا). الدروس التي لم تُجهَّز بعد مكتوب عليها ذلك صراحة.</div></div>`+exCard+unb+body}};
 })();
+

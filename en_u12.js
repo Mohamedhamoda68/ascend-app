@@ -47,3 +47,4 @@ sum:['5 أجزاء: intro, early life, achievements, later life, conclusion.','�
 q:[{q:'A biography is written by ___.',o:['another person','the person himself','nobody','a robot'],a:0},{q:'Biographies mainly use the ___ tense.',o:['past','future','imperative','question'],a:0}]}
 ];
 })();
+

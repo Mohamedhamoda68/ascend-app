@@ -11,3 +11,4 @@ K('D. Reading (folk tales)','2 b moral lessons | 3 c tricksters | 4 a personific
 K('E. Writing','1 a first | 2 b date | 3 a writer\'s | 4 d stanzas | 5 a rhyme | 6 b tone | 7 c word choice | 10 b achievements | 11 b | 12 b | 13 b | 14 c | 15 b')],
 sum:['مراجعة 10-12: relative clauses، comparatives/superlatives، question tags، folk tales، poems، diary، biography.'],q:[{q:'The man ___ fixed our car is very kind.',o:['who','which','when','where'],a:0},{q:'You\'ve met them before, ___?',o:['haven\'t you','have you','aren\'t you','didn\'t you'],a:0}]}];
 })();
+

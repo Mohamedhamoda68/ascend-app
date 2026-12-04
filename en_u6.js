@@ -52,3 +52,4 @@ sum:['4 فقرات: introduction, details, pros/cons, recommendation.','عبار
 q:[{q:'The last paragraph of a review contains:',o:['conclusion and recommendation','plot only','title only','prices only'],a:0},{q:'"I wouldn\'t recommend it to..." is used for:',o:['making a recommendation','stating a positive opinion','contrasting ideas','giving a balanced opinion'],a:0}]}
 ];
 })();
+

@@ -12,7 +12,7 @@ function open(path,title){
  ov.innerHTML=`<div class="nbpv-h"><button class="nbpv-x" aria-label="إغلاق">✕</button><b>${E(title||'ملف PDF')}</b><span class="nbpv-n"></span><a class="nbpv-d" href="${u}" download="${E(path.split('/').pop())}">تنزيل</a></div><div class="nbpv-b"><div class="nbpv-m">جارٍ فتح الملف…</div></div>`;
  document.body.appendChild(ov);ov.querySelector('.nbpv-x').onclick=close;
  const body=ov.querySelector('.nbpv-b'),msg=ov.querySelector('.nbpv-m'),cnt=ov.querySelector('.nbpv-n');
- if(!init()){msg.innerHTML='تعذر تشغيل القارئ. استخدم زر التنزيل.';return}
+ const FB=()=>{body.innerHTML='<iframe src="'+u+'" style="width:100%;height:100%;min-height:70vh;border:0;background:#fff"></iframe>'};if(!init()){FB();return}
  pdfjsLib.getDocument({url:u,disableFontFace:true,useSystemFonts:false}).promise.then(doc=>{cur=doc;msg.remove();cnt.textContent=doc.numPages+' صفحة';
   const W=Math.max(280,body.clientWidth-16),dpr=Math.min(2,window.devicePixelRatio||1);
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const c=en.target;if(c._d)return;c._d=1;io.unobserve(c);
@@ -20,7 +20,7 @@ function open(path,title){
   doc.getPage(1).then(p1=>{const v=p1.getViewport({scale:1}),h=W*v.height/v.width;
    for(let i=1;i<=doc.numPages;i++){const c=document.createElement('canvas');c._n=i;c.className='nbpv-c';c.style.width=W+'px';c.style.height=h+'px';c.width=2;c.height=2;body.appendChild(c);io.observe(c)}
    body.querySelectorAll('canvas').forEach(c=>{c.style.height='auto'})})
- }).catch(()=>{msg.innerHTML='تعذر عرض الملف داخل هذا المتصفح. اضغط "تنزيل" أعلاه لفتحه.'})}
+ }).catch(()=>{FB()})}
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&ov)close()});
 const KINDS=[['notes','ملزمة الشرح','#27C8F0'],['review','مراجعة سريعة','#F4C65B'],['laws','القوانين','#A78BFA'],['defs','التعريفات','#35D69A'],['questions','أسئلة وتدريبات','#FF8A65']];
 const EXN={ph:'الفيزياء',ch:'الكيمياء',bi:'الأحياء',ar:'العربية',en:'الإنجليزية'};
@@ -30,3 +30,4 @@ window.NBPDF={open,has,
   const m=/^([a-z]+)_c(\d+)l/.exec(pk);if(m){const ex='exams/'+m[1]+'/'+m[1]+'_c'+m[2]+'_exam.pdf';if(has(ex))b.push(`<button class="nbpv-b1" style="background:#FF7AA2" onclick="NBPDF.open('${ex}','امتحان الوحدة')">📝 امتحان الوحدة</button>`)}
   return b.length?`<div class="nbpv-row"><div class="nbpv-t">ملفات PDF لهذا الدرس (تُفتح داخل التطبيق)</div><div class="nbpv-bs">${b.join('')}</div></div>`:''}};
 })();
+

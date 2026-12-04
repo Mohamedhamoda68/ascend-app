@@ -11,3 +11,4 @@ for(let u=9;u<16;u++){const lessons=B.units[u].lessons;lessons.forEach((L,j)=>{
  P[key]={top:`<div class="nbs-laws">${rows}</div>`,after:{}};
 });}
 })();
+

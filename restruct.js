@@ -45,3 +45,4 @@ if(cur<VER){try{
  localStorage.setItem(SK,String(VER));
 }catch(e){console.error('migration',e)}}
 })();
+

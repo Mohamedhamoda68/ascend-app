@@ -24,3 +24,4 @@ K('E. Writing','1 c | 2 d | 3 b | 4 a | 5 b | 6 b | 7 d | 8 b | 9 d'),
 '<b>D. Reading (summer camps) و F. The Novel:</b> الاستخراج مقطوع ونص الرواية غير متاح، فلم أجب.'],
 sum:['مراجعة وحدات 4-6.','compound adjectives, causative, reported questions.'],q:[{q:'The journey took ten hours. It was a ___ journey.',o:['ten-hour','ten-hours','ten hours','tens-hour'],a:0}]}];
 })();
+

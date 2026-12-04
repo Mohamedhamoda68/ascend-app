@@ -6,3 +6,4 @@ window.BP=function(x){const p=perm(x.q,x.o,x.a,null);return{q:x.q,o:p.o,a:p.a}};
 window.BFIX=function(u){u.lessons.forEach(L=>{L.q=(L.q||[]).map(x=>BP(x))})}})();
 window.BSRC=null;
 window.BL=function(uid,title,outcomes,L){const B=window.SUBJ_BI;let u=B.units.find(x=>x.id==uid);if(!u){u={id:uid,t:title,term:0,outcomes:outcomes,lessons:[]};B.units.push(u)}L.src=window.BSRC;L.q=(L.q||[]).map(BP);u.lessons.push(L)};
+

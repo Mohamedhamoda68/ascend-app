@@ -47,3 +47,4 @@ sum:['7 عناصر: characters, setting, plot, point of view, dialog, theme, emo
 q:[{q:'Narrative writing:',o:['tells a story','lists numbers only','is a table','is a map'],a:0},{q:'A usual point of view in narrative:',o:['first person (I)','only plural','no person','a chart'],a:0}]}
 ];
 })();
+

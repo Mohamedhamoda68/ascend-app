@@ -46,3 +46,4 @@ sum:['5 خطوات: موضوع، مشاعر/صور، صفات وتشبيهات،
 q:[{q:'Lines in a poem are usually ___.',o:['short','always full paragraphs','tables','questions'],a:0},{q:'Rhyme means ___.',o:['similar ending sounds like cat/hat','a long story','a title','a date'],a:0}]}
 ];
 })();
+

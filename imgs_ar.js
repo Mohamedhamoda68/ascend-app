@@ -14,3 +14,4 @@ ar_c15l6:[['img/ar_abduh.jpg','الإمام محمد عبده']]
 };
 Object.keys(M).forEach(k=>{const p=P[k]=P[k]||{top:'',after:{}};p.top=(p.top||'')+M[k].map(x=>ph(x[0],x[1])).join('');});
 })();
+
