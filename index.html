@@ -1126,7 +1126,7 @@ function u5head(secs){
   const NN=String(st.l+1).padStart(2,'0'), TT=String(ls.length).padStart(2,'0');
   const line=String(secs||'');
   const title=String(L.t||'').replace(/^الدرس\s+[^:]+:\s*/,'');
-  const html='<div class="u3hdr" style="--c:'+c+'"><div class="u3bc">'+esc(s.name)+' · '+esc(String(u.t||'').replace(/^الباب\s+[^:]+:\s*/,''))+' ›</div>'
+  const html='<div class="u3hdr" style="--c:'+c+'"><div class="u3bc">'+esc(s.name)+' · '+esc(String(u.t||'').replace(/^الباب\s+[^:]+:\s*/,''))+'</div>'
    +'<div class="u3sub" style="margin-bottom:2px">الدرس '+NN+' من '+TT+'</div>'
    +'<div class="u3nm" style="font-size:25px">'+esc(title)+'</div>'
    +'<div class="u3sub">'+line+'</div></div>';
@@ -1207,6 +1207,17 @@ function lesson(){
    const op=panels.querySelectorAll('.u5panel.on .u5open');if(op.length)op[0].classList.add('on');
   }});
   const op=panels.querySelectorAll('.u5panel.on .u5open');if(op.length)op[0].classList.add('on');
+  const GK={'شرح':['شرح'],'ملخص':['ملخص'],'مراجعة':['مراجعة'],'أسئلة الدرس':['أسئلة','إجابات']};
+  const applyRest=function(nm){
+   if(!filEl)return;
+   const hide=GK[nm]||[];let vis=0;
+   filEl.querySelectorAll('.nbx-fr').forEach(function(r){const k=r.getAttribute('data-k')||'';const off=hide.indexOf(k)>=0;r.style.display=off?'none':'';if(!off)vis++});
+   let note=filEl.querySelector('.u5nore');
+   if(!vis){if(!note){note=document.createElement('p');note.className='u5none u5nore';note.textContent='مفيش ملفات تانية للدرس ده.';filEl.appendChild(note)}}
+   else if(note)note.remove();
+  };
+  applyRest(kinds[0][0]);
+  bar.querySelectorAll('.u2tab').forEach(function(b){b.addEventListener('click',function(){applyRest(kinds[+b.dataset.k][0])})});
  }catch(e){console.error('u5lesson',e)}
 }
 function chkOf(L,s){if(s&&(s.id=='ph'||s.id=='ch')){const K=new Set((L.pdfs||[]).map(p=>p.k));const it=[['ملف شرح PDF',K.has('شرح')],['ملف ملخص PDF',K.has('ملخص')],['ملف أسئلة PDF',K.has('أسئلة')],['ملف إجابات PDF',K.has('إجابات')],['ملف مراجعة PDF',K.has('مراجعة')]];const d=it.filter(x=>x[1]).length;return{it,d,p:Math.round(100*d/it.length)}}const lv=new Set((L.qb||[]).map(q=>q.lv));const it=[['شرح بترتيب المنهج',!!L.full],['ملخص',!!(L.sum&&L.sum.length)],['قسم ما بعد الكتاب (حيل وأخطاء وأفكار امتحان)',!!(L.ext&&L.ext.length)],['تدريب سريع',!!(L.q&&L.q.length)],['بنك أسئلة بالمستويات الأربعة مع شرح الخطأ',lv.size>=4],['فيديو الشرح',!!L.vid]];const d=it.filter(x=>x[1]).length;return{it,d,p:Math.round(100*d/it.length)}}
