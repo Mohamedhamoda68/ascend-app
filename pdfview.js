@@ -5,11 +5,11 @@ const has=p=>!!(window.NB_EMBEDDED&&window.NB_EMBEDDED(p));
 let wurl=null,ov=null,cur=null;
 function init(){if(!window.pdfjsLib)return false;if(!wurl){const e=document.getElementById('pdfworker');if(e){wurl=URL.createObjectURL(new Blob([e.textContent],{type:'text/javascript'}));pdfjsLib.GlobalWorkerOptions.workerSrc=wurl}else{wurl='lib';pdfjsLib.GlobalWorkerOptions.workerSrc='lib/pdf.worker.min.js'}}return true}
 function close(){if(ov){ov.remove();ov=null}if(cur){try{cur.destroy()}catch(e){}cur=null}document.body.style.overflow=''}
-function open(path,title){
+function open(path,title,dl){
  const u=window.NB_URL&&window.NB_URL(path);if(!u){if(window.NB&&NB.toast)NB.toast('هذا الملف ليس ضمن هذه النسخة');return}
  close();document.body.style.overflow='hidden';
  ov=document.createElement('div');ov.className='nbpv';ov.setAttribute('role','dialog');ov.setAttribute('aria-label',title||'PDF');
- ov.innerHTML=`<div class="nbpv-h"><button class="nbpv-x" aria-label="إغلاق">✕</button><b>${E(title||'ملف PDF')}</b><span class="nbpv-n"></span><a class="nbpv-d" href="${u}" download="${E(path.split('/').pop())}">تنزيل</a></div><div class="nbpv-b"><div class="nbpv-m">جارٍ فتح الملف…</div></div>`;
+ ov.innerHTML=`<div class="nbpv-h"><button class="nbpv-x" aria-label="إغلاق">✕</button><b>${E(title||'ملف PDF')}</b><span class="nbpv-n"></span><a class="nbpv-d" href="${u}" download="${E(dl||path.split('/').pop())}">تنزيل</a></div><div class="nbpv-b"><div class="nbpv-m">جارٍ فتح الملف…</div></div>`;
  document.body.appendChild(ov);ov.querySelector('.nbpv-x').onclick=close;
  const body=ov.querySelector('.nbpv-b'),msg=ov.querySelector('.nbpv-m'),cnt=ov.querySelector('.nbpv-n');
  const FB=()=>{body.innerHTML='<iframe src="'+u+'" style="width:100%;height:100%;min-height:70vh;border:0;background:#fff"></iframe>'};if(!init()){FB();return}
