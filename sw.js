@@ -9,7 +9,8 @@ self.addEventListener('fetch',e=>{
   if(u.origin!==location.origin)return;
   const pdf=/\.pdf$/i.test(u.pathname);
   if(pdf){
-    e.respondWith(caches.open(V).then(c=>c.match(r).then(h=>h||fetch(r).then(x=>{if(x.ok)c.put(r,x.clone());return x}))));
+    e.respondWith(fetch(r).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
+      .catch(()=>caches.open(V).then(c=>c.match(r)).then(h=>h||Response.error())));
   }else{
     e.respondWith(caches.open(V).then(c=>c.match(r).then(h=>{
       const n=fetch(r).then(x=>{if(x.ok)c.put(r,x.clone());return x}).catch(()=>h);
