@@ -926,11 +926,14 @@ let st={s:null,sec:null,i:null,l:null},LF='all',_last='';
 const key=(s,sec,i,l)=>[s,sec,i,l].join('|');
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
 const todayName=()=>DAYS[(new Date().getDay()+1)%7];
-function prog(s){let d=0,n=0;(s.foundation||[]).forEach((f,i)=>{n++;if(S.done[key(s.id,'f',i,0)])d++});(s.units||[]).forEach((u,i)=>u.lessons.forEach((_,l)=>{n++;if(S.done[key(s.id,'u',i,l)])d++}));return[d,n,n?Math.round(100*d/n):0]}
-function built(s){let f=0,n=0;(s.foundation||[]).forEach(L=>{n++;if((L.pdfs||[]).length)f++});(s.units||[]).forEach(u=>(u.lessons||[]).forEach(L=>{n++;if((L.pdfs||[]).length)f++}));return[f,n,n?Math.round(100*f/n):0]}
-function uprog(s,i){const u=s.units[i];const d=u.lessons.filter((_,l)=>S.done[key(s.id,'u',i,l)]).length;return[d,u.lessons.length,u.lessons.length?Math.round(100*d/u.lessons.length):0]}
-function ubuilt(s,i){const u=s.units[i];let f=0,n=0;(u.lessons||[]).forEach(L=>{n++;if((L.pdfs||[]).length)f++});return[f,n]}
-const lessonCount=s=>(s.units||[]).reduce((a,u)=>a+u.lessons.length,0)+(s.foundation||[]).length;
+const isBundleRow=L=>/^أسئلة وامتحانات/.test(String((L&&L.t)||''));
+const realIdx=u=>(u.lessons||[]).map((L,l)=>l).filter(l=>!isBundleRow(u.lessons[l]));
+const realLessons=u=>realIdx(u).map(l=>u.lessons[l]);
+function prog(s){let d=0,n=0;(s.foundation||[]).forEach((f,i)=>{n++;if(S.done[key(s.id,'f',i,0)])d++});(s.units||[]).forEach((u,i)=>realIdx(u).forEach(l=>{n++;if(S.done[key(s.id,'u',i,l)])d++}));return[d,n,n?Math.round(100*d/n):0]}
+function built(s){let f=0,n=0;(s.foundation||[]).forEach(L=>{n++;if((L.pdfs||[]).length)f++});(s.units||[]).forEach(u=>realLessons(u).forEach(L=>{n++;if((L.pdfs||[]).length)f++}));return[f,n,n?Math.round(100*f/n):0]}
+function uprog(s,i){const u=s.units[i];const ix=realIdx(u);const d=ix.filter(l=>S.done[key(s.id,'u',i,l)]).length;return[d,ix.length,ix.length?Math.round(100*d/ix.length):0]}
+function ubuilt(s,i){const u=s.units[i];const ls=realLessons(u);let f=0;ls.forEach(L=>{if((L.pdfs||[]).length)f++});return[f,ls.length]}
+const lessonCount=s=>(s.units||[]).reduce((a,u)=>a+realLessons(u).length,0)+(s.foundation||[]).length;
 function seq(s){const a=[];(s.foundation||[]).forEach((f,i)=>a.push(['f',i,0]));(s.units||[]).forEach((u,i)=>u.lessons.forEach((_,l)=>a.push(['u',i,l])));return a}
 const getL=(s,sec,i,l)=>sec=='f'?(s.foundation||[])[i]:((s.units||[])[i]||{lessons:[]}).lessons[l];
 const isDone=(s,x)=>S.done[key(s.id,x[0],x[1],x[2])];
@@ -1123,8 +1126,8 @@ function u5head(secs){
   const main=$('#main'); if(!main||main.querySelector('.u3hdr')) return;
   u3crumb();
   const ls=(u.lessons||[]);
-  const isBundle=function(x){return /^أسئلة وامتحانات/.test(String((x&&x.t)||''))};
-  const realN=ls.filter(function(x){return !isBundle(x)}).length||ls.length;
+  const isBundle=isBundleRow;
+  const realN=realIdx(u).length||ls.length;
   const NN=String(st.l+1).padStart(2,'0'), TT=String(realN).padStart(2,'0');
   const line=String(secs||'');
   const title=String(L.t||'').replace(/^الدرس\s+[^:]+:\s*/,'');
