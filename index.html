@@ -889,6 +889,23 @@ let S=NBx.prog();const save=()=>NBx.saveProg(S);
 const esc=NBx.esc,ATTR=NBx.attr;
 window.ALL_SUBJ=()=>ALL;
 const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN].filter(Boolean);
+// >>> reconcile type claims with the real file list
+(function(){
+ var LX='شرح هذا الدرس في ملف PDF داخل قسم «ملفات الدرس» بالأسفل (معاينة داخل التطبيق وتنزيل).';
+ var LN='لا يوجد ملف شرح لهذا الدرس بعد. الملفات المتاحة له (أسئلة وإجابات) في قسم «ملفات الدرس» بالأسفل.';
+ var SX='ملخص الدرس موجود كملف PDF بالأسفل.';
+ var SN='لا يوجد ملف ملخص لهذا الدرس بعد.';
+ function has(L,k){var ps=L.pdfs||[];for(var i=0;i<ps.length;i++){var f=ps[i];if(f.k===k||String(f.t||'').indexOf(k)>=0||String(f.p||'').indexOf(k)>=0)return true}return false}
+ function fixL(L){
+  if(!L)return;
+  var lg=L.long||[],sm=L.sum||[];
+  if(lg.length===1&&(lg[0]===LX||lg[0]===LN))L.long=[has(L,'شرح')?LX:LN];
+  if(sm.length===1&&(sm[0]===SX||sm[0]===SN))L.sum=[has(L,'ملخص')?SX:SN];
+ }
+ function run(){try{ALL.forEach(function(s){(s.foundation||[]).forEach(fixL);(s.units||[]).forEach(function(u){(u.lessons||[]).forEach(fixL)})})}catch(e){console.error('reconcile',e)}}
+ run();window.NB_RECONCILE=run;
+ window.addEventListener('load',function(){run();setTimeout(run,300);setTimeout(run,900);setTimeout(run,1800)});
+})();
 const PENDING=[['bi','الأحياء'],['ar','اللغة العربية']].filter(p=>!ALL.find(s=>s.id==p[0]));
 const SC={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA'};
 // content status per subject (honest, not derived from progress)
