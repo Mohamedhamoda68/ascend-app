@@ -1142,6 +1142,7 @@ function u5files(L){return ((L&&L.pdfs)||[]).filter(function(f){return f&&f.p})}
 function u5tname(k){return k=='شرح'?'شرح الدرس':k=='ملخص'?'ملخص الدرس':k=='مراجعة'?'مراجعة الدرس':k=='أسئلة'?'أسئلة الدرس':'إجابات الدرس'}
 function u5txt(el){return ((el&&el.textContent)||'').replace(/\s+/g,' ').trim()}
 function u5css(){
+ if(!document.getElementById('u5pad')){var _p=document.createElement('style');_p.id='u5pad';_p.textContent='.app{padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}html{scroll-padding-bottom:calc(132px + env(safe-area-inset-bottom))}';document.head.appendChild(_p)}
  if(document.getElementById('u5css'))return;
  const st=document.createElement('style');st.id='u5css';
  st.textContent='.u5wrap{margin:0 0 14px}'
