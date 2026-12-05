@@ -1123,11 +1123,13 @@ function u5head(secs){
   const main=$('#main'); if(!main||main.querySelector('.u3hdr')) return;
   u3crumb();
   const ls=(u.lessons||[]);
-  const NN=String(st.l+1).padStart(2,'0'), TT=String(ls.length).padStart(2,'0');
+  const isBundle=function(x){return /^أسئلة وامتحانات/.test(String((x&&x.t)||''))};
+  const realN=ls.filter(function(x){return !isBundle(x)}).length||ls.length;
+  const NN=String(st.l+1).padStart(2,'0'), TT=String(realN).padStart(2,'0');
   const line=String(secs||'');
   const title=String(L.t||'').replace(/^الدرس\s+[^:]+:\s*/,'');
   const html='<div class="u3hdr" style="--c:'+c+'"><div class="u3bc">'+esc(s.name)+' · '+esc(String(u.t||'').replace(/^الباب\s+[^:]+:\s*/,''))+'</div>'
-   +'<div class="u3sub" style="margin-bottom:2px">الدرس '+NN+' من '+TT+'</div>'
+   +'<div class="u3sub" style="margin-bottom:2px">'+(isBundle(L)?'ملفات الباب كاملًا':'الدرس '+NN+' من '+TT)+'</div>'
    +'<div class="u3nm" style="font-size:25px">'+esc(title)+'</div>'
    +'<div class="u3sub">'+line+'</div></div>';
   main.insertAdjacentHTML('afterbegin', html);
