@@ -1,4 +1,4 @@
-window.BRAND_NAME="ASCEND";window.BRAND_CREDIT="ASCEND من تطوير محمد حمودة";
+window.BRAND_NAME="ASCEND";window.BRAND_CREDIT="ASCEND من تطوير محمد حموده";
 // ASCEND 2027 core: safe storage, settings, migration, dialogs, toast, helpers.
 (function(){
 const VERSION='2.1.1';
