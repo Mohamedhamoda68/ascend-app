@@ -981,7 +981,8 @@ ${A.length?`<h3 class="sec">الإنجازات (من بياناتك الفعلي
 <h3 class="sec">اختصارات</h3><div class="short">${[['exam','امتحان',"st={tool:'examHome'}"],['bug','دفتر الأخطاء',"st={tool:'mistakes'}"],['bolt','بطاقات المراجعة',"st={tool:'cards'}"],['pen','أسئلة مقالية',"st={tool:'essay'}"],['target','إحصائياتي',"st={tool:'stats'}"],['search','بحث',"st={tool:'search'}"],['cal','الجدول',"st={tool:'sched'}"],['flag','تراكمات الطالب',"st={backlog:1}"],['file','ملفاتك كلها هنا',"st={myfiles:1}"],['play','الفيديوهات',"st={videos:1}"],['book','الملفات والمصادر',"st={files:1}"],['save','نسخ احتياطي',"st={tool:'backup'}"]].map(x=>`<button class="sh" onclick="${x[2]};R()">${ic(x[0])}${x[1]}</button>`).join('')}</div>`}
 function subjects(){$('#main').innerHTML=`<h3 class="sec" style="margin-top:4px">كل المواد</h3><div class="sgrid">${ALL.map(subCard).join('')}${PENDING.map(pendCard).join('')}</div><div class="mut" style="margin-top:12px">النسبة على كل بطاقة = نسبة الدروس التي فيها ملفات، وهي نفس نسبة سطر الحالة أسفلها. المواد "جزئي" أو "قيد الإعداد" لا تعني أنك أنهيت المنهج كله.</div>`}
 function lrow(s,sec,i,j,t){const ok=S.done[key(s.id,sec,i,j)];return `<a class="lrow ${ok?'ok':''}" href="#" onclick="st.sec='${sec}';st.i=${i};st.l=${j};R();return false"><div class="dot">${ok?ic('check'):''}</div><span>${t}</span><b style="color:var(--cy);font-size:13px">${ok?'مكتمل':'افتح'}</b></a>`}
-function subj(){const s=ALL.find(x=>x.id==st.s);if(!s){st={subjects:1};return subjects()}const p=prog(s),b=built(s),c=SC[s.id]||'#22d3ee',nx=nextUndone(s);
+
+function subjOld(){const s=ALL.find(x=>x.id==st.s);if(!s){st={subjects:1};return subjects()}const p=prog(s),b=built(s),c=SC[s.id]||'#22d3ee',nx=nextUndone(s);
 const flt=(sec,i,j)=>LF=='all'||(LF=='done')==!!S.done[key(s.id,sec,i,j)];
 let h=`<div class="card" style="--c:${c}"><div class="row" style="flex-wrap:nowrap;gap:14px"><div class="sic" style="margin:0">${ic(SUBIC[s.id]||'book')}</div><div style="flex:1"><h2 style="margin:0;font-size:22px">${s.name}</h2><div class="mut">${(s.units||[]).length} ${s.unitWord||'وحدة'} • ${lessonCount(s)} درس • ${b[2]}% • المتبقي ${b[1]-b[0]}</div></div></div>${sbar(b[2])}<div style="margin-top:10px">${statusTag(s)} <span class="mut">${stOf(s)[1]}</span></div>${s.note?`<div class="mut" style="margin-top:10px">${s.note}</div>`:''}${nx?`<button class="btn pri" style="margin-top:12px" onclick="${goStr(s.id,nx)}">${ic('play')} ${p[0]?'التالي: ':'ابدأ: '}${esc(getL(s,...nx).t).slice(0,60)}</button>`:''}</div>
 <div class="chips" role="group" aria-label="تصفية الدروس">${[['all','الكل'],['todo','غير المكتمل'],['done','المكتمل']].map(f=>`<button class="chip ${LF==f[0]?'on':''}" aria-pressed="${LF==f[0]}" onclick="LF='${f[0]}';R()">${f[1]}</button>`).join('')}</div>`;
@@ -989,13 +990,57 @@ const nxu=nx&&nx[0]=='u'?nx[1]:-1;
 if(s.foundation&&s.foundation.length){const rows=s.foundation.map((f,i)=>flt('f',i,0)?lrow(s,'f',i,0,f.t):'').join('');if(rows)h+=`<h3 class="sec">التأسيس</h3><div class="card chap">${rows}</div>`}
 const T=s.units&&s.units[0]&&s.units[0].term?[1,2]:[0];(s.units||[]).length&&T.forEach(tm=>{const us=s.units.map((u,i)=>[u,i]).filter(x=>tm==0||x[0].term==tm);if(us.length)h+=`<h3 class="sec">${tm?'الجزء '+(tm==1?'الأول':'الثاني'):(s.unitWord=='فصل'?'الفصول':'الأبواب')}</h3>`+us.map(([u,i])=>{const q=uprog(s,i),bu=ubuilt(s,i);const rows=u.lessons.map((l,j)=>flt('u',i,j)?lrow(s,'u',i,j,l.t):'').join('');if(!rows&&LF!='all')return '';return `<details class="card chap ${q[2]==100?'done':''}" ${(i==nxu||LF!='all'||(nxu<0&&i==0&&!q[0]))?'open':''}><summary class="hd"><div class="num">${i+1}</div><div style="flex:1;min-width:0"><b style="unicode-bidi:plaintext">${u.t}</b><div class="mut" style="font-size:13.5px">${u.outcomes||''}</div><div class="row spread" style="margin-top:6px"><span class="tag ${q[2]==100?'e':''}">${q[2]==100?'مكتمل':q[0]?'قيد التقدم':'لم يبدأ'}</span><span class="mut">ملفات ${bu[0]}/${bu[1]} • تقدّمك: ${q[0]}/${q[1]} • ${q[2]}%</span></div>${sbar(q[2],q[2]==100?'e':'')}</div><span class="chev">${ic('right')}</span></summary>${(window.NBPDF&&NBPDF.has('units/'+s.id+'/'+s.id+'_c'+(i+1)+'_book.pdf'))?`<div class="row" style="padding:8px 0 4px"><button class="btn pri" onclick="NBPDF.open('units/${s.id}/${s.id}_c${i+1}_book.pdf','ملزمة الفصل كاملة — نسخة معاد تصميمها')">📘 ملزمة الفصل كاملة (نسخة معاد تصميمها)</button></div>`:''}${rows}</details>`}).join('')});
 $('#main').innerHTML=h}
+// ---------- v2 design: subject page + chapter page ----------
+const U2K=['شرح','ملخص','مراجعة','أسئلة','إجابات'];
+const u2bank=t=>/بنك أسئلة/.test(t||'');
+const u2full=t=>!u2bank(t)&&/كاملًا/.test(t||'');
+function u2stats(u){const ALLS=u.lessons||[],L=ALLS.filter(l=>!u2bank(l.t)),B=ALLS.filter(l=>u2bank(l.t));let f=0,sh=0,qa=0,have=0;L.forEach(l=>{const ks=(l.pdfs||[]).map(p=>p.k);f+=ks.length;have+=ks.length;if(ks.indexOf('شرح')>=0)sh++;if(ks.indexOf('أسئلة')>=0&&ks.indexOf('إجابات')>=0)qa++});let bankFiles=0;B.forEach(l=>bankFiles+=((l.pdfs||[]).length));have+=bankFiles;const n=L.length||1,exp=n*5+(B.length?2:0),pct=exp?Math.round(have*100/exp):0;return{n:L.length,f:f+bankFiles,sh:Math.round(sh*100/n),qa:Math.round(qa*100/n),done:Math.min(pct,100),exp:exp,have:have}}
+function u2card(u,i,c){const t=u2stats(u),d=t.done,num=String(i+1).padStart(2,'0');
+return `<button class="ch2" style="--c:${c}" onclick="st.u=${i};st.sec=null;st.i=0;st.l=0;R()"><div class="cn">${num}</div><div class="cb"><div class="ct">${esc(u.t)}</div><div class="cm"><span>${t.n} دروس</span><span>${t.f} ملف</span></div><div class="br"><span class="bl">شرح</span><span class="bt"><span class="bf" style="width:${t.sh}%;display:block"></span></span><span class="bp">${t.sh}%</span></div><div class="br"><span class="bl">أسئلة</span><span class="bt"><span class="bf q" style="width:${t.qa}%;display:block"></span></span><span class="bp">${t.qa}%</span></div><div class="cp"><span>اكتمال الباب</span><span>${d}%</span></div></div></button>`}
+function u2row(u,i,j,c,label){const L=u.lessons[j],have=(L.pdfs||[]).map(p=>p.k);const nm=String(L.t).replace(new RegExp('^'+label+'\\s*'),'');
+const tags=U2K.map(k=>have.indexOf(k)>=0?`<span class="tg">${k}</span>`:`<span class="tg miss">${k} ناقص</span>`).join('');
+return `<button class="lr2" style="--c:${c}" onclick="st.sec='u';st.i=${i};st.l=${j};R()"><div class="ln">${label}</div><div class="lm"><div class="lt">${esc(nm)}</div><div class="lk">${tags}</div></div><span class="lv">‹</span></button>`}
+function u2css(){if(document.getElementById('u2css'))return;const st2=document.createElement('style');st2.id='u2css';
+st2.textContent=`.ch2{background:var(--glass,rgba(255,255,255,.055));border:1px solid var(--line,rgba(255,255,255,.10));border-radius:18px;padding:13px;margin:0 0 11px;position:relative;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.05);width:100%;text-align:right;font-family:inherit;cursor:pointer;display:block}
+.ch2 .cn{position:absolute;inset-inline-start:0;top:0;bottom:0;width:54px;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:800;font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--c,#22d3ee) 22%,transparent);color:color-mix(in srgb,var(--c,#22d3ee) 55%,#fff)}
+.ch2 .cb{margin-inline-start:60px}.ch2 .ct{font-size:15px;font-weight:800;line-height:1.35}
+.ch2 .cm{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}.ch2 .cm span{border:1px solid var(--line,#e7eaf0);border-radius:8px;padding:2px 7px;font-size:11px;color:var(--mut,#8ea3c7);background:transparent}
+.ch2 .br{display:flex;align-items:center;gap:8px;margin-top:9px}.ch2 .bl{font-size:11px;color:var(--mut,#8ea3c7);width:34px;flex:none}
+.ch2 .bt{flex:1;height:7px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}.ch2 .bf{height:100%;border-radius:99px;background:var(--c,#22d3ee)}
+.ch2 .bf.q{opacity:.45}.ch2 .bp{font-size:10.5px;color:var(--mut,#8ea3c7);width:32px;flex:none;text-align:left;font-variant-numeric:tabular-nums}
+.ch2 .cp{display:flex;justify-content:space-between;font-size:11px;color:var(--mut,#8ea3c7);margin-top:7px}
+.lr2{display:flex;align-items:center;gap:10px;background:var(--glass,rgba(255,255,255,.055));border:1px solid var(--line,rgba(255,255,255,.10));border-radius:14px;padding:11px 12px;margin-bottom:9px;width:100%;text-align:right;font-family:inherit;cursor:pointer}
+.lr2 .ln{width:38px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:11.5px;flex:none;background:color-mix(in srgb,var(--c,#22d3ee) 22%,transparent);color:color-mix(in srgb,var(--c,#22d3ee) 55%,#fff)}
+.lr2 .lm{flex:1;min-width:0}.lr2 .lt{font-size:13px;font-weight:700;line-height:1.35}.lr2 .lk{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.lr2 .lv{color:#98a2b3;font-size:15px;flex:none}
+.tg{font-size:10px;padding:2px 6px;border-radius:7px;background:color-mix(in srgb,var(--c,#22d3ee) 22%,transparent);color:color-mix(in srgb,var(--c,#22d3ee) 55%,#fff)}
+.tg.miss{background:rgba(251,113,133,.18);color:#fb7185;text-decoration:line-through}
+.bnk{display:flex;gap:11px;align-items:center;border:1.5px dashed var(--c,#22d3ee);border-radius:16px;padding:12px;margin:4px 0 11px;background:var(--glass,rgba(255,255,255,.055));width:100%;text-align:right;font-family:inherit;cursor:pointer}
+.bnk .bi{width:38px;height:38px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;font-size:17px;background:color-mix(in srgb,var(--c,#22d3ee) 22%,transparent);color:color-mix(in srgb,var(--c,#22d3ee) 55%,#fff)}
+.bnk b{font-size:13px}.bnk .bm{font-size:11px;color:var(--mut,#8ea3c7);margin-top:3px}
+.dv2{display:flex;align-items:center;gap:8px;margin:14px 2px 10px;font-size:11.5px;color:var(--mut,#8ea3c7)}.dv2:before,.dv2:after{content:"";height:1px;background:var(--line,#e7eaf0);flex:1}`;
+document.head.appendChild(st2)}
+function subj(){const s=ALL.find(x=>x.id==st.s);if(!s){st={subjects:1};return subjects()}u2css();
+const c=SC[s.id]||'#22d3ee',L0=window['SUBJ_'+String(s.id).toUpperCase()],UN=(L0&&L0.units&&L0.units.length===(s.units||[]).length)?L0.units:s.units,us=UN.map((u,i)=>[u,i]).filter(x=>x[0]&&x[0].lessons);
+if(st.u===undefined||st.u===null){const tl=us.reduce((a,x)=>a+u2stats(x[0]).n,0),tf=us.reduce((a,x)=>a+u2stats(x[0]).f,0);
+const dn=us.length?Math.round(us.reduce((a,x)=>a+u2stats(x[0]).done,0)/us.length):0;
+$('#main').innerHTML=`<div class="card" style="--c:${c}"><div class="row" style="flex-wrap:nowrap;gap:14px"><div class="sic" style="margin:0">${ic(SUBIC[s.id]||'book')}</div><div style="flex:1"><h2 style="margin:0;font-size:22px">${esc(s.name)}</h2><div class="mut">${us.length} ${esc(s.unitWord||'وحدة')} · ${tl} درسًا · ${tf} ملف · ${dn}% مكتمل</div></div></div>${sbar(dn)}</div><h3 class="sec">${s.unitWord=='فصل'?'الفصول':'الأبواب'}</h3>`+us.map(x=>u2card(x[0],x[1],c)).join('');return}
+const u=UN[st.u],AU=s.units[st.u];if(!u||!AU){st.u=null;return subj()}const t=u2stats(AU),uA=AU.lessons||[],uB=u.lessons||[];
+const bank=uB.map((l,j)=>[l,j]).filter(x=>u2bank(x[0].t));
+const full=uA.map((l,j)=>[l,j]).filter(x=>u2full(x[0].t));
+const rows=uA.map((l,j)=>[l,j]).filter(x=>!u2bank(x[0].t)&&!u2full(x[0].t));
+let h=`<div class="card" style="--c:${c}"><button class="btn" style="margin-bottom:10px" onclick="st.u=null;st.sec=null;R()">‹ ${esc(s.name)}</button><div class="mut">الباب ${String(st.u+1).padStart(2,'0')} من ${String(us.length).padStart(2,'0')}</div><h2 style="margin:4px 0 0;font-size:22px">${esc(u.t)}</h2><div class="mut" style="margin-top:4px">${t.n} دروس · ${t.f} ملف${bank.length?' + بنك أسئلة الباب':''}</div></div><h3 class="sec">دروس الباب</h3>`;
+h+=rows.map(x=>u2row(u,st.u,x[1],c,String(st.u+1)+'-'+(x[1]+1))).join('');
+if(bank.length||full.length){h+='<div class="dv2">على مستوى الباب</div>';
+h+=bank.map(x=>{const F=(uB[x[1]].pdfs)||[];return F.map(p=>`<button class="bnk" style="--c:${c}" onclick="NBPDF.open('${p.p}','${esc(p.t).replace(/'/g,'')}')"><div class="bi">▦</div><div style="flex:1"><b>${esc(uB[x[1]].t)}</b><div class="bm">${p.k} · ${p.mb||''} م.ب</div></div><span class="lv">‹</span></button>`).join('')}).join('');
+h+=full.map(x=>`<button class="lr2" style="--c:${c}" onclick="st.sec='u';st.i=${st.u};st.l=${x[1]};R()"><div class="ln">★</div><div class="lm"><div class="lt">${esc(uA[x[1]].t)}</div><div class="lk"><span class="tg">${((uA[x[1]].pdfs)||[]).length} ملف</span></div></div><span class="lv">‹</span></button>`).join('')}
+$('#main').innerHTML=h}
 // ---------- lesson page ----------
 const LTXT=[];
 function boxKind(p){const t=NBx.strip(p).slice(0,34);if(/^(القانون|القوانين|جدول القوانين|قانون|المعادلة|الاشتقاق)/.test(t))return['law','قانون / معادلة'];if(/^(التعريف|تعريف|ما هو|المقصود)/.test(t))return['def','تعريف'];if(/^(تنبيه|ملاحظة|ملحوظة|استثناء|مهم|N\.?\s?B|تذكر)/i.test(t))return['note','ملاحظة مهمة'];if(/^(مثال|الحل)/.test(t))return['ex','مثال'];if(/^(تدريب|تمرين)/.test(t))return['dr','تدريب'];return null}
 const FM=/([A-Za-z0-9\u0370-\u03FF][A-Za-z0-9 ×÷=+\-−\/^()·.²³⁻⁺₀-₉⁰-⁹Ωμ°%√→⇌,\u0370-\u03FF]*[A-Za-z0-9²³)°%₀-₉\u0370-\u03FF])/g;
 function fmt(h){if(st.s=='en')return h;return String(h).split(/(<[^>]+>)/).map((x,i)=>{if(i%2||!/[A-Za-z]/.test(x))return x;const ent=[];x=x.replace(/&\w+;|&#\d+;/g,m=>{ent.push(m);return '\u0001'+(ent.length-1)+'\u0002'});x=x.replace(FM,m=>{let t='';while(m.endsWith(')')&&(m.match(/\(/g)||[]).length<(m.match(/\)/g)||[]).length){m=m.slice(0,-1);t+=')'}return '<bdi dir="ltr">'+m+'</bdi>'+t});return x.replace(/\u0001(\d+)\u0002/g,(_,n)=>ent[n])}).join('')}
 function para(p){const raw0=String(p);const raw=/^\s*<table/.test(raw0)?raw0:fmt(raw0);if(/^\s*<table/.test(raw))return `<div class="tblw" tabindex="0" role="region" aria-label="جدول">${raw}</div>`;const k=boxKind(raw0);if(!k)return `<p>${raw}</p>`;const n=LTXT.push(NBx.strip(raw0))-1;return `<div class="box ${k[0]}"><div class="bh"><span>${k[1]}</span><button class="cp" onclick="NB.copy(LTXT[${n}])" aria-label="نسخ النص">نسخ</button></div><div class="bt">${raw}</div></div>`}
-function lesson(){const s=ALL.find(x=>x.id==st.s),L=s&&getL(s,st.sec,st.i,st.l);if(!L){st={s:st.s};return R()}window.NB_CURRENT_LESSON={s:s.id,sec:st.sec,i:st.i,l:st.l,subject:s.name,lesson:L,unit:st.sec=='f'?'تأسيس':(s.units[st.i]||{}).t||''};const k=key(s.id,st.sec,st.i,st.l);S.last={s:s.id,sec:st.sec,i:st.i,l:st.l};S.recent=[{s:s.id,sec:st.sec,i:st.i,l:st.l,t:Date.now()}].concat((S.recent||[]).filter(r=>key(r.s,r.sec,r.i,r.l)!=k)).slice(0,6);save();LTXT.length=0;
+function lessonOld(){const s=ALL.find(x=>x.id==st.s),L=s&&getL(s,st.sec,st.i,st.l);if(!L){st={s:st.s};return R()}window.NB_CURRENT_LESSON={s:s.id,sec:st.sec,i:st.i,l:st.l,subject:s.name,lesson:L,unit:st.sec=='f'?'تأسيس':(s.units[st.i]||{}).t||''};const k=key(s.id,st.sec,st.i,st.l);S.last={s:s.id,sec:st.sec,i:st.i,l:st.l};S.recent=[{s:s.id,sec:st.sec,i:st.i,l:st.l,t:Date.now()}].concat((S.recent||[]).filter(r=>key(r.s,r.sec,r.i,r.l)!=k)).slice(0,6);save();LTXT.length=0;
 const sq=seq(s),pos=sq.findIndex(x=>x[0]==st.sec&&x[1]==st.i&&x[2]==(st.sec=='f'?0:st.l)),pv=sq[pos-1],nx=sq[pos+1];
 const go=x=>`st.sec='${x[0]}';st.i=${x[1]};st.l=${x[2]};R()`;const hasQ=L.q&&L.q.length;
 const hasX=L.ext&&L.ext.length,hasB=L.qb&&L.qb.length,CK=chkOf(L,s);const toc=[['sec-exp','الشرح'],['sec-sum','الملخص']].concat(hasX?[['sec-ext','ما بعد الكتاب']]:[]).concat(L.viz?[['sec-viz','المحاكاة']]:[]).concat(hasQ?[['sec-dr','التدريب']]:[]).concat(hasB?[['sec-qb','بنك الأسئلة']]:[]).concat([['sec-chk','قائمة الاكتمال']]);
@@ -1012,6 +1057,57 @@ h+=`<div class="card" id="sec-vid"><b>شرح يوتيوب</b><div>${window.NBYT?
 h+=`<div class="row" style="margin-bottom:12px"><button class="btn ${S.done[k]?'':'pri'}" style="flex:1;justify-content:center" onclick="toggleDone('${k}')">${ic('check')} ${S.done[k]?'تم (إلغاء)':'علّم كمنتهي'}</button></div><div class="nav2"><button class="btn" ${pv?`onclick="${go(pv)}"`:'disabled'}>${ic('right')} السابق</button><button class="btn" onclick="st.sec=null;R()">القائمة</button><button class="btn pri" ${nx?`onclick="${go(nx)}"`:'disabled'}>التالي ${ic('left')}</button></div></div>`;
 $('#main').innerHTML=h;if(L.viz){try{if(window.VIZ&&window.VIZ[L.viz])window.VIZ[L.viz]($('#viz'));else $('#viz').innerHTML='<div class="warn">المحاكاة غير متاحة.</div>'}catch(e){$('#viz').innerHTML='<div class="warn">تعذر تشغيل المحاكاة.</div>'}}}
 
+
+// ---------- v2 lesson tabs ----------
+function lesson(){
+  lessonOld();
+  try{
+    const main=$('#main'); if(!main) return;
+    const byId=id=>document.getElementById(id);
+    const txt=e=>((e&&e.textContent)||'').replace(/\s+/g,' ').trim();
+    const PH=/موجود كملف|انظر ملف|راجع ملف|داخل قسم/;
+    const body=e=>txt(e).replace(/^(الشرح|الملخص|ملخص|مراجعة|أسئلة الدرس)/,'').trim();
+    const empty=e=>{if(!e)return true;const b=body(e);return b.length<40||(PH.test(b)&&b.length<170)};
+    const cand=[['شرح',byId('sec-exp')],['ملخص',byId('sec-sum')],['مراجعة',byId('sec-rev')],['أسئلة الدرس',byId('sec-files')]];
+    const secs=[];
+    cand.forEach(function(x){
+      const el=x[1];
+      if(!el) return;
+      const h=el.querySelector('b,h3,h4,strong')||el;
+      if(empty(el)){
+        h.querySelectorAll('svg').forEach(function(sv){sv.remove()});
+        if(!el.querySelector('.u2miss')){
+          const bd=document.createElement('span');
+          bd.className='u2miss';bd.textContent='ناقص';
+          h.insertAdjacentElement('afterend',bd);
+        }
+      } else {
+        const old=el.querySelector('.u2miss'); if(old) old.remove();
+        secs.push(x);
+      }
+    });
+    if(secs.length<2) return;
+    if(document.querySelector('.u2tabs')) return;
+    const bar=document.createElement('div');
+    bar.className='u2tabs';
+    bar.innerHTML=secs.map((x,k)=>`<button class="u2tab${k==0?' on':''}" data-k="${k}">${x[0]}</button>`).join('');
+    secs[0][1].insertAdjacentElement('beforebegin',bar);
+    bar.querySelectorAll('.u2tab').forEach(b=>b.onclick=()=>{
+      bar.querySelectorAll('.u2tab').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on');
+      const t=secs[+b.dataset.k][1];
+      try{t.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){t.scrollIntoView()}
+    });
+    if(!document.getElementById('u2tabcss')){
+      const st2=document.createElement('style');st2.id='u2tabcss';
+      st2.textContent=`.u2tabs{display:flex;gap:6px;background:var(--glass,rgba(255,255,255,.055));border:1px solid var(--line,rgba(255,255,255,.10));border-radius:14px;padding:5px;margin:12px 0}
+.u2tab{flex:1;text-align:center;font-size:12px;font-weight:700;color:var(--mut,#8ea3c7);padding:9px 2px;border-radius:10px;background:transparent;border:0;font-family:inherit;cursor:pointer;white-space:nowrap}
+.u2tab.on{background:var(--cy,#22d3ee);color:#04202a}
+.u2miss{display:inline-block;margin:4px 8px 0 0;padding:2px 8px;border-radius:8px;background:rgba(251,113,133,.18);color:#fb7185;font-size:11px;font-weight:700}`;
+      document.head.appendChild(st2);
+    }
+  }catch(e){console.error('u2tabs',e)}
+}
 function chkOf(L,s){if(s&&(s.id=='ph'||s.id=='ch')){const K=new Set((L.pdfs||[]).map(p=>p.k));const it=[['ملف شرح PDF',K.has('شرح')],['ملف ملخص PDF',K.has('ملخص')],['ملف أسئلة PDF',K.has('أسئلة')],['ملف إجابات PDF',K.has('إجابات')],['ملف مراجعة PDF',K.has('مراجعة')]];const d=it.filter(x=>x[1]).length;return{it,d,p:Math.round(100*d/it.length)}}const lv=new Set((L.qb||[]).map(q=>q.lv));const it=[['شرح بترتيب المنهج',!!L.full],['ملخص',!!(L.sum&&L.sum.length)],['قسم ما بعد الكتاب (حيل وأخطاء وأفكار امتحان)',!!(L.ext&&L.ext.length)],['تدريب سريع',!!(L.q&&L.q.length)],['بنك أسئلة بالمستويات الأربعة مع شرح الخطأ',lv.size>=4],['فيديو الشرح',!!L.vid]];const d=it.filter(x=>x[1]).length;return{it,d,p:Math.round(100*d/it.length)}}
 let QBL=0;function qbl(n,b){QBL=n;window.QBL=n;const g=window.NBSR?NBSR.group(window.QBS):null;[...document.querySelectorAll('#sec-qb .qi')].forEach(e=>{e.style.display=((!n||e.dataset.lv==n)&&(!g||g.includes(e.dataset.sk)))?'':'none'});[...document.querySelectorAll('#sec-qb .chip[data-f]')].forEach(e=>e.classList.toggle('on',e.dataset.f==n))}
 function qans(b,j,a,i){const p=b.closest('.practice-q')||b.parentElement;if(p.dataset.answered==='1')return;p.dataset.answered='1';[...p.querySelectorAll('.opt')].forEach((x,n)=>{x.classList.remove('ok','bad');x.disabled=true;if(n==a)x.classList.add('ok');else if(x==b)x.classList.add('bad')});const w=p.querySelector('.why');if(w)w.hidden=false;trackPractice('qb',i,j)}
