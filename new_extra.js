@@ -265,7 +265,7 @@ S.units.forEach(function(u){var L=u.lessons||[];
  L.push({t:T,src:null,long:[],sum:[],q:[],qb:[],pdfs:[]});});
 }catch(e){console.error('bi-chapter-lessons',e)}})();
 // >>> bi ch3 chapter files
-(function(){try{var E=[{"l": 0, "k": "شرح", "t": "الباب 3 كاملًا · شرح", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - شرح الباب-f27c8eb8.pdf", "mb": 1.39}, {"l": 0, "k": "مراجعة", "t": "الباب 3 كاملًا · مراجعة", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - مراجعة الباب-cb773865.pdf", "mb": 0.4}, {"l": 0, "k": "أسئلة", "t": "الباب 3 كاملًا · أسئلة", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - أسئلة الباب.pdf", "mb": 0.28}, {"l": 0, "k": "إجابات", "t": "الباب 3 كاملًا · إجابات", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - إجابات أسئلة الباب.pdf", "mb": 0.39}];var K=["شرح", "ملخص", "مراجعة", "أسئلة", "إجابات"];var S=window.SUBJ_BI;if(!S||!S.units)return;
+(function(){try{var E=[{"l": 0, "k": "شرح", "t": "الباب 3 كاملًا · شرح", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - شرح الباب-f27c8eb8.pdf", "mb": 1.39}, {"l": 0, "k": "مراجعة", "t": "الباب 3 كاملًا · مراجعة", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - مراجعة الباب-cb773865.pdf", "mb": 0.4}, {"l": 0, "k": "أسئلة", "t": "الباب 3 كاملًا · أسئلة", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - أسئلة الباب.pdf", "mb": 0.28}, {"l": 0, "k": "إجابات", "t": "الباب 3 كاملًا · إجابات", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - إجابات أسئلة الباب.pdf", "mb": 0.39}, {"l": 0, "k": "ملخص", "t": "الباب 3 كاملًا · ملخص", "p": "files/أحياء/الفصل الثالث/الباب كامل/أحياء - الباب الثالث - ملخص الباب-cea0638b.pdf", "mb": 0.57}];var K=["شرح", "ملخص", "مراجعة", "أسئلة", "إجابات"];var S=window.SUBJ_BI;if(!S||!S.units)return;
 var U=null;S.units.forEach(function(u){if((u.t||'').indexOf('الفصل 3:')===0)U=u;});if(!U)return;
 var CL=null;(U.lessons||[]).forEach(function(l){if((l.t||'').indexOf('أسئلة وامتحانات')===0)CL=l;});
 if(!CL)return;var cur=(CL.pdfs||[]).filter(function(f){return !E.some(function(e){return e.k===f.k})});
@@ -339,3 +339,13 @@ E.forEach(function(e){
  cur.sort(function(a,b){return K.indexOf(a.k)-K.indexOf(b.k)});
  L.pdfs=cur;
 });}catch(e){console.error('bi-ch4',e)}})();
+
+// >>> bi 5-1 files
+(function(){try{var E=[{"l":0,"k":"شرح","t":"5-1 · شرح","p":"files/أحياء/الفصل الخامس/الدرس الأول/5-1 - شرح.pdf","mb":0.17},{"l":0,"k":"ملخص","t":"5-1 · ملخص","p":"files/أحياء/الفصل الخامس/الدرس الأول/5-1 - ملخص.pdf","mb":0.09},{"l":0,"k":"مراجعة","t":"5-1 · مراجعة","p":"files/أحياء/الفصل الخامس/الدرس الأول/5-1 - مراجعة.pdf","mb":0.10},{"l":0,"k":"أسئلة","t":"5-1 · أسئلة","p":"files/أحياء/الفصل الخامس/الدرس الأول/5-1 - أسئلة.pdf","mb":0.10},{"l":0,"k":"إجابات","t":"5-1 · إجابات","p":"files/أحياء/الفصل الخامس/الدرس الأول/5-1 - إجابات.pdf","mb":0.07}];var K=["شرح","ملخص","مراجعة","أسئلة","إجابات"];var S=window.SUBJ_BI;if(!S||!S.units)return;
+var L=null;S.units.forEach(function(u){(u.lessons||[]).forEach(function(x){if(L)return;if((x.t||'').indexOf('5-1 ')===0)L=x;});});
+if(!L)return;var cur=(L.pdfs||[]).filter(function(f){return !E.some(function(e){return e.k===f.k})});
+L.pdfs=cur.concat(E).sort(function(a,b){return K.indexOf(a.k)-K.indexOf(b.k)});
+}catch(e){console.error('bi-51',e)}})();
+
+// >>> bi 5-2 files
+(function(){try{var E=[{"l":0,"k":"شرح","t":"5-2 · شرح","p":"files/أحياء/الفصل الخامس/الدرس الثاني/5-2 - شرح.pdf","mb":0.11},{"l":0,"k":"ملخص","t":"5-2 · ملخص","p":"files/أحياء/الفصل الخامس/الدرس الثاني/5-2 - ملخص.pdf","mb":0.06},{"l":0,"k":"مراجعة","t":"5-2 · مراجعة","p":"files/أحياء/الفصل الخامس/الدرس الثاني/5-2 - مراجعة.pdf","mb":0.08},{"l":0,"k":"أسئلة","t":"5-2 · أسئلة","p":"files/أحياء/الفصل الخامس/الدرس الثاني/5-2 - أسئلة.pdf","mb":0.09},{"l":0,"k":"إجابات","t":"5-2 · إجابات","p":"files/أحياء/الفصل الخامس/الدرس الثاني/5-2 - إجابات.pdf","mb":0.06}];var K=["شرح","ملخص","مراجعة","أسئلة","إجابات"];var S=window.SUBJ_BI;if(!S||!S.units)return;var L=null;S.units.forEach(function(u){(u.lessons||[]).forEach(function(x){if(L)return;if((x.t||'').indexOf('5-2 ')===0)L=x;});});if(!L)return;var cur=(L.pdfs||[]).filter(function(f){return !E.some(function(e){return e.k===f.k})});L.pdfs=cur.concat(E).sort(function(a,b){return K.indexOf(a.k)-K.indexOf(b.k)});}catch(e){console.error('bi-52',e)}})();
