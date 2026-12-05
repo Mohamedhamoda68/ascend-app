@@ -355,3 +355,15 @@ L.pdfs=cur.concat(E).sort(function(a,b){return K.indexOf(a.k)-K.indexOf(b.k)});
 
 // >>> ph 7-2 lesson
 (function(){try{var S=window.SUBJ_PH;if(!S||!S.units)return;var U=null;S.units.forEach(function(u){if((u.t||"").indexOf("الباب السابع")===0)U=u;});if(!U)return;if((U.lessons||[]).some(function(l){return (l.t||"").indexOf("7-2 ")===0}))return;var L={t:"7-2 مكونات الليزر ونظرية عمله",src:null,long:["شرح هذا الدرس في ملف PDF داخل قسم «ملفات الدرس» بالأسفل (معاينة داخل التطبيق وتنزيل)."],sum:["ملخص الدرس موجود كملف PDF بالأسفل."],qb:[],es:[],pdfs:[{"k":"شرح","t":"7-2 مكونات الليزر ونظرية عمله - شرح","p":"files/فيزياء/الباب السابع/الدرس 7-2/الباب السابع - الدرس 7-2 - شرح.pdf","mb":0.39},{"k":"ملخص","t":"7-2 مكونات الليزر ونظرية عمله - ملخص","p":"files/فيزياء/الباب السابع/الدرس 7-2/الباب السابع - الدرس 7-2 - ملخص.pdf","mb":0.13},{"k":"مراجعة","t":"7-2 مكونات الليزر ونظرية عمله - مراجعة","p":"files/فيزياء/الباب السابع/الدرس 7-2/الباب السابع - الدرس 7-2 - مراجعة.pdf","mb":0.13},{"k":"أسئلة","t":"7-2 مكونات الليزر ونظرية عمله - أسئلة","p":"files/فيزياء/الباب السابع/الدرس 7-2/الباب السابع - الدرس 7-2 - أسئلة.pdf","mb":0.18},{"k":"إجابات","t":"7-2 مكونات الليزر ونظرية عمله - إجابات","p":"files/فيزياء/الباب السابع/الدرس 7-2/الباب السابع - الدرس 7-2 - إجابات.pdf","mb":0.13}]};var idx=-1;U.lessons.forEach(function(l,i){if(idx<0&&(l.t||"").indexOf("الدرس الأول:")===0)idx=i;});if(idx>=0)U.lessons.splice(idx+1,0,L);else U.lessons.unshift(L);}catch(e){console.error('ph-72',e)}})();
+
+// >>> ph ch7 lesson titles unified (7-N pattern)
+(function(){try{var S=window.SUBJ_PH;if(!S||!S.units)return;
+var U=null;S.units.forEach(function(u){if((u.t||"").indexOf("الباب السابع")===0)U=u;});if(!U)return;
+var M=[["الدرس الأول:","7-1 الانبعاث المستحث وخصائص أشعة الليزر"],
+["الدرس الثاني:","7-3 الفعل الليزري وليزر الهيليوم نيون"],
+["الدرس الثالث:","7-4 تطبيقات الليزر والهولوجرام"]];
+U.lessons.forEach(function(l){var t=(l.t||"");M.forEach(function(m){if(t.indexOf(m[0])===0)l.t=m[1];});});
+}catch(e){console.error("ph-ch7-titles",e)}})();
+
+// >>> bi 5-4 files
+(function(){try{var E=[{"l":0,"k":"شرح","t":"5-4 · شرح","p":"files/أحياء/الفصل الخامس/الدرس الرابع/5-4 - شرح.pdf","mb":0.12},{"l":0,"k":"ملخص","t":"5-4 · ملخص","p":"files/أحياء/الفصل الخامس/الدرس الرابع/5-4 - ملخص.pdf","mb":0.06},{"l":0,"k":"مراجعة","t":"5-4 · مراجعة","p":"files/أحياء/الفصل الخامس/الدرس الرابع/5-4 - مراجعة.pdf","mb":0.08},{"l":0,"k":"أسئلة","t":"5-4 · أسئلة","p":"files/أحياء/الفصل الخامس/الدرس الرابع/5-4 - أسئلة.pdf","mb":0.1},{"l":0,"k":"إجابات","t":"5-4 · إجابات","p":"files/أحياء/الفصل الخامس/الدرس الرابع/5-4 - إجابات.pdf","mb":0.06}];var K=["شرح","ملخص","مراجعة","أسئلة","إجابات"];var S=window.SUBJ_BI;if(!S||!S.units)return;var L=null;S.units.forEach(function(u){(u.lessons||[]).forEach(function(x){if(L)return;if((x.t||'').indexOf('5-4 ')===0)L=x;});});if(!L)return;var cur=(L.pdfs||[]).filter(function(f){return !E.some(function(e){return e.k===f.k})});L.pdfs=cur.concat(E).sort(function(a,b){return K.indexOf(a.k)-K.indexOf(b.k)});}catch(e){console.error('bi-54',e)}})();
