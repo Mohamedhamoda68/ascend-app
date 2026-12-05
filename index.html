@@ -1114,7 +1114,7 @@ $('#main').innerHTML=h;if(L.viz){try{if(window.VIZ&&window.VIZ[L.viz])window.VIZ
 
 
 
-function u5head(){
+function u5head(secs){
  try{
   const s=ALL.find(x=>x.id==st.s); if(!s) return;
   const u=(s.units||[])[st.i]; if(!u) return;
@@ -1124,13 +1124,12 @@ function u5head(){
   u3crumb();
   const ls=(u.lessons||[]);
   const NN=String(st.l+1).padStart(2,'0'), TT=String(ls.length).padStart(2,'0');
-  const K=((L.pdfs)||[]).map(x=>x.k);
-  const kinds=['شرح','ملخص','مراجعة','أسئلة','إجابات'].filter(k=>K.indexOf(k)>=0);
+  const labs=(secs||[]).map(function(x){return x[0]});
   const title=String(L.t||'').replace(/^الدرس\s+[^:]+:\s*/,'');
   const html='<div class="u3hdr" style="--c:'+c+'"><div class="u3bc">'+esc(s.name)+' · '+esc(String(u.t||'').replace(/^الباب\s+[^:]+:\s*/,''))+' ›</div>'
    +'<div class="u3sub" style="margin-bottom:2px">الدرس '+NN+' من '+TT+'</div>'
    +'<div class="u3nm" style="font-size:25px">'+esc(title)+'</div>'
-   +'<div class="u3sub">'+((L.pdfs||[]).length)+' ملفات'+(kinds.length?' · '+kinds.join(' و'):'')+'</div></div>';
+   +'<div class="u3sub">'+(labs.length?labs.join(' · '):'')+'</div></div>';
   main.insertAdjacentHTML('afterbegin', html);
   const les=main.querySelector('.lesson');
   if(les){['span.tag','h2.en','div.bar','div.ltools'].forEach(function(q){les.querySelectorAll(':scope > '+q).forEach(function(e){e.style.display='none'})})}
@@ -1160,17 +1159,40 @@ function lesson(){
           bd.className='u2miss';bd.textContent='ناقص';
           h.insertAdjacentElement('afterend',bd);
         }
+        if(!el.querySelector('.u2none')){
+          const w={'شرح':'شرح','ملخص':'ملخص','مراجعة':'مراجعة','أسئلة الدرس':'أسئلة'}[x[0]]||x[0];
+          const pp=document.createElement('p');
+          pp.className='u2none';
+          pp.textContent='لسه مفيش '+w+' للدرس ده. هيتضاف قريب.';
+          el.appendChild(pp);
+        }
       } else {
         const old=el.querySelector('.u2miss'); if(old) old.remove();
         secs.push(x);
       }
     });
+    u5head(secs);
     if(secs.length<2) return;
     if(document.querySelector('.u2tabs')) return;
     const bar=document.createElement('div');
     bar.className='u2tabs';
     bar.innerHTML=secs.map((x,k)=>`<button class="u2tab${k==0?' on':''}" data-k="${k}">${x[0]}</button>`).join('');
     secs[0][1].insertAdjacentElement('beforebegin',bar);
+    const DOC='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>';
+    const descOf=function(x){const el=x[1];const n=el.querySelectorAll('.nbx-fr').length;if(n)return n+' ملفات · تُفتح داخل التطبيق';return 'تُفتح داخل التطبيق'};
+    const c=SC[st.s]||'#22d3ee';
+    const cards=document.createElement('div');
+    cards.className='u5cards';
+    cards.innerHTML=secs.map(function(x,k){return '<div class="u5card" style="--c:'+c+'"><div class="u5ic">'+DOC+'</div><div class="u5b"><div class="u5t">'+x[0]+'</div><div class="u5d">'+descOf(x)+'</div></div><button class="u5open'+(k==0?' on':'')+'" data-t="'+k+'">افتح</button></div>'}).join('');
+    bar.insertAdjacentElement('afterend',cards);
+    cards.querySelectorAll('.u5open').forEach(function(bt){bt.onclick=function(){
+      const k=+bt.dataset.t;const t=secs[k][1];
+      cards.querySelectorAll('.u5open').forEach(function(o){o.classList.remove('on')});bt.classList.add('on');
+      bar.querySelectorAll('.u2tab').forEach(function(o,q){o.classList.toggle('on',q==k)});
+      try{t.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){t.scrollIntoView()}
+    }});
+    const fc=byId('sec-files');
+    if(fc){const hb=fc.querySelector('b');if(hb&&!/بقية ملفات الدرس/.test(hb.textContent))hb.textContent='بقية ملفات الدرس'}
     bar.querySelectorAll('.u2tab').forEach(b=>b.onclick=()=>{
       bar.querySelectorAll('.u2tab').forEach(x=>x.classList.remove('on'));
       b.classList.add('on');
@@ -1183,9 +1205,9 @@ function lesson(){
 .u2tab{flex:1;text-align:center;font-size:12px;font-weight:700;color:var(--mut,#8ea3c7);padding:9px 2px;border-radius:10px;background:transparent;border:0;font-family:inherit;cursor:pointer;white-space:nowrap}
 .u2tab.on{background:var(--c,var(--cy,#22d3ee));color:#fff}
 .u2miss{display:inline-block;margin:4px 8px 0 0;padding:2px 8px;border-radius:8px;background:rgba(251,113,133,.18);color:#fb7185;font-size:11px;font-weight:700}`;
+      st2.textContent+='.u5cards{display:flex;flex-direction:column;gap:10px;margin:0 0 14px}.u5card{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid rgba(15,23,42,.09);border-radius:16px;padding:10px 12px}.u5ic{flex:0 0 42px;height:42px;border-radius:12px;background:#eef4fb;display:flex;align-items:center;justify-content:center;color:#334155}.u5b{flex:1;min-width:0;text-align:right}.u5t{font-weight:800;font-size:15px;color:#0f172a}.u5d{font-size:12px;color:#64748b;margin-top:2px}.u5open{border:1.5px solid var(--c,#22d3ee);color:var(--c,#22d3ee);background:#fff;border-radius:12px;padding:7px 16px;font-family:inherit;font-weight:800;font-size:13px;cursor:pointer}.u5open.on{background:var(--c,#22d3ee);color:#fff}.u2none{margin:8px 0 0;font-size:12.5px;color:#94a3b8}';
       document.head.appendChild(st2);
     }
-    u5head();
   }catch(e){console.error('u2tabs',e)}
 }
 function chkOf(L,s){if(s&&(s.id=='ph'||s.id=='ch')){const K=new Set((L.pdfs||[]).map(p=>p.k));const it=[['ملف شرح PDF',K.has('شرح')],['ملف ملخص PDF',K.has('ملخص')],['ملف أسئلة PDF',K.has('أسئلة')],['ملف إجابات PDF',K.has('إجابات')],['ملف مراجعة PDF',K.has('مراجعة')]];const d=it.filter(x=>x[1]).length;return{it,d,p:Math.round(100*d/it.length)}}const lv=new Set((L.qb||[]).map(q=>q.lv));const it=[['شرح بترتيب المنهج',!!L.full],['ملخص',!!(L.sum&&L.sum.length)],['قسم ما بعد الكتاب (حيل وأخطاء وأفكار امتحان)',!!(L.ext&&L.ext.length)],['تدريب سريع',!!(L.q&&L.q.length)],['بنك أسئلة بالمستويات الأربعة مع شرح الخطأ',lv.size>=4],['فيديو الشرح',!!L.vid]];const d=it.filter(x=>x[1]).length;return{it,d,p:Math.round(100*d/it.length)}}
