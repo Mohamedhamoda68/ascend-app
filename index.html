@@ -927,13 +927,14 @@ const key=(s,sec,i,l)=>[s,sec,i,l].join('|');
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
 const todayName=()=>DAYS[(new Date().getDay()+1)%7];
 const isExtraRow=L=>/^(أسئلة وامتحانات|بنك أسئلة)/.test(String((L&&L.t)||''));
+const unitsOf=s=>{const L0=window['SUBJ_'+String(s.id||'').toUpperCase()];return (L0&&L0.units&&L0.units.length===(s.units||[]).length)?L0.units:s.units};
 const realIdx=u=>(u.lessons||[]).map((L,l)=>l).filter(l=>!isExtraRow(u.lessons[l]));
 const realLessons=u=>realIdx(u).map(l=>u.lessons[l]);
-function prog(s){let d=0,n=0;(s.foundation||[]).forEach((f,i)=>{n++;if(S.done[key(s.id,'f',i,0)])d++});(s.units||[]).forEach((u,i)=>realIdx(u).forEach(l=>{n++;if(S.done[key(s.id,'u',i,l)])d++}));return[d,n,n?Math.round(100*d/n):0]}
-function built(s){let f=0,n=0;(s.foundation||[]).forEach(L=>{n++;if((L.pdfs||[]).length)f++});(s.units||[]).forEach(u=>realLessons(u).forEach(L=>{n++;if((L.pdfs||[]).length)f++}));return[f,n,n?Math.round(100*f/n):0]}
-function uprog(s,i){const u=s.units[i];const ix=realIdx(u);const d=ix.filter(l=>S.done[key(s.id,'u',i,l)]).length;return[d,ix.length,ix.length?Math.round(100*d/ix.length):0]}
-function ubuilt(s,i){const u=s.units[i];const ls=realLessons(u);let f=0;ls.forEach(L=>{if((L.pdfs||[]).length)f++});return[f,ls.length]}
-const lessonCount=s=>(s.units||[]).reduce((a,u)=>a+realLessons(u).length,0)+(s.foundation||[]).length;
+function prog(s){let d=0,n=0;(s.foundation||[]).forEach((f,i)=>{n++;if(S.done[key(s.id,'f',i,0)])d++});(unitsOf(s)||[]).forEach((u,i)=>realIdx(u).forEach(l=>{n++;if(S.done[key(s.id,'u',i,l)])d++}));return[d,n,n?Math.round(100*d/n):0]}
+function built(s){let f=0,n=0;(s.foundation||[]).forEach(L=>{n++;if((L.pdfs||[]).length)f++});(unitsOf(s)||[]).forEach(u=>realLessons(u).forEach(L=>{n++;if((L.pdfs||[]).length)f++}));return[f,n,n?Math.round(100*f/n):0]}
+function uprog(s,i){const u=(unitsOf(s)||[])[i]||{};const ix=realIdx(u);const d=ix.filter(l=>S.done[key(s.id,'u',i,l)]).length;return[d,ix.length,ix.length?Math.round(100*d/ix.length):0]}
+function ubuilt(s,i){const u=(unitsOf(s)||[])[i]||{};const ls=realLessons(u);let f=0;ls.forEach(L=>{if((L.pdfs||[]).length)f++});return[f,ls.length]}
+const lessonCount=s=>(unitsOf(s)||[]).reduce((a,u)=>a+realLessons(u).length,0)+(s.foundation||[]).length;
 function seq(s){const a=[];(s.foundation||[]).forEach((f,i)=>a.push(['f',i,0]));(s.units||[]).forEach((u,i)=>u.lessons.forEach((_,l)=>a.push(['u',i,l])));return a}
 const getL=(s,sec,i,l)=>sec=='f'?(s.foundation||[])[i]:((s.units||[])[i]||{lessons:[]}).lessons[l];
 const isDone=(s,x)=>S.done[key(s.id,x[0],x[1],x[2])];
