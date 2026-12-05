@@ -22,12 +22,12 @@ function open(path,title){
    body.querySelectorAll('canvas').forEach(c=>{c.style.height='auto'})})
  }).catch(()=>{FB()})}
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&ov)close()});
-const KINDS=[['notes','ملزمة الشرح','#27C8F0'],['review','مراجعة سريعة','#F4C65B'],['laws','القوانين','#A78BFA'],['defs','التعريفات','#35D69A'],['questions','أسئلة وتدريبات','#FF8A65']];
+const KINDS=[['notes','ملزمة الشرح','#27C8F0'],['review','مراجعة سريعة','#F4C65B'],['laws','القوانين','#A78BFA'],['defs','التعريفات','#35D69A'],['questions','أسئلة وتدريبات','#FF8A65'],['answers','إجابات','#F59E0B']];
 const EXN={ph:'الفيزياء',ch:'الكيمياء',bi:'الأحياء',ar:'العربية',en:'الإنجليزية'};
 window.NBPDF={open,has,
  // row of PDF buttons for one lesson (pk like bi_c1l1); only files that exist inside this file
  row(pk){const f=(window.NBF_DATA||{})[pk]||{};const b=KINDS.filter(k=>f[k[0]]&&has(f[k[0]])).map(k=>`<button class="nbpv-b1" style="background:${k[2]}" onclick="NBPDF.open('${f[k[0]]}','${k[1]}')">📄 ${k[1]}</button>`);
-  const m=/^([a-z]+)_c(\d+)l/.exec(pk);if(m){const ex='exams/'+m[1]+'/'+m[1]+'_c'+m[2]+'_exam.pdf';if(has(ex))b.push(`<button class="nbpv-b1" style="background:#FF7AA2" onclick="NBPDF.open('${ex}','امتحان الوحدة')">📝 امتحان الوحدة</button>`)}
+  const m=/^([a-z]+)_c(\d+)l/.exec(pk);if(m){const ex='exams/'+m[1]+'/'+m[1]+'_c'+m[2]+'_exam.pdf';if(has(ex))b.push(`<button class="nbpv-b1" style="background:#FF7AA2" onclick="NBPDF.open('${ex}','امتحان الوحدة')">📝 امتحان الوحدة</button>`);const ea=ex.replace('.pdf','_answers.pdf');if(has(ea))b.push(`<button class="nbpv-b1" style="background:#F59E0B" onclick="NBPDF.open('${ea}','إجابات امتحان الوحدة')">إجابات الامتحان</button>`)}
   return b.length?`<div class="nbpv-row"><div class="nbpv-t">ملفات PDF لهذا الدرس (تُفتح داخل التطبيق)</div><div class="nbpv-bs">${b.join('')}</div></div>`:''}};
 })();
 
