@@ -5,7 +5,7 @@ const SUBS=[['ph','الفيزياء','SUBJ_PH','#f59e0b'],['ch','الكيميا�
 const KC={'شرح':'#27C8F0','ملخص':'#35D69A','أسئلة':'#FF8A65','إجابات':'#F4C65B','مراجعة':'#A78BFA','ملحق':'#94a3b8','امتحانات':'#FF7AA2'};
 const q1=s=>String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
 function fileRow(f){const c=KC[f.k]||'#94a3b8',name=f.p.split('/').pop();
- return `<div class="nbx-fr"><span class="nbx-k" style="background:${c}">${esc(f.k)}</span><span class="nbx-t">${esc(f.t)}</span>${f.mb!==''?`<span class="nbx-mb">${f.mb} MB</span>`:''}<button class="btn sm" onclick="NBPDF.open('${q1(f.p)}','${q1(f.t)}')">معاينة</button><a class="btn sm" href="${encodeURI(f.p)}" download="${esc(name)}">تنزيل</a></div>`}
+ return `<div class="nbx-fr"><span class="nbx-k" style="background:${c}">${esc(f.k)}</span><span class="nbx-t">${esc(f.t)}</span>${f.pg?`<span class="nbx-mb">${f.pg} صفحات</span>`:''}${f.mb!==''?`<span class="nbx-mb">${f.mb} MB</span>`:''}<button class="btn sm" onclick="NBPDF.open('${q1(f.p)}','${q1(f.t)}')">معاينة</button><a class="btn sm" href="${encodeURI(f.p)}" download="${esc(name)}">تنزيل</a></div>`}
 function yt(e){if(!e)return'';let src,link;
  if(e.type==='playlist'){src='https://www.youtube.com/embed/videoseries?list='+encodeURIComponent(e.id)+'&rel=0';link='https://www.youtube.com/playlist?list='+encodeURIComponent(e.id)}
  else if(e.type==='channel'){const u='UU'+String(e.id).slice(2);src='https://www.youtube.com/embed/videoseries?list='+encodeURIComponent(u)+'&rel=0';link='https://www.youtube.com/channel/'+encodeURIComponent(e.id)}
