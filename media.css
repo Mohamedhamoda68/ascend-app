@@ -2,7 +2,7 @@
 .med-h{font-weight:800;font-size:16px;color:#3B2A16;margin-bottom:10px}
 .med-g{display:flex;flex-direction:column;gap:12px}
 .med-f{margin:0;border-radius:14px;overflow:hidden;background:#FBF6EC}
-.med-f img{display:block;width:100%;height:auto}
+.med-f img{display:block;width:100%;height:auto;max-height:300px;object-fit:cover}
 .med-f video{display:block;width:100%;height:auto;background:#000}
 .med-f figcaption{font-size:13px;line-height:1.5;color:#5A4A33;padding:8px 10px}
 .med-src{margin-top:10px;background:none;border:0;padding:0;font:inherit;font-size:13px;color:#8A6A2F;text-decoration:underline;cursor:pointer}
