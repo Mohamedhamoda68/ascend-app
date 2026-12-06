@@ -1,32 +1,84 @@
 {
  "lesson": "bi|0|2",
- "title": "الحركة في النبات",
+ "title": "1-3 الحركة في النبات",
  "items": [
   {
    "type": "image",
-   "src": "media/bi/1-3/m2.jpg",
-   "caption": "ورقة المستحية مفتوحة قبل اللمس",
+   "label": "صورة نبات المستحية",
+   "src": "media/bi/1-3/mimosa_photo.jpg",
+   "caption": "صورة حقيقية لنبات المستحية: الوريقات مفتوحة ومنبسطة على الساق، وهي الحالة التي يكون عليها النبات قبل اللمس.",
    "credit": {
-    "file": "Mimosa pudica ml- Thottavadi leaf unfolded.JPG",
-    "author": "Rameshng",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_ml-_Thottavadi_leaf_unfolded.JPG"
-   },
-   "label": "صورة نبات المستحية"
+    "file": "Mimosa pudica var. hispida 1DS-II C4883.jpg",
+    "author": "SAplants",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_var._hispida_1DS-II_C4883.jpg"
+   }
   },
   {
    "type": "video",
-   "src": "media/bi/1-3/mimosa-touch.mp4",
-   "caption": "انطباق وريقات المستحية لحظة اللمس",
+   "label": "مقطع لمس المستحية",
+   "src": "media/bi/1-3/mimosa_folding.mp4",
+   "caption": "شاهد المقطع في صفحة الدرس (ثماني ثوانٍ): يصوّر نبات المستحية وهو يُلمس: الوريقات المفتوحة في الصورة السابقة تنطبق على بعضها عند اللمس وتبقى منطبقة بعد رفع الإصبع، وهذا هو ما تعنيه «الحركة كاستجابة للمس».",
    "credit": {
     "file": "Mimosa pudica leaves folding when touched 1.ogv",
-    "author": "User:Brandizzi",
+    "author": "Brandizzi",
     "license": "CC BY 2.5",
-    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
     "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_folding_when_touched_1.ogv"
-   },
-   "label": "مقطع انطباق الوريقات"
+   }
+  },
+  {
+   "type": "image",
+   "label": "صورة محلق زهرة الآلام",
+   "src": "media/bi/1-3/tendril.jpg",
+   "caption": "صورة حقيقية لمحلق نبات زهرة الآلام ملتفًا حول سلك رفيع: المحلق دار في الهواء حتى لامس السلك فالتف حوله.",
+   "credit": {
+    "file": "Passiflora edulis (Passion fruit) tendril.jpg",
+    "author": "Obsidian Soul",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Passiflora_edulis_(Passion_fruit)_tendril.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "صورة خلايا الإيلوديا",
+   "src": "media/bi/1-3/elodea.png",
+   "caption": "صورة حقيقية لخلايا ورقة الإيلوديا تحت الميكروسكوب: البلاستيدات الخضراء ظاهرة على طول الجدار، والسيتوبلازم ينساب حول الفجوة العصارية.",
+   "credit": {
+    "file": "Video- cytoplasmic streaming in Egeria densa.webm",
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Video-_cytoplasmic_streaming_in_Egeria_densa.webm"
+   }
+  },
+  {
+   "type": "video",
+   "label": "مقطع السيتوبلازم",
+   "src": "media/bi/1-3/cyclosis.mp4",
+   "caption": "شاهد المقطع في صفحة الدرس (ثماني ثوانٍ): يصوّر خلايا ورقة الإيلوديا نفسها، وحركة البلاستيدات الخضراء فيه هي دليل دوران السيتوبلازم.",
+   "credit": {
+    "file": "Video- cytoplasmic streaming in Egeria densa.webm",
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Video-_cytoplasmic_streaming_in_Egeria_densa.webm"
+   }
+  },
+  {
+   "type": "image",
+   "label": "شريط لقطتي السيتوبلازم",
+   "src": "media/bi/1-3/strip_cyclosis.png",
+   "caption": "لقطتان من المقطع: البلاستيدات الخضراء تغيّر موضعها بين اللقطتين لأن السيتوبلازم يدور.",
+   "credit": {
+    "file": "Video- cytoplasmic streaming in Egeria densa.webm",
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Video-_cytoplasmic_streaming_in_Egeria_densa.webm"
+   }
   }
  ]
 }
