@@ -8,6 +8,7 @@
     var d=document.createElement('div'); d.id='v2blobs';
     d.innerHTML='<div class="v2blob a"></div><div class="v2blob b"></div><div class="v2blob c"></div><div class="v2blob d"></div>';
     document.body.appendChild(d);
+    document.body.classList.add('v2navon');
   }
   function name(){ try{ var s=NBx.settings(); return (s&&s.name)||''; }catch(e){ return ''; } }
   function streak(){
@@ -24,41 +25,81 @@
     var L=c.lesson;
     if(L.q&&L.q.length) return {list:L.q,kind:'q'};
     if(L.qb&&L.qb.length) return {list:L.qb,kind:'qb'};
+    var B=window.V2BANK||{}; var kk=c.s+'|'+c.i+'|'+c.l;
+    if(B[kk]&&B[kk].length) return {list:B[kk],kind:'qb'};
     return {list:[],kind:'q'};
   }
 
   /* ---------- lesson page ---------- */
+  var TYPE={'شرح':{bg:'#EAF1FB',fg:'#2E6BA8'},'ملخص':{bg:'#F1E9FA',fg:'#7A3E9D'},'أسئلة':{bg:'#E9F6EE',fg:'#1F7A4D'},'إجابات':{bg:'#EAF1FB',fg:'#2E6BA8'},'مراجعة':{bg:'#FDEFE3',fg:'#C06B22'}};
+  function cleanTitle(t){
+    t=String(t||'');
+    t=t.replace(/^الدرس\s+[^:]{1,40}:\s*/,'');
+    t=t.replace(/^فيزياء\s*-\s*الباب[^-]*-/,'');
+    return t.trim()||String(t);
+  }
+  function subjName(){ var c=cur(); return c?c.subject:''; }
+  function topicName(){ var c=cur(); var u=c&&c.unit?String(c.unit):''; var i=u.indexOf(':'); return (i>=0?u.slice(i+1):u).trim(); }
+  function unitName(){ var c=cur(); return c&&c.unit?String(c.unit).split(':')[0].trim():''; }
+  function lessonPct(){
+    try{
+      var c=cur(); if(!c) return 0;
+      var s=ALL.find(function(x){return x.id==c.s}); if(!s) return 0;
+      var u=(s.units||[])[c.i]; if(!u||!u.lessons) return 0;
+      var done=0; u.lessons.forEach(function(L,li){ if(S.done[key(s.id,c.sec==='f'?'f':'u',c.i,li)]) done++; });
+      return Math.round(100*done/u.lessons.length);
+    }catch(e){ return 0; }
+  }
   V2.skin=function(){
     var main=document.getElementById('main'); if(!main) return;
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
-    if(!isLesson){ document.body.classList.remove('v2les'); var b=document.getElementById('v2blobs'); if(b) b.remove(); return; }
-    document.body.classList.add('v2les'); blobs();
-    if(main.querySelector('.v2head')) return;
+    if(!isLesson){
+      document.body.classList.remove('v2les');
+      var bb=document.getElementById('v2blobs'); if(bb) bb.remove();
+      if(!(st&&st.v2q)) V2.nav();
+      return;
+    }
     var c=cur(); if(!c) return;
-    var nm=name()||'بيك';
-    var head='<div class="v2head"><div><div class="hi">أهلًا يا</div><div class="nm">'+ESC(nm)+'</div></div>'+
-      '<div style="display:flex;align-items:center"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
-      '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>';
-    main.insertAdjacentHTML('afterbegin', head);
-    var hero=main.querySelector('.u3hdr');
-    var files=lessonFiles(), Q=qset();
-    if(hero && !hero.querySelector('.v2heroact')){
-      var pages=files.reduce(function(a,f){return a+(+f.pg||0)},0);
-      hero.insertAdjacentHTML('beforeend','<div class="v2heroact"><button class="v2cta" onclick="V2.openFirst()">كمّل</button>'+
-        (Q.list.length?'<button class="v2ghost" onclick="V2.openQuiz()">تدريب سريع</button>':'')+'</div>');
-    }
-    var hdr=main.querySelector('.u3hdr');
-    if(hdr && !main.querySelector('.v2note')){
-      var pages2=files.reduce(function(a,f){return a+(+f.pg||0)},0);
-      var done=false; try{ done=!!S.done[key(c.s,c.sec,c.i,c.l)]; }catch(e){}
-      var msg = files.length? ('الدرس فيه <b>'+files.length+' ملفات</b>'+(pages2?' · '+pages2+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(done?' · <b>خلصته</b>':'')) : 'الدرس لسه من غير ملفات.';
-      hdr.insertAdjacentHTML('afterend','<div class="v2note">'+msg+'</div>');
-    }
-    if(!main.querySelector('.v2sec')){
-      var anchor=main.querySelector('.u2tabs');
-      var secH='<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>';
-      if(anchor) anchor.insertAdjacentHTML('beforebegin',secH);
-    }
+    document.body.classList.add('v2les'); blobs(); V2.nav();
+    var files=lessonFiles();
+    var pct=lessonPct();
+    var nm=name()||'محمد';
+    var ttl=topicName()||cleanTitle(c.lesson&&c.lesson.t);
+    var chip=ESC(subjName())+' · '+ESC(ttl);
+    var cards=files.map(function(f,i){
+      var ty=TYPE[f.k]||{bg:'#F0EEF5',fg:'#5A5F70'};
+      var pg=f.pg?('<span>'+f.pg+' صفحة</span>'):'';
+      var openPill = i===0?'كمّل':'ابدأ';
+      return '<div class="v2fc">'+
+        '<div class="v2fi" style="background:'+ty.bg+';color:'+ty.fg+'">'+ESC(f.k||'ملف')+'</div>'+
+        '<div class="v2fb"><div class="v2ft">'+ESC(cleanTitle(f.t))+'</div>'+
+        '<div class="v2fm">'+pg+(pg?' · ':'')+'تُفتح داخل التطبيق</div>'+
+        '<div class="v2fl"><i style="width:0%;background:'+ty.fg+'"></i></div></div>'+
+        '<button class="v2fp" style="background:'+ty.bg+';color:'+ty.fg+'" onclick="V2.openFile('+i+')">'+openPill+'</button>'+
+      '</div>';
+    }).join('');
+    var Q=qset();
+    var pages=files.reduce(function(a,f){return a+(+f.pg||0)},0);
+    main.innerHTML=
+      '<div class="v2head"><div class="v2hi">أهلًا يا '+ESC(nm)+'</div>'+
+        '<div class="v2hr"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
+        '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>'+
+      '<div class="v2hero">'+
+        '<div class="v2chip">'+chip+'</div>'+
+        '<h1 class="v2ht">'+ESC(ttl)+'</h1>'+
+        '<div class="v2hs">'+ESC(subjName())+' · '+ESC(unitName())+' · ثالثة ثانوي</div>'+
+        '<div class="v2hrow"><div class="v2bar"><i style="width:'+pct+'%"></i></div><button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
+      '</div>'+
+      '<div class="v2note">'+(files.length?('الدرس فيه <b>'+files.length+' ملفات</b>'+(pages?' · '+pages+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
+      '<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>'+
+      '<div class="v2files">'+cards+'</div>'+
+      (Q.list.length?('<button class="v2drill" onclick="V2.openQuiz()">تدرّب على الدرس · '+Q.list.length+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'');
+    window.scrollTo(0,0);
+  };
+  V2.openFile=function(i){
+    var files=lessonFiles(); var f=files[i]; if(!f) return;
+    try{ NBPDF.open(String(f.p).replace(/'/g,''), String(f.t||'').replace(/'/g,'')); }
+    catch(e){ try{ NBx.toast('تعذر فتح الملف') }catch(_){} }
   };
   V2.openFirst=function(){
     var b=document.querySelector('#main .u5open'); if(b){ b.click(); return; }
@@ -116,6 +157,23 @@
     if(V2.qi+1<Q.list.length){ V2.qi++; V2.quiz(); } else { V2.closeQuiz(); }
   };
 
+  V2.nav=function(){
+    var old=document.getElementById('v2nav'); if(old) old.remove();
+    var bad=0; try{ bad=Object.keys((NBx.tools()||{}).mistakes||{}).length; }catch(e){}
+    var items=[['الرئيسية','st={}'],['المواد','st={subjects:1}'],['العب',"st={tool:'cards'}"],['أخطائي',"st={tool:'mistakes'}"],['حسابي',"st={tool:'settings'}"]];
+    var cur0 = !st.s&&!st.tool?'الرئيسية':st.subjects?'المواد':st.tool==='cards'?'العب':st.tool==='mistakes'?'أخطائي':st.tool==='settings'?'حسابي':'';
+    var ic=['<path d="M4 11 12 4l8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5V11z"/>',
+            '<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
+            '<rect x="3" y="8" width="18" height="9" rx="4.5"/><path d="M7.5 12h2M15.5 12h.01"/>',
+            '<path d="M12 4 3 20h18L12 4z"/><path d="M12 10v4M12 17h.01"/>',
+            '<circle cx="12" cy="8" r="3.4"/><path d="M4.5 20c1.6-3.6 4-5.2 7.5-5.2S18 16.4 19.5 20"/>'];
+    var d=document.createElement('nav'); d.id='v2nav'; d.className='v2nav';
+    d.innerHTML=items.map(function(it,k){
+      return '<button class="v2nb'+(it[0]===cur0?' on':'')+'" onclick="'+it[1]+';R()">'+(k===3&&bad?'<span class="v2badge">'+bad+'</span>':'')+'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+ic[k]+'</svg><span>'+it[0]+'</span></button>';
+    }).join('');
+    document.body.appendChild(d);
+    document.body.classList.add('v2navon');
+  };
   /* ---------- wrap the router ---------- */
   var _R=window.R;
   window.R=function(p){
