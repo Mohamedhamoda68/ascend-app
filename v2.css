@@ -233,3 +233,31 @@ body.v2q #main{padding-bottom:calc(48px + env(safe-area-inset-bottom,0px))!impor
 body.v2chap #main .v2full{margin-top:8px;font-size:11.5px;font-weight:700;color:#1F7A4D;background:#EAF7EF;border-radius:10px;padding:6px 9px;display:inline-block}
 body.v2chap #main .v2contentstat b{font-size:15px}
 body.v2home #main .v2namebtn{display:inline-block;margin-top:9px;background:#F5A02C;color:#3A1200!important;font-weight:800;font-size:12.5px;padding:8px 15px;border-radius:999px;text-decoration:none!important;border:0;box-shadow:0 10px 18px -12px rgba(245,160,44,.95)}
+
+/* ===== v2 files screen ===== */
+body.v2files{background:#FAF6EC!important}
+body.v2files #top{display:none!important}
+body.v2files nav.bnav{display:none!important}
+body.v2files #v2blobs{display:none!important}
+body.v2files #crumb{display:none!important}
+body.v2files #main,body.v2files .app{border:0!important;outline:0!important;box-shadow:none!important}
+body.v2files #main{padding:14px 14px calc(116px + env(safe-area-inset-bottom))!important;color:#2A2C3A}
+body.v2files .v2hb{display:flex;align-items:center;gap:8px}
+body.v2files .v2h1{font-size:17px;font-weight:800;color:#1D2030}
+body.v2files .v2back{width:34px;height:34px;border-radius:12px;background:#fff;border:0;display:grid;place-items:center;box-shadow:0 8px 18px -14px rgba(20,22,40,.6);cursor:pointer;transform:scaleX(-1)}
+body.v2files #main .card{background:#fff!important;border:0!important;border-radius:22px!important;box-shadow:0 12px 26px -22px rgba(20,22,40,.55)!important;color:#2A2C3A!important;padding:15px!important;margin:0 0 12px!important}
+body.v2files #main .mut{color:#8A8FA3!important}
+body.v2files #main .lrow{background:#F8F6FB!important;border-radius:16px!important;color:#2A2C3A!important;border:0!important;margin-bottom:8px}
+body.v2files #main .tag{background:#F1E9FA!important;color:#6B2D8C!important;border:0!important}
+body.v2files #main .warn{background:#FDEFE3!important;color:#8A4A16!important;border:0!important;border-radius:16px!important}
+
+/* ===== v2 PDF preview shell ===== */
+.nbpv{background:#FAF6EC!important}
+.nbpv-h{background:#fff!important;color:#1D2030!important;border-bottom:0!important;box-shadow:0 10px 24px -22px rgba(20,22,40,.7);padding:11px 13px!important;gap:8px!important}
+.nbpv-h b{font-size:13px!important;font-weight:800;color:#1D2030!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nbpv-x{background:#F1EDF7!important;color:#5B2C7E!important;border-radius:12px!important;width:36px!important;height:36px!important;font-size:15px!important}
+.nbpv-d{background:#F5A02C!important;color:#3A1200!important;border-radius:999px!important;padding:9px 14px!important;font-weight:800!important;font-size:12.5px!important;box-shadow:0 10px 18px -12px rgba(245,160,44,.95)}
+.nbpv-n{color:#8A8FA3!important;opacity:1!important}
+.nbpv-b{background:#FAF6EC!important;padding:12px 10px calc(18px + env(safe-area-inset-bottom))!important}
+.nbpv-c{border-radius:16px!important;box-shadow:0 12px 26px -20px rgba(20,22,40,.55)!important;margin:0 auto 12px!important;border:0!important}
+.nbpv-m{color:#8A8FA3!important;font-size:13px}

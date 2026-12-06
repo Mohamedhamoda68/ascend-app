@@ -66,6 +66,14 @@
     var isHome = !(st && (st.s||st.tool||st.subjects||st.files||st.videos||st.myfiles||st.backlog||st.v2q));
     var isSubs = !!(st && st.subjects && !st.tool);
     var isChap = !!(st && st.s && !st.sec && st.u==null && !st.tool && !st.files && !st.videos && !st.myfiles && !st.backlog && !st.v2q);
+    var isFiles = !!(st && st.files && !st.tool);
+    document.body.classList.toggle('v2files', isFiles);
+    if(isFiles){
+      document.body.classList.remove('v2les','v2home','v2sub','v2chap');
+      blobs(); V2.nav();
+      if(!document.getElementById('v2head')) main.insertAdjacentHTML('afterbegin', barHTML('\u0627\u0644\u0645\u0644\u0641\u0627\u062a \u0648\u0627\u0644\u0645\u0635\u0627\u062f\u0631'));
+      return;
+    }
     document.body.classList.toggle('v2home', isHome);
     document.body.classList.toggle('v2sub', isSubs);
     document.body.classList.toggle('v2chap', isChap);
