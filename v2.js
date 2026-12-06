@@ -120,7 +120,7 @@
     document.body.classList.add('v2q'); document.body.classList.remove('v2les'); blobs();
     var main=document.getElementById('main'); if(!main) return;
     var answered=V2.state[V2.qi];
-    var pct=Math.round(100*(V2.qi+1)/Q.list.length);
+    var pct=(100*(V2.qi+1)/Q.list.length).toFixed(2);
     var tags='';
     if(Q.kind==='qb'&&q.lv){ tags+='<span class="v2tag" style="background:#F1E9FA;color:#6B2D8C">'+ESC(['','سهل','متوسط','صعب','تحدٍّ'][q.lv]||'غير مصنف')+'</span>'; }
     if(q.sr&&q.sr.k) tags+='<span class="v2tag" style="background:#E9F6EE;color:#1F7A4D">'+ESC(q.sr.k)+'</span>';
