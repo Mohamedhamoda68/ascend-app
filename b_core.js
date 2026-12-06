@@ -40,6 +40,8 @@ NB.migrate=function(){const p=NB.prog();let ch=false;if(!p.dts){p.dts={};ch=true
  const t0=NB.tools();if(!t0.practice||typeof t0.practice!='object'){t0.practice={seen:0,correct:0,wrong:0};NB.saveTools(t0)}
  const s=NB.sched();let sc=false;s.items.forEach(x=>{if(typeof x.m!='number'||isNaN(x.m)){x.m=45;sc=true}if(!x.id){x.id='t'+Math.random().toString(36).slice(2,9);sc=true}});
  const wk=NB.dayKey(NB.weekStart());if(s.wk!==wk){if(s.wk){s.hist=s.hist||[];s.hist.push({wk:s.wk,done:s.items.filter(x=>x.done).length,total:s.items.length});s.hist=s.hist.slice(-12);s.items.forEach(x=>{x.done=false})}s.wk=wk;sc=true}
+ // one-time: physics chapter 2 split into 5 device lessons (lesson keys l>=4 shift by +4)
+ if(!p.mig_ph2split){try{const d=p.done||{};Object.keys(d).forEach(function(k){const a=k.split('|');if(a.length===4&&a[0]==='ph'&&a[1]==='u'&&+a[2]===1&&+a[3]>=4){const nk=[a[0],a[1],a[2],+a[3]+4].join('|');if(!(nk in d))d[nk]=d[k];delete d[k]}});if(p.last&&p.last.s==='ph'&&p.last.sec==='u'&&+p.last.i===1&&+p.last.l>=4)p.last.l=+p.last.l+4;p.mig_ph2split=1;ch=true}catch(e){}}
  const t=NB.tools();let tc=false;if(!t.mistakes||typeof t.mistakes!='object'){t.mistakes={};tc=true}
  if(ch)NB.saveProg(p);if(sc)NB.saveSched(s);if(tc)NB.saveTools(t)};
 NB.migrate();
