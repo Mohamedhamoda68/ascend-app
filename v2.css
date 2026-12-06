@@ -254,7 +254,7 @@ body.v2files #main .warn{background:#FDEFE3!important;color:#8A4A16!important;bo
 /* ===== v2 PDF preview shell ===== */
 .nbpv{background:#FAF6EC!important}
 .nbpv-h{background:#fff!important;color:#1D2030!important;border-bottom:0!important;box-shadow:0 10px 24px -22px rgba(20,22,40,.7);padding:11px 13px!important;gap:8px!important}
-.nbpv-h b{font-size:13px!important;font-weight:800;color:#1D2030!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nbpv-h b{font-size:13px!important;font-weight:800;color:#1D2030!important;white-space:normal!important;overflow:hidden!important;text-overflow:clip!important;min-width:0;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;line-height:1.35!important;max-height:2.9em}
 .nbpv-x{background:#F1EDF7!important;color:#5B2C7E!important;border-radius:12px!important;width:36px!important;height:36px!important;font-size:15px!important}
 .nbpv-d{background:#F5A02C!important;color:#3A1200!important;border-radius:999px!important;padding:9px 14px!important;font-weight:800!important;font-size:12.5px!important;box-shadow:0 10px 18px -12px rgba(245,160,44,.95)}
 .nbpv-n{color:#8A8FA3!important;opacity:1!important}
