@@ -21,6 +21,10 @@
       '<div class="v2hr"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
       '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>';
   }
+  function barHTML(title){
+    return '<div class="v2head" id="v2head"><div class="v2hb"><button class="v2back" aria-label="رجوع" onclick="st={};R()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="v2h1">'+ESC(title)+'</div></div>'+
+      '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>';
+  }
   function cur(){ return window.NB_CURRENT_LESSON||null; }
   function lessonFiles(){
     var c=cur(); if(!c||!c.lesson) return [];
@@ -60,7 +64,15 @@
     var main=document.getElementById('main'); if(!main) return;
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
     var isHome = !(st && (st.s||st.tool||st.subjects||st.files||st.videos||st.myfiles||st.backlog||st.v2q));
+    var isSubs = !!(st && st.subjects && !st.tool);
     document.body.classList.toggle('v2home', isHome);
+    document.body.classList.toggle('v2sub', isSubs);
+    if(isSubs){
+      document.body.classList.remove('v2les');
+      blobs(); V2.nav();
+      if(!document.getElementById('v2head')) main.insertAdjacentHTML('afterbegin', barHTML('المواد'));
+      return;
+    }
     if(isHome){
       document.body.classList.remove('v2les');
       blobs(); V2.nav();
