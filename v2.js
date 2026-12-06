@@ -27,9 +27,21 @@
       '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>';
   }
   function cur(){ return window.NB_CURRENT_LESSON||null; }
+  function subjectObj(id){
+    var m={ph:'SUBJ_PH',ch:'SUBJ_CH',bi:'SUBJ_BI',ar:'SUBJ_AR',en:'SUBJ_EN'};
+    return window[m[id]]||null;
+  }
   function lessonFiles(){
     var c=cur(); if(!c||!c.lesson) return [];
-    return ((c.lesson.pdfs)||[]).filter(function(f){return f&&f.p});
+    var f=((c.lesson.pdfs)||[]).filter(function(x){return x&&x.p});
+    if(f.length) return f;
+    /* الدرس ممكن يكون نسخة من الهيكل بملفات فاضية، فنقرأ من بيانات المادة نفسها */
+    try{
+      var S=subjectObj(c.s); if(!S) return f;
+      var u=(S.units||[])[c.sec==='f'?c.i:c.i]; if(!u) return f;
+      var L=(u.lessons||[])[c.l]; if(!L) return f;
+      return ((L.pdfs)||[]).filter(function(x){return x&&x.p});
+    }catch(e){ return f; }
   }
   function qset(){
     var c=cur(); if(!c||!c.lesson) return {list:[],kind:'q'};
