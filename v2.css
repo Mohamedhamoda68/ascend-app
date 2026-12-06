@@ -379,4 +379,8 @@ body.v2tool #main .tag{background:#F1E9FA!important;color:#6B2D8C!important;bord
 body.v2tool #main .tag.g{background:#FDF1DF!important;color:#8A5B00!important}
 body.v2tool #main .tag.e{background:#E9F6EE!important;color:#1F7A4D!important}
 body.v2tool #main input[type=checkbox]{accent-color:#5B2C7E!important}
+/* صندوق البحث كان شريط كحلي غامق وسط الشاشة الكريمي */
+body.v2tool #main .sbox{background:#fff!important;border:1px solid rgba(91,44,126,.14)!important;border-radius:20px!important;box-shadow:0 12px 26px -24px rgba(20,22,40,.6)!important}
+body.v2tool #main .sbox input{background:#F7F4FB!important;border:1px solid rgba(91,44,126,.16)!important}
+body.v2tool #main .sbox svg{stroke:#5B2C7E!important;color:#5B2C7E!important}
 
