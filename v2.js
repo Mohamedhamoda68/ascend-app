@@ -21,8 +21,9 @@
       '<div class="v2hr"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
       '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>';
   }
-  function barHTML(title){
-    return '<div class="v2head" id="v2head"><div class="v2hb"><button class="v2back" aria-label="رجوع" onclick="st={};R()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="v2h1">'+ESC(title)+'</div></div>'+
+  function barHTML(title,back){
+    var ba=back||"st={};R()";
+    return '<div class="v2head" id="v2head"><div class="v2hb"><button class="v2back" aria-label="رجوع" onclick="'+ba+'"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="v2h1">'+ESC(title)+'</div></div>'+
       '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>';
   }
   function cur(){ return window.NB_CURRENT_LESSON||null; }
@@ -66,6 +67,18 @@
     var isHome = !(st && (st.s||st.tool||st.subjects||st.files||st.videos||st.myfiles||st.backlog||st.v2q));
     var isSubs = !!(st && st.subjects && !st.tool);
     var isChap = !!(st && st.s && !st.sec && st.u==null && !st.tool && !st.files && !st.videos && !st.myfiles && !st.backlog && !st.v2q);
+    var isUnit = !!(st && st.s && !st.sec && st.u!=null && !st.tool && !st.files && !st.videos && !st.myfiles && !st.backlog && !st.v2q);
+    document.body.classList.toggle('v2unit', isUnit);
+    if(isUnit){
+      document.body.classList.remove('v2les','v2home','v2sub','v2chap','v2files');
+      blobs(); V2.nav();
+      if(!document.getElementById('v2head')){
+        var su=null,un='';
+        try{ var A2=(typeof ALL!=='undefined')?ALL:[]; su=A2.find(function(x){return x.id==st.s}); if(su&&su.units&&su.units[st.u]) un=String(su.units[st.u].t||''); }catch(e){}
+        main.insertAdjacentHTML('afterbegin', barHTML(un, "st.u=null;R()"));
+      }
+      return;
+    }
     var isFiles = !!(st && st.files && !st.tool);
     document.body.classList.toggle('v2files', isFiles);
     if(isFiles){
