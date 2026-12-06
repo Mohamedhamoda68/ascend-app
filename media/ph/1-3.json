@@ -1,0 +1,46 @@
+{
+ "lesson": "ph|0|2",
+ "title": "الدرس الثالث: قانون أوم للدائرة المغلقة",
+ "items": [
+  {
+   "type": "image",
+   "label": "حزمة بطاريات وأطرافها",
+   "src": "media/ph/1-3/pack.jpg",
+   "credit": {
+    "file": "Closed battery box 2014-04-10 175451.jpg",
+    "author": "Nevit Dilmen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Closed_battery_box_2014-04-10_175451.jpg"
+   },
+   "caption": "حزمة بطاريات حقيقية (أربع خلايا على التوالي) وأطرافها: المصدر الحقيقي جواه مقاومة داخلية r جنب القوة الدافعة ε، ودي اللي بتخلي الجهد على الطرفين أقل من ε وقت السحب."
+  },
+  {
+   "type": "image",
+   "label": "خلية جافة مفكوكة",
+   "src": "media/ph/1-3/inside.jpg",
+   "credit": {
+    "file": "Disassembled AA zinc-carbon batteries (f06).jpg",
+    "author": "Ural-66",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Disassembled_AA_zinc-carbon_batteries_(f06).jpg"
+   },
+   "caption": "خلية جافة مفكوكة: قضيب الكربون في النص، علبة الزنك من برّه، والعجينة (الإلكتروليت) بينهم. التيار بيمر جوه الخلية في العجينة والفواصل، ودي بالظبط المقاومة الداخلية r."
+  },
+  {
+   "type": "image",
+   "label": "فولتميتر تناظري على طرفي المصدر",
+   "src": "media/ph/1-3/vmeter.jpg",
+   "credit": {
+    "file": "Analog Dial 001.jpg",
+    "author": "oomlout (Flickr)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Analog_Dial_001.jpg",
+    "modification": "cropped and enlarged from the original"
+   },
+   "caption": "فولتميتر حقيقي بيقيس فرق الجهد بين طرفي المصدر: القراءة دي هي الجهد الطرفي V، وهي أقل من ε بمقدار I r وقت ما الدايرة مقفولة."
+  }
+ ]
+}
