@@ -15,6 +15,12 @@
     try{ var T=NBx.tools()||{}; var days=(T.streak&&T.streak.days)||0; if(days>0) return days+' أيام ورا بعض'; }catch(e){}
     return 'يلا نبدأ';
   }
+  function headHTML(){
+    var nm=name()||'محمد';
+    return '<div class="v2head" id="v2head"><div class="v2hi">أهلًا يا '+ESC(nm)+'</div>'+
+      '<div class="v2hr"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
+      '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>';
+  }
   function cur(){ return window.NB_CURRENT_LESSON||null; }
   function lessonFiles(){
     var c=cur(); if(!c||!c.lesson) return [];
@@ -53,6 +59,14 @@
   V2.skin=function(){
     var main=document.getElementById('main'); if(!main) return;
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
+    var isHome = !(st && (st.s||st.tool||st.subjects||st.files||st.videos||st.myfiles||st.backlog||st.v2q));
+    document.body.classList.toggle('v2home', isHome);
+    if(isHome){
+      document.body.classList.remove('v2les');
+      blobs(); V2.nav();
+      if(!document.getElementById('v2head')) main.insertAdjacentHTML('afterbegin', headHTML());
+      return;
+    }
     if(!isLesson){
       document.body.classList.remove('v2les');
       var bb=document.getElementById('v2blobs'); if(bb) bb.remove();
@@ -81,9 +95,7 @@
     var Q=qset();
     var pages=files.reduce(function(a,f){return a+(+f.pg||0)},0);
     main.innerHTML=
-      '<div class="v2head"><div class="v2hi">أهلًا يا '+ESC(nm)+'</div>'+
-        '<div class="v2hr"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
-        '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>'+
+      headHTML()+
       '<div class="v2hero">'+
         '<div class="v2chip">'+chip+'</div>'+
         '<h1 class="v2ht">'+ESC(ttl)+'</h1>'+

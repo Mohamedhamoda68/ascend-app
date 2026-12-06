@@ -129,3 +129,50 @@ body.v2q #v2nav{display:none}
 body.v2q #main{padding-bottom:28px}
 
 body.v2navon #main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+
+/* ===== v2 home screen ===== */
+body.v2home{background:#FAF6EC!important}
+body.v2home #top{display:none!important}
+body.v2home nav.bnav{display:none!important}
+body.v2home #main{padding:14px 14px calc(104px + env(safe-area-inset-bottom))!important;color:#2A2C3A}
+body.v2home #main .hero{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 12px!important}
+body.v2home #main .hero .card{background:linear-gradient(135deg,#5B2C7E 0%,#6B2D8C 55%,#8A3F9E 100%)!important;border:0!important;border-radius:24px!important;box-shadow:0 16px 32px -20px rgba(75,31,99,.8)!important;color:#fff!important;padding:16px!important;margin:0!important}
+body.v2home #main .hero h2{display:none!important}
+body.v2home #main .hero .mut{color:rgba(255,255,255,.82)!important}
+body.v2home #main .hero .ring{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+body.v2home #main .hero .ring b{color:#fff!important}
+body.v2home #main .hero .stat{background:rgba(255,255,255,.14)!important;border:0!important;border-radius:16px!important;color:#fff!important;box-shadow:none!important}
+body.v2home #main .hero .stat b,body.v2home #main .hero .stat span{color:#fff!important}
+body.v2home #main .card{background:#fff!important;border:0!important;border-radius:22px!important;box-shadow:0 12px 26px -22px rgba(20,22,40,.55)!important;color:#2A2C3A!important;padding:15px!important;margin:0 0 12px!important}
+body.v2home #main .card.cont{display:flex!important;gap:12px;align-items:center;width:100%;text-align:start;background:#fff!important}
+body.v2home #main .card.cont .play{background:#FDEFE3!important;color:#C06B22!important;border-radius:16px!important;box-shadow:none!important}
+body.v2home #main .card.cont b{color:#1D2030!important;font-size:14px}
+body.v2home #main .mut{color:#8A8FA3!important}
+body.v2home #main b{color:#1D2030}
+body.v2home #main .sec{color:#1D2030!important;font-size:15.5px;font-weight:800;margin:18px 4px 10px;border:0!important;padding:0!important}
+body.v2home #main .two{display:block!important}
+body.v2home #main .sgrid{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+body.v2home #main .sgrid>*{background:#fff!important;border:0!important;border-radius:20px!important;box-shadow:0 10px 22px -20px rgba(20,22,40,.5)!important;color:#2A2C3A!important;padding:13px!important}
+body.v2home #main .short{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+body.v2home #main .short>*{background:#fff!important;border:0!important;border-radius:18px!important;color:#2A2C3A!important;box-shadow:0 10px 22px -20px rgba(20,22,40,.5)!important;padding:12px!important}
+body.v2home #main .lrow{background:#F8F6FB!important;border-radius:16px!important;color:#2A2C3A!important;border:0!important;margin-bottom:8px}
+body.v2home #main .task{background:#F8F6FB!important;border-radius:16px!important;color:#2A2C3A!important;border:0!important;margin-bottom:8px}
+body.v2home #main .task .tm{color:#5A5F70!important}
+body.v2home #main .warn{background:#FDEFE3!important;color:#8A4A16!important;border:0!important;border-radius:16px!important}
+body.v2home #main .tag{background:#F1E9FA!important;color:#6B2D8C!important;border:0!important}
+body.v2home #main .bar{background:#EFEBF5!important}
+body.v2home #main .bar i{background:#7A3E9D!important}
+body.v2home #main .wbars i{background:#7A3E9D!important}
+body.v2home #main .chk{background:#EFEBF5!important;border-color:#DDD6E8!important}
+body.v2home #main .chk.on{background:#1F7A4D!important}
+body.v2home #v2blobs{display:none!important}
+body.v2home #main{border:0!important;outline:0!important;box-shadow:none!important}
+body.v2home .app{border:0!important;outline:0!important;box-shadow:none!important}
+body.v2home #main .hero .stats{display:grid!important;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
+body.v2home #main .hero .stat{background:#fff!important;color:#2A2C3A!important}
+body.v2home #main .hero .stat b{color:#1D2030!important}
+body.v2home #main .hero .stat span{color:#8A8FA3!important}
+body.v2home #main .hero .ring{background:conic-gradient(#F5A02C calc(var(--p,0)*1%),#EFE9F6 0)!important;color:#5B2C7E!important}
+body.v2home #main .hero .ring b{color:#5B2C7E!important}
+body.v2home #main .hero .ring:before{background:#fff!important}
+body.v2home #main .hero .ring{box-shadow:inset 0 0 0 8px #EFE9F6!important}
