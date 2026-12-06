@@ -85,18 +85,41 @@
       tgt.noLegacy=false;
     });
     var E=sub('en');
+    var EN12=[
+      {l:1,k:'شرح',p:'units/en/en_u12_l1_sharh.pdf',pg:2,mb:0.18},
+      {l:1,k:'ملخص',p:'units/en/en_u12_l1_molakhas.pdf',pg:1,mb:0.1},
+      {l:1,k:'أسئلة',p:'units/en/en_u12_l1_asela.pdf',pg:3,mb:0.28},
+      {l:1,k:'إجابات',p:'units/en/en_u12_l1_egabat.pdf',pg:5,mb:0.45},
+      {l:1,k:'مراجعة',p:'units/en/en_u12_l1_moragaa.pdf',pg:1,mb:0.11},
+      {l:2,k:'شرح',p:'units/en/en_u12_l2_sharh.pdf',pg:2,mb:0.16},
+      {l:2,k:'ملخص',p:'units/en/en_u12_l2_molakhas.pdf',pg:1,mb:0.11},
+      {l:2,k:'أسئلة',p:'units/en/en_u12_l2_asela.pdf',pg:2,mb:0.22},
+      {l:2,k:'إجابات',p:'units/en/en_u12_l2_egabat.pdf',pg:3,mb:0.33},
+      {l:2,k:'مراجعة',p:'units/en/en_u12_l2_moragaa.pdf',pg:1,mb:0.11},
+      {l:3,k:'شرح',p:'units/en/en_u12_l3_sharh.pdf',pg:2,mb:0.16},
+      {l:3,k:'ملخص',p:'units/en/en_u12_l3_molakhas.pdf',pg:1,mb:0.12},
+      {l:3,k:'أسئلة',p:'units/en/en_u12_l3_asela.pdf',pg:3,mb:0.27},
+      {l:3,k:'إجابات',p:'units/en/en_u12_l3_egabat.pdf',pg:5,mb:0.45},
+      {l:3,k:'مراجعة',p:'units/en/en_u12_l3_moragaa.pdf',pg:1,mb:0.12},
+      {l:4,k:'شرح',p:'units/en/en_u12_l4_sharh.pdf',pg:2,mb:0.16},
+      {l:4,k:'ملخص',p:'units/en/en_u12_l4_molakhas.pdf',pg:1,mb:0.11},
+      {l:4,k:'أسئلة',p:'units/en/en_u12_l4_asela.pdf',pg:2,mb:0.22},
+      {l:4,k:'إجابات',p:'units/en/en_u12_l4_egabat.pdf',pg:4,mb:0.35},
+      {l:4,k:'مراجعة',p:'units/en/en_u12_l4_moragaa.pdf',pg:1,mb:0.11},
+      {l:5,k:'شرح',p:'units/en/en_u12_l5_sharh.pdf',pg:2,mb:0.16},
+      {l:5,k:'ملخص',p:'units/en/en_u12_l5_molakhas.pdf',pg:1,mb:0.1},
+      {l:5,k:'أسئلة',p:'units/en/en_u12_l5_asela.pdf',pg:3,mb:0.26},
+      {l:5,k:'إجابات',p:'units/en/en_u12_l5_egabat.pdf',pg:4,mb:0.42},
+      {l:5,k:'مراجعة',p:'units/en/en_u12_l5_moragaa.pdf',pg:1,mb:0.11}
+    ];
     if(E){
       var u12=(E.units||[])[14];
       if(u12 && u12.lessons){
         u12.lessons.forEach(function(L,li){
           if(L.pdfs && L.pdfs.length) return;
-          var arr=[];
-          Object.keys(ENK).forEach(function(k){
-            var p='units/en/en_u12_l'+(li+1)+'_'+ENK[k]+'.pdf';
-            var pg=k==='شرح'?2:(k==='ملخص'?1:(k==='مراجعة'?1:2));
-            arr.push({k:k,t:'إنجليزي - الوحدة 12 - الدرس '+(li+1)+' - '+k,p:p,mb:0.2,pg:pg});
+          L.pdfs=EN12.filter(function(x){return x.l===li+1}).map(function(x){
+            return {k:x.k,t:'إنجليزي - الوحدة 12 - الدرس '+(li+1)+' - '+x.k,p:x.p,mb:x.mb,pg:x.pg};
           });
-          L.pdfs=arr;
         });
       }
     }
