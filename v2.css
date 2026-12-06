@@ -289,3 +289,13 @@ body.v2unit #main .u3chips span,body.v2unit #main .u4chips span{background:#F6F3
 body.v2unit #main .lv{color:#B7AEC8!important}
 body.v2unit #main .u3sec{color:#1D2030!important}
 body.v2unit #main .mut{color:#8A8FA3!important}
+
+/* ===== v2 play tab: game card ===== */
+.v2game{display:flex;align-items:center;gap:12px;text-decoration:none;background:linear-gradient(135deg,#6B2D8C 0%,#5B2C7E 100%);border-radius:22px;padding:15px 16px;margin:0 0 14px;color:#fff;box-shadow:0 16px 32px -20px rgba(75,31,99,.8);position:relative;overflow:hidden}
+.v2game:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.09);left:-50px;top:-60px}
+.v2game>*{position:relative;z-index:2}
+.v2game .v2g-ic{flex:0 0 42px;width:42px;height:42px;border-radius:14px;background:#F5A02C;color:#3A1200;display:grid;place-items:center;font-size:15px}
+.v2game .v2g-tx{flex:1;min-width:0;text-align:right}
+.v2game .v2g-tx b{display:block;font-size:16px;font-weight:900;color:#fff;margin-bottom:2px}
+.v2game .v2g-tx span{display:block;font-size:11.5px;font-weight:700;color:rgba(255,255,255,.82);line-height:1.5}
+.v2game .v2g-go{flex:0 0 auto;background:#F5A02C;color:#3A1200;font-size:12.5px;font-weight:900;padding:9px 16px;border-radius:999px}

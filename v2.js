@@ -64,6 +64,9 @@
   V2.skin=function(){
     var main=document.getElementById('main'); if(!main) return;
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
+    if(st && st.tool==='cards' && !document.getElementById('v2gamecard')){
+      main.insertAdjacentHTML('afterbegin', '<a class="v2game" id="v2gamecard" href="https://mohamedhamoda68.github.io/ascend-app/game.html?v=1"><div class="v2g-ic">\u25b6</div><div class="v2g-tx"><b>\u0645\u0637\u0627\u0631\u062f\u0629 \u0627\u0644\u062a\u064a\u0627\u0631</b><span>\u0627\u062c\u0631\u0650 \u0641\u064a \u0627\u0644\u0645\u0633\u0627\u0631\u0627\u062a\u060c \u062c\u0627\u0648\u0628 \u0635\u062d\u060c \u0648\u0627\u0647\u0632\u0645 \u0627\u0644\u0648\u062d\u0634</span></div><div class="v2g-go">\u0627\u0644\u0639\u0628</div></a>');
+    }
     var isHome = !(st && (st.s||st.tool||st.subjects||st.files||st.videos||st.myfiles||st.backlog||st.v2q));
     var isSubs = !!(st && st.subjects && !st.tool);
     var isChap = !!(st && st.s && !st.sec && st.u==null && !st.tool && !st.files && !st.videos && !st.myfiles && !st.backlog && !st.v2q);
