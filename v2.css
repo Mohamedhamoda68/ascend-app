@@ -57,6 +57,7 @@ body.v2q .v2qhead{display:flex;align-items:center;gap:12px;margin:4px 0 16px}
 .v2qcount{font-size:12px;font-weight:800;color:#8A8FA3;direction:ltr;unicode-bidi:isolate}
 .v2tags{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
 .v2tag{font-size:11px;font-weight:800;padding:6px 12px;border-radius:999px;display:inline-flex;align-items:center;gap:5px}
+.v2tag{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.4;text-align:start}
 .v2qt{font-size:17.5px;font-weight:800;line-height:1.7;color:#1D2030;margin:0 0 16px}
 .v2opt{display:flex;align-items:center;gap:12px;width:100%;text-align:right;background:#fff;border:1.5px solid #E9E6EF;border-radius:18px;padding:14px 15px;margin-bottom:10px;font-size:13.5px;line-height:1.5;color:#2A2C3A;font-family:inherit;cursor:pointer}
 .v2opt .rd{width:22px;height:22px;border-radius:50%;border:2px solid #D9D5E3;flex:none;display:grid;place-items:center}
