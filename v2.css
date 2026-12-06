@@ -360,3 +360,11 @@ body.v2tool #main .btn,body.v2tool #main button.btn{background:#5B2C7E!important
 body.v2tool #main input,body.v2tool #main select,body.v2tool #main textarea{background:#F7F4FB!important;color:#1D2030!important;border:1px solid rgba(91,44,126,.16)!important;border-radius:14px!important}
 body.v2tool .foot{color:#8A8FA3!important}
 body.v2tool .foot .devc{color:#8A8FA3!important}
+/* بطاقات الأرقام في الشاشات الأدواتية */
+body.v2tool #main .stats{background:transparent!important;border:0!important;box-shadow:none!important;outline:0!important}
+body.v2tool #main .stat{background:#fff!important;border:1px solid rgba(91,44,126,.12)!important;border-radius:18px!important;box-shadow:0 12px 26px -24px rgba(20,22,40,.65)!important}
+body.v2tool #main .stat b{color:#1D2030!important}
+body.v2tool #main .stat span{color:#8A8FA3!important}
+body.v2tool #main .stat.c{border-color:rgba(224,138,46,.35)!important}
+body.v2tool #main .stat.g{border-color:rgba(31,122,77,.3)!important}
+body.v2tool #main .stat.e{border-color:rgba(122,62,157,.3)!important}
