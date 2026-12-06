@@ -11,7 +11,9 @@ function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,
 function build(d){
   var w=document.createElement('section');
   w.className='med'; w.setAttribute('data-med',d.lesson);
-  var h='<div class="med-h">صور وفيديو</div><div class="med-g">';
+  var nImg=0,nVid=0; d.items.forEach(function(it){ if(it.type==='image') nImg++; else if(it.type==='video') nVid++; });
+  var head=(nImg&&nVid)?'صور وفيديو':(nVid?'فيديو':'صور');
+  var h='<div class="med-h">'+head+'</div><div class="med-g">';
   d.items.forEach(function(it){
     if(it.type==='image'){
       h+='<figure class="med-f"><img loading="lazy" src="'+esc(it.src)+'" alt="'+esc(it.caption)+'"><figcaption>'+esc(it.caption)+'</figcaption></figure>';
