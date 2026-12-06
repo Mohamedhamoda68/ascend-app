@@ -73,7 +73,7 @@
       return '<div class="v2fc">'+
         '<div class="v2fi" style="background:'+ty.bg+';color:'+ty.fg+'">'+ESC(f.k||'ملف')+'</div>'+
         '<div class="v2fb"><div class="v2ft">'+ESC(cleanTitle(f.t))+'</div>'+
-        '<div class="v2fm">'+pg+(pg?' · ':'')+'تُفتح داخل التطبيق</div>'+
+        '<div class="v2fm">'+(pg||'ملف')+'</div>'+
         '<div class="v2fl"><i style="width:0%;background:'+ty.fg+'"></i></div></div>'+
         '<button class="v2fp" style="background:'+ty.bg+';color:'+ty.fg+'" onclick="V2.openFile('+i+')">'+openPill+'</button>'+
       '</div>';
