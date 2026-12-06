@@ -56,7 +56,7 @@ NBF.screen=function(){let tot=0;
 // videos screen (YouTube only)
 window.NBV={screen(){const D=window.YT_DATA||{};let any=0;
  const h=SUBS.map(([id,nm,gv,col])=>{const a=D[id]||[];any+=a.length;return `<div class="card" style="border-inline-start:4px solid ${col}"><b style="color:${col}">${nm}</b>${a.length?a.map(yt).join(''):`<div class="mut" style="margin-top:6px">لم تُضف قوائم يوتيوب لهذه المادة بعد.</div>`}</div>`}).join('');
- document.getElementById('main').innerHTML=`<div class="card"><h3 style="margin:0">الفيديوهات</h3><div class="mut">شرح المدرسين على يوتيوب فقط، لكل مادة. ${any?'':'لم تُضف أي قوائم بعد.'}</div></div>`+h}};
+ document.getElementById('main').innerHTML=`<div class="card"><h3 style="margin:0">الفيديوهات</h3><div class="mut">شرح على يوتيوب فقط، لكل مادة. ${any?'':'لم تُضف أي قوائم بعد.'}</div></div>`+h}};
 const st=document.createElement('style');st.textContent=`.nbx-fr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-top:1px solid rgba(128,128,128,.18)}.nbx-k{color:#06121f;font-weight:800;font-size:12px;padding:3px 9px;border-radius:9px}.nbx-t{flex:1 1 180px;font-size:13.5px}.nbx-mb{font-size:12px;opacity:.7}.nbx-ch{margin-top:8px;border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:8px 12px}.nbx-ch>summary{cursor:pointer;font-weight:800}.nbx-ls{margin-top:10px}a.btn.sm{text-decoration:none;display:inline-flex;align-items:center}`;document.head.appendChild(st);
 if(window.NBS_PACK)Object.keys(window.NBS_PACK).forEach(k=>{if(/^(ph|ch)_/.test(k))delete window.NBS_PACK[k]});
 
