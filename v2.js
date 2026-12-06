@@ -76,6 +76,20 @@
         var sj=null; try{ var AL=(typeof ALL!=='undefined')?ALL:[]; sj=AL.find(function(x){return x.id==st.s}); }catch(e){}
         main.insertAdjacentHTML('afterbegin', barHTML(sj?sj.name:''));
       }
+      try{
+        [].forEach.call(main.querySelectorAll('.u3st'),function(t){
+          var sp=t.querySelector('span');
+          if(sp && sp.textContent.trim()==='\u0645\u0643\u062a\u0645\u0644'){ sp.textContent='\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u062c\u0627\u0647\u0632'; t.classList.add('v2contentstat'); }
+        });
+        [].forEach.call(main.querySelectorAll('.u3c'),function(card){
+          var pp=[].map.call(card.querySelectorAll('.u3pp'),function(e){return e.textContent.trim()});
+          if(pp.length===3 && pp[0]===pp[1] && pp[1]===pp[2]){
+            [].forEach.call(card.querySelectorAll('.u3pr'),function(r){r.style.display='none'});
+            var bd=card.querySelector('.u3body');
+            if(bd && !bd.querySelector('.v2full')) bd.insertAdjacentHTML('beforeend','<div class="v2full">\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0628\u0627\u0628 \u0643\u0627\u0645\u0644 \u00b7 '+ESC(pp[0])+'</div>');
+          }
+        });
+      }catch(e){}
       return;
     }
     if(isSubs){
@@ -88,6 +102,10 @@
       document.body.classList.remove('v2les');
       blobs(); V2.nav();
       if(!document.getElementById('v2head')) main.insertAdjacentHTML('afterbegin', headHTML());
+      try{
+        var ln=[].find.call(main.querySelectorAll('.hero a'),function(x){return (x.textContent||'').indexOf('\u0627\u0643\u062a\u0628 \u0627\u0633\u0645\u0643')>=0});
+        if(ln){ ln.className='v2namebtn'; }
+      }catch(e){}
       return;
     }
     if(!isLesson){
