@@ -61,8 +61,50 @@
       return Math.round(100*done/u.lessons.length);
     }catch(e){ return 0; }
   }
+
+  /* ---------- وصل ملفات موجودة فعلاً في الريبو لكن الشاشة مش بتعرضها ---------- */
+  var WIRED=false;
+  var SHARED={'bi|0|1':{from:'bi|0|0',note:'\u064a\u063a\u0637\u064a \u0627\u0644\u062f\u0631\u0633\u064a\u0646 1-1 \u0648 1-2'},
+              'bi|0|3':{from:'bi|0|2',note:'\u064a\u063a\u0637\u064a \u0627\u0644\u062f\u0631\u0633\u064a\u0646 1-3 \u0648 1-4'}};
+  var ENK={'شرح':'sharh','ملخص':'molakhas','أسئلة':'asela','إجابات':'egabat','مراجعة':'moragaa'};
+  function wirePdfs(){
+    if(WIRED) return;
+    var A=window.ALL||[]; if(!A.length) return;
+    WIRED=true;
+    function sub(id){ for(var i=0;i<A.length;i++){ if(A[i].id===id) return A[i]; } return null; }
+    function les(id,ui,li){ var s=sub(id); if(!s) return null; var u=(s.units||[])[ui]; if(!u) return null; return (u.lessons||[])[li]||null; }
+    Object.keys(SHARED).forEach(function(k){
+      var p=k.split('|'), tgt=les(p[0],+p[1],+p[2]); if(!tgt) return;
+      if(tgt.pdfs && tgt.pdfs.length) return;
+      var sp=SHARED[k].from.split('|'), src=les(sp[0],+sp[1],+sp[2]); if(!src||!src.pdfs) return;
+      tgt.pdfs=src.pdfs.map(function(f){
+        var o={}; for(var q in f) o[q]=f[q];
+        o.t=(f.t||'')+' \u00b7 '+SHARED[k].note;
+        return o;
+      });
+      tgt.noLegacy=false;
+    });
+    var E=sub('en');
+    if(E){
+      var u12=(E.units||[])[14];
+      if(u12 && u12.lessons){
+        u12.lessons.forEach(function(L,li){
+          if(L.pdfs && L.pdfs.length) return;
+          var arr=[];
+          Object.keys(ENK).forEach(function(k){
+            var p='units/en/en_u12_l'+(li+1)+'_'+ENK[k]+'.pdf';
+            var pg=k==='شرح'?2:(k==='ملخص'?1:(k==='مراجعة'?1:2));
+            arr.push({k:k,t:'إنجليزي - الوحدة 12 - الدرس '+(li+1)+' - '+k,p:p,mb:0.2,pg:pg});
+          });
+          L.pdfs=arr;
+        });
+      }
+    }
+  }
+
   V2.skin=function(){
     var main=document.getElementById('main'); if(!main) return;
+    wirePdfs();
     document.body.classList.remove('v2tool');
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
     if(st && st.tool==='cards' && !document.getElementById('v2gamecard')){
