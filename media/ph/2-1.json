@@ -1,0 +1,48 @@
+{
+ "lesson": "ph|1|0",
+ "title": "الدرس الأول: المجال المغناطيسي لسلك مستقيم يمر به تيار كهربي",
+ "document_name": "شرح ASCEND — المجال المغناطيسي لسلك مستقيم · فيزياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "تجربة أورستد — سلك وإبر بوصلة",
+   "src": "media/ph/2-1/oersted-setup.jpg",
+   "credit": {
+    "file": "Oersted-switched-on.jpg",
+    "author": "MikeRun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oersted-switched-on.jpg",
+    "modification": "مقصوصة (crop) من الصورة الأصلية"
+   },
+   "caption": "تجربة أورستد بشكلها الحقيقي: سلك مشدود بين قاعدتين عازلتين، وتحته إبر بوصلة صغيرة. لحظة مرور التيار الإبرة بتنحرف، وده أول دليل إن السلك بيعمل حواليه مجال مغناطيسي."
+  },
+  {
+   "type": "image",
+   "label": "برادة حديد حوالين سلك",
+   "src": "media/ph/2-1/filings-wire.jpg",
+   "credit": {
+    "file": "Magnetic field around wire.jpg",
+    "author": "Maciej J. Mrowinski",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnetic_field_around_wire.jpg"
+   },
+   "caption": "برادة حديد على ورقة والسلك عمودي على الورقة: البرادة اترتبت في دوائر متحدة المركز حوالين السلك. دي صورة حقيقية لخطوط الفيض اللي بنرسمها في الكتب."
+  },
+  {
+   "type": "image",
+   "label": "إبر بوصلات حوالين سلك مستقيم",
+   "src": "media/ph/2-1/wirecompass.jpg",
+   "credit": {
+    "file": "Straight-wire-magnetic-field-compass-needles.jpg",
+    "author": "MikeRun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Straight-wire-magnetic-field-compass-needles.jpg"
+   },
+   "caption": "إبر بوصلات صغيرة موزّعة في دايرة حوالين سلك مستقيم: كل إبرة وقفت مماسّة للدايرة اللي مركزها السلك، وده اتجاه خطوط الفيض نفسه — الخطوط دوائر مقفولة حوالين السلك، مش خطوط طالعة منه."
+  }
+ ],
+ "note": "كل الصور من ويكيميديا كومنز بترخيص CC BY-SA 4.0 مع تسجيل المؤلف والرخصة ورابط صفحة الملف. الرسوم (شكل خطوط الفيض وقاعدة اليد اليمنى ومنحنى العلاقة) SVG مرسومة، مش صور."
+}
