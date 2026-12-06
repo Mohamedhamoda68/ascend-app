@@ -1,14 +1,14 @@
 {
  "subject": "الفيزياء",
- "chapter": "الباب الأول: التيار الكهربي",
+ "chapter": "الباب الأول: الكهربية التيارية",
  "lesson_index": 1,
- "app_key_suggestion": "ph|0|0",
- "lesson": "الدرس الكبير 1: التيار وشدة التيار والجهد والطاقة الكهربية",
+ "app_key_suggestion": null,
+ "lesson": "الدرس 1: التيار وشدة التيار والجهد والقوة الدافعة والمقاومة",
  "counts": {
-  "official_key": 2,
-  "app_authored": 19,
-  "needs_figure": 1,
-  "total": 22
+  "official_key": 8,
+  "app_authored": 44,
+  "needs_figure": 10,
+  "total": 62
  },
  "questions": [
   {
@@ -52,6 +52,133 @@
     "read": "grid_visual"
    },
    "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb0",
+   "text": "سلكان من نفس المادة، إذا علمت أن قطر السلك الأول ثلاثة أمثال قطر السلك الثانى ومقاومة السلك الثانى أربعة أمثال مقاومة السلك الأول، فإن طول السلك الثانى .......... طول السلك الأول.",
+   "options": [
+    "4/3",
+    "4/9",
+    "36",
+    "12"
+   ],
+   "source": "دور أول 2021 - س1",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb1",
+   "text": "يمر تيار شدته I فى موصل طوله ℓ ومساحة مقطعه A، وعند تغيير البطارية المستخدمة أصبح التيار المار فى نفس الموصل 3I، فإن مساحة مقطع الموصل تكون فى هذه الحالة ..........",
+   "options": [
+    "A",
+    "3A",
+    "A/3",
+    "6A"
+   ],
+   "source": "دور ثانٍ 2021 - س1",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb10",
+   "text": "أى التغيرات الآتية يؤدى إلى زيادة المقاومة الكهربية لسلك معدنى؟",
+   "options": [
+    "تقليل مساحة مقطع السلك",
+    "خفض درجة حرارة السلك",
+    "تقليل طول السلك",
+    "تغليف السلك بطبقة عازلة"
+   ],
+   "source": "دور أول 2025 - س2",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb12",
+   "text": "أى التغيرات التالية يؤدى إلى نقص المقاومة الكهربية لمادة موصل معدنى؟",
+   "options": [
+    "توصيل الموصل ببطارية ذات ق.د.ك عالية.",
+    "توصيل الموصل ببطارية ذات ق.د.ك منخفضة.",
+    "نقص درجة حرارة الموصل.",
+    "زيادة درجة حرارة الموصل."
+   ],
+   "source": "دور أول 2026 - س1",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb13",
+   "text": "موصل كهربى طوله 1 m ومساحة مقطعه 2 mm²، يمر به تيار شدته 2 A عندما يكون فرق الجهد بين طرفيه يساوى 6 V، فهذا يعنى أن ..........",
+   "options": [
+    "القدرة الكهربية التى يستهلكها الموصل تساوى 3 W",
+    "المقاومة النوعية لمادة الموصل تساوى 6 × 10⁶ Ω·m",
+    "التوصيلية الكهربية لمادة الموصل تساوى 1.667 × 10⁵ Ω⁻¹ m⁻¹",
+    "المقاومة الكهربية للموصل تساوى 12 Ω"
+   ],
+   "source": "استرشادي 2026 - س2",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 2,
+    "read": "auto_solution_page"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb11",
+   "text": "ثلاثة أسلاك (X، Y، Z) من نفس المعدن، أطوالها (ℓ، 2ℓ، ℓ)، ومساحة مقاطعها (2A، A، A) على الترتيب، إذا كانت مقاومة السلك (X) تساوى R، فإن مقاومتى السلكين (Y)، (Z) هما ..........",
+   "options": [
+    "مقاومة Y = 2R، مقاومة Z = 4R",
+    "مقاومة Y = 8R، مقاومة Z = 4R",
+    "مقاومة Y = R، مقاومة Z = 2R",
+    "مقاومة Y = 4R، مقاومة Z = 2R"
+   ],
+   "source": "دور ثانٍ 2025 - س2",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-second-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "text_original": "فى الشكل التالى ثلاثة أسلاك (X، Y، Z) من نفس المعدن، أطوالها (ℓ، 2ℓ، ℓ)، ومساحة مقاطعها (2A، A، A) على الترتيب، إذا كانت مقاومة السلك (X) تساوى R، فإن مقاومتى السلكين (Y)، (Z) هما .........."
   }
  ],
  "derived_questions": [
@@ -377,6 +504,431 @@
    "answer_source": "app_authored",
    "basis": "V = W/Q = 6/0.5 = 12 V",
    "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb1",
+   "text": "أى العبارات الآتية تعبر تعبيرًا صحيحًا عن نص قانون أوم؟",
+   "options": [
+    "شدة التيار المار فى موصل فلزى تتناسب عكسيًا مع فرق الجهد بين طرفيه عند ثبوت درجة الحرارة",
+    "شدة التيار المار فى موصل فلزى تتناسب طرديًا مع فرق الجهد بين طرفيه عند ثبوت درجة الحرارة",
+    "شدة التيار المار فى موصل فلزى تتناسب طرديًا مع مقاومة الموصل عند ثبوت درجة الحرارة",
+    "فرق الجهد بين طرفى موصل فلزى يتناسب طرديًا مع درجة حرارته عند ثبوت شدة التيار"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "نص قانون أوم: I تتناسب طرديًا مع V عند ثبوت الحرارة",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb2",
+   "text": "الأوم هو مقاومة موصل يمر به تيار كهربى شدته ..........",
+   "options": [
+    "1 A عندما يكون فرق الجهد بين طرفيه 10 V",
+    "10 A عندما يكون فرق الجهد بين طرفيه 1 V",
+    "1 A عندما يكون فرق الجهد بين طرفيه 1 V",
+    "1 A عندما يكون الشغل المبذول لنقل الشحنة 1 J"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "تعريف الأوم: 1 A عند 1 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb3",
+   "text": "موصل فلزى مقاومته 20 Ω يمر به تيار كهربى شدته 0.5 A، فإن فرق الجهد بين طرفيه يساوى ..........",
+   "options": [
+    "10 V",
+    "40 V",
+    "0.025 V",
+    "20.5 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "V = I R = 0.5 × 20 = 10 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb4",
+   "text": "إذا كان فرق الجهد بين طرفى موصل فلزى 6 V ويمر به تيار شدته 0.3 A عند ثبوت درجة الحرارة، فإن مقاومة الموصل تساوى ..........",
+   "options": [
+    "1.8 Ω",
+    "5.7 Ω",
+    "0.05 Ω",
+    "20 Ω"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "R = V/I = 6/0.3 = 20 Ω",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb5",
+   "text": "بطارية فرق الجهد بين قطبيها 12 V موصولة بمقاومة أومية مقدارها 4 Ω، فإن شدة التيار المار فى المقاومة تساوى ..........",
+   "options": [
+    "48 A",
+    "3 A",
+    "0.33 A",
+    "8 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "I = V/R = 12/4 = 3 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb8",
+   "text": "موصل فلزى أومى ثُبّتت درجة حرارته، وضاعفنا فرق الجهد بين طرفيه، فإن شدة التيار المار فيه ..........",
+   "options": [
+    "تتضاعف",
+    "تقل إلى النصف",
+    "لا تتغير",
+    "تزيد إلى أربعة أمثالها"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "I ∝ V عند ثبوت R: مضاعفة V تضاعف I",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb9",
+   "text": "أى العبارات الآتية صحيحة عن فتيلة مصباح كهربى؟",
+   "options": [
+    "تخضع لقانون أوم لأن مادتها موصل فلزى",
+    "مقاومتها ثابتة مهما تغيرت شدة التيار المار فيها",
+    "لا تخضع لقانون أوم لأن درجة حرارتها ترتفع بمرور التيار فتزداد مقاومتها",
+    "مقاومتها تقل كلما ارتفعت درجة حرارتها"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "الفتيلة لا تخضع لأوم لأن حرارتها ترتفع فتزداد مقاومتها",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb10",
+   "text": "وحدة قياس المقاومة الكهربية (الأوم) تكافئ ..........",
+   "options": [
+    "جول ÷ كولوم",
+    "أمبير ÷ فولت",
+    "فولت × أمبير",
+    "فولت ÷ أمبير"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "الأوم = فولت ÷ أمبير",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb11",
+   "text": "القدرة الكهربية هى ..........",
+   "options": [
+    "الشغل المبذول لنقل شحنة كهربية مقدارها 1 C",
+    "كمية الشحنة الكهربية المارة فى مقطع الموصل فى وحدة الزمن",
+    "الشغل المبذول لنقل وحدة الشحنات الموجبة من اللانهاية إلى تلك النقطة",
+    "معدل بذل الشغل الكهربى، أى الطاقة المستهلكة فى وحدة الزمن"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "القدرة = معدل بذل الشغل = الطاقة فى وحدة الزمن",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb12",
+   "text": "وحدة قياس القدرة الكهربية (الوات) تكافئ ..........",
+   "options": [
+    "جول × ثانية",
+    "جول ÷ ثانية",
+    "كولوم ÷ ثانية",
+    "فولت ÷ أمبير"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "الوات = جول ÷ ثانية",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb13",
+   "text": "مصباح كهربى يعمل على فرق جهد 12 V ويمر به تيار شدته 2 A، فإن قدرته تساوى ..........",
+   "options": [
+    "24 W",
+    "6 W",
+    "14 W",
+    "0.17 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "P = V I = 12 × 2 = 24 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb14",
+   "text": "مقاومة كهربية مقدارها 10 Ω يمر بها تيار شدته 3 A، فإن القدرة المستهلكة فيها تساوى ..........",
+   "options": [
+    "30 W",
+    "900 W",
+    "0.9 W",
+    "90 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "P = I² R = 9 × 10 = 90 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb15",
+   "text": "مقاومة كهربية مقدارها 20 Ω وفرق الجهد بين طرفيها 10 V، فإن القدرة المستهلكة فيها تساوى ..........",
+   "options": [
+    "200 W",
+    "2 W",
+    "5 W",
+    "50 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "P = V²/R = 100/20 = 5 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb16",
+   "text": "سخان كهربى يعمل على فرق جهد 220 V ويمر به تيار شدته 5 A، فإن قدرته تساوى ..........",
+   "options": [
+    "1100 W",
+    "44 W",
+    "225 W",
+    "4400 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "P = V I = 220 × 5 = 1100 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb17",
+   "text": "مصباح قدرته 100 W يعمل لمدة 5 ساعات، فإن الطاقة الكهربية المستهلكة تساوى ..........",
+   "options": [
+    "500 kWh",
+    "20 kWh",
+    "5 kWh",
+    "0.5 kWh"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "E = 100 W × 5 h = 0.5 kWh",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb18",
+   "text": "الكيلووات ساعة (kWh) وحدة قياس .......... وتكافئ ..........",
+   "options": [
+    "طاقة كهربية — 3.6 × 10⁶ J",
+    "قدرة كهربية — 1000 W",
+    "طاقة كهربية — 3.6 × 10³ J",
+    "قدرة كهربية — 3600 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "kWh وحدة طاقة = 3.6 × 10⁶ J",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb19",
+   "text": "مصباحان مكتوب عليهما (100 W) وَ (60 W)، كلاهما مصمم للعمل على نفس فرق الجهد، فأى المصباحين مقاومة فتيلته أكبر؟",
+   "options": [
+    "المصباح 100 W",
+    "المقاومتان متساويتان",
+    "المصباح 60 W",
+    "لا يمكن التحديد من القدرة وحدها"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "R = V²/P: القدرة الأقل لها المقاومة الأكبر (60 W)",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb20",
+   "text": "مصباح مكتوب عليه (60 W، 120 V)، فإن شدة التيار التى يمر به عند تشغيله على فرق الجهد المكتوب تساوى ..........",
+   "options": [
+    "7200 A",
+    "2 A",
+    "0.5 A",
+    "0.2 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "I = P/V = 60/120 = 0.5 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb21",
+   "text": "الطاقة الكهربية المستهلكة فى جهاز كهربى تُحسب من العلاقة ..........",
+   "options": [
+    "الطاقة = القدرة ÷ الزمن",
+    "الطاقة = القدرة × الزمن",
+    "الطاقة = فرق الجهد ÷ شدة التيار",
+    "الطاقة = شدة التيار × الزمن"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "الطاقة = القدرة × الزمن",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb22",
+   "text": "جهاز كهربى مقاومته 5 Ω يمر به تيار شدته 4 A، فإن القدرة المستهلكة فيه تساوى ..........",
+   "options": [
+    "80 W",
+    "20 W",
+    "400 W",
+    "1.25 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "P = I² R = 16 × 5 = 80 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb23",
+   "text": "مصباح قدرته 40 W يعمل لمدة 10 ساعات، فإن الطاقة الكهربية المستهلكة تساوى ..........",
+   "options": [
+    "400 kWh",
+    "0.4 kWh",
+    "4 kWh",
+    "40 kWh"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "E = 40 W × 10 h = 0.4 kWh",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb24",
+   "text": "مقاومة كهربية مقدارها 12 Ω وفرق الجهد بين طرفيها 6 V، فإن القدرة المستهلكة فيها تساوى ..........",
+   "options": [
+    "72 W",
+    "0.5 W",
+    "3 W",
+    "2 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "P = V²/R = 36/12 = 3 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb6",
+   "text": "فى العلاقة البيانية بين فرق الجهد (V) على المحور الرأسى وشدة التيار (I) على المحور الأفقى لموصل أومى، فإن ميل الخط المستقيم يمثل ..........",
+   "options": [
+    "شدة التيار المار فى الموصل",
+    "مقلوب مقاومة الموصل",
+    "مقاومة الموصل",
+    "القدرة المستهلكة فى الموصل"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "ميل V مع I يساوى المقاومة R",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb7",
+   "text": "فى العلاقة البيانية بين شدة التيار (I) على المحور الرأسى وفرق الجهد (V) على المحور الأفقى لموصل أومى، فإن ميل الخط المستقيم يساوى ..........",
+   "options": [
+    "مقاومة الموصل R",
+    "مقلوب مقاومة الموصل 1 ÷ R",
+    "مربع مقاومة الموصل R²",
+    "الشغل المبذول لنقل وحدة الشحنات"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "ميل I مع V يساوى 1/R",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.3.qb35",
+   "text": "سلك مقاومته النوعية 1.5 × 10⁻⁶ Ω·m وطوله 2 m ومساحة مقطعه 1 × 10⁻⁶ m²، فإن مقاومته تساوى ..........",
+   "options": [
+    "0.75 Ω",
+    "3 Ω",
+    "1.5 Ω",
+    "30 Ω"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "R = ρL/A = 1.5e-6 × 2 / 1e-6 = 3 Ω",
+   "generated": true
   }
  ],
  "needs_figure": [
@@ -401,11 +953,211 @@
    },
    "generated": false,
    "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.1.qb0",
+   "text": "الشكل المقابل يوضح الدائرة الكهربية المستخدمة لتعيين قيمة المقاومة الثابتة (R)، أى من الأشكال البيانية الآتية يمثل العلاقة الصحيحة بين قراءة الفولتميتر (V) وقراءة الأميتر (I) عند ثبوت درجة الحرارة؟",
+   "options": [
+    "الشكل (أ)",
+    "الشكل (ب)",
+    "الشكل (ج)",
+    "الشكل (د)"
+   ],
+   "source": "دور أول 2023 - س2",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb5",
+   "text": "لديك أربعة أسلاك (1)، (2)، (3)، (4) مصنوعة من مواد مختلفة كما موضح بالأشكال التالية، أى من هذه الأسلاك تكون التوصيلية الكهربية لمادته أعلى عند نفس درجة الحرارة؟",
+   "options": [
+    "السلك (1)",
+    "السلك (2)",
+    "السلك (3)",
+    "السلك (4)"
+   ],
+   "source": "دور أول 2023 - س1",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb2",
+   "text": "سلكان (1) و (2) مصنوعان من نفس المادة، طول السلك (1) يساوى 3ℓ ونصف قطره (r) بينما طول السلك (2) يساوى 2ℓ ونصف قطره (2r) كما هو موضح بالشكل، فإن النسبة I₁/I₂ = ..........",
+   "options": [
+    "12",
+    "1/12",
+    "3/2",
+    "1/6"
+   ],
+   "source": "دور أول 2022 - س1",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb3",
+   "text": "سلك معدنى منتظم المقطع تم تشكيله على هيئة مستطيل kyxm طوله (ky) ضعف عرضه (mk) كما بالشكل المقابل، للحصول على أكبر مقاومة كهربية يجب توصيل المصدر الكهربى بالنقطتين ..........",
+   "options": [
+    "m، k",
+    "k، y",
+    "x، y",
+    "k، x"
+   ],
+   "source": "دور أول 2022 - س2",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb4",
+   "text": "يوضح الشكل البيانى المقابل العلاقة بين المقاومة الكهربية (R) لعدة مجموعات من الأسلاك متساوية الطول، وكل مجموعة من مادة مختلفة، ومقلوب حجم السلك 1/V فى كل مجموعة، فيكون ترتيب معامل التوصيل الكهربى (σ) للمواد المصنوع منها مجموعات الأسلاك كالآتى ..........",
+   "options": [
+    "σ4 > σ1 > σ3 > σ2",
+    "σ1 > σ3 > σ2 > σ4",
+    "σ1 > σ2 > σ3 > σ4",
+    "σ4 > σ3 > σ2 > σ1"
+   ],
+   "source": "دور ثانٍ 2022 - س1",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb6",
+   "text": "يمثل الشكل موصلًا معدنيًا به جزآن منتظما المقطع A، B متساويان فى الطول ومختلفان فى مساحة المقطع، ومقاومتاهما الكهربية RA، RB على الترتيب، إذا وُصل الموصل بين طرفى بطارية فى دائرة كهربية مغلقة، فإن النسبة VA/VB = ..........",
+   "options": [
+    "RB/RA",
+    "RA/RB",
+    "2RA/RB",
+    "4RA/RB"
+   ],
+   "source": "دور أول 2024 - س1",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 1,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb7",
+   "text": "أسلاك مختلفة الطول من ثلاث مواد مختلفة x، y، z لها نفس مساحة المقطع وعند نفس درجة الحرارة، والشكل البيانى المقابل يمثل العلاقة بين المقاومة الكهربية (R) للأسلاك والطول (ℓ) لكل منها، فإذا كانت σx، σy، σz تمثل التوصيلية الكهربية لمواد الأسلاك، أى الاختيارات الآتية صحيح؟",
+   "options": [
+    "σz = σy = σx",
+    "σz < σy < σx",
+    "σz > σy > σx",
+    "σz > σx > σy"
+   ],
+   "source": "دور أول 2024 - س2",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 2,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb8",
+   "text": "الشكل (1) يمثل دائرة كهربية بها موصل AB عند درجة حرارة T₁ فكانت قراءة الفولتميتر V₁، فإذا رُفعت درجة حرارة الموصل AB إلى T₂ ثم ثبتت أصبحت قراءة الفولتميتر V₂ كما بالشكل (2)، أى من الاختيارات التالية صحيح؟",
+   "options": [
+    "قراءة الفولتميتر V₂ = صفر",
+    "قراءة الفولتميتر V₁ = قراءة الفولتميتر V₂",
+    "قراءة الفولتميتر V₁ أقل من قراءة الفولتميتر V₂",
+    "قراءة الفولتميتر V₁ أكبر من قراءة الفولتميتر V₂"
+   ],
+   "source": "دور ثانٍ 2024 - س1",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb9",
+   "text": "مجموعتان (A)، (B) من أسلاك لها نفس مساحة المقطع وعند نفس درجة الحرارة ومن مادتين مختلفتين، والشكل البيانى المقابل يمثل العلاقة بين المقاومة الكهربية (R) لكل من هذه الأسلاك والطول (ℓ) لها، فأى الأشكال البيانية الآتية صحيح؟",
+   "options": [
+    "شكل (1) وشكل (3)",
+    "شكل (2) وشكل (4)",
+    "شكل (1) وشكل (4)",
+    "شكل (2) وشكل (3)"
+   ],
+   "source": "دور ثانٍ 2024 - س2",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
   }
  ],
  "notes": {
-  "questions": "إجابات من مفتاح وزارة رسمي، والسؤال مكتفي بذاته بدون صورة",
-  "derived_questions": "أسئلة من إعداد التطبيق (مصدرها «تدريب مشتق») محلولة من قوانين الدرس، مفيش لها مفتاح رسمي",
-  "needs_figure": "إجابتها معروفة لكن نصها بيحيل لشكل غير موجود في البنك، فمش صالحة للشحن التفاعلي دلوقتي"
+  "lessons": "الملفات 4 على دروس التطبيق الأربعة: (1) التيار وشدة التيار والجهد والقوة الدافعة والمقاومة، (2) توصيل المقاومات، (3) قانون أوم للدائرة المغلقة، (4) قانونا كيرشوف. التقسيم على محتوى السؤال مش على اسم ملف الـzip.",
+  "ammeter_voltmeter": "أسئلة الأميتر والفولتميتر وإضاءة المصابيح اتوزعت: اللي عن طريقة التوصيل والأجهزة المثالية وقوانين المصابيح على التوالي/التوازي في درس «توصيل المقاومات»، واللي عن المقاومة الداخلية وقراءة الأجهزة في دائرة مغلقة في درس «قانون أوم للدائرة المغلقة».",
+  "text_edits": "سؤالان اتشالت منهم جملة الإشارة لشكل مش موجود في التطبيق (البيانات كلها في النص): ph.u1.2.qb11 و ph.u1.3.qb1. النص الأصلي محفوظ في text_original.",
+  "figure_triage": "الأسئلة اللي محتاجة شكل في needs_figure ومش بتتشحن.",
+  "provenance": "مصدر كل سؤال مكتوب زي ما هو في current_source."
  }
 }
