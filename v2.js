@@ -132,6 +132,14 @@
       }catch(e){}
       return;
     }
+    var isPlay = !!(st && st.tool==='cards');
+    document.body.classList.toggle('v2play', isPlay);
+    if(isPlay){
+      document.body.classList.remove('v2les');
+      blobs(); V2.nav();
+
+      return;
+    }
     if(!isLesson){
       document.body.classList.remove('v2les');
       var bb=document.getElementById('v2blobs'); if(bb) bb.remove();
@@ -250,6 +258,53 @@
     }).join('');
     document.body.appendChild(d);
     document.body.classList.add('v2navon');
+  };
+
+  /* ---------- play tab (review cards) rebuilt in the v2 language ---------- */
+  V2.playRender=function(){
+    var main=document.getElementById('main'); if(!main) return false;
+    var T=window.TOOLS; if(!T) return false;
+    var STf=(typeof ST==='function')?ST:null, lessonsFn=(typeof lessons==='function')?lessons:null;
+    if(!STf||!lessonsFn) return false;
+    var f=T._f||(T._f={s:'',q:null,i:0,show:0});
+    var t=STf(); t.fc=t.fc||{};
+    var all=lessonsFn(f.s), now=Date.now();
+    var due=all.filter(function(l){return !t.fc[l.k]||t.fc[l.k].due<=now;});
+    if(!f.q||f.q.s!=f.s){
+      var list=due.slice();
+      if(typeof sh==='function'){ try{ list=sh(list); }catch(e){} }
+      f.q={s:f.s,list:list.map(function(l){return l.k;})}; f.i=0; f.show=0;
+    }
+    var dueN=due.length, cur=f.q.list[f.i], L=null;
+    for(var i=0;i<all.length;i++){ if(all[i].k==cur){ L=all[i]; break; } }
+    var subs=[['','كل المواد']].concat((typeof ALL!=='undefined'?ALL:[]).map(function(x){return [x.id,x.name];}));
+    var chips=subs.map(function(x){
+      var on=(f.s||'')===(x[0]||'');
+      return '<button class="v2fchip'+(on?' on':'')+'" onclick="TOOLS.cs(\''+x[0]+'\')">'+ESC(x[1])+'</button>';
+    }).join('');
+    var cardHTML;
+    if(!L){
+      cardHTML='<div class="v2rcard"><div class="v2rtitle">خلصت بطاقات اليوم</div><div class="v2rbody">مفيش بطاقات مستحقة في الاختيار ده. ارجع بكرة أو غيّر المادة.</div></div>';
+    } else {
+      var col=(typeof SCOL!=='undefined'&&SCOL[L.sid])?SCOL[L.sid]:'#6B2D8C';
+      var sum=(L.sum||[]).map(function(x){return '<li>'+ESC(x)+'</li>';}).join('');
+      cardHTML='<div class="v2rcard">'+
+        '<div class="v2rtags"><span class="v2rtag" style="background:'+col+'22;color:'+col+'">'+ESC(L.subj||'')+'</span><span class="v2rtag" style="background:#F1E9FA;color:#6B2D8C">من إعداد التطبيق</span></div>'+
+        '<div class="v2rtitle">'+ESC(L.t||'')+'</div>'+
+        (f.show
+          ? '<ul class="v2rsum">'+sum+'</ul>'+
+            '<div class="v2rrate"><button class="v2rbtn no" onclick="TOOLS.cr(0)">لم أتذكر</button><button class="v2rbtn mid" onclick="TOOLS.cr(1)">تذكرت جزءًا</button><button class="v2rbtn ok" onclick="TOOLS.cr(2)">تذكرت</button></div>'
+          : '<div class="v2rbody">ما أهم ما تتذكره عن هذا الدرس؟ قله بصوت عالٍ ثم اكشف.</div>'+
+            '<button class="v2rreveal" onclick="TOOLS._f.show=1;TOOLS.cards()">اكشف الملخص</button>')+
+      '</div>';
+    }
+    main.innerHTML='<div class="v2rhead"><div class="v2rhi">بطاقات المراجعة</div><div class="v2rhs">'+dueN+' بطاقة مستحقة · التقييم يحدد موعد عودتها (١ و٢ و٤ و٨ و١٦ يومًا)</div></div>'+
+      '<div class="v2fchips">'+chips+'</div>'+cardHTML;
+    if(!document.getElementById('v2gamecard')){
+      main.insertAdjacentHTML('afterbegin','<a class="v2game" id="v2gamecard" href="https://mohamedhamoda68.github.io/ascend-app/game.html?v=1"><div class="v2g-ic">\u25b6</div><div class="v2g-tx"><b>\u0645\u0637\u0627\u0631\u062f\u0629 \u0627\u0644\u062a\u064a\u0627\u0631</b><span>\u0627\u062c\u0631\u0650 \u0641\u064a \u0627\u0644\u0645\u0633\u0627\u0631\u0627\u062a\u060c \u062c\u0627\u0648\u0628 \u0635\u062d\u060c \u0648\u0627\u0647\u0632\u0645 \u0627\u0644\u0648\u062d\u0634</span></div><div class="v2g-go">\u0627\u0644\u0639\u0628</div></a>');
+    }
+    window.scrollTo(0,0);
+    return true;
   };
   /* ---------- wrap the router ---------- */
   var _R=window.R;
