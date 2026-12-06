@@ -186,7 +186,7 @@ html,body{
 .toast.on{opacity:1;transform:translate(50%,0)}
 
 /* للقطات الاختبار: من غير حركات انتقال */
-.noanim .gate-panel,.noanim .overlay,.noanim .toast,.noanim .power-b i{transition:none!important}
+.noanim .gate-panel,.noanim .overlay,.noanim .toast,.noanim .power-b i,.noanim .crate-card,.noanim .fight-skip{transition:none!important}
 
 /* ================= الشاشة الأفقية ================= */
 @media (orientation:landscape){
@@ -273,3 +273,5 @@ html,body{
   box-shadow:var(--sh);cursor:pointer;display:none;
 }
 .fight-skip.on{display:block}
+/* النصوص اللي فيها أرقام أو رموز لاتينية (V / A / Ω) تترتب باتجاهها الصح */
+.gp-q,.gp-why-t,.gp-hintcard,.cc-tx,.gp-opt span+span,.gp-src{unicode-bidi:plaintext}

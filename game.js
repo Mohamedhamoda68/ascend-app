@@ -75,7 +75,9 @@ function normAnswerIndex(raw, opts, flagged){
 function mapBankQ(raw, meta){
   if(!raw || typeof raw !== 'object') return null;
   if(raw.needs_figure === true || raw.need_figure === true) return null;
+  if(raw.figure_ref === true || raw.needs_figure === true) return null;
   if(raw.figure || raw.fig || raw.img || raw.image || raw.diagram) return null;
+  if(raw.blocked_reason) return null;
   var text = String(raw.q || raw.question || raw.text || raw.stem || raw.prompt || raw.title || '').trim();
   if(!text) return null;
   var o = normOptions(raw);
