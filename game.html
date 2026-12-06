@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#FAF6EC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>مطاردة التيار · ASCEND</title>
+<link rel="stylesheet" href="game.css?v=1">
+</head>
+<body>
+<div id="game-root">
+  <canvas id="game-canvas" aria-label="مسار الجري"></canvas>
+
+  <!-- ============ HUD ============ -->
+  <div class="hud" id="hud">
+    <div class="dist">
+      <b id="dist-n">0</b><span>م</span>
+    </div>
+    <div class="power">
+      <div class="power-h"><span>قوتك</span><b id="power-n">0/7</b></div>
+      <div class="power-b" id="power-b"></div>
+    </div>
+    <div class="hud-btns">
+      <button class="hbtn" id="btn-pause" aria-label="إيقاف مؤقت">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#5A5F70" stroke-width="2.2" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg>
+      </button>
+      <button class="hbtn" id="btn-badges" aria-label="الشارات">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#5A5F70" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-2.4L17 21l-1.5-7.5"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="prog"><i id="prog-i"></i></div>
+
+  <!-- ============ سؤال ============ -->
+  <div class="gate-panel" id="gate-panel">
+    <div class="gp-q" id="gp-q"></div>
+    <div class="gp-src" id="gp-src"></div>
+    <div class="gp-opts" id="gp-opts"></div>
+    <div class="gp-why" id="gp-why" hidden>
+      <div class="gp-why-t" id="gp-why-t"></div>
+      <button class="gp-next" id="gp-next">كمّل ›</button>
+    </div>
+    <div class="gp-hint" id="gp-hint">لو مش عارف، اسحب مسار تاني وعدّي السؤال</div>
+  </div>
+
+  <!-- ============ شاشة البداية ============ -->
+  <div class="overlay on" id="ov-start">
+    <div class="ov-card">
+      <div class="ov-chip">ASCEND · العب</div>
+      <h1 class="ov-title">مطاردة التيار</h1>
+      <p class="ov-sub">اجرِ في التلات مسارات. الأسئلة جاية في سكتك: جاوب صح تقوى، والوحش في الآخر محتاج قوة.</p>
+      <div class="how">
+        <div class="how-row"><span class="k">↔</span><span>اسحب يمين أو شمال تغيّر المسار</span></div>
+        <div class="how-row"><span class="k">↑</span><span>اسحب لفوق تنط فوق العوائق</span></div>
+        <div class="how-row"><span class="k">↓</span><span>اسحب لتحت تتزحلق تحت الحواجز</span></div>
+        <div class="how-row"><span class="k">؟</span><span>مش عارف الإجابة؟ لف مسار فاضي وعدّي</span></div>
+      </div>
+      <button class="btn pri" id="btn-play">ابدأ الجري</button>
+      <div class="ov-row">
+        <button class="btn ghost" id="btn-badges2">الشارات</button>
+        <button class="btn ghost" id="btn-back">رجوع للتطبيق</button>
+      </div>
+      <div class="ov-foot" id="start-stats"></div>
+    </div>
+  </div>
+
+  <!-- ============ النهاية ============ -->
+  <div class="overlay" id="ov-end">
+    <div class="ov-card" id="end-card">
+      <div class="end-emoji" id="end-emoji">🏆</div>
+      <h1 class="ov-title" id="end-title">هزّمت الوحش</h1>
+      <p class="ov-sub" id="end-sub"></p>
+      <div class="stats" id="end-stats"></div>
+      <div class="newbadges" id="end-badges"></div>
+      <button class="btn pri" id="btn-again">العب تاني</button>
+      <div class="ov-row">
+        <button class="btn ghost" id="btn-badges3">الشارات</button>
+        <button class="btn ghost" id="btn-back2">رجوع للتطبيق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ الشارات ============ -->
+  <div class="overlay" id="ov-badges">
+    <div class="ov-card">
+      <h1 class="ov-title sm">الشارات</h1>
+      <p class="ov-sub" id="badges-sub"></p>
+      <div class="badges" id="badges-grid"></div>
+      <button class="btn pri" id="btn-badges-close">رجوع</button>
+    </div>
+  </div>
+
+  <!-- ============ إيقاف ============ -->
+  <div class="overlay" id="ov-pause">
+    <div class="ov-card">
+      <h1 class="ov-title sm">وقفة</h1>
+      <p class="ov-sub">الجري واقف في مكانه.</p>
+      <button class="btn pri" id="btn-resume">كمّل</button>
+      <div class="ov-row">
+        <button class="btn ghost" id="btn-restart">من الأول</button>
+        <button class="btn ghost" id="btn-quit">خروج</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <div id="testlog" hidden></div>
+</div>
+<script src="game_q.js?v=1"></script>
+<script src="game.js?v=1"></script>
+</body>
+</html>
