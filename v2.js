@@ -63,6 +63,7 @@
   }
   V2.skin=function(){
     var main=document.getElementById('main'); if(!main) return;
+    document.body.classList.remove('v2tool');
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
     if(st && st.tool==='cards' && !document.getElementById('v2gamecard')){
       main.insertAdjacentHTML('afterbegin', '<a class="v2game" id="v2gamecard" href="https://mohamedhamoda68.github.io/ascend-app/game.html?v=1"><div class="v2g-ic">\u25b6</div><div class="v2g-tx"><b>\u0645\u0637\u0627\u0631\u062f\u0629 \u0627\u0644\u062a\u064a\u0627\u0631</b><span>\u0627\u062c\u0631\u0650 \u0641\u064a \u0627\u0644\u0645\u0633\u0627\u0631\u0627\u062a\u060c \u062c\u0627\u0648\u0628 \u0635\u062d\u060c \u0648\u0627\u0647\u0632\u0645 \u0627\u0644\u0648\u062d\u0634</span></div><div class="v2g-go">\u0627\u0644\u0639\u0628</div></a>');
@@ -142,8 +143,8 @@
     }
     if(!isLesson){
       document.body.classList.remove('v2les');
-      var bb=document.getElementById('v2blobs'); if(bb) bb.remove();
-      if(!(st&&st.v2q)) V2.nav();
+      document.body.classList.add('v2tool');
+      blobs(); V2.nav();
       return;
     }
     var c=cur(); if(!c) return;

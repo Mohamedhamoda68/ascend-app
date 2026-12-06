@@ -347,3 +347,16 @@ body.v2play #main .row button.chip.on,body.v2play #main .row button.chip[aria-pr
 /* رقائق الفلترة (حاوية chips) */
 body.v2play #main .chips button.chip{background:#fff!important;color:#4A2A66!important;border:1px solid rgba(91,44,126,.16)!important;border-radius:999px!important;font-weight:800!important;box-shadow:0 8px 18px -18px rgba(20,22,40,.55)!important}
 body.v2play #main .chips button.chip.on,body.v2play #main .chips button.chip[aria-pressed="true"]{background:#E8DCF7!important;color:#4A2A66!important;border-color:rgba(91,44,126,.38)!important}
+/* الشاشات الأدواتية (أخطائي، حسابي، الإحصائيات...) بنفس لغة v2 */
+body.v2tool{background:#FAF6EC!important}
+body.v2tool #top{display:none!important}
+body.v2tool nav.bnav{display:none!important}
+body.v2tool #crumb{display:none!important}
+body.v2tool #main{padding:16px 14px calc(116px + env(safe-area-inset-bottom))!important;color:#2A2C3A;position:relative;z-index:1}
+body.v2tool #main .card{background:#fff!important;border:0!important;border-radius:22px!important;box-shadow:0 14px 30px -24px rgba(20,22,40,.6)!important;color:#2A2C3A!important;padding:16px!important;margin:0 0 12px!important}
+body.v2tool #main h1,body.v2tool #main h2,body.v2tool #main h3,body.v2tool #main b,body.v2tool #main strong{color:#1D2030!important}
+body.v2tool #main .mut{color:#8A8FA3!important}
+body.v2tool #main .btn,body.v2tool #main button.btn{background:#5B2C7E!important;color:#fff!important;border:0!important;border-radius:999px!important;font-weight:800!important;padding:11px 16px!important;box-shadow:0 14px 26px -18px rgba(75,31,99,.9)!important}
+body.v2tool #main input,body.v2tool #main select,body.v2tool #main textarea{background:#F7F4FB!important;color:#1D2030!important;border:1px solid rgba(91,44,126,.16)!important;border-radius:14px!important}
+body.v2tool .foot{color:#8A8FA3!important}
+body.v2tool .foot .devc{color:#8A8FA3!important}
