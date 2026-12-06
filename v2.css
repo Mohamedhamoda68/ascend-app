@@ -372,3 +372,11 @@ body.v2tool #main .stat.e{border-color:rgba(122,62,157,.3)!important}
 /* إطار التركيز البرتقالي حوالين المحتوى كان بيفتح لوحده بعد كل رسم */
 body.v2tool #main:focus:not(:focus-visible){outline:0!important}
 body.v2tool #main{outline:0!important}
+/* رقائق الفلترة والوسوم على الشاشات الأدواتية: كانت بألوان الثيم الغامق فطلعت باهتة على الكريمي */
+body.v2tool #main .chip,body.v2tool #main button.chip{background:#fff!important;color:#4A2A66!important;border:1px solid rgba(91,44,126,.18)!important;border-radius:999px!important;font-weight:800!important;box-shadow:0 8px 18px -18px rgba(20,22,40,.55)!important}
+body.v2tool #main .chip.on,body.v2tool #main button.chip.on,body.v2tool #main .chip[aria-pressed="true"],body.v2tool #main button.chip[aria-pressed="true"]{background:#E8DCF7!important;color:#4A2A66!important;border-color:rgba(91,44,126,.42)!important}
+body.v2tool #main .tag{background:#F1E9FA!important;color:#6B2D8C!important;border:0!important;border-radius:999px!important}
+body.v2tool #main .tag.g{background:#FDF1DF!important;color:#8A5B00!important}
+body.v2tool #main .tag.e{background:#E9F6EE!important;color:#1F7A4D!important}
+body.v2tool #main input[type=checkbox]{accent-color:#5B2C7E!important}
+
