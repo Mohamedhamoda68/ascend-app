@@ -12,19 +12,8 @@
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_ml-_Thottavadi_leaf_unfolded.JPG"
-   }
-  },
-  {
-   "type": "image",
-   "src": "media/bi/1-3/m1.jpg",
-   "caption": "بعد اللمس: الوريقات انطبقت وانخفضت الورقة",
-   "credit": {
-    "file": "Mimosa pudica ml- Thottavadi leaf folded.JPG",
-    "author": "Rameshng",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_ml-_Thottavadi_leaf_folded.JPG"
-   }
+   },
+   "label": "صورة نبات المستحية"
   },
   {
    "type": "video",
@@ -36,7 +25,8 @@
     "license": "CC BY 2.5",
     "license_url": "https://creativecommons.org/licenses/by/2.5",
     "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_leaves_folding_when_touched_1.ogv"
-   }
+   },
+   "label": "مقطع انطباق الوريقات"
   }
  ]
 }

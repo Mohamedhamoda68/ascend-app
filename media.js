@@ -4,7 +4,7 @@ window.MEDIA_INDEX=window.MEDIA_INDEX||{'bi|0|2':'media/bi/1-3.json'};
 var INDEX=window.MEDIA_INDEX;
 var cur=null, box=null;
 function key(){
-  try{ if(st&&st.s==='bi'&&st.sec==='u') return 'bi|'+st.i+'|'+st.l; }catch(e){}
+  try{ if(st&&st.sec==='u'&&st.s) return st.s+'|'+st.i+'|'+st.l; }catch(e){}
   return null;
 }
 function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
@@ -19,7 +19,8 @@ function build(d){
       h+='<figure class="med-f med-v"><video controls playsinline preload="metadata" src="'+esc(it.src)+'"></video><figcaption>'+esc(it.caption)+'</figcaption></figure>';
     }
   });
-  h+='</div><button class="med-src" type="button">مصادر الصور</button><div class="med-l" hidden><ul>';
+  var labels=d.items.map(function(it){return it.label||'';}).filter(Boolean).join(' · ');
+  h+='</div><button class="med-src" type="button">مصادر الصور'+(labels?' — '+esc(labels):'')+'</button><div class="med-l" hidden><ul>';
   d.items.forEach(function(it){
     var c=it.credit||{};
     h+='<li><b>'+esc(c.file||'')+'</b> — '+esc(c.author||'')+' — '+esc(c.license||'')+
