@@ -1,0 +1,52 @@
+/* ASCEND · قسم الوسائط في صفحة الدرس — يقرأ JSON لكل درس. */
+(function(){
+window.MEDIA_INDEX=window.MEDIA_INDEX||{'bi|0|2':'media/bi/1-3.json'};
+var INDEX=window.MEDIA_INDEX;
+var cur=null, box=null;
+function key(){
+  try{ if(st&&st.s==='bi'&&st.sec==='u') return 'bi|'+st.i+'|'+st.l; }catch(e){}
+  return null;
+}
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function build(d){
+  var w=document.createElement('section');
+  w.className='med'; w.setAttribute('data-med',d.lesson);
+  var h='<div class="med-h">صور وفيديو</div><div class="med-g">';
+  d.items.forEach(function(it){
+    if(it.type==='image'){
+      h+='<figure class="med-f"><img loading="lazy" src="'+esc(it.src)+'" alt="'+esc(it.caption)+'"><figcaption>'+esc(it.caption)+'</figcaption></figure>';
+    }else if(it.type==='video'){
+      h+='<figure class="med-f med-v"><video controls playsinline preload="metadata" src="'+esc(it.src)+'"></video><figcaption>'+esc(it.caption)+'</figcaption></figure>';
+    }
+  });
+  h+='</div><button class="med-src" type="button">مصادر الصور</button><div class="med-l" hidden><ul>';
+  d.items.forEach(function(it){
+    var c=it.credit||{};
+    h+='<li><b>'+esc(c.file||'')+'</b> — '+esc(c.author||'')+' — '+esc(c.license||'')+
+       ' · <a href="'+esc(c.page||'')+'" target="_blank" rel="noopener">صفحة الملف</a> · <a href="'+esc(c.license_url||'')+'" target="_blank" rel="noopener">نص الترخيص</a></li>';
+  });
+  h+='</ul></div>';
+  w.innerHTML=h;
+  var b=w.querySelector('.med-src'), l=w.querySelector('.med-l');
+  b.onclick=function(){ l.hidden=!l.hidden; b.classList.toggle('on',!l.hidden); };
+  return w;
+}
+function clear(){ if(box&&box.parentNode){ box.parentNode.removeChild(box); } box=null; cur=null; }
+function tick(){
+  var k=key();
+  if(!k){ clear(); return; }
+  if(k===cur&&box&&box.parentNode) return;
+  clear(); cur=k;
+  var src=INDEX[k]; if(!src) return;
+  fetch(src,{cache:'force-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
+    if(!d||!d.items||!d.items.length||key()!==k) return;
+    var main=document.getElementById('main'); if(!main) return;
+    box=build(d);
+    var anchor=main.querySelector('.v2files');
+    if(anchor&&anchor.parentNode) anchor.parentNode.insertBefore(box,anchor.nextSibling);
+    else main.appendChild(box);
+  }).catch(function(){});
+}
+setInterval(tick,700);
+document.addEventListener('DOMContentLoaded',tick);
+})();
