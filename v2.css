@@ -261,3 +261,10 @@ body.v2files #main .warn{background:#FDEFE3!important;color:#8A4A16!important;bo
 .nbpv-b{background:#FAF6EC!important;padding:12px 10px calc(18px + env(safe-area-inset-bottom))!important}
 .nbpv-c{border-radius:16px!important;box-shadow:0 12px 26px -20px rgba(20,22,40,.55)!important;margin:0 auto 12px!important;border:0!important}
 .nbpv-m{color:#8A8FA3!important;font-size:13px}
+body.v2home #main .v2namebtn{display:block;width:max-content;margin:10px 0 0 auto;margin-inline-start:0;margin-inline-end:auto}
+body.v2home #main .hero .card{padding:14px!important}
+body.v2home #main .hero .stats{margin-top:10px}
+body.v2home #main .hero .ring{width:96px!important;height:96px!important;font-size:15px}
+body.v2home #main .hero .card.welcome{padding:13px 14px!important}
+body.v2home #main .hero .card .row{gap:12px!important}
+body.v2home #main .hero .v2namebtn{margin-top:8px}
