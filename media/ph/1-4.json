@@ -1,0 +1,45 @@
+{
+ "lesson": "ph|0|3",
+ "title": "الدرس الرابع: قانونا كيرشوف",
+ "items": [
+  {
+   "type": "image",
+   "label": "وصلات عند نقطة تفرع واحدة",
+   "src": "media/ph/1-4/node.jpg",
+   "credit": {
+    "file": "Wire nuts and junction box.JPG",
+    "author": "Dmitry G",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wire_nuts_and_junction_box.JPG"
+   },
+   "caption": "وصلات نحاس حقيقية عند نقطة واحدة: الأسلاك اللي داخلة النقطة هي نفسها اللي طالعة منها، وده معنى قاعدة العقدة بالظبط — مفيش شحنة بتتخزن عند الوصلة."
+  },
+  {
+   "type": "image",
+   "label": "مقاومات وأسلاك على لوحة تجارب",
+   "src": "media/ph/1-4/breadboard.jpg",
+   "credit": {
+    "file": "Breadboard and resistors.jpg",
+    "author": "Toluaj",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Breadboard_and_resistors.jpg"
+   },
+   "caption": "مقاومتان وأسلاك على لوحة تجارب: كل فرع من الفروع اللي في الرسم فوق هو سلك ومقاومة زي دول، والعقدة هي النقطة اللي بتلتقي فيها الأسلاك وبيتوزع عندها التيار."
+  },
+  {
+   "type": "image",
+   "label": "شبكة مقاومات على لوحة تجارب",
+   "src": "media/ph/1-4/malla.jpg",
+   "credit": {
+    "file": "Circuito en malla.jpg",
+    "author": "Camilofigueroa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Circuito_en_malla.jpg"
+   },
+   "caption": "شبكة مقاومات على لوحة تجارب: كل مقاومة في مسار، والنقاط اللي بتلتقي فيها الأسلاك هي العُقد، وكل مسار مغلق بين عقدتين عروة."
+  }
+ ]
+}
