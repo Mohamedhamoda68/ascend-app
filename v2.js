@@ -65,8 +65,19 @@
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
     var isHome = !(st && (st.s||st.tool||st.subjects||st.files||st.videos||st.myfiles||st.backlog||st.v2q));
     var isSubs = !!(st && st.subjects && !st.tool);
+    var isChap = !!(st && st.s && !st.sec && st.u==null && !st.tool && !st.files && !st.videos && !st.myfiles && !st.backlog && !st.v2q);
     document.body.classList.toggle('v2home', isHome);
     document.body.classList.toggle('v2sub', isSubs);
+    document.body.classList.toggle('v2chap', isChap);
+    if(isChap){
+      document.body.classList.remove('v2les');
+      blobs(); V2.nav();
+      if(!document.getElementById('v2head')){
+        var sj=null; try{ var AL=(typeof ALL!=='undefined')?ALL:[]; sj=AL.find(function(x){return x.id==st.s}); }catch(e){}
+        main.insertAdjacentHTML('afterbegin', barHTML(sj?sj.name:''));
+      }
+      return;
+    }
     if(isSubs){
       document.body.classList.remove('v2les');
       blobs(); V2.nav();

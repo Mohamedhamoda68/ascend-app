@@ -198,3 +198,30 @@ body.v2sub .v2back{width:34px;height:34px;border-radius:12px;background:#fff;bor
 
 body.v2sub #main,body.v2sub .app{border:0!important;outline:0!important;box-shadow:none!important}
 body.v2sub #crumb{display:none!important}
+
+/* ===== v2 chapter (subject) screen ===== */
+body.v2chap{background:#FAF6EC!important}
+body.v2chap #top{display:none!important}
+body.v2chap nav.bnav{display:none!important}
+body.v2chap #v2blobs{display:none!important}
+body.v2chap #crumb{display:none!important}
+body.v2chap #main,body.v2chap .app{border:0!important;outline:0!important;box-shadow:none!important}
+body.v2chap #main{padding:14px 14px calc(104px + env(safe-area-inset-bottom))!important;color:#2A2C3A}
+body.v2chap .v2hb{display:flex;align-items:center;gap:8px}
+body.v2chap .v2h1{font-size:17px;font-weight:800;color:#1D2030}
+body.v2chap .v2back{width:34px;height:34px;border-radius:12px;background:#fff;border:0;display:grid;place-items:center;box-shadow:0 8px 18px -14px rgba(20,22,40,.6);cursor:pointer;transform:scaleX(-1)}
+body.v2chap #main .u3hdr{background:linear-gradient(135deg,#5B2C7E 0%,#6B2D8C 55%,#8A3F9E 100%)!important;border-radius:24px!important;margin:0 0 14px!important;padding:16px!important;box-shadow:0 16px 32px -20px rgba(75,31,99,.8)!important;color:#fff!important}
+body.v2chap #main .u3sec{color:#1D2030!important;font-size:15.5px;margin:4px 4px 10px}
+body.v2chap #main .u3sec i{color:#8A8FA3!important}
+body.v2chap #main .u3c{background:#fff!important;border:0!important;border-radius:20px!important;box-shadow:0 10px 22px -20px rgba(20,22,40,.5)!important;padding:12px!important;color:#2A2C3A!important}
+body.v2chap #main .u3num{background:#F1E9FA!important;color:#6B2D8C!important;border-radius:14px!important}
+body.v2chap #main .u3t{color:#1D2030!important;font-weight:800}
+body.v2chap #main .u3chips span{background:#F6F3FB!important;color:#5A5F70!important;border:0!important}
+body.v2chap #main .u3pb{background:#EFEBF5!important}
+body.v2chap #main .u3pb span{background:#7A3E9D!important}
+body.v2chap #main .u3pb span.q{background:#1F7A4D!important}
+body.v2chap #main .u3pb span.d{background:#F5A02C!important}
+body.v2chap #main .u3pl,body.v2chap #main .u3pp{color:#8A8FA3!important}
+body.v2chap #main .u3note{background:#fff!important;border:0!important;border-radius:16px!important;color:#8A8FA3!important;box-shadow:0 10px 22px -20px rgba(20,22,40,.4)!important}
+
+body.v2chap #main .u3hdr .u3bc{display:none!important}
