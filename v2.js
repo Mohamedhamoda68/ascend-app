@@ -31,16 +31,23 @@
     var m={ph:'SUBJ_PH',ch:'SUBJ_CH',bi:'SUBJ_BI',ar:'SUBJ_AR',en:'SUBJ_EN'};
     return window[m[id]]||null;
   }
+  var SHARED_NOTE={'bi|0|1':'\u064a\u063a\u0637\u064a \u0627\u0644\u062f\u0631\u0633\u064a\u0646 1-1 \u0648 1-2',
+                   'bi|0|3':'\u064a\u063a\u0637\u064a \u0627\u0644\u062f\u0631\u0633\u064a\u0646 1-3 \u0648 1-4'};
+  function withNote(c,arr){
+    var k=c.s+'|'+c.i+'|'+c.l, note=SHARED_NOTE[k];
+    if(!note) return arr;
+    return arr.map(function(x){ var o={}; for(var q in x) o[q]=x[q]; o.t=(x.t||'')+' \u00b7 '+note; return o; });
+  }
   function lessonFiles(){
     var c=cur(); if(!c||!c.lesson) return [];
     var f=((c.lesson.pdfs)||[]).filter(function(x){return x&&x.p});
-    if(f.length) return f;
+    if(f.length) return withNote(c,f);
     /* الدرس ممكن يكون نسخة من الهيكل بملفات فاضية، فنقرأ من بيانات المادة نفسها */
     try{
       var S=subjectObj(c.s); if(!S) return f;
       var u=(S.units||[])[c.sec==='f'?c.i:c.i]; if(!u) return f;
       var L=(u.lessons||[])[c.l]; if(!L) return f;
-      return ((L.pdfs)||[]).filter(function(x){return x&&x.p});
+      return withNote(c,((L.pdfs)||[]).filter(function(x){return x&&x.p}));
     }catch(e){ return f; }
   }
   function qset(){
