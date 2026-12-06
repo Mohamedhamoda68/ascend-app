@@ -69,7 +69,8 @@
   var ENK={'شرح':'sharh','ملخص':'molakhas','أسئلة':'asela','إجابات':'egabat','مراجعة':'moragaa'};
   function wirePdfs(){
     if(WIRED) return;
-    var A=window.ALL||[]; if(!A.length) return;
+    var A=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN].filter(Boolean);
+    if(!A.length) return;
     WIRED=true;
     function sub(id){ for(var i=0;i<A.length;i++){ if(A[i].id===id) return A[i]; } return null; }
     function les(id,ui,li){ var s=sub(id); if(!s) return null; var u=(s.units||[])[ui]; if(!u) return null; return (u.lessons||[])[li]||null; }
