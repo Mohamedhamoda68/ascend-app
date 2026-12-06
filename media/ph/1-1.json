@@ -1,0 +1,123 @@
+{
+ "lesson": "ph|0|0",
+ "title": "1-1 التيار وشدة التيار والجهد والطاقة الكهربية",
+ "items": [
+  {
+   "type": "image",
+   "label": "كابل نحاسي معزول",
+   "src": "media/ph/1-1/kabel-nahasy.jpg",
+   "caption": "كابل نحاسي معزول بثلاثة قلوب نحاسية بألوان مختلفة: النحاس هو الموصل اللي فيه إلكترونات حرة، والعزل البلاستيكي حواليه بيمنع تسرّب التيار خارج السلك.",
+   "credit": {
+    "file": "Electric guide 3×2.5 mm.jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Electric_guide_3%C3%972.5_mm.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "سلك مجدول بعد فك العزل",
+   "src": "media/ph/1-1/silk-nahasy.jpg",
+   "caption": "سلك مجدول بعد فك العزل: شعيرات نحاس رفيعة جوّه العزل، ومرونتها هي اللي بتخليها مناسبة للأسلاك اللي بتتحرك.",
+   "credit": {
+    "file": "Stranded lamp wire.jpg",
+    "author": "Scott Ehardt",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Stranded_lamp_wire.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "قرص سيليكون",
+   "src": "media/ph/1-1/silicon.jpg",
+   "caption": "قرص سيليكون أحادي البلورة بسطح لامع مقسّم لشبكة مربعات صغيرة، وده الشكل اللي بتتقطع منه شرائح الدواير المتكاملة.",
+   "credit": {
+    "file": "Semiconductor Wafer of Microelectronics.jpg",
+    "author": "DrHughManning",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "مقاومات كربونية",
+   "src": "media/ph/1-1/moqawama.jpg",
+   "caption": "مقاومات كربونية حقيقية: الحلقات الملوّنة على جسم المقاومة بترمز لقيمتها، والأطراف المعدنية هي اللي بتتوصل بالدايرة.",
+   "credit": {
+    "file": "Electronic-Axial-Lead-Resistors-Array.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "مفتاح حائط",
+   "src": "media/ph/1-1/meftah.jpg",
+   "caption": "مفتاح حائط في وضع التشغيل: بيمرر التيار لما يقفل الدايرة ويقطعه لما يفتحها.",
+   "credit": {
+    "file": "Rocker light switch.jpg",
+    "author": "DemonDays64",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rocker_light_switch.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "أميتر تناظري",
+   "src": "media/ph/1-1/ammeter.jpg",
+   "caption": "أميتر تناظري متصل بدايرة: التدريج بالأمبير من 0 إلى 3، والمؤشر واقف على قيمة شدة التيار المار في الدايرة.",
+   "credit": {
+    "file": "Ammeter 3.jpg",
+    "author": "Stephanie cheks",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ammeter_3.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "لمبة تنجستن والفتيلة بتضيء",
+   "src": "media/ph/1-1/lamp.jpg",
+   "caption": "لمبة تنجستن والفتيلة بتضيء: التيار بيمر في الفتيلة الرفيعة فترتفع حرارتها وتضيء، والطاقة الكهربية بتتحول هنا إلى ضوء وحرارة.",
+   "credit": {
+    "file": "Incandescent Lamp Filament.jpg",
+    "author": "Gauravggs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Incandescent_Lamp_Filament.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "بطارية 4.5 فولت مفتوحة",
+   "src": "media/ph/1-1/battery.jpg",
+   "caption": "بطارية 4.5 فولت مفتوحة: ثلاث خلايا جافة 1.5 فولت متصلة على التوالي، فمجموع القوة الدافعة الكهربية 4.5 فولت.",
+   "credit": {
+    "file": "4,5V lantern 3 cell opened-1.jpg",
+    "author": "Lead holder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:4,5V_lantern_3_cell_opened-1.jpg"
+   }
+  },
+  {
+   "type": "video",
+   "label": "مقطع لمبة بتضيء وبتطفي",
+   "src": "media/ph/1-1/lamp-circuit.mp4",
+   "caption": "شاهد المقطع في صفحة الدرس (سبع ثوان): لمبة تنجستن حقيقية في مقبسها في أوضة مظلمة، ولما الدايرة تكون مقفولة والتيار بيعدّي الفتيلة بتضيء، وإضاءتها بتزيد وتقل مع تغيّر شدة التيار المار فيها.",
+   "credit": {
+    "file": "Blikající žárovka.ogv",
+    "author": "Juandev",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Blikaj%C3%ADc%C3%AD_%C5%BE%C3%A1rovka.ogv"
+   }
+  }
+ ]
+}
