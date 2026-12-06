@@ -302,19 +302,19 @@
     var opts=q.o.map(function(o,j){
       var cls='v2opt', mark='';
       if(answered!=null){ if(j===q.a){cls+=' ok'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>';} else if(j===answered){cls+=' no'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg>';} }
-      return '<button class="'+cls+'" '+(answered!=null?'disabled':'')+' onclick="V2.answer('+j+')"><span class="rd">'+mark+'</span><span>'+ESC(o)+'</span></button>';
+      return '<button class="'+cls+'" '+(answered!=null?'disabled':'')+' onclick="V2.answer('+j+')"><span class="rd">'+mark+'</span><span>'+MTH(o)+'</span></button>';
     }).join('');
     var why='';
     if(answered!=null){
       var ok=answered===q.a;
       var src=q.sr&&q.sr.s?('<span class="v2src"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A6A24" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5z"/><path d="M8 7h7"/></svg>'+ESC(q.sr.s)+'</span>'):'';
-      why='<div class="v2why"><h3 class="'+(ok?'':'bad')+'">'+(ok?'برافو عليك!':'مش المرة دي')+'</h3><p>'+ESC(q.why||('الإجابة الصحيحة: '+q.o[q.a]))+'</p>'+src+'</div>'+
+      why='<div class="v2why"><h3 class="'+(ok?'':'bad')+'">'+(ok?'برافو عليك!':'مش المرة دي')+'</h3><p>'+MTH(q.why||('الإجابة الصحيحة: '+q.o[q.a]))+'</p>'+src+'</div>'+
         '<div class="v2ask"><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7A3E9D" stroke-width="2"><path d="M21 12a8 8 0 1 1-3.2-6.4"/><path d="M3.5 20.5 5 16l1.6 1.6L3.5 20.5z"/></svg></div><div class="tx">مش فاهم؟ ارجع للشرح واقرا الجزء ده تاني</div><button class="v2ghost" style="background:#fff;color:#7A3E9D;padding:9px 14px" onclick="V2.closeQuiz()">ارجع ›</button></div>';
     }
     main.innerHTML='<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="V2.closeQuiz()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'+
       '<div class="v2qbar"><i style="width:'+pct+'%"></i></div><div class="v2qcount">'+ESC((V2.qi+1)+' / '+Q.list.length)+'</div></div>'+
       '<div class="v2tags">'+tags+'</div>'+
-      '<div class="v2qt">'+ESC(q.q)+'</div>'+
+      '<div class="v2qt">'+MTH(q.q)+'</div>'+
       opts+why+
       '<button class="v2next" '+(answered==null?'disabled':'')+' onclick="V2.next()">'+(V2.qi+1<Q.list.length?'السؤال اللي بعده':'خلصت التدريب')+'</button>';
     window.scrollTo(0,0);
