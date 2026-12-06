@@ -1,0 +1,45 @@
+{
+ "lesson": "ph|0|1",
+ "title": "الدرس الثاني: توصيل المقاومات",
+ "items": [
+  {
+   "type": "image",
+   "label": "أطراف نحاسية بمقاطع مختلفة",
+   "src": "media/ph/1-2/ferrules.jpg",
+   "credit": {
+    "file": "Wire ferrules with and without insulation.jpg",
+    "author": "Simon A. Eugster (LivingShadow)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wire_ferrules_with_and_without_insulation.jpg"
+   },
+   "caption": "أطراف نحاسية بمقاطع مختلفة: كل طرف ليه قطر مختلف، والسلك الأسمك مقطعه أكبر فمقاومته أقل، والنحاس المجدول بتبان فيه الشعيرات اللي بتزيد مساحة المقطع الفعلية."
+  },
+  {
+   "type": "image",
+   "label": "حامل بطاريات ست خلايا",
+   "src": "media/ph/1-2/batteries.jpg",
+   "credit": {
+    "file": "6 x AA Battery box with 2.1mm DC plug.jpg",
+    "author": "oomlout",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:6_x_AA_Battery_box_with_2.1mm_DC_plug.jpg"
+   },
+   "caption": "حامل بطاريات فيه ست خلايا جافة على التوالي: الجهود بتتجمع 6 × 1.5 = 9 V، والتيار المار في الخلايا واحد، وده نفس مبدأ توصيل المقاومات على التوالي."
+  },
+  {
+   "type": "image",
+   "label": "مشترك كهربائي بأربع بريزات",
+   "src": "media/ph/1-2/powerstrip.jpg",
+   "credit": {
+    "file": "Dornbirn-multiple (4) power strip CEE 7 3 socket and plug-01ASD.jpg",
+    "author": "Asurnipal",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dornbirn-multiple_(4)_power_strip_CEE_7_3_socket_and_plug-01ASD.jpg"
+   },
+   "caption": "مشترك كهربائي فيه أربع بريزات: الأربعة موصولين على نفس سلكي المصدر، فالجهد واحد على كل بريزة والتيار بيتوزع على الأجهزة اللي متوصلة، وده بالظبط التوصيل على التوازي."
+  }
+ ]
+}
