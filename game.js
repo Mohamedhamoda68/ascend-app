@@ -105,7 +105,7 @@ var G = {
 
 /* ==================== الكانفس ==================== */
 var ctx = canvas.getContext('2d', {alpha:false});
-var W=0, H=0, DPR=1, horizon=0, camH=0, cx=0, skyGrad=null;
+var W=0, H=0, DPR=1, horizon=0, camH=0, cx=0, skyGrad=null, groundGrad=null;
 
 function resize(){
   W = window.innerWidth; H = window.innerHeight;
@@ -113,9 +113,10 @@ function resize(){
   canvas.width = Math.round(W*DPR); canvas.height = Math.round(H*DPR);
   canvas.style.width = W+'px'; canvas.style.height = H+'px';
   ctx.setTransform(DPR,0,0,DPR,0,0);
-  horizon = Math.round(H*0.30);
-  camH = Math.round(H*0.845) - horizon;
+  horizon = Math.round(H*0.215);
+  camH = Math.round(H*0.86) - horizon;
   cx = (W > H) ? Math.round(W*0.34) : W/2;
+  groundGrad = null;
   skyGrad = ctx.createLinearGradient(0,0,0,horizon+40);
   skyGrad.addColorStop(0,'#FBF7EE');
   skyGrad.addColorStop(1,'#F2E9D9');
@@ -334,6 +335,8 @@ function sx(worldX, s){ return cx - camX() + worldX*s; }
 
 function draw(){
   var sh = G.shake>0 ? G.shake*7 : 0;
+  ctx.fillStyle = '#F6EEDF';
+  ctx.fillRect(0,0,W,H);
   ctx.save();
   if(sh) ctx.translate(rnd(-sh,sh), rnd(-sh,sh));
   drawSky();
@@ -352,9 +355,11 @@ function drawSky(){
   blob(W*0.10, horizon*0.55, Math.max(W,H)*0.24, 'rgba(190,220,245,.38)');
   blob(W*0.62, -horizon*0.35, Math.max(W,H)*0.26, 'rgba(248,226,196,.45)');
   /* أرضية كريمي */
-  var g = ctx.createLinearGradient(0,horizon,0,H);
-  g.addColorStop(0,'#F1E7D6'); g.addColorStop(0.45,'#F6EEDF'); g.addColorStop(1,'#FAF6EC');
-  ctx.fillStyle = g;
+  if(!groundGrad){
+    groundGrad = ctx.createLinearGradient(0,horizon,0,H);
+    groundGrad.addColorStop(0,'#F1E7D6'); groundGrad.addColorStop(0.45,'#F6EEDF'); groundGrad.addColorStop(1,'#FAF6EC');
+  }
+  ctx.fillStyle = groundGrad;
   ctx.fillRect(0,horizon,W,H-horizon);
 }
 function blob(x,y,r,color){
@@ -655,14 +660,15 @@ function roundRect(x,y,w,h,r){
 }
 
 /* ==================== واجهة: HUD ==================== */
-var elDistN = $('dist-n'), elPowerN = $('power-n'), elPowerB = $('power-b'), elProg = $('prog-i');
-var SEGS = 7, segEls = [];
-for(var si=0; si<SEGS; si++){ var seg = document.createElement('i'); elPowerB.appendChild(seg); segEls.push(seg); }
+var elDistN = $('dist-n'), elPowerN = $('power-n'), elPowerB = $('power-b'),
+    elPowerFill = $('power-fill'), elProg = $('prog-i');
+var SEGS = 7;
 
 function updateHUD(){
   if(elDistN) elDistN.textContent = Math.round(G.traveled/METER);
-  if(elPowerN) elPowerN.textContent = G.power + '/' + SEGS;
-  for(var i=0;i<segEls.length;i++) segEls[i].className = (i < G.power ? 'on' : '');
+  if(elPowerN) elPowerN.textContent = G.power + ' / ' + SEGS;
+  if(elPowerFill) elPowerFill.style.width = ((G.power/SEGS)*100).toFixed(1) + '%';
+  if(elPowerB) elPowerB.className = 'power-b' + (G.power >= POWER_NEED ? ' hot' : '');
   if(elProg) elProg.style.width = Math.min(100, (G.traveled/RUN_LEN)*100).toFixed(1) + '%';
 }
 
@@ -801,7 +807,9 @@ function showEnd(){
   if(G.win) unlock('monster');
   saveS();
 
-  $('end-emoji').textContent = G.win ? '🏆' : '👹';
+  $('end-emoji').innerHTML = G.win
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="#F5A02C" stroke-width="1.7" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5.5v1.5A3.5 3.5 0 0 0 9 10"/><path d="M16 5h2.5v1.5A3.5 3.5 0 0 1 15 10"/><path d="M12 13v3"/><path d="M8.5 20h7"/><path d="M10 16h4l1 4H9z"/></svg>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="#5B2C7E" stroke-width="1.7" stroke-linejoin="round"><path d="M6 20V11a6 6 0 0 1 12 0v9"/><path d="M4 20h16"/><path d="M9 4l-1.5-2M15 4l1.5-2"/><circle cx="10" cy="11" r="1.4" fill="#5B2C7E"/><circle cx="14" cy="11" r="1.4" fill="#5B2C7E"/><path d="M10 15h4"/></svg>';
   $('end-title').textContent = G.win ? 'هزّمت الوحش' : 'الوحش غلبك';
   $('end-sub').textContent = G.win
     ? 'قوتك وصلت ' + G.power + ' من ' + SEGS + '، وكانت كفاية.'
@@ -809,7 +817,7 @@ function showEnd(){
 
   var stats = [
     ['المسافة', m + ' م'],
-    ['إجابات صح', G.correct + ' / ' + GATE_AT.length],
+    ['إجابات صح', G.correct + ' من ' + GATE_AT.length],
     ['غلط', String(G.wrong)],
     ['عدّيت أسئلة', String(G.dodges)]
   ];
@@ -818,6 +826,8 @@ function showEnd(){
   }).join('');
 
   var nb = $('end-badges');
+  var seen = {};
+  pendingBadges = pendingBadges.filter(function(id){ if(seen[id]) return false; seen[id] = 1; return true; });
   var list = pendingBadges.map(function(id){
     var b = BADGES.filter(function(x){ return x.id===id; })[0];
     return b ? '<span class="nb-chip">'+svg(IC[b.ic]||IC.star)+esc(b.t)+'</span>' : '';
@@ -925,6 +935,20 @@ function debugShot(mode){
         answer(wi);
       }
     }
+  } else if(mode === 'badges'){
+    ST.badges = {first:1, ten:1, streak:1, five:1};
+    renderBadges();
+    var ob = $('ov-badges'); ob.style.display = ''; ob.classList.add('on');
+    G.frozen = true; return;
+  } else if(mode === 'win' || mode === 'lose'){
+    G.traveled = RUN_LEN - 420; G.dodges = 2;
+    if(mode === 'win'){ G.correct = 7; G.power = 7; G.wrong = 0; G.win = true; pendingBadges = ['monster','clean']; }
+    else { G.correct = 3; G.power = 3; G.wrong = 4; G.win = false; pendingBadges = []; }
+    G.state = 'end';
+    var oe = $('ov-end'); oe.style.display = ''; oe.classList.add('on');
+    showEnd();
+    var oe2 = $('ov-end'); oe2.style.display = ''; oe2.classList.add('on');
+    G.frozen = true; return;
   } else if(mode === 'monster'){
     G.traveled = RUN_LEN - 420; G.power = 2; G.correct = 2;
     G.objs.forEach(function(o){ if(o.kind !== 'monster') o.done = true; });
