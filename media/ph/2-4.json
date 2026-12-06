@@ -1,0 +1,44 @@
+{
+ "lesson": "ph|1|3",
+ "title": "الدرس الرابع: أجهزة القياس الكهربية",
+ "document_name": "شرح ASCEND — أجهزة القياس الكهربية · فيزياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "ملف جلفانومتر مفتوح (رسم توضيحي)",
+   "src": "media/ph/2-4/galvanometer-movement.jpg",
+   "credit": {
+    "file": "D'Arsonval ammeter movement.jpg",
+    "author": "Bartlett & Co. N.Y.",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:D%27Arsonval_ammeter_movement.jpg"
+   },
+   "caption": "ملف جلفانومتر حقيقي مفتوح: الملف النحاسي بين قطبي المغناطيس، وفوقه النابض الحلزوني اللي بيقاوم اللف، والمؤشر متصل بالملف."
+  },
+  {
+   "type": "image",
+   "label": "ملف جهاز قياس في مغناطيسه",
+   "src": "media/ph/2-4/meter-movement.jpg",
+   "credit": {
+    "file": "Moving coil meter movement.jpg",
+    "author": "Pokiiri",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moving_coil_meter_movement.jpg"
+   },
+   "caption": "ملف جهاز قياس حقيقي في مغناطيسه: باين فيه الملف النحاسي المعلّق، والنابض الحلزوني الرفيع اللي بيرجّعه، والإبرة المتصلة بيه."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "الأميتر: جلفانومتر مع مجزئ على التوازي",
+   "type": "svg"
+  },
+  {
+   "label": "الفولتميتر: جلفانومتر مع مضاعف على التوالي",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان: واحدة ملكية عامة وواحدة CC BY-SA 4.0، والمؤلف والرخصة ورابط صفحة الملف مسجلين لكل صورة. الرسمان التوضيحيان (المجزئ على التوازي، والمضاعف على التوالي) SVG مرسومان، مش صور. صور أجهزة القياس اللي على وشها تدريج أو ماركة مطبوعة اترفضت عشان قاعدة عدم وجود نص إنجليزي مطبوع في أي صورة."
+}
