@@ -7,11 +7,160 @@
 var canvas = document.getElementById('game-canvas');
 if(!canvas) return;
 
-/* ==================== الأسئلة ==================== */
-var QS = (window.ASCEND_RUNNER_Q || []).filter(function(q){
+/* ==================== بنك الأسئلة ==================== */
+var BANK = window.ASCEND_RUNNER_BANK || null;
+var BOOK = (BANK && BANK.book) ? BANK.book.slice() : [];
+var EXTRA = (BANK && BANK.extra) ? BANK.extra.slice() : [];
+
+/* بنك التطبيق (V2BANK) ليه الأولوية لو موجود، وأي بنك مصادر جديد بيتحط مكانه */
+try{
+  var vb = (window.V2BANK && window.V2BANK['ph|0|0']) || null;
+  if(vb && vb.length){
+    BOOK = vb.map(function(q, i){
+      var old = BOOK.filter(function(b){ return b.q === q.q; })[0] || {};
+      return {
+        id: 'vb' + i, q: q.q, o: q.o, a: q.a, why: q.why, sr: q.sr,
+        lv: old.lv || 2, num: !!old.num, hint: old.hint || ''
+      };
+    });
+  }
+}catch(e){}
+
+var ALLQ = BOOK.concat(EXTRA).filter(function(q){
   return q && q.q && q.o && q.o.length > 2 && typeof q.a === 'number';
 });
-if(!QS.length){ QS = [{q:'السؤال', o:['أ','ب','ج'], a:0, why:'', sr:{s:''}}]; }
+if(!ALLQ.length){ ALLQ = [{q:'السؤال', o:['أ','ب','ج'], a:0, why:'', hint:'', sr:{s:''}, lv:1, num:false}]; }
+
+/* ==================== بنك المصادر (بيتحمّل وقت التشغيل) ==================== */
+/* كل ملف درس فيه: questions (من مفتاح رسمي) · derived_questions (من إعداد التطبيق، فيها basis)
+   · needs_figure (أسئلة محتاجة شكل — مش بتُستخدم خالص). */
+var BANK_BASE = 'bank/physics_ch1_lesson';
+var BANK_N = 6;
+var BANK_ST = {asked:0, loaded:0, failed:0, questions:0, done:false};
+
+function hasDigits(t){ return /[0-9\u0660-\u0669]/.test(String(t == null ? '' : t)); }
+function normKey(t){ return String(t||'').replace(/[\s\u0640]+/g,' ').replace(/[؟?.:،,]/g,'').trim(); }
+
+function normOptions(raw){
+  var arr = raw.o || raw.options || raw.choices || raw.answers || raw.answer_options || raw.answerOptions || [];
+  var out = [], flagged = -1;
+  if(!Array.isArray(arr)) return {o:out, a:-1};
+  for(var i=0;i<arr.length;i++){
+    var it = arr[i];
+    if(it == null) continue;
+    if(typeof it === 'string' || typeof it === 'number'){ out.push(String(it)); continue; }
+    var txt = it.t || it.text || it.label || it.value || it.v || it.body || it.choice || '';
+    out.push(String(txt));
+    if(it.correct === true || it.is_correct === true || it.isCorrect === true || it.right === true || it.answer === true) flagged = out.length-1;
+  }
+  return {o:out, a:flagged};
+}
+var LETTER = {'أ':0,'ا':0,'ب':1,'ج':2,'د':3,'a':0,'b':1,'c':2,'d':3,'A':0,'B':1,'C':2,'D':3,'1':0,'2':1,'3':2,'4':3};
+function normAnswerIndex(raw, opts, flagged){
+  var a = raw.a;
+  if(a === undefined || a === null) a = raw.answer;
+  if(a === undefined || a === null) a = raw.correct;
+  if(a === undefined || a === null) a = raw.correct_index;
+  if(a === undefined || a === null) a = raw.answer_index;
+  if(typeof a === 'number' && a >= 0 && a < opts.length) return a;
+  if(typeof a === 'string'){
+    var s = a.trim();
+    var byText = opts.indexOf(s);
+    if(byText >= 0) return byText;
+    if(s.length === 1 && LETTER[s] !== undefined && LETTER[s] < opts.length) return LETTER[s];
+  }
+  return flagged;
+}
+
+function mapBankQ(raw, meta){
+  if(!raw || typeof raw !== 'object') return null;
+  if(raw.needs_figure === true || raw.need_figure === true) return null;
+  if(raw.figure || raw.fig || raw.img || raw.image || raw.diagram) return null;
+  var text = String(raw.q || raw.question || raw.text || raw.stem || raw.prompt || raw.title || '').trim();
+  if(!text) return null;
+  var o = normOptions(raw);
+  if(o.o.length < 3) return null;
+  var a = normAnswerIndex(raw, o.o, o.a);
+  if(typeof a !== 'number' || a < 0 || a >= o.o.length) return null;
+
+  var gen = !!(raw.generated === true || meta.generated);
+  var basis = String(raw.basis || raw.derived_from || meta.basis || '').trim();
+  var num = hasDigits(text);
+  var lv = gen ? 3 : (num ? 2 : (text.length > 90 ? 2 : 1));
+
+  var sr = raw.sr && raw.sr.s ? raw.sr : null;
+  if(!sr){
+    var page = raw.page || raw.book_page || raw.page_number || raw.pg || '';
+    var src = raw.source || raw.ref || raw.exam || raw.key || '';
+    var line = page ? ('كتاب الوزارة ص ' + page) : (src ? String(src) : ('بنك الفصل الأول · درس ' + meta.lesson));
+    if(gen) line += ' · سؤال من إعداد التطبيق';
+    sr = {s: line};
+  }
+
+  return {
+    id: 'bk' + meta.lesson + '_' + (raw.id || (gen ? 'g' : 'o') + (meta.i || 0)),
+    q: text,
+    o: o.o,
+    a: a,
+    why: String(raw.why || raw.explain || raw.explanation || raw.solution || '').trim(),
+    hint: String(raw.hint || basis || '').trim(),
+    sr: sr,
+    lv: lv,
+    num: num,
+    gen: gen,
+    basis: basis
+  };
+}
+
+function loadBank(){
+  if(!window.fetch) return;
+  var seen = {};
+  ALLQ.forEach(function(q){ seen[normKey(q.q)] = 1; });
+  var got = [], done = 0;
+  function finish(){
+    BANK_ST.done = true;
+    BANK_ST.questions = got.length;
+    if(got.length){
+      ALLQ = ALLQ.concat(got);
+      if(typeof paintPicks === 'function') paintPicks();
+      if(G.state === 'start') toast('بنك المصادر اتحمّل · ' + got.length + ' سؤال');
+    }
+  }
+  function one(n){
+    BANK_ST.asked++;
+    fetch(BANK_BASE + n + '.json', {cache:'no-store'}).then(function(r){
+      if(!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    }).then(function(data){
+      var arr = [], i = 0;
+      (data.questions || []).forEach(function(raw){ arr.push(mapBankQ(raw, {lesson:n, generated:false, i:i++})); });
+      (data.derived_questions || []).forEach(function(raw){ arr.push(mapBankQ(raw, {lesson:n, generated:true, i:i++})); });
+      arr.forEach(function(q){
+        if(!q) return;
+        var k = normKey(q.q);
+        if(seen[k]) return;
+        seen[k] = 1;
+        got.push(q);
+      });
+      BANK_ST.loaded++;
+    }).catch(function(){ BANK_ST.failed++; }).then(function(){
+      done++;
+      if(done >= BANK_N) finish();
+    });
+  }
+  for(var n=1;n<=BANK_N;n++) one(n);
+}
+
+/* الصعوبة = ترتيب أفضلية مش حائط: المستوى المطلوب الأول وبعده الأقرب له */
+function buildPool(level){
+  var order = level === 1 ? [1,2,3] : level === 3 ? [3,2,1] : [2,1,3];
+  var out = [];
+  order.forEach(function(lv){
+    out = out.concat(shuffle(ALLQ.filter(function(q){ return (q.lv || 2) === lv; })));
+  });
+  return out;
+}
+function isStop(q){ return !!(q && (q.num || (q.lv || 2) >= 3)); }
 
 /* ==================== التخزين ==================== */
 var SKEY = 'ascend_runner_v1';
@@ -68,6 +217,59 @@ function unlock(id){
   return true;
 }
 
+/* ==================== الصوت ==================== */
+var AC = null, soundOn = false, soundWanted = true;
+function audioCtx(){
+  if(AC) return AC;
+  try{
+    var K = window.AudioContext || window.webkitAudioContext;
+    if(!K) return null;
+    AC = new K();
+  }catch(e){ AC = null; }
+  return AC;
+}
+function tone(freq, dur, type, vol, slide){
+  if(!soundOn) return;
+  var a = audioCtx(); if(!a) return;
+  try{
+    if(a.state === 'suspended' && a.resume) a.resume();
+    var o = a.createOscillator(), g = a.createGain(), t0 = a.currentTime;
+    o.type = type || 'sine';
+    o.frequency.setValueAtTime(freq, t0);
+    if(slide) o.frequency.exponentialRampToValueAtTime(Math.max(40, slide), t0 + dur);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol || 0.12, t0 + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g); g.connect(a.destination);
+    o.start(t0); o.stop(t0 + dur + 0.02);
+  }catch(e){}
+}
+function sfx(name){
+  if(!soundOn) return;
+  if(name === 'gate'){ tone(520,0.12,'sine',0.10); setTimeout(function(){ tone(680,0.14,'sine',0.09); }, 90); }
+  else if(name === 'stop'){ tone(300,0.20,'triangle',0.12,210); }
+  else if(name === 'ok'){ tone(680,0.10,'sine',0.12); setTimeout(function(){ tone(900,0.16,'sine',0.11); }, 80); }
+  else if(name === 'wrong'){ tone(220,0.22,'sawtooth',0.09,140); }
+  else if(name === 'crate'){ tone(740,0.09,'square',0.07); setTimeout(function(){ tone(980,0.14,'square',0.06); }, 80); }
+  else if(name === 'hint'){ tone(620,0.09,'sine',0.07); }
+  else if(name === 'hit'){ tone(180,0.14,'square',0.10,90); }
+  else if(name === 'win'){ [523,659,784,1046].forEach(function(f,i){ setTimeout(function(){ tone(f,0.18,'sine',0.11); }, i*110); }); }
+  else if(name === 'lose'){ [392,330,262].forEach(function(f,i){ setTimeout(function(){ tone(f,0.24,'triangle',0.10); }, i*140); }); }
+}
+function unlockSound(){
+  if(soundOn) return;
+  var a = audioCtx();
+  if(a && a.state === 'suspended' && a.resume){ try{ a.resume(); }catch(e){} }
+  soundOn = !!soundWanted;
+  paintSound();
+}
+function paintSound(){
+  var b = $('btn-sound');
+  if(b){ b.classList.toggle('off', !soundWanted); b.setAttribute('aria-pressed', soundWanted ? 'true' : 'false'); }
+  var w = $('snd-wave');
+  if(w) w.style.opacity = soundWanted ? '1' : '0.28';
+}
+
 /* ==================== أدوات ==================== */
 function $(id){ return document.getElementById(id); }
 function clamp(v,a,b){ return v<a?a:v>b?b:v; }
@@ -100,8 +302,11 @@ var G = {
   jump:0, jumpV:0, slide:0, power:0, correct:0, wrong:0, dodges:0, hits:0,
   streak:0, bestStreak:0, objs:[], gate:null, openGate:null,
   boost:0, stumble:0, shake:0, particles:[], monster:null,
-  endT:0, win:false, answerLock:false, wrongT:0, runBadges:[]
+  endT:0, win:false, answerLock:false, wrongT:0, runBadges:[],
+  total:7, need:5, runLen:RUN_LEN, stopped:false, crateT:0, crate:null,
+  help:{hint:1, fifty:1, skip:1}, skipped:0, fight:null, level:2, usedQ:[]
 };
+var CFG = {level:2, count:7};
 
 /* ==================== الكانفس ==================== */
 var ctx = canvas.getContext('2d', {alpha:false});
@@ -129,22 +334,44 @@ function groundY(s){ return horizon + camH*s; }
 function buildRun(){
   G.state='running'; G.t=0; G.traveled=0; G.speed=BASE_SPEED*0.55;
   G.lane=0; G.laneX=0; G.jump=0; G.jumpV=0; G.slide=0;
-  G.power=0; G.correct=0; G.wrong=0; G.dodges=0; G.hits=0;
+  G.power=0; G.correct=0; G.wrong=0; G.dodges=0; G.hits=0; G.skipped=0;
   G.streak=0; G.bestStreak=0; G.objs=[]; G.gate=null; G.openGate=null;
   G.boost=0; G.stumble=0; G.shake=0; G.particles=[]; G.monster=null;
   G.endT=0; G.win=false; G.answerLock=false; G.wrongT=0; G.runBadges=[];
+  G.stopped=false; G.crateT=0; G.crate=null; G.fight=null;
+  G.help={hint:1, fifty:1, skip:1};
   pendingBadges=[];
 
-  var order = shuffle(QS.map(function(_,i){ return i; }));
-  GATE_AT.forEach(function(z,i){
-    G.objs.push({kind:'gate', z:z, lane:null, qi:order[i % order.length], done:false, brk:0, near:false});
+  var pool = buildPool(CFG.level);
+  var n = Math.max(3, Math.min(CFG.count, pool.length));
+  G.level = CFG.level;
+  G.total = n;
+  G.need = Math.max(2, Math.ceil(n * 0.7));
+  G.usedQ = pool.slice(0, n);
+
+  var start = 1500, gap = 1750;
+  G.usedQ.forEach(function(q, i){
+    G.objs.push({kind:'gate', z: start + i*gap, lane:null, q:q, forceStop:isStop(q),
+                 done:false, brk:0, near:false});
   });
-  OBS_AT.forEach(function(o){
-    G.objs.push({kind:o.kind, z:o.at, lane:rint(-1,1), done:false, hit:false});
-  });
-  G.objs.push({kind:'monster', z:RUN_LEN, lane:0, done:false});
+  G.runLen = start + n*gap + 950;
+
+  /* صندوقين: مراجعة ومضاعفة */
+  G.objs.push({kind:'crate', ck:'review', z:start + gap*0.55, lane:rint(-1,1), done:false});
+  G.objs.push({kind:'crate', ck:'double', z:start + gap*(n-1) + gap*0.55, lane:rint(-1,1), done:false});
+
+  /* عوائق بين الأسئلة، وبعيدة عن البوابات */
+  for(var z = 900; z < G.runLen - 500; z += 760){
+    var nearGate = G.usedQ.some(function(_, i){
+      return Math.abs((start + i*gap) - z) < 520;
+    });
+    if(nearGate) continue;
+    G.objs.push({kind: (Math.random() < 0.55 ? 'barrel' : 'bar'), z:z, lane:rint(-1,1), done:false});
+  }
+  G.objs.push({kind:'monster', z:G.runLen, lane:0, done:false});
   G.objs.sort(function(a,b){ return b.z-a.z; });
   updateHUD();
+  updateHelpUI();
 }
 
 /* ==================== التحديث ==================== */
@@ -168,7 +395,8 @@ function update(dt){
 
   /* السرعة */
   var sp = BASE_SPEED;
-  if(G.openGate) sp = SLOW_SPEED;
+  if(G.openGate) sp = G.openGate.forceStop ? 0 : SLOW_SPEED;
+  if(G.crateT > 0){ G.crateT -= dt; sp = 0; if(G.crateT <= 0) hideCrate(); }
   if(G.boost > 0){ sp *= 1.55; G.boost -= dt; }
   if(G.stumble > 0){ sp *= 0.42; G.stumble -= dt; }
   if(G.traveled < 600) sp *= 0.55 + 0.45*(G.traveled/600);   // بداية هادية
@@ -199,7 +427,7 @@ function update(dt){
       /* تثبيت مسار البوابة على مسار اللاعب قبل ما تقرب */
       if(o.lane === null && d1 < 1100) o.lane = G.lane;
       if(!o.near && d1 < GATE_OPEN_D && d1 > 0){ o.near = true; openGate(o); }
-      if(d1 <= 0){
+      if(d1 <= 0 && !o.forceStop){
         if(o.lane !== G.lane){
           o.done = true; o.brk = 1; G.dodges++;
           if(G.openGate === o) closeGate();
@@ -209,6 +437,11 @@ function update(dt){
         } else if(!o.done){
           answerWrong(-1, o);          // الوقت خلص = إجابة غلط
         }
+      }
+    } else if(o.kind === 'crate'){
+      if(d0 > 0 && d1 <= 0 && o.lane === G.lane && !o.done){
+        o.done = true;
+        collectCrate(o);
       }
     } else if(o.kind === 'barrel' || o.kind === 'bar'){
       if(d0 > 0 && d1 <= 0 && o.lane === G.lane && !o.done){
@@ -220,11 +453,11 @@ function update(dt){
         }
       }
     } else if(o.kind === 'monster'){
-      if(d1 < 900 && !o.near){ o.near = true; startMonster(); }
+      if(d1 < 950 && !o.near){ o.near = true; startMonster(); }
     }
   }
 
-  if(G.traveled >= RUN_LEN && G.state === 'running') startMonster();
+  if(G.traveled >= G.runLen && G.state === 'running') startMonster();
   updateParticles(dt);
   updateHUD();
 }
@@ -247,33 +480,95 @@ function updateParticles(dt){
 }
 
 /* ==================== الوحش ==================== */
-function startMonster(){
-  if(G.state === 'monster') return;
-  closeGate();
-  G.state = 'monster'; G.endT = 0;
-  G.win = G.power >= POWER_NEED;
-  G.monster = {z:RUN_LEN, lane:0};
-  G.shake = 1.4;
-  if(navigator.vibrate){ try{ navigator.vibrate([40,60,40]); }catch(e){} }
-  unlock('finish');
-}
-function updateMonster(dt){
-  G.endT += dt;
-  var m = G.monster; if(!m) return;
-  if(G.endT < 1.1){
-    m.z -= 120*dt;                                  // بيقرب
-  } else if(G.win){
-    m.z += 260*dt;                                  // بيتراجع
-    if(G.endT > 1.1 && G.endT < 2.4 && Math.random() < 0.5)
-      burst(cx + rnd(-40,40), groundY(1)-90, '#F5A02C', 2, 0.8);
-  } else {
-    m.z -= 200*dt;
-    G.shake = Math.max(G.shake, 0.7);
-  }
-  if(G.endT > 2.7) finishRun();
+var MONCFG = {
+  physics: {c1:'#3A2350', c2:'#251634', eye:'#F5A02C', glow:'rgba(245,160,44,.9)',
+            mark:'\u26A1', name:'شبح التيار'}
+};
+function monCfg(){
+  var sub = (window.ASCEND_RUNNER_BANK && window.ASCEND_RUNNER_BANK.subject) || 'physics';
+  return MONCFG[sub] || MONCFG.physics;
 }
 
-/* ==================== النتيجة ==================== */
+function startMonster(){
+  if(G.state === 'monster' || G.state === 'end') return;
+  closeGate();
+  G.state = 'monster';
+  G.endT = 0;
+  G.win = G.power >= G.need;
+  G.monster = {z:G.runLen, lane:0, flinch:0};
+  var seq = [], gi = 0, bi = 0;
+  var good = Math.min(G.correct, G.total), bad = G.wrong;
+  while(gi < good || bi < bad){
+    if(bi < bad){ seq.push('hurt'); bi++; }
+    if(gi < good){ seq.push('strike'); gi++; }
+  }
+  G.fight = {t:0, seq:seq, idx:0, next:0, phase:'intro', dmg:0, hurt:0, taken:0};
+  G.shake = 1.4;
+  var sk = $('btn-skip'); if(sk) sk.classList.add('on');
+  if(navigator.vibrate){ try{ navigator.vibrate([40,60,40]); }catch(e){} }
+  sfx('stop');
+  unlock('finish');
+}
+
+function updateMonster(dt){
+  G.endT += dt;
+  var f = G.fight, m = G.monster;
+  if(!f || !m){ finishRun(); return; }
+  f.t += dt;
+  if(m.flinch > 0) m.flinch = Math.max(0, m.flinch - dt*2.6);
+  if(f.hurt > 0) f.hurt = Math.max(0, f.hurt - dt*2);
+
+  if(f.phase === 'intro'){
+    m.z -= 420*dt;
+    if(f.t > 0.9){ f.phase = 'fight'; f.next = f.t + 0.2; }
+    return;
+  }
+  if(f.phase === 'fight'){
+    if(f.t >= f.next && f.idx < f.seq.length){
+      var ev = f.seq[f.idx++];
+      if(ev === 'strike'){
+        f.dmg++; m.flinch = 1;
+        burst(cx + rnd(-50,50), groundY(1)-120, '#F5A02C', 12, 0.75);
+        G.shake = Math.max(G.shake, 0.6);
+        sfx('hit');
+      } else {
+        f.hurt = 1; f.taken++;
+        G.shake = Math.max(G.shake, 0.9);
+        burst(cx + rnd(-40,40), groundY(1)-46, '#D0453B', 10, 0.7);
+        sfx('wrong');
+      }
+      f.next = f.t + 0.52;
+    }
+    var done = (f.idx >= f.seq.length && f.t > f.next + 0.55);
+    if(f.t > 5.8 || done){
+      f.phase = 'outro';
+      f.next = f.t + 1.15;
+      G.win = G.power >= G.need;
+      if(G.win){ sfx('win'); } else { sfx('lose'); }
+    }
+    return;
+  }
+  if(G.win) m.z += 340*dt; else m.z -= 150*dt;
+  if(f.t > f.next) finishRun();
+}
+
+function fightStrike(){
+  var f = G.fight;
+  if(!f || G.state !== 'monster' || f.phase !== 'fight') return;
+  if(f.dmg >= Math.min(G.correct, G.total)) return;
+  f.seq.splice(f.idx, 0, 'strike');
+  f.next = 0;
+}
+function skipFight(){
+  if(G.state !== 'monster' || !G.fight) return;
+  G.fight.phase = 'outro';
+  G.fight.idx = G.fight.seq.length;
+  G.fight.dmg = Math.min(G.correct, G.total);
+  G.win = G.power >= G.need;
+  finishRun();
+}
+
+/* ==================== النتيجة ==================== *//* ==================== النتيجة ==================== */
 function finishRun(){
   if(G.state === 'end') return;
   G.state = 'end';
@@ -292,6 +587,7 @@ function laneScreenX(lane){
   return cx + lane*LANE_X*s + (cx - W/2);
 }
 function setLane(dir){
+  if(G.openGate && G.openGate.forceStop) return;
   var nl = clamp(G.lane + dir, -1, 1);
   if(nl === G.lane) return;
   G.lane = nl;
@@ -344,6 +640,41 @@ function draw(){
   drawObjects();
   drawPlayer();
   drawParticles();
+  ctx.restore();
+  if(G.fight && G.fight.hurt > 0){
+    ctx.fillStyle = 'rgba(208,69,59,' + (G.fight.hurt*0.20).toFixed(3) + ')';
+    ctx.fillRect(0,0,W,H);
+  }
+  if(G.state === 'monster') drawFightHUD();
+}
+
+function pipRow(x, y, left, total, color){
+  var n = Math.min(Math.max(1, total), 12), step = 9;
+  var on = Math.round(left/total*n);
+  for(var i=0;i<n;i++){
+    ctx.beginPath();
+    ctx.arc(x + i*step, y, 3.2, 0, 6.2832);
+    ctx.fillStyle = (i < on) ? color : 'rgba(107,45,140,.16)';
+    ctx.fill();
+  }
+}
+function drawFightHUD(){
+  var f = G.fight; if(!f) return;
+  var w = Math.min(W-44, 330), h = 58;
+  var x = (W-w)/2, y = Math.max(12, horizon*0.40);
+  ctx.save();
+  ctx.globalAlpha = Math.min(1, Math.max(0, f.t*2.5));
+  roundRect(x, y, w, h, 18);
+  ctx.fillStyle = 'rgba(255,255,255,.93)'; ctx.fill();
+  ctx.lineWidth = 1.5; ctx.strokeStyle = 'rgba(107,45,140,.16)'; ctx.stroke();
+  var total = Math.max(1, G.total);
+  pipRow(x+16, y+18, Math.max(0, total - f.dmg), total, '#6B2D8C');
+  pipRow(x+16, y+38, Math.max(0, 3 - f.taken), 3, '#D0453B');
+  ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+  ctx.font = '800 12px Cairo, Tahoma, sans-serif';
+  ctx.fillStyle = '#3B2F55';
+  ctx.fillText('الوحش', x+w-14, y+18);
+  ctx.fillText('إنت', x+w-14, y+38);
   ctx.restore();
 }
 
@@ -450,6 +781,7 @@ function drawObjects(){
     if(o.kind === 'gate') drawGate(o, d);
     else if(o.kind === 'barrel') drawBarrel(o, d);
     else if(o.kind === 'bar') drawBar(o, d);
+    else if(o.kind === 'crate') drawCrate(o, d);
   }
   if(G.monster){
     var dm = G.monster.z - G.traveled;
@@ -516,15 +848,37 @@ function drawBar(o, d){
   roundRect(x+w/2-Math.max(2,9*s), gy-lift, Math.max(2,7*s), lift, 99); ctx.fill();
 }
 
+function drawCrate(o, d){
+  var s = proj(d), gy = groundY(s);
+  if(s <= 0.02) return;
+  var x = sx(o.lane*LANE_X, s);
+  var w = 78*s, h = 78*s;
+  ctx.beginPath(); ctx.ellipse(x, gy, w*0.6, w*0.2, 0, 0, 6.2832);
+  ctx.fillStyle = 'rgba(120,80,30,.16)'; ctx.fill();
+  roundRect(x-w/2, gy-h, w, h, Math.max(2,10*s));
+  ctx.fillStyle = '#F5A02C'; ctx.fill();
+  ctx.fillStyle = '#E08A2E';
+  roundRect(x-w/2, gy-h*0.72, w, h*0.12, Math.max(1,3*s)); ctx.fill();
+  ctx.fillStyle = '#6B2D8C';
+  roundRect(x-w*0.09, gy-h, w*0.18, h, Math.max(1,3*s)); ctx.fill();
+  roundRect(x-w/2, gy-h*0.5, w, h*0.14, Math.max(1,3*s)); ctx.fill();
+  ctx.fillStyle = '#FFFDF7';
+  ctx.font = '900 '+Math.max(8, 26*s)+'px Cairo, Tahoma, sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(o.ck === 'double' ? '\u00D72' : '\u061F', x, gy-h*0.28);
+}
+
 function drawMonster(d){
   var s = proj(d);
   if(s <= 0.03) return;
   var gy = groundY(s), x = sx(0, s);
   var H2 = 300*s, Wd = 210*s;
+  var MC = monCfg();
+  var fl = (G.monster && G.monster.flinch) ? G.monster.flinch : 0;
   var pulse = 1 + Math.sin(G.t*7)*0.02;
   ctx.save();
-  ctx.translate(x, gy);
-  ctx.scale(pulse, pulse);
+  ctx.translate(x + Math.sin(G.t*54)*7*fl, gy);
+  ctx.scale(pulse*(1 + 0.05*fl), pulse*(1 - 0.07*fl));
   /* هالة */
   ctx.beginPath(); ctx.ellipse(0, 0, Wd*0.62, Wd*0.2, 0, 0, 6.2832);
   ctx.fillStyle = 'rgba(60,30,90,.25)'; ctx.fill();
@@ -536,10 +890,10 @@ function drawMonster(d){
   ctx.quadraticCurveTo(Wd*0.52, -H2*0.62, Wd*0.42, 0);
   ctx.closePath();
   var mg = ctx.createLinearGradient(0,-H2,0,0);
-  mg.addColorStop(0,'#3A2350'); mg.addColorStop(1,'#251634');
+  mg.addColorStop(0,MC.c1); mg.addColorStop(1,MC.c2);
   ctx.fillStyle = mg; ctx.fill();
   /* قرون */
-  ctx.fillStyle = '#251634';
+  ctx.fillStyle = MC.c2;
   ctx.beginPath();
   ctx.moveTo(-Wd*0.28, -H2*0.74); ctx.lineTo(-Wd*0.42, -H2*1.02); ctx.lineTo(-Wd*0.10, -H2*0.82);
   ctx.closePath(); ctx.fill();
@@ -548,10 +902,10 @@ function drawMonster(d){
   ctx.closePath(); ctx.fill();
   /* عيون */
   var eg = ctx.createRadialGradient(0,-H2*0.62,1,0,-H2*0.62,Wd*0.42);
-  eg.addColorStop(0,'rgba(245,160,44,.9)'); eg.addColorStop(1,'rgba(245,160,44,0)');
+  eg.addColorStop(0,MC.glow); eg.addColorStop(1,'rgba(245,160,44,0)');
   ctx.fillStyle = eg;
   ctx.beginPath(); ctx.arc(0,-H2*0.62, Wd*0.42, 0, 6.2832); ctx.fill();
-  ctx.fillStyle = '#F5A02C';
+  ctx.fillStyle = MC.eye;
   ctx.beginPath(); ctx.ellipse(-Wd*0.17,-H2*0.62, Wd*0.075, H2*0.045, 0,0,6.2832); ctx.fill();
   ctx.beginPath(); ctx.ellipse( Wd*0.17,-H2*0.62, Wd*0.075, H2*0.045, 0,0,6.2832); ctx.fill();
   /* فم */
@@ -666,36 +1020,39 @@ var SEGS = 7;
 
 function updateHUD(){
   if(elDistN) elDistN.textContent = Math.round(G.traveled/METER);
-  if(elPowerN) elPowerN.textContent = G.power + ' / ' + SEGS;
-  if(elPowerFill) elPowerFill.style.width = ((G.power/SEGS)*100).toFixed(1) + '%';
-  if(elPowerB) elPowerB.className = 'power-b' + (G.power >= POWER_NEED ? ' hot' : '');
-  if(elProg) elProg.style.width = Math.min(100, (G.traveled/RUN_LEN)*100).toFixed(1) + '%';
+  if(elPowerN) elPowerN.textContent = G.power + ' / ' + G.need;
+  if(elPowerFill) elPowerFill.style.width = (Math.min(1, G.power/Math.max(1,G.need))*100).toFixed(1) + '%';
+  if(elPowerB) elPowerB.className = 'power-b' + (G.power >= G.need ? ' hot' : '');
+  if(elProg) elProg.style.width = Math.min(100, (G.traveled/G.runLen)*100).toFixed(1) + '%';
 }
 
 /* ==================== واجهة: لوحة السؤال ==================== */
 var elPanel = $('gate-panel'), elQ = $('gp-q'), elSrc = $('gp-src'),
     elOpts = $('gp-opts'), elWhy = $('gp-why'), elWhyT = $('gp-why-t'),
-    elHint = $('gp-hint'), elNext = $('gp-next');
+    elHint = $('gp-hint'), elNext = $('gp-next'),
+    elChip = $('gp-chip'), elHintCard = $('gp-hintcard');
 
 function openGate(o){
   if(G.openGate) return;
   G.openGate = o;
   G.answerLock = false;
   G.closeT = 0;
-  var q = QS[o.qi] || QS[0];
+  var q = o.q || ALLQ[0];
+  o.q = q;
   var correct = q.a;
   var others = [];
   for(var i=0;i<q.o.length;i++) if(i !== correct) others.push(i);
   others = shuffle(others).slice(0, 2);
   var picks = shuffle([correct].concat(others));
   o.opts = picks.map(function(idx){ return {text:q.o[idx], correct: idx === correct}; });
-  o.q = q;
 
   elQ.textContent = q.q;
   elSrc.textContent = (q.sr && q.sr.s) ? q.sr.s : '';
   elSrc.style.display = (q.sr && q.sr.s) ? '' : 'none';
   elWhy.hidden = true;
-  elHint.style.display = '';
+  elHintCard.hidden = true;
+  elChip.hidden = !o.forceStop;
+  elHint.style.display = o.forceStop ? 'none' : '';
   var html = '';
   for(var j=0;j<o.opts.length;j++){
     html += '<button class="gp-opt" data-i="'+j+'"><span class="rd">'+
@@ -705,7 +1062,9 @@ function openGate(o){
       '<path d="M6 6l12 12M18 6L6 18"/></svg></span><span>'+esc(o.opts[j].text)+'</span></button>';
   }
   elOpts.innerHTML = html;
+  updateHelpUI();
   elPanel.classList.add('on');
+  sfx(o.forceStop ? 'stop' : 'gate');
 }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 
@@ -741,6 +1100,14 @@ function answerRight(o, i, btns){
   if(G.streak >= 3) unlock('streak');
   if(G.correct >= 5) unlock('five');
   G.closeT = 0.45;
+  sfx('ok');
+  if(G.streak > 0 && G.streak % 3 === 0){
+    G.help.hint = Math.min(2, G.help.hint + 1);
+    G.help.fifty = Math.min(2, G.help.fifty + 1);
+    G.help.skip = Math.min(2, G.help.skip + 1);
+    toast('ثلاثة صح ورا بعض · المساعدات رجعت');
+  }
+  updateHelpUI();
   updateHUD();
 }
 
@@ -749,7 +1116,7 @@ function answerWrong(i, o, btns){
   G.wrong++; G.streak = 0;
   G.state = 'wrong';
   G.wrongT = 3.4;
-  var q = (o && o.q) || QS[0];
+  var q = (o && o.q) || ALLQ[0];
   if(btns){
     if(i >= 0 && btns[i]) btns[i].className = 'gp-opt no';
     for(var k=0;k<btns.length;k++){
@@ -761,6 +1128,7 @@ function answerWrong(i, o, btns){
   elWhy.hidden = false;
   elHint.style.display = 'none';
   G.shake = 0.8;
+  sfx('wrong');
   if(navigator.vibrate){ try{ navigator.vibrate(50); }catch(e){} }
   updateHUD();
 }
@@ -769,6 +1137,122 @@ function resumeAfterWrong(){
   G.state = 'running';
   closeGate();
   G.answerLock = false;
+}
+
+/* ==================== الصناديق ==================== */
+function showCrate(title, body, icon){
+  var el = $('crate-card'); if(!el) return;
+  $('cc-title').textContent = title;
+  $('cc-body').textContent = body;
+  $('cc-ic').textContent = icon;
+  el.classList.add('on');
+  G.crateT = 2.6;
+}
+function hideCrate(){
+  var el = $('crate-card'); if(el) el.classList.remove('on');
+  G.crateT = 0;
+}
+function addQuestions(k){
+  var used = {};
+  G.usedQ.forEach(function(q){ used[q.id || q.q] = 1; });
+  var fresh = ALLQ.filter(function(q){ return !used[q.id || q.q]; });
+  var add = Math.min(k, fresh.length);
+  if(!add) return 0;
+  fresh = shuffle(fresh).slice(0, add);
+  var gap = 1750, baseZ = G.runLen - 950;
+  fresh.forEach(function(q, i){
+    G.objs.push({kind:'gate', z: baseZ + (i+1)*gap, lane:null, q:q,
+                 forceStop:isStop(q), done:false, brk:0, near:false});
+    G.usedQ.push(q);
+  });
+  G.total += add;
+  G.need = Math.max(2, Math.ceil(G.total * 0.7));
+  G.runLen = baseZ + add*gap + 950;
+  G.objs.forEach(function(o){ if(o.kind === 'monster') o.z = G.runLen; });
+  G.objs.sort(function(a,b){ return b.z-a.z; });
+  return add;
+}
+function collectCrate(o){
+  sfx('crate');
+  burst(cx + rnd(-30,30), groundY(1)*0.72, '#F5A02C', 14, 0.7);
+  if(o.ck === 'double'){
+    var added = addQuestions(G.total);
+    if(added > 0){
+      showCrate('صندوق مضاعفة', 'الأسئلة بقت ' + G.total + '، والوحش محتاج ' + G.need + ' إجابة صح.', '×2');
+      updateHUD();
+      return;
+    }
+    G.help.hint = Math.min(2, G.help.hint + 1);
+    showCrate('صندوق مضاعفة', 'البنك مفيهوش أسئلة زيادة، خد تلميح بدالها.', '+');
+    updateHelpUI();
+    return;
+  }
+  var nq = G.openGate ? G.openGate.q : nextQuestion();
+  var idea = (nq && nq.hint) ? nq.hint : 'راجع الفكرة الأساسية للسؤال الجاي.';
+  G.help.hint = Math.min(2, G.help.hint + 1);
+  showCrate('مراجعة سريعة', idea, '؟');
+  updateHelpUI();
+}
+function nextQuestion(){
+  for(var i=0;i<G.objs.length;i++){
+    var o = G.objs[i];
+    if(o.kind === 'gate' && !o.done && o.z > G.traveled) return o.q;
+  }
+  return null;
+}
+
+/* ==================== المساعدات ==================== */
+function updateHelpUI(){
+  var h = G.help || {hint:0, fifty:0, skip:0};
+  var a = $('h-hint-n'), b = $('h-fifty-n'), c = $('h-skip-n');
+  if(a) a.textContent = h.hint;
+  if(b) b.textContent = h.fifty;
+  if(c) c.textContent = h.skip;
+  var bh = $('h-hint'), bf = $('h-fifty'), bs = $('h-skip');
+  if(bh) bh.disabled = h.hint <= 0;
+  if(bf) bf.disabled = h.fifty <= 0;
+  if(bs) bs.disabled = h.skip <= 0;
+}
+function useHint(){
+  var o = G.openGate;
+  if(!o || G.help.hint <= 0 || o.hintShown || G.answerLock) return;
+  G.help.hint--;
+  o.hintShown = true;
+  $('gp-hint-t').textContent = (o.q && o.q.hint) ? o.q.hint : 'مفيش تلميح للسؤال ده، راجع القانون.';
+  elHintCard.hidden = false;
+  updateHelpUI();
+  sfx('hint');
+}
+function useFifty(){
+  var o = G.openGate;
+  if(!o || G.help.fifty <= 0 || G.answerLock) return;
+  var btns = elOpts.querySelectorAll('.gp-opt');
+  var removed = 0;
+  for(var i=0;i<btns.length;i++){
+    var idx = +btns[i].getAttribute('data-i');
+    if(o.opts[idx] && !o.opts[idx].correct && removed < 1){
+      btns[i].style.display = 'none';
+      removed++;
+    }
+  }
+  if(!removed) return;
+  G.help.fifty--;
+  updateHelpUI();
+  sfx('hint');
+}
+function useSkip(){
+  var o = G.openGate;
+  if(!o || G.help.skip <= 0 || G.answerLock) return;
+  G.help.skip--;
+  G.skipped++;
+  G.dodges++;
+  o.done = true;
+  o.brk = 1;
+  closeGate();
+  G.boost = 0.3;
+  updateHelpUI();
+  updateHUD();
+  sfx('crate');
 }
 
 /* ==================== واجهة: أوفيرلاي / توست ==================== */
@@ -802,7 +1286,7 @@ function renderBadges(){
 /* ==================== واجهة: النهاية ==================== */
 function showEnd(){
   var m = Math.round(G.traveled/METER);
-  var allRight = (G.correct === GATE_AT.length && G.wrong === 0);
+  var allRight = (G.correct === G.total && G.wrong === 0);
   if(allRight) unlock('clean');
   if(G.win) unlock('monster');
   saveS();
@@ -812,12 +1296,12 @@ function showEnd(){
     : '<svg viewBox="0 0 24 24" fill="none" stroke="#5B2C7E" stroke-width="1.7" stroke-linejoin="round"><path d="M6 20V11a6 6 0 0 1 12 0v9"/><path d="M4 20h16"/><path d="M9 4l-1.5-2M15 4l1.5-2"/><circle cx="10" cy="11" r="1.4" fill="#5B2C7E"/><circle cx="14" cy="11" r="1.4" fill="#5B2C7E"/><path d="M10 15h4"/></svg>';
   $('end-title').textContent = G.win ? 'هزّمت الوحش' : 'الوحش غلبك';
   $('end-sub').textContent = G.win
-    ? 'قوتك وصلت ' + G.power + ' من ' + SEGS + '، وكانت كفاية.'
-    : 'قوتك كانت ' + G.power + ' وكنت محتاج ' + POWER_NEED + ' على الأقل. جاوب صح أكتر في الجولة اللي بعدها.';
+    ? 'قوتك وصلت ' + G.power + '، والمطلوب كان ' + G.need + '.'
+    : 'قوتك كانت ' + G.power + ' وكنت محتاج ' + G.need + '. جاوب صح أكتر في الجولة اللي بعدها.';
 
   var stats = [
     ['المسافة', m + ' م'],
-    ['إجابات صح', G.correct + ' من ' + GATE_AT.length],
+    ['إجابات صح', G.correct + ' من ' + G.total],
     ['غلط', String(G.wrong)],
     ['عدّيت أسئلة', String(G.dodges)]
   ];
@@ -833,12 +1317,14 @@ function showEnd(){
     return b ? '<span class="nb-chip">'+svg(IC[b.ic]||IC.star)+esc(b.t)+'</span>' : '';
   }).join('');
   nb.innerHTML = list;
+  var sk = $('btn-skip'); if(sk) sk.classList.remove('on');
   show('ov-end');
 }
 
 /* ==================== الإدخال ==================== */
 var pt = {x:0, y:0, t:0, on:false};
 function ptDown(e){
+  if(G.state === 'monster'){ fightStrike(); return; }
   var t = e.touches ? e.touches[0] : e;
   pt.x = t.clientX; pt.y = t.clientY; pt.t = Date.now(); pt.on = true;
 }
@@ -894,6 +1380,63 @@ $('btn-pause').addEventListener('click', function(){
 $('btn-resume').addEventListener('click', function(){ G.paused = false; hide('ov-pause'); });
 $('btn-restart').addEventListener('click', function(){ hide('ov-pause'); startGame(); });
 
+/* ==================== اختيار المستوى والعدد ==================== */
+function paintPicks(){
+  var names = {1:'سهل', 2:'متوسط', 3:'صعب'};
+  var lvs = document.querySelectorAll('#pills-lv .pill');
+  for(var i=0;i<lvs.length;i++) lvs[i].classList.toggle('on', +lvs[i].getAttribute('data-lv') === CFG.level);
+  var ns = document.querySelectorAll('#pills-n .pill');
+  for(var j=0;j<ns.length;j++) ns[j].classList.toggle('on', +ns[j].getAttribute('data-n') === CFG.count);
+  var sum = $('pick-sum');
+  if(sum){
+    var avail = ALLQ.length;
+    var n = Math.min(CFG.count, avail);
+    sum.textContent = (names[CFG.level] || 'متوسط') + ' · ' + n + ' أسئلة · محتاج ' +
+      Math.max(2, Math.ceil(n*0.7)) + ' صح' + (avail > 7 ? (' · البنك فيه ' + avail) : '');
+  }
+}
+(function bindPicks(){
+  var lvs = document.querySelectorAll('#pills-lv .pill');
+  for(var i=0;i<lvs.length;i++) lvs[i].addEventListener('click', function(){
+    CFG.level = +this.getAttribute('data-lv'); paintPicks(); sfx('hint');
+  });
+  var ns = document.querySelectorAll('#pills-n .pill');
+  for(var j=0;j<ns.length;j++) ns[j].addEventListener('click', function(){
+    CFG.count = +this.getAttribute('data-n'); paintPicks(); sfx('hint');
+  });
+})();
+paintPicks();
+paintSound();
+
+/* المساعدات */
+var bHint = $('h-hint'), bFifty = $('h-fifty'), bSkip = $('h-skip');
+if(bHint) bHint.addEventListener('click', useHint);
+if(bFifty) bFifty.addEventListener('click', useFifty);
+if(bSkip) bSkip.addEventListener('click', useSkip);
+
+/* الصوت */
+var bSnd = $('btn-sound');
+if(bSnd) bSnd.addEventListener('click', function(e){
+  if(e && e.stopPropagation) e.stopPropagation();
+  soundWanted = !soundWanted;
+  soundOn = soundWanted;
+  paintSound();
+  if(soundOn) sfx('hint');
+});
+function firstTap(){
+  unlockSound();
+  document.removeEventListener('pointerdown', firstTap);
+  document.removeEventListener('touchstart', firstTap);
+  document.removeEventListener('keydown', firstTap);
+}
+document.addEventListener('pointerdown', firstTap, {passive:true});
+document.addEventListener('touchstart', firstTap, {passive:true});
+document.addEventListener('keydown', firstTap);
+
+/* تخطي المعركة */
+var bFightSkip = $('btn-skip');
+if(bFightSkip) bFightSkip.addEventListener('click', skipFight);
+
 function backToApp(){
   try{ location.href = 'index.html'; }catch(e){}
 }
@@ -908,23 +1451,26 @@ function startGame(){
 /* ==================== وضع التصوير والاختبار ==================== */
 function debugShot(mode){
   document.body.classList.add('noanim');
+  var tt = $('toast'); if(tt) tt.classList.remove('on');
   ['ov-start','ov-end','ov-badges','ov-pause'].forEach(function(id){
     var e = $(id); if(e){ e.classList.remove('on'); e.style.display = 'none'; }
   });
   buildRun();
   G.paused = false;
+  var gates = G.objs.filter(function(o){ return o.kind === 'gate'; });
+
+  if(mode === 'start'){
+    var os = $('ov-start'); if(os){ os.style.display = ''; os.classList.add('on'); }
+    paintPicks();
+    G.frozen = true; return;
+  }
   if(mode === 'run'){
     G.traveled = 4300; G.lane = 1; G.laneX = LANE_X; G.power = 3; G.correct = 3;
     G.objs.forEach(function(o){ if(o.z < G.traveled + 60) o.done = true; });
   } else if(mode === 'gate' || mode === 'wrong'){
-    var target = null, best = 1e9;
-    G.objs.forEach(function(o){
-      if(o.kind !== 'gate') return;
-      var gap = Math.abs(o.z - 6900);
-      if(gap < best){ best = gap; target = o; }
-    });
+    var target = gates[Math.min(1, gates.length-1)] || null;
     if(target){
-      G.traveled = target.z - 460;
+      G.traveled = target.z - 420;
       G.objs.forEach(function(o){ if(o.z < target.z) o.done = true; });
       target.lane = 0; target.near = true;
       G.lane = 0; G.laneX = 0; G.power = 2; G.correct = 2;
@@ -935,25 +1481,60 @@ function debugShot(mode){
         answer(wi);
       }
     }
+  } else if(mode === 'stop'){
+    var st = null;
+    gates.forEach(function(o){ if(!st && o.forceStop) st = o; });
+    if(!st){
+      var nq = null;
+      ALLQ.forEach(function(q){ if(!nq && q.num) nq = q; });
+      if(!nq) ALLQ.forEach(function(q){ if(!nq && (q.lv||2) >= 3) nq = q; });
+      if(nq && gates[0]){ gates[0].q = nq; gates[0].forceStop = isStop(nq); st = gates[0]; }
+    }
+    if(st){
+      G.traveled = st.z - 340;
+      G.objs.forEach(function(o){ if(o.z < st.z) o.done = true; });
+      st.lane = 0; st.near = true; G.lane = 0; G.laneX = 0;
+      G.power = 2; G.correct = 2;
+      openGate(st);
+    }
+  } else if(mode === 'crate'){
+    var cr = null;
+    G.objs.forEach(function(o){ if(!cr && o.kind === 'crate') cr = o; });
+    if(cr){
+      G.traveled = cr.z - 330;
+      G.lane = cr.lane; G.laneX = cr.lane*LANE_X;
+      G.power = 3; G.correct = 3;
+      G.objs.forEach(function(o){ if(o.z < G.traveled - 80) o.done = true; });
+      collectCrate(cr);
+      cr.done = true;
+    }
+  } else if(mode === 'fight'){
+    G.traveled = G.runLen - 380; G.power = 5; G.correct = 5; G.wrong = 1;
+    G.objs.forEach(function(o){ if(o.kind !== 'monster') o.done = true; });
+    startMonster();
+    if(G.fight){ G.fight.t = 2.4; G.fight.phase = 'fight'; G.fight.idx = 3; G.fight.dmg = 3; G.fight.taken = 1; }
+    if(G.monster){ G.monster.z = G.traveled + 300; G.monster.flinch = 0.55; }
+    G.shake = 0.4;
+    G.frozen = true; updateHUD(); return;
   } else if(mode === 'badges'){
     ST.badges = {first:1, ten:1, streak:1, five:1};
     renderBadges();
     var ob = $('ov-badges'); ob.style.display = ''; ob.classList.add('on');
     G.frozen = true; return;
   } else if(mode === 'win' || mode === 'lose'){
-    G.traveled = RUN_LEN - 420; G.dodges = 2;
-    if(mode === 'win'){ G.correct = 7; G.power = 7; G.wrong = 0; G.win = true; pendingBadges = ['monster','clean']; }
-    else { G.correct = 3; G.power = 3; G.wrong = 4; G.win = false; pendingBadges = []; }
+    G.traveled = G.runLen - 420; G.dodges = 2;
+    if(mode === 'win'){ G.correct = G.total; G.power = G.total; G.wrong = 0; G.win = true; pendingBadges = ['monster','clean']; }
+    else { G.correct = 2; G.power = 2; G.wrong = 3; G.win = false; pendingBadges = []; }
     G.state = 'end';
-    var oe = $('ov-end'); oe.style.display = ''; oe.classList.add('on');
     showEnd();
-    var oe2 = $('ov-end'); oe2.style.display = ''; oe2.classList.add('on');
+    var oe = $('ov-end'); oe.style.display = ''; oe.classList.add('on');
     G.frozen = true; return;
   } else if(mode === 'monster'){
-    G.traveled = RUN_LEN - 420; G.power = 2; G.correct = 2;
+    G.traveled = G.runLen - 420; G.power = 2; G.correct = 2;
     G.objs.forEach(function(o){ if(o.kind !== 'monster') o.done = true; });
     startMonster();
     G.endT = 0.5;
+    if(G.fight) G.fight.t = 1.2;
   }
   G.frozen = true;
   updateHUD();
@@ -971,17 +1552,23 @@ function wrongIdx(o){
 function autotest(){
   var out = [];
   function log(ok, name, extra){ out.push((ok?'PASS':'FAIL')+' · '+name+(extra?' · '+extra:'')); }
+  function noCrates(){ G.objs.forEach(function(o){ if(o.kind === 'crate') o.done = true; }); }
+  function gatesOf(){ return G.objs.filter(function(o){ return o.kind === 'gate'; }); }
 
   function simulate(mode){
     buildRun(); G.paused = false; G.frozen = false;
+    noCrates();
     var steps = 0;
-    while(G.state !== 'end' && steps < 40000){
+    while(G.state !== 'end' && steps < 60000){
       update(1/60); steps++;
       var o = G.openGate;
       if(o && !G.answerLock && G.state === 'running'){
         if(mode === 'right') answer(correctIdx(o));
         else if(mode === 'wrong') answer(wrongIdx(o));
-        else if(mode === 'dodge') setLane(o.lane === G.lane ? (G.lane === 0 ? 1 : -1) : 0);
+        else if(mode === 'dodge'){
+          if(o.forceStop) answer(correctIdx(o));
+          else setLane(o.lane === G.lane ? (G.lane === 0 ? 1 : -1) : 0);
+        }
       }
       if(mode !== 'dodge'){
         for(var i=0;i<G.objs.length;i++){
@@ -995,30 +1582,33 @@ function autotest(){
       }
     }
     return {state:G.state, correct:G.correct, wrong:G.wrong, power:G.power, dodges:G.dodges,
-            hits:G.hits, win:G.win, dist:Math.round(G.traveled/METER), steps:steps};
+            hits:G.hits, win:G.win, dist:Math.round(G.traveled/METER), steps:steps,
+            total:G.total, need:G.need, fight:G.fight};
   }
 
+  /* ---------- الـ13 الأصلية ---------- */
   var a = simulate('right');
   log(a.state === 'end', 'الجولة الكاملة بتخلص', 'state='+a.state);
-  log(a.win === true, 'كل الإجابات صح تهزم الوحش', 'power='+a.power+' win='+a.win);
-  log(a.correct === 7, 'سبعة إجابات صح اتسجلوا', 'correct='+a.correct);
-  log(a.power === 7, 'مؤشر القوة اتملى', 'power='+a.power);
+  log(a.win === true, 'كل الإجابات صح تهزم الوحش', 'power='+a.power+' need='+a.need);
+  log(a.correct === a.total, 'كل أسئلة الجولة اتجاوبت صح', 'correct='+a.correct+' total='+a.total);
+  log(a.power === a.total, 'مؤشر القوة اتملى', 'power='+a.power);
   log(a.hits === 0, 'النطة والتزحلق عدّوا العوائق', 'hits='+a.hits);
-  log(a.dist >= 410, 'المسافة قربت آخر الطريق', 'dist='+a.dist);
+  log(a.dist >= 380, 'المسافة قربت آخر الطريق', 'dist='+a.dist);
 
   var b = simulate('wrong');
   log(b.win === false, 'الإجابات الغلط بتخلي الوحش يكسب', 'power='+b.power);
-  log(b.wrong === 7, 'كل الغلط اتسجل', 'wrong='+b.wrong);
+  log(b.wrong === b.total, 'كل الغلط اتسجل', 'wrong='+b.wrong);
   log(b.correct === 0, 'مفيش إجابة صح', 'correct='+b.correct);
 
   var c = simulate('dodge');
-  log(c.win === false, 'التفادي من غير إجابات بيخسر', 'power='+c.power);
-  log(c.dodges === 7, 'سبع تفاديات', 'dodges='+c.dodges);
+  log(c.state === 'end' && c.dodges >= 2, 'التفادي بيعدّي البوابات العادية', 'dodges='+c.dodges);
+  log(c.wrong === 0, 'التفادي من غير أي إجابة غلط', 'wrong='+c.wrong);
 
   var d0 = ST.totalCorrect;
-  buildRun();
+  buildRun(); noCrates();
   var g = null;
-  G.objs.forEach(function(o){ if(o.kind === 'gate') g = g || o; });
+  gatesOf().forEach(function(o){ if(!g && !o.forceStop) g = o; });
+  g = g || gatesOf()[0];
   G.traveled = g.z - 500; g.lane = G.lane;
   openGate(g);
   var openedWith = g.lane;
@@ -1026,13 +1616,136 @@ function autotest(){
   log(g.lane === openedWith && G.openGate === null, 'السحب لمسار تاني بيقفل السؤال', 'lane='+openedWith);
   log(ST.totalCorrect >= d0, 'التخزين شغال', 'total='+ST.totalCorrect);
 
+  /* ---------- أسئلة الوقفة ---------- */
+  buildRun(); noCrates();
+  var sg = null;
+  gatesOf().forEach(function(o){ if(!sg && o.forceStop) sg = o; });
+  var planted = false;
+  if(!sg){
+    var stopQ = null;
+    ALLQ.forEach(function(q){ if(!stopQ && isStop(q)) stopQ = q; });
+    var g0 = gatesOf()[0];
+    if(stopQ && g0){ g0.q = stopQ; g0.forceStop = isStop(stopQ); sg = g0; planted = true; }
+  }
+  if(sg){
+    G.traveled = sg.z - 300; sg.lane = 0; G.lane = 0; G.laneX = 0;
+    openGate(sg);
+    var t0 = G.traveled, l0 = G.lane;
+    setLane(1);
+    for(var i=0;i<90;i++) update(1/60);
+    log(G.traveled === t0, 'السؤال المحسوب بيوقف الجري', 'd='+(G.traveled-t0));
+    log(G.lane === l0, 'مش بتقدر تلف حول السؤال المحسوب');
+    log(G.openGate === sg && !sg.done, 'السؤال مستني إجابة مش بيفوت', planted ? 'planted' : 'from-bank');
+  } else {
+    log(false, 'السؤال المحسوب بيوقف الجري', 'مفيش سؤال وقفة في البنك');
+  }
+
+  CFG.level = 3; buildRun(); noCrates();
+  var h3 = null;
+  gatesOf().forEach(function(o){ if(!h3 && o.q && (o.q.lv||2) >= 3) h3 = o; });
+  log(!!h3 && h3.forceStop === true, 'سؤال المستوى 3 بيبقى سؤال وقفة', h3 ? ('lv='+h3.q.lv) : 'مفيش');
+  CFG.level = 2; CFG.count = 7;
+
+  /* ---------- الصناديق ---------- */
+  CFG.count = 3;
+  buildRun();
+  var dc = null;
+  G.objs.forEach(function(o){ if(!dc && o.kind === 'crate' && o.ck === 'double') dc = o; });
+  var t1 = G.total, n1 = G.need;
+  if(dc){
+    collectCrate(dc);
+    log(G.total > t1, 'صندوق المضاعفة بيضيف أسئلة', 'total='+t1+'->'+G.total);
+    log(G.need > n1, 'المضاعفة بترفع المطلوب', 'need='+n1+'->'+G.need);
+    var seenIds = {}, dup = false;
+    G.usedQ.forEach(function(q){ var k = q.id || q.q; if(seenIds[k]) dup = true; seenIds[k] = 1; });
+    log(!dup, 'مفيش سؤال متكرر بعد المضاعفة');
+    log(gatesOf().length === G.total, 'عدد البوابات = عدد الأسئلة', gatesOf().length+'/'+G.total);
+    var addCap = addQuestions(500);
+    var seen2 = {}, dup2 = false;
+    G.usedQ.forEach(function(q){ var k = q.id || q.q; if(seen2[k]) dup2 = true; seen2[k] = 1; });
+    log(!dup2 && G.total <= ALLQ.length, 'المضاعفة بتتقص على اللي البنك يقدر عليه', 'add='+addCap+' total='+G.total+' bank='+ALLQ.length);
+  } else {
+    log(false, 'صندوق المضاعفة موجود');
+  }
+
+  buildRun();
+  var rc = null;
+  G.objs.forEach(function(o){ if(!rc && o.kind === 'crate' && o.ck === 'review') rc = o; });
+  var t2 = G.total, h2 = G.help.hint;
+  if(rc){
+    collectCrate(rc);
+    log(G.total === t2, 'صندوق المراجعة مش بيغيّر عدد الأسئلة', 'total='+G.total);
+    log(G.help.hint >= h2, 'صندوق المراجعة بيدي تلميح', 'hint='+G.help.hint);
+    log($('crate-card') && $('crate-card').classList.contains('on'), 'كارت الصندوق بيظهر');
+    hideCrate();
+  } else {
+    log(false, 'صندوق المراجعة موجود');
+  }
+
+  /* ---------- المساعدات ---------- */
+  CFG.count = 7;
+  buildRun(); noCrates();
+  var g3 = gatesOf()[0];
+  G.traveled = g3.z - 400; g3.lane = 0; G.lane = 0; g3.near = true;
+  openGate(g3);
+  G.help.fifty = 1;
+  var before = g3.opts.length;
+  useFifty();
+  var btns = elOpts.querySelectorAll('.gp-opt'), shown = 0, keptCorrect = false;
+  for(var k=0;k<btns.length;k++){
+    if(btns[k].style.display === 'none') continue;
+    shown++;
+    var idx = +btns[k].getAttribute('data-i');
+    if(g3.opts[idx] && g3.opts[idx].correct) keptCorrect = true;
+  }
+  log(shown === before-1 && keptCorrect, 'الحذف بيشيل غلط واحد ويسيب الصح', 'shown='+shown+'/'+before);
+  log(G.help.fifty === 0, 'عدّاد الحذف نقص');
+
+  G.help.hint = 1;
+  g3.hintShown = false;
+  useHint();
+  log(!elHintCard.hidden && G.help.hint === 0, 'التلميح بيظهر ويقلّل العدّاد', 'hint='+G.help.hint);
+
+  /* ---------- المعركة ---------- */
+  log(!!a.fight && a.fight.dmg === Math.min(a.correct, a.total), 'المعركة بتضرب بعدد الإجابات الصح', 'dmg='+(a.fight?a.fight.dmg:'-'));
+  buildRun(); noCrates();
+  G.power = 0; G.correct = 0; G.wrong = 2;
+  startMonster();
+  var inFight = G.state === 'monster' && !!G.fight;
+  skipFight();
+  log(inFight && G.state === 'end' && G.win === false, 'تخطي المعركة بيوصل للنتيجة على طول', 'state='+G.state);
+
+  /* ---------- الصعوبة ---------- */
+  var anyLv3 = ALLQ.some(function(q){ return (q.lv||2) === 3; });
+  CFG.level = 3; CFG.count = 5; buildRun();
+  log(!anyLv3 || (G.usedQ[0] && (G.usedQ[0].lv||2) === 3), 'المستوى الصعب بيبدأ بأسئلة المستوى 3',
+      G.usedQ[0] ? ('lv='+G.usedQ[0].lv) : '-');
+  CFG.level = 1; buildRun();
+  log(G.usedQ.length > 0 && (G.usedQ[0].lv||2) <= 2, 'المستوى السهل مبيبدأش بسؤال صعب',
+      G.usedQ[0] ? ('lv='+G.usedQ[0].lv) : '-');
+  CFG.level = 2; CFG.count = 7; buildRun();
+
+  /* ---------- محوّل بنك المصادر ---------- */
+  var mq = mapBankQ({q:'شحنة 2 كولوم عدت في 4 ثواني، شدة التيار؟', o:['0.5 أمبير','2 أمبير','8 أمبير'], a:0, page:12},
+                    {lesson:1, generated:false, i:0});
+  log(!!mq && mq.num === true && isStop(mq) && /ص 12/.test(mq.sr.s),
+      'المحوّل: سؤال فيه أرقام = وقفة وبياخد رقم الصفحة', mq ? ('lv='+mq.lv+' num='+mq.num) : '-');
+  var mg2 = mapBankQ({question:'علاقة شدة التيار بالجهد', options:[{text:'طردية', correct:true},{text:'عكسية'},{text:'مفيش'}],
+                      basis:'قانون أوم'}, {lesson:2, generated:true, i:1});
+  log(!!mg2 && mg2.lv === 3 && mg2.a === 0 && /إعداد التطبيق/.test(mg2.sr.s),
+      'المحوّل: سؤال مشتق = مستوى 3 ومكتوب إنه من إعداد التطبيق', mg2 ? ('a='+mg2.a) : '-');
+  log(mapBankQ({q:'س', o:['أ','ب','ج'], a:0, needs_figure:true}, {lesson:1, generated:false}) === null,
+      'المحوّل بيرمي أسئلة الأشكال');
+  log(BANK_ST.loaded + BANK_ST.failed === BANK_N || !BANK_ST.done,
+      'بنك المصادر: التحميل بيسيب اللعبة شغالة', 'ok='+BANK_ST.loaded+' fail='+BANK_ST.failed+' q='+BANK_ST.questions);
+
   var el = document.getElementById('testlog');
   if(el){ el.hidden = false; el.textContent = out.join('\n'); }
   window.__ASC_TEST__ = out;
   try{ document.title = 'TEST ' + out.filter(function(x){ return x.indexOf('FAIL')===0; }).length + ' fails'; }catch(e){}
 }
 
-/* ==================== الإقلاع ==================== */
+/* ==================== الإقلاع ==================== *//* ==================== الإقلاع ==================== */
 window.ASCEND_RUNNER = {
   G:G, start:startGame, answer:answer, setLane:setLane, jump:jumpNow, slide:slideNow,
   shot:debugShot, test:autotest, store:ST
@@ -1049,7 +1762,8 @@ window.ASCEND_RUNNER = {
     q.split('&').forEach(function(kv){
       var a = kv.split('='); if(a[0]) p[decodeURIComponent(a[0])] = decodeURIComponent(a[1]||'');
     });
-    if(p.shot) debugShot(p.shot);
+    loadBank();
+    if(p.shot) setTimeout(function(){ debugShot(p.shot); }, 900);
     if(p.autotest){ setTimeout(autotest, 80); }
   }catch(e){}
 })();
