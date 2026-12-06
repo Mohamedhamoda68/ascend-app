@@ -1,0 +1,47 @@
+{
+ "lesson": "ph|1|2",
+ "title": "الدرس الثالث: القوة المغناطيسية والعزم",
+ "document_name": "شرح ASCEND — القوة المغناطيسية والعزم · فيزياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "ملف صوتي (بكرة) في قرص صلب",
+   "src": "media/ph/2-3/hdd-actuator.jpg",
+   "credit": {
+    "file": "Actuator arm assembly of a hard disk drive.jpg",
+    "author": "Mk2010",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Actuator_arm_assembly_of_a_hard_disk_drive.jpg"
+   },
+   "caption": "ملف صغير (بكرة صوتية) جوه مجال مغناطيسي قوي في قرص صلب: القوة على الملف هي اللي بتحرّك ذراع القراءة والكتابة بسرعة ودقة."
+  },
+  {
+   "type": "image",
+   "label": "كابلات ضغط عالي متوازية",
+   "src": "media/ph/2-3/parallel-cables.jpg",
+   "credit": {
+    "file": "Transition tower from overhead power line to underground cable 01.jpg",
+    "author": "Novoklimov",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Transition_tower_from_overhead_power_line_to_underground_cable_01.jpg"
+   },
+   "caption": "كابلات خطوط الضغط العالي ماشية متوازية: كل كابل فيه تيار، والتيار في كابل بيأثر بقوة مغناطيسية على الكابل اللي جنبه."
+  },
+  {
+   "type": "image",
+   "label": "موتور مفتوح: استاتور وعضو دوّار",
+   "src": "media/ph/2-3/motor-stator-rotor.jpg",
+   "credit": {
+    "file": "Yauza 209 (motor) stator and rotor mated together.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Yauza_209_(motor)_stator_and_rotor_mated_together.jpg"
+   },
+   "caption": "موتور حقيقي مفتوح: عضو ثابت (استاتور) بملفاته حوالين عضو دوّار — العزم على الملفات هو اللي بيلف العضو الدوّار."
+  }
+ ],
+ "note": "3 صور حقيقية: صورتين CC0 وواحدة CC BY 4.0، والمؤلف والرخصة ورابط صفحة الملف مسجلين لكل صورة. الرسمان التوضيحيان (اتجاه القوة، والعزم على ملف) SVG مرسومان، مش صور."
+}
