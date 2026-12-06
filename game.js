@@ -5,7 +5,7 @@
 'use strict';
 
 var canvas = document.getElementById('game-canvas');
-if(!canvas){ installLauncher(); return; }
+if(!canvas) return;
 
 /* ==================== الأسئلة ==================== */
 var QS = (window.ASCEND_RUNNER_Q || []).filter(function(q){
@@ -1030,65 +1030,6 @@ function autotest(){
   if(el){ el.hidden = false; el.textContent = out.join('\n'); }
   window.__ASC_TEST__ = out;
   try{ document.title = 'TEST ' + out.filter(function(x){ return x.indexOf('FAIL')===0; }).length + ' fails'; }catch(e){}
-}
-
-/* ==================== مدخل اللعبة في التطبيق ==================== */
-function installLauncher(){
-  if(window.__ASC_RUNNER_LAUNCH__) return;
-  window.__ASC_RUNNER_LAUNCH__ = true;
-
-  var CSS = '.asc-game-entry{display:flex;align-items:center;gap:12px;text-decoration:none;'+
-    'background:linear-gradient(135deg,#6B2D8C 0%,#5B2C7E 100%);border-radius:22px;padding:15px 16px;'+
-    'margin:0 0 14px;color:#fff;box-shadow:0 16px 32px -20px rgba(75,31,99,.8);position:relative;overflow:hidden}'+
-    '.asc-game-entry:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;'+
-    'background:rgba(255,255,255,.09);left:-50px;top:-60px}'+
-    '.asc-game-entry .age-ic{flex:0 0 42px;width:42px;height:42px;border-radius:14px;background:#F5A02C;'+
-    'display:grid;place-items:center;font-size:15px;color:#3A2010}'+
-    '.asc-game-entry .age-tx{flex:1;min-width:0;text-align:right}'+
-    '.asc-game-entry .age-tx b{display:block;font-size:16px;font-weight:900;margin-bottom:2px;color:#fff}'+
-    '.asc-game-entry .age-tx span{display:block;font-size:11px;font-weight:700;color:rgba(255,255,255,.82);line-height:1.5}'+
-    '.asc-game-entry .age-go{flex:0 0 auto;background:#F5A02C;color:#3A2010;font-size:12.5px;font-weight:900;'+
-    'padding:9px 16px;border-radius:99px}';
-
-  function injectStyle(){
-    if(document.getElementById('asc-runner-style')) return;
-    var s = document.createElement('style');
-    s.id = 'asc-runner-style';
-    s.textContent = CSS;
-    document.head.appendChild(s);
-  }
-
-  function entry(){
-    var main = document.getElementById('main');
-    if(!main || document.getElementById('asc-game-entry')) return;
-    var a = document.createElement('a');
-    a.id = 'asc-game-entry';
-    a.className = 'asc-game-entry';
-    a.href = 'game.html?v=1';
-    a.innerHTML = '<div class="age-ic">▶</div><div class="age-tx"><b>مطاردة التيار</b>'+
-      '<span>اجرِ وجاوب، وقوّي نفسك قبل الوحش</span></div><div class="age-go">العب</div>';
-    main.insertBefore(a, main.firstChild);
-  }
-
-  function wrap(){
-    if(!window.TOOLS || !window.TOOLS.cards || window.TOOLS.cards.__ascWrapped) return false;
-    var orig = window.TOOLS.cards;
-    var w = function(){
-      var r = orig.apply(this, arguments);
-      try{ entry(); }catch(e){}
-      return r;
-    };
-    w.__ascWrapped = true;
-    window.TOOLS.cards = w;
-    window.TOOLS.game = function(){ location.href = 'game.html?v=1'; };
-    return true;
-  }
-
-  injectStyle();
-  if(!wrap()){
-    var n = 0;
-    var iv = setInterval(function(){ if(wrap() || ++n > 400) clearInterval(iv); }, 100);
-  }
 }
 
 /* ==================== الإقلاع ==================== */

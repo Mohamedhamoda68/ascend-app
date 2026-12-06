@@ -185,26 +185,6 @@ html,body{
 }
 .toast.on{opacity:1;transform:translate(50%,0)}
 
-/* ================= بطاقة اللعبة في تبويب العب ================= */
-.asc-game-entry{
-  display:flex;align-items:center;gap:12px;text-decoration:none;
-  background:linear-gradient(135deg,#6B2D8C 0%,#5B2C7E 100%);
-  border-radius:22px;padding:16px 16px;margin:0 0 14px;color:#fff;
-  box-shadow:0 16px 32px -20px rgba(75,31,99,.8);position:relative;overflow:hidden;
-}
-.asc-game-entry:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.09);left:-50px;top:-60px}
-.asc-game-entry .age-ic{
-  flex:0 0 42px;width:42px;height:42px;border-radius:14px;background:#F5A02C;
-  display:grid;place-items:center;font-size:15px;color:#3A2010;
-}
-.asc-game-entry .age-tx{flex:1;min-width:0;text-align:right}
-.asc-game-entry .age-tx b{display:block;font-size:16px;font-weight:900;margin-bottom:2px}
-.asc-game-entry .age-tx span{display:block;font-size:11px;font-weight:700;color:rgba(255,255,255,.8);line-height:1.5}
-.asc-game-entry .age-go{
-  flex:0 0 auto;background:#F5A02C;color:#3A2010;font-size:12.5px;font-weight:900;
-  padding:9px 16px;border-radius:99px;
-}
-
 /* للقطات الاختبار: من غير حركات انتقال */
 .noanim .gate-panel,.noanim .overlay,.noanim .toast,.noanim .power-b i{transition:none!important}
 
