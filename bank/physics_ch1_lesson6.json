@@ -1,0 +1,501 @@
+{
+ "subject": "الفيزياء",
+ "chapter": "الباب الأول: التيار الكهربي",
+ "lesson_index": 6,
+ "app_key_suggestion": "ph|0|5",
+ "lesson": "الدرس الكبير 6: قانونا كيرشوف",
+ "counts": {
+  "official_key": 0,
+  "app_authored": 10,
+  "needs_figure": 14,
+  "total": 24
+ },
+ "questions": [],
+ "derived_questions": [
+  {
+   "id": "ph.u1.5.qb14",
+   "text": "يلتقى عند نقطة فى دائرة ثلاثة أسلاك، يدخل إليها فى الأول تيار 3 A وفى الثانى تيار 2 A، ويخرج منها فى الثالث تيار 4 A. فإن التيار فى السلك الرابع الخارج من النقطة يساوى ..........",
+   "options": [
+    "5 A",
+    "9 A",
+    "7 A",
+    "1 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "3+2−4 = 1 A خارجًا",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb15",
+   "text": "دائرة مغلقة من بطارية 12 V ومقاومتها الداخلية مهملة وبطارية 6 V فى عكس اتجاهها ومقاومتين 2 Ω وَ 4 Ω على التوالي، فإن شدة التيار المار فى الدائرة تساوى ..........",
+   "options": [
+    "1 A",
+    "3 A",
+    "2 A",
+    "0.5 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "I = (12−6)/(2+4) = 1 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb16",
+   "text": "بطاريتان متماثلتان قوة كل منهما الدافعة 6 V ومقاومتها الداخلية 2 Ω وُصلتا على التوازي ثم بمقاومة خارجية 1 Ω، فإن شدة التيار المار فى كل بطارية تساوى ..........",
+   "options": [
+    "3 A",
+    "1.5 A",
+    "6 A",
+    "0.75 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "r المكافئ = 1 Ω، I كلى = 6/2 = 3 A، لكل بطارية 1.5 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb17",
+   "text": "ينص قانون كيرشوف الثانى على أن المجموع الجبرى لفروق الجهد فى أى مسار مغلق فى الدائرة يساوى صفرًا، وهو تعبير عن قانون بقاء ..........",
+   "options": [
+    "الشحنة",
+    "كمية الحركة",
+    "الطاقة",
+    "الكتلة"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "كيرشوف الثانى = بقاء الطاقة",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb18",
+   "text": "ينص قانون كيرشوف الأول على أن المجموع الجبرى للتيارات عند أى نقطة تفرع يساوى صفرًا، وهو تعبير عن قانون بقاء ..........",
+   "options": [
+    "الشحنة",
+    "الطاقة",
+    "كمية الحركة",
+    "الكتلة"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "كيرشوف الأول = بقاء الشحنة",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb19",
+   "text": "بطارية 18 V ومقاومتها الداخلية مهملة وُصلت على التوالي بمقاومتين 6 Ω وَ 3 Ω، فإن فرق الجهد بين طرفى المقاومة 6 Ω يساوى ..........",
+   "options": [
+    "18 V",
+    "6 V",
+    "9 V",
+    "12 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "I = 18/9 = 2 A، V = 2 × 6 = 12 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb20",
+   "text": "بطاريتان قوة الأولى الدافعة 9 V وقوة الثانية الدافعة 3 V وُصلتا فى حلقة واحدة فى عكس بعضهما، ومقاومة كل منهما الداخلية 3 Ω ولا توجد مقاومة أخرى، فإن شدة التيار فى الحلقة تساوى ..........",
+   "options": [
+    "2 A",
+    "1 A",
+    "4 A",
+    "0.5 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "I = (9−3)/(3+3) = 1 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb21",
+   "text": "عند عقدة يدخل تيار 0.4 A من فرع وتيار 0.6 A من فرع آخر، ويمر المجموع كله فى مقاومة 5 Ω، فإن فرق الجهد بين طرفى هذه المقاومة يساوى ..........",
+   "options": [
+    "2 V",
+    "3 V",
+    "5 V",
+    "1 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "I = 0.4+0.6 = 1 A، V = 1 × 5 = 5 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb22",
+   "text": "دائرة مغلقة فيها بطارية 20 V وبطارية 5 V فى عكس اتجاهها (المقاومتان الداخليتان مهملتان) ومقاومتان 3 Ω وَ 2 Ω على التوالي، فإن شدة التيار تساوى ..........",
+   "options": [
+    "3 A",
+    "5 A",
+    "4 A",
+    "1 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "I = (20−5)/(3+2) = 3 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.5.qb23",
+   "text": "بطاريتان قوة الأولى الدافعة 12 V ومقاومتها الداخلية 2 Ω، وقوة الثانية الدافعة 6 V ومقاومتها الداخلية 2 Ω، وُصلتا على التوازي بمقاومة خارجية 2 Ω، فإن شدة التيار المار فى البطارية الثانية تساوى ..........",
+   "options": [
+    "3 A",
+    "1.5 A",
+    "6 A",
+    "صفرًا"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "E المكافئ = 9 V، r = 1 Ω، I = 9/3 = 3 A، V = 6 V = E2 فتيار البطارية الثانية صفر",
+   "generated": true
+  }
+ ],
+ "needs_figure": [
+  {
+   "id": "ph.u1.5.qb0",
+   "text": "فى الدائرة الموضحة بالشكل، يمكن تطبيق قانونى كيرشوف على المسار المغلق (adcba) كما يلى ..........",
+   "options": [
+    "2I1 + I2 + 4 = 0",
+    "2I1 − I2 − 20 = 0",
+    "2I1 − I2 + 4 = 0",
+    "3I1 − I3 − 4 = 0"
+   ],
+   "source": "دور أول 2021 - س6",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb1",
+   "text": "فى الدائرة الكهربية الموضحة، إذا كان (I3=-2I1)، فإن قيمة التيار الكهربى المار فى المقاومة R3 تساوى ..........",
+   "options": [
+    "3÷7 A",
+    "4÷7 A",
+    "1 A",
+    "2÷7 A"
+   ],
+   "source": "دور أول 2021 - س7",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 7,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb2",
+   "text": "من الدائرة الموضحة بالشكل يكون ..........",
+   "options": [
+    "−I1 − I2 + I3 = 0",
+    "I1 − I2 − I3 = 0",
+    "−I1 + I2 + I3 = 0",
+    "I1 + I2 + I3 = 0"
+   ],
+   "source": "دور ثانٍ 2021 - س6",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb3",
+   "text": "فى الدائرة الموضحة، إذا كانت قيمة I3 تساوى 2 A، فإن قيمة I2 تساوى ..........",
+   "options": [
+    "1 A",
+    "2 A",
+    "3 A",
+    "4 A"
+   ],
+   "source": "دور ثانٍ 2021 - س7",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 7,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb4",
+   "text": "يمثل الشكل جزءًا من دائرة كهربية مغلقة، اتجاهات I1، I2، I3 به هى اتجاهات تقليدية للتيار بينما اتجاه I4 هو اتجاه حركة الإلكترونات الحرة، لذا فإن I3 = ..........",
+   "options": [
+    "I1 + I2 − I4",
+    "I1 + I2 + I4",
+    "I4 + I1 − I2",
+    "I4 + I2 − I1"
+   ],
+   "source": "دور ثانٍ 2022 - س6",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb5",
+   "text": "فى الدائرة الكهربية الموضحة، تكون قيمة VB تساوى ..........",
+   "options": [
+    "10 V",
+    "4 V",
+    "15 V",
+    "6 V"
+   ],
+   "source": "دور ثانٍ 2022 - س7",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 7,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb6",
+   "text": "يوضح الشكل جزءًا من دائرة كهربية، فإن قيمة I تساوى ..........",
+   "options": [
+    "11 A",
+    "2 A",
+    "1 A",
+    "4 A"
+   ],
+   "source": "دور ثانٍ 2023 - س5",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-second-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb7",
+   "text": "الشكل الذى أمامك يمثل جزء من دائرة كهربية مغلقة، فإن المقاومة الكهربية R تساوى ..........",
+   "options": [
+    "4 Ω",
+    "2 Ω",
+    "6 Ω",
+    "3 Ω"
+   ],
+   "source": "دور ثانٍ 2023 - س6",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-second-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb8",
+   "text": "لديك دائرة كهربية كما بالشكل، فإن العلاقة بين شدتى التيارين I1، I3 هى ..........",
+   "options": [
+    "I1 = 2.25I3",
+    "I1 = 1.25I3",
+    "I1 = 0.8I3",
+    "I1 = 1.8I3"
+   ],
+   "source": "دور أول 2024 - س6",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 6,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb9",
+   "text": "الشكل المقابل يوضح جزءًا من دائرة كهربية، باستخدام قانونى كيرشوف، أى المعادلات الآتية صحيحة؟",
+   "options": [
+    "3I1 + 7I2 = −3VB",
+    "3I2 − 5I3 = −3VB",
+    "3I2 − 5I3 = 3VB",
+    "3I1 − 8I2 = 3VB"
+   ],
+   "source": "دور ثانٍ 2024 - س6",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb10",
+   "text": "يوضح الشكل جزءًا من دائرة كهربية مغلقة، إذا كان فرق الجهد بين النقطتين (A) و(B) يساوى 16 V، فإن شدة التيار المار فى المقاومة 1 Ω تساوى ..........",
+   "options": [
+    "3 A",
+    "3.5 A",
+    "2 A",
+    "1.5 A"
+   ],
+   "source": "دور أول 2026 - س6",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb11",
+   "text": "الشكل المقابل يمثل جزءًا من دائرة كهربية، إذا كان فرق الجهد بين النقطتين A، B يساوى 16 V، فإن شدة التيار المار فى المقاومة 2 Ω تساوى ..........",
+   "options": [
+    "2.5 A",
+    "3.5 A",
+    "4 A",
+    "zero"
+   ],
+   "source": "استرشادي 2026 - س8",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 8,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb12",
+   "text": "فى الدائرة الموضحة، شدة التيار المار فى المقاومة 8 Ω تساوى ..........",
+   "options": [
+    "0.23 A",
+    "0.846 A",
+    "1.077 A",
+    "1.306 A"
+   ],
+   "source": "دور أول 2022 - س7",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 7,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.5.qb13",
+   "text": "فى الدائرة الكهربية الموضحة بالشكل، ما قيمة كل من (I1)، (I2)؟",
+   "options": [
+    "I1 = 0.215 A، I2 = 0.447 A",
+    "I1 = 0.215 A، I2 = 0.232 A",
+    "I1 = 0.232 A، I2 = 0.132 A",
+    "I1 = 0.232 A، I2 = 0.215 A"
+   ],
+   "source": "دور ثانٍ 2025 - س7",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-second-session",
+    "question": 7,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  }
+ ],
+ "notes": {
+  "questions": "إجابات من مفتاح وزارة رسمي، والسؤال مكتفي بذاته بدون صورة",
+  "derived_questions": "أسئلة من إعداد التطبيق (مصدرها «تدريب مشتق») محلولة من قوانين الدرس، مفيش لها مفتاح رسمي",
+  "needs_figure": "إجابتها معروفة لكن نصها بيحيل لشكل غير موجود في البنك، فمش صالحة للشحن التفاعلي دلوقتي"
+ }
+}

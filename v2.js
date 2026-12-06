@@ -209,7 +209,10 @@
     var tags='';
     if(Q.kind==='qb'&&q.lv){ tags+='<span class="v2tag" style="background:#F1E9FA;color:#6B2D8C">'+ESC(['','سهل','متوسط','صعب','تحدٍّ'][q.lv]||'غير مصنف')+'</span>'; }
     if(q.sr&&q.sr.k) tags+='<span class="v2tag" style="background:#E9F6EE;color:#1F7A4D">'+ESC(q.sr.k)+'</span>';
-    tags+='<span class="v2tag" style="background:#F0EEF5;color:#6B6F80">تدريب من إعداد التطبيق</span>';
+    var srcTxt=(q.src||'').trim();
+    if(srcTxt) tags+='<span class="v2tag" style="background:#F0EEF5;color:#6B6F80">'+ESC(srcTxt)+'</span>';
+    if(q.gen) tags+='<span class="v2tag" style="background:#F1E9FA;color:#6B2D8C">سؤال من إعداد التطبيق</span>';
+    if(!srcTxt&&!q.gen) tags+='<span class="v2tag" style="background:#F0EEF5;color:#6B6F80">تدريب من إعداد التطبيق</span>';
     var opts=q.o.map(function(o,j){
       var cls='v2opt', mark='';
       if(answered!=null){ if(j===q.a){cls+=' ok'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>';} else if(j===answered){cls+=' no'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg>';} }

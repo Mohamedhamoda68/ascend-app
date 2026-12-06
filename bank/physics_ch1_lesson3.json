@@ -1,0 +1,885 @@
+{
+ "subject": "الفيزياء",
+ "chapter": "الباب الأول: التيار الكهربي",
+ "lesson_index": 3,
+ "app_key_suggestion": "ph|0|2",
+ "lesson": "الدرس الكبير 3: المقاومة وتوصيل المقاومات",
+ "counts": {
+  "official_key": 8,
+  "app_authored": 11,
+  "needs_figure": 23,
+  "total": 42
+ },
+ "questions": [
+  {
+   "id": "ph.u1.2.qb0",
+   "text": "سلكان من نفس المادة، إذا علمت أن قطر السلك الأول ثلاثة أمثال قطر السلك الثانى ومقاومة السلك الثانى أربعة أمثال مقاومة السلك الأول، فإن طول السلك الثانى .......... طول السلك الأول.",
+   "options": [
+    "4/3",
+    "4/9",
+    "36",
+    "12"
+   ],
+   "source": "دور أول 2021 - س1",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb1",
+   "text": "يمر تيار شدته I فى موصل طوله ℓ ومساحة مقطعه A، وعند تغيير البطارية المستخدمة أصبح التيار المار فى نفس الموصل 3I، فإن مساحة مقطع الموصل تكون فى هذه الحالة ..........",
+   "options": [
+    "A",
+    "3A",
+    "A/3",
+    "6A"
+   ],
+   "source": "دور ثانٍ 2021 - س1",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb10",
+   "text": "أى التغيرات الآتية يؤدى إلى زيادة المقاومة الكهربية لسلك معدنى؟",
+   "options": [
+    "تقليل مساحة مقطع السلك",
+    "خفض درجة حرارة السلك",
+    "تقليل طول السلك",
+    "تغليف السلك بطبقة عازلة"
+   ],
+   "source": "دور أول 2025 - س2",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb12",
+   "text": "أى التغيرات التالية يؤدى إلى نقص المقاومة الكهربية لمادة موصل معدنى؟",
+   "options": [
+    "توصيل الموصل ببطارية ذات ق.د.ك عالية.",
+    "توصيل الموصل ببطارية ذات ق.د.ك منخفضة.",
+    "نقص درجة حرارة الموصل.",
+    "زيادة درجة حرارة الموصل."
+   ],
+   "source": "دور أول 2026 - س1",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb13",
+   "text": "موصل كهربى طوله 1 m ومساحة مقطعه 2 mm2، يمر به تيار شدته 2 A عندما يكون فرق الجهد بين طرفيه يساوى 6 V، فهذا يعنى أن ..........",
+   "options": [
+    "القدرة الكهربية التى يستهلكها الموصل تساوى 3 W",
+    "المقاومة النوعية لمادة الموصل تساوى 6 × 106 Ω m",
+    "التوصيلية الكهربية لمادة الموصل تساوى 1.667 × 105 Ω−1 m−1",
+    "المقاومة الكهربية للموصل تساوى 12 Ω"
+   ],
+   "source": "استرشادي 2026 - س2",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 2,
+    "read": "auto_solution_page"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb14",
+   "text": "لديك مقاومتان كهربيتان، مقاومة إحداهما 3 أمثال المقاومة الأخرى، وعند توصيل المقاومتين على التوازى كانت المقاومة المكافئة لهما تساوى 3 Ω، فإن قيمة المقاومة المكافئة عند توصيلهما على التوالى تساوى ..........",
+   "options": [
+    "12 Ω",
+    "16 Ω",
+    "8 Ω",
+    "4 Ω"
+   ],
+   "source": "دور أول 2022 - س3",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb15",
+   "text": "لديك ثلاث مقاومات R1 = 3R، R2 = 4R، R3 = 6R، عند توصيلها على التوازى كانت المقاومة المكافئة تساوى 4 Ω، لذلك فإن قيمة المقاومة المكافئة عند توصيلها على التوالى تساوى ..........",
+   "options": [
+    "9 Ω",
+    "27 Ω",
+    "13 Ω",
+    "39 Ω"
+   ],
+   "source": "دور ثانٍ 2022 - س3",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false
+  },
+  {
+   "id": "ph.u1.2.qb11",
+   "text": "فى الشكل التالى ثلاثة أسلاك (X، Y، Z) من نفس المعدن، أطوالها (ℓ، 2ℓ، ℓ)، ومساحة مقاطعها (2A، A، A) على الترتيب، إذا كانت مقاومة السلك (X) تساوى R، فإن مقاومتى السلكين (Y)، (Z) هما ..........",
+   "options": [
+    "مقاومة Y = 2R، مقاومة Z = 4R",
+    "مقاومة Y = 8R، مقاومة Z = 4R",
+    "مقاومة Y = R، مقاومة Z = 2R",
+    "مقاومة Y = 4R، مقاومة Z = 2R"
+   ],
+   "source": "دور ثانٍ 2025 - س2",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-second-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false
+  }
+ ],
+ "derived_questions": [
+  {
+   "id": "ph.u1.2.qb16",
+   "text": "إذا وُصلت ثلاث مقاومات مقدارها 3 Ω وَ 5 Ω وَ 10 Ω على التوالي، فإن المقاومة المكافئة لها تساوى ..........",
+   "options": [
+    "8 Ω",
+    "1.58 Ω",
+    "18 Ω",
+    "150 Ω"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "توالي: 3+5+10 = 18 Ω",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb17",
+   "text": "فى دائرة كهربية تحتوى على ثلاث مقاومات موصولة على التوالي، فإن شدة التيار المار فيها ..........",
+   "options": [
+    "تتقسم بين المقاومات حسب قيمها",
+    "تكون متساوية فى جميع المقاومات",
+    "تزداد كلما زادت قيمة المقاومة",
+    "تقل كلما مررت بمقاومة"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "التيار متساوٍ فى جميع مقاومات التوالي",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb18",
+   "text": "مقاومتان مقدارهما 5 Ω وَ 10 Ω موصولتان على التوالي، وفرق الجهد الكلى على الدائرة 6 V، فإن شدة التيار المار فى الدائرة تساوى ..........",
+   "options": [
+    "0.4 A",
+    "1.2 A",
+    "0.5 A",
+    "0.04 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "I = V/R = 6/15 = 0.4 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb19",
+   "text": "ثلاث مقاومات متساوية مقدار كل منها 6 Ω موصولة على التوالي عبر مصدر فرق جهده 36 V، فإن فرق الجهد عبر كل مقاومة يساوى ..........",
+   "options": [
+    "36 V",
+    "18 V",
+    "12 V",
+    "6 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "I = 36/18 = 2 A، V = 2×6 = 12 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb20",
+   "text": "مقاومة مقدارها 12 Ω ومقاومة مجهولة موصولتان على التوالي، وكانت المقاومة المكافئة لهما 20 Ω، فإن قيمة المقاومة المجهولة تساوى ..........",
+   "options": [
+    "32 Ω",
+    "6 Ω",
+    "0.13 Ω",
+    "8 Ω"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "20 − 12 = 8 Ω",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb21",
+   "text": "مقاومتان R1 = 3 Ω وَ R2 = 6 Ω موصولتان على التوالي ويمر فيهما تيار شدته 2 A، فإن فرق الجهد عبر المقاومة R2 يساوى ..........",
+   "options": [
+    "12 V",
+    "6 V",
+    "18 V",
+    "24 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "V = I R2 = 2 × 6 = 12 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb22",
+   "text": "مقاومتان مختلفتان موصولتان على التوالي، فإن فرق الجهد عبر كل منهما ..........",
+   "options": [
+    "متساوٍ لأنهما فى الدائرة نفسها",
+    "يتناسب طرديًا مع قيمة المقاومة",
+    "يتناسب عكسيًا مع قيمة المقاومة",
+    "لا يعتمد على قيمة المقاومة"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "فى التوالي: V ∝ R",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb23",
+   "text": "أربع مقاومات متساوية مقدار كل منها 5 Ω موصولة على التوالي عبر بطارية فرق جهدها 10 V، فإن شدة التيار المار فى الدائرة تساوى ..........",
+   "options": [
+    "2 A",
+    "0.125 A",
+    "0.5 A",
+    "1 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "R = 20 Ω، I = 10/20 = 0.5 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb24",
+   "text": "كلما زاد عدد المقاومات الموصولة على التوالي، زادت المقاومة المكافئة للدائرة، والسبب الصحيح هو أن ..........",
+   "options": [
+    "التوصيل على التوالي يزيد الطول الفعال للموصل فتزداد المقاومة",
+    "التوصيل على التوالي يزيد مساحة المقطع الفعالة",
+    "شدة التيار تزداد بزيادة عدد المقاومات",
+    "فرق الجهد الكلى يقل بزيادة عدد المقاومات"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "التوالي يزيد الطول الفعال فيزيد المقاومة",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb25",
+   "text": "مقاومتان موصولتان على التوالي عبر مصدر فرق جهد 12 V، فإذا كان فرق الجهد عبر إحداهما 4 V، فإن فرق الجهد عبر الأخرى يساوى ..........",
+   "options": [
+    "12 V",
+    "4 V",
+    "3 V",
+    "8 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "12 − 4 = 8 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.2.qb26",
+   "text": "مقاومة مقدارها 15 Ω موصولة على التوالي مع مصباح مقاومة فتيلته 30 Ω، فإن النسبة بين فرق الجهد عبر المقاومة وفرق الجهد عبر المصباح تساوى ..........",
+   "options": [
+    "1 ÷ 2",
+    "2 ÷ 1",
+    "1 ÷ 3",
+    "3 ÷ 1"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "V ∝ R: 15/30 = 1/2",
+   "generated": true
+  }
+ ],
+ "needs_figure": [
+  {
+   "id": "ph.u1.2.qb5",
+   "text": "لديك أربعة أسلاك (1)، (2)، (3)، (4) مصنوعة من مواد مختلفة كما موضح بالأشكال التالية، أى من هذه الأسلاك تكون التوصيلية الكهربية لمادته أعلى عند نفس درجة الحرارة؟",
+   "options": [
+    "السلك (1)",
+    "السلك (2)",
+    "السلك (3)",
+    "السلك (4)"
+   ],
+   "source": "دور أول 2023 - س1",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb27",
+   "text": "أربع مقاومات متساوية وُصلت معًا كما بالأشكال التالية، أى شكل يعطى أقل مقاومة مكافئة؟",
+   "options": [
+    "الشكل (أ)",
+    "الشكل (ب)",
+    "الشكل (ج)",
+    "الشكل (د)"
+   ],
+   "source": "دور أول 2021 - س2",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb29",
+   "text": "ما الترتيب الصحيح للأشكال التالية طبقًا للمقاومة المكافئة لمجموعة المقاومات من الأقل للأكبر؟",
+   "options": [
+    "2 > 1 > 4 > 3",
+    "1 > 3 > 4 > 2",
+    "2 > 4 > 3 > 1",
+    "1 > 2 > 3 > 4"
+   ],
+   "source": "دور ثانٍ 2021 - س2",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb34",
+   "text": "يوضح كل شكل مجموعة من المقاومات المختلفة المتصلة معًا، أى الاختيارات الآتية صحيح عند مقارنة المقاومة المكافئة لهذه المجموعات؟",
+   "options": [
+    "المقاومة المكافئة فى الشكل (X) تساوى المقاومة المكافئة فى الشكل (Y)",
+    "المقاومة المكافئة فى الشكل (X) أقل من المقاومة المكافئة فى الشكل (Y)",
+    "المقاومة المكافئة فى الشكل (Z) أقل من المقاومة المكافئة فى الشكل (X)",
+    "المقاومة المكافئة فى الشكل (Z) أكبر من المقاومة المكافئة فى الشكل (Y)"
+   ],
+   "source": "دور أول 2024 - س3",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 3,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb2",
+   "text": "سلكان (1) و (2) مصنوعان من نفس المادة، طول السلك (1) يساوى 3ℓ ونصف قطره (r) بينما طول السلك (2) يساوى 2ℓ ونصف قطره (2r) كما هو موضح بالشكل، فإن النسبة I1/I2 = ..........",
+   "options": [
+    "12",
+    "1/12",
+    "3/2",
+    "1/6"
+   ],
+   "source": "دور أول 2022 - س1",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb3",
+   "text": "سلك معدنى منتظم المقطع تم تشكيله على هيئة مستطيل kyxm طوله (ky) ضعف عرضه (mk) كما بالشكل المقابل، للحصول على أكبر مقاومة كهربية يجب توصيل المصدر الكهربى بالنقطتين ..........",
+   "options": [
+    "m، k",
+    "k، y",
+    "x، y",
+    "k، x"
+   ],
+   "source": "دور أول 2022 - س2",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb4",
+   "text": "يوضح الشكل البيانى المقابل العلاقة بين المقاومة الكهربية (R) لعدة مجموعات من الأسلاك متساوية الطول، وكل مجموعة من مادة مختلفة، ومقلوب حجم السلك 1/V فى كل مجموعة، فيكون ترتيب معامل التوصيل الكهربى (σ) للمواد المصنوع منها مجموعات الأسلاك كالآتى ..........",
+   "options": [
+    "σ4 > σ1 > σ3 > σ2",
+    "σ1 > σ3 > σ2 > σ4",
+    "σ1 > σ2 > σ3 > σ4",
+    "σ4 > σ3 > σ2 > σ1"
+   ],
+   "source": "دور ثانٍ 2022 - س1",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb6",
+   "text": "يمثل الشكل موصلًا معدنيًا به جزآن منتظما المقطع A، B متساويان فى الطول ومختلفان فى مساحة المقطع، ومقاومتاهما الكهربية RA، RB على الترتيب، إذا وُصل الموصل بين طرفى بطارية فى دائرة كهربية مغلقة، فإن النسبة VA/VB = ..........",
+   "options": [
+    "RB/RA",
+    "RA/RB",
+    "2RA/RB",
+    "4RA/RB"
+   ],
+   "source": "دور أول 2024 - س1",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 1,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb7",
+   "text": "أسلاك مختلفة الطول من ثلاث مواد مختلفة x، y، z لها نفس مساحة المقطع وعند نفس درجة الحرارة، والشكل البيانى المقابل يمثل العلاقة بين المقاومة الكهربية (R) للأسلاك والطول (ℓ) لكل منها، فإذا كانت σx، σy، σz تمثل التوصيلية الكهربية لمواد الأسلاك، أى الاختيارات الآتية صحيح؟",
+   "options": [
+    "σz = σy = σx",
+    "σz < σy < σx",
+    "σz > σy > σx",
+    "σz > σx > σy"
+   ],
+   "source": "دور أول 2024 - س2",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 2,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb8",
+   "text": "الشكل (1) يمثل دائرة كهربية بها موصل AB عند درجة حرارة T1 فكانت قراءة الفولتميتر V1، فإذا رُفعت درجة حرارة الموصل AB إلى T2 ثم ثبتت أصبحت قراءة الفولتميتر V2 كما بالشكل (2)، أى من الاختيارات التالية صحيح؟",
+   "options": [
+    "قراءة الفولتميتر V2 = صفر",
+    "قراءة الفولتميتر V1 = قراءة الفولتميتر V2",
+    "قراءة الفولتميتر V1 أقل من قراءة الفولتميتر V2",
+    "قراءة الفولتميتر V1 أكبر من قراءة الفولتميتر V2"
+   ],
+   "source": "دور ثانٍ 2024 - س1",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 1,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb9",
+   "text": "مجموعتان (A)، (B) من أسلاك لها نفس مساحة المقطع وعند نفس درجة الحرارة ومن مادتين مختلفتين، والشكل البيانى المقابل يمثل العلاقة بين المقاومة الكهربية (R) لكل من هذه الأسلاك والطول (ℓ) لها، فأى الأشكال البيانية الآتية صحيح؟",
+   "options": [
+    "شكل (1) وشكل (3)",
+    "شكل (2) وشكل (4)",
+    "شكل (1) وشكل (4)",
+    "شكل (2) وشكل (3)"
+   ],
+   "source": "دور ثانٍ 2024 - س2",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb28",
+   "text": "فى الدائرة الموضحة بالشكل عند غلق المفتاح (K)، تصبح قراءة الأميتر ..........",
+   "options": [
+    "0.5 A",
+    "1.5 A",
+    "2 A",
+    "0.75 A"
+   ],
+   "source": "دور أول 2021 - س3",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb30",
+   "text": "يمثل الشكل جزءًا من دائرة كهربية تحتوى على مجموعة من المقاومات المتماثلة، فإن المقاومة المكافئة بين النقطتين A، B تساوى ..........",
+   "options": [
+    "6R ÷ 5",
+    "5R ÷ 4",
+    "3R ÷ 2",
+    "R"
+   ],
+   "source": "دور ثانٍ 2022 - س2",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb31",
+   "text": "يوضح الشكل جزءًا من دائرة كهربية، فإن قيمة المقاومة المكافئة لمجموعة المقاومات الموضحة تساوى ..........",
+   "options": [
+    "R",
+    "2R",
+    "R ÷ 2",
+    "3R ÷ 5"
+   ],
+   "source": "دور أول 2023 - س3",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb32",
+   "text": "يمثل الشكل دائرة كهربية مغلقة، عند فتح المفتاح (K) فإن ..........",
+   "options": [
+    "قراءة الأميتر تقل، وقراءة الفولتميتر تزداد",
+    "قراءة الأميتر تزداد، وقراءة الفولتميتر تقل",
+    "قراءة كل من الأميتر والفولتميتر تقل",
+    "قراءة كل من الأميتر والفولتميتر تزداد"
+   ],
+   "source": "دور أول 2023 - س5",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb33",
+   "text": "لديك دائرة كهربية كما بالشكل، فإن النسبة I3 ÷ I2 تساوى ..........",
+   "options": [
+    "2 ÷ 1",
+    "1 ÷ 4",
+    "1 ÷ 2",
+    "4 ÷ 1"
+   ],
+   "source": "دور أول 2023 - س6",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb35",
+   "text": "لديك دائرة كهربية كما بالشكل، فأى الاختيارات التالية لقراءة الفولتميتر يكون صحيحًا؟",
+   "options": [
+    "K مفتوح: (4 ÷ 3) VB، K مغلق: (6 ÷ 5) VB",
+    "K مفتوح: (4 ÷ 3) VB، K مغلق: (7 ÷ 5) VB",
+    "K مفتوح: (7 ÷ 6) VB، K مغلق: (6 ÷ 5) VB",
+    "K مفتوح: (7 ÷ 6) VB، K مغلق: (7 ÷ 5) VB"
+   ],
+   "source": "دور أول 2024 - س4",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-first-session",
+    "question": 4,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb36",
+   "text": "من الدائرة الكهربية المقابلة، أى من الاختيارات التالية يمكن أن يعبّر عن احتمالية قيمة المقاومة الكلية فى الدائرة؟",
+   "options": [
+    "19 Ω",
+    "25 Ω",
+    "15 Ω",
+    "40 Ω"
+   ],
+   "source": "دور ثانٍ 2024 - س3",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb37",
+   "text": "يوضح الشكل عدة مقاومات متصلة معًا، إذا كانت المقاومة المكافئة لها هى 10 Ω، فإن قيمة المقاومة (R) تساوى ..........",
+   "options": [
+    "4 Ω",
+    "2 Ω",
+    "6 Ω",
+    "8 Ω"
+   ],
+   "source": "دور أول 2025 - س3",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-first-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb38",
+   "text": "عدة مقاومات متصلة فى دائرة كهربية كما بالشكل المقابل، باستخدام قيم المقاومات الموضحة فإن المقاومة المكافئة لمجموعة المقاومات تساوى ..........",
+   "options": [
+    "6 Ω",
+    "1 Ω",
+    "8 Ω",
+    "16 Ω"
+   ],
+   "source": "دور ثانٍ 2025 - س3",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-second-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb39",
+   "text": "يمثل الشكل دائرة كهربية مغلقة، فإن المقاومة المكافئة الخارجية للدائرة تساوى ..........",
+   "options": [
+    "19 Ω",
+    "10 Ω",
+    "13 Ω",
+    "14 Ω"
+   ],
+   "source": "دور أول 2026 - س2",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb40",
+   "text": "يمثل الشكل جزءًا من دائرة كهربية به أربع مقاومات R1، R2، R3، R4، أى العبارات الآتية صحيحة؟",
+   "options": [
+    "التيار المار فى المقاومة (R1) يساوى التيار المار فى المقاومة (R3)",
+    "التيار المار فى المقاومة (R2) ثلاثة أمثال التيار المار فى المقاومة (R4)",
+    "فرق الجهد بين طرفى المقاومة (R2) ثلاثة أمثال فرق الجهد بين طرفى المقاومة (R3)",
+    "فرق الجهد بين طرفى المقاومة (R1) يساوى فرق الجهد بين طرفى المقاومة (R4)"
+   ],
+   "source": "استرشادي 2026 - س3",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 3,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.2.qb41",
+   "text": "الدائرة الكهربية الموضحة بالشكل تحتوى على عدة مقاومات وأميتر وبطارية قوتها الدافعة الكهربية (VB) ومقاومتها الداخلية مهملة ومفتاحين (S1) مفتوح و(S2) مغلق، فكانت قراءة الأميتر (I)، عند غلق المفتاح (S1) وفتح المفتاح (S2) فإن قراءة الأميتر تكون ..........",
+   "options": [
+    "I",
+    "(2 ÷ 3) I",
+    "(1 ÷ 2) I",
+    "(1 ÷ 3) I"
+   ],
+   "source": "استرشادي 2026 - س4",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 4,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  }
+ ],
+ "notes": {
+  "questions": "إجابات من مفتاح وزارة رسمي، والسؤال مكتفي بذاته بدون صورة",
+  "derived_questions": "أسئلة من إعداد التطبيق (مصدرها «تدريب مشتق») محلولة من قوانين الدرس، مفيش لها مفتاح رسمي",
+  "needs_figure": "إجابتها معروفة لكن نصها بيحيل لشكل غير موجود في البنك، فمش صالحة للشحن التفاعلي دلوقتي"
+ }
+}

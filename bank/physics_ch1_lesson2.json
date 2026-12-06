@@ -1,0 +1,453 @@
+{
+ "subject": "الفيزياء",
+ "chapter": "الباب الأول: التيار الكهربي",
+ "lesson_index": 2,
+ "app_key_suggestion": "ph|0|1",
+ "lesson": "الدرس الكبير 2: قانون أوم والقدرة الكهربية",
+ "counts": {
+  "official_key": 0,
+  "app_authored": 24,
+  "needs_figure": 1,
+  "total": 25
+ },
+ "questions": [],
+ "derived_questions": [
+  {
+   "id": "ph.u1.1.qb1",
+   "text": "أى العبارات الآتية تعبر تعبيرًا صحيحًا عن نص قانون أوم؟",
+   "options": [
+    "شدة التيار المار فى موصل فلزى تتناسب عكسيًا مع فرق الجهد بين طرفيه عند ثبوت درجة الحرارة",
+    "شدة التيار المار فى موصل فلزى تتناسب طرديًا مع فرق الجهد بين طرفيه عند ثبوت درجة الحرارة",
+    "شدة التيار المار فى موصل فلزى تتناسب طرديًا مع مقاومة الموصل عند ثبوت درجة الحرارة",
+    "فرق الجهد بين طرفى موصل فلزى يتناسب طرديًا مع درجة حرارته عند ثبوت شدة التيار"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "نص قانون أوم: I تتناسب طرديًا مع V عند ثبوت الحرارة",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb2",
+   "text": "الأوم هو مقاومة موصل يمر به تيار كهربى شدته ..........",
+   "options": [
+    "1 A عندما يكون فرق الجهد بين طرفيه 10 V",
+    "10 A عندما يكون فرق الجهد بين طرفيه 1 V",
+    "1 A عندما يكون فرق الجهد بين طرفيه 1 V",
+    "1 A عندما يكون الشغل المبذول لنقل الشحنة 1 J"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "تعريف الأوم: 1 A عند 1 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb3",
+   "text": "موصل فلزى مقاومته 20 Ω يمر به تيار كهربى شدته 0.5 A، فإن فرق الجهد بين طرفيه يساوى ..........",
+   "options": [
+    "10 V",
+    "40 V",
+    "0.025 V",
+    "20.5 V"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "V = I R = 0.5 × 20 = 10 V",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb4",
+   "text": "إذا كان فرق الجهد بين طرفى موصل فلزى 6 V ويمر به تيار شدته 0.3 A عند ثبوت درجة الحرارة، فإن مقاومة الموصل تساوى ..........",
+   "options": [
+    "1.8 Ω",
+    "5.7 Ω",
+    "0.05 Ω",
+    "20 Ω"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "R = V/I = 6/0.3 = 20 Ω",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb5",
+   "text": "بطارية فرق الجهد بين قطبيها 12 V موصولة بمقاومة أومية مقدارها 4 Ω، فإن شدة التيار المار فى المقاومة تساوى ..........",
+   "options": [
+    "48 A",
+    "3 A",
+    "0.33 A",
+    "8 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "I = V/R = 12/4 = 3 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb8",
+   "text": "موصل فلزى أومى ثُبّتت درجة حرارته، وضاعفنا فرق الجهد بين طرفيه، فإن شدة التيار المار فيه ..........",
+   "options": [
+    "تتضاعف",
+    "تقل إلى النصف",
+    "لا تتغير",
+    "تزيد إلى أربعة أمثالها"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "I ∝ V عند ثبوت R: مضاعفة V تضاعف I",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb9",
+   "text": "أى العبارات الآتية صحيحة عن فتيلة مصباح كهربى؟",
+   "options": [
+    "تخضع لقانون أوم لأن مادتها موصل فلزى",
+    "مقاومتها ثابتة مهما تغيرت شدة التيار المار فيها",
+    "لا تخضع لقانون أوم لأن درجة حرارتها ترتفع بمرور التيار فتزداد مقاومتها",
+    "مقاومتها تقل كلما ارتفعت درجة حرارتها"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "الفتيلة لا تخضع لأوم لأن حرارتها ترتفع فتزداد مقاومتها",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb10",
+   "text": "وحدة قياس المقاومة الكهربية (الأوم) تكافئ ..........",
+   "options": [
+    "جول ÷ كولوم",
+    "أمبير ÷ فولت",
+    "فولت × أمبير",
+    "فولت ÷ أمبير"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "الأوم = فولت ÷ أمبير",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb11",
+   "text": "القدرة الكهربية هى ..........",
+   "options": [
+    "الشغل المبذول لنقل شحنة كهربية مقدارها 1 C",
+    "كمية الشحنة الكهربية المارة فى مقطع الموصل فى وحدة الزمن",
+    "الشغل المبذول لنقل وحدة الشحنات الموجبة من اللانهاية إلى تلك النقطة",
+    "معدل بذل الشغل الكهربى، أى الطاقة المستهلكة فى وحدة الزمن"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "القدرة = معدل بذل الشغل = الطاقة فى وحدة الزمن",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb12",
+   "text": "وحدة قياس القدرة الكهربية (الوات) تكافئ ..........",
+   "options": [
+    "جول × ثانية",
+    "جول ÷ ثانية",
+    "كولوم ÷ ثانية",
+    "فولت ÷ أمبير"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "الوات = جول ÷ ثانية",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb13",
+   "text": "مصباح كهربى يعمل على فرق جهد 12 V ويمر به تيار شدته 2 A، فإن قدرته تساوى ..........",
+   "options": [
+    "24 W",
+    "6 W",
+    "14 W",
+    "0.17 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "P = V I = 12 × 2 = 24 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb14",
+   "text": "مقاومة كهربية مقدارها 10 Ω يمر بها تيار شدته 3 A، فإن القدرة المستهلكة فيها تساوى ..........",
+   "options": [
+    "30 W",
+    "900 W",
+    "0.9 W",
+    "90 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "P = I² R = 9 × 10 = 90 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb15",
+   "text": "مقاومة كهربية مقدارها 20 Ω وفرق الجهد بين طرفيها 10 V، فإن القدرة المستهلكة فيها تساوى ..........",
+   "options": [
+    "200 W",
+    "2 W",
+    "5 W",
+    "50 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "P = V²/R = 100/20 = 5 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb16",
+   "text": "سخان كهربى يعمل على فرق جهد 220 V ويمر به تيار شدته 5 A، فإن قدرته تساوى ..........",
+   "options": [
+    "1100 W",
+    "44 W",
+    "225 W",
+    "4400 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "P = V I = 220 × 5 = 1100 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb17",
+   "text": "مصباح قدرته 100 W يعمل لمدة 5 ساعات، فإن الطاقة الكهربية المستهلكة تساوى ..........",
+   "options": [
+    "500 kWh",
+    "20 kWh",
+    "5 kWh",
+    "0.5 kWh"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "app_authored",
+   "basis": "E = 100 W × 5 h = 0.5 kWh",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb18",
+   "text": "الكيلووات ساعة (kWh) وحدة قياس .......... وتكافئ ..........",
+   "options": [
+    "طاقة كهربية — 3.6 × 106 J",
+    "قدرة كهربية — 1000 W",
+    "طاقة كهربية — 3.6 × 103 J",
+    "قدرة كهربية — 3600 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "kWh وحدة طاقة = 3.6 × 10⁶ J",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb19",
+   "text": "مصباحان مكتوب عليهما (100 W) وَ (60 W)، كلاهما مصمم للعمل على نفس فرق الجهد، فأى المصباحين مقاومة فتيلته أكبر؟",
+   "options": [
+    "المصباح 100 W",
+    "المقاومتان متساويتان",
+    "المصباح 60 W",
+    "لا يمكن التحديد من القدرة وحدها"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "R = V²/P: القدرة الأقل لها المقاومة الأكبر (60 W)",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb20",
+   "text": "مصباح مكتوب عليه (60 W، 120 V)، فإن شدة التيار التى يمر به عند تشغيله على فرق الجهد المكتوب تساوى ..........",
+   "options": [
+    "7200 A",
+    "2 A",
+    "0.5 A",
+    "0.2 A"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "I = P/V = 60/120 = 0.5 A",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb21",
+   "text": "الطاقة الكهربية المستهلكة فى جهاز كهربى تُحسب من العلاقة ..........",
+   "options": [
+    "الطاقة = القدرة ÷ الزمن",
+    "الطاقة = القدرة × الزمن",
+    "الطاقة = فرق الجهد ÷ شدة التيار",
+    "الطاقة = شدة التيار × الزمن"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "الطاقة = القدرة × الزمن",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb22",
+   "text": "جهاز كهربى مقاومته 5 Ω يمر به تيار شدته 4 A، فإن القدرة المستهلكة فيه تساوى ..........",
+   "options": [
+    "80 W",
+    "20 W",
+    "400 W",
+    "1.25 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "app_authored",
+   "basis": "P = I² R = 16 × 5 = 80 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb23",
+   "text": "مصباح قدرته 40 W يعمل لمدة 10 ساعات، فإن الطاقة الكهربية المستهلكة تساوى ..........",
+   "options": [
+    "400 kWh",
+    "0.4 kWh",
+    "4 kWh",
+    "40 kWh"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "E = 40 W × 10 h = 0.4 kWh",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb24",
+   "text": "مقاومة كهربية مقدارها 12 Ω وفرق الجهد بين طرفيها 6 V، فإن القدرة المستهلكة فيها تساوى ..........",
+   "options": [
+    "72 W",
+    "0.5 W",
+    "3 W",
+    "2 W"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "P = V²/R = 36/12 = 3 W",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb6",
+   "text": "فى العلاقة البيانية بين فرق الجهد (V) على المحور الرأسى وشدة التيار (I) على المحور الأفقى لموصل أومى، فإن ميل الخط المستقيم يمثل ..........",
+   "options": [
+    "شدة التيار المار فى الموصل",
+    "مقلوب مقاومة الموصل",
+    "مقاومة الموصل",
+    "القدرة المستهلكة فى الموصل"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "app_authored",
+   "basis": "ميل V مع I يساوى المقاومة R",
+   "generated": true
+  },
+  {
+   "id": "ph.u1.1.qb7",
+   "text": "فى العلاقة البيانية بين شدة التيار (I) على المحور الرأسى وفرق الجهد (V) على المحور الأفقى لموصل أومى، فإن ميل الخط المستقيم يساوى ..........",
+   "options": [
+    "مقاومة الموصل R",
+    "مقلوب مقاومة الموصل 1 ÷ R",
+    "مربع مقاومة الموصل R2",
+    "الشغل المبذول لنقل وحدة الشحنات"
+   ],
+   "source": "تدريب مشتق",
+   "figure_ref": false,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "app_authored",
+   "basis": "ميل I مع V يساوى 1/R",
+   "generated": true
+  }
+ ],
+ "needs_figure": [
+  {
+   "id": "ph.u1.1.qb0",
+   "text": "الشكل المقابل يوضح الدائرة الكهربية المستخدمة لتعيين قيمة المقاومة الثابتة (R)، أى من الأشكال البيانية الآتية يمثل العلاقة الصحيحة بين قراءة الفولتميتر (V) وقراءة الأميتر (I) عند ثبوت درجة الحرارة؟",
+   "options": [
+    "الشكل (أ)",
+    "الشكل (ب)",
+    "الشكل (ج)",
+    "الشكل (د)"
+   ],
+   "source": "دور أول 2023 - س2",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 2,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  }
+ ],
+ "notes": {
+  "questions": "إجابات من مفتاح وزارة رسمي، والسؤال مكتفي بذاته بدون صورة",
+  "derived_questions": "أسئلة من إعداد التطبيق (مصدرها «تدريب مشتق») محلولة من قوانين الدرس، مفيش لها مفتاح رسمي",
+  "needs_figure": "إجابتها معروفة لكن نصها بيحيل لشكل غير موجود في البنك، فمش صالحة للشحن التفاعلي دلوقتي"
+ }
+}

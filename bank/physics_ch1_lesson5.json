@@ -1,0 +1,528 @@
+{
+ "subject": "الفيزياء",
+ "chapter": "الباب الأول: التيار الكهربي",
+ "lesson_index": 5,
+ "app_key_suggestion": "ph|0|4",
+ "lesson": "الدرس الكبير 5: قانون أوم للدائرة المغلقة",
+ "counts": {
+  "official_key": 0,
+  "app_authored": 0,
+  "needs_figure": 23,
+  "total": 23
+ },
+ "questions": [],
+ "derived_questions": [],
+ "needs_figure": [
+  {
+   "id": "ph.u1.4.qb5",
+   "text": "عند زيادة قيمة المقاومة المتغيرة (S) فى الدائرة الكهربية المبينة، أى الاختيارات يعبر تعبيرًا صحيحًا عن التغير الحادث لكل من قراءة الفولتميتر (V1) والفولتميتر (V2) على الترتيب؟",
+   "options": [
+    "V1 تزداد، V2 تزداد",
+    "V1 تظل ثابتة، V2 تزداد",
+    "V1 تقل، V2 تظل ثابتة",
+    "V1 تقل، V2 تقل"
+   ],
+   "source": "دور أول 2022 - س4",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb0",
+   "text": "من الدائرة التى أمامك، النسبة بين قراءتى الفولتميترين V1 ÷ V2 = ..........",
+   "options": [
+    "(VB + I r) ÷ (I R)",
+    "(I R) ÷ (VB + V2)",
+    "(I R − I r) ÷ (V2 − VB)",
+    "(VB − I r) ÷ (I R)"
+   ],
+   "source": "دور أول 2021 - س4",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb1",
+   "text": "فى الدائرة الكهربية التى أمامك شدة التيار الكهربى I تساوى ..........",
+   "options": [
+    "0.76 A",
+    "0.83 A",
+    "3 A",
+    "4 A"
+   ],
+   "source": "دور أول 2021 - س5",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-first-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb2",
+   "text": "لديك ثلاث دوائر كهربية كما بالشكل (1)، (2)، (3)، أى العلاقات الآتية صحيحة؟",
+   "options": [
+    "I1 = I2",
+    "I1 > I3",
+    "I2 > I3",
+    "I3 > I1"
+   ],
+   "source": "دور ثانٍ 2021 - س3",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb3",
+   "text": "فى الدائرة الكهربية المغلقة الموضحة بالشكل، عند زيادة قيمة المقاومة المتغيرة (S) فإنه ..........",
+   "options": [
+    "تزداد قراءة كل من V1، V2",
+    "تزداد قراءة V1 وتقل قراءة V2",
+    "تقل قراءة V1 وتزداد قراءة V2",
+    "تقل قراءة كل من V1، V2"
+   ],
+   "source": "دور ثانٍ 2021 - س4",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb4",
+   "text": "فى الدائرة الموضحة بالشكل، إذا كانت قراءة V3 تساوى 0.8 V، أى الاختيارات الآتية يعبر بشكل صحيح عن قراءة كل من V1، V2 على الترتيب؟",
+   "options": [
+    "V1 = 10 V، V2 = 6 V",
+    "V1 = 8.4 V، V2 = 9.2 V",
+    "V1 = 7.6 V، V2 = 9.2 V",
+    "V1 = 4 V، V2 = 8 V"
+   ],
+   "source": "دور ثانٍ 2021 - س5",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2021-second-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb6",
+   "text": "فى الدائرة الكهربية الموضحة، إذا كانت قراءة الفولتميتر والمفتاح (K) مفتوح هى 18 V وعند غلقه كانت قراءة الفولتميتر 15 V، فإن المقاومة الداخلية للبطارية تساوى ..........",
+   "options": [
+    "3 Ω",
+    "2 Ω",
+    "4 Ω",
+    "1 Ω"
+   ],
+   "source": "دور أول 2022 - س5",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb7",
+   "text": "فى الدائرة الكهربية الموضحة بالشكل، إذا كانت قراءة الأميتر صفر فإن قيمة (VB)2 تساوى ..........",
+   "options": [
+    "6 V",
+    "4.5 V",
+    "8 V",
+    "12 V"
+   ],
+   "source": "دور أول 2022 - س6",
+   "figure_ref": true,
+   "answer_index": 1,
+   "answer_letter": "ب",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-first-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb8",
+   "text": "فى الدائرة الكهربية التى أمامك، عند زيادة قيمة المقاومة (R) فإن قراءة V1 .......... وقراءة V2 ..........",
+   "options": [
+    "V1 لا تتغير، V2 لا تتغير",
+    "V1 تزداد، V2 تزداد",
+    "V1 تزداد، V2 لا تتغير",
+    "V1 لا تتغير، V2 تزداد"
+   ],
+   "source": "دور ثانٍ 2022 - س4",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb9",
+   "text": "فى الدائرة الكهربية الموضحة بالشكل، كانت قراءة الفولتميتر والمفتاح K مفتوح 14 فولت، وعند غلق المفتاح K أصبحت قراءته 8 فولت، فتكون قيمة المقاومة الداخلية للبطارية تساوى ..........",
+   "options": [
+    "1.25 Ω",
+    "0.5 Ω",
+    "1.5 Ω",
+    "0.25 Ω"
+   ],
+   "source": "دور ثانٍ 2022 - س5",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2022-second-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb10",
+   "text": "فى الدائرة المقابلة إذا كانت قراءة الفولتميتر وزالق الريوستات عند النقطة (A) تساوى 12 V، وقراءته عند تحريك الزالق إلى النقطة (B) تصبح 3 V، فتكون قيمة المقاومة المأخوذة من الريوستات هى ..........",
+   "options": [
+    "25 Ω",
+    "30 Ω",
+    "15 Ω",
+    "20 Ω"
+   ],
+   "source": "دور أول 2023 - س4",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-first-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb11",
+   "text": "من الشكل الذى أمامك، نجد أن ..........",
+   "options": [
+    "V2 < VB",
+    "V1 > VB",
+    "V2 = VB",
+    "V1 = V2"
+   ],
+   "source": "دور ثانٍ 2023 - س3",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-second-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb12",
+   "text": "الشكل المقابل يوضح توصيل بطارية معينة فى دائرتين مختلفتين، إذا كانت قراءة الأميتر فى الدائرة الأولى 1.2 A، وفى الدائرة الثانية 1 A، فتكون المقاومة الداخلية للبطارية (r) هى ..........",
+   "options": [
+    "1.5 Ω",
+    "2 Ω",
+    "0.5 Ω",
+    "1 Ω"
+   ],
+   "source": "دور ثانٍ 2023 - س4",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2023-second-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb13",
+   "text": "الشكل المقابل يمثل دائرة كهربية، فإذا كانت قراءة الفولتميتر 4 V عندما يكون المفتاح K مفتوحًا، فإن فرق الجهد بين طرفى المقاومة 3 Ω عند غلق المفتاح K يساوى .......... فولت.",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "9"
+   ],
+   "source": "دور ثانٍ 2024 - س4",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2024-second-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb14",
+   "text": "فى الدائرة الكهربية الموضحة بالشكل، ماذا يحدث لقراءتى جهازى الفولتميتر (V1)، (V2) عند زيادة قيمة المقاومة المتغيرة (R2)؟",
+   "options": [
+    "V1 تقل، V2 تقل",
+    "V1 تقل، V2 تزداد",
+    "V1 تزداد، V2 تقل",
+    "V1 تزداد، V2 تزداد"
+   ],
+   "source": "دور أول 2025 - س4",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-first-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb15",
+   "text": "فى الدائرة الكهربية الموضحة بالشكل، ما قيمة كل من (VB)، (R)؟",
+   "options": [
+    "VB = 30 V، R = 40 Ω",
+    "VB = 20 V، R = 30 Ω",
+    "VB = 30 V، R = 20 Ω",
+    "VB = 20 V، R = 40 Ω"
+   ],
+   "source": "دور أول 2025 - س6",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-first-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb16",
+   "text": "الدائرة الكهربية الموضحة بالشكل تحتوى على مقاومة R تتصل ببطارية قوتها الدافعة الكهربية VB ومقاومتها الداخلية r، ماذا يحدث لقراءة كل من جهازى الفولتميتر V1، V2 عند فتح المفتاح K؟",
+   "options": [
+    "V1 تزداد إلى قيمة VB، V2 تزداد إلى قيمة VB",
+    "V1 تزداد إلى قيمة VB، V2 تقل إلى الصفر",
+    "V1 تقل إلى الصفر، V2 تزداد إلى قيمة VB",
+    "V1 تقل إلى الصفر، V2 تقل إلى الصفر"
+   ],
+   "source": "دور ثانٍ 2025 - س4",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-second-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb17",
+   "text": "فى الدائرة الكهربية الموضحة بالشكل قراءة الأميتر (I) وقراءة الفولتميتر (V) والمقاومة الداخلية للبطارية (r = 0.5 R)، ماذا يحدث لقراءتى الأميتر والفولتميتر عند غلق المفتاح (K)؟",
+   "options": [
+    "الأميتر تزداد، الفولتميتر تقل",
+    "الأميتر تزداد، الفولتميتر تزداد",
+    "الأميتر تقل، الفولتميتر تقل",
+    "الأميتر تقل، الفولتميتر تزداد"
+   ],
+   "source": "دور ثانٍ 2025 - س6",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2025-second-session",
+    "question": 6,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb18",
+   "text": "فى الشكل الموضح لوحظ أنه عند غلق المفتاح K فإن قراءة الفولتميتر لا تتغير، فهذا يعنى أن ..........",
+   "options": [
+    "البطارية (VB1) مهملة المقاومة الداخلية.",
+    "البطارية (VB1) فى حالة شحن.",
+    "البطارية (VB1) قوتها الدافعة الكهربية أكبر.",
+    "البطارية (VB2) فى حالة تفريغ."
+   ],
+   "source": "دور أول 2026 - س3",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 3,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb19",
+   "text": "فى الدائرة الكهربية الموضحة، أى الاختيارات الآتية يعبر بشكل صحيح عن تأثير نقص المقاومة المتغيرة (RV) على كل من قراءة الأميتر والفولتميتر؟",
+   "options": [
+    "الأميتر: تقل، الفولتميتر: تقل",
+    "الأميتر: تقل، الفولتميتر: تزداد",
+    "الأميتر: تزداد، الفولتميتر: تقل",
+    "الأميتر: تزداد، الفولتميتر: تزداد"
+   ],
+   "source": "دور أول 2026 - س4",
+   "figure_ref": true,
+   "answer_index": 0,
+   "answer_letter": "أ",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 4,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb20",
+   "text": "يوضح الشكل دائرة كهربية تحتوى على بطاريتين (E1) و(E2) ومقاومة (R) حيث (E1 > E2)، أى الاختيارات الآتية يوضح الترتيب الصحيح للجهود الكهربية (VA) و(VB) و(VC)؟",
+   "options": [
+    "VA > VB > VC",
+    "VC > VA > VB",
+    "VC > VB > VA",
+    "VA > VC > VB"
+   ],
+   "source": "دور أول 2026 - س5",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-first-session",
+    "question": 5,
+    "read": "grid_visual"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb21",
+   "text": "يوضح الشكل دائرة كهربية مغلقة تحتوى على عدة مقاومات وبطارية مهملة المقاومة الداخلية ومفتاح (K) مفتوح، ماذا يحدث لقراءات الفولتميترات V1، V2، V3 عند غلق المفتاح (K)؟",
+   "options": [
+    "V1 تظل ثابتة، V2 تزداد، V3 تقل",
+    "V1 تزداد، V2 تقل، V3 تزداد",
+    "V1 تقل، V2 تقل، V3 تزداد",
+    "V1 تقل، V2 تزداد، V3 تقل"
+   ],
+   "source": "استرشادي 2026 - س5",
+   "figure_ref": true,
+   "answer_index": 3,
+   "answer_letter": "د",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 5,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  },
+  {
+   "id": "ph.u1.4.qb22",
+   "text": "باستخدام البيانات المدونة على الدائرة الكهربية المقابلة، عند غلق المفتاح (K1) فقط، فإن فرق الجهد بين النقطتين B، D يساوى .......... بينما عند غلق المفتاح (K2) فقط، فإن فرق الجهد بين النقطتين D، F يساوى ..........",
+   "options": [
+    "VBD = 14 V، VDF = 6 V",
+    "VBD = 6 V، VDF = 16 V",
+    "VBD = 6 V، VDF = 6 V",
+    "VBD = 26 V، VDF = 18 V"
+   ],
+   "source": "استرشادي 2026 - س7",
+   "figure_ref": true,
+   "answer_index": 2,
+   "answer_letter": "ج",
+   "answer_source": "official_key",
+   "key_ref": {
+    "paper": "2026-sample-exams",
+    "question": 7,
+    "read": "auto_solution_page"
+   },
+   "generated": false,
+   "blocked_reason": "السؤال بيحيل لشكل/دائرة مش موجودة في البنك"
+  }
+ ],
+ "notes": {
+  "questions": "إجابات من مفتاح وزارة رسمي، والسؤال مكتفي بذاته بدون صورة",
+  "derived_questions": "أسئلة من إعداد التطبيق (مصدرها «تدريب مشتق») محلولة من قوانين الدرس، مفيش لها مفتاح رسمي",
+  "needs_figure": "إجابتها معروفة لكن نصها بيحيل لشكل غير موجود في البنك، فمش صالحة للشحن التفاعلي دلوقتي"
+ }
+}
