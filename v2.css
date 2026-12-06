@@ -370,3 +370,4 @@ body.v2tool #main .stat.g{border-color:rgba(31,122,77,.3)!important}
 body.v2tool #main .stat.e{border-color:rgba(122,62,157,.3)!important}
 /* إطار التركيز البرتقالي حوالين المحتوى كان بيفتح لوحده بعد كل رسم */
 body.v2tool #main:focus:not(:focus-visible){outline:0!important}
+body.v2tool #main{outline:0!important}
