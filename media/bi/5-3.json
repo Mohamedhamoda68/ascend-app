@@ -1,0 +1,48 @@
+{
+  "lesson": "bi|4|2",
+  "title": "5-3 تضاعف DNA وإصلاح العيوب",
+  "items": [
+    {
+      "type": "image",
+      "label": "صورة خلايا بشرية حية تحت المجهر الفلورسنتي وأنويتها ملوّنة",
+      "src": "media/bi/5-3/hela-cell-nuclei.jpg",
+      "caption": "شكل ٣: خلايا بشرية حية تحت المجهر الفلورسنتي: النواة باللون الأزرق لأن الصبغة بتلتصق بـDNA، والخيوط الخضراء والحمراء بروتينات هيكل الخلية حوالين النواة. ودي الصورة اللي بيتضاعف فيها DNA قبل الانقسام.",
+      "credit": {
+        "file": "Multicolor fluorescence image of living HeLa cells.jpg",
+        "author": "8x57is",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Multicolor_fluorescence_image_of_living_HeLa_cells.jpg",
+        "crop": {
+          "left": 0,
+          "top": 150,
+          "width": 1024,
+          "height": 620,
+          "source_width": 1024,
+          "source_height": 1024
+        }
+      }
+    },
+    {
+      "type": "image",
+      "label": "صورة ألياف DNA مفردة موسومة بألوان متعددة تحت المجهر الفلورسنتي",
+      "src": "media/bi/5-3/dna-replication-fibers.jpg",
+      "caption": "شكل ٤: ألياف من DNA مفردة تحت المجهر الفلورسنتي بعد وسم النيوكليوتيدات بألوان: كل لون بيمثل نيوكليوتيدات اتضافت في مرحلة من مراحل البناء، فالخيط الواحد بيبان مكوّن من مقاطع متلونة بترتيب زمن التضاعف.",
+      "credit": {
+        "file": "Visualizing Hydroxyurea Induced Replication Stress in DNA.jpg",
+        "author": "Damira.yeltokova",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Visualizing_Hydroxyurea_Induced_Replication_Stress_in_DNA.jpg",
+        "crop": {
+          "left": 0,
+          "top": 60,
+          "width": 1920,
+          "height": 640,
+          "source_width": 1920,
+          "source_height": 1571
+        }
+      }
+    }
+  ]
+}
