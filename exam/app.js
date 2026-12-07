@@ -23,6 +23,12 @@
 
   /* ---------- utils ---------- */
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function srcchip(q) {
+    var d = q.diff ? DAR[q.diff] : 'غير مصنّف';
+    return '<span class="srcchip" dir="rtl"><span class="c1">ثانوية عامة</span>' +
+      '<span class="c2">' + esc(q.short) + '</span>' +
+      '<span class="c3">' + d + '</span></span>';
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -76,7 +82,14 @@
       src: src, srcUrl: srcUrl, arc: arc,
       ref: q.archive_ref || '',
       diff: diff,
-      idea: (q.idea_id || null)
+      idea: (q.idea_id || null),
+      short: (function () {
+        var p0 = (q.source && q.source.parts && q.source.parts[0]) || {};
+        var lab = p0.label ? String(p0.label) : '';
+        var yr = p0.year ? String(p0.year) : '';
+        if (!lab) return 'بنك الدرس';
+        return [lab, yr].filter(function (z) { return z !== ''; }).join(' ');
+      })()
     };
   }
   function normBank(raw) {
@@ -345,7 +358,7 @@
 
     var card = el('div', 'card');
     card.appendChild(el('div', 'qhead', '<span>سؤال ' + q.n + '</span>' +
-      '<span class="tag ' + (q.diff ? q.diff[0] : 'm') + '">' + (q.diff ? DAR[q.diff] : 'غير مصنّف') + '</span>'));
+      srcchip(q)));
     card.appendChild(el('div', 'qtext', esc(q.text)));
     if (q.img) card.appendChild(figure(q.img, 'qimg'));
     var opts = el('div', 'opts');
@@ -410,7 +423,7 @@
       if (a == null) blank++; else if (ok) { right++; per[x.lesson].c++; } else wrong++;
       detail.push({ text: q.text, options: q.options, answer: q.answer, chosen: (a == null ? null : a),
         explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: ok,
-        lesson: x.lesson, idea: q.idea });
+        lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff });
     });
     var res = { name: e.name, label: e.label, at: Date.now(), elapsed: elapsed, minutes: e.minutes,
       total: e.qs.length, right: right, wrong: wrong, blank: blank, auto: !!auto, per: per, detail: detail };
@@ -459,6 +472,7 @@
       if (q.ok && shownOk >= 10) return;
       if (q.ok) shownOk++;
       var box = el('div'); box.style.cssText = 'border-top:1px solid var(--line);padding-top:12px;margin-top:12px';
+      box.appendChild(el('div', 'qchip', srcchip(q)));
       box.appendChild(el('div', 'qtext', '<span style="font-size:15.5px">' + (ix + 1) + '. ' + esc(q.text) + '</span>'));
       if (q.img) box.appendChild(figure(q.img));
       var ol = el('div', 'opts');
@@ -472,8 +486,7 @@
       var ibh = ideaHtml(q.lesson, q.idea);
       if (ibh) box.insertAdjacentHTML('beforeend', ibh);
       else if (!q.ok) box.insertAdjacentHTML('beforeend', '<div class="ibnone">راجع الدرس من أوله</div>');
-      if (q.src) box.appendChild(el('div', 'src', 'المصدر: ' + esc(q.src) +
-        (q.srcUrl ? ' · <a href="' + esc(q.srcUrl) + '" target="_blank" rel="noopener" style="color:var(--cy)">صفحة الأرشيف</a>' : '')));
+      if (q.srcUrl) box.appendChild(el('div', 'src', '<a href="' + esc(q.srcUrl) + '" target="_blank" rel="noopener" style="color:var(--cy)">صفحة الأرشيف</a>'));
       rev.appendChild(box);
     });
     app.appendChild(rev);
@@ -511,7 +524,7 @@
         '<div class="wgrid">' + wrongs.map(function (q) {
           return '<div class="wcard">' +
             (q.img ? '<img class="wfig" src="' + esc(asset(q.img)) + '" alt="">' : '') +
-            '<div class="wtxt">' + esc(q.text) + '</div>' +
+            '<div class="wchip">' + srcchip(q) + '</div>' + '<div class="wtxt">' + esc(q.text) + '</div>' +
             '<div class="wans">الصح: <b>' + LET[q.answer] + ') ' + esc(q.options[q.answer] || '') + '</b></div>' +
             (q.explain ? '<div class="wexp">' + esc(q.explain) + '</div>' : '') +
             ideaHtml(q.lesson, q.idea, 'wib') +

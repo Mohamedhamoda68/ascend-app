@@ -153,3 +153,12 @@ table.t th{color:var(--mut);font-weight:600;font-size:12.5px}
 .sheet .wib .ibl{font-size:10px;color:#0E7490;border:0;background:none;padding:0}
 .sheet .wnol{margin:2mm 0 0;padding-inline-start:5mm;font-size:10.5px;line-height:1.7}
 .sheet .wnote{font-size:10px;color:#5b7086;margin-top:1mm}
+.srcchip{direction:rtl;display:inline-flex;flex-direction:row;align-items:center;font-size:11.5px;font-weight:700;color:#7FE0F0;background:#0C3A4A;border:1px solid #1B5E75;border-radius:6px;padding:1px 0;margin-inline-start:6px;vertical-align:middle;unicode-bidi:isolate}
+.srcchip>span{display:inline-block;padding:0 6px;white-space:nowrap}
+.srcchip>span+span{border-inline-start:1px solid #2A6E88}
+.sheet .srcchip{font-size:9.5px;color:#14506E;background:#EAF4FB;border:1px solid #CFE0EE;border-radius:1mm;padding:0;margin-inline-end:1.5mm;vertical-align:middle}
+.sheet .srcchip>span{padding:0 1.2mm}
+.sheet .srcchip>span+span{border-inline-start:1px solid #CFE0EE}
+.qchip{margin-bottom:6px}
+.wchip{margin-bottom:1.5mm}
+.sheet .wchip{margin-bottom:1mm}
