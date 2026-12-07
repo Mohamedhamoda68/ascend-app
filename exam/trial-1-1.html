@@ -30,6 +30,7 @@
   .fl{background:#0F2433;border:1px solid #1B4A5E;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#D8ECF6;line-height:1.85}
   .fl .n{color:#7FE0F0;font-weight:800;margin-inline-end:6px}
   .fl .idea{color:#9FC4D6;font-size:12px;margin-top:6px}
+  .wexp.ltr{direction:ltr;text-align:left;unicode-bidi:isolate}
   @media print{ body{padding:0} .twrap{max-width:none;padding:0} }
 </style>
 </head>
@@ -145,7 +146,7 @@
     box.appendChild(el('div', 'qhead', '<span>سؤال ' + (S.i + 1) + '</span>' + chip(q)));
     box.appendChild(el('div', 'qtext', esc(q.question)));
     if (q.figure) {
-      var im = el('img'); im.src = '../' + q.figure; im.alt = '';
+      var im = el('img'); im.src = q.figure; im.alt = '';
       im.style.cssText = 'max-width:100%;border-radius:10px;margin:6px 0 12px;background:#fff;padding:6px';
       box.appendChild(im);
     }
@@ -168,8 +169,11 @@
       var rightIx = (q.options || []).findIndex(function (x) { return x.k === q.answer; });
       var ok = chosen === rightIx;
       box.appendChild(el('div', 'mut', ok ? '<span class="ok">إجابة صحيحة ✓</span>' :
-        '<span style="color:var(--bad)">إجابة غلط — الصح: ' + esc((q.options[rightIx] || {}).k || '') + ') ' + esc((q.options[rightIx] || {}).t || '') + '</span>'));
-      if (q.explanation) box.appendChild(el('div', 'wexp', esc(q.explanation)));
+        '<span style="color:var(--bad)">إجابة غلط — الصح: ' + esc((q.options[rightIx] || {}).k || '') + ') <span dir="ltr">' + esc((q.options[rightIx] || {}).t || '') + '</span></span>'));
+      if (q.explanation) {
+        var ar = /[\u0600-\u06FF]/.test(q.explanation);
+        box.appendChild(el('div', 'wexp' + (ar ? '' : ' ltr'), esc(q.explanation)));
+      }
       box.appendChild(el('div', null, ideaHtml(q.idea_id)));
     }
     w.appendChild(box);
