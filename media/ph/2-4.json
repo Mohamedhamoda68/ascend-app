@@ -1,24 +1,25 @@
 {
  "lesson": "ph|1|3",
- "title": "الدرس الرابع: أجهزة القياس الكهربية",
- "document_name": "شرح ASCEND — أجهزة القياس الكهربية · فيزياء الباب الثاني",
+ "title": "الدرس الرابع: الجلفانومتر",
+ "document_name": "شرح ASCEND — الجلفانومتر · فيزياء الباب الثاني",
+ "pages": 7,
  "items": [
   {
    "type": "image",
-   "label": "ملف جلفانومتر مفتوح (رسم توضيحي)",
+   "label": "ملف جلفانومتر حقيقي من جوه",
    "src": "media/ph/2-4/galvanometer-movement.jpg",
    "credit": {
-    "file": "D'Arsonval ammeter movement.jpg",
-    "author": "Bartlett & Co. N.Y.",
-    "license": "Public domain",
-    "license_url": "",
-    "page": "https://commons.wikimedia.org/wiki/File:D%27Arsonval_ammeter_movement.jpg"
+    "file": "A galvanometer mechanism details.jpg",
+    "author": "Mister rf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_galvanometer_mechanism_details.jpg"
    },
-   "caption": "ملف جلفانومتر حقيقي مفتوح: الملف النحاسي بين قطبي المغناطيس، وفوقه النابض الحلزوني اللي بيقاوم اللف، والمؤشر متصل بالملف."
+   "caption": "ملف جلفانومتر حقيقي مفتوح: الملف النحاسي معلّق بين قطبي المغناطيس، والنابض الحلزوني الرفيع فوقه بيرجّعه لموضعه، والمؤشر متصل بالملف."
   },
   {
    "type": "image",
-   "label": "ملف جهاز قياس في مغناطيسه",
+   "label": "ملف جهاز قياس حقيقي من الخلف",
    "src": "media/ph/2-4/meter-movement.jpg",
    "credit": {
     "file": "Moving coil meter movement.jpg",
@@ -27,18 +28,25 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Moving_coil_meter_movement.jpg"
    },
-   "caption": "ملف جهاز قياس حقيقي في مغناطيسه: باين فيه الملف النحاسي المعلّق، والنابض الحلزوني الرفيع اللي بيرجّعه، والإبرة المتصلة بيه."
+   "caption": "ملف جهاز قياس حقيقي من الخلف: المغناطيس، والملف اللي بين قطبيه، والمحور اللي الملف بيلف حواليه."
   }
  ],
  "schematics": [
   {
-   "label": "الأميتر: جلفانومتر مع مجزئ على التوازي",
+   "label": "تركيب الجلفانومتر: قطبين مقعّرين + قلب حديد + ملف + نابضين + مؤشر",
    "type": "svg"
   },
   {
-   "label": "الفولتميتر: جلفانومتر مع مضاعف على التوالي",
+   "label": "المجال نصف القطري والقوتان على ضلعي الملف (الملف من فوق)",
+   "type": "svg"
+  },
+  {
+   "label": "توصيل الجلفانومتر على التوالي في الدائرة مع مقاومة حماية",
    "type": "svg"
   }
  ],
- "note": "صورتان حقيقيتان: واحدة ملكية عامة وواحدة CC BY-SA 4.0، والمؤلف والرخصة ورابط صفحة الملف مسجلين لكل صورة. الرسمان التوضيحيان (المجزئ على التوازي، والمضاعف على التوالي) SVG مرسومان، مش صور. صور أجهزة القياس اللي على وشها تدريج أو ماركة مطبوعة اترفضت عشان قاعدة عدم وجود نص إنجليزي مطبوع في أي صورة."
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس. اتفحصت كومنز في أكتر من جولة (بحث بالاسم + Category:Galvanometers + Category:Videos of physics)، واتجرب قص (crop) لفيديو قاعدة لنز CC BY-SA 4.0 حوالين مؤشر الجلفانومتر: المؤشر مش بيتحرك بشكل واضح في أي نافذة، ووش الجهاز فيه أرقام وعلامات مطبوعة (0 و25 وµA) مش ممكن تتشال بالقص من غير ما المؤشر يختفي. وكمان فيديو UVM فيه ملتيميتر رقمي، وVu meters المالك كاتب إنه electronic مش analog. الدرس نزل من غير فيديو حسب شرط المستخدم: ممنوع أي نص أو رقم أو ماركة مطبوعة.",
+ "note": "صورة حقيقية واحدة للملف من جوه وصورة تانية لملف جهاز قياس من الخلف، والاتنين من ويكيميديا كومنز برخصة CC BY-SA 4.0 ومكتوب لكل واحدة المؤلف والرخصة ورابط صفحة الملف. الرسومات التلاتة SVG مرسومة (تركيب، مجال نصف قطري وقوتين، توصيل في الدائرة) مش صور. الصور اللي فيها تدريج أو ماركة أو أرقام مطبوعة اترفضت.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص7): A galvanometer mechanism details.jpg — Mister rf — CC BY-SA 4.0 · Moving coil meter movement.jpg — Pokiiri — CC BY-SA 4.0، مع لينك الرخصة لكل واحدة."
 }
