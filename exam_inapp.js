@@ -7,6 +7,7 @@
   var ESC = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var MTH2 = function (t) { try { return window.MTH ? MTH(t) : ESC(t); } catch (e) { return ESC(t); } };
   var LET = { 'أ': 0, 'ب': 1, 'ج': 2, 'د': 3 };
+  var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
 
@@ -15,7 +16,7 @@
     var o = (q && q.options) || []; if (o.length !== 4) return false;
     return o.every(function (z) { var t = (z && z.t != null) ? String(z.t).trim() : ''; return LETSET[t] === 1; });
   }
-  function subjColor(id) { try { if (window.SC && window.SC[id]) return window.SC[id]; } catch (e) { } return SC[id] || '#22d3ee'; }
+  function subjColor(id) { return ACC; }
   function go(code) { try { st = code; R(); } catch (e) { } }
   function mainEl() { return document.getElementById('main'); }
   function headHTML(title, back) {
@@ -121,7 +122,7 @@
       '<button class="' + (sec === 'past' ? 'on' : '') + '" onclick="' + base + 'past' + "};R()\">السنوات الماضية والاسترشادي</button>" +
       '<button class="' + (sec === 'ext' ? 'on' : '') + '" onclick="' + base + 'ext' + "};R()\">أسئلة وأفكار خارجية</button></div>";
   }
-  function secColor(sec) { return sec === 'ext' ? '#0E8A8A' : '#6B2D8C'; }
+  function secColor(sec) { return ACC; }
   function countOf(d, x) {
     var k = String(x.file || '').replace(/\.json$/, '');
     var c0 = (d && d.cnt && d.cnt[k]); if (typeof c0 === 'number') return c0; var c = (d && d.cnt && d.cnt[x.lesson]); if (typeof c === 'number') return c; return (x.count || 0); }
@@ -249,7 +250,7 @@
   };
   EXI.start = function (sid, target, set, ch) {
     var m = mainEl(); if (!m) return;
-    try { document.body.style.setProperty('--acc', subjColor(sid)); } catch (e) { }
+    try { document.body.style.setProperty('--acc', ACC); } catch (e) { }
     lessonNow = target; lessonTag = set.label + (set.parts > 1 ? (' · ج' + set.part) : ''); qi = 0; ans = {};
     document.body.classList.add('v2q'); document.body.classList.remove('v2les', 'v2chap', 'v2unit');
     Q = (set.qs || []).map(mapQ);
