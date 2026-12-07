@@ -1,0 +1,54 @@
+{
+ "lesson": "ph|2|3",
+ "title": "الدرس الرابع: المولد الكهربي والتيار المتردد وتقويمه",
+ "document_name": "شرح ASCEND — المولد الكهربي والتيار المتردد وتقويمه · فيزياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "دينامو دراجة",
+   "src": "media/ph/3-4/bicycle-dynamo.jpg",
+   "credit": {
+    "file": "Bicycle dynamo and light.jpg",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicycle_dynamo_and_light.jpg"
+   },
+   "caption": "دينامو دراجة حقيقي: العجلة تدير الملف داخل مجال المغناطيس، فيخرج جهد متردد يضيء المصباح."
+  },
+  {
+   "type": "image",
+   "label": "توربينات رياح في البحر",
+   "src": "media/ph/3-4/wind-turbines.jpg",
+   "credit": {
+    "file": "Wind turbines/generators at sea - FranceHouseHunt.com",
+    "author": "www.FranceHouseHunt.com",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/43737207@N07/5060296638"
+   },
+   "caption": "توربينات رياح في البحر: الريح تدير الملف داخل المولد في برج التوربين، فيخرج جهد متردد ثم يرفعه محول قبل النقل."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مولد بسيط: ملف يدور بين قطبين مع حلقتين وفرشاتين",
+   "type": "svg"
+  },
+  {
+   "label": "موجة جيبية للقوة الدافعة المترددة",
+   "type": "svg"
+  },
+  {
+   "label": "تقويم نصف موجة مقابل تقويم الموجة الكاملة",
+   "type": "svg"
+  },
+  {
+   "label": "الفيض والقوة الدافعة على رسم واحد (ربع دورة بينهما)",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان: دينامو الدراجة (Santeri Viinamäki — CC BY-SA 4.0، نفس الصورة المستخدمة في الباب الثالث درس 1) وتوربينات رياح في البحر (www.FranceHouseHunt.com — CC BY 2.0، من Flickr عن طريق Openverse). الاتنين بدون تعديل، ومفيش نص إنجليزي مطبوع ولا ماركة ولا واترمارك فيهما (اتأكدت بالعين على الصفحات المطبوعة). الرسومات الأربعة SVG مرسومة. ملف الشرح الأصلي في التطبيق 5 صفحات نص بدون أي صورة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5): سطرين — Santeri Viinamäki CC BY-SA 4.0 «بدون تعديل» · www.FranceHouseHunt.com CC BY 2.0 «بدون تعديل»، مع لينك الرخصة لكل واحد.",
+ "pages": 5
+}
