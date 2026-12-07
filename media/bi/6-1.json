@@ -1,0 +1,133 @@
+{
+  "lesson": "bi|5|0",
+  "title": "6-1 البروتينات والأحماض النووية الريبوزية RNA",
+  "items": [
+    {
+      "type": "image",
+      "label": "بلورات حمض أميني (بيتا-ألانين) تحت الضوء المستقطب",
+      "src": "media/bi/6-1/amino-acid-crystals.jpg",
+      "caption": "شكل ١: بلورات حمض أميني (بيتا-ألانين) تحت الضوء المستقطب: الجزيئات جوه البلورة متراصة بترتيب منتظم، وده نفس المبدأ اللي بيبني بيه البروتين — ترتيب محدد بيتكرر. والألوان هنا ناتجة عن اتجاه البلورة بالنسبة للضوء المستقطب، مش أصباغ.",
+      "credit": {
+        "file": "amino-acid-crystals.jpg",
+        "author": "Janeklass",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Beta-alaniini_kristallid_polariseeritud_valguses.jpg",
+        "crop": {
+          "left": 0,
+          "top": 180,
+          "width": 1920,
+          "height": 860,
+          "source_width": 1920,
+          "source_height": 1280
+        }
+      }
+    },
+    {
+      "type": "schematic",
+      "label": "شكل تخطيطي للرابطة الببتيدية بين حمضين أمينيين",
+      "src": "media/bi/6-1/peptide-bond.svg",
+      "caption": "شكل تخطيطي ١: تكوين الرابطة الببتيدية بين حمضين أمينيين بفقد جزيء ماء، والناتج ثنائي ببتيد.",
+      "credit": {
+        "file": "peptide-bond.svg",
+        "author": "ASCEND",
+        "license": "Public domain",
+        "license_url": "",
+        "page": "",
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 500,
+          "height": 168,
+          "source_width": 500,
+          "source_height": 168
+        }
+      }
+    },
+    {
+      "type": "image",
+      "label": "جزيء الهيموجلوبين بأربع سلاسل ببتيدية",
+      "src": "media/bi/6-1/hemoglobin-structure.jpg",
+      "caption": "شكل ٢: جزيء الهيموجلوبين: أربع سلاسل ببتيدية (بالأحمر والأزرق) ملتفة في فراغ محدد، وكل سلسلة شايلة مجموعة هيم خضراء بتمسك الأكسجين. الجزيء ده مثال للبنية الرابعية: أكتر من سلسلة مجتمعة في بروتين واحد.",
+      "credit": {
+        "file": "hemoglobin-structure.jpg",
+        "author": "Zephyris",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:1GZX_Haemoglobin.png",
+        "crop": {
+          "left": 0,
+          "top": 300,
+          "width": 1600,
+          "height": 1000,
+          "source_width": 1600,
+          "source_height": 1600
+        }
+      }
+    },
+    {
+      "type": "schematic",
+      "label": "شكل تخطيطي لتركيب النيوكليوتيد",
+      "src": "media/bi/6-1/nucleotide.svg",
+      "caption": "شكل تخطيطي ٢: تركيب النيوكليوتيد: مجموعة فوسفات، وسكر خماسي، وقاعدة نيتروجينية.",
+      "credit": {
+        "file": "nucleotide.svg",
+        "author": "ASCEND",
+        "license": "Public domain",
+        "license_url": "",
+        "page": "",
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 460,
+          "height": 236,
+          "source_width": 460,
+          "source_height": 236
+        }
+      }
+    },
+    {
+      "type": "image",
+      "label": "جزيء RNA ناقل بالالتفاف الفراغي ومخطط ورقة البرسيم",
+      "src": "media/bi/6-1/trna-structure.jpg",
+      "caption": "شكل ٣: جزيء RNA ناقل: الشكل المجسّم على الشمال هو الالتفاف الفراغي الحقيقي، والرسم الملوّن على اليمين بيمثّل نفس الشريط مفرودًا على شكل ورقة برسيم. الطرف العلوي هو موقع ارتباط الحمض الأميني، والحلقة المقابلة بتحمل القواعد الثلاثة اللي بتقرا الشفرة على الرسول.",
+      "credit": {
+        "file": "trna-structure.jpg",
+        "author": "Yikrazuul",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:TRNA-Phe_yeast_1ehz.png",
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 1174,
+          "height": 1161,
+          "source_width": 1174,
+          "source_height": 1161
+        },
+        "note": "أُضيفت هوامش بيضاء يمين ويسار لتوسيع الصورة لعرض العمود من غير أي تعديل في محتواها"
+      }
+    },
+    {
+      "type": "schematic",
+      "label": "شكل تخطيطي لمسار المعلومات من DNA إلى البروتين",
+      "src": "media/bi/6-1/rna-pathway.svg",
+      "caption": "شكل تخطيطي ٣: مسار المعلومات: من DNA في النواة إلى الرسول، وبعدين على الريبوزوم، والناقل بيجيب الأحماض الأمينية لتكوين سلسلة البروتين.",
+      "credit": {
+        "file": "rna-pathway.svg",
+        "author": "ASCEND",
+        "license": "Public domain",
+        "license_url": "",
+        "page": "",
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 540,
+          "height": 190,
+          "source_width": 540,
+          "source_height": 190
+        }
+      }
+    }
+  ]
+}
