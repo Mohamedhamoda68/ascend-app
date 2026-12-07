@@ -1,0 +1,43 @@
+{
+ "lesson": "ph|4|0",
+ "title": "الدرس الأول: إشعاع الجسم الأسود وفرضية بلانك",
+ "document_name": "شرح ASCEND — إشعاع الجسم الأسود وفرضية بلانك · فيزياء الباب الخامس",
+ "items": [
+  {
+   "type": "image",
+   "label": "فتيلة مصباح متوهجة",
+   "src": "media/ph/5-1/lamp-filament.jpg",
+   "credit": {
+    "file": "120.365 60W",
+    "author": "ReillyButler",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://www.flickr.com/photos/48751345@N06/5034812329",
+    "modification": "معالجة رقمية (إزالة علامة المصنع من زجاج المصباح بالباتش والتنعيم)"
+   },
+   "caption": "فتيلة مصباح متوهجة: أكثر طاقتها تخرج تحت حمراء لأن طولها الموجي عند أقصى شدة في هذا المدى."
+  },
+  {
+   "type": "image",
+   "label": "سطح الشمس",
+   "src": "media/ph/5-1/sun-surface.jpg",
+   "credit": {
+    "file": "Sun’s surface May 18, 2010",
+    "author": "NASA Goddard Photo and Video",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/24662369@N07/4721839490"
+   },
+   "caption": "سطح الشمس: طيف متصل وقمة عند ٥٠٠ نانومتر تقريبا، ولهذا نراها بيضاء مائلة للاصفرار."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "منحنى الشدة مع الطول الموجي لدرجتي حرارة: القمة ترتفع وتزحف لليسار",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (ReillyButler CC BY-SA 2.0 و NASA Goddard CC BY 2.0)، ، ومفيش نص إنجليزي مطبوع ولا ماركة ولا واترمارك فيهما (اتأكدت بالعين على الصفحات المطبوعة). رسم واحد SVG مرسوم. ملف الشرح الأصلي في التطبيق 4 صفحات نص بدون أي صورة. · صورة الفتيل اتعالجت رقميا لإزالة علامة المصنع من الزجاج (الباتش من نفس الصورة، ومفيش أي نص أو ماركة في الناتج).",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص4): ReillyButler — CC BY-SA 2.0 — معالجة رقمية (إزالة علامة المصنع) · NASA Goddard — CC BY 2.0 — بدون تعديل، مع لينك الرخصة.",
+ "pages": 4
+}
