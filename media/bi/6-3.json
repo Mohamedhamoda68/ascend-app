@@ -1,0 +1,113 @@
+{
+ "lesson": "bi|5|2",
+ "title": "6-3 تخليق البروتين (الترجمة)",
+ "items": [
+  {
+   "type": "image",
+   "label": "الرنا الرسول: قواعد متتالية تُقرأ ثلاثًا ثلاثًا",
+   "src": "media/bi/6-3/mrna-strand.jpg",
+   "caption": "شكل تخطيطي للرنا الرسول: سلسلة من القواعد النيتروجينية تُقرأ ثلاث قواعد في كل مرة، من طرف البداية 5 إلى طرف النهاية 3، ويبدأ الريبوسوم القراءة من كودون البدء ثم يتقدم كودونًا كودونًا.",
+   "credit": {
+    "file": "mrna-strand.jpg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "",
+    "crop": {
+     "left": 89,
+     "top": 66,
+     "width": 1422,
+     "height": 732,
+     "source_width": 1600,
+     "source_height": 918
+    }
+   }
+  },
+  {
+   "type": "image",
+   "label": "تزاوج الكودون ومضاد الكودون",
+   "src": "media/bi/6-3/codon-trna.jpg",
+   "caption": "شكل تخطيطي يوضح تزاوج مضاد الكودون في الرنا الناقل مع الكودون على الرنا الرسول، والحمض الأميني محمول على الطرف العلوي للرنا الناقل.",
+   "credit": {
+    "file": "codon-trna.jpg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "الموقعان P و A على الريبوسوم",
+   "src": "media/bi/6-3/ribosome-pa.jpg",
+   "caption": "شكل تخطيطي للريبوسوم بوحدتيه الكبيرة والصغيرة، وعلى الرنا الرسول موقعان: الموقع P وفيه الرنا الناقل الحامل لسلسلة الببتيد، والموقع A الذي يدخله الرنا الناقل الجديد.",
+   "credit": {
+    "file": "ribosome-pa.jpg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "دورة الاستطالة",
+   "src": "media/bi/6-3/elongation-cycle.jpg",
+   "caption": "شكل تخطيطي لدورة الاستطالة في ثلاث خطوات: ارتباط الرنا الناقل الجديد في الموقع A، ثم تكوين الرابطة الببتيدية بين الحمضين، ثم انتقال الريبوسوم كودونًا واحدًا على الرنا الرسول.",
+   "credit": {
+    "file": "elongation-cycle.jpg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "خطوة الانتهاء",
+   "src": "media/bi/6-3/termination.jpg",
+   "caption": "شكل تخطيطي لخطوة الانتهاء: عند كودون الوقف يرتبط عامل الإطلاق، فتنفصل سلسلة الببتيد ويتحرر الريبوسوم من الرنا الرسول وتنفصل وحدتاه.",
+   "credit": {
+    "file": "termination.jpg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "عديد الريبوسوم",
+   "src": "media/bi/6-3/polysome.jpg",
+   "caption": "شكل تخطيطي لعديد الريبوسوم: عدة ريبوسومات على الرنا الرسول الواحد، كل منها يبني سلسلة بوليببتيد، وتطول السلسلة كلما تقدم الريبوسوم على الرسالة.",
+   "credit": {
+    "file": "polysome.jpg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "بلورات بروتين",
+   "src": "media/bi/6-3/protein_crystals.jpg",
+   "caption": "صورة حقيقية لبلورات بروتين، وهي الصورة التي ينتهي إليها تخليق البروتين: سلسلة بوليببتيد تنطوي في شكل ثلاثي الأبعاد محدد هو الذي يحدد وظيفة البروتين.",
+   "credit": {
+    "file": "CSIRO ScienceImage 1196 Protein crystals.jpg",
+    "author": "Health Sciences and Nutrition, CSIRO",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1196_Protein_crystals.jpg",
+    "crop": {
+     "left": 0,
+     "top": 73,
+     "width": 1920,
+     "height": 1101,
+     "source_width": 1920,
+     "source_height": 1247
+    }
+   }
+  }
+ ]
+}
