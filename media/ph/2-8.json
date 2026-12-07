@@ -1,0 +1,57 @@
+{
+ "lesson": "ph|1|7",
+ "title": "الدرس الثامن: الأوميتر",
+ "document_name": "شرح ASCEND — الأوميتر · فيزياء الباب الثاني",
+ "pages": 8,
+ "items": [
+  {
+   "type": "image",
+   "label": "قصر طرفي القياس قبل ضبط صفر الأوم",
+   "src": "media/ph/2-8/probes-shorted.jpg",
+   "credit": {
+    "file": "DMMtestingLeads.jpg",
+    "author": "1sfoerster",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:DMMtestingLeads.jpg"
+   },
+   "caption": "قصر الطرفين: الأحمر لامس الأسود، والإبرة بتتظبط على صفر الأوم قبل أي قياس."
+  },
+  {
+   "type": "image",
+   "label": "مقاومات حقيقية بأحجام وقيم مختلفة",
+   "src": "media/ph/2-8/resistors.jpg",
+   "credit": {
+    "file": "Electronic-Axial-Lead-Resistors-Array.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"
+   },
+   "caption": "مقاومات حقيقية بأحجام وقيم مختلفة، وده اللي الأوميتر بيقيسه."
+  },
+  {
+   "type": "image",
+   "label": "قوس أوم غير خطي",
+   "src": "media/ph/2-8/ohm-scale.jpg",
+   "credit": {
+    "file": "Ohmmeterskala.jpg",
+    "author": "Ulfbastel",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ohmmeterskala.jpg"
+   },
+   "caption": "رسم لقوس أوم غير خطي: صفر الأوم عند أقصى انحراف، واللانهاية عند السكون، والقيم بتتزنق كل ما قربنا من اللانهاية."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "دايرة الأوميتر: بطارية + مقاومة متغيرة + مقاومة ثابتة + حركة على التوالي، والمقاومة المجهولة Rx بتقفل الدايرة بين الطرفين",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس: الشرح كله صور حقيقية ورسومات SVG، ومفيش فيديو من كومنز بيعرض الأوميتر من غير ماركة أو نص إنجليزي مطبوع على الوش.",
+ "note": "صورتين حقيقيتين من ويكيميديا كومنز: أطراف القياس عند القصر (CC BY-SA 3.0) ومقاومات حقيقية (Public domain)، ورسم لقوس أوم غير خطي (Public domain). كل الصور مقصوصة عشان تشيل أي ماركة أو نص إنجليزي مطبوع؛ أرقام التدريج ورمز Ω مسموحين. رسمة دايرة الأوميتر SVG مرسومة، والفرق بين أوميتر التوالي والتوازي متشروح في النص وجدول مقارنة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص8): Ohmmeterskala.jpg — Ulfbastel — Public domain · DMMtestingLeads.jpg — 1sfoerster — CC BY-SA 3.0 · Electronic-Axial-Lead-Resistors-Array.jpg — Evan-Amos — Public domain، مع لينك الرخصة لكل واحدة ومكتوب إنها مقصوصة."
+}
