@@ -1,53 +1,151 @@
-/* ASCEND · قسم الامتحانات جوه التطبيق — نفس هوية v2 (كروت بيضا، حدود ناعمة، لون المادة) */
-.expick{display:grid;gap:12px;margin-top:6px}
-.excard{display:flex;flex-direction:column;align-items:flex-start;gap:6px;width:100%;text-align:right;
-  background:#fff;border:1.5px solid #E9E6EF;border-radius:20px;padding:18px 18px 16px;cursor:pointer;
-  font-family:inherit;box-shadow:0 1px 2px rgba(29,32,48,.04);transition:transform .12s ease,border-color .12s ease}
-.excard:active{transform:scale(.99)}
-.excard b{font-size:17px;color:#1D2030;font-weight:800}
-.exic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
-  background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c);border:1px solid color-mix(in srgb,var(--c) 26%,#fff)}
-.exsub{font-size:12.5px;color:#8A8FA3;line-height:1.6}
-.exgo{margin-top:6px;font-size:12.5px;font-weight:800;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);
-  border-radius:999px;padding:5px 12px}
+/* ASCEND · قسم الامتحانات — نظام تصميم واحد
+   قاعدة الباليت: لون تأكيد واحد (لون المادة --c) + رمادي محايد لكل حاجة تانية.
+   ألوان الصعوبة تلاتة دلالية بس، ونفسها بالحرف في الكروت والامتحان والـPDF:
+   سهل #0F7B57 · متوسط #9A6512 · صعب #A3242B
+   المسافات على مقياس 4 / 8 / 16 / 24. */
 
-.exsum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border:1.5px solid #E9E6EF;
-  border-radius:16px;padding:12px 14px;font-size:12.5px;color:#8A8FA3}
-.exsum b{color:#1D2030;font-size:13.5px}
-.exsum span::before{content:"·";margin-inline-end:8px;color:#C9C4D4}
+:root{
+  --ink:#101828; --ink2:#344054; --mut:#667085; --mut2:#98A2B3;
+  --line:#EAECF0; --line2:#D0D5DD; --soft:#F9FAFB;
+  --r-sm:10px; --r:14px; --r-lg:20px;
+  --sh:0 1px 2px rgba(16,24,40,.05);
+  --sh-h:0 8px 24px -8px rgba(16,24,40,.14);
+  --d-easy:#0F7B57; --d-easy-bg:#E7F6EE;
+  --d-med:#9A6512;  --d-med-bg:#FDF3E2;
+  --d-hard:#A3242B; --d-hard-bg:#FDECEC;
+  --acc:#F59E0B;
+}
 
-.exch{display:flex;align-items:center;gap:12px;width:100%;text-align:right;background:#fff;border:1.5px solid #E9E6EF;
-  border-radius:18px;padding:14px;margin-top:10px;cursor:pointer;font-family:inherit}
-.exchn{width:34px;height:34px;flex:none;border-radius:11px;display:grid;place-items:center;font-weight:900;font-size:14px;
-  background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c)}
-.exchb{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
-.exchb b{font-size:14px;color:#1D2030;font-weight:800}
-.exchb .mut{font-size:12px}
-.exchev{color:#C9C4D4;flex:none}
+/* ===== شاشة اختيار الواجهة: هيراركية واضحة ===== */
+.expick{display:grid;gap:16px;margin-top:8px}
+.expicklab{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--mut);
+  margin:8px 2px -8px}
+.expicklab::after{content:"";flex:1;height:1px;background:var(--line)}
 
-.exrow{display:grid;gap:12px;background:#fff;border:1.5px solid #E9E6EF;border-radius:18px;padding:14px;margin-top:10px}
-.exrb{display:flex;flex-direction:column;gap:4px;min-width:0}
-.exrb b{font-size:14px;color:#1D2030;font-weight:800;line-height:1.5}
-.exrb .mut{font-size:12px}
-.exacts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start}
-.exbtn{background:var(--c);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-size:12.5px;font-weight:800;
-  cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
-.exghost{background:#fff;color:#4B4F60;border:1.5px solid #E1DDE9;border-radius:999px;padding:9px 16px;font-size:12.5px;
-  font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
-.exghost:hover{border-color:#C9C4D4}
+.excard{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;text-align:right;
+  background:#fff;border:1.5px solid var(--line);border-radius:var(--r-lg);padding:24px;cursor:pointer;
+  font-family:inherit;box-shadow:var(--sh);
+  transition:transform .14s ease,border-color .14s ease,box-shadow .14s ease}
+.excard:hover{border-color:var(--line2);box-shadow:var(--sh-h);transform:translateY(-1px)}
+.excard:active{transform:scale(.995)}
+.exhead{display:flex;align-items:center;gap:16px;width:100%}
+.excard b{font-size:18px;color:var(--ink);font-weight:800;line-height:1.5}
+.exsub{font-size:13px;color:var(--mut);line-height:1.8}
+.exic{width:48px;height:48px;border-radius:var(--r);display:grid;place-items:center;
+  background:var(--soft);color:var(--acc);border:1px solid var(--line)}
+.exgo{margin-top:4px;font-size:13px;font-weight:800;color:var(--ink2);background:var(--soft);
+  border:1px solid var(--line);border-radius:999px;padding:4px 12px}
 
-.exempty{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;
-  background:#fff;border:1.5px dashed #E1DDE9;border-radius:20px;padding:26px 18px;margin-top:12px}
-.exempty b{font-size:16px;color:#1D2030}
-.exempty p{margin:0;font-size:12.5px;color:#8A8FA3;max-width:38ch;line-height:1.7}
-.exeic{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;
-  background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c)}
-.exfig{max-width:100%;max-height:260px;display:block;margin:0 0 14px;border-radius:12px;border:1px solid #E9E6EF;background:#fff}
-.exfigfull{max-height:none;width:100%;margin-bottom:10px}
-.exoimg{max-width:100%;max-height:150px;display:block;border-radius:8px;border:1px solid #EDEAF3;background:#fff}
-.v2opt img.exoimg{margin:2px 0}
-.exhint{font-size:12px;color:#8A8FA3;text-align:center;margin:2px 0 10px}
-.exrowch{border-color:#E3DCF2;background:#FBFAFE}
-.exrowset{margin-top:8px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px}
+/* الكارت الأساسي: الشرح والملخص */
+.excard.exprimary{background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 8%,#fff),#fff 62%);
+  border-color:color-mix(in srgb,var(--acc) 34%,#fff)}
+.excard.exprimary .exic{background:color-mix(in srgb,var(--acc) 16%,#fff);
+  border-color:color-mix(in srgb,var(--acc) 30%,#fff);color:color-mix(in srgb,var(--acc) 72%,#101828)}
+.excard.exprimary b{font-size:19px}
+
+/* الواجهتين الامتحانيتين: توأم بوزن أخف */
+.expick .expair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.expick .expair .excard{padding:16px;border-radius:var(--r);row-gap:8px;column-gap:12px}
+.expick .expair .excard b{font-size:15px}
+.expick .expair .exic{width:36px;height:36px;border-radius:var(--r-sm)}
+.expick .expair .exsub{font-size:12px;line-height:1.7;color:var(--mut)}
+@media(max-width:520px){.expick .expair{grid-template-columns:1fr}}
+
+/* ===== مبدّل الواجهتين جوه القسم: المختار يبان فورًا ===== */
+.exseg{display:flex;gap:4px;background:var(--soft);border:1px solid var(--line);border-radius:999px;
+  padding:4px;margin:8px 0 16px}
+.exseg button{flex:1;border:0;background:none;font-family:inherit;font-size:13px;font-weight:800;
+  color:var(--mut);padding:9px 12px;border-radius:999px;cursor:pointer;line-height:1.4;
+  transition:background .14s ease,color .14s ease,box-shadow .14s ease}
+.exseg button:hover{color:var(--ink2)}
+.exseg button.on{background:color-mix(in srgb,var(--acc) 78%,#101828);color:#fff;box-shadow:var(--sh)}
+
+/* ===== شريط الملخص ===== */
+.exsum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--soft);
+  border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-size:13px;color:var(--mut)}
+.exsum b{color:var(--ink);font-size:14px;font-weight:800}
+.exsum span::before{content:"·";margin-inline-end:8px;color:var(--mut2)}
+
+/* ===== صف الباب ===== */
+.exch{display:flex;align-items:center;gap:16px;width:100%;text-align:right;background:#fff;
+  border:1.5px solid var(--line);border-radius:var(--r);padding:16px;margin-top:8px;cursor:pointer;
+  font-family:inherit;box-shadow:var(--sh);transition:border-color .14s ease,box-shadow .14s ease}
+.exch:hover{border-color:var(--line2);box-shadow:var(--sh-h)}
+.exchn{width:36px;height:36px;flex:none;border-radius:var(--r-sm);display:grid;place-items:center;
+  font-weight:900;font-size:14px;background:var(--soft);color:color-mix(in srgb,var(--acc) 72%,#101828);
+  border:1px solid var(--line)}
+.exchb{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;flex:1}
+.exchb b{font-size:15px;color:var(--ink);font-weight:800;line-height:1.5}
+.exchb .mut{font-size:13px}
+.exchev{color:var(--mut2);flex:none}
+
+/* ===== صف الدرس ===== */
+.exrow{display:grid;gap:16px;background:#fff;border:1.5px solid var(--line);border-radius:var(--r);
+  padding:16px;margin-top:8px;box-shadow:var(--sh);transition:border-color .14s ease,box-shadow .14s ease}
+.exrow:hover{border-color:var(--line2)}
+.exrb{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.exrb b{font-size:15px;color:var(--ink);font-weight:800;line-height:1.6}
+.exrb .mut{font-size:13px;color:var(--mut)}
+.exacts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;align-items:center}
+.exbtn{background:color-mix(in srgb,var(--acc) 78%,#101828);color:#fff;border:0;border-radius:999px;
+  padding:10px 16px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;
+  display:inline-block;transition:filter .14s ease}
+.exbtn:hover{filter:brightness(1.08)}
+.exbtn:disabled{opacity:.5;cursor:default}
+.exghost{background:#fff;color:var(--ink2);border:1.5px solid var(--line2);border-radius:999px;
+  padding:9px 16px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;
+  display:inline-block;transition:border-color .14s ease,color .14s ease}
+.exghost:hover{border-color:var(--mut2);color:var(--ink)}
+
+/* ===== الحالة الفاضية ===== */
+.exempty{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;
+  background:var(--soft);border:1.5px dashed var(--line2);border-radius:var(--r-lg);padding:24px 16px;margin-top:16px}
+.exempty b{font-size:16px;color:var(--ink)}
+.exempty p{margin:0;font-size:13px;color:var(--mut);max-width:38ch;line-height:1.8}
+.exeic{width:48px;height:48px;border-radius:var(--r);display:grid;place-items:center;
+  background:#fff;color:color-mix(in srgb,var(--acc) 72%,#101828);border:1px solid var(--line)}
+
+/* ===== الصور ===== */
+.exfig{max-width:100%;max-height:280px;display:block;margin:0 0 16px;border-radius:var(--r-sm);
+  border:1px solid var(--line);background:#fff}
+.exfigfull{max-height:none;width:100%;margin-bottom:8px}
+.exoimg{max-width:100%;max-height:150px;display:block;border-radius:var(--r-sm);
+  border:1px solid var(--line);background:#fff}
+.v2opt img.exoimg{margin:4px 0}
+.exsrc{font-size:12px;color:var(--mut2);margin:-4px 0 16px;font-weight:600}
+.exsrc::before{content:"· ";color:var(--line2)}
+.exhint{font-size:13px;color:var(--mut);text-align:center;margin:4px 0 16px}
+
+/* ===== رقائق الصعوبة: نفس اللون في الكروت والامتحان والـPDF ===== */
+.exd{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:3px 10px;
+  font-size:12px;font-weight:800;line-height:1.7;border:1px solid transparent}
+.exd::before{content:"";width:6px;height:6px;border-radius:999px;background:currentColor;opacity:.85}
+.exd.e{color:var(--d-easy);background:var(--d-easy-bg);border-color:color-mix(in srgb,var(--d-easy) 18%,#fff)}
+.exd.m{color:var(--d-med);background:var(--d-med-bg);border-color:color-mix(in srgb,var(--d-med) 18%,#fff)}
+.exd.h{color:var(--d-hard);background:var(--d-hard-bg);border-color:color-mix(in srgb,var(--d-hard) 18%,#fff)}
+.exd.o{color:var(--mut);background:var(--soft);border-color:var(--line)}
+.exdbar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+
+.exrowch{border-color:color-mix(in srgb,var(--acc) 26%,#fff);background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 6%,#fff),#fff 70%)}
+.exrowset{margin-top:8px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px}
 .exrowset .exrb{flex:1;min-width:0}
 .exrowset .exacts{flex:none}
+
+.exghost.exdis{opacity:.55;pointer-events:none;border-style:dashed;background:var(--soft)}
+.exrowzero{background:var(--soft);box-shadow:none}
+
+/* ===== شاشة الامتحان: نفس لون التأكيد بدل بنفسجي v2 ===== */
+body.v2q .v2qbar i{background:color-mix(in srgb,var(--acc,#F59E0B) 78%,#101828)!important}
+body.v2q .v2next{background:color-mix(in srgb,var(--acc,#F59E0B) 78%,#101828)!important;color:#fff}
+body.v2q .v2next:disabled{opacity:.5}
+body.v2q .v2tag{border:1px solid var(--line)}
+
+/* ===== الاختيارات: حرف ثابت من اليمين + دايرة ثابتة ===== */
+body.v2q .v2opt{direction:rtl;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+body.v2q .v2opt .rd{order:0;flex:none}
+body.v2q .v2opt .exl{order:1;flex:none;width:22px;text-align:center;font-weight:900;font-size:13.5px;
+  color:color-mix(in srgb,var(--acc,#F59E0B) 72%,#101828)}
+body.v2q .v2opt .ext{order:2;flex:1;min-width:0;text-align:right}
+/* سطر المصدر: مقروء */
+.exsrc{font-size:13px!important;color:#5D6575!important;margin:-4px 0 16px;font-weight:700}
+.exsrc::before{content:"· ";color:#98A2B3}

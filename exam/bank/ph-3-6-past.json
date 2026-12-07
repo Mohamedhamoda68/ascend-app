@@ -1,0 +1,632 @@
+{
+ "lesson": "3-6",
+ "title": "المحرك الكهربي",
+ "chapter": "الحث الكهرومغناطيسي",
+ "questions": [
+  {
+   "id": "PH-L17-0122",
+   "question": "يوضح الشكل تركيب محرك كهربى بسيط، عند دوران الملف بزاوية 45° من الوضع الموازى، فإن مقدار القوة المؤثرة على السلك AD .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يظل قيمة عظمى"
+    },
+    {
+     "k": "ب",
+     "t": "يظل صفر"
+    },
+    {
+     "k": "ج",
+     "t": "يزداد من الصفر إلى قيمة عظمى"
+    },
+    {
+     "k": "د",
+     "t": "يقل من قيمة عظمى إلى صفر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "السلك AD يظل عموديًا على خطوط المجال أثناء الدوران، فتظل القوة المؤثرة عليه $F = BI\\ell$ قيمة عظمى.",
+   "figure": "figs/ph/17/PH-L17-0122.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0123",
+   "question": "يوضح الشكل تركيب محرك كهربى بسيط، لتقليل التيارات الدوامية المتولدة فى القلب المصنوع من الحديد المطاوع .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نستبدل الجزء رقم (3) بحلقتين معدنيتين"
+    },
+    {
+     "k": "ب",
+     "t": "نستبدل الجزء رقم (1) بقلب من الحديد مقسم إلى أقراص معزولة"
+    },
+    {
+     "k": "ج",
+     "t": "نستبدل الجزء رقم (4) ببطارية (emf) قيمتها أعلى"
+    },
+    {
+     "k": "د",
+     "t": "نستبدل الجزء رقم (2) بعدة ملفات بينها زوايا صغيرة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تقسيم القلب الحديدى إلى أقراص (شرائح) معزولة يزيد مقاومته فيقلل التيارات الدوامية.",
+   "figure": "figs/ph/17/PH-L17-0123.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0124",
+   "question": "يوضح الشكل تركيب محرك كهربى بسيط، يستمر الملف ABCD فى الدوران عند مروره بالوضع العمودى بسبب .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "القوة المؤثرة على السلك AB"
+    },
+    {
+     "k": "ب",
+     "t": "القوة المؤثرة على السلك BC"
+    },
+    {
+     "k": "ج",
+     "t": "القصور الذاتى للملف"
+    },
+    {
+     "k": "د",
+     "t": "القوة المؤثرة على الملف"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عند الوضع العمودى ينعدم عزم الازدواج، فيستمر الملف فى الدوران بسبب القصور الذاتى له.",
+   "figure": "figs/ph/17/PH-L17-0124.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0125",
+   "question": "لديك محرك كهربى لتيار مستمر يتكون من ملف واحد بدأ حركته من الوضع الموازى لخطوط الفيض المغناطيسى كما بالشكل، بعد دوران هذا الملف بزاوية 60° من الوضع المبين، فإن .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عزم الازدواج المغناطيسى يظل ثابتًا"
+    },
+    {
+     "k": "ب",
+     "t": "القوة المغناطيسية المؤثرة على الضلع bc تصبح نصف قيمتها العظمى"
+    },
+    {
+     "k": "ج",
+     "t": "عزم الازدواج المغناطيسى يصبح $\\frac{\\sqrt{3}}{2}$ من قيمته العظمى"
+    },
+    {
+     "k": "د",
+     "t": "القوة المغناطيسية المؤثرة على الضلع ab تظل ثابتة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الضلع ab يظل عموديًا على خطوط المجال أثناء الدوران، فتظل القوة المؤثرة عليه $F = BI\\ell$ ثابتة. أما العزم فيصبح $\\tau = \\tau_{max}\\cos 60^\\circ = \\frac{1}{2}\\tau_{max}$",
+   "figure": "figs/ph/17/PH-L17-0125.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0126",
+   "question": "محرك كهربى مكون من ملف واحد ويتصل بمصدر تيار مستمر، أى الكميات الآتية لا تساوى صفر عندما يصبح مستوى الملف عموديًا على خطوط المجال المغناطيسى ؟ (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عزم ثنائى القطب المغناطيسى للملف"
+    },
+    {
+     "k": "ب",
+     "t": "سرعة دوران الملف"
+    },
+    {
+     "k": "ج",
+     "t": "عزم الازدواج المغناطيسى المؤثر مع الملف"
+    },
+    {
+     "k": "د",
+     "t": "القوة المغناطيسية المؤثرة على أضلاع الملف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عند الوضع العمودى ينعدم عزم الازدواج، لكن الملف يستمر فى الدوران بسبب القصور الذاتى فلا تنعدم سرعة دورانه.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0127",
+   "question": "الشكل البيانى المقابل يمثل العلاقة بين مقدار عزم الازدواج المغناطيسى (τ) المؤثر على ملف محرك كهربى وجيب الزاوية (sin θ) المحصورة بين العمودى على مستوى الملف وخطوط الفيض المغناطيسى، فإذا كانت كثافة الفيض المغناطيسى المؤثر على الملف 0.3 T، فإن قيمة عزم ثنائى القطب المغناطيسى للملف تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$180\\ A.m^2$"
+    },
+    {
+     "k": "ب",
+     "t": "$200\\ A.m^2$"
+    },
+    {
+     "k": "ج",
+     "t": "$240\\ A.m^2$"
+    },
+    {
+     "k": "د",
+     "t": "$280\\ A.m^2$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\tau = m_dB\\sin\\theta$ ، الميل $= m_dB = \\frac{64.8}{0.9} = 72$ $m_d = \\frac{72}{0.3} = 240\\ A.m^2$",
+   "figure": "figs/ph/17/PH-L17-0127.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0128",
+   "question": "دور الأسطوانة المشقوقة إلى نصفين معزولين فى تشغيل المحرك الكهربى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تحويل التيار المستمر إلى تيار متردد"
+    },
+    {
+     "k": "ب",
+     "t": "تحويل التيار المتردد إلى تيار مستمر"
+    },
+    {
+     "k": "ج",
+     "t": "عكس اتجاه التيار فى الملف كل نصف دورة"
+    },
+    {
+     "k": "د",
+     "t": "إنتاج تيار موحد الاتجاه"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأسطوانة المشقوقة تعكس اتجاه التيار فى الملف كل نصف دورة فيظل العزم فى اتجاه واحد.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0129",
+   "question": "زيادة عدد الملفات وتقسيم الأسطوانة المشقوقة طوليًا إلى عدد من الأجزاء يساوى ضعف عدد الملفات فى المحرك الكهربى (الموتور) .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لجعل الملف يدور فى اتجاه واحد"
+    },
+    {
+     "k": "ب",
+     "t": "للاحتفاظ بعزم دوران ثابت تقريبًا عند القيمة العظمى"
+    },
+    {
+     "k": "ج",
+     "t": "لجعل الملف يستمر فى الدوران"
+    },
+    {
+     "k": "د",
+     "t": "لجعل الملف يدور بسرعة متزايدة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تعدد الملفات بزوايا صغيرة يجعل أحد الملفات دائمًا قريبًا من الوضع الموازى، فيظل العزم ثابتًا تقريبًا عند قيمته العظمى.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0130",
+   "question": "الشكل التخطيطى يوضح مولدًا كهربيًا يتصل ملفه بجلفانومتر، لديك ثلاثة تعديلات مقترحة : (دور أول ٢٥) (I) وضع مصدر متردد بدلًا من الجلفانومتر. (II) وضع بطارية بدلًا من الجلفانومتر. (III) وضع أسطوانة معدنية مشقوقة إلى نصفين بدلًا من الحلقتين المعدنيتين. أى التعديلات السابقة تلزم لتحويل المولد الموضح بالشكل إلى محرك كهربى ؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "التعديل (II) فقط"
+    },
+    {
+     "k": "ب",
+     "t": "التعديل (I) فقط"
+    },
+    {
+     "k": "ج",
+     "t": "التعديلان (II) ، (III) معًا"
+    },
+    {
+     "k": "د",
+     "t": "التعديلان (I) ، (III) معًا"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المحرك الكهربى يحتاج مصدرًا مستمرًا (بطارية) وأسطوانة مشقوقة لعكس التيار فى الملف كل نصف دورة : التعديلان (II) ، (III).",
+   "figure": "figs/ph/17/PH-L17-0130.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0131",
+   "question": "الشكل التخطيطى المقابل يوضح وضعًا معينًا لملف محرك كهربى بين قطبى المغناطيس، ما الخاصية الفيزيائية المسؤولة عن استمرار دوران الملف بعد دورانه 90° من الوضع المبين بالشكل ؟ (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عزم الازدواج المغناطيسى"
+    },
+    {
+     "k": "ب",
+     "t": "الحث الكهرومغناطيسى"
+    },
+    {
+     "k": "ج",
+     "t": "القصور الذاتى"
+    },
+    {
+     "k": "د",
+     "t": "التيارات الدوامية"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "بعد 90° يصبح الملف عموديًا على المجال فينعدم عزم الازدواج، ويستمر دورانه بسبب القصور الذاتى.",
+   "figure": "figs/ph/17/PH-L17-0131.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0132",
+   "question": "فى الشكل المقابل محرك كهربى بسيط ملفه مقاومته (R) ويبدأ الدوران من الوضع الموازى للمجال المغناطيسى، ويتصل الملف ببطارية ومصباح ومفتاحين $K_1$ ، $K_2$، أى الاختيارات الآتية صحيح عند غلق المفتاحين $(K_1)$ ، $(K_2)$ كل على حدة ؟ (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عند غلق $K_1$ فقط : ينطفئ المصباح وتقل سرعة دوران المحرك ، عند غلق $K_2$ فقط : يتوقف المحرك وتزيد إضاءة المصباح"
+    },
+    {
+     "k": "ب",
+     "t": "عند غلق $K_1$ فقط : ينطفئ المصباح وتقل سرعة دوران المحرك ، عند غلق $K_2$ فقط : ينطفئ المصباح وتزيد سرعة دوران المحرك"
+    },
+    {
+     "k": "ج",
+     "t": "عند غلق $K_1$ فقط : يتوقف المحرك وتزيد إضاءة المصباح ، عند غلق $K_2$ فقط : يتوقف المحرك وتزيد إضاءة المصباح"
+    },
+    {
+     "k": "د",
+     "t": "عند غلق $K_1$ فقط : يتوقف المحرك وتزيد إضاءة المصباح ، عند غلق $K_2$ فقط : ينطفئ المصباح وتزيد سرعة دوران المحرك"
+    }
+   ],
+   "answer": "د",
+   "explanation": "غلق $K_1$ يقصر الملف (يوصل طرفيه) فيتوقف المحرك ويمر التيار كله فى المصباح فتزيد إضاءته. غلق $K_2$ يقصر المصباح فينطفئ ويمر تيار أكبر فى المحرك فتزيد سرعة دورانه.",
+   "figure": "figs/ph/17/PH-L17-0132.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  },
+  {
+   "id": "PH-L17-0138",
+   "question": "يمثل الشكل محركًا كهربيًا بسيطًا ملفه يتكون من لفة واحدة ومتصل ببطارية، يبدأ دورانه بين قطبى مغناطيس من الوضع والاتجاه الموضحين بالشكل، وقد تم تنفيذ الإجراءات التالية كل على حدة : I : عكس أقطاب البطارية. II : عكس موضع الفرشتين. III : عكس أقطاب المغناطيس. أى الإجراءات السابقة تؤدى إلى عكس اتجاه دوران الملف ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "I و II فقط."
+    },
+    {
+     "k": "ب",
+     "t": "I و II و III."
+    },
+    {
+     "k": "ج",
+     "t": "II و III فقط."
+    },
+    {
+     "k": "د",
+     "t": "I و III فقط."
+    }
+   ],
+   "answer": "د",
+   "explanation": "اتجاه الدوران يتحدد باتجاه القوة المؤثرة على ضلعى الملف (قاعدة فلمنج لليد اليسرى)، فعكس اتجاه التيار (عكس أقطاب البطارية) أو عكس اتجاه المجال (عكس أقطاب المغناطيس) يعكس اتجاه الدوران. تبديل موضعى الفرشتين المتماثلتين لا يغير اتجاه التيار فى الملف فلا يتغير اتجاه الدوران.",
+   "figure": "figs/ph/17/PH-L17-0138.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "المحول الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto2",
+   "off_syllabus": false,
+   "off_note": "موضوعه ٣-٦ — المحرك الكهربي",
+   "idea_id": null,
+   "moved_from": "3-5",
+   "moved_reason": "motor lesson mis-filed"
+  }
+ ],
+ "section": "past"
+}
