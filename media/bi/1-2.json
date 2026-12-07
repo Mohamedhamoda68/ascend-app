@@ -1,0 +1,111 @@
+{
+ "lesson": "bi|0|1",
+ "title": "1-2 الجهاز الهيكلي في الإنسان",
+ "items": [
+  {
+   "type": "image",
+   "label": "شكل تخطيطي لمناطق العمود الفقري وعدد الفقرات في كل منطقة",
+   "src": "media/bi/1-2/spine-regions.svg",
+   "caption": "شكل ١ تخطيطي: مناطق العمود الفقري وعدد الفقرات في كل منطقة.",
+   "credit": {
+    "file": "spine-regions.svg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "",
+    "crop": {
+     "left": 0,
+     "top": 0,
+     "width": 480,
+     "height": 232,
+     "source_width": 480,
+     "source_height": 232
+    }
+   }
+  },
+  {
+   "type": "image",
+   "label": "فقرة حقيقية من العمود الفقري (الفقرة المحورية)",
+   "src": "media/bi/1-2/vertebra-axis.jpg",
+   "caption": "شكل ٢: فقرة حقيقية من العمود الفقري: الجسم العظمي في الأعلى، والنتوء الشوكي في الأسفل، والفتحة الواسعة في النص هي القناة العصبية اللي بيمر فيها الحبل الشوكي.",
+   "credit": {
+    "file": "vertebra-axis.jpg",
+    "author": "MAKY.OREL",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Vertebra_-_axis.jpg",
+    "crop": {
+     "left": 720,
+     "top": 540,
+     "width": 2400,
+     "height": 1800,
+     "source_width": 3840,
+     "source_height": 2880
+    }
+   }
+  },
+  {
+   "type": "image",
+   "label": "جمجمة إنسان",
+   "src": "media/bi/1-2/skull-human.jpg",
+   "caption": "شكل ٣: جمجمة إنسان: الخطوط المسننة اللي بين عظام القبة هي اللي بتربط عظام الجزء المخي ببعضها وتمنع أي حركة بينها.",
+   "credit": {
+    "file": "skull-human.jpg",
+    "author": "High Contrast",
+    "license": "CC BY 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Anthroplogy_-_human_skull_of_a_boy.JPG",
+    "crop": {
+     "left": 0,
+     "top": 156,
+     "width": 3840,
+     "height": 2246,
+     "source_width": 3840,
+     "source_height": 2560
+    }
+   }
+  },
+  {
+   "type": "image",
+   "label": "مقطع في عظمة حقيقية يوضح العظم الكثيف والإسفنجي",
+   "src": "media/bi/1-2/bone-tissue.jpg",
+   "caption": "شكل ٤: مقطع في عظمة حقيقية: الطبقة الملساء من بره هي العظم الكثيف، والشبكة المسامية اللي جواه هي العظم الإسفنجي اللي بيخفف الوزن ويوزع القوة.",
+   "credit": {
+    "file": "bone-tissue.jpg",
+    "author": "MAKY.OREL",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Pelvis_-_os_illium_-_detail_of_bone_tissue.jpg",
+    "crop": {
+     "left": 0,
+     "top": 654,
+     "width": 1920,
+     "height": 1110,
+     "source_width": 3840,
+     "source_height": 2421
+    }
+   }
+  },
+  {
+   "type": "image",
+   "label": "شكل تخطيطي لأنواع المفاصل الثلاثة ومدى الحركة في كل نوع",
+   "src": "media/bi/1-2/joint-types.svg",
+   "caption": "شكل ٥ تخطيطي: أنواع المفاصل الثلاثة ومدى الحركة في كل نوع.",
+   "credit": {
+    "file": "joint-types.svg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "",
+    "crop": {
+     "left": 0,
+     "top": 0,
+     "width": 520,
+     "height": 196,
+     "source_width": 520,
+     "source_height": 196
+    }
+   }
+  }
+ ]
+}
