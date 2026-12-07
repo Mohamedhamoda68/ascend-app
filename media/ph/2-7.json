@@ -1,0 +1,61 @@
+{
+ "lesson": "ph|1|6",
+ "title": "الدرس السابع: الملتيميتر",
+ "document_name": "شرح ASCEND — الملتيميتر · فيزياء الباب الثاني",
+ "pages": 8,
+ "items": [
+  {
+   "type": "image",
+   "label": "أطراف القياس (بروبات) حمراء وسوداء",
+   "src": "media/ph/2-7/probes.jpg",
+   "credit": {
+    "file": "Multimeter test leads.JPG",
+    "author": "Kszapsza",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Multimeter_test_leads.JPG"
+   },
+   "caption": "أطراف القياس: أحمر موجب وأسود سالب، ونهاية مدببة بتنزل على الطرف أو على سن المقاومة."
+  },
+  {
+   "type": "image",
+   "label": "أطراف القياس على بوردة تجارب",
+   "src": "media/ph/2-7/measure-resistor.jpg",
+   "credit": {
+    "file": "Multimeter probes on breadboard.jpg",
+    "author": "Zeroping",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Multimeter_probes_on_breadboard.jpg"
+   },
+   "caption": "الطرف المدبب بينزل على طرف المكوّن في بوردة التجارب، مش على البلاستيك، عشان التوصيل يبقى ثابت."
+  },
+  {
+   "type": "image",
+   "label": "قوس تدريج حقيقي لجهاز مؤشري",
+   "src": "media/ph/2-7/scale-arc.jpg",
+   "credit": {
+    "file": "Spiegelskala Multimeter.jpg",
+    "author": "Harke",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Spiegelskala_Multimeter.jpg"
+   },
+   "caption": "قوس تدريج حقيقي: الأرقام والتقسيمات الصغيرة. قيمة أصغر تقسيم هي اللي بتحدد دقة القراءة كلها."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "الملتيميتر من جوه: الحركة في النص + مفتاح اختيار + مجزئات للتيار + مضاعفات للجهد + بطارية ومقاومة متغيرة للمقاومة",
+   "type": "svg"
+  },
+  {
+   "label": "توصيل الملتيميتر في الدائرة: على التوالي للتيار، وعلى التوازي للجهد، وعلى طرفي المقاومة للأوم",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس: الدروس السابقة اتعملت بصور ورسومات، ومفيش فيديو من كومنز بيعرض الملتيميتر من غير ماركة أو نص مطبوع على الوش.",
+ "note": "تلات صور حقيقية من ويكيميديا كومنز: أطراف القياس (CC BY-SA 4.0)، أطراف على بوردة تجارب (CC BY 4.0)، وقوس تدريج مؤشري (Public domain). كل الصور مقصوصة عشان تشيل أي ماركة أو نص إنجليزي مطبوع على الوش. الرسمين (تركيب الجهاز من جوه، والتوصيلات التلاتة) SVG مرسومين مش صور.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص8): Multimeter test leads.JPG — Kszapsza — CC BY-SA 4.0 · Multimeter probes on breadboard.jpg — Zeroping — CC BY 4.0 · Spiegelskala Multimeter.jpg — Harke — Public domain، مع لينك الرخصة لكل واحدة ومكتوب إنها مقصوصة."
+}
