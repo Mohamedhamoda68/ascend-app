@@ -1,0 +1,47 @@
+{
+ "lesson": "ph|2|5",
+ "title": "الدرس السادس: المحرك الكهربي",
+ "document_name": "شرح ASCEND — المحرك الكهربي · فيزياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "ملفات نحاسية في عضو ثابت",
+   "src": "media/ph/3-6/stator-windings.jpg",
+   "credit": {
+    "file": "Stator",
+    "author": "Elsie esq.",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/61132483@N00/4870005526"
+   },
+   "caption": "ملفات نحاسية داخل مجرى عضو ثابت لمحرك: التيار في هذه الملفات هو الذي يولّد المجال الذي يدور بسببه العضو الدوار."
+  },
+  {
+   "type": "image",
+   "label": "عضو ثابت لمحرك في عجلة",
+   "src": "media/ph/3-6/hub-motor-stator.jpg",
+   "credit": {
+    "file": "E-Wheelin electric skateboard hub (in-wheel) motor",
+    "author": "kasparsdambis",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/87890875@N06/26689402885",
+    "modification": "مقصوصة (قص على المحرك لإخراج الخلفية والصندوق الأسود من الإطار)"
+   },
+   "caption": "عضو ثابت لمحرك في عجلة: الملفات النحاسية موزعة على محيطه، وبينها يدور العضو الدوار الذي يحمل المغناطيس."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "محرك بسيط: ملف بين قطبين مع مبادل وفرشاتين",
+   "type": "svg"
+  },
+  {
+   "label": "المبادل: حلقة مشقوقة إلى نصفين معزولين مع الفرشاتين",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (Elsie esq. و kasparsdambis — CC BY 2.0)، التانية مقصوصة على المحرك لإخراج الخلفية، ومفيش نص إنجليزي مطبوع ولا ماركة ولا واترمارك في الاتنين بعد القص (اتأكدت بالعين على الصفحات المطبوعة). رسمان SVG مرسومان. ملف الشرح الأصلي في التطبيق 5 صفحات نص بدون أي صورة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5): Elsie esq. — CC BY 2.0 — بدون تعديل · kasparsdambis — CC BY 2.0 — مقصوصة، مع لينك الرخصة.",
+ "pages": 5
+}
