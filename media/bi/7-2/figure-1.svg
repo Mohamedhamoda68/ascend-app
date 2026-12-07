@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 880 380" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Naskh Arabic','Noto Kufi Arabic',sans-serif">
+<path d="M 40 300 Q 230 60 420 300" fill="none" stroke="#0D4644" stroke-width="14"/>
+<path d="M 40 262 Q 230 90 420 262" fill="none" stroke="#8A6A3A" stroke-width="14"/>
+<path d="M 40 224 Q 230 120 420 224" fill="none" stroke="#1F6F5C" stroke-width="14"/>
+<path d="M 40 186 Q 230 150 420 186" fill="none" stroke="#0D4644" stroke-width="14"/>
+<line x1="230" y1="96" x2="230" y2="330" stroke="#B03A2E" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="230" y="40" font-size="20" font-weight="700" fill="#0D4644" text-anchor="middle">الطية المحدبة</text>
+<text x="230" y="70" font-size="16" fill="#B03A2E" text-anchor="middle">المستوى المحوري</text>
+<text x="120" y="120" font-size="16" font-weight="700" fill="#3C5F5B" text-anchor="middle">الجناح</text>
+<text x="345" y="120" font-size="16" font-weight="700" fill="#3C5F5B" text-anchor="middle">الجناح</text>
+<text x="230" y="352" font-size="15" fill="#3C5F5B" text-anchor="middle">تحدّب لأعلى، والطبقات الأقدم في القلب</text>
+
+<path d="M 460 100 Q 650 340 840 100" fill="none" stroke="#0D4644" stroke-width="14"/>
+<path d="M 460 138 Q 650 310 840 138" fill="none" stroke="#8A6A3A" stroke-width="14"/>
+<path d="M 460 176 Q 650 280 840 176" fill="none" stroke="#1F6F5C" stroke-width="14"/>
+<path d="M 460 214 Q 650 250 840 214" fill="none" stroke="#0D4644" stroke-width="14"/>
+<line x1="650" y1="60" x2="650" y2="330" stroke="#B03A2E" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="650" y="40" font-size="20" font-weight="700" fill="#0D4644" text-anchor="middle">الطية المقعرة</text>
+<text x="540" y="120" font-size="16" font-weight="700" fill="#3C5F5B" text-anchor="middle">الجناح</text>
+<text x="765" y="120" font-size="16" font-weight="700" fill="#3C5F5B" text-anchor="middle">الجناح</text>
+<text x="650" y="352" font-size="15" fill="#3C5F5B" text-anchor="middle">تقعّر لأسفل، والطبقات الأحدث في القلب</text>
+</svg>
