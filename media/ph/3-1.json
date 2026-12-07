@@ -1,0 +1,63 @@
+{
+ "lesson": "ph|2|0",
+ "title": "الدرس الأول: تجربة فاراداي وقانون الحث وقاعدة لنز",
+ "document_name": "شرح ASCEND — تجربة فاراداي وقانون الحث وقاعدة لنز · فيزياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "ملف جلفانومتر حقيقي من جوه",
+   "src": "media/ph/3-1/galvanometer-movement.jpg",
+   "credit": {
+    "file": "A galvanometer mechanism details.jpg",
+    "author": "Mister rf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_galvanometer_mechanism_details.jpg"
+   },
+   "caption": "ملف جلفانومتر حقيقي من جوه: الملف النحاسي معلّق بين قطبي المغناطيس، والنابض الحلزوني اللي فوقه بيرجّعه. الجهاز ده هو اللي بيقول لك التيار استحث ولا لأ."
+  },
+  {
+   "type": "image",
+   "label": "ملف نحاسي حقيقي",
+   "src": "media/ph/3-1/copper-coil.jpg",
+   "credit": {
+    "file": "Homemade Tesla coil closeup.jpg",
+    "author": "Original work: Jeff Keyser Derived work: Chetvorno",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Homemade_Tesla_coil_closeup.jpg"
+   },
+   "caption": "ملف نحاسي حقيقي: كل لفة بتزوّد مساحة السطح اللي المجال بيخترقها، وعدد اللفات بيدخل في قانون فاراداي مباشرة."
+  },
+  {
+   "type": "image",
+   "label": "دينامو دراجة",
+   "src": "media/ph/3-1/bicycle-dynamo.jpg",
+   "credit": {
+    "file": "Bicycle dynamo and light.jpg",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bicycle_dynamo_and_light.jpg"
+   },
+   "caption": "دينامو دراجة حقيقي: المغناطيس بيلف جنب الملف، فالفيض اللي بيعبر الملف بيتغير باستمرار فيتولّد تيار بيشغّل الكشاف."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "تجربة فاراداي: مغناطيس + ملف نحاس معزول + جلفانومتر",
+   "type": "svg"
+  },
+  {
+   "label": "الفيض المغناطيسي عبر سطح مائل: Φ = B A cos θ",
+   "type": "svg"
+  },
+  {
+   "label": "قاعدة لنز: قطب مستحث يعارض اقتراب المغناطيس",
+   "type": "svg"
+  }
+ ],
+ "note": "ثلاث صور حقيقية من ويكيميديا كومنز (CC BY-SA 4.0 و CC BY-SA 2.0)، والمؤلف والرخصة ورابط صفحة الملف مسجلين لكل صورة. الرسومات التلاتة (تجربة فاراداي، الفيض، قاعدة لنز) SVG مرسومة، مش صور. الصور اللي فيها تدريج أو ماركة أو لوحة متحف مطبوعة اترفضت، وصورة برادة الحديد حوالين مغناطيس اترفضت لأن على المغناطيس حروف S/N مطبوعة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص4): Mister rf — CC BY-SA 4.0 · Jeff Keyser (Chetvorno) — CC BY-SA 2.0 · Santeri Viinamäki — CC BY-SA 4.0، مع لينك الرخصة و«بدون تعديل».",
+ "pages": 4
+}
