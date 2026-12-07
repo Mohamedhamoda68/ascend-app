@@ -1,0 +1,53 @@
+{
+  "lesson": "ch|2|5",
+  "title": "الدرس السادس: قانون أستوالد للتخفيف",
+  "document_name": "شرح ASCEND — الدرس السادس: قانون أستوالد للتخفيف · كيمياء الباب الثالث",
+  "items": [
+    {
+      "type": "image",
+      "label": "أسطوانة مدرجة",
+      "src": "media/ch/3-6/cylinder.jpg",
+      "credit": {
+        "file": "Graduated Cylinders and Beaker filled with Chemical Compounds.jpg",
+        "author": "Horia Varlan",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Graduated_Cylinders_and_Beaker_filled_with_Chemical_Compounds.jpg",
+        "modification": "مقصوصة: من اليسار 0، ومن أعلى 200، بعرض 3888 وارتفاع 1944"
+      },
+      "caption": "أسطوانة مدرجة. الحجم V في القانون هو حجم المحلول باللتر، ولما نضيف ماء بيزيد الحجم ويقل التركيز، وده اللي بيحرك درجة التأين في الحمض الضعيف."
+    },
+    {
+      "type": "image",
+      "label": "إضافة ماء",
+      "src": "media/ch/3-6/water.jpg",
+      "credit": {
+        "file": "Water pouring from a faucet into a clear glass cup. (15054813052).jpg",
+        "author": "USEPA Environmental-Protection-Agency",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Water_pouring_from_a_faucet_into_a_clear_glass_cup._(15054813052).jpg",
+        "modification": "مقصوصة: من اليسار 0، ومن أعلى 160، بعرض 682 وارتفاع 341"
+      },
+      "caption": "ماء بيضاف لمحلول. كل ما نضيف ماء بيزيد الحجم ويقل التركيز، فبتزيد نسبة الجزيئات اللي بتتأين، لكن كمية الحمض نفسها ما بتزيدش."
+    },
+    {
+      "type": "image",
+      "label": "خل تفاح",
+      "src": "media/ch/3-6/vinegar.jpg",
+      "credit": {
+        "file": "Apple vinegar beverage 1.jpg",
+        "author": "Mx. Granger",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Apple_vinegar_beverage_1.jpg",
+        "modification": "مقصوصة: من اليسار 0، ومن أعلى 400، بعرض 3072 وارتفاع 1536"
+      },
+      "caption": "كوب خل تفاح. الخل محلول مائي لحمض الخليك، وثابت تأينه Ka = 1.8 × 10⁻⁵ عند 25 °C. الرقم الصغير ده معناه حمض ضعيف، ودرجة تأينه بتزيد كل ما نخففه مع بقاء الثابت زي ما هو."
+    }
+  ],
+  "schematics": [],
+  "note": "الدرس بيغطي اشتقاق قانون أستوالد من ثابت التأين، وقانون التخفيف C₁V₁ = C₂V₂ مع مثال محلول ومثال معاملات، والفرق بين درجة التأين وثابت التأين، وحساب تركيز أيون الهيدرونيوم في الحمض الضعيف وتركيز أيون الهيدروكسيل في القاعدة الضعيفة، وتسعة أمثلة محلولة وتمانية أسئلة اختيار من متعدد. كل المعادلات والأيونات مطبوعة نصا في الصفحات مش صور.",
+  "credits_in_pdf": true,
+  "pages": 10
+}
