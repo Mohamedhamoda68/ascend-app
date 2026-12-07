@@ -1,0 +1,70 @@
+{
+ "lesson": "ph|1|5",
+ "title": "الدرس السادس: الفولتميتر",
+ "document_name": "شرح ASCEND — الفولتميتر · فيزياء الباب الثاني",
+ "pages": 6,
+ "items": [
+  {
+   "type": "image",
+   "label": "فولتميتر تناظري حقيقي والمؤشر على قراءة صغيرة",
+   "src": "media/ph/2-6/voltmeter-face.jpg",
+   "credit": {
+    "file": "D.C.VOLTMETER.JPG",
+    "author": "Berlin.karajan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:D.C.VOLTMETER.JPG"
+   },
+   "caption": "فولتميتر تناظري حقيقي: التدريج من 0 لـ150 فولت، والمؤشر واقف على قراءة صغيرة، وعلامة V~ في وسط الوش.",
+   "note": "الصورة اتقصت (crop: 8,44 → 492,266 من الأصل 497×488) عشان يفضل الوش والتدريج: اتشال الشريط السفلي اللي فيه اسم الماركة وCLASS وبلد الصنع، والركن الشمال فوق اللي فيه رقم المواصفة JIS. الباقي في الصورة أرقام التدريج (0/50/100/150) ورمز V~ والمؤشر — مفيش أي حرف لاتيني في النسخة النهائية، وده اتأكد بالعين على الصورة النهائية وعلى الصفحة المطبوعة."
+  },
+  {
+   "type": "image",
+   "label": "دايرة معمل فيها فولتميتر وأميتر",
+   "src": "media/ph/2-6/voltmeter-circuit.jpg",
+   "credit": {
+    "file": "Electric circuit with voltmeter and ammeter.JPG",
+    "author": "Meganbeckett27",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Electric_circuit_with_voltmeter_and_ammeter.JPG"
+   },
+   "caption": "أميتر (A) وفولتميتر (V) على طاولة معمل، كل جهاز متوصل بأطرافه بالأسلاك — الأميتر في مسار التيار والفولتميتر فرع موازي، والفرق بينهم في الوش والرمز والمدى.",
+   "note": "الصورة اتقصت (crop: 170,10 → 850,360 من الأصل 1280×956) على المترين والأسلاك: حامل البطاريات اللي عليه كتابة مطبوعة خرج بره الكادر، فمفيش حرف لاتيني مقروء في الصورة النهائية. مفيش أي تعديل غير القص."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "تركيب الفولتميتر: جلفانومتر + مضاعف كبير على التوالي",
+   "type": "svg"
+  },
+  {
+   "label": "توصيل الفولتميتر على التوازي مع الحمل في الدائرة",
+   "type": "svg"
+  },
+  {
+   "label": "رموز الأجهزة التلاتة في الدوائر (V / A / G)",
+   "type": "svg"
+  }
+ ],
+ "videos": [
+  {
+   "type": "video",
+   "label": "مؤشر عدّاد تناظري بيتحرك مع تغيّر الجهد",
+   "src": "media/ph/2-6/needle-moving.mp4",
+   "duration_s": 7.0,
+   "dimensions": "620×700",
+   "credit": {
+    "file": "voltage-meter-close-up-14479.mp4",
+    "author": "Mixkit",
+    "license": "Mixkit Stock Video Free License",
+    "license_url": "https://mixkit.co/license/",
+    "page": "https://mixkit.co/free-stock-video/voltage-meter-close-up-14479/"
+   },
+   "caption": "عدّاد تناظري حقيقي، مؤشره بيتحرك مع تغيّر الجهد. التدريج بالكيلوفولت لأنه عدّاد لوحة، والحركة نفسها هي حركة الفولتميتر.",
+   "note": "مقصوص من الأصل 1280×720 (30.28 ث) لـ620×700 ولمدة 7 ث من الثانية 2. نص رخصة Mixkit (صفحة الرخصة نفسها) بيسمح الاستخدام في محتوى تعليمي وتجاري، والتعديل مسموح، ونسبة العمل مش إلزامية — فمفيش كريدت مطبوع على الكليب، والرخصة مسجّلة هنا."
+  }
+ ],
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص6) تحت «الدرس في سطر واحد»: Berlin.karajan — CC BY-SA 4.0 (مقصوصة) · Meganbeckett27 — CC BY-SA 3.0 (مقصوصة). الكليب مش مطبوع في الـPDF، رخصته هنا بس.",
+ "chapter": "الباب الثاني: التأثير المغناطيسي للتيار الكهربي"
+}

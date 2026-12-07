@@ -1,6 +1,6 @@
 /* ASCEND · قسم الوسائط في صفحة الدرس — يقرأ JSON لكل درس. */
 (function(){
-window.MEDIA_INDEX=window.MEDIA_INDEX||{'bi|0|2':'media/bi/1-3.json','ph|0|0':'media/ph/1-1.json','ph|0|1':'media/ph/1-2.json','ph|0|2':'media/ph/1-3.json','ph|0|3':'media/ph/1-4.json','ph|0|4':'media/ph/1-5.json','ph|1|0':'media/ph/2-1.json','ph|1|1':'media/ph/2-2.json','ph|1|2':'media/ph/2-3.json','ph|1|3':'media/ph/2-4.json'};
+window.MEDIA_INDEX=window.MEDIA_INDEX||{'bi|0|2':'media/bi/1-3.json','ph|0|0':'media/ph/1-1.json','ph|0|1':'media/ph/1-2.json','ph|0|2':'media/ph/1-3.json','ph|0|3':'media/ph/1-4.json','ph|0|4':'media/ph/1-5.json','ph|1|0':'media/ph/2-1.json','ph|1|1':'media/ph/2-2.json','ph|1|2':'media/ph/2-3.json','ph|1|3':'media/ph/2-4.json','ph|1|5':'media/ph/2-6.json'};
 var INDEX=window.MEDIA_INDEX;
 var cur=null, box=null;
 function key(){
@@ -11,19 +11,20 @@ function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,
 function build(d){
   var w=document.createElement('section');
   w.className='med'; w.setAttribute('data-med',d.lesson);
-  var nImg=0,nVid=0; d.items.forEach(function(it){ if(it.type==='image') nImg++; else if(it.type==='video') nVid++; });
+  var items=(d.items||[]).concat(d.videos||[]).filter(function(x){return x&&x.src;});
+  var nImg=0,nVid=0; items.forEach(function(it){ if(it.type==='image') nImg++; else if(it.type==='video') nVid++; });
   var head=(nImg&&nVid)?'صور وفيديو':(nVid?'فيديو':'صور');
   var h='<div class="med-h">'+head+'</div><div class="med-g">';
-  d.items.forEach(function(it){
+  items.forEach(function(it){
     if(it.type==='image'){
       h+='<figure class="med-f"><img loading="lazy" src="'+esc(it.src)+'" alt="'+esc(it.caption)+'"><figcaption>'+esc(it.caption)+'</figcaption></figure>';
     }else if(it.type==='video'){
       h+='<figure class="med-f med-v"><video controls playsinline preload="metadata" src="'+esc(it.src)+'"></video><figcaption>'+esc(it.caption)+'</figcaption></figure>';
     }
   });
-  var labels=d.items.map(function(it){return it.label||'';}).filter(Boolean).join(' · ');
+  var labels=items.map(function(it){return it.label||'';}).filter(Boolean).join(' · ');
   h+='</div><button class="med-src" type="button">مصادر الصور'+(labels?' — '+esc(labels):'')+'</button><div class="med-l" hidden><ul>';
-  d.items.forEach(function(it){
+  items.forEach(function(it){
     var c=it.credit||{};
     h+='<li><b>'+esc(c.file||'')+'</b> — '+esc(c.author||'')+' — '+esc(c.license||'')+
        ' · <a href="'+esc(c.page||'')+'" target="_blank" rel="noopener">صفحة الملف</a> · <a href="'+esc(c.license_url||'')+'" target="_blank" rel="noopener">نص الترخيص</a></li>';
@@ -42,7 +43,7 @@ function tick(){
   clear(); cur=k;
   var src=INDEX[k]; if(!src) return;
   fetch(src,{cache:'force-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
-    if(!d||!d.items||!d.items.length||key()!==k) return;
+    if(!d||key()!==k) return;
     var main=document.getElementById('main'); if(!main) return;
     box=build(d);
     var anchor=main.querySelector('.v2files');
