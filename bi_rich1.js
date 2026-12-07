@@ -1,7 +1,7 @@
 // Rich rebuild of bi_c1l1 (plant support). App-made explanation; standard botany. Q ids of existing questions unchanged (new ones appended).
 (function(){
 const B=window.SUBJ_BI;if(!B)return;const L=B.units[0].lessons[0];if(!L||!/الدعامة في النبات/.test(L.t))return;
-const T=(x,y,s,a,c,sz)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,a,c,sz)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG 1: dicot stem cross section (schematic)
 let s1='<svg style="direction:ltr" viewBox="0 0 400 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قطاع عرضي في ساق نبات ثنائي الفلقة">';
 const cx=130,cy=165;

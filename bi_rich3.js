@@ -5,7 +5,7 @@ const box=(k,t,h)=>`<div class="nbs-box ${k}"><b class="t">${t}</b>${h}</div>`;
 const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map((x,i)=>i?`<td>${x}</td>`:`<td><b>${x}</b></td>`).join('')}</tr>`).join('')}</table></div>`;
 const fig=(svg,c)=>`<figure class="nbs-fig">${svg}<figcaption>${c}</figcaption></figure>`;
 const flow=(a)=>`<div class="nbs-flow">${a.map((x,i)=>(i?'<div class="a">▼</div>':'')+(Array.isArray(x)?`<div class="row">${x.map(y=>`<div class="n">${y}</div>`).join('')}</div>`:`<div class="n">${x}</div>`)).join('')}</div>`;
-const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG: tendril coiling around a support (schematic, 3 steps)
 let sv='<svg style="direction:ltr" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="التفاف الحالق حول دعامة">';
 const st=(x,ttl,mode)=>{let g=`<rect x="${x-6}" y="30" width="12" height="150" rx="3" fill="#b99a6a" stroke="#6b5230"/><line x1="${x-60}" y1="200" x2="${x-60}" y2="120" stroke="#2e7d32" stroke-width="5"/>`;

@@ -2,7 +2,7 @@
 // Rich rebuild of bi_c1l1 (plant support). App-made explanation; standard botany. Q ids of existing questions unchanged (new ones appended).
 (function(){
 const B=window.SUBJ_BI;if(!B)return;const L=B.units[0].lessons[0];if(!L||!/الدعامة في النبات/.test(L.t))return;
-const T=(x,y,s,a,c,sz)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,a,c,sz)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG 1: dicot stem cross section (schematic)
 let s1='<svg style="direction:ltr" viewBox="0 0 400 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قطاع عرضي في ساق نبات ثنائي الفلقة">';
 const cx=130,cy=165;
@@ -93,7 +93,7 @@ const box=(k,t,h)=>`<div class="nbs-box ${k}"><b class="t">${t}</b>${h}</div>`;
 const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map((x,i)=>i?`<td>${x}</td>`:`<td><b>${x}</b></td>`).join('')}</tr>`).join('')}</table></div>`;
 const fig=(svg,c)=>`<figure class="nbs-fig">${svg}<figcaption>${c}</figcaption></figure>`;
 const flow=(a)=>`<div class="nbs-flow">${a.map((x,i)=>(i?'<div class="a">▼</div>':'')+(Array.isArray(x)?`<div class="row">${x.map(y=>`<div class="n">${y}</div>`).join('')}</div>`:`<div class="n">${x}</div>`)).join('')}</div>`;
-const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG: vertebral column, five regions with counts (schematic)
 let sv='<svg style="direction:ltr" viewBox="0 0 360 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مناطق العمود الفقري وعدد فقرات كل منطقة">';
 const reg=[['عنقية','7','#27C8F0',7,16],['صدرية','12','#35D69A',12,19],['قطنية','5','#F4C65B',5,24],['عجزية (ملتحمة)','5','#FF8A65',5,18],['عصعصية (ملتحمة)','4','#A78BFA',4,12]];
@@ -173,7 +173,7 @@ const box=(k,t,h)=>`<div class="nbs-box ${k}"><b class="t">${t}</b>${h}</div>`;
 const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map((x,i)=>i?`<td>${x}</td>`:`<td><b>${x}</b></td>`).join('')}</tr>`).join('')}</table></div>`;
 const fig=(svg,c)=>`<figure class="nbs-fig">${svg}<figcaption>${c}</figcaption></figure>`;
 const flow=(a)=>`<div class="nbs-flow">${a.map((x,i)=>(i?'<div class="a">▼</div>':'')+(Array.isArray(x)?`<div class="row">${x.map(y=>`<div class="n">${y}</div>`).join('')}</div>`:`<div class="n">${x}</div>`)).join('')}</div>`;
-const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG: tendril coiling around a support (schematic, 3 steps)
 let sv='<svg style="direction:ltr" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="التفاف الحالق حول دعامة">';
 const st=(x,ttl,mode)=>{let g=`<rect x="${x-6}" y="30" width="12" height="150" rx="3" fill="#b99a6a" stroke="#6b5230"/><line x1="${x-60}" y1="200" x2="${x-60}" y2="120" stroke="#2e7d32" stroke-width="5"/>`;
@@ -233,7 +233,7 @@ const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`)
 const fig=(svg,c)=>`<figure class="nbs-fig">${svg}<figcaption>${c}</figcaption></figure>`;
 const flow=(a)=>`<div class="nbs-flow">${a.map((x,i)=>(i?'<div class="a">▼</div>':'')+(Array.isArray(x)?`<div class="row">${x.map(y=>`<div class="n">${y}</div>`).join('')}</div>`:`<div class="n">${x}</div>`)).join('')}</div>`;
 const qa=(q,a)=>`<div class="nbs-qa"><b>س:</b> ${q}<br><b>ج:</b> ${a}</div>`;
-const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||13}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||13}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG: one sarcomere relaxed vs contracted
 const sarc=(y0,zx1,zx2,ml,title)=>{let g='';const mid=(zx1+zx2)/2;
  for(let i=0;i<4;i++){const y=y0+i*14;g+=`<line x1="${zx1}" y1="${y}" x2="${mid-ml/2+22}" y2="${y}" stroke="#d6336c" stroke-width="3"/><line x1="${zx2}" y1="${y}" x2="${mid+ml/2-22}" y2="${y}" stroke="#d6336c" stroke-width="3"/>`;

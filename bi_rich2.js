@@ -5,7 +5,7 @@ const box=(k,t,h)=>`<div class="nbs-box ${k}"><b class="t">${t}</b>${h}</div>`;
 const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map((x,i)=>i?`<td>${x}</td>`:`<td><b>${x}</b></td>`).join('')}</tr>`).join('')}</table></div>`;
 const fig=(svg,c)=>`<figure class="nbs-fig">${svg}<figcaption>${c}</figcaption></figure>`;
 const flow=(a)=>`<div class="nbs-flow">${a.map((x,i)=>(i?'<div class="a">▼</div>':'')+(Array.isArray(x)?`<div class="row">${x.map(y=>`<div class="n">${y}</div>`).join('')}</div>`:`<div class="n">${x}</div>`)).join('')}</div>`;
-const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||12}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG: vertebral column, five regions with counts (schematic)
 let sv='<svg style="direction:ltr" viewBox="0 0 360 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مناطق العمود الفقري وعدد فقرات كل منطقة">';
 const reg=[['عنقية','7','#27C8F0',7,16],['صدرية','12','#35D69A',12,19],['قطنية','5','#F4C65B',5,24],['عجزية (ملتحمة)','5','#FF8A65',5,18],['عصعصية (ملتحمة)','4','#A78BFA',4,12]];

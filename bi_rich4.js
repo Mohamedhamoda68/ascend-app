@@ -6,7 +6,7 @@ const tbl=(h,rows)=>`<div class="nbs-tbl"><table><tr>${h.map(x=>`<th>${x}</th>`)
 const fig=(svg,c)=>`<figure class="nbs-fig">${svg}<figcaption>${c}</figcaption></figure>`;
 const flow=(a)=>`<div class="nbs-flow">${a.map((x,i)=>(i?'<div class="a">▼</div>':'')+(Array.isArray(x)?`<div class="row">${x.map(y=>`<div class="n">${y}</div>`).join('')}</div>`:`<div class="n">${x}</div>`)).join('')}</div>`;
 const qa=(q,a)=>`<div class="nbs-qa"><b>س:</b> ${q}<br><b>ج:</b> ${a}</div>`;
-const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||13}" fill="${c||'#17212b'}" font-family="Noto Kufi Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
+const T=(x,y,s,c,sz,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="${sz||13}" fill="${c||'#17212b'}" font-family="Noto Naskh Arabic,Cairo,Tahoma,sans-serif">${s}</text>`;
 // SVG: one sarcomere relaxed vs contracted
 const sarc=(y0,zx1,zx2,ml,title)=>{let g='';const mid=(zx1+zx2)/2;
  for(let i=0;i<4;i++){const y=y0+i*14;g+=`<line x1="${zx1}" y1="${y}" x2="${mid-ml/2+22}" y2="${y}" stroke="#d6336c" stroke-width="3"/><line x1="${zx2}" y1="${y}" x2="${mid+ml/2-22}" y2="${y}" stroke="#d6336c" stroke-width="3"/>`;
