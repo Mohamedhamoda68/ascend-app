@@ -1,0 +1,44 @@
+{
+ "lesson": "ph|7|2",
+ "title": "الدرس الثالث: الترانزستور مكبرا ومفتاحا",
+ "document_name": "شرح ASCEND — الترانزستور مكبرا ومفتاحا · فيزياء الباب الثامن",
+ "items": [
+  {
+   "type": "image",
+   "label": "ترانزستورات صغيرة في علب بلاستيكية",
+   "src": "media/ph/8-3/transistors.jpg",
+   "credit": {
+    "file": "Transistor - 1.jpg",
+    "author": "Pxchanh",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Transistor_-_1.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "ترانزستورات صغيرة في علب بلاستيكية، ولكل واحد منها ثلاثة أطراف: باعث وقاعدة ومجمع."
+  },
+  {
+   "type": "image",
+   "label": "ترانزستور قدرة",
+   "src": "media/ph/8-3/power-transistor.jpg",
+   "credit": {
+    "file": "Transistorer (cropped).jpg",
+    "author": "Mister rf at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Transistorer_(cropped).jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "ترانزستور قدرة في علبة معدنية سطحه الكبير بيبدد الحرارة، وجنبه ترانزستورات صغيرة."
+  }
+ ],
+ "schematics": [
+  "طبقات الترانزستور npn و pnp والأطراف الثلاثة (ص2)",
+  "دائرة الانحياز: وصلة باعث أمامية ووصلة مجمع عكسية ببطاريتين (ص2)",
+  "دائرة باعث مشترك للمكبر مع مقاومة الحمل RC (ص4)",
+  "الترانزستور مفتاحا مع حمل ومصباح مؤشر (ص4)"
+ ],
+ "note": "6 صفحات بامتلاء 95% / 95% / 93% / 98% / 98% / 98%، ومفيش نص مقطوع ولا حاجة طالعة على الفوتر. الأرقام اتأكدت بالحساب: β = 0.99 ÷ 0.01 = 99 و IC = 0.99 × 10 = 9.9 mA و IB = 0.1 mA؛ IC = 5 − 0.1 = 4.9 mA و α = 0.98 و β = 49؛ IC = 99 × 40 μA ≈ 4 mA و VCE = 9 − 4 = 5 V؛ IC(max) = (9 − 0.2) ÷ 1000 = 8.8 mA و IB ≈ 89 μA. أسئلة الاختيار من متعدد 8 أسئلة من بنك الامتحانات (مفتاح ph|7|2) بإجاباتها: 64.67 mA، 0.2 A، 100، 0.99، 0.99، 94.6، جهد القاعدة صغير أو سالب، جهد الخرج صغير جدا.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في ص6: transistors.jpg — Pxchanh — CC0؛ power-transistor.jpg — Mister rf — CC BY-SA 3.0، والاتنين بدون تعديل.",
+ "pages": 6
+}
