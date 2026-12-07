@@ -1,0 +1,62 @@
+{
+ "lesson": "ch|1|3",
+ "title": "الدرس الرابع: التحليل الكمي الحجمي والكتلي",
+ "document_name": "شرح ASCEND — التحليل الكمي الحجمي والكتلي · كيمياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "نقطة النهاية بلون وردي فاتح في دورق مخروطي",
+   "src": "media/ch/2-4/endpoint.jpg",
+   "credit": {
+    "file": "Faint pink colour in a titration conical flask.jpg",
+    "author": "آية تاج الدين",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Faint_pink_colour_in_a_titration_conical_flask.jpg",
+    "modification": "مقصوصة: من اليسار 0، ومن أعلى 300، بعرض 774 وارتفاع 732"
+   },
+   "caption": "اللون الوردي الفاتح في الدورق المخروطي هو نقطة النهاية في معايرة قلوي بحمض مع دليل الفينولفثالين. أول ما اللون الوردي يثبت ولو لدقائق قليلة، بنقفل السحاحة ونسجل الحجم."
+  },
+  {
+   "type": "image",
+   "label": "بلورات كلوريد الباريوم المتبلر",
+   "src": "media/ch/2-4/bacl2.jpg",
+   "credit": {
+    "file": "Barium chloride.jpg",
+    "author": "Walkerma",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Barium_chloride.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "كلوريد الباريوم المتبلر BaCl₂·2H₂O في طبق ساعة: بلورات بيضاء. لما بنسخنها تسخين شديد لحد ثبات الكتلة، ماء التبلر بيتطاير وبيفضل كلوريد الباريوم اللامائي، والفرق في الكتلة هو اللي بنحسب منه عدد جزيئات الماء."
+  },
+  {
+   "type": "image",
+   "label": "مسحوق كبريتات الباريوم الأبيض",
+   "src": "media/ch/2-4/baso4.png",
+   "credit": {
+    "file": "Bariumsulfatpulver.png",
+    "author": "the-viewer",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Bariumsulfatpulver.png",
+    "modification": "بدون تعديل"
+   },
+   "caption": "كبريتات الباريوم BaSO₄ في صورة مسحوق أبيض ناعم. دي الصورة اللي بيترسب بيها الباريوم في طريقة الترسيب، وبنوزنها بعد الحرق لأنها ثابتة التركيب وما بتتطايرش."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط خطوات المعايرة بالترتيب: نقل حجم معلوم بالمامصة إلى دورق مخروطي، إضافة قطرتين دليل، سحاحة بمحلول قياسي يضاف تدريجيًا، تسجيل نقطة النهاية عند أول تغير ثابت في لون الدليل، ثم التعويض في قانون المعايرة لحساب التركيز",
+   "type": "svg"
+  },
+  {
+   "label": "مخطط طريقتين التحليل الكتلي: التطاير (نسخّن العينة، المادة المتطايرة بتطير، نقيس النقص في الكتلة) والترسيب (نضيف كاشف يترسب، نرشح ونغسل، نجفف ونوزن الراسب)",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيغطي فكرة المعايرة وأنواع تفاعلاتها، ونقطة النهاية والدليل وجدول ألوان أربعة أدلة، وخطوات المعايرة العملية، وقانون (M_a × V_a) ÷ n_a = (M_b × V_b) ÷ n_b مع ثلاثة أمثلة محلولة، ثم التحليل الكتلي بطريقة التطاير (BaCl₂·xH₂O) وطريقة الترسيب (BaSO₄ وAgCl). كل المعادلات مطبوعة نصا في الصفحات مش صور، وكل الصيغ والأرقام معزولة LTR فما بتنعكسش. الأرقام اتعادت مرتين في الاتجاهين: 0.084 M و0.03125 M و40% و14.79% وx = 2 و1.785 g و57.2%، والكتل المولية NaOH = 40 وBaCl₂ = 208 وBaSO₄ = 233 وAgCl = 143.5 وH₂O = 18.",
+ "credits_in_pdf": true,
+ "pages": 6
+}
