@@ -157,9 +157,23 @@ table.t th{color:var(--mut);font-weight:600;font-size:12.5px}
 .srcchip{direction:rtl;display:inline-flex;flex-direction:row;align-items:center;font-size:11.5px;font-weight:700;color:#7FE0F0;background:#0C3A4A;border:1px solid #1B5E75;border-radius:6px;padding:1px 0;margin-inline-start:6px;vertical-align:middle;unicode-bidi:isolate}
 .srcchip>span{display:inline-block;padding:0 6px;white-space:nowrap}
 .srcchip>span+span{border-inline-start:1px solid #2A6E88}
+.srcchip.gen{color:#FFD98A;background:#4A3510;border-color:#8A6A20}
+.srcchip.gen>span+span{border-inline-start:1px solid #8A6A20}
+.sheet .srcchip.gen{color:#7A4A00;background:#FFF4DE;border-color:#E8C88A}
+.sheet .srcchip.gen>span+span{border-inline-start:1px solid #E8C88A}
 .sheet .srcchip{font-size:9.5px;color:#14506E;background:#EAF4FB;border:1px solid #CFE0EE;border-radius:1mm;padding:0;margin-inline-end:1.5mm;vertical-align:middle}
 .sheet .srcchip>span{padding:0 1.2mm}
 .sheet .srcchip>span+span{border-inline-start:1px solid #CFE0EE}
 .qchip{margin-bottom:6px}
 .wchip{margin-bottom:1.5mm}
 .sheet .wchip{margin-bottom:1mm}
+
+/* exam picker (max 60 per exam) */
+.expick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.exbtn{cursor:pointer;min-width:104px;padding:8px 12px;border-radius:10px;border:1px solid #1B4A5E;background:#0B2230;color:#CFE9F4;text-align:center;line-height:1.35}
+.exbtn b{display:block;font-size:14px}
+.exbtn span{display:block;font-size:11.5px;opacity:.75}
+.exbtn:hover{border-color:#2A6E88}
+.exbtn.on{background:#0C3A4A;border-color:#7FE0F0;color:#EAF6FF;box-shadow:0 0 0 1px #7FE0F0 inset}
+.exlab{width:100%;font-size:12px;font-weight:700;color:#7FB8CC;margin:8px 0 2px}
+.exrow{display:flex;flex-wrap:wrap;gap:8px}

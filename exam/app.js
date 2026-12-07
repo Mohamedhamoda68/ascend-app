@@ -25,7 +25,7 @@
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
   function srcchip(q) {
     var d = q.diff ? DAR[q.diff] : 'غير مصنّف';
-    return '<span class="srcchip" dir="rtl"><span class="c1">ثانوية عامة</span>' +
+    return '<span class="srcchip' + (q.gen ? ' gen' : '') + '" dir="rtl"><span class="c1">ثانوية عامة</span>' +
       '<span class="c2">' + esc(q.short) + '</span>' +
       '<span class="c3">' + d + '</span></span>';
   }
@@ -70,6 +70,13 @@
     if (!src && q.src) src = q.src;
     if (q.archive && typeof q.archive === 'object') arc = [q.archive.lesson, q.archive.group, q.archive.position].filter(Boolean).join(' · ');
     if (!srcUrl && q.archive && q.archive.lesson_url) srcUrl = q.archive.lesson_url;
+    var gen = false;
+    try {
+      var gtxt = ((q.source && (q.source.category || '') + ' ' + (q.source.group || '')) || '') + ' ' +
+        ((q.source && q.source.parts && q.source.parts[0] && (q.source.parts[0].category || '')) || '');
+      gen = /مولّد|مولد/.test(gtxt);
+    } catch (e) { gen = false; }
+    if (gen) { srcUrl = ''; }
     var diff = (q.diff === 'easy' || q.diff === 'medium' || q.diff === 'hard') ? q.diff : null;
     return {
       n: q.n || ix + 1,
@@ -79,7 +86,7 @@
       explain: String(q.explanation != null ? q.explanation : (q.explain || '')),
       img: q.figure || q.img || null,
       id: q.id || '',
-      src: src, srcUrl: srcUrl, arc: arc,
+      src: src, srcUrl: srcUrl, arc: arc, gen: gen,
       ref: q.archive_ref || '',
       diff: diff,
       idea: (q.idea_id || null),
@@ -87,6 +94,7 @@
         var p0 = (q.source && q.source.parts && q.source.parts[0]) || {};
         var lab = p0.label ? String(p0.label) : '';
         var yr = p0.year ? String(p0.year) : '';
+        if (gen) return 'مولّد';
         if (!lab) return 'بنك الدرس';
         return [lab, yr].filter(function (z) { return z !== ''; }).join(' ');
       })()
@@ -184,6 +192,60 @@
     return Math.max(5, Math.ceil(m));
   }
 
+  /* ---------- exam splitting (max 60 per exam) ---------- */
+  var MAXQ = 60;
+  function splitSizes(n) {
+    var k = Math.max(1, Math.ceil(n / MAXQ)), base = Math.floor(n / k), r = n % k, out = [];
+    for (var i = 0; i < k; i++) out.push(base + (i < r ? 1 : 0));
+    return out;
+  }
+  function shuffle(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function isPast(x) { return !!(x.q && x.q.srcUrl); }
+  function sampleBy(pool, n, prio) {
+    var first = [], rest = [];
+    pool.forEach(function (x, i) { x._ix = i; (prio && prio(x) ? first : rest).push(x); });
+    var take = shuffle(first).concat(shuffle(rest)).slice(0, n);
+    take.sort(function (a, b) { return a._ix - b._ix; });
+    return take;
+  }
+  function graded(all) {
+    var pools = { easy: [], medium: [], hard: [] };
+    all.forEach(function (x) {
+      var d = (x.q.diff === 'easy' || x.q.diff === 'hard') ? x.q.diff : 'medium';
+      pools[d].push(x);
+    });
+    var order = ['easy', 'medium', 'hard'], take = {}, have = 0;
+    order.forEach(function (l) { take[l] = pools[l].slice(0, 20); have += take[l].length; });
+    for (var i = 0; i < 3 && have < MAXQ; i++) {
+      var l = order[i], extra = Math.min(MAXQ - have, pools[l].length - take[l].length);
+      if (extra > 0) { take[l] = pools[l].slice(0, take[l].length + extra); have += extra; }
+    }
+    return take.easy.concat(take.medium, take.hard);
+  }
+  var DIFFS = [['easy', 'سهل'], ['medium', 'متوسط'], ['hard', 'صعب'], ['graded', 'متدرّج']];
+  function diffPool(all, d) { return d === 'graded' ? graded(all) : all.filter(function (x) { return x.q.diff === d; }); }
+
+  function lessonExams(all, b) {
+    var out = [], sizes = splitSizes(all.length), at = 0;
+    sizes.forEach(function (sz, i) {
+      out.push({ kind: 'part', name: 'امتحان ' + (i + 1), sub: sz + ' سؤال',
+        qs: all.slice(at, at + sz), label: 'امتحان درس · ' + b.title + ' · امتحان ' + (i + 1) });
+      at += sz;
+    });
+    DIFFS.forEach(function (d) {
+      var f = diffPool(all, d[0]);
+      if (!f.length) return;
+      var take = d[0] === 'graded' ? f : f.slice(0, MAXQ);
+      out.push({ kind: 'diff', name: d[1], sub: take.length + ' سؤال' + (f.length > MAXQ && d[0] !== 'graded' ? ' من ' + f.length : ''),
+        qs: take, label: 'امتحان درس · ' + b.title + ' · ' + d[1] });
+    });
+    return out;
+  }
+
   /* ---------- start ---------- */
   function screenStart(pre) {
     pre = pre || {};
@@ -243,6 +305,34 @@
     }
     function busy(txt) { info.innerHTML = '<span class="pill">' + esc(txt) + '</span>'; timeInp.value = ''; }
 
+    var choiceWrap = el('div', 'expick');
+    var curItems = [], curBtns = [];
+
+    function selectChoice(ix) {
+      curBtns.forEach(function (b2, j) { b2.className = 'exbtn' + (j === ix ? ' on' : ''); });
+      var it = curItems[ix];
+      if (!it) return;
+      setPool(it.qs, it.label);
+      if (it.loader) loader = it.loader;
+    }
+    function renderChoices(items) {
+      curItems = items; curBtns = []; choiceWrap.innerHTML = '';
+      var rowEl = null, lastKind = null;
+      items.forEach(function (it, ix) {
+        var kind = it.kind || 'diff';
+        if (kind !== lastKind) {
+          choiceWrap.appendChild(el('div', 'exlab', kind === 'part' ? 'امتحانات الدرس' : (kind === 'chapter' ? 'امتحان الباب' : 'حسب الصعوبة')));
+          rowEl = el('div', 'exrow'); choiceWrap.appendChild(rowEl);
+          lastKind = kind;
+        }
+        var b2 = el('div', 'exbtn' + (ix === 0 ? ' on' : ''));
+        b2.innerHTML = '<b>' + esc(it.name) + '</b><span>' + esc(it.sub) + '</span>';
+        b2.onclick = function () { selectChoice(ix); };
+        rowEl.appendChild(b2); curBtns.push(b2);
+      });
+      if (items.length) selectChoice(0);
+    }
+
     if (type === 'lesson') {
       var row = el('div', 'row');
       var w = el('label', 'f', '<span>الدرس</span>');
@@ -253,13 +343,14 @@
       });
       if (pre.lesson) sel.value = pre.lesson;
       w.appendChild(sel); row.appendChild(w); body.appendChild(row);
+      body.appendChild(choiceWrap);
       var pick = function () {
         var id = sel.value;
-        var it = S.manifest.filter(function (x) { return x.lesson === id; })[0];
         busy('بحمّل أسئلة الدرس…');
         getLesson(id).then(function (b) {
-          setPool(b.questions.map(function (q) { return { q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }; }),
-            'امتحان درس · ' + b.title);
+          var all = b.questions.map(function (q) { return { q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }; });
+          if (!all.length) { setPool([], ''); choiceWrap.innerHTML = ''; return; }
+          renderChoices(lessonExams(all, b));
         }).catch(function (e) { info.innerHTML = '<span style="color:var(--bad)">' + esc(e.message) + '</span>'; });
       };
       sel.onchange = pick; pick();
@@ -274,39 +365,55 @@
       });
       if (pre.chapter) cs.value = String(pre.chapter);
       w2.appendChild(cs); row2.appendChild(w2); body.appendChild(row2);
+      body.appendChild(choiceWrap);
       var pick2 = function () {
         busy('بحمّل أسئلة الباب…');
-        getChapter(cs.value).then(function (qs) { setPool(qs, 'امتحان باب · الباب ' + cs.value); });
+        getChapter(cs.value).then(function (qs) {
+          if (!qs.length) { setPool([], ''); choiceWrap.innerHTML = ''; return; }
+          var items = [{ kind: 'chapter', name: 'امتحان الباب', sub: Math.min(MAXQ, qs.length) + ' من ' + qs.length,
+            qs: sampleBy(qs, Math.min(MAXQ, qs.length), isPast),
+            label: 'امتحان باب · الباب ' + cs.value + ' · ' + Math.min(MAXQ, qs.length) + ' سؤال من ' + qs.length,
+            loader: (function (p2) { return function () { return Promise.resolve(sampleBy(p2, Math.min(MAXQ, p2.length), isPast)); }; })(qs) }];
+          DIFFS.forEach(function (d) {
+            var pool = diffPool(qs, d[0]);
+            if (!pool.length) return;
+            items.push({ name: d[1], sub: Math.min(MAXQ, pool.length) + ' من ' + pool.length,
+              qs: d[0] === 'graded' ? pool : sampleBy(pool, Math.min(MAXQ, pool.length), isPast),
+              label: 'امتحان باب · الباب ' + cs.value + ' · ' + d[1],
+              loader: (function (d0, p2) { return function () {
+                return Promise.resolve(d0 === 'graded' ? graded(p2) : sampleBy(p2, Math.min(MAXQ, p2.length), isPast)); }; })(d[0], pool) });
+          });
+          renderChoices(items);
+          timeHint.innerHTML = 'المقترح <b>' + timeInp.value + '</b> دقيقة — <b>الأسئلة تتغير كل محاولة</b> (الاسترشادي له أولوية).';
+        });
       };
       cs.onchange = pick2; pick2();
     } else {
       var row3 = el('div', 'row');
       var w3 = el('label', 'f', '<span>الصعوبة</span>');
-      var ds = el('select');
-      [['easy', 'سهل'], ['medium', 'متوسط'], ['hard', 'صعب'], ['mix', 'متدرّج الصعوبة']].forEach(function (d) {
-        var o = el('option', null, d[1]); o.value = d[0]; ds.appendChild(o);
-      });
-      ds.value = pre.diff || 'mix';
-      w3.appendChild(ds); row3.appendChild(w3);
-      var w4 = el('label', 'f', '<span>عدد الأسئلة</span>');
-      var cnt = el('input'); cnt.type = 'number'; cnt.min = 5; cnt.max = 120; cnt.value = pre.cnt || 30;
-      w4.appendChild(cnt); row3.appendChild(w4); body.appendChild(row3);
+      var note3 = el('div', 'mut', 'كل اختيار ٦٠ سؤال، والأسئلة تتغير كل محاولة.');
+      row3.appendChild(w3); body.appendChild(row3); body.appendChild(note3);
+      body.appendChild(choiceWrap);
       var pick3 = function () {
         busy('بحمّل بنك الفيزياء كله… (بيتخزن بعد أول مرة)');
         getAll().then(function (all) {
-          var d = ds.value, pool = all;
-          if (d === 'mix') {
-            var ord = { easy: 0, medium: 1, hard: 2 };
-            pool = all.slice().sort(function (a, b) { return (ord[a.q.diff] || 1) - (ord[b.q.diff] || 1); });
-          } else {
-            var f = all.filter(function (x) { return x.q.diff === d; });
-            pool = f.length >= 5 ? f : all;
-          }
-          var n = Math.max(5, Math.min(120, parseInt(cnt.value, 10) || 30));
-          setPool(pool.slice(0, n), 'امتحان شامل · ' + (d === 'mix' ? 'متدرّج الصعوبة' : DAR[d]));
+          var items = [];
+          DIFFS.forEach(function (d) {
+            var pool = diffPool(all, d[0]);
+            if (!pool.length) return;
+            var n = Math.min(MAXQ, pool.length);
+            items.push({ name: d[1], sub: n + ' من ' + pool.length,
+              qs: d[0] === 'graded' ? pool : sampleBy(pool, n, isPast),
+              label: 'امتحان شامل · ' + d[1] + ' · ' + n + ' سؤال من ' + pool.length,
+              loader: (function (d0, p2, nn) { return function () {
+                return Promise.resolve(d0 === 'graded' ? graded(p2) : sampleBy(p2, nn, isPast)); }; })(d[0], pool, n) });
+          });
+          if (!items.length) { setPool([], ''); return; }
+          renderChoices(items);
+          timeHint.innerHTML = 'المقترح <b>' + timeInp.value + '</b> دقيقة — <b>الأسئلة تتغير كل محاولة</b>.';
         });
       };
-      ds.onchange = pick3; cnt.onchange = pick3; pick3();
+      pick3();
     }
 
     body.appendChild(info); body.appendChild(timeWrap); body.appendChild(timeHint); body.appendChild(go);
@@ -423,7 +530,7 @@
       if (a == null) blank++; else if (ok) { right++; per[x.lesson].c++; } else wrong++;
       detail.push({ text: q.text, options: q.options, answer: q.answer, chosen: (a == null ? null : a),
         explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: ok,
-        lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff });
+        lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen });
     });
     var res = { name: e.name, label: e.label, at: Date.now(), elapsed: elapsed, minutes: e.minutes,
       total: e.qs.length, right: right, wrong: wrong, blank: blank, auto: !!auto, per: per, detail: detail };
