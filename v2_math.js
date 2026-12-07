@@ -62,7 +62,27 @@
     }).join('');
   }
 
-  function MTH(t){ return iso(esc(t)); }
+  /* ---------- LaTeX: $...$ و $$...$$ يترندروا بـKaTeX المحلي (exam/vendor/katex) ---------- */
+  function texHTML(src, disp){
+    try{
+      return '<span class="mth mthtex" dir="ltr" data-mth="1">' +
+        window.katex.renderToString(src, {displayMode: !!disp, throwOnError: false, strict: false}) + '</span>';
+    }catch(e){
+      return '<span class="mth" dir="ltr" data-mth="1">' + esc('$' + src + '$') + '</span>';
+    }
+  }
+  var TEXSPLIT = /(\$\$[\s\S]+?\$\$|\$[^$\n]+\$)/g;
+  function MTH(t){
+    var s = String(t == null ? '' : t);
+    if(!window.katex || s.indexOf('$') < 0) return iso(esc(s));
+    return s.split(TEXSPLIT).map(function(p){
+      var m;
+      if(!p) return '';
+      if((m = /^\$\$([\s\S]+)\$\$$/.exec(p))) return texHTML(m[1], true);
+      if((m = /^\$([^$\n]+)\$$/.exec(p))) return texHTML(m[1], false);
+      return iso(esc(p));
+    }).join('');
+  }
   MTH.iso = iso;
   MTH.esc = esc;
 
