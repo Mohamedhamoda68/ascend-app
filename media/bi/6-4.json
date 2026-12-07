@@ -1,0 +1,57 @@
+{
+ "key": "bi|5|3",
+ "items": [
+  {
+   "type": "image",
+   "label": "شكل 1",
+   "src": "media/bi/6-4/hybrid.svg",
+   "caption": "شكل تخطيطي لتهجين الأحماض النووية: تسخين الحمض النووي من مصدرين إلى 100°م يفصل الشريطين، وعند التبريد تتكون جزيئات مهجنة شريطها من كل مصدر.",
+   "credit": {
+    "file": "hybrid.svg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "شكل 2",
+   "src": "media/bi/6-4/eco.jpg",
+   "caption": "نموذج شريطي لتركيب إنزيم القطع EcoRI، وفيه حلزونات وأشرطة مرتبطة بجزء من لولب DNA.",
+   "credit": {
+    "file": "ECOR1 Crystal Structure.rsh.png",
+    "author": "Ramin Herati",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:ECOR1_Crystal_Structure.rsh.png"
+   }
+  },
+  {
+   "type": "image",
+   "label": "شكل 3",
+   "src": "media/bi/6-4/cloning.svg",
+   "caption": "شكل تخطيطي لخطوات استنساخ الجين: قطع الجين والبلازميد بنفس الإنزيم، لحمهم بالليجاز، ثم إدخال البلازميد المؤتلف في البكتريا.",
+   "credit": {
+    "file": "cloning.svg",
+    "author": "ASCEND",
+    "license": "Public domain",
+    "license_url": "",
+    "page": ""
+   }
+  },
+  {
+   "type": "image",
+   "label": "شكل 4",
+   "src": "media/bi/6-4/uv_gel.jpg",
+   "caption": "نواتج تضخيم DNA على هلام تحت الضوء فوق البنفسجي، وفيه أشرطة حمراء واضحة في مسارات مختلفة.",
+   "credit": {
+    "file": "GelDoc DNA gel electrophoresis photograph stained with ethidium bromide 05.jpg",
+    "author": "Sgroey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GelDoc_DNA_gel_electrophoresis_photograph_stained_with_ethidium_bromide_05.jpg"
+   }
+  }
+ ]
+}
