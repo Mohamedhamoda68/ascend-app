@@ -1,0 +1,74 @@
+{
+ "lesson": "ch|4|4",
+ "title": "الدرس الخامس: الألكاينات",
+ "document_name": "شرح ASCEND — الدرس الخامس: الألكاينات · كيمياء الباب الخامس",
+ "items": [
+  {
+   "type": "image",
+   "label": "كربيد الكالسيوم",
+   "src": "media/ch/5-5/carbide.jpg",
+   "credit": {
+    "file": "Calcium carbide.JPG",
+    "author": "Leiem",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Calcium_carbide.JPG",
+    "modification": "قص شريط 2:1: من اليسار 0، ومن أعلى 288، بعرض 1920 وارتفاع 960 (من أصل 1920×1440)"
+   },
+   "caption": "قطع كربيد الكالسيوم CaC₂. القطع الرمادية دي لما تلمس الماء بتتفاعل فورًا وبتطلّع أسيتيلين."
+  },
+  {
+   "type": "image",
+   "label": "لهب مشعل أوكسي أسيتيلين",
+   "src": "media/ch/5-5/flame.jpg",
+   "credit": {
+    "file": "Oxy-fuel welding - flame1.jpg",
+    "author": "Sheila",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxy-fuel_welding_-_flame1.jpg",
+    "modification": "قص شريط 2:1: من اليسار 0، ومن أعلى 120، بعرض 1200 وارتفاع 600 (من أصل 1200×967)"
+   },
+   "caption": "لهب مشعل أوكسي أسيتيلين وهو بيقطع قضيب معدن. الخليط هنا أكسجين وأسيتيلين، والحرارة العالية هي اللي بتصهر المعدن."
+  },
+  {
+   "type": "image",
+   "label": "ماء البروم",
+   "src": "media/ch/5-5/bromine.jpg",
+   "credit": {
+    "file": "Brominewater.jpg",
+    "author": "Madowiki",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Brominewater.jpg",
+    "modification": "قص شريط 2:1: من اليسار 0، ومن أعلى 200، بعرض 1280 وارتفاع 640 (من أصل 1280×1024)"
+   },
+   "caption": "ماء البروم بلونه البرتقالي في أنبوبة اختبار. لما يمرر عليه أسيتيلين اللون بيروح، وده أبسط كشف عملي على الرابطة الثلاثية."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "صيغة الأسيتيلين البنوية: H–C≡C–H، الذرات الأربع على خط واحد والزاوية 180°",
+   "type": "svg"
+  },
+  {
+   "label": "صيغة بروباين البنوية: H₃C–C≡CH",
+   "type": "svg"
+  },
+  {
+   "label": "صيغة بيوت-1-اين البنوية: H₃C–CH₂–C≡CH",
+   "type": "svg"
+  },
+  {
+   "label": "صيغة بيوت-2-اين البنوية: H₃C–C≡C–CH₃",
+   "type": "svg"
+  },
+  {
+   "label": "صيغة الإيثين البنوية H₂C=CH₂، الناتج من الهدرجة الجزئية للأسيتيلين",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيشرح الألكاينات: الصيغة العامة CₙH₂ₙ₋₂، والرابطة الثلاثية (سيجما + رابطتين باي، أقصر وأقوى من الفردية)، والأسيتيلين C₂H₂ كأول فرد بزاوية 180° وجزيء خطي، وتسمية IUPAC بلاحقة «-اين» والترقيم من الطرف الأقرب للرابطة الثلاثية (بروباين، بيوت-1-اين، بيوت-2-اين)، والتحضير من كربيد الكالسيوم CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂، وخواص الأسيتيلين واحتراقه 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O بلهب حراري، وتفاعلات الإضافة (هدرجة جزئية وكاملة، HBr مع قاعدة ماركونيكوف، بروم)، والكشف بماء البروم وبرمنجنات البوتاسيوم المخففة مع مثال محلول على حساب كتلة البروم (32 g لـ 0.1 مول ألكاين)، ومصائد امتحان على الترقيم والخطية والإضافة مقابل الاستبدال. الصيغ البنوية مرسومة SVG بخطوط متجهية مش صور ولا نص مطبوع، وخمسة أسئلة اختيار من متعدد بإجاباتها.",
+ "credits_in_pdf": true,
+ "pages": 8
+}
