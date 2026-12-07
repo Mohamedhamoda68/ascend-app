@@ -58,7 +58,7 @@
     var src = '', srcUrl = '', arc = '';
     if (q.source && typeof q.source === 'object') {
       var pt = (q.source.parts && q.source.parts[0]) || {};
-      src = [q.source.category, q.source.group, pt.label, pt.year].filter(function (x) { return x != null && x !== ''; }).map(String).join(' · ');
+      src = [q.source.category, q.source.group, pt.label, pt.year].filter(function (x) { return x != null && x !== ''; }).map(function (x) { return String(x).replace(/\s*\(مصدر غير مذكور\)/g, '').replace(/^بنك الدرس$/, 'بنك الأسئلة'); }).filter(function (x) { return x !== ''; }).join(' · ');
       srcUrl = pt.url || '';
     } else if (typeof q.source === 'string') src = q.source;
     if (!src && q.src) src = q.src;
