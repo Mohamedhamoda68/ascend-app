@@ -1,0 +1,62 @@
+{
+ "lesson": "ph|5|2",
+ "title": "الدرس الثالث: المطياف وأنواع الأطياف",
+ "document_name": "شرح ASCEND — المطياف وأنواع الأطياف · فيزياء الباب السادس",
+ "items": [
+  {
+   "type": "image",
+   "label": "أنبوبة تفريغ هيدروجين متوهجة",
+   "src": "media/ph/6-3/hydrogen-tube.jpg",
+   "credit": {
+    "file": "harry discharge tube-atomic hydrogen",
+    "author": "AndrewEick",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/19429588@N00/337314367",
+    "modification": "مقصوصة: الأنبوبة المتوهجة فقط (455,90)-(625,600) لإزالة الشخص والخلفية"
+   },
+   "caption": "أنبوبة تفريغ فيها هيدروجين متوهج: الغاز المخلخل المتوهج بيشع أطوالا موجية مميزة له بس، فطيفه خطي انبعاث."
+  },
+  {
+   "type": "image",
+   "label": "طيف متصل لضوء أبيض بعد منشور",
+   "src": "media/ph/6-3/continuous-spectrum.jpg",
+   "credit": {
+    "file": "Visible Light Spectrum Experiment",
+    "author": "davidsancar",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/11847943@N02/2660124644",
+    "modification": "مقصوصة: شريط الطيف فقط (112,196)-(948,536) لإزالة الخلفية الداكنة"
+   },
+   "caption": "طيف متصل حقيقي لضوء أبيض بعد تحليله بمنشور: الألوان متصلة بدون فراغات، من الأحمر إلى البنفسجي."
+  },
+  {
+   "type": "image",
+   "label": "شريط طيف الشمس الكامل بخطوط فراونهوفر",
+   "src": "media/ph/6-3/solar-spectrum-lines.jpg",
+   "credit": {
+    "file": "Solar spectrum Balmer series calibrated",
+    "author": "rudykokich",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://www.flickr.com/photos/140097441@N02/25738920594",
+    "modification": "مقصوصة: شريط الطيف فقط (205,54)-(1024,177) لإزالة النص والتدرج المطبوعين في الأصل"
+   },
+   "caption": "شريط طيف الشمس كامل من البنفسجي للأحمر: الخطوط المعتمة الرفيعة جوّاه هي خطوط فراونهوفر، وتمتصها غازات الغلاف الغازي للشمس."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "رسم تخطيطي لأجزاء المطياف",
+   "desc": "مصدر ضوء ← شق في البؤرة الرئيسية لعدسة مجمعة ← أشعة متوازية ← منشور على منضدة دوارة ← عدسة شيئية تجمع كل طول موجي في المستوى البؤري ← عدسة عينية. مرسوم SVG داخل الصفحة الأولى."
+  },
+  {
+   "label": "رسم تخطيطي لأنواع الأطياف الثلاثة",
+   "desc": "شريط متصل، وشريط أسود بخطوط مضيئة (انبعاث)، وشريط متصل بخطوط معتمة في نفس المواضع (امتصاص). مرسوم SVG داخل الصفحة الثانية."
+  }
+ ],
+ "note": "ثلاث صور حقيقية من Flickr عن طريق Openverse: AndrewEick وdavidsancar (CC BY 2.0) مقصوصتان (الأنبوبة المتوهجة فقط، وشريط الطيف فقط) لإزالة الشخص والخلفية الداكنة، وrudykokich (Public Domain Mark 1.0) مقصوصة لإزالة النص والتدرج المطبوعين. مفيش أي نص إنجليزي مطبوع ولا ماركة ولا واترمارك في أي صورة (اتأكدت بالعين على الصفحات المطبوعة). الرسمان التخطيطيان SVG مرسومان داخل الصفحة. ملف الشرح الأصلي في التطبيق صفحتان، والملف 4 صفحات. الأرقام: n = sin49÷sin30 = 1.51، n = sin50÷sin30 = 1.53، λmax = 2.9×10⁻³÷5800 = 500 nm، و 2.9×10⁻³÷3000 = 970 nm.",
+ "credits_in_pdf": "صندوق «مصادر الصور» في آخر صفحة بس، سطر لكل صورة، والاسم في الصندوق مطابق للاسم تحت media/ph/6-3/.",
+ "pages": 4
+}
