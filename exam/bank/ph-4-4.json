@@ -5602,36 +5602,6 @@
    "mapping_rule": "1:1",
    "diff": "hard",
    "diff_source": "auto"
-  },
-  {
-   "id": "PH-L22-0120",
-   "question": "يوضح الشكل (1) دائرة مهتزة تحتوى على مكثفين (C) و(4C) مشحونين بالكامل، ومفتاحين ($K_1$) و($K_2$) وملف حث (L) مهمل المقاومة الأومية وأسلاك التوصيل مهملة المقاومة الأومية، ويوضح الشكل (2) الشكل البيانى لتغير الشحنة (Q) مع الزمن (t) عندما كان المفتاح ($K_1$) مغلقًا. (أ) حدد قيمة كل من : 1 - الطاقة المغناطيسية المختزنة فى الملف عند النقطة ($t = 0$). 2 - الطاقة الكهربية المختزنة فى المكثف عند النقطة ($t = t_3$). (ب) ماذا يحدث لتردد الموجة الناتجة عن الدائرة عند فتح ($K_1$) وغلق ($K_2$) مع التفسير ؟ (دور أول ٢٦)",
-   "options": [],
-   "answer": "-1",
-   "explanation": "",
-   "figure": "figs/ph/22/PH-L22-0120.png",
-   "source": {
-    "category": "دور أول",
-    "group": "أسئلة السنين السابقة",
-    "parts": [
-     {
-      "category": "دور أول",
-      "year": 2026,
-      "label": "دور أول 26",
-      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
-     }
-    ]
-   },
-   "archive": {
-    "lesson": "الدائرة المهتزة و دائرة الرنين",
-    "file": "./questions/physics/physics_3rd_sec_ar_vibrating_circuit_past.da105e4a.json",
-    "group": "أسئلة السنين السابقة",
-    "position": 32,
-    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
-   },
-   "mapping_rule": "1:1",
-   "diff": "medium",
-   "diff_source": "auto"
   }
  ]
 }

@@ -6209,66 +6209,6 @@
    "diff_source": "auto"
   },
   {
-   "id": "PH-L17-0134",
-   "question": "فى الشكل المقابل عند نقل الطاقة الكهربية من محطة التوليد حيث فرق الجهد عندها $25 \\times 10^3\\ V$ استُخدم محول كهربى مثالى، فإذا كانت قيمة التيار خلال أسلاك النقل 2 A ومقاومة أسلاك النقل بين المحول وأحد أبراج خط النقل 7500 Ω وفرق الجهد عند البرج $132 \\times 10^3\\ V$، احسب : (دور أول ٢٣) (١) فرق الجهد بين طرفى الملف الثانوى للمحول. (٢) تيار الملف الابتدائى للمحول.",
-   "options": [],
-   "answer": "-1",
-   "explanation": "",
-   "figure": "figs/ph/17/PH-L17-0134.png",
-   "source": {
-    "category": "مصدر غير مذكور",
-    "group": "أسئلة السنين السابقة",
-    "parts": [
-     {
-      "category": "مصدر غير مذكور",
-      "year": null,
-      "label": null,
-      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
-     }
-    ]
-   },
-   "archive": {
-    "lesson": "المحول الكهربي",
-    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
-    "group": "أسئلة السنين السابقة",
-    "position": 30,
-    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
-   },
-   "mapping_rule": "1:1",
-   "diff": "medium",
-   "diff_source": "auto"
-  },
-  {
-   "id": "PH-L17-0137",
-   "question": "الشكل التخطيطى يوضح عملية نقل الطاقة الكهربية من محطة توليد الطاقة إلى مناطق الاستهلاك، (دور أول ٢٥) (١) ما نوع كل من المحول (Y) والمحول (Z) المستخدمان فى تلك العملية ؟ (٢) وضح كيف يمكن تحسين كفاءة عملية نقل الطاقة الكهربية بالتحكم فى كميتين فيزيائيتين متعلقتين بخطوط النقل.",
-   "options": [],
-   "answer": "-1",
-   "explanation": "",
-   "figure": "figs/ph/17/PH-L17-0137.png",
-   "source": {
-    "category": "مصدر غير مذكور",
-    "group": "أسئلة السنين السابقة",
-    "parts": [
-     {
-      "category": "مصدر غير مذكور",
-      "year": null,
-      "label": null,
-      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
-     }
-    ]
-   },
-   "archive": {
-    "lesson": "المحول الكهربي",
-    "file": "./questions/physics/physics_3rd_sec_ar_electrical_convertor_past.dda0a5d6.json",
-    "group": "أسئلة السنين السابقة",
-    "position": 33,
-    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
-   },
-   "mapping_rule": "1:1",
-   "diff": "medium",
-   "diff_source": "auto"
-  },
-  {
    "id": "PH-L17-0138",
    "question": "يمثل الشكل محركًا كهربيًا بسيطًا ملفه يتكون من لفة واحدة ومتصل ببطارية، يبدأ دورانه بين قطبى مغناطيس من الوضع والاتجاه الموضحين بالشكل، وقد تم تنفيذ الإجراءات التالية كل على حدة : I : عكس أقطاب البطارية. II : عكس موضع الفرشتين. III : عكس أقطاب المغناطيس. أى الإجراءات السابقة تؤدى إلى عكس اتجاه دوران الملف ؟ (دور أول ٢٦)",
    "options": [
