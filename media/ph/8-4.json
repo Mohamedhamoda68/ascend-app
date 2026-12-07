@@ -1,0 +1,42 @@
+{
+ "lesson": "ph|7|3",
+ "title": "الدرس الرابع: الإلكترونيات الرقمية والبوابات المنطقية",
+ "document_name": "شرح ASCEND — الإلكترونيات الرقمية والبوابات المنطقية · فيزياء الباب الثامن",
+ "items": [
+  {
+   "type": "image",
+   "label": "شريحة بوابات NAND",
+   "src": "media/ph/8-4/nand-ic.jpg",
+   "credit": {
+    "file": "DOV-1X - Philips HEF4011BP on printed circuit board-9798.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:DOV-1X_-_Philips_HEF4011BP_on_printed_circuit_board-9798.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "شريحة متكاملة فيها أربع بوابات NAND بمدخلين لكل بوابة."
+  },
+  {
+   "type": "image",
+   "label": "شريحة بوابة OR",
+   "src": "media/ph/8-4/or-ic.jpg",
+   "credit": {
+    "file": "DOV-1X - Philips HEF4071BP on printed circuit board-9796.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:DOV-1X_-_Philips_HEF4071BP_on_printed_circuit_board-9796.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "شريحة متكاملة فيها أربع بوابات اختيار OR، لكل بوابة مدخلان ومخرج واحد."
+  }
+ ],
+ "schematics": [
+  "موجة تماثلية وموجة رقمية على محور واحد (ص1)",
+  "رموز البوابات الخمس: العاكس، التوافق، الاختيار، NAND، NOR (ص2)"
+ ],
+ "note": "5 صفحات بامتلاء 92% / 91% / 97% / 91% / 93%، مفيش نص مقطوع ولا عنوان في آخر صفحة لوحده. الرسوم SVG جوه الصفحات: شكل الموجتين التماثلية والرقمية، ورموز البوابات الخمس. جداول الصواب كلها مكتوبة كجداول HTML (NOT وAND وOR وNAND وNOR) وجدول صواب لثلاثة مداخل بثماني تركيبات. الأرقام اتحققت: 13 = 1101 و1011 = 11؛ 2³ = 8؛ عدد التركيبات 2ⁿ. الصور من ويكيميديا كومنز (CC BY-SA 4.0) بدون قص، مفيش أشخاص ولا واترمارك؛ الخلفية هي لوحة الدائرة المطبوعة اللي الشريحة راكبة عليها.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في ص5: media/ph/8-4/nand-ic.jpg وmedia/ph/8-4/or-ic.jpg — Raimond Spekking — CC BY-SA 4.0 — creativecommons.org/licenses/by-sa/4.0، وبدون تعديل.",
+ "pages": 5
+}
