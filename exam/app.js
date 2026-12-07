@@ -134,9 +134,14 @@
       .then(function () { return getLessonMap(); });
   }
   function ideaHtml(lesson, ideaId, cls) {
-    if (!ideaId) return '';
-    var m = IDEAS[lesson] || {}, it = m[ideaId];
-    if (!it) return '';
+    var m = IDEAS[lesson] || {}, it = ideaId ? m[ideaId] : null;
+    if (!it) {
+      /* احتياطي: مفيش فكرة متطابقة → زرار يفتح بداية شرح الدرس */
+      var lm0 = LMAP && LMAP[lesson];
+      if (!lm0 || !lm0.pdf) return '';
+      return '<div class="ideablk ' + (cls || '') + '"><div class="ibt">الشرح</div>' +
+        '<a class="ibl" href="' + esc(pdfUrl(lm0.pdf) + '#page=1') + '" target="_blank" rel="noopener">الشرح صفحة 1</a></div>';
+    }
     var pg = +it.page || 0, lm = LMAP && LMAP[lesson], link = '';
     if (pg && lm && lm.pdf) {
       link = '<a class="ibl" href="' + esc(pdfUrl(lm.pdf) + '#page=' + pg) +
@@ -621,9 +626,7 @@
     });
     var grade = pct >= 85 ? 'ممتاز' : pct >= 75 ? 'جيد جدًا' : pct >= 65 ? 'جيد' : pct >= 50 ? 'مقبول' : 'يحتاج مراجعة';
     var allWrong = res.detail.filter(function (q) { return !q.ok; });
-    var withIdea = allWrong.filter(function (q) { return q.idea && (IDEAS[q.lesson] || {})[q.idea]; });
-    var noIdea = allWrong.filter(function (q) { return !(q.idea && (IDEAS[q.lesson] || {})[q.idea]); });
-    var wrongs = withIdea.slice(0, 6);
+    var wrongs = allWrong.slice(0, 6);
     var wHtml = '';
     if (wrongs.length) {
       wHtml = '<div class="appendix"><h3 class="sh">الأسئلة اللي محتاجة مراجعة — أول ' + wrongs.length +
@@ -637,18 +640,6 @@
             ideaHtml(q.lesson, q.idea, 'wib') +
             '</div>';
         }).join('') + '</div></div>';
-    }
-    if (noIdea.length) {
-      wHtml += '<div class="appendix"><h3 class="sh">راجع الدرس من أوله</h3>' +
-        '<div class="wnote">الأسئلة دي مطابقتش فكرة محددة في الدرس، فالأفضل تراجع الدرس من أوله.</div>' +
-        '<ol class="wnol">' + noIdea.slice(0, 10).map(function (q) {
-          var lm = LMAP && LMAP[q.lesson];
-          var lk = (lm && lm.pdf) ? ' <a href="' + esc(pdfUrl(lm.pdf) + '#page=1') +
-            '" target="_blank" rel="noopener">افتح الدرس</a>' : '';
-          return '<li>' + esc(q.text) + lk + '</li>';
-        }).join('') + '</ol>' +
-        (noIdea.length > 10 ? '<div class="wnote">و' + (noIdea.length - 10) + ' سؤال كمان في نفس الحالة.</div>' : '') +
-        '</div>';
     }
     printroot.innerHTML =
       '<div class="sheet">' +

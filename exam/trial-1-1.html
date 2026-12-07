@@ -67,7 +67,11 @@
   }
   function ideaHtml(ideaId) {
     var it = S.ideas[ideaId];
-    if (!it) return '';
+    if (!it) {
+      if (!S.pdf) return '';
+      return '<div class="ideablk"><div class="ibt">الشرح</div><a class="ibl" href="' + esc(pdfUrl(S.pdf) + '#page=1') +
+        '" target="_blank" rel="noopener">الشرح صفحة 1</a></div>';
+    }
     var pg = +it.page || 0, link = '';
     if (pg && S.pdf) link = '<a class="ibl" href="' + esc(pdfUrl(S.pdf) + '#page=' + pg) + '" target="_blank" rel="noopener">الشرح صفحة ' + pg + '</a>';
     var f = it.formula ? '<div class="ibf">' + (String(it.formula).indexOf('$') >= 0 ? esc(it.formula) : '$$' + esc(it.formula) + '$$') + '</div>' : '';
@@ -266,7 +270,7 @@
     (S.bank.questions || []).forEach(function (q, ix) {
       var it = S.ideas[q.idea_id];
       list.appendChild(el('div', 'fl', '<span class="n">' + (ix + 1) + '.</span>' + esc(q.question) + ' ' + chip(q) +
-        (it ? '<div class="idea">فكرة: ' + esc(it.title) + '</div>' : '<div class="idea">راجع الدرس من أوله</div>')));
+        (it ? '<div class="idea">فكرة: ' + esc(it.title) + '</div>' : '<div class="idea">الشرح صفحة ١</div>')));
     });
     all.appendChild(list);
     w.appendChild(all);
