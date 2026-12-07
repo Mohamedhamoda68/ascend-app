@@ -1,0 +1,58 @@
+{
+ "lesson": "ch|1|1",
+ "title": "الدرس الثاني: أنيونات حمض الكبريتيك المركز ومجموعة كلوريد الباريوم",
+ "document_name": "شرح ASCEND — أنيونات حمض الكبريتيك المركز ومجموعة كلوريد الباريوم · كيمياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "راسب كلوريد الفضة الأبيض",
+   "src": "media/ch/2-2/agcl.jpg",
+   "credit": {
+    "file": "AgCl.jpg",
+    "author": "Xavier13540",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:AgCl.jpg",
+    "modification": "مقصوصة: من اليسار 250، ومن أعلى 60، بعرض 1180 وارتفاع 900"
+   },
+   "caption": "راسب كلوريد الفضة الأبيض AgCl بعد إضافة نترات الفضة لمحلول كلوريد. بيسود في ضوء الشمس، وبيذوب بسرعة في النشادر المركز."
+  },
+  {
+   "type": "image",
+   "label": "يوديد الفضة الأصفر",
+   "src": "media/ch/2-2/agi.jpg",
+   "credit": {
+    "file": "AgI sample.jpg",
+    "author": "Leiem",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:AgI_sample.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "يوديد الفضة AgI الأصفر. لونه أصفر واضح وده الفرق الأول عن الكلوريد والبروميد، والفرق الثاني إنه ما بيذوبش في النشادر المركز خالص."
+  },
+  {
+   "type": "image",
+   "label": "معدن الباريت (كبريتات الباريوم الطبيعية)",
+   "src": "media/ch/2-2/barite.jpg",
+   "credit": {
+    "file": "Barite (Victory Mine, Cave-in-Rock, Illinois, USA) 1 - 54552436665.jpg",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Barite_(Victory_Mine,_Cave-in-Rock,_Illinois,_USA)_1_-_54552436665.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "معدن الباريت وهو كبريتات الباريوم BaSO₄ الطبيعية. الراسب الأبيض اللي بيتكون في الكشف عن الكبريتات هو نفس المركب، وعشان كده ما بيذوبش في الأحماض."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط اختبار الحلقة البنية للنترات: محلول النترات + FeSO₄ حديث التحضير، ويضاف حمض الكبريتيك المركز على جدار الأنبوبة بهدوء وبدون رج، فتتكون حلقة بنية عند السطح الفاصل، وظهورها هو الدليل على وجود النترات.",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيغطي أنيونات مجموعة حمض الكبريتيك المركز (الكلوريد والبروميد واليوديد والنترات): مشاهدة الأبخرة مع الحمض المركز، ورواسب نترات الفضة والألوان والذوبان في النشادر، واختبار الحلقة البنية للنترات بخطواته وشروطه، ثم مجموعة كلوريد الباريوم (الكبريتات والفوسفات) والفرق بينها بالذوبان في الأحماض، مع مثال حسابي على كتلة كبريتات الباريوم الناتجة. كل المعادلات مطبوعة نصا في الصفحات مش صور. الصيغ الأيونية كلها معزولة LTR فما بتنعكسش في الجداول، وفوسفات الرصاص مكتوب في جدول المقارنة راسب أبيض Pb₃(PO₄)₂.",
+ "credits_in_pdf": true,
+ "pages": 5
+}
