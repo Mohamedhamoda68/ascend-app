@@ -1,0 +1,46 @@
+{
+ "lesson": "ph|4|3",
+ "title": "الدرس الرابع: ظاهرة كومبتون وخواص الفوتون",
+ "document_name": "شرح ASCEND — ظاهرة كومبتون وخواص الفوتون · فيزياء الباب الخامس",
+ "items": [
+  {
+   "type": "image",
+   "label": "بلورات جرافيت",
+   "src": "media/ph/5-4/graphite.jpg",
+   "credit": {
+    "file": "Kimmirut Graphite",
+    "author": "subarcticmike",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/31856336@N03/7140603137"
+   },
+   "caption": "بلورات جرافيت على صخرها: الجرافيت هو الهدف الذي استخدمه كومبتون، وإلكترونات تكافؤه ضعيفة الارتباط فتشبه الإلكترون الحر."
+  },
+  {
+   "type": "image",
+   "label": "مرصد كومبتون لأشعة جاما",
+   "src": "media/ph/5-4/cgro.jpg",
+   "credit": {
+    "file": "Compton Gamma Ray Observatory",
+    "author": "NASA (aeroman3)",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://www.flickr.com/photos/47430793@N08/35185379041"
+   },
+   "caption": "مرصد كومبتون لأشعة جاما في مداره: كواشفه تعتمد على تشتت كومبتون لقياس طاقة أشعة جاما القادمة من الفضاء."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "تصادم الفوتون بالإلكترون الحر: فوتون مبعثر بزاوية θ وإلكترون مرتد",
+   "type": "svg"
+  },
+  {
+   "label": "إزاحة كومبتون مع زاوية التشتت (من صفر إلى 4.86 pm)",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان: الأولى من Flickr عن طريق Openverse (subarcticmike — CC BY 2.0)، والثانية صورة NASA ملك عام (Public Domain Mark 1.0)، الاثنتان بدون تعديل، مفيش نص إنجليزي مطبوع ولا ماركة ولا خلفية معمل مبعترة (اتأكدت بالعين على الصفحات المطبوعة). رسمان SVG لتصادم الفوتون وللمنحنى. ملف الشرح الأصلي في التطبيق 3 صفحات نص بدون أي صورة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص3): subarcticmike — CC BY 2.0 · NASA (aeroman3) — Public Domain Mark 1.0، بدون تعديل، مع لينك الرخصة.",
+ "pages": 3
+}
