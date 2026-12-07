@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 880 372" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Naskh Arabic','Noto Kufi Arabic',sans-serif">
+<text x="440" y="28" font-size="18" font-weight="700" fill="#0D4644" text-anchor="middle">الانقلاب: قطعة تنفصل وتُلف 180 درجة وتعود مقلوبة في مكانها</text>
+<rect x="60" y="46" width="780" height="32" rx="10" fill="#E8F1EE" stroke="#0D4644" stroke-width="2.5"/>
+<rect x="330" y="46" width="140" height="32" fill="#F6EEDF" stroke="#8A6A3A" stroke-width="2.5"/>
+<text x="400" y="69" font-size="16" font-weight="700" fill="#6B4E24" text-anchor="middle">ب ج د</text>
+<text x="440" y="100" font-size="15" fill="#3C5F5B" text-anchor="middle">قبل: القطعة بترتيبها الأصلي</text>
+<rect x="60" y="116" width="780" height="32" rx="10" fill="#E8F1EE" stroke="#0D4644" stroke-width="2.5"/>
+<rect x="330" y="116" width="140" height="32" fill="#DFF0EA" stroke="#1F6F5C" stroke-width="2.5"/>
+<text x="400" y="139" font-size="16" font-weight="700" fill="#1F6F5C" text-anchor="middle">د ج ب</text>
+<text x="440" y="170" font-size="15" fill="#3C5F5B" text-anchor="middle">بعد: نفس القطعة مقلوبة في مكانها</text>
+
+<text x="440" y="222" font-size="18" font-weight="700" fill="#0D4644" text-anchor="middle">التبادل: صبغيان غير متماثلين يتبادلان أجزاء بينهما</text>
+<rect x="60" y="240" width="780" height="28" rx="9" fill="#E8F1EE" stroke="#0D4644" stroke-width="2.5"/>
+<rect x="60" y="280" width="600" height="28" rx="9" fill="#F6EEDF" stroke="#8A6A3A" stroke-width="2.5"/>
+<rect x="620" y="240" width="160" height="28" fill="#F6EEDF" stroke="#8A6A3A" stroke-width="2"/>
+<rect x="620" y="280" width="160" height="28" fill="#E8F1EE" stroke="#0D4644" stroke-width="2"/>
+<path d="M700 268 C 700 274, 700 274, 700 280" stroke="#0D4644" stroke-width="2.5"/>
+<path d="M660 240 C 660 224, 760 224, 760 240" fill="none" stroke="#8A6A3A" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M660 308 C 660 324, 760 324, 760 308" fill="none" stroke="#8A6A3A" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="440" y="350" font-size="15" fill="#3C5F5B" text-anchor="middle">الصبغيان مختلفان في الطول، والجزء اللي اتغير لونه هو اللي اتبادل بينهما</text>
+
+</svg>
