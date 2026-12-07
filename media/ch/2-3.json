@@ -1,0 +1,62 @@
+{
+ "lesson": "ch|1|2",
+ "title": "الدرس الثالث: الكشف عن الكاتيونات",
+ "document_name": "شرح ASCEND — الكشف عن الكاتيونات · كيمياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "معدن الكوفيلّيت (كبريتيد النحاس CuS)",
+   "src": "media/ch/2-3/covellite.jpg",
+   "credit": {
+    "file": "Covellite (GeoDIL number - 1102).jpg",
+    "author": "Darla Sondrol",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Covellite_(GeoDIL_number_-_1102).jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "معدن الكوفيلّيت، وهو كبريتيد النحاس CuS الطبيعي. نفس المركب هو الراسب الأسود اللي بيتكون في المجموعة التانية، وبيفرق عن باقي الكبريتيدات إنه بيذوب في حمض النيتريك الساخن."
+  },
+  {
+   "type": "image",
+   "label": "مسحوق أكسيد الحديد الثالث",
+   "src": "media/ch/2-3/fe2o3.jpg",
+   "credit": {
+    "file": "Iron oxide red b.jpg",
+    "author": "FK1954",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Iron_oxide_red_b.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "مسحوق أكسيد الحديد الثالث Fe₂O₃، ولونه بني محمر واضح. نفس اللون ده هو اللي بيميز راسب هيدروكسيد الحديد الثالث Fe(OH)₃ عن راسب الحديد الثنائي الأبيض المخضر."
+  },
+  {
+   "type": "image",
+   "label": "ألوان اللهب لأملاح مختلفة",
+   "src": "media/ch/2-3/flames.jpg",
+   "credit": {
+    "file": "Coloured flames of methanol solutions of metal salts and compounds.jpg",
+    "author": "Hegelrast",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg",
+    "modification": "مقصوصة: من اليسار 70، ومن أعلى 90، بعرض 1810 وارتفاع 995"
+   },
+   "caption": "ألوان لهب محاليل ميثانول لأملاح مختلفة. كل كاتيون بيدي لون مميز، ومنهم الكالسيوم باللون الأحمر الطوبي، والصوديوم بالأصفر الذهبي، والباريوم بالأخضر التفاحي."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط ست المجموعات التحليلية بالترتيب من اليمين للشمال: المجموعة 1 مع حمض الهيدروكلوريك المخفف (كلوريدات بيضاء: Ag⁺ وHg₂²⁺ وPb²⁺)، والمجموعة 2 مع كبريتيد الهيدروجين في وسط حمضي (كبريتيدات سوداء أو بنية: Cu²⁺ وCd²⁺ وBi³⁺)، والمجموعة 3 مع هيدروكسيد الأمونيوم (هيدروكسيدات بألوان مختلفة: Al³⁺ وFe²⁺ وFe³⁺)، والمجموعة 4 مع كبريتيد الأمونيوم في وسط قاعدي (كبريتيدات ملونة: Zn²⁺ وMn²⁺ وNi²⁺ وCo²⁺)، والمجموعة 5 مع كربونات الأمونيوم (كربونات بيضاء: Ca²⁺ وBa²⁺ وSr²⁺)، والمجموعة 6 الكاتيونات الذائبة Mg²⁺ وNa⁺ وK⁺ وNH₄⁺ اللي مفيش كاشف بيترسبها",
+   "type": "svg"
+  },
+  {
+   "label": "مخطط سلوك الهيدروكسيدات: راسب الألومنيوم الأبيض الجيلاتيني بيذوب في زيادة NaOH لأنه أمفوتيري، وراسب الحديد الثالث البني المحمر ما بيذوبش، وراسب الحديد الثنائي الأبيض المخضر بيتأكسد في الهواء لبني محمر",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيغطي تقسيم الكاتيونات لست مجموعات تحليلية على حسب ذوبان الأملاح، وكاشف كل مجموعة، والمجموعات 1 و2 و3 و5 بالتفصيل، والمجموعتين 4 و6 للعلم بس لأن المنهج بيركز على الأربعة الأولى، وأمفوتيرية هيدروكسيد الألومنيوم، والفرق بين راسبي الحديد الثنائي والثالث، وتأكيد الكالسيوم باختبار اللهب. كل المعادلات مطبوعة نصا في الصفحات مش صور، وكل الصيغ الأيونية معزولة LTR فما بتنعكسش. الأرقام اتعادت مرتين: AgCl = 108 + 35.5 = 143.5، وCuS = 63.5 + 32 = 95.5، وFe(OH)₃ = 56 + 3 × 17 = 107، وCaCO₃ = 40 + 12 + 48 = 100.",
+ "credits_in_pdf": true,
+ "pages": 7
+}
