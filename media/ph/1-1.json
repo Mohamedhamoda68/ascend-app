@@ -30,45 +30,6 @@
   },
   {
    "type": "image",
-   "label": "أميتر تناظري",
-   "src": "media/ph/1-1/ammeter.jpg",
-   "caption": "أميتر تناظري متصل بدايرة: التدريج بالأمبير من 0 إلى 3، والمؤشر واقف على قيمة شدة التيار المار في الدايرة.",
-   "credit": {
-    "file": "Ammeter 3.jpg",
-    "author": "Stephanie cheks",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Ammeter_3.jpg"
-   }
-  },
-  {
-   "type": "image",
-   "label": "بطارية 4.5 فولت مفتوحة",
-   "src": "media/ph/1-1/battery.jpg",
-   "caption": "بطارية 4.5 فولت مفتوحة: ثلاث خلايا جافة 1.5 فولت متصلة على التوالي، فمجموع القوة الدافعة الكهربية 4.5 فولت.",
-   "credit": {
-    "file": "4,5V lantern 3 cell opened-1.jpg",
-    "author": "Lead holder",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:4,5V_lantern_3_cell_opened-1.jpg"
-   }
-  },
-  {
-   "type": "image",
-   "label": "مفتاح حائط",
-   "src": "media/ph/1-1/meftah.jpg",
-   "caption": "مفتاح حائط في وضع التشغيل: بيمرر التيار لما يقفل الدايرة ويقطعه لما يفتحها.",
-   "credit": {
-    "file": "Rocker light switch.jpg",
-    "author": "DemonDays64",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Rocker_light_switch.jpg"
-   }
-  },
-  {
-   "type": "image",
    "label": "قرص سيليكون",
    "src": "media/ph/1-1/silicon.jpg",
    "caption": "قرص سيليكون أحادي البلورة بسطح لامع مقسّم لشبكة مربعات صغيرة، وده الشكل اللي بتتقطع منه شرائح الدواير المتكاملة.",
@@ -95,15 +56,28 @@
   },
   {
    "type": "image",
-   "label": "مقاوم متغير",
-   "src": "media/ph/1-1/potentiometer.jpg",
-   "caption": "مقاوم متغير حقيقي: المحور المعدني بيحرك ذراع جوّه العلبة على مسار المقاومة، والأطراف التلاتة اللي على الجنب هي اللي بتتوصل بالدائرة.",
+   "label": "مفتاح حائط",
+   "src": "media/ph/1-1/meftah.jpg",
+   "caption": "مفتاح حائط في وضع التشغيل: بيمرر التيار لما يقفل الدايرة ويقطعه لما يفتحها.",
    "credit": {
-    "file": "СП3-4a series potentiometer 02.jpg",
-    "author": "Retired electrician",
-    "license": "CC0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%9F3-4a_series_potentiometer_02.jpg"
+    "file": "Rocker light switch.jpg",
+    "author": "DemonDays64",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rocker_light_switch.jpg"
+   }
+  },
+  {
+   "type": "image",
+   "label": "أميتر تناظري",
+   "src": "media/ph/1-1/ammeter.jpg",
+   "caption": "أميتر تناظري متصل بدايرة: التدريج بالأمبير من 0 إلى 3، والمؤشر واقف على قيمة شدة التيار المار في الدايرة.",
+   "credit": {
+    "file": "Ammeter 3.jpg",
+    "author": "Stephanie cheks",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ammeter_3.jpg"
    }
   },
   {
@@ -120,6 +94,19 @@
    }
   },
   {
+   "type": "image",
+   "label": "بطارية 4.5 فولت مفتوحة",
+   "src": "media/ph/1-1/battery.jpg",
+   "caption": "بطارية 4.5 فولت مفتوحة: ثلاث خلايا جافة 1.5 فولت متصلة على التوالي، فمجموع القوة الدافعة الكهربية 4.5 فولت.",
+   "credit": {
+    "file": "4,5V lantern 3 cell opened-1.jpg",
+    "author": "Lead holder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:4,5V_lantern_3_cell_opened-1.jpg"
+   }
+  },
+  {
    "type": "video",
    "label": "مقطع لمبة بتضيء وبتطفي",
    "src": "media/ph/1-1/lamp-circuit.mp4",
@@ -131,32 +118,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Blikaj%C3%ADc%C3%AD_%C5%BE%C3%A1rovka.ogv"
    }
-  },
-  {
-   "type": "image",
-   "label": "سخان كهربي",
-   "src": "media/ph/1-1/radiator.jpg",
-   "caption": "سخان كهربي حقيقي في أوضة: السلك اللي جوّاه مقاومته عالية، فلما يمر فيه تيار بيتحوّل الشغل الكهربي حرارة تطلع من الشبكة العلوية، والقدرة المكتوبة على السخان هي معدل تحويل الطاقة ده.",
-   "credit": {
-    "file": "White electric radiator.jpg",
-    "author": "Santeri Viinamäki",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:White_electric_radiator.jpg"
-   }
-  },
-  {
-   "type": "image",
-   "label": "محمصة بسخانات متوهجة",
-   "src": "media/ph/1-1/toaster.jpg",
-   "caption": "محمصة خبز وسخاناتها متوهجة: الطاقة الكهربية اللي بتتحول هنا حرارة بتتحسب بـ P × t، واللي بتستهلكه في 3 دقايق بيظهر في العداد كجزء من الكيلووات ساعة.",
-   "credit": {
-    "file": "Toaster with filament glowing.JPG",
-    "author": "Meganbeckett27",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Toaster_with_filament_glowing.JPG"
-   }
   }
- ]
+ ],
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5) تحت «أخطاء شائعة»: 8 صور + كليب اللمبة (CC BY-SA 3.0)، كل سطر فيه اسم الملف — المؤلف — الرخصة — لينك الرخصة — مقصوصة/بدون تعديل. الصفحة الخامسة أعيد بناؤها بنفس المحتوى (مفيش HTML مصدري) عشان البوكس يدخل من غير ما عدد الصفحات يزيد.",
+ "pages": 5
 }
