@@ -1,0 +1,81 @@
+{
+ "lesson": "bi|0|3",
+ "title": "الدرس الرابع: الجهاز العضلي وتركيب العضلة",
+ "document_name": "شرح ASCEND — 1-4 الجهاز العضلي وتركيب العضلة · أحياء",
+ "items": [
+  {
+   "type": "image",
+   "label": "مقطع في نسيج عضلي هيكلي",
+   "src": "media/bi/1-4/skel_code.jpg",
+   "credit": {
+    "file": "Skeletal Muscle Tissue.jpg",
+    "author": "Community College Bioscience",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Skeletal_Muscle_Tissue.jpg",
+    "modification": "قص إلى نسبة عرض:ارتفاع 2:1 ثم تصغير لعرض 1600 (1600×800)"
+   },
+   "caption": "ألياف عضلية هيكلية مقطوعة طوليا تحت الميكروسكوب الضوئي. اللي بتشوفه خيوط رفيعة متماسكة مع بعضها هي الألياف (الخلايا) العضلية، وهي الجزء اللي بينفذ أمر الجهاز العصبي بالانقباض والانبساط."
+  },
+  {
+   "type": "image",
+   "label": "ليفة عضلية بتكبير عال",
+   "src": "media/bi/1-4/fiber_code.jpg",
+   "credit": {
+    "file": "Skeletal muscle 400x.jpg",
+    "author": "Alexander G. Cheroske",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skeletal_muscle_400x.jpg",
+    "modification": "قص إلى نسبة عرض:ارتفاع 2:1 ثم تصغير لعرض 1600 (1600×800)"
+   },
+   "caption": "ليفة عضلية واحدة تحت الميكروسكوب، وباين فيها الخطوط العرضية المتكررة. الليفة العضلية هي الخلية العضلية، وفيها جوه اللييفات اللي هنتكلم عنها في آخر الدرس."
+  },
+  {
+   "type": "image",
+   "label": "ألياف عضلية طولية بتكبير أعلى",
+   "src": "media/bi/1-4/stri_code.jpg",
+   "credit": {
+    "file": "Muskel ( 1).jpg",
+    "author": "Rollroboter",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muskel_(_1).jpg",
+    "modification": "قص إلى نسبة عرض:ارتفاع 2:1 ثم تصغير لعرض 1600 (1600×800)"
+   },
+   "caption": "ألياف عضلية طولية بتكبير أعلى: خيوط طويلة رفيعة متماسكة، وباين عليها الخطوط العرضية المتكررة (التخطط) والأنوية على الأطراف. وده اللي بيخلي وصف العضلات إنها خيطية الشكل وصف دقيق تشوفه بعينك تحت الميكروسكوب."
+  },
+  {
+   "type": "image",
+   "label": "مقطع عرضي في عضلة كاملة",
+   "src": "media/bi/1-4/fasc_code.jpg",
+   "credit": {
+    "file": "Muscle Tissue Cross Section Whole Skeletal Muscle (41915835902).jpg",
+    "author": "Berkshire Community College Bioscience Image Library",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Cross_Section_Whole_Skeletal_Muscle_(41915835902).jpg",
+    "modification": "قص إلى نسبة عرض:ارتفاع 2:1 ثم تصغير لعرض 1600 (1600×800)"
+   },
+   "caption": "مقطع عرضي في عضلة هيكلية. الدواير المتجمعة اللي بتشوفها هي حزم عضلية، وكل حزمة عبارة عن مجموعة من الألياف العضلية محاطة بغشاء الحزمة."
+  },
+  {
+   "type": "image",
+   "label": "لييف عضلي تحت الميكروسكوب الإلكتروني",
+   "src": "media/bi/1-4/tem_code.jpg",
+   "credit": {
+    "file": "Human skeletal muscle tissue 1 - TEM.jpg",
+    "author": "Louisa Howard",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg",
+    "modification": "قص إلى نسبة عرض:ارتفاع 2:1 ثم تصغير لعرض 1600 (1600×800)"
+   },
+   "caption": "لييف عضلي تحت الميكروسكوب الإلكتروني. الخطوط الداكنة المتكررة هي خطوط Z، والمسافة بين كل خطين متتاليين هي القطعة العضلية، وبين الخطوط بتشوف الأقراص المضيئة والداكنة بالتبادل."
+  }
+ ],
+ "schematics": [],
+ "note": "الدرس بيشرح الحركة في الإنسان وأجهزة الحركة الثلاثة (الهيكلي والعضلي والعصبي)، وتعريف الجهاز العضلي ووحداته التركيبية والاسم الشائع للعضلات وعددها التقديري 620، ووظيفتي الانقباض العضلي (الانتقال، واستمرار حركة الدم والمحافظة على ضغط الدم بالعضلات الملساء اللاإرادية في جدران الأوعية)، ثم تركيب العضلة الهيكلية: الحزم العضلية والألياف والساركوبالزم والساركوليما، ومكونات اللييفة العضلية (اللييفات من 1000 إلى 2000 مرتبة طوليا، والأنابيب)، والأقراص المضيئة I من الأكتين والداكنة A من الميوسين والمنطقة شبه المضيئة H وخطوط Z والقطعة العضلية Sarcomere، وجداول مصطلحات عربي/إنجليزي، وعشرة أسئلة اختيار من متعدد بإجاباتها وتفسيرها، وسؤالان مقاليان بإجاباتهما، وصندوق مصادر الصور. المحتوى مقصور على أقسام الملف المصدري 6 إلى 10.",
+ "credits_in_pdf": true,
+ "pages": 10
+}
