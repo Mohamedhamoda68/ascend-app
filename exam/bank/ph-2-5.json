@@ -1,0 +1,2875 @@
+{
+ "lesson": "2-5",
+ "title": "الأميتر",
+ "chapter": 2,
+ "archive_lesson_no": 9,
+ "questions": [
+  {
+   "id": "PH-L09-0001",
+   "question": "كلما نقصت قيمة مجزئ التيار المتصل بالجلفانومتر فإن حساسية جهاز الأميتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "تظل كما هي"
+    },
+    {
+     "k": "د",
+     "t": "تزداد ثم تقل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تقليل مجزئ التيار يمرر تيارًا أكبر فيه ويقل تيار الجلفانومتر فيلزم تيار كلي أكبر لنفس الانحراف أي تقل حساسية الأميتر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0002",
+   "question": "النسبة بين مقاومة مجزئ التيار إلى مقاومة الأميتر ككل .......... الواحد.",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أكبر من"
+    },
+    {
+     "k": "ب",
+     "t": "تساوي"
+    },
+    {
+     "k": "ج",
+     "t": "أقل من"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مقاومة الأميتر $R_A = \\frac{R_G R_s}{R_G + R_s} < R_s$ لأنها توازٍ فنسبة مقاومة المجزئ إلى مقاومة الأميتر أكبر من الواحد",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0003",
+   "question": "في الأميتر، إذا قلت قيمة مجزئ التيار المتصل بالجلفانومتر وأُمر بالأميتر نفس التيار، فإن الكمية التي تزداد قيمتها هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عزم اللّي المؤثر على الملفين الزنبركيين بالجلفانومتر"
+    },
+    {
+     "k": "ب",
+     "t": "القوة المغناطيسية المؤثرة على أضلاع ملف الجلفانومتر"
+    },
+    {
+     "k": "ج",
+     "t": "حساسية الأميتر"
+    },
+    {
+     "k": "د",
+     "t": "دقة قياس الأميتر لشدة التيار"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تقليل المجزئ يقلل مقاومة الأميتر $R_A$ فيقل تأثيره على الدائرة عند التوصيل فتزداد دقة قياسه للتيار، بينما تقل حساسيته ويقل التيار المار بالجلفانومتر وعزم اللي والقوة على الملف",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0004",
+   "question": "أميتر وُصل في دائرة كهربية فانحرف مؤشره إلى نهاية تدريجه، ماذا يحدث للجلفانومتر إذا زادت مقاومة مجزئ التيار ومر في الأميتر نفس التيار؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ينحرف مؤشره في الاتجاه العكسي"
+    },
+    {
+     "k": "ب",
+     "t": "تقل حساسيته بدرجة كبيرة"
+    },
+    {
+     "k": "ج",
+     "t": "يمر في ملفه تيار أقل من قراءة نهاية تدريجه"
+    },
+    {
+     "k": "د",
+     "t": "يمر في ملفه تيار أكبر من قراءة نهاية تدريجه"
+    }
+   ],
+   "answer": "د",
+   "explanation": "زيادة مقاومة المجزئ تجعل جزءًا أكبر من التيار يمر في الجلفانومتر وجزءًا أقل في المجزئ فيمر في الملف تيار أكبر من قراءة نهاية التدريج",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0005",
+   "question": "في الأميتر، يكون مدى قياس شدة التيار الكهربي أكبر عندما يتصل الجلفانومتر بمجزئ تيار مقاومته ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ثلث مقاومة الجلفانومتر"
+    },
+    {
+     "k": "ب",
+     "t": "ضعف مقاومة الجلفانومتر"
+    },
+    {
+     "k": "ج",
+     "t": "نصف مقاومة الجلفانومتر"
+    },
+    {
+     "k": "د",
+     "t": "خمس مقاومة الجلفانومتر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مدى الأميتر $I = I_g\\left(1 + \\frac{R_g}{R_s}\\right)$ يزداد كلما قلت مقاومة المجزئ $R_s$ أصغر مقاومة هي خمس مقاومة الجلفانومتر فمدى القياس هو الأكبر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0006",
+   "question": "جلفانومتر ذو ملف متحرك ينحرف مؤشره إلى نهاية تدريجه عندما يمر به تيار (I) وُصل مع ملفه مقاومة 12 Ω على التوازي فانحرف مؤشره إلى خمس تدريجه عند إمرار نفس شدة التيار (I)، فتكون مقاومة ملف الجلفانومتر $(R_g)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "24 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "36 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "48 Ω"
+    },
+    {
+     "k": "د",
+     "t": "60 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تيار الملف $I_g = \\frac{I}{5}$ فتيار المجزئ $\\frac{4I}{5}$ $I_g R_g = I_s R_s \\Rightarrow R_g\\times\\frac{I}{5} = 12\\times\\frac{4I}{5}$ $R_g = 48\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0007",
+   "question": "إذا كانت النسبة بين مقاومة الأميتر ومقاومة الجلفانومتر داخله هي $\\frac{1}{10}$ فإن النسبة بين مقاومة مجزئ التيار إلى مقاومة الجلفانومتر هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{10}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{10}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{99}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{9}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\frac{R_A}{R_g} = \\frac{R_s}{R_g + R_s} = \\frac{1}{10} \\Rightarrow 10R_s = R_g + R_s$ $9R_s = R_g \\Rightarrow \\frac{R_s}{R_g} = \\frac{1}{9}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0008",
+   "question": "جلفانومتر مقاومة ملفه R فإن مقاومة مجزئ التيار التي تجعل حساسية الجلفانومتر تقل إلى الربع هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "R"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{R}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{R}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{R}{4}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية تقل إلى الربع: $I_g = \\frac{I}{4}$ و $I_s = \\frac{3I}{4}$ $R_g I_g = R_s I_s \\Rightarrow R\\times\\frac{I}{4} = R_s\\times\\frac{3I}{4} \\Rightarrow R_s = \\frac{R}{3}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0009",
+   "question": "مجزئ تيار مقاومته 0.1 Ω ينقص حساسية أميتر إلى العُشر، فإن مقاومة المجزئ الذي ينقص حساسية هذا الأميتر إلى الربع تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.2 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.3 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.6 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.9 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المجزئ $0.1\\ \\Omega$ يجعل $I_g = \\frac{I}{10}$ و $I_s = \\frac{9I}{10}$: $R_g = \\frac{0.1\\times 9}{1} = 0.9\\ \\Omega$ للربع: $I_g = \\frac{I}{4}$ و $I_s = \\frac{3I}{4}$ فيكون $R_s = \\frac{R_g}{3} = \\frac{0.9}{3} = 0.3\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0010",
+   "question": "في الشكل المقابل مجزئ تيار يتصل بجلفانومتر عن طريق مفتاح K، عند غلق المفتاح تقل حساسية الجهاز إلى ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "النصف"
+    },
+    {
+     "k": "ب",
+     "t": "الخمس"
+    },
+    {
+     "k": "ج",
+     "t": "السدس"
+    },
+    {
+     "k": "د",
+     "t": "الربع"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{I_g}{I} = \\frac{R_s}{R_g + R_s} = \\frac{0.2R}{R + 0.2R} = \\frac{1}{6}$ فتقل الحساسية إلى السدس",
+   "figure": "figs/ph/09/PH-L09-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0011",
+   "question": "جلفانومتر مقاومته (R) يتصل بمجزئ تيار قيمته $\\left(\\frac{R}{3}\\right)$ عن طريق مفتاح (S) لتكوين أميتر، عندما يمر بالجلفانومتر تيار شدته (I) ينحرف مؤشره كما بالشكل المقابل، فإذا أُغلق المفتاح (S) ومر بالأميتر نفس التيار، فإن مؤشر الجلفانومتر ينحرف للموضع ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "x"
+    },
+    {
+     "k": "ب",
+     "t": "y"
+    },
+    {
+     "k": "ج",
+     "t": "z"
+    },
+    {
+     "k": "د",
+     "t": "k"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "عند غلق المفتاح يمر في الجلفانومتر $\\frac{R_s}{R_g + R_s} = \\frac{R/3}{R + R/3} = \\frac{1}{4}$ من التيار فينحرف المؤشر ربع الانحراف السابق: من $k$ إلى $x$",
+   "figure": "figs/ph/09/PH-L09-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0012",
+   "question": "أميتر يتكون من جلفانومتر ومجزئ تيار مقاومته تساوي مقاومة الجلفانومتر، إذا مر تيار شدته I في الأميتر انحرف مؤشر الجلفانومتر بزاوية θ كما بالشكل المقابل، فإذا قلت مقاومة المجزئ إلى ثلث مقاومة الجلفانومتر مع مرور نفس التيار (I) في الأميتر فإن زاوية انحراف المؤشر عن وضع الصفر تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "θ"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{\\theta}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{\\theta}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{\\theta}{4}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "في البداية $R_s = R_g$ فيمر في الجلفانومتر $\\frac{I}{2}$ فينحرف $\\theta$ بعد التقليل $R_s = \\frac{R_g}{3}$: $I_g = \\frac{R_s}{R_g + R_s}\\,I = \\frac{1/3}{4/3}\\,I = \\frac{I}{4}$ تيار الجلفانومتر صار نصف قيمته الأولى ($\\frac{I}{4}$ بدلًا من $\\frac{I}{2}$) والانحراف يتناسب مع $I_g$ فيصبح الانحراف $\\frac{\\theta}{2}$",
+   "figure": "figs/ph/09/PH-L09-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0013",
+   "question": "أميتر مقاومة الجلفانومتر الموجود به $R_g$، فإذا وُصل بدائرة كهربية مغلقة مر في الجلفانومتر 2% من تيار الدائرة، فإن مقاومة مجزئ التيار تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{R_g}{50}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{R_g}{49}$"
+    },
+    {
+     "k": "ج",
+     "t": "$49 R_g$"
+    },
+    {
+     "k": "د",
+     "t": "$50 R_g$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I_g = 0.02\\,I$ و $I_s = 0.98\\,I$ $R_s = R_g\\,\\frac{I_g}{I_s} = R_g\\,\\frac{0.02}{0.98} = \\frac{R_g}{49}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0014",
+   "question": "جلفانومتر مقاومته 54 Ω إذا وُصل بمجزئ للتيار $R_s$ يمر في الجلفانومتر 0.1 من التيار الكلي، فإن مقدار المقاومة $R_s$ يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4.5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "6 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "8.25 Ω"
+    },
+    {
+     "k": "د",
+     "t": "10 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I_g = 0.1\\,I$ و $I_s = 0.9\\,I$ $R_s = R_g\\,\\frac{I_g}{I_s} = 54\\times\\frac{0.1}{0.9} = 6\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0015",
+   "question": "جلفانومتر مقاومته 36 Ω وُصل مع ملفه مجزئ تيار قيمته 4 Ω ثم وُصل الجهاز الناتج في دائرة كهربية مغلقة، فإن النسبة المئوية للتيار الذي يمر عبر الجلفانومتر إلى التيار الكلي تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8 %"
+    },
+    {
+     "k": "ب",
+     "t": "9 %"
+    },
+    {
+     "k": "ج",
+     "t": "10 %"
+    },
+    {
+     "k": "د",
+     "t": "91 %"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{I_g}{I} = \\frac{R_s}{R_g + R_s} = \\frac{4}{36 + 4} = 0.1 = 10\\%$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0016",
+   "question": "جلفانومتر مقاومة ملفه 0.1 Ω يقرأ عند نهاية تدريجه تيار شدته $I_g$، فإن قيمة مقاومة مجزئ التيار اللازمة لزيادة مدى قياسه بمقدار 10 أمثاله تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.03 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.02 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.01 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.003 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المدى $10$ أمثال: $I = 10\\,I_g \\Rightarrow I_s = 9\\,I_g$ $R_s = \\frac{R_g}{9} = \\frac{0.1}{9} = 0.0111\\approx 0.01\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0017",
+   "question": "جلفانومتر حساس متصل بمفتاح متعدد الطرق يمكنه توصيل الجلفانومتر بأحد المواضع المرقمة (1، 2، 3، 4) لتحويله إلى أميتر، فيكون للأميتر أكبر مدى قياس عند توصيل المفتاح بالموضع ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1"
+    },
+    {
+     "k": "ب",
+     "t": "2"
+    },
+    {
+     "k": "ج",
+     "t": "3"
+    },
+    {
+     "k": "د",
+     "t": "4"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مدى الأميتر يزداد كلما قلت مقاومة المجزئ عند الموضع (4) تتصل مقاومتان $R$ على التوازي فتكون مقاومة المجزئ $\\frac{R}{2}$ وهي أصغر القيم (1) $R$ ، (2) $1.5R$ ، (3) $2R$ ، (4) $0.5R$",
+   "figure": "figs/ph/09/PH-L09-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0018",
+   "question": "جلفانومتر مقاومته 54 Ω ينحرف مؤشره إلى نهاية تدريجه عند مرور تيار شدته 0.01 A خلاله، يراد تعديله لقياس تيار شدته 0.1 A، فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قيمة المجزئ 6 Ω، يوصل على التوالي مع الجلفانومتر"
+    },
+    {
+     "k": "ب",
+     "t": "قيمة المجزئ 3 Ω، يوصل على التوالي مع الجلفانومتر"
+    },
+    {
+     "k": "ج",
+     "t": "قيمة المجزئ 6 Ω، يوصل على التوازي مع الجلفانومتر"
+    },
+    {
+     "k": "د",
+     "t": "قيمة المجزئ 3 Ω، يوصل على التوازي مع الجلفانومتر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التيار الأقصى للملف $0.01\\ A$ والمطلوب قياس $0.1\\ A$ فيمر في المجزئ $0.09\\ A$ $R_s = \\frac{54\\times 0.01}{0.09} = 6\\ \\Omega$ على التوازي مع الجلفانومتر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0019",
+   "question": "في الشكل المقابل جلفانومتر ذو ملف متحرك ينحرف مؤشره بزاوية θ إلى نهاية تدريجه عندما يمر بملفه تيار شدته $(I_g)$، وعند توصيل مجزئ تيار بالجلفانومتر لتحويله إلى أميتر وإمرار نفس شدة التيار $(I_g)$ بالأميتر نقصت زاوية انحراف المؤشر بنسبة 75%، فإن حساسية الجهاز ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زادت بنسبة 75 %"
+    },
+    {
+     "k": "ب",
+     "t": "نقصت بنسبة 75 %"
+    },
+    {
+     "k": "ج",
+     "t": "زادت بنسبة 25 %"
+    },
+    {
+     "k": "د",
+     "t": "نقصت بنسبة 25 %"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عند التوصيل بمجزئ ينقص التيار المار في الجلفانومتر لنفس التيار الكلي، فتقل زاوية الانحراف لنفس التيار الحساسية $= \\frac{\\theta}{I}$ فتقل بنسبة $75\\%$",
+   "figure": "figs/ph/09/PH-L09-0019.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0020",
+   "question": "اتصل جلفانومتر بمجزئ تيار $R_1$ فكان أقصى تيار يقيسه الجهاز (I) كما بالشكل (1) وعندما اتصل نفس الجلفانومتر بمجزئ تيار $R_2$ كان أقصى تيار يقيسه الجهاز (2 I) كما بالشكل (2)، في أي من الشكلين يكون فرق الجهد بين طرفي الجهاز أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "في الشكل (1)"
+    },
+    {
+     "k": "ب",
+     "t": "في الشكل (2)"
+    },
+    {
+     "k": "ج",
+     "t": "متساوي في الشكلين"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أقصى تيار يقيسه الجهاز يعني أن الجلفانومتر عند نهاية تدريجه في الحالتين فيمر به نفس التيار $I_g$ فرق الجهد بين طرفي الجهاز $V = I_g R_g$ ثابت في الشكلين فهو متساوٍ",
+   "figure": "figs/ph/09/PH-L09-0020.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0021",
+   "question": "الشكل المقابل يوضح جلفانومترين متماثلين تم توصيل كل منهما بمجزئ تيار ليتحول إلى أميتر، فإن نسبة أقصى تيار يقيسه الأميترين $\\left(\\frac{I_x}{I_y}\\right)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{4}{7}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{2}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{3}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{7}{4}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I = I_g\\left(1 + \\frac{R_g}{R_s}\\right)$ $I_x = I_g\\left(1 + \\frac{18}{3}\\right) = 7I_g$ و $I_y = I_g\\left(1 + \\frac{18}{6}\\right) = 4I_g$ $\\frac{I_x}{I_y} = \\frac{7}{4}$",
+   "figure": "figs/ph/09/PH-L09-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0022",
+   "question": "جلفانومتر ذو ملف متحرك قراءة نهاية تدريجه 500 μA وينحرف مؤشره إليها عندما يكون فرق الجهد بين طرفيه 0.04 V، فإن مقاومة مجزئ التيار الذي يحوله إلى أميتر يقيس تيارات كهربية أقصى شدة لها 500 mA تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.07 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.035 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.4 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.08 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$R_g = \\frac{V}{I_g} = \\frac{0.04}{500\\times10^{-6}} = 80\\ \\Omega$ $I_s = 500 - 0.5 = 499.5\\ mA$ و $R_s = \\frac{V}{I_s} = \\frac{0.04}{0.4995} = 0.08\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0023",
+   "question": "أميتر ينحرف مؤشره إلى نهاية تدريجه إذا مر به تيار شدته 200 mA وعندما تكون قراءة الأميتر 50 mA يكون فرق الجهد بين طرفيه 0.04 V، فإن قيمة مجزئ التيار الذي يجعله صالحًا لقياس تيارات كهربية أقصاها 2 A تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.089 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.037 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.52 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.41 Ω"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مقاومة الأميتر $R_A = \\frac{V}{I} = \\frac{0.04}{0.05} = 0.8\\ \\Omega$ (ثابتة) المدى الجديد $2\\ A$ يلزم له مقاومة كلية $\\frac{V_{max}}{2}$ حيث $V_{max} = 0.2\\times 0.8 = 0.16\\ V$ فتكون $R_A' = 0.08\\ \\Omega$ مجزئ جديد على التوازي: $\\frac{1}{0.08} = \\frac{1}{0.8} + \\frac{1}{R_s} \\Rightarrow R_s = 0.089\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0024",
+   "question": "جلفانومتر حساس مقاومة ملفه 50 Ω تم تحويله لأميتر، والشكل البياني المقابل يمثل العلاقة بين شدة التيار الكهربي الذي يمر عبر مجزئ التيار $(I_s)$ عند انحراف مؤشر الجلفانومتر إلى نهاية تدريجه ومقلوب قيمة المجزئ $\\left(\\frac{1}{R_s}\\right)$، فإن قراءة نهاية تدريج الجلفانومتر $(I_g)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2 \\times 10^{-3}$ A"
+    },
+    {
+     "k": "ب",
+     "t": "$3 \\times 10^{-2}$ A"
+    },
+    {
+     "k": "ج",
+     "t": "$6 \\times 10^{-3}$ A"
+    },
+    {
+     "k": "د",
+     "t": "$9 \\times 10^{-2}$ A"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$I_s = I_g\\,R_g\\times\\frac{1}{R_s}$ فميل الخط $= I_g R_g = \\frac{1}{10} = 0.1\\ V$ $I_g = \\frac{0.1}{R_g} = \\frac{0.1}{50} = 2\\times10^{-3}\\ A$",
+   "figure": "figs/ph/09/PH-L09-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 46,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0025",
+   "question": "أميتر يتكون من جلفانومتر مقاومته $R_g$ ومقاومة متغيرة $(R_s)$ تعمل كمجزئ تيار، والشكل البياني المقابل يمثل العلاقة بين شدة التيار (I) الذي يقيسه الأميتر ومقلوب مقاومة مجزئ التيار $\\left(\\frac{1}{R_s}\\right)$، فإن مقاومة الجلفانومتر تحسب من العلاقة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$R_g = \\dfrac{L}{M}$"
+    },
+    {
+     "k": "ب",
+     "t": "$R_g = \\dfrac{L}{KM}$"
+    },
+    {
+     "k": "ج",
+     "t": "$R_g = \\dfrac{M}{L}$"
+    },
+    {
+     "k": "د",
+     "t": "$R_g = \\dfrac{L + K}{M}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = I_g + I_s = I_g + I_g R_g\\times\\frac{1}{R_s}$ المقطع على محور $I$ هو $I_g = K$ والميل $= I_g R_g = \\frac{L}{M}$ $R_g = \\frac{L}{M\\,I_g} = \\frac{L}{KM}$",
+   "figure": "figs/ph/09/PH-L09-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0026",
+   "question": "جلفانومتر حساس مقاومة ملفه 6 Ω وُصل بمجزئ تيار $R_s$ لتحويله إلى أميتر ووُصل الأميتر في دائرة كهربية، والشكل البياني المقابل يمثل العلاقة بين قراءة جهاز الأميتر (I) وشدة التيار $(I_g)$ المار بملف الجلفانومتر، فتكون قيمة مجزئ التيار $R_s$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.1 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.03 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.8 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = I_g\\left(1 + \\frac{R_g}{R_s}\\right)$ فميل الخط $\\frac{I}{I_g} = 1 + \\frac{R_g}{R_s}$ من الرسم الميل $= \\frac{8}{4\\times10^{-2}} = 200$ $\\frac{6}{R_s} = 199 \\Rightarrow R_s = 0.03\\ \\Omega$",
+   "figure": "figs/ph/09/PH-L09-0026.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0027",
+   "question": "مجزئ تيار مقاومته $R_s$ تم توصيله مع ثلاثة أجهزة جلفانومتر ذات مقاومات مختلفة كل على حدة لتكوين ثلاثة أميترات x، y، z كما بالأشكال التالية، أي الأشكال البيانية التالية يمثل العلاقة بين شدة التيار الذي يقيسه الأميتر (I) وشدة التيار المار في الجلفانومتر $(I_g)$؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = I_g\\left(1 + \\frac{R_g}{R_s}\\right)$ علاقة خطية بين $I$ و $I_g$ ميلها $1 + \\frac{R_g}{R_s}$ المجزئ واحد فالميل أكبر لأكبر $R_g$: $z\\ (24) > y\\ (14) > x\\ (9)$",
+   "figure": "figs/ph/09/PH-L09-0027.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0028",
+   "question": "جلفانومتر ذو ملف متحرك مقاومة ملفه 100 Ω يدل القسم الواحد من تدريجه على تيار شدته 25 mA، فإذا وصل ملفه بمجزئ للتيار مقاومته 0.05 Ω فإن شدة التيار التي يدل عليها القسم الواحد تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "30.06 A"
+    },
+    {
+     "k": "ب",
+     "t": "40.01 A"
+    },
+    {
+     "k": "ج",
+     "t": "25.02 A"
+    },
+    {
+     "k": "د",
+     "t": "50.025 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I = I_g\\left(1 + \\frac{R_g}{R_s}\\right) = 0.025\\left(1 + \\frac{100}{0.05}\\right) = 0.025\\times 2001 = 50.025\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0029",
+   "question": "جلفانومتر ذو ملف متحرك أقصى زاوية انحراف له من وضع الصفر 80°، فإذا مر به تيار شدته 30 mA كانت زاوية انحرافه عن وضع الصفر 60° فإن: أقصى تيار يمكن أن يقيسه الجهاز إذا وُصل ملفه بمجزئ للتيار مقاومته 0.01 من مقاومة ملفه يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.51 A"
+    },
+    {
+     "k": "ب",
+     "t": "2.12 A"
+    },
+    {
+     "k": "ج",
+     "t": "3.75 A"
+    },
+    {
+     "k": "د",
+     "t": "4.04 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "أقصى تيار للملف $I_g = 0.04\\ A$ و $R_s = 0.01R_g$ $I = I_g\\left(1 + \\frac{R_g}{R_s}\\right) = 0.04\\times(1 + 100) = 4.04\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0030",
+   "question": "جلفانومتر مقاومة ملفه 20 Ω وُصل معه على التوازي مجزئ تيار عبارة عن سلك طوله 20 cm ومقاومته 5 Ω فكان أقصى تيار يقيسه الجهاز 1 A، فإذا استخدم مع نفس الجلفانومتر سلك آخر كمجزئ للتيار من نفس مادة السلك الأول وله نفس مساحة المقطع وطوله نصف طول السلك الأول، فإن أقصى تيار يقيسه الجهاز يصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.2 A"
+    },
+    {
+     "k": "ب",
+     "t": "1.4 A"
+    },
+    {
+     "k": "ج",
+     "t": "1.6 A"
+    },
+    {
+     "k": "د",
+     "t": "1.8 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في الحالة الأولى: $I = I_g\\left(1 + \\frac{20}{5}\\right) = 1 \\Rightarrow I_g = 0.2\\ A$ السلك الجديد له نفس المقطع ونصف الطول فمقاومته $\\frac{5}{2} = 2.5\\ \\Omega$ $I = 0.2\\left(1 + \\frac{20}{2.5}\\right) = 0.2\\times 9 = 1.8\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0031",
+   "question": "جلفانومتر حساس عندما يوصل بمجزئ 1 Ω يقيس تيار أقصاه $8 \\times 10^{-3}$ A وعندما يوصل بمجزئ 0.1 Ω يقيس تيار أقصاه $71 \\times 10^{-3}$ A، فإن: (1) مقاومة ملف الجلفانومتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "7 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "9 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "11 Ω"
+    },
+    {
+     "k": "د",
+     "t": "15 Ω"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$I_1 = I_g\\left(1 + \\frac{R_g}{1}\\right)$ و $I_2 = I_g\\left(1 + \\frac{R_g}{0.1}\\right)$ $\\frac{71}{8} = \\frac{1 + 10R_g}{1 + R_g} \\Rightarrow 71 + 71R_g = 8 + 80R_g$ $R_g = 7\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0032",
+   "question": "جلفانومتر حساس عندما يوصل بمجزئ 1 Ω يقيس تيار أقصاه $8 \\times 10^{-3}$ A وعندما يوصل بمجزئ 0.1 Ω يقيس تيار أقصاه $71 \\times 10^{-3}$ A، فإن: (2) أقصى تيار يتحمله ملف الجلفانومتر يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1 \\times 10^{-3}$ A"
+    },
+    {
+     "k": "ب",
+     "t": "$2 \\times 10^{-3}$ A"
+    },
+    {
+     "k": "ج",
+     "t": "$3 \\times 10^{-3}$ A"
+    },
+    {
+     "k": "د",
+     "t": "$4 \\times 10^{-3}$ A"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$I_g = \\frac{I_1}{1 + R_g} = \\frac{8\\times10^{-3}}{1 + 7} = 10^{-3}\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0033",
+   "question": "الدائرة الكهربية المقابلة تتكون من بطارية $V_B$ مقاومتها الداخلية 1 Ω تتصل بمقاومة ثابتة 15 Ω وجلفانومتر مقاومة ملفه 20 Ω، فإن النسبة بين شدتي التيار المار في الدائرة الكهربية قبل وبعد توصيل ملف الجلفانومتر بمجزئ تيار قيمته 5 Ω تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{5}{9}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{9}{5}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{4}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{3}{4}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "قبل التوصيل: $R_t = 1 + 15 + 20 = 36\\ \\Omega$ بعد التوصيل: $R_{par} = \\frac{20\\times 5}{25} = 4\\ \\Omega$ فيكون $R_t = 1 + 15 + 4 = 20\\ \\Omega$ النسبة بين التيارين عكس النسبة بين المقاومتين: $\\frac{I_1}{I_2} = \\frac{R_{t2}}{R_{t1}} = \\frac{20}{36} = \\frac{5}{9}$",
+   "figure": "figs/ph/09/PH-L09-0033.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0034",
+   "question": "جلفانومتر مقاومة ملفه 10 Ω وأقصى تيار يمكن قياسه بواسطته 40 mA وصل بمجزئ للتيار $(R_s)$ ثم وُصل في دائرة كهربية تحتوي على مقاومة 8 Ω وعمود كهربي قوته الدافعة 1.5 V مهمل المقاومة الداخلية، وعند غلق الدائرة انحرف مؤشر الجلفانومتر إلى $\\frac{3}{4}$ تدريجه، فإن قيمة مجزئ التيار تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "7.6 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "5 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "2.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.3 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$I_g = \\frac{3}{4}\\times 40 = 30\\ mA$ $R_A = \\frac{10R_s}{10 + R_s}$ و $I = \\frac{1.5}{8 + R_A}$ و $I_g = I\\,\\frac{R_s}{10 + R_s}$ بالتعويض بـ $R_s = 2.5\\ \\Omega$: $R_A = 2$ و $I = 0.15\\ A$ و $I_g = 0.15\\times\\frac{2.5}{12.5} = 30\\ mA$ ✓",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0035",
+   "question": "في الشكل المقابل جلفانومتر يمكن أن يتصل بأحد مجزئي التيار أو كليهما، عند غلق المفتاح $K_1$ فقط تقل حساسية الجهاز للربع ويصبح صالح لقياس تيار شدته 0.5 A، فإن: (1) أقصى تيار يمكن قياسه عند غلق المفتاح $K_2$ فقط يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.45 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.31 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.25 A"
+    },
+    {
+     "k": "د",
+     "t": "0.17 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عند غلق $K_1$: $I_g = \\frac{I}{4} \\Rightarrow \\frac{2}{R_g + 2} = \\frac{1}{4} \\Rightarrow R_g = 6\\ \\Omega$ أقصى تيار للملف $I_g = \\frac{0.5}{4} = 0.125\\ A$ عند $K_2$: $\\frac{I_g}{I} = \\frac{4}{6 + 4} = 0.4 \\Rightarrow I = \\frac{0.125}{0.4} = 0.31\\ A$",
+   "figure": "figs/ph/09/PH-L09-0035.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0036",
+   "question": "في الشكل المقابل جلفانومتر يمكن أن يتصل بأحد مجزئي التيار أو كليهما، عند غلق المفتاح $K_1$ فقط تقل حساسية الجهاز للربع ويصبح صالح لقياس تيار شدته 0.5 A، فإن: (2) أقصى تيار يمكن قياسه عند غلق المفتاحين $K_1$، $K_2$ معًا يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.38 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.43 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.52 A"
+    },
+    {
+     "k": "د",
+     "t": "0.69 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند غلق المفتاحين المجزئان على التوازي: $R_s = \\frac{2\\times 4}{6} = \\frac{4}{3}\\ \\Omega$ $\\frac{I_g}{I} = \\frac{4/3}{6 + 4/3} = \\frac{4}{22}$ $I = 0.125\\times\\frac{22}{4} = 0.69\\ A$",
+   "figure": "figs/ph/09/PH-L09-0036.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0037",
+   "question": "جلفانومتر يتصل بمفتاح ذي طريقين (K) كما بالشكل المقابل، عندما يكون المفتاح في الوضع (1) يمر 90% من التيار الكلي في المجزئ $(R_s)_1$ وعندما يكون المفتاح في الوضع (2) يمر 99% من التيار الكلي في المجزئ $(R_s)_2$، فإن النسبة بين مقاومتي المجزئين $\\frac{(R_s)_1}{(R_s)_2}$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "10"
+    },
+    {
+     "k": "ب",
+     "t": "11"
+    },
+    {
+     "k": "ج",
+     "t": "9"
+    },
+    {
+     "k": "د",
+     "t": "99"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "في الوضع (1): $I_g = 0.1I$ و $I_s = 0.9I$ فـ $(R_s)_1 = R_g\\,\\frac{0.1}{0.9} = \\frac{R_g}{9}$ في الوضع (2): $(R_s)_2 = R_g\\,\\frac{0.01}{0.99} = \\frac{R_g}{99}$ $\\frac{(R_s)_1}{(R_s)_2} = \\frac{99}{9} = 11$",
+   "figure": "figs/ph/09/PH-L09-0037.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 61,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0038",
+   "question": "جلفانومتر مقاومة ملفه 250 Ω وأقصى شدة تيار يمكن أن يقيسها 0.1 A وُصلت معه عدة مقاومات لتكوين جهاز أميتر كما بالشكل المقابل، عند وضع الزالق عند الموضع (x) تكون أقصى قراءة للجهاز 10 A، فإن أقصى قراءة للجهاز بعد نقل الزالق إلى الموضع (y) هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 A"
+    },
+    {
+     "k": "ب",
+     "t": "30 A"
+    },
+    {
+     "k": "ج",
+     "t": "40 A"
+    },
+    {
+     "k": "د",
+     "t": "50 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند الموضع $x$ يكون المجزئ $2 + R$ والجلفانومتر مع $740\\ \\Omega$ على التوالي: $(250 + 740)\\times 0.1 = (2 + R)\\times 9.9 \\Rightarrow R = 8\\ \\Omega$ عند الموضع $y$ يصير المجزئ $2\\ \\Omega$ والفرع الآخر $250 + 740 + 8 = 998\\ \\Omega$ $I_s = \\frac{998\\times 0.1}{2} = 49.9\\ A$ و $I = 49.9 + 0.1 = 50\\ A$",
+   "figure": "figs/ph/09/PH-L09-0038.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0039",
+   "question": "دائرة كهربية مكونة من بطارية مهملة المقاومة الداخلية ومقاومة ثابتة 350 Ω وجلفانومتر يتصل على التوازي بمجزئ مقاومته 20 Ω فإذا استبدل المجزئ بآخر مقاومته 30 Ω لزم تغيير المقاومة الثابتة بأخرى 450 Ω حتى يظل انحراف مؤشر الجلفانومتر ثابت، فإن مقاومة الجلفانومتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "40 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "60 Ω"
+    },
+    {
+     "k": "د",
+     "t": "80 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يبقى انحراف المؤشر ثابتًا أي يبقى $I_g$ ثابتًا في الحالتين $I_g = \\frac{V}{350 + \\frac{20R_g}{R_g + 20}}\\times\\frac{20}{R_g + 20} = \\frac{V}{450 + \\frac{30R_g}{R_g + 30}}\\times\\frac{30}{R_g + 30}$ بالتجربة $R_g = 40\\ \\Omega$ تحقق المعادلة: كلاهما $\\frac{V}{1090}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 63,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0040",
+   "question": "أربعة جلفانومترات متماثلة مقاومة كل منها $R_g$ وكل منها متصل بمقاومة أو عدة مقاومات كما بالأشكال التالية، فأي من الفولتميترات الآتية يتحمل فرق جهد أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أقصى جهد على الفولتميتر $V = I_g\\,R_{eq}$ حيث $I_g$ أقصى تيار للملف (أ) $11R_g$ ، (ب) $111R_g$ ، (د) $102R_g$ (ج) المجزئ $R_g$ على التوازي مع الملف يمرر نفس تيار الملف فيمر $2I_g$ في مقاومة $100R_g$: $V = 200I_gR_g + I_gR_g = 201I_gR_g$ (الأكبر)",
+   "figure": "figs/ph/09/PH-L09-0040.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 68,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0041",
+   "question": "جلفانومتر مقاومة ملفه 5 Ω يقيس تيار أقصى شدة له 20 mA، فإن: (1) أقصى تيار يمكن أن يقيسه الجلفانومتر إذا وُصل بمجزئ تيار مقاومته 0.1 Ω يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.96 A"
+    },
+    {
+     "k": "ب",
+     "t": "1.02 A"
+    },
+    {
+     "k": "ج",
+     "t": "3.16 A"
+    },
+    {
+     "k": "د",
+     "t": "4.05 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = I_g\\left(1 + \\frac{R_g}{R_s}\\right) = 0.02\\left(1 + \\frac{5}{0.1}\\right) = 0.02\\times 51 = 1.02\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 87,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0042",
+   "question": "جلفانومتر ذو ملف متحرك مقاومة ملفه 18 Ω، فإن: (1) قيمة مقاومة مجزئ التيار التي تسمح بمرور $\\frac{1}{3}$ التيار الكلي في ملف الجلفانومتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "6 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "9 Ω"
+    },
+    {
+     "k": "د",
+     "t": "12 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التيار الكلي $I$ فيمر في الملف $\\frac{I}{3}$ وفي المجزئ $\\frac{2I}{3}$ $R_s = R_g\\,\\frac{I_g}{I_s} = 18\\times\\frac{1/3}{2/3} = 9\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 89,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0043",
+   "question": "جلفانومتر ذو ملف متحرك عند توصيله بمجزئ للتيار قيمته 0.5 Ω يصبح صالحًا لقياس تيار أقصاه 0.11 A وعند توصيله بمضاعف جهد قيمته 245 Ω يصبح صالحًا لقياس فرق جهد أقصاه 2.5 V، فإن: (1) أقصى تيار يتحمله ملف الجلفانومتر $(I_g)$ يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.25 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.01 A"
+    },
+    {
+     "k": "د",
+     "t": "0.005 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كجلفانومتر مع مجزئ: $0.11 = I_g\\left(1 + \\frac{R_g}{0.5}\\right)$ وكفولتميتر: $2.5 = I_g\\,(R_g + 245)$ بالقسمة: $\\frac{1 + 2R_g}{R_g + 245} = 0.044 \\Rightarrow R_g = 5\\ \\Omega$ $I_g = \\frac{2.5}{5 + 245} = 0.01\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 91,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0044",
+   "question": "جلفانومتر ذو ملف متحرك عند توصيله بمجزئ للتيار قيمته 0.5 Ω يصبح صالحًا لقياس تيار أقصاه 0.11 A وعند توصيله بمضاعف جهد قيمته 245 Ω يصبح صالحًا لقياس فرق جهد أقصاه 2.5 V، فإن: (2) مقاومة الجلفانومتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "3 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "2.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "1.5 Ω"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "من حل المعادلتين السابقتين $R_g = 5\\ \\Omega$ تحقق: $0.01\\times\\left(1 + \\frac{5}{0.5}\\right) = 0.11\\ A$ و $0.01\\times 250 = 2.5\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 92,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0045",
+   "question": "جهاز قياس كهربي xy يتكون من جلفانومتر ومضاعف جهد $(R_m)$ ومجزئ تيار $(R_s)$ ومفتاحين $K_1$، $K_2$ كما بالشكل المقابل، عندما يكون المفتاحان مفتوحين تقل حساسية الجهاز لقياس فرق الجهد إلى الربع، وعندما يكون المفتاحان مغلقان تقل حساسية الجهاز لقياس شدة التيار إلى الربع، فإن النسبة $\\left(\\frac{R_m}{R_s}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3"
+    },
+    {
+     "k": "ب",
+     "t": "4"
+    },
+    {
+     "k": "ج",
+     "t": "9"
+    },
+    {
+     "k": "د",
+     "t": "16"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية للجهد تقل للربع: $R_g + R_m = 4R_g \\Rightarrow R_m = 3R_g$ الحساسية للتيار تقل للربع: $\\frac{R_s}{R_g + R_s} = \\frac{1}{4} \\Rightarrow R_s = \\frac{R_g}{3}$ $\\frac{R_m}{R_s} = \\frac{3R_g}{R_g/3} = 9$",
+   "figure": "figs/ph/09/PH-L09-0045.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 100,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0046",
+   "question": "دائرة كهربية تحتوي على عمود كهربي قوته الدافعة الكهربية 10 V ومقاومته الداخلية مهملة، وُصل بمقاومتين 16 Ω، 40 Ω على التوالي وعندما وُصل فولتميتر على التوازي مع المقاومة 40 Ω انحرف مؤشره إلى 6 V: (2) إذا كانت أقصى قراءة للفولتميتر 7.5 V، فإن قيمة مقاومة مجزئ التيار التي تعمل على تحويله إلى أميتر يقيس تيار أقصاه 5 A تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.6 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "1.54 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "2.17 Ω"
+    },
+    {
+     "k": "د",
+     "t": "3.72 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أقصى قراءة للفولتميتر $7.5\\ V$ فأقصى تيار لملفه $I_g = \\frac{7.5}{60} = 0.125\\ A$ لتحويله إلى أميتر يقيس $5\\ A$: $I_s = 5 - 0.125 = 4.875\\ A$ $R_s = \\frac{I_g R_g}{I_s} = \\frac{0.125\\times 60}{4.875} = 1.54\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 104,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0047",
+   "question": "في الشكل المقابل، لتحويل الجلفانومتر إلى فولتميتر يقيس أكبر فرق جهد ممكن يجب أن يتم غلق المفتاحين ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$K_1$، $K_4$"
+    },
+    {
+     "k": "ب",
+     "t": "$K_1$، $K_3$"
+    },
+    {
+     "k": "ج",
+     "t": "$K_3$، $K_4$"
+    },
+    {
+     "k": "د",
+     "t": "$K_2$، $K_4$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المفتاح $K_1$ يقصر المضاعفات إذا أُغلق، فيجب أن يبقى مفتوحًا، وغلق $K_2$ و $K_3$ معًا يجعل المضاعفين على التوازي فتقل مقاومتهما أكبر مضاعف هو $1000R_g$ بغلق $K_3$ وحده وغلق $K_4$ يضيف مجزئًا $0.2R_g$ على التوازي مع الملف فيمرر تيارًا أكبر ويزيد أقصى جهد يمكن قياسه (حوالي ستة أمثال) فيكون الغلق $K_4$ و $K_3$",
+   "figure": "figs/ph/09/PH-L09-0047.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 107,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0048",
+   "question": "جلفانومتر حساس مقاومة ملفه $15\\ \\Omega$ تم توصيله بمجزئات تيار مختلفة لتحويله إلى أميتر ذو مدى مختلف فى كل مرة، أى شكل من الأشكال التالية يمثل الأميتر الذى له أكبر مدى قياس ؟ (تجريبى / مايو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أكبر مدى قياس عند أقل مقاومة لمجزئ التيار. (ب) ثلاث مقاومات $5\\ \\Omega$ على التوازى : $\\frac{5}{3}\\ \\Omega$ وهى الأقل.",
+   "figure": "figs/ph/09/PH-L09-0048.png",
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0049",
+   "question": "يمثل الشكل البيانى المقابل العلاقة بين أقصى شدة تيار كهربى مقاسة بواسطة الأميتر ومقلوب مقاومة مجزئ التيار، فإن أقصى فرق جهد بين طرفى مجزئ التيار يساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.1 V"
+    },
+    {
+     "k": "ب",
+     "t": "0.8 V"
+    },
+    {
+     "k": "ج",
+     "t": "1.2 V"
+    },
+    {
+     "k": "د",
+     "t": "1 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = I_g + \\frac{I_g R_g}{R_s}$ فالميل $= I_g R_g = V_g$ (فرق الجهد بين طرفى المجزئ). $slope = \\frac{(100 - 20) \\times 10^{-3}}{10 \\times 10^{-2}} = 0.8\\ V$",
+   "figure": "figs/ph/09/PH-L09-0049.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0050",
+   "question": "يمثل الشكل البيانى المقابل العلاقة بين أقصى شدة تيار كهربى مُقاسة بواسطة أميتر ومقلوب مقاومة مجزئ التيار، فإن مقاومة الجلفانومتر $(R_g)$ تساوى .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$20\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$40\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$80\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$100\\ \\Omega$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الجزء المقطوع : $I_g = 20\\ mA$ ، الميل $= I_g R_g = 0.8\\ V$ $R_g = \\frac{0.8}{20 \\times 10^{-3}} = 40\\ \\Omega$",
+   "figure": "figs/ph/09/PH-L09-0050.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0052",
+   "question": "جلفانومتر مقاومة ملفه $R_g$ وأقصى تيار يقيسه $I_g$ وعند استخدام مجزئ تيار R أصبح أكبر تيار يمكن قياسه $4 I_g$، فعند استبدال المجزئ بآخر قيمته 3 R يصبح أكبر تيار يمكن قياسه يساوى .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5 I_g$"
+    },
+    {
+     "k": "ب",
+     "t": "$3 I_g$"
+    },
+    {
+     "k": "ج",
+     "t": "$2.5 I_g$"
+    },
+    {
+     "k": "د",
+     "t": "$2 I_g$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مع R : $I_s = 3 I_g$ فإن $R = \\frac{R_g}{3}$ مع 3R $= R_g$ : $I_s = I_g$ ، $I = 2 I_g$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0053",
+   "question": "يعبر الشكلان البيانيان عن العلاقة بين أقصى شدة تيار يمكن قياسه فى جهازى أميتر مختلفين ومقلوب قيمة مقاومة متغيرة $(\\frac{1}{R_s})$ تمثل مجزئ التيار فى كل منهما، فتكون النسبة بين مقاومة الجلفانومتر فى الأميتر الأول ومقاومة الجلفانومتر فى الأميتر الثانى $(\\frac{(R_g)_1}{(R_g)_2})$ تساوى .......... (دور ثان ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{3}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{2}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = I_g + I_g R_g \\frac{1}{R_s}$ : الجزء المقطوع $I_g$ والميل $I_g R_g$ (1) : $I_g = 0.5$ ، الميل $= \\frac{1.5 - 0.5}{0.1} = 10$ ، $(R_g)_1 = 20\\ \\Omega$ (2) : $I_g = 0.6$ ، الميل $= \\frac{1.8 - 0.6}{0.2} = 6$ ، $(R_g)_2 = 10\\ \\Omega$ $\\frac{(R_g)_1}{(R_g)_2} = \\frac{2}{1}$",
+   "figure": "figs/ph/09/PH-L09-0053.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثان 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0054",
+   "question": "فى الشكل المقابل إذا تم تغيير قيمة مجزئ التيار بحيث تزداد حساسية الجهاز مع إمرار نفس التيار (I)، أى النسب التالية تزداد ؟ (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{I_g}{I_s}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{V_g}{V_s}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{R_g}{R_t}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{R_g}{R_s}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تزداد الحساسية بزيادة $R_s$ فيقل التيار المار فى المجزئ ويزداد فى الجلفانومتر. فتزداد النسبة $\\frac{I_g}{I_s}$",
+   "figure": "figs/ph/09/PH-L09-0054.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0055",
+   "question": "يسجل الجدول المقابل قيم مختلفة لمقاومة مجزئ التيار $R_s$ التى تم توصيل كل منها على حدة مع نفس الجلفانومتر للحصول على أميتر تيار مستمر فى كل حالة من الحالات Z ، Y ، X ، W، ما الترتيب الصحيح لهذه الحالات وفقًا لحساسية الجهاز ؟ (دور ثان ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$Y > W > X > Z$"
+    },
+    {
+     "k": "ب",
+     "t": "$X > Z > W > Y$"
+    },
+    {
+     "k": "ج",
+     "t": "$Y > W > Z > X$"
+    },
+    {
+     "k": "د",
+     "t": "$W > Y > Z > X$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كلما زادت مقاومة المجزئ زادت حساسية الأميتر. $Y (40) > W (20) > Z (10) > X (5)$",
+   "figure": "figs/ph/09/PH-L09-0055.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثان 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0056",
+   "question": "وصل جلفانومتر مقاومته $(R_g)$ بمجزئ تيار قيمته $(\\frac{1}{2} R_g)$، ثم أعيد توصيل الجلفانومتر مرة أخرى بمجزئ تيار قيمته $(\\frac{1}{4} R_g)$، فإن النسبة بين حساسية الأميتر فى الحالة الأولى إلى حساسية الأميتر فى الحالة الثانية تساوى .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{5}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{3}{5}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{1}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{5}{3}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الحساسية تتناسب مع $\\frac{I_g}{I} = \\frac{R_s}{R_s + R_g}$ الأولى : $\\frac{0.5}{1.5} = \\frac{1}{3}$ ، الثانية : $\\frac{0.25}{1.25} = \\frac{1}{5}$ النسبة $= \\frac{1}{3} \\div \\frac{1}{5} = \\frac{5}{3}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0057",
+   "question": "جلفانومتر مقاومته $60\\ \\Omega$، فإن قيمة مجزئ التيار التى تجعل حساسية الجهاز تقل إلى السدس تساوى .......... (دور ثان ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$24\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$6\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$3\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$12\\ \\Omega$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I = 6 I_g$ $R_s = \\frac{I_g R_g}{I - I_g} = \\frac{60}{5} = 12\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثان 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0058",
+   "question": "ميكروأميتر مقاومة ملفه $100\\ \\Omega$ وأقصى تيار يقيسه ملفه $100\\ \\mu A$، فإنه يمكن زيادة مدى قياسه إلى 0.1 A عن طريق توصيله بمجزئ تيار قيمته .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$0.5\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$0.1\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$0.05\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$0.01\\ \\Omega$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_s = \\frac{I_g R_g}{I - I_g} = \\frac{10^{-4} \\times 100}{0.1 - 10^{-4}} \\approx 0.1\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0059",
+   "question": "يمثل الشكل البيانى العلاقة بين أقصى مدى قياس لجهازى أميتر (I) ومقلوب قيمة مجزئ التيار $(\\frac{1}{R_s})$ الذى يوصل مع ملف الجلفانومتر فى كل منهما، فإن النسبة بين مقاومتى الجلفانومترين $\\frac{(R_g)_1}{(R_g)_2}$ تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{1}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{3}{1}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I = I_g + V_g \\frac{1}{R_s}$ : الجزء المقطوع $I_g$ واحد للجهازين، والميل $= I_g R_g$ $\\frac{(R_g)_1}{(R_g)_2} = \\frac{\\tan 60}{\\tan 30} = \\frac{3}{1}$",
+   "figure": "figs/ph/09/PH-L09-0059.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0060",
+   "question": "أميتر مقاومته (R) يتكون من جلفانومتر مقاومته $45\\ \\Omega$ ومجزئ تيار $(R_s)$، فإذا كان التيار المار فى الجلفانومتر يمثل $\\frac{1}{5}$ التيار المار فى المجزئ، فما مقاومة الأميتر (R) ؟ (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$9\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$7.5\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$10\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$15\\ \\Omega$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I_g = \\frac{1}{5} I_s$ فإن $R_s = \\frac{I_g R_g}{I_s} = \\frac{45}{5} = 9\\ \\Omega$ $R = \\frac{45 \\times 9}{45 + 9} = 7.5\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0061",
+   "question": "أميتر يتكون من جلفانومتر مقاومته $(R_g)$ وقراءة نهاية تدريجه $(I_g)$ ومقاومة متغيرة $(R_s)$ تعمل كمجزئ تيار، والشكل البيانى المقابل يمثل العلاقة بين أقصى شدة تيار (I) يقيسه الأميتر ومقلوب مقاومة مجزئ التيار $(\\frac{1}{R_s})$، ما فرق الجهد بين طرفى الجلفانومتر عندما ينحرف مؤشره إلى نهاية التدريج ؟ (دور ثان ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 V"
+    },
+    {
+     "k": "ب",
+     "t": "5000 V"
+    },
+    {
+     "k": "ج",
+     "t": "5 V"
+    },
+    {
+     "k": "د",
+     "t": "$5 \\times 10^{-3}\\ V$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "فرق الجهد بين طرفى الجلفانومتر $= I_g R_g$ = ميل الخط. $slope = \\frac{(40 - 10) \\times 10^{-3}}{6 \\times 10^{-3}} = 5\\ V$",
+   "figure": "figs/ph/09/PH-L09-0061.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثان 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L09-0062",
+   "question": "جهاز أميتر ذو ملف متحرك متعدد المدى وذلك عن طريق دمج عدة مجزئات تيار يتم تبديلها بواسطة مفتاح متعدد الأقطاب وذلك مع ملف الجلفانومتر، ويوضح الجدول أقصى تيار يمكن للأميتر قياسه عند دمج كل مجزئ على حدة مع ملف الجلفانومتر : المجزئ $R_1$ : $1.5\\ I_g$ ، المجزئ $R_2$ : $2.5\\ I_g$ ، المجزئ $R_3$ : $3.5\\ I_g$ ، المجزئ $R_4$ : $4.5\\ I_g$ أى العلاقات التالية تساوى ($\\frac{3}{1}$) ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{R_1}{R_2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{R_2}{R_4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{R_2}{R_3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{R_1}{R_4}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$R_s = \\frac{R_g}{n - 1}$ حيث $n = \\frac{I}{I_g}$ $R_1 = 2R_g$ ، $R_2 = \\frac{R_g}{1.5}$ ، $\\frac{R_1}{R_2} = 2 \\times 1.5 = 3$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  }
+ ]
+}

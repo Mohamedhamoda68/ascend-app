@@ -1,0 +1,2170 @@
+{
+ "lesson": "2-4",
+ "title": "الجلفانومتر",
+ "chapter": 2,
+ "archive_lesson_no": 8,
+ "questions": [
+  {
+   "id": "PH-L08-0001",
+   "question": "الشكل المقابل يعبر عن التركيب الداخلي لجلفانومتر ذو ملف متحرك، فإن المكون المصنوع من العقيق لتقليل الاحتكاك أثناء حركة الملف هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المكون (1)"
+    },
+    {
+     "k": "ب",
+     "t": "المكون (2)"
+    },
+    {
+     "k": "ج",
+     "t": "المكون (3)"
+    },
+    {
+     "k": "د",
+     "t": "المكون (4)"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المكوّن المصنوع من العقيق يوضع عند طرفي محور الملف (محمل) ليقلل الاحتكاك أثناء الدوران هو الجزء رقم ④",
+   "figure": "figs/ph/08/PH-L08-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0002",
+   "question": "الشكل المقابل يعبر عن التركيب الداخلي لجلفانومتر ذو ملف متحرك، فإن المكون المصنوع من النحاس هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المكون (1)"
+    },
+    {
+     "k": "ب",
+     "t": "المكون (2)"
+    },
+    {
+     "k": "ج",
+     "t": "المكون (3)"
+    },
+    {
+     "k": "د",
+     "t": "المكون (4)"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الملف المتحرك مصنوع من النحاس (موصل جيد وخفيف) وهو الجزء رقم ①",
+   "figure": "figs/ph/08/PH-L08-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0003",
+   "question": "أي الأشكال الآتية يمثل تدريج جلفانومتر حساس يمكن استخدامه لتحديد اتجاه التيار الكهربي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لتحديد اتجاه التيار يلزم تدريج صفره في المنتصف حتى ينحرف المؤشر يمينًا أو يسارًا (ب) صفره في المنتصف وتدريجه منتظم ($6$ ، $3$ ، $0$ ، $3$ ، $6$)، أما (أ) فتدريجه غير منتظم",
+   "figure": "figs/ph/08/PH-L08-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0004",
+   "question": "عزم الازدواج المغناطيسي المؤثر على ملف الجلفانومتر نتيجة مرور تيار كهربي فيه دائمًا يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "BIAN sin 0"
+    },
+    {
+     "k": "ب",
+     "t": "BIAN sin 45"
+    },
+    {
+     "k": "ج",
+     "t": "BIAN sin 90"
+    },
+    {
+     "k": "د",
+     "t": "BIAN sin 30"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المجال في الجلفانومتر ذي الملف المتحرك نصف قطري فالملف يصنع دائمًا زاوية $90^\\circ$ مع خطوطه $\\tau = BIAN\\sin 90^\\circ$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0005",
+   "question": "محصلة عزم الازدواج المؤثر على ملف الجلفانومتر عندما يستقر مؤشره أمام قراءة معينة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "BIAN"
+    },
+    {
+     "k": "ب",
+     "t": "2 BIAN"
+    },
+    {
+     "k": "ج",
+     "t": "2 BIAN sin θ"
+    },
+    {
+     "k": "د",
+     "t": "صفر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند استقرار المؤشر يتزن عزم الازدواج المغناطيسي مع عزم اللي في الملف الزنبركي فالمحصلة تساوي صفرًا",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0006",
+   "question": "عند إمرار تيار كهربي في ملف الجلفانومتر الحساس يستغرق مؤشره فترة t لينحرف من وضع الصفر حتى يستقر عند قراءة معينة، ماذا يحدث خلال تلك الفترة لمقدار كل من عزم الازدواج المغناطيسي $(\\tau_1)$ المؤثر على الملف وعزم اللّي $(\\tau_2)$ للملفين الزنبركيين على الترتيب؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\tau_1$: يزداد، $\\tau_2$: ثابت"
+    },
+    {
+     "k": "ب",
+     "t": "$\\tau_1$: يزداد، $\\tau_2$: يزداد"
+    },
+    {
+     "k": "ج",
+     "t": "$\\tau_1$: ثابت، $\\tau_2$: ثابت"
+    },
+    {
+     "k": "د",
+     "t": "$\\tau_1$: ثابت، $\\tau_2$: يزداد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عزم الازدواج المغناطيسي $\\tau_1 = BIAN$ ثابت أثناء الحركة لأن المجال نصف قطري عزم اللي $\\tau_2$ يزداد مع زيادة زاوية الانحراف حتى يساويه",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0007",
+   "question": "عند إمرار تيار كهربي مستمر شدته (I) في ملف جلفانومتر، فإن مقدار عزم الازدواج المؤثر على ملف الجلفانومتر لا يتغير أثناء دورانه، بسبب ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "وجود ملفات زنبركية"
+    },
+    {
+     "k": "ب",
+     "t": "وجود حوامل من العقيق"
+    },
+    {
+     "k": "ج",
+     "t": "وجود مؤشر مصنوع من الألومنيوم"
+    },
+    {
+     "k": "د",
+     "t": "تقعر قطبا المغناطيس مع وجود قلب من الحديد المطاوع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "وجود قطبين مقعرين وقلب من الحديد المطاوع يجعل المجال نصف قطريًا فيصنع المجال دائمًا زاوية $90^\\circ$ مع مستوى الملف أي زاوية $0^\\circ$ مع العمودي، ويظل $\\tau = BIAN$ ثابتًا",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0008",
+   "question": "أي من الأشكال البيانية التالية يعبر عن العلاقة بين الزاوية (θ) التي ينحرف بها مؤشر الجلفانومتر بالنسبة لوضع الصفر وعزم الازدواج (τ) المؤثر على ملف الجلفانومتر والناشئ عن مرور تيار مستمر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\tau = \\kappa\\theta$ حيث $\\kappa$ ثابت اللي للزنبرك فالزاوية تتناسب طرديًا مع عزم الازدواج: خط مستقيم يمر بنقطة الأصل",
+   "figure": "figs/ph/08/PH-L08-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0009",
+   "question": "عند مرور تيار مستمر مناسب الشدة في الجلفانومتر ذو الملف المتحرك، ما الكمية التي يتغير مقدارها من لحظة بدء حركة المؤشر حتى استقراره عند قراءة معينة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عزم الازدواج المغناطيسي المؤثر على الملف"
+    },
+    {
+     "k": "ب",
+     "t": "عزم الازدواج الناشئ عن اللّي في الملفين الزنبركيين"
+    },
+    {
+     "k": "ج",
+     "t": "حساسية الجلفانومتر"
+    },
+    {
+     "k": "د",
+     "t": "الزاوية بين الملف واتجاه الفيض المغناطيسي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عزم الازدواج المغناطيسي ثابت $BIAN$ لأن التيار ثابت والمجال نصف قطري وعزم اللي في الزنبرك يزداد مع زاوية الانحراف حتى يساويه عند الاستقرار والمتغير هو عزم اللي",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0010",
+   "question": "عند مرور تيار كهربي متردد تردده منخفض (1 Hz) في جهاز الجلفانومتر فإن مؤشر الجلفانومتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا ينحرف عن صفر تدريجه"
+    },
+    {
+     "k": "ب",
+     "t": "ينحرف ويستقر عند قيمة معينة"
+    },
+    {
+     "k": "ج",
+     "t": "يتذبذب حول صفر تدريجه"
+    },
+    {
+     "k": "د",
+     "t": "ينحرف إلى نهاية تدريجه"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عند تردد منخفض ($1\\ Hz$) يتغير اتجاه التيار ببطء فيتحرك المؤشر يمينًا ويسارًا فيتذبذب حول صفر التدريج",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0011",
+   "question": "عند مرور تيار كهربي مستمر شدته عالية بملف الجلفانومتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا ينحرف مؤشر الجلفانومتر"
+    },
+    {
+     "k": "ب",
+     "t": "لا ينشأ عزم ازدواج يؤثر على ملف الجلفانومتر"
+    },
+    {
+     "k": "ج",
+     "t": "تتولد حرارة عالية قد تؤدي لتلف الملف"
+    },
+    {
+     "k": "د",
+     "t": "تزداد حساسية الجلفانومتر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التيار العالي يولد حرارة $H = I^2Rt$ قد تتلف الملف",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0012",
+   "question": "إذا انحرف مؤشر الجلفانومتر بزاوية مقدارها 50° عند مرور تيار شدته 500 μA فإن حساسية الجلفانومتر تساوي .......... deg/μA",
+   "options": [
+    {
+     "k": "أ",
+     "t": "550"
+    },
+    {
+     "k": "ب",
+     "t": "450"
+    },
+    {
+     "k": "ج",
+     "t": "0.1"
+    },
+    {
+     "k": "د",
+     "t": "10"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية $= \\frac{\\theta}{I} = \\frac{50}{500} = 0.1\\ deg/\\mu A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0013",
+   "question": "جلفانومتر حساسيته 2 deg/μA، فإذا علمت أن دلالة القسم الواحد 5 μA وأقصى زاوية انحراف لمؤشر الجلفانومتر عن موضع الصفر 50°، فإن عدد أقسام تدريج الجلفانومتر يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 أقسام"
+    },
+    {
+     "k": "ب",
+     "t": "10 أقسام"
+    },
+    {
+     "k": "ج",
+     "t": "20 قسم"
+    },
+    {
+     "k": "د",
+     "t": "25 قسم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أقصى تيار $= \\frac{50}{2} = 25\\ \\mu A$ عدد الأقسام $= \\frac{25}{5} = 5$ أقسام",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0014",
+   "question": "يتكون تدريج جلفانومتر حساس من عشرين قسمًا وينحرف مؤشره إلى منتصف التدريج عند مرور تيار كهربي شدته 0.1 مللي أمبير في ملفه، فإن دلالة القسم الواحد على تدريج الجهاز تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 ميكروأمبير"
+    },
+    {
+     "k": "ب",
+     "t": "10 ميكروأمبير"
+    },
+    {
+     "k": "ج",
+     "t": "5 ميكروأمبير"
+    },
+    {
+     "k": "د",
+     "t": "2 ميكروأمبير"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التيار عند نصف التدريج $0.1\\ mA$ فالتيار الأقصى $0.2\\ mA = 200\\ \\mu A$ دلالة القسم $= \\frac{200}{20} = 10\\ \\mu A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0015",
+   "question": "جلفانومتر ذو ملف متحرك ينحرف مؤشره إلى نصف التدريج عند مرور تيار شدته 200 μA، فإن عدد أقسام تدريج الجلفانومتر إذا علمت أن دلالة القسم الواحد 0.08 mA يساوي .......... أقسام.",
+   "options": [
+    {
+     "k": "أ",
+     "t": "10"
+    },
+    {
+     "k": "ب",
+     "t": "9"
+    },
+    {
+     "k": "ج",
+     "t": "7"
+    },
+    {
+     "k": "د",
+     "t": "5"
+    }
+   ],
+   "answer": "د",
+   "explanation": "نصف التدريج عند $200\\ \\mu A$ فالتيار الأقصى $400\\ \\mu A$ عدد الأقسام $= \\frac{400}{80} = 5$ أقسام",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0016",
+   "question": "الأشكال التالية تعبر عن انحراف مؤشر أربعة أجهزة جلفانومتر حساس عند مرور نفس التيار الكهربي في كل منها، فأي منها يعبر عن جلفانومتر ذو حساسية أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الحساسية $= \\frac{\\theta}{I}$ ولنفس التيار تكون الحساسية أكبر عند أكبر زاوية انحراف أكبر زاوية في (ب) وهي $60^\\circ$",
+   "figure": "figs/ph/08/PH-L08-0016.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0017",
+   "question": "الأشكال التالية تعبر عن انحراف مؤشر أربعة أجهزة جلفانومتر حساس عند مرور تيار كهربي شدته 250 μA في كل منها، فأي من هذه الأجهزة حساسيته تساوي 0.16 deg/μA؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الزاوية المطلوبة $\\theta = S\\,I = 0.16\\times 250 = 40^\\circ$ من وضع الصفر في (د) صفر التدريج في المنتصف والمؤشر عند طرف التدريج، و $80^\\circ$ هي الزاوية الكلية بين الطرفين فتكون $40^\\circ$ من الصفر أما (أ) فالصفر عند الطرف و (ب) $32^\\circ$ و (ج) $16^\\circ$",
+   "figure": "figs/ph/08/PH-L08-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0018",
+   "question": "استُخدم سلكان من النحاس لهما نفس الطول في صناعة ملفي جلفانومترين P، Q، لُف كل سلك حول إطار مربع من الألومنيوم طول ضلعه X، 2X على الترتيب، فإذا تماثل الجلفانومترين في كل من كثافة الفيض المغناطيسي المؤثر على الملف ومعامل مرونة الملفين الزنبركيين، فإن النسبة بين حساسية الجلفانومتر (P) إلى حساسية الجلفانومتر (Q) تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{1}{4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{2}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{1}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الحساسية $\\propto\\frac{NBA}{\\kappa}$ حيث $\\kappa$ معامل مرونة الزنبرك ولا تعتمد على مادة الملف نفسه الجلفانومتران متماثلان في $B$ و $\\kappa$ فتتناسب الحساسية مع $NA$ طول السلك واحد: $N = \\frac{L}{4x}$ للأول و $\\frac{L}{8x}$ للثاني، والمساحة $x^2$ للأول و $4x^2$ للثاني $\\frac{S_P}{S_Q} = \\frac{\\frac{L}{4x}\\times x^2}{\\frac{L}{8x}\\times 4x^2} = \\frac{1}{2}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0019",
+   "question": "ملف جلفانومتر مساحة مقطعه 6 cm² وعدد لفاته 600 لفة معلق في مجال مغناطيسي كثافة فيضه 0.1 T، فإن شدة التيار اللازم لتوليد عزم ازدواج قدره $4.32 \\times 10^{-3}$ N.m تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.01 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.02 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.12 A"
+    },
+    {
+     "k": "د",
+     "t": "0.21 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\tau = NBIA \\Rightarrow I = \\frac{\\tau}{NBA} = \\frac{4.32\\times10^{-3}}{600\\times 0.1\\times 6\\times10^{-4}} = 0.12\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0020",
+   "question": "جلفانومتر حساس عدد لفات ملفه 1200 لفة ومساحة وجه اللفة الواحدة 3 cm² يدور في مجال مغناطيسي منتظم كثافة فيضه 0.01 T، عند إمرار تيار شدته 1 mA في ملف الجلفانومتر انحرف مؤشره عن موضع الصفر بزاوية 30°، فإن عزم اللّي في الملفين الزنبركيين عند استقرار مؤشر الجلفانومتر يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.55 \\times 10^{-6}$ N.m"
+    },
+    {
+     "k": "ب",
+     "t": "$3.6 \\times 10^{-6}$ N.m"
+    },
+    {
+     "k": "ج",
+     "t": "$4.22 \\times 10^{-6}$ N.m"
+    },
+    {
+     "k": "د",
+     "t": "$6.4 \\times 10^{-6}$ N.m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عند الاستقرار يتزن عزم اللي مع عزم الازدواج المغناطيسي: $\\tau = NBIA\\cos\\varphi$ حيث $\\varphi$ الزاوية بين المستوى والمجال المجال نصف قطري فيكون $\\tau = NBIA = 1200\\times 0.01\\times 10^{-3}\\times 3\\times10^{-4} = 3.6\\times10^{-6}\\ N.m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0021",
+   "question": "جلفانومتر حساس طرفاه a، b ومقاومته R وموضع الصفر عند منتصف تدريجه، ينحرف مؤشره إلى الموضع ℓ عند توصيله في الدائرة الكهربية الموضحة بالشكل التالي، عند تبديل موضع الجلفانومتر في الدائرة مع المقاومة $R_1$ بحيث يتصل الطرف a له بالنقطة c والطرف b له بالنقطة d فإن مؤشر الجلفانومتر ينحرف للموضع ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "x"
+    },
+    {
+     "k": "ب",
+     "t": "y"
+    },
+    {
+     "k": "ج",
+     "t": "z"
+    },
+    {
+     "k": "د",
+     "t": "k"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "قبل التبديل: الجلفانومتر ($R$) على التوالي مع $R_3$ ومع المجموعة $\\frac{R}{2}$: $R_t = R + 3R + \\frac{R}{2} = 4.5R$ ويمر فيه التيار الكلي $I = \\frac{V}{4.5R}$ فينحرف إلى $l$ بعد التبديل يصير الجلفانومتر على التوازي مع $R_2$ ومعكوس التوصيل، ويصير $R_1$ على التوالي مع $R_3$: المقاومة الكلية $3R + R + \\frac{R}{2} = 4.5R$ أيضًا التيار الكلي نفسه لكنه ينقسم إلى نصفين بين الجلفانومتر و $R_2$ المتساويين، فيمر في الجلفانومتر نصف التيار السابق وفي الاتجاه المعاكس فينحرف المؤشر نصف انحراف $l$ في الجهة الأخرى من الصفر، أي إلى $z$",
+   "figure": "figs/ph/08/PH-L08-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0022",
+   "question": "جلفانومتر متصل بدائرة كهربية تتصل مكوناتها على التوالي، والخطان البيانيان M، N في الشكل المقابل يمثلان العلاقة بين زاوية انحراف مؤشر الجلفانومتر (θ) وشدة التيار (I) بالدائرة قبل وبعد تحويله إلى أميتر، فإن حساسية الأميتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نصف حساسية الجلفانومتر"
+    },
+    {
+     "k": "ب",
+     "t": "ثلث حساسية الجلفانومتر"
+    },
+    {
+     "k": "ج",
+     "t": "ربع حساسية الجلفانومتر"
+    },
+    {
+     "k": "د",
+     "t": "حساسية الجلفانومتر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الحساسية $= \\frac{\\theta}{I}$ أي ميل الخط الخط $M$ للجلفانومتر قبل التحويل والخط $N$ للأميتر، وميل $N$ يساوي ثلث ميل $M$ تقريبًا فحساسية الأميتر ثلث حساسية الجلفانومتر",
+   "figure": "figs/ph/08/PH-L08-0022.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0023",
+   "question": "جلفانومتر ذو ملف متحرك أقصى زاوية انحراف له من وضع الصفر 80°، فإذا مر به تيار شدته 30 mA كانت زاوية انحرافه عن وضع الصفر 60° فإن: حساسية الجلفانومتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 deg/mA"
+    },
+    {
+     "k": "ب",
+     "t": "3 deg/mA"
+    },
+    {
+     "k": "ج",
+     "t": "2 deg/mA"
+    },
+    {
+     "k": "د",
+     "t": "1 deg/mA"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية $= \\frac{\\theta}{I} = \\frac{60}{30} = 2\\ deg/mA$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 51,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0024",
+   "question": "جلفانومتر ذو ملف متحرك أقصى زاوية انحراف له من وضع الصفر 80°، فإذا مر به تيار شدته 30 mA كانت زاوية انحرافه عن وضع الصفر 60° فإن: أقصى تيار يتحمله ملف الجلفانومتر يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.02 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.04 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.06 A"
+    },
+    {
+     "k": "د",
+     "t": "0.08 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أقصى تيار $= \\frac{80}{2} = 40\\ mA = 0.04\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 52,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0025",
+   "question": "جلفانومتر ينحرف مؤشره إلى نهاية التدريج عندما يمر به تيار شدته 50 μA، تم تحويله إلى فولتميتر نهاية تدريجه 10 V، فإن: (1) قيمة المقاومة الكلية للفولتميتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$100 \\times 10^3$ Ω"
+    },
+    {
+     "k": "ب",
+     "t": "$200 \\times 10^3$ Ω"
+    },
+    {
+     "k": "ج",
+     "t": "$300 \\times 10^3$ Ω"
+    },
+    {
+     "k": "د",
+     "t": "$400 \\times 10^3$ Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_t = \\frac{V}{I_g} = \\frac{10}{50\\times10^{-6}} = 200\\times10^3\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 66,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0026",
+   "question": "يوضح الشكل المقابل تدريج جلفانومتر بعد معايرته إلى تدريج فولتميتر، ماذا تمثل النسبة بين قراءة تدريج الفولتميتر وقراءة تدريج الجلفانومتر $\\left(\\frac{V}{I_g}\\right)$؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$R_m + R_g$"
+    },
+    {
+     "k": "ب",
+     "t": "$R_m - R_g$"
+    },
+    {
+     "k": "ج",
+     "t": "$R_m R_g$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{R_m}{R_g}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التدريج الأعلى لـ $V$ والأسفل لـ $I_g$ لنفس موضع المؤشر $\\frac{V}{I_g} = R_g + R_m$",
+   "figure": "figs/ph/08/PH-L08-0026.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0027",
+   "question": "جلفانومتر مؤشره ينحرف إلى نهاية تدريجه عندما يمر به تيار شدته 0.02 A، وعندئذ يكون الفرق في الجهد بين طرفيه 5 V، فإن: (2) مقاومة ملف الجلفانومتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "110 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "250 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "315 Ω"
+    },
+    {
+     "k": "د",
+     "t": "520 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_g = \\frac{V_g}{I_g} = \\frac{5}{0.02} = 250\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 82,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0028",
+   "question": "في الشكل المقابل جزء من دائرة تحتوي على جلفانومتر مقاومته $R_g$ وأقصى تيار يتحمله $I_g$، عند فتح المفتاح $K_1$ يصبح فولتميتر يقيس فرق جهد أقصاه 11 V وعند غلق المفتاحين $K_1$، $K_2$ معًا يتحول الجلفانومتر إلى أميتر يقيس شدة تيار أقصاها 0.11 A، فتكون قيمة كل من $I_g$، $R_g$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$I_g$: 0.1 A، $R_g$: 10 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "$I_g$: 0.1 A، $R_g$: 100 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "$I_g$: 0.01 A، $R_g$: 10 Ω"
+    },
+    {
+     "k": "د",
+     "t": "$I_g$: 0.01 A، $R_g$: 100 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "فولتميتر: $11 = I_g\\,(R_g + 10R_g) = 11\\,I_gR_g \\Rightarrow I_gR_g = 1\\ V$ أميتر: $0.11 = I_g\\left(1 + \\frac{R_g}{0.1R_g}\\right) = 11\\,I_g \\Rightarrow I_g = 0.01\\ A$ $R_g = \\frac{1}{0.01} = 100\\ \\Omega$",
+   "figure": "figs/ph/08/PH-L08-0028.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 94,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0029",
+   "question": "جلفانومتر حساس مقاومة ملفه 4 Ω وأقصى تيار يتحمله 1 mA وُصل ملفه على التوازي بمقاومة مقدارها 1 Ω ليُكونا معًا جهازًا واحدًا، ثم وُصل هذا الجهاز على التوالي بمقاومة مقدارها 999.2 Ω ليُكونا فولتميتر، فإن أقصى فرق جهد يمكن أن يقيسه هذا الفولتميتر يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 V"
+    },
+    {
+     "k": "ب",
+     "t": "5 V"
+    },
+    {
+     "k": "ج",
+     "t": "7 V"
+    },
+    {
+     "k": "د",
+     "t": "9 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مقاومة الأميتر الناتج $R_A = \\frac{4\\times 1}{5} = 0.8\\ \\Omega$ وأقصى تيار له $1\\times\\frac{5}{1} = 5\\ mA$ بإضافة $999.2\\ \\Omega$ تصير المقاومة الكلية $1000\\ \\Omega$ $V = I\\,R = 5\\times10^{-3}\\times 1000 = 5\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 101,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0030",
+   "question": "مللي أميتر ينحرف مؤشره إلى نهاية تدريجه عند مرور تيار 10 mA فيه، فإذا كان الجهاز يحتوي على مقاومة 0.2 Ω متصلة على التوازي مع جلفانومتر مقاومته 33 Ω، فإن قيمة المقاومة اللازم توصيلها على التوالي حتى يتم تحويل المللي أميتر إلى فولتميتر يقيس فروق جهد حتى 10 V تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "880.2 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "950.3 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "999.8 Ω"
+    },
+    {
+     "k": "د",
+     "t": "1250.4 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مقاومة الميلي أميتر $R_A = \\frac{0.2\\times 33}{33.2} = 0.1988\\ \\Omega$ وأقصى تيار له $10\\ mA$ لقياس $10\\ V$ يلزم $R_t = \\frac{10}{0.01} = 1000\\ \\Omega$ $R_m = 1000 - 0.1988 = 999.8\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus.05539eeb.json",
+    "group": "أسئلة",
+    "position": 102,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0031",
+   "question": "لديك جهازى جلفانومتر (1) ، (2)، مر تيار شدته (I) فى كل منهما فانحرف مؤشر الجلفانومتر (1) عن الصفر بزاوية 30°، وانحرف مؤشر الجلفانومتر (2) عن الصفر بزاوية أكبر من زاوية انحراف مؤشر الجلفانومتر (1) بعشر درجات، أى العبارات الآتية تكون صحيحة بعد زيادة التيار إلى 2 I فى كل منهما ؟ (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زاوية انحراف مؤشر الجلفانومتر (1) عن الصفر تساوى 20°"
+    },
+    {
+     "k": "ب",
+     "t": "حساسية الجلفانومتر (1) تكون $\\frac{60}{I}$"
+    },
+    {
+     "k": "ج",
+     "t": "حساسية الجلفانومتر (2) تكون $\\frac{40}{I}$"
+    },
+    {
+     "k": "د",
+     "t": "زاوية انحراف مؤشر الجلفانومتر (2) عن الصفر تساوى 40°"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية $= \\frac{\\theta}{I}$ لا تتغير بتغير التيار. حساسية (1) $= \\frac{30}{I}$ وحساسية (2) $= \\frac{40}{I}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0032",
+   "question": "الأشكال التالية توضح زاوية انحراف مؤشرات أربعة جلفانومترات عند مرور تيارات مختلفة بها، أى جلفانومترين لهما نفس الحساسية ؟ (دور ثان ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(1) ، (3)"
+    },
+    {
+     "k": "ب",
+     "t": "(1) ، (4)"
+    },
+    {
+     "k": "ج",
+     "t": "(2) ، (4)"
+    },
+    {
+     "k": "د",
+     "t": "(3) ، (4)"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية $= \\frac{\\theta}{I}$ : (1) $\\frac{30}{5} = 6$ ، (2) $\\frac{30}{2} = 15$ ، (3) $\\frac{40}{4} = 10$ ، (4) $\\frac{45}{3} = 15$ فالجلفانومتران (2) ، (4).",
+   "figure": "figs/ph/08/PH-L08-0032.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثان 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0033",
+   "question": "الشكل المقابل يوضح رسمًا تخطيطيًا لزاويتى انحراف مؤشر جلفانومتر ذى ملف متحرك فى دائرتى تيار مستمر يمر بهما تياران شدتهما $I_1$ ، $I_2$، فإن النسبة $(\\frac{I_1}{I_2})$ تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{1}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{3}{1}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التدريج منتظم : $\\theta \\propto I$ $\\frac{I_1}{I_2} = \\frac{20}{20 + 40} = \\frac{1}{3}$",
+   "figure": "figs/ph/08/PH-L08-0033.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0034",
+   "question": "لديك جلفانومتر حساس قديم بالمعمل قراءة نهاية تدريجه $200\\ \\mu A$، عند إمرار تيار شدته $50\\ \\mu A$ خلال ملفه أشار مؤشره إلى $60\\ \\mu A$، أى مما يأتى من المحتمل أن يكون قد حدث بالجلفانومتر نتيجة كثرة استخدامه ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نقص النفاذية لأسطوانة الحديد"
+    },
+    {
+     "k": "ب",
+     "t": "تلف الملفات الزنبركية"
+    },
+    {
+     "k": "ج",
+     "t": "زيادة الاحتكاك مع قاعدة العقيق"
+    },
+    {
+     "k": "د",
+     "t": "ضعف شدة المجال المغناطيسى للمغناطيس"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أشار المؤشر لقراءة أكبر من التيار الحقيقى، أى أن عزم اللىّ أصبح أضعف بسبب تلف الملفات الزنبركية.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0035",
+   "question": "جلفانومتر ذو ملف متحرك كل 5 أقسام به تدل على تيار شدته 1 mA وكل 20 قسم به يدل على فرق جهد 1 V، فإن مقاومة الجلفانومتر تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$250\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$500\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$40\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$25\\ \\Omega$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "القسم الواحد : $I = \\frac{1}{5} = 0.2\\ mA$ ، $V = \\frac{1}{20} = 0.05\\ V$ $R_g = \\frac{V}{I} = \\frac{0.05}{0.2 \\times 10^{-3}} = 250\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0036",
+   "question": "أى من الأشكال التالية يدل على تدريج الجلفانومتر الأعلى حساسية، علمًا بأن الزاوية بين نهايتى كل تدريج متساوية ؟ (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الزاوية بين نهايتى التدريج ثابتة، فالأعلى حساسية هو الذى يصل لنهاية تدريجه بأقل تيار : $20\\ \\mu A$",
+   "figure": "figs/ph/08/PH-L08-0036.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0037",
+   "question": "جهازا جلفانومتر X ، Y متصلان على التوالى فى دائرة كهربية، عند مرور تيار كهربى بالدائرة، لوحظ أن انحراف مؤشر الجلفانومتر (X) أكبر من انحراف مؤشر الجلفانومتر (Y)، فإذا علمت أن ملفى الجهازين متماثلان، أى من العبارات الآتية تعطى تفسيرًا لتلك الملاحظة ؟ (دور ثان ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عزم ثنائى القطب المغناطيسى لملف الجلفانومتر (X) أكبر"
+    },
+    {
+     "k": "ب",
+     "t": "احتكاك محور ارتكاز ملف الجلفانومتر (X) مع القاعدة أكبر"
+    },
+    {
+     "k": "ج",
+     "t": "شدة التيار المار خلال ملف الجلفانومتر (X) أكبر"
+    },
+    {
+     "k": "د",
+     "t": "المغناطيس المستخدم فى الجلفانومتر (X) أقوى"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الجلفانومتران على التوالى فيمر بهما نفس التيار، وملفاهما متماثلان. فالانحراف الأكبر سببه مجال مغناطيسى أقوى فى (X).",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثان 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0038",
+   "question": "الشكل يعبر عن جلفانومتر حساس، أى من الأشكال يعبر عن عملية تحويل الجلفانومتر إلى أميتر أقصى تيار يقيسه 1 A ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_s = \\frac{I_g R_g}{I - I_g} = \\frac{0.01 \\times 9.9}{1 - 0.01} = 0.1\\ \\Omega$",
+   "figure": "figs/ph/08/PH-L08-0038.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0039",
+   "question": "جلفانومتر مقاومة ملفه $100\\ \\Omega$ تدريجه مقسم إلى عدد N من الأقسام، إذا مر به تيار شدته I ينحرف مؤشره إلى نهاية تدريجه، وعندما وصلت مقاومة مقدارها $20\\ \\Omega$ على التوازى مع ملف الجلفانومتر لتحويله إلى أميتر ومر بالأميتر نفس شدة التيار I انحرف مؤشره إلى قسمين فقط، فإن عدد أقسام تدريج الجلفانومتر (N) يساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2"
+    },
+    {
+     "k": "ب",
+     "t": "6"
+    },
+    {
+     "k": "ج",
+     "t": "12"
+    },
+    {
+     "k": "د",
+     "t": "24"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{I}{I_g} = \\frac{R_g + R_s}{R_s} = \\frac{100 + 20}{20} = 6$ التيار I الذى كان يحرك المؤشر لنهاية التدريج يمر منه $\\frac{1}{6}$ فقط فى الجلفانومتر، فقسمان $= \\frac{N}{6}$ $N = 12$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0040",
+   "question": "فى الشكل، إذا تم غلق المفتاح K تقل حساسية الجلفانومتر للخمس، فإن قيمتى $R_s$ ، $V_B$ على الترتيب تكونا .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$40\\ \\Omega$ ، 100 V"
+    },
+    {
+     "k": "ب",
+     "t": "$100\\ \\Omega$ ، 60 V"
+    },
+    {
+     "k": "ج",
+     "t": "$50\\ \\Omega$ ، 100 V"
+    },
+    {
+     "k": "د",
+     "t": "$40\\ \\Omega$ ، 60 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "والمفتاح K مفتوح : $I = \\frac{50}{200} = 0.25\\ A$ وهو تيار الجلفانومتر. $V_B = 0.25 (200 + 200) = 100\\ V$ تقل الحساسية للخمس : $I = 5 I_g$ ، $I_s = 4 I_g$ فإن $R_s = \\frac{R_g}{4} = 50\\ \\Omega$",
+   "figure": "figs/ph/08/PH-L08-0040.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0041",
+   "question": "يمثل الشكل المقابل جلفانومتر (G) تم تحويله إلى أميتر، إذا علمت أن مقاومة الجلفانومتر $(R_g = 18\\ \\Omega)$، فإن النسبة بين حساسية الجهاز قبل وبعد غلق المفتاحين $K_1$ ، $K_2$ تساوى .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{2}{5}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{5}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{7}{4}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{4}{7}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "قبل الغلق : $R_s = 6\\ \\Omega$ ، $\\frac{I_g}{I} = \\frac{6}{6 + 18} = \\frac{1}{4}$ بعد الغلق : $R_s = 2\\ \\Omega$ ، $\\frac{I_g}{I} = \\frac{2}{2 + 18} = \\frac{1}{10}$ النسبة $= \\frac{1}{4} \\div \\frac{1}{10} = \\frac{5}{2}$",
+   "figure": "figs/ph/08/PH-L08-0041.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0042",
+   "question": "جلفانومتر قراءة نهاية تدريجه 0.01 A وصّل على التوالى بمقاومة $2000\\ \\Omega$ لتحويله إلى فولتميتر كما بالشكل، فكان أقصى فرق جهد يقيسه الفولتميتر 20.5 V، فلكى يصبح أقصى فرق جهد يقيسه الجهاز 10.25 V يجب استبدال المقاومة $2000\\ \\Omega$ بمقاومة .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1025\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$1000\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$975\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$4000\\ \\Omega$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$20.5 = 0.01 (R_g + 2000)$ ومنها $R_g = 50\\ \\Omega$ $10.25 = 0.01 (50 + R)$ ومنها $R = 975\\ \\Omega$",
+   "figure": "figs/ph/08/PH-L08-0042.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0043",
+   "question": "جلفانومتر ذو ملف متحرك مقاومة ملفه $R_g$ يتحمل فرق جهد أقصاه $V_g$، عند توصيل الجلفانومتر بمقاومة R على التوالى مع ملفه يتحول إلى فولتميتر مداه $V_1$، وعند توصيل نفس الجلفانومتر بمقاومة 2 R على التوالى مع ملفه يتحول إلى فولتميتر مداه $V_2$، فإن .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_2 = V_1 - 2 V_g$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_2 = 2 V_1 - V_g$"
+    },
+    {
+     "k": "ج",
+     "t": "$V_2 = 2 V_1 + V_g$"
+    },
+    {
+     "k": "د",
+     "t": "$V_2 = 2 V_1$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V_1 = V_g + I_g R$ ، $V_2 = V_g + 2 I_g R$ $I_g R = V_1 - V_g$ فإن $V_2 = V_g + 2(V_1 - V_g) = 2 V_1 - V_g$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0044",
+   "question": "جلفانومتر ذو ملف متحرك مكون من 15 قسم، إذا علمت أن كل 5 أقسام تدل على 5 mA وكل قسمين يدلا على 10 mV، فإن قيمة المقاومة التى يجب توصيلها على التوالى مع ملف الجلفانومتر حتى تصبح دلالة القسم الواحد 1 V تكون .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$995\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$99.5\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$9.95\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$9950\\ \\Omega$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "القسم الواحد : $I = 1\\ mA$ ، $V = 5\\ mV$ فإن $R_g = 5\\ \\Omega$ مع المقاومة : $1 = 10^{-3} (5 + R)$ ومنها $R = 995\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0045",
+   "question": "يوضح الشكل جلفانومتر مقاومة ملفه ($R_g$) وأقصى تيار يتحمله ($I_g$) يراد تحويله إلى فولتميتر لقياس فروق جهد كبيرة وذلك بتوصيله بإحدى المقاومتين ($R_m$) و($6R_m$) عن طريق المفتاحين ($K_1$) و($K_2$)، عند غلق ($K_1$) فقط يكون أقصى قراءة للفولتميتر (V) بينما عند غلق ($K_2$) فقط يكون أقصى قراءة للفولتميتر (5V)، فإن الاختيار الذى يعبر بشكل صحيح عن العلاقة بين ($R_m$) و($R_g$) هو .......... (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$R_m = 5R_g$"
+    },
+    {
+     "k": "ب",
+     "t": "$R_m = 4R_g$"
+    },
+    {
+     "k": "ج",
+     "t": "$R_m = 6R_g$"
+    },
+    {
+     "k": "د",
+     "t": "$R_m = 3R_g$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V = I_g(R_g + R_m)$ ، $5V = I_g(R_g + 6R_m)$ $5R_g + 5R_m = R_g + 6R_m$ ، $R_m = 4R_g$",
+   "figure": "figs/ph/08/PH-L08-0045.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L08-0046",
+   "question": "جهازا جلفانومتر (A) و(B) ينحرف مؤشر كل منهما بنفس مقدار زاوية الانحراف عندما يمر تيار كهربى بكل منهما شدته (2I) و(I) على الترتيب، لذلك تكون حساسية الجلفانومتر (A) .......... حساسية الجلفانومتر (B). (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مساوية"
+    },
+    {
+     "k": "ب",
+     "t": "ربع"
+    },
+    {
+     "k": "ج",
+     "t": "نصف"
+    },
+    {
+     "k": "د",
+     "t": "ضعف"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحساسية = $\\frac{\\theta}{I}$ ، ولنفس زاوية الانحراف تتناسب الحساسية عكسيًا مع شدة التيار، فحساسية A نصف حساسية B.",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أجهزة القياس الكهربي",
+    "file": "./questions/physics/physics_3rd_sec_ar_apparatus_past.7839a659.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/magnetic-effect-meters/apparatus/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  }
+ ]
+}

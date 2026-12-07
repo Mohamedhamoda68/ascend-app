@@ -1,0 +1,1465 @@
+{
+ "lesson": "3-3",
+ "title": "القوة الدافعة المستحثة في سلك مستقيم متحرك",
+ "chapter": 3,
+ "archive_lesson_no": 15,
+ "questions": [
+  {
+   "id": "PH-L15-0001",
+   "question": "حلقة معدنية مثبتة موضوع بجوارها وفي نفس مستواها سلك مستقيم ab يمر به تيار كهربي مستمر كما بالشكل المقابل، فإذا كان اتجاه حركة الإلكترونات الحرة خلال السلك من الطرف a إلى الطرف b: (2) عند تحريك السلك بسرعة منتظمة نحو مركز الحلقة في اتجاه موازي لمستواها، فإن الحلقة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يتولد بها تيار مستحث في اتجاه دوران عقارب الساعة"
+    },
+    {
+     "k": "ب",
+     "t": "يتولد بها تيار مستحث عكس اتجاه دوران عقارب الساعة"
+    },
+    {
+     "k": "ج",
+     "t": "يتولد بها تيار مستحث ثابت الشدة ومتغير الاتجاه"
+    },
+    {
+     "k": "د",
+     "t": "لا يتولد بها تيار مستحث"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الإلكترونات تتحرك من $a$ إلى $b$ فالتيار الاصطلاحي لأعلى، والمجال عند الحلقة داخل الصفحة الاقتراب يزيد الفيض فيتولد مجال خارج الصفحة أي تيار عكس عقارب الساعة",
+   "figure": "figs/ph/15/PH-L15-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0002",
+   "question": "إطاران معدنيان مربعا الشكل x، y في مستوى واحد موضوع في مستواهما سلك مستقيم يمر به تيار كهربي كما بالشكل المقابل، فإذا ابتعد الإطاران عن السلك بسرعة منتظمة (v)، أي الإطارين تتولد به قوة دافعة كهربية مستحثة أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الإطار (x)"
+    },
+    {
+     "k": "ب",
+     "t": "الإطار (y)"
+    },
+    {
+     "k": "ج",
+     "t": "متساوية في الإطارين"
+    },
+    {
+     "k": "د",
+     "t": "لا تتولد في أي من الإطارين قوة دافعة كهربية"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$emf = \\frac{\\mu I v}{2\\pi}\\,L\\left(\\frac{1}{d}-\\frac{1}{d+L}\\right)$ ويزداد مع طول الضلع $L$، فالإطار (x) ذو الضلع $2l$ تتولد فيه emf أكبر",
+   "figure": "figs/ph/15/PH-L15-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0003",
+   "question": "أي من الأشكال البيانية التالية يمثل العلاقة بين مقدار القوة الدافعة الكهربية (emf) المستحثة بين طرفي كل سلك من مجموعة أسلاك مصنوعة من نفس المادة ولها نفس مساحة المقطع تتحرك بنفس السرعة المنتظمة عموديًا على كل من طولها ومجال مغناطيسي منتظم والطول (ℓ) لكل من هذه الأسلاك؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = BLv$ فتتناسب طرديًا مع الطول $\\ell$، وخطها البياني مستقيم يمر بنقطة الأصل",
+   "figure": "figs/ph/15/PH-L15-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 85,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0004",
+   "question": "الشكل المقابل يمثل سلك مستقيم عمودي على الصفحة يتحرك بسرعة منتظمة (v) بين قطبي مغناطيس، أي اتجاه من الاتجاهات الموضحة بالشكل يمثل اتجاه حركة السلك لتتولد أكبر قوة دافعة كهربية مستحثة بين طرفيه؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاتجاه a"
+    },
+    {
+     "k": "ب",
+     "t": "الاتجاه b"
+    },
+    {
+     "k": "ج",
+     "t": "الاتجاه c"
+    },
+    {
+     "k": "د",
+     "t": "الاتجاه d"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = BLv\\sin\\theta$ وتكون أكبر قيمة عندما $\\theta = 90^\\circ$، أي تتحرك عموديًا على المجال، والمجال أفقي فالاتجاه b",
+   "figure": "figs/ph/15/PH-L15-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 86,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0005",
+   "question": "سلك مستقيم طوله 20 cm يتحرك عدة مرات عموديًا على فيض مغناطيسي منتظم بسرعة منتظمة (v) مختلفة في كل مرة، والشكل البياني المقابل يوضح العلاقة بين مقدار القوة الدافعة الكهربية (emf) المستحثة في السلك وسرعة حركة السلك (v)، فإن كثافة الفيض المغناطيسي تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.1 T"
+    },
+    {
+     "k": "ب",
+     "t": "0.2 T"
+    },
+    {
+     "k": "ج",
+     "t": "0.3 T"
+    },
+    {
+     "k": "د",
+     "t": "0.4 T"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = BLv \\Rightarrow B = \\frac{emf}{Lv} = \\frac{0.04}{0.2\\times1} = 0.2$ T",
+   "figure": "figs/ph/15/PH-L15-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 87,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0006",
+   "question": "ساق معدنية (CD) منتظمة المقطع مقاومتها R تتحرك بسرعة منتظمة v عموديًا على مجال مغناطيسي منتظم ملامسة لسلك xzy مهمل المقاومة كما بالشكل المقابل، فإن شدة التيار المار في الساق أثناء حركتها ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تساوي صفر"
+    },
+    {
+     "k": "ب",
+     "t": "تظل ثابتة"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد تدريجيًا"
+    },
+    {
+     "k": "د",
+     "t": "تقل تدريجيًا"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = BLv$ و $R_{circuit} \\propto L$ لأن الساق منتظمة المقطع، فـ $I = \\frac{BLv}{R} = $ ثابت",
+   "figure": "figs/ph/15/PH-L15-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 88,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0007",
+   "question": "يمر سلك مستقيم xy بسرعة منتظمة v خلال منطقتي مجال مغناطيسي منتظم a، b بحيث يكون اتجاه حركة السلك عموديًا على اتجاه كل من المجالين كما بالشكلين المقابلين، فإن مقدار القوة الدافعة الكهربية المستحثة بين طرفي السلك xy يكون في ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الشكل (1): ثابت، الشكل (2): ثابت"
+    },
+    {
+     "k": "ب",
+     "t": "الشكل (1): متغير، الشكل (2): ثابت"
+    },
+    {
+     "k": "ج",
+     "t": "الشكل (1): ثابت، الشكل (2): متغير"
+    },
+    {
+     "k": "د",
+     "t": "الشكل (1): متغير، الشكل (2): متغير"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الشكل (1): طول الجزء الداخل في المجال ثابت فـ $emf$ ثابتة الشكل (2): طول الجزء داخل المجال الدائري يتغير فتتغير $emf$",
+   "figure": "figs/ph/15/PH-L15-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 90,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0008",
+   "question": "سلك xy يمر بسرعة منتظمة (v) عموديًا خلال منطقة مجال مغناطيسي منتظم مثلثة الشكل كما بالشكل المقابل، فإن الشكل البياني المعبر عن العلاقة بين emf المتولدة في السلك والزمن منذ لحظة دخوله منطقة المجال المغناطيسي وحتى وصوله لنهايتها هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "طول الجزء الداخل في المجال يتزايد بانتظام مع الزمن، فـ $emf = BLv$ تتزايد خطيًا",
+   "figure": "figs/ph/15/PH-L15-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 91,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0009",
+   "question": "في الشكل المقابل سلك نحاسي مستقيم عمودي على مستوى الصفحة يتحرك في مجال مغناطيسي منتظم في مستوى الصفحة بسرعة منتظمة v في مسار على شكل دائرة من النقطة x إلى y إلى z إلى p إلى x مرة أخرى، أي من الأشكال البيانية التالية يمثل علاقة القوة الدافعة الكهربية المستحثة بين طرفي السلك أثناء حركته مع زمن الحركة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$emf = Bv\\sin\\theta$ حيث $\\theta$ الزاوية بين $v$ و $B$، فتبدأ عند x بقيمة عظمى وتنعدم عند y ثم تعكس إشارتها وتبلغ قيمة عظمى سالبة عند z وتنعدم عند p",
+   "figure": "figs/ph/15/PH-L15-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 92,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0010",
+   "question": "الشكل البياني المقابل يوضح العلاقة بين القوة الدافعة الكهربية (emf) المستحثة في سلك مستقيم وطول السلك (ℓ) عندما يتحرك بسرعة منتظمة v عموديًا على فيض مغناطيسي كثافته 0.1 T، فيكون مقدار السرعة v هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.1 m/s"
+    },
+    {
+     "k": "ب",
+     "t": "0.2 m/s"
+    },
+    {
+     "k": "ج",
+     "t": "1 m/s"
+    },
+    {
+     "k": "د",
+     "t": "2 m/s"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$emf = BLv \\Rightarrow v = \\frac{emf}{BL} = \\frac{0.3}{0.1\\times3} = 1$ m/s",
+   "figure": "figs/ph/15/PH-L15-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 93,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0011",
+   "question": "الشكل المقابل يوضح سلك معدني ab طوله 2 m وفي مستوى الصفحة يتحرك بسرعة منتظمة 5 m/s عموديًا على مجال مغناطيسي منتظم فيصبح جهد الطرف a أكبر من جهد الطرف b بمقدار 0.4 V، فإن كثافة الفيض المغناطيسي المؤثر على السلك واتجاهه هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.02 T، إلى داخل الصفحة"
+    },
+    {
+     "k": "ب",
+     "t": "0.02 T، إلى خارج الصفحة"
+    },
+    {
+     "k": "ج",
+     "t": "0.04 T، إلى داخل الصفحة"
+    },
+    {
+     "k": "د",
+     "t": "0.04 T، إلى خارج الصفحة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$emf = BLv \\Rightarrow B = \\frac{0.4}{2\\times5} = 0.04$ T الشحنات الموجبة تتجه نحو a فتكون $v\\times B$ في اتجاه a، أي أن المجال إلى خارج الصفحة",
+   "figure": "figs/ph/15/PH-L15-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 96,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0012",
+   "question": "الشكل المقابل يمثل سلك معدني AB طوله 0.15 m تم تحريكه بسرعة منتظمة (v) عموديًا على فيض مغناطيسي كثافته 0.4 Tesla، فتولدت بين طرفيه emf مستحثة تساوي 0.03 V لتسبب مرور تيار كهربي خلال السلك من الطرف A إلى الطرف B، فإن مقدار واتجاه سرعة السلك هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 m/s، إلى يمين الصفحة"
+    },
+    {
+     "k": "ب",
+     "t": "0.5 m/s، إلى يسار الصفحة"
+    },
+    {
+     "k": "ج",
+     "t": "1 m/s، إلى يمين الصفحة"
+    },
+    {
+     "k": "د",
+     "t": "1 m/s، إلى يسار الصفحة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$v = \\frac{emf}{BL} = \\frac{0.03}{0.4\\times0.15} = 0.5$ m/s التيار من A إلى B (إلى أسفل) والمجال إلى الداخل، فالحركة إلى يسار الصفحة",
+   "figure": "figs/ph/15/PH-L15-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 97,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0013",
+   "question": "تحرك سلك طوله 0.5 m في مجال مغناطيسي منتظم كثافة فيضه 0.4 T بسرعة 2 m/s في اتجاه عمودي على طوله لتتولد بين طرفيه قوة دافعة كهربية مستحثة قدرها 0.336 V، فإن زاوية ميل اتجاه سرعة السلك على المجال المغناطيسي هي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "36°"
+    },
+    {
+     "k": "ب",
+     "t": "57°"
+    },
+    {
+     "k": "ج",
+     "t": "64°"
+    },
+    {
+     "k": "د",
+     "t": "82°"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = BLv\\sin\\theta \\Rightarrow 0.336 = 0.4\\times0.5\\times2\\times\\sin\\theta$ $\\sin\\theta = 0.84 \\Rightarrow \\theta = 57^\\circ$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 102,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0014",
+   "question": "الشكل المقابل يوضح سلك طويل يمر به تيار كهربي وقضيب معدني ab موضوعان في مستوى الصفحة، فإذا تحرك القضيب بسرعة منتظمة v في الاتجاه الموضح بالشكل فإن العلاقة بين جهدي النقطتين a، b هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_b = V_a = 0$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_a > V_b$"
+    },
+    {
+     "k": "ج",
+     "t": "$V_a < V_b$"
+    },
+    {
+     "k": "د",
+     "t": "$V_a = V_b \\neq 0$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المجال أسفل السلك إلى داخل الصفحة، وحركة القضيب إلى اليمين تدفع الشحنات الموجبة إلى أعلى (نحو a) فيكون $V_a > V_b$",
+   "figure": "figs/ph/15/PH-L15-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 103,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0015",
+   "question": "دائرة كهربية تتكون من سلكين سميكين متوازيين المسافة بينهما 50 cm ومقاومة مقدارها 3 Ω متصلة بطرفي كل منهما، وضع قضيب معدني عموديًا على السلكين المتوازيين بحيث يغلق هذه الدائرة فإذا كانت المساحة المحصورة بين السلكين عمودية على فيض مغناطيسي كثافته 0.15 T، فإن قيمة القوة اللازمة لتحريك القضيب المعدني لتكسبه سرعة منتظمة مقدارها 200 cm/s تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.87 \\times 10^{-3}$ N"
+    },
+    {
+     "k": "ب",
+     "t": "$2.55 \\times 10^{-3}$ N"
+    },
+    {
+     "k": "ج",
+     "t": "$3.75 \\times 10^{-3}$ N"
+    },
+    {
+     "k": "د",
+     "t": "$7.5 \\times 10^{-3}$ N"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$emf = BLv = 0.15\\times0.5\\times2 = 0.15$ V، $I = \\frac{0.15}{3} = 0.05$ A $F = BIL = 0.15\\times0.05\\times0.5 = 3.75\\times10^{-3}$ N",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 113,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0016",
+   "question": "سلك abcd على شكل حرف U، حيث طول ab هو ℓ وطول bc هو 2 ℓ، إذا تحرك السلك بسرعة منتظمة v في الاتجاه الموضح بالشكل داخل مجال مغناطيسي منتظم كثافة فيضه B اتجاهه عمودي على مستوى السلك، فإن مقدار القوة الدافعة الكهربية المستحثة بين طرفيه a، d يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0"
+    },
+    {
+     "k": "ب",
+     "t": "B ℓ v"
+    },
+    {
+     "k": "ج",
+     "t": "2 B ℓ v"
+    },
+    {
+     "k": "د",
+     "t": "4 B ℓ v"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الضلع bc موازٍ للسرعة فلا تتولد فيه emf، أما $ab$ و $cd$ فلهما نفس emf ($Blv$) في اتجاهين متعاكسين على طول السلك $V_b - V_a = Blv$ و $V_c - V_d = Blv$ و $V_b = V_c$، فيكون $V_a - V_d = 0$",
+   "figure": "figs/ph/15/PH-L15-0016.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 117,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0017",
+   "question": "سلك abc على شكل حرف (L) طول جزئيه ℓ، 2 ℓ وضع بحيث يكون مستواه عمودي على مجال مغناطيسي منتظم كما بالشكل المقابل، عند تحرك السلك بسرعة منتظمة (v) في الاتجاهات المبينة (1)، (2)، (3) كل على حدة يكون فرق الجهد بين طرفي السلك $V_1$، $V_2$، $V_3$ على الترتيب، فأي العلاقات الآتية صحيحة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1 = V_2 = V_3$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_3 > V_1 > V_2$"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1 > V_3 > V_2$"
+    },
+    {
+     "k": "د",
+     "t": "$V_3 > V_2 > V_1$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = B\\,v_{\\perp}\\,L_{\\perp}$ لكل ضلع: (1): $V_1 = B(2\\ell)v = 2B\\ell v$ (2): $V_2 = B\\ell v$ (3): $V_3 = B(2\\ell)\\,v\\cos45^\\circ + B\\ell\\,v\\sin45^\\circ = 2.12\\,B\\ell v$ فالعلاقة $V_3 > V_1 > V_2$",
+   "figure": "figs/ph/15/PH-L15-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law.ab4ed55c.json",
+    "group": "أسئلة",
+    "position": 118,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0018",
+   "question": "سلك مستقيم طوله يساوى الوحدة يتحرك عموديًا على كل من طوله ومجال مغناطيسى كثافة فيضه 0.4 T فتولدت بين طرفيه قوة دافعة مستحثة مقدارها 0.2 V، فإن السرعة التى يتحرك بها السلك تساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 m/s"
+    },
+    {
+     "k": "ب",
+     "t": "1 m/s"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 m/s"
+    },
+    {
+     "k": "د",
+     "t": "2 m/s"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$emf = B\\ell v$ $v = \\frac{emf}{B\\ell} = \\frac{0.2}{0.4 \\times 1} = 0.5\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0019",
+   "question": "تمثل الأشكال التالية أربعة أسلاك مستقيمة كل منها متصل بدائرة مغلقة ويتحرك بسرعة v فى مجال مغناطيسى منتظم، أى من هذه الأشكال يكون فيه اتجاه التيار المستحث فى السلك صحيح ؟ (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "بتطبيق قاعدة فلمنج لليد اليمنى (الإبهام للحركة والسبابة للمجال والوسطى للتيار). فى (ج) المجال داخل للصفحة والحركة لأعلى فيكون التيار نحو اليسار كما بالشكل.",
+   "figure": "figs/ph/15/PH-L15-0019.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0020",
+   "question": "سلك مستقيم طوله 20 cm يتحرك بسرعة 0.5 m/s فى اتجاه عمودى على طوله ويصنع زاوية (θ) مع اتجاه مجال مغناطيسى كثافة فيضه 0.4 T، فتولدت قوة دافعة كهربية مستحثة بين طرفيه مقدارها 20 mV، فإن الزاوية (θ) تساوى .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "60°"
+    },
+    {
+     "k": "ب",
+     "t": "30°"
+    },
+    {
+     "k": "ج",
+     "t": "45°"
+    },
+    {
+     "k": "د",
+     "t": "90°"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = B\\ell v \\sin\\theta$ $\\sin\\theta = \\frac{20 \\times 10^{-3}}{0.4 \\times 0.2 \\times 0.5} = 0.5$ ، $\\theta = 30^\\circ$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0021",
+   "question": "الشكل يوضح سلك (xy) مقاومته (R) يتحرك لأعلى على إطار معدنى مهمل المقاومة بسرعة منتظمة (v) فى المجال المغناطيسى الناشئ عن مرور تيار كهربى (I) فى السلك (1)، فيتولد بالسلك xy تيار كهربى مستحث اتجاهه من x إلى y، لكى تقل شدة التيار المستحث إلى النصف يجب أن .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد سرعة حركة السلك (xy) إلى الضعف"
+    },
+    {
+     "k": "ب",
+     "t": "تقل شدة التيار فى السلك (1) إلى الربع"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد سرعة حركة السلك (xy) أربعة أمثال"
+    },
+    {
+     "k": "د",
+     "t": "تقل شدة التيار فى السلك (1) إلى النصف"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I_{ind} = \\frac{B\\ell v}{R}$ ، و B تتناسب طرديًا مع شدة التيار فى السلك (1). لكى يقل التيار المستحث إلى النصف تقل شدة التيار فى السلك (1) إلى النصف.",
+   "figure": "figs/ph/15/PH-L15-0021.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0022",
+   "question": "الشكل يوضح سلكًا معدنيًا yz مهمل المقاومة ينزلق على قضيبين معدنيين مهملا المقاومة بسرعة 0.5 m/s وباتجاه عمودى على اتجاه مجال مغناطيسى كثافة فيضه 2 T، فإذا كانت قراءة الأميتر 0.2 A فإن طول السلك zy يساوى .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.04 m"
+    },
+    {
+     "k": "ب",
+     "t": "0.02 m"
+    },
+    {
+     "k": "ج",
+     "t": "0.01 m"
+    },
+    {
+     "k": "د",
+     "t": "0.03 m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = IR = 0.2 \\times 0.1 = 0.02\\ V$ $\\ell = \\frac{emf}{Bv} = \\frac{0.02}{2 \\times 0.5} = 0.02\\ m$",
+   "figure": "figs/ph/15/PH-L15-0022.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0023",
+   "question": "يمثل الشكل سلك مستقيم (YX) موضوعًا فى مستوى الصفحة يتحرك لأعلى بسرعة v فيتولد فيه تيار مستحث اتجاهه من (X) إلى (Y)، أى من الأشكال التالية يعبر عن اتجاه الفيض المغناطيسى المؤثر على السلك بالنسبة لمستوى الصفحة ؟ (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بتطبيق قاعدة فلمنج لليد اليمنى : الحركة لأعلى والتيار من X إلى Y يتطلب مجالًا عموديًا على الصفحة للخارج.",
+   "figure": "figs/ph/15/PH-L15-0023.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0024",
+   "question": "يوضح الشكل سلك مستقيم (xy) طوله 20 cm يتحرك عموديًا على اتجاه فيض مغناطيسى منتظم بسرعة 2 m/s، فتولدت بين طرفيه قوة دافعة مستحثة مقدارها 0.02 V، حيث أصبح جهد النقطة (x) أكبر من جهد النقطة (y)، فإن قيمة واتجاه كثافة الفيض المغناطيسى .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.05 T، عمودى على الصفحة للداخل"
+    },
+    {
+     "k": "ب",
+     "t": "0.5 T، عمودى على الصفحة للداخل"
+    },
+    {
+     "k": "ج",
+     "t": "0.05 T، عمودى على الصفحة للخارج"
+    },
+    {
+     "k": "د",
+     "t": "0.5 T، عمودى على الصفحة للخارج"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$B = \\frac{emf}{\\ell v} = \\frac{0.02}{0.2 \\times 2} = 0.05\\ T$ لكى تتجمع الشحنات الموجبة عند x والحركة نحو اليمين، يكون المجال عموديًا على الصفحة للداخل (فلمنج لليد اليمنى).",
+   "figure": "figs/ph/15/PH-L15-0024.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 63,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0025",
+   "question": "سلك طوله 0.2 m يتحرك بسرعة منتظمة 2 m/s فى اتجاه عمودى على طوله ويصنع زاوية 30° مع اتجاه خطوط فيض مغناطيسى كثافته 0.4 T، فتولدت فى السلك قوة دافعة كهربية مستحثة مقدارها .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.16 V"
+    },
+    {
+     "k": "ب",
+     "t": "0.32 V"
+    },
+    {
+     "k": "ج",
+     "t": "0.08 V"
+    },
+    {
+     "k": "د",
+     "t": "0.24 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$emf = B\\ell v \\sin\\theta = 0.4 \\times 0.2 \\times 2 \\times \\sin 30^\\circ = 0.08\\ V$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 64,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0026",
+   "question": "سلك من النحاس طوله ℓ يتصل طرفاه بجلفانومتر، عندما تحرك السلك بسرعة منتظمة v عموديًا على كل من طوله وفيض مغناطيسى كثافته B انحرف مؤشر الجلفانومتر بزاوية θ، وعند زيادة كل من سرعة حركة السلك إلى 2v وكثافة الفيض إلى 2B، فإن مؤشر الجلفانومتر ينحرف بزاوية .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2θ"
+    },
+    {
+     "k": "ب",
+     "t": "4θ"
+    },
+    {
+     "k": "ج",
+     "t": "6θ"
+    },
+    {
+     "k": "د",
+     "t": "θ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$emf = B\\ell v$ ، فـ $emf' = 2B \\times \\ell \\times 2v = 4\\ emf$ فينحرف المؤشر بزاوية 4θ",
+   "figure": null,
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 66,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0027",
+   "question": "الشكل المقابل يوضح سلك AB مقاومته 0.5 Ω يتحرك عموديًا على مجال مغناطيسى كثافة فيضه 0.2 T، فلكى تكون شدة التيار المتولد فى الدائرة أثناء الحركة 0.1 A يجب أن يتحرك السلك بسرعة تساوى .......... (دور أول ٢٣) (مع إهمال مقاومة أسلاك التوصيل)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.5 m/s"
+    },
+    {
+     "k": "ب",
+     "t": "1.875 m/s"
+    },
+    {
+     "k": "ج",
+     "t": "2.5 m/s"
+    },
+    {
+     "k": "د",
+     "t": "0.625 m/s"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "",
+   "figure": "figs/ph/15/PH-L15-0027.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 68,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0028",
+   "question": "سلك مستقيم طوله (ℓ) يتحرك بسرعة (v) فى اتجاه عمودى على طوله ويميل بزاوية 30° على اتجاه مجال مغناطيسى منتظم كثافة فيضه (B) فتتولد بين طرفيه قوة دافعة مستحثة (emf)، لزيادة القوة الدافعة المستحثة فى السلك إلى الضعف يجب .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تغيير السلك بآخر طوله (4ℓ)"
+    },
+    {
+     "k": "ب",
+     "t": "تحريك السلك بسرعة (3v)"
+    },
+    {
+     "k": "ج",
+     "t": "تحريك السلك فى فيض مغناطيسى كثافته ($\\frac{1}{2}$ B)"
+    },
+    {
+     "k": "د",
+     "t": "تحريك السلك عموديًا على المجال المغناطيسى (B)"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$emf = B\\ell v \\sin 30^\\circ = \\frac{1}{2}B\\ell v$ عند تحريك السلك عموديًا على المجال : $emf' = B\\ell v = 2\\ emf$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 69,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0029",
+   "question": "يتحرك سلك معدنى فى مستوى الصفحة بسرعة ثابتة (v) لأعلى ويؤثر عليه مجال مغناطيسى منتظم اتجاهه عمودى على مستوى الصفحة للداخل، أى الأشكال التالية يمثل إزاحة الشحنات الكهربية داخل السلك أثناء حركته ؟ (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بتطبيق قاعدة فلمنج لليد اليمنى : الحركة لأعلى والمجال للداخل، فتتجمع الشحنات الموجبة عند الطرف الأيسر والسالبة عند الأيمن.",
+   "figure": "figs/ph/15/PH-L15-0029.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 71,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0030",
+   "question": "سلك معدنى (yx) طوله 0.2 m ومقاومته الكهربية 1 Ω يتحرك يسارًا بسرعة ثابتة 3 m/s عموديًا على اتجاه مجال مغناطيسى منتظم كثافة فيضه 0.5 T، وعلى امتداد قضيبين معدنيين مهملا المقاومة ومتصلان بالمقاومتين 6 Ω ، 3 Ω كما هو موضح بالشكل، فإن فرق الجهد الناتج بين طرفى المقاومة 3 Ω أثناء تحرك السلك يساوى .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.2 V"
+    },
+    {
+     "k": "ب",
+     "t": "0.3 V"
+    },
+    {
+     "k": "ج",
+     "t": "0.1 V"
+    },
+    {
+     "k": "د",
+     "t": "0.4 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$emf = B\\ell v = 0.5 \\times 0.2 \\times 3 = 0.3\\ V$ المقاومتان على التوازى : $R' = \\frac{3 \\times 6}{3 + 6} = 2\\ \\Omega$ $I = \\frac{emf}{R' + r} = \\frac{0.3}{2 + 1} = 0.1\\ A$ ، $V = IR' = 0.1 \\times 2 = 0.2\\ V$",
+   "figure": "figs/ph/15/PH-L15-0030.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 72,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L15-0031",
+   "question": "موصل معدنى (MN) طوله 80 cm ومقاومته 0.5 Ω يتحرك ملامسًا لسلكين مهملى المقاومة فى الاتجاه الموضح بالشكل بسرعة منتظمة (v) عموديًا على مجال مغناطيسى منتظم كثافة فيضه 0.5 T، فإذا كانت القوة المغناطيسية المؤثرة على الموصل أثناء حركته تساوى 0.16 N، فإن الاختيار الصحيح الذى يعبر عن كل من قيمة القوة الدافعة الكهربية (emf) المستحثة بالموصل واتجاه التيار المستحث المار بالدائرة .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.6 V ، مع عقارب الساعة"
+    },
+    {
+     "k": "ب",
+     "t": "0.8 V ، مع عقارب الساعة"
+    },
+    {
+     "k": "ج",
+     "t": "0.6 V ، عكس عقارب الساعة"
+    },
+    {
+     "k": "د",
+     "t": "0.8 V ، عكس عقارب الساعة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I = \\frac{F}{B\\ell} = \\frac{0.16}{0.5 \\times 0.8} = 0.4\\ A$ $emf = I(R + r) = 0.4 \\times (1.5 + 0.5) = 0.8\\ V$ الحركة لليمين والمجال للداخل : التيار فى الموصل من N إلى M، أى عكس عقارب الساعة فى الدائرة.",
+   "figure": "figs/ph/15/PH-L15-0031.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "فانون فاراداي",
+    "file": "./questions/physics/physics_3rd_sec_ar_faraday_law_past.a26c4310.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 81,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/electromagnetic-induction/"
+   },
+   "mapping_rule": "keyword",
+   "diff": "hard",
+   "diff_source": "auto"
+  }
+ ]
+}
