@@ -1,0 +1,46 @@
+{
+ "lesson": "ph|4|2",
+ "title": "الدرس الثالث: الظاهرة الكهروضوئية وتفسير أينشتين",
+ "document_name": "شرح ASCEND — الظاهرة الكهروضوئية وتفسير أينشتين · فيزياء الباب الخامس",
+ "items": [
+  {
+   "type": "image",
+   "label": "ألواح كهروضوئية في الحقل",
+   "src": "media/ph/5-3/solar-panel.jpg",
+   "credit": {
+    "file": "Solar Cell",
+    "author": "ThomasKohler",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/28077296@N02/6037863041"
+   },
+   "caption": "ألواح كهروضوئية في الحقل: نفس الظاهرة على نطاق واسع، فالفوتونات تحرر إلكترونات في شبه الموصل فيسري تيار."
+  },
+  {
+   "type": "image",
+   "label": "خلايا كهروضوئية عن قرب",
+   "src": "media/ph/5-3/solar-closeup.jpg",
+   "credit": {
+    "file": "green power",
+    "author": "twicepix",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://www.flickr.com/photos/30713600@N00/4140983038"
+   },
+   "caption": "خلايا كهروضوئية عن قرب: كل خلية تجمع إلكترونات حررها الضوء وتحولها إلى تيار مستمر."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "أنبوب مفرغ: مهبط ومصعد وضوء فوق بنفسجي وإلكترونات ضوئية",
+   "type": "svg"
+  },
+  {
+   "label": "منحنى الطاقة الحركية العظمى مع التردد لفلزين",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (ThomasKohler — CC BY 2.0، twicepix — CC BY-SA 2.0)، الاثنتان بدون تعديل، مفيش نص إنجليزي مطبوع ولا ماركة ولا خلفية معمل مبعترة (اتأكدت بالعين على الصفحات المطبوعة). رسمان SVG للأنبوب المفرغ وللمنحنى. ملف الشرح الأصلي في التطبيق 3 صفحات نص بدون أي صورة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص3): ThomasKohler — CC BY 2.0 · twicepix — CC BY-SA 2.0، بدون تعديل، مع لينك الرخصة.",
+ "pages": 3
+}
