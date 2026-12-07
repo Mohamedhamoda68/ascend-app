@@ -1,0 +1,61 @@
+{
+ "lesson": "ph|3|1",
+ "title": "الدرس الثاني: المقاومة والمحث والمكثف في دائرة تيار متردد",
+ "document_name": "شرح ASCEND — المقاومة والمحث والمكثف في دائرة تيار متردد · فيزياء الباب الرابع",
+ "pages": 8,
+ "items": [
+  {
+   "type": "image",
+   "label": "مقاومات حقيقية",
+   "src": "media/ph/4-2/resistors.jpg",
+   "credit": {
+    "file": "Electronic-Axial-Lead-Resistors-Array.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"
+   },
+   "caption": "مقاومات حقيقية بأطراف معدنية: المقاومة بتحول الطاقة حرارة ومفاعلتها ثابتة مش بتتغير مع التردد."
+  },
+  {
+   "type": "image",
+   "label": "ملف حث على قلب حلقي",
+   "src": "media/ph/4-2/inductor.jpg",
+   "credit": {
+    "file": "Toroidal Inductor-Simple with Return Winding.JPG",
+    "author": "Constant314",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Toroidal_Inductor-Simple_with_Return_Winding.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Toroidal_Inductor-Simple_with_Return_Winding.JPG"
+   },
+   "caption": "ملف حث حقيقي ملفوف على قلب حلقي: كل ما التردد يزيد المفاعلة الحثية بتزيد والتيار بيقل."
+  },
+  {
+   "type": "image",
+   "label": "مكثف فيلم حقيقي معزول",
+   "src": "media/ph/4-2/capacitor.jpg",
+   "credit": {
+    "file": "Soviet film capacitors 01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Soviet_film_capacitors_01.jpg"
+   },
+   "caption": "مكثف فيلم حقيقي معزول على خلفية نضيفة، ومكتوب عليه سعته وجهد التشغيل. المكثف بيشحن ويتفريغ مع التيار المتردد، والتيار فيه متقدم على الجهد."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "زاوية الطور: المقاومة في نفس الطور، الملف متأخر، المكثف متقدم",
+   "type": "svg"
+  },
+  {
+   "label": "المفاعلة الحثية بتزيد مع التردد والسعوية بتقل وبتتقابلوا عند تردد الرنين",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس. الصور التلاتة حقيقية واتفحصت بالعين بعد القص، ومفيش فيها ماركة ولا نص إنجليزي مطبوع.",
+ "note": "تلات صور حقيقية من ويكيميديا كومنز (مقاومات Public domain، وملف حث على قلب حلقي Public domain، ومكثف فيلم CC0)، وكل صورة معزولة على خلفية نضيفة ومقصوصة ومكتوب لها المؤلف والرخصة ورابط الصفحة. مفيش نص إنجليزي مطبوع ولا ماركة في أي صورة (على المكثف قيم وجهد تشغيل بس). الرسمين SVG مرسومين (زاوية الطور، ومنحنى المفاعلة مع التردد) ومعلّمين كرسومات مش صور. النسخة v3: رسم المفاعلة مع التردد بقى مع نص القسم 6 على نفس الصفحة، وحرف تردد الرنين اترجع جوه الإطار على الخط المتقطع، وضفت جدول طاقة مخزنة في قسم الطاقة. النسخة v2: صورة المكثف اتغيرت لصورة مكثف معزول نضيف بدل صورة بورد راديو، وأرقام الأقسام بقت 1→15 بالترتيب، والأمثلة 1→10.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص8): Electronic-Axial-Lead-Resistors-Array.jpg — Evan-Amos — Public domain · Toroidal Inductor-Simple with Return Winding.JPG — Constant314 — Public domain · Radio Tuning Capacitor.jpg — Tyler C. — CC0، مع لينك الرخصة لكل واحدة."
+}
