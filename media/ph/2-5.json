@@ -1,0 +1,68 @@
+{
+ "lesson": "ph|1|4",
+ "title": "الدرس الخامس: الأميتر",
+ "document_name": "شرح ASCEND — الأميتر · فيزياء الباب الثاني",
+ "pages": 6,
+ "items": [
+  {
+   "type": "image",
+   "label": "أميتر معمل حقيقي والمؤشر منحرف",
+   "src": "media/ph/2-5/ammeter-face.jpg",
+   "credit": {
+    "file": "Picture of Ammeter.jpg",
+    "author": "Adimora chidinma",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Picture_of_Ammeter.jpg"
+   },
+   "caption": "أميتر معمل حقيقي: التدريج مكتوب بالأمبير مباشرة، والمؤشر منحرف على قراءة صغيرة، وعلامة A في وسط الوش.",
+   "note": "أرقام التدريج ورمز A هي بس اللي على الوش، مفيش ماركة ولا كلمة إنجليزية. الصورة اتقصت (crop) من تحت عشان الوش يبان أكبر، فالأطراف مش ظاهرة فيها."
+  },
+  {
+   "type": "image",
+   "label": "حركة الملف المتحرك من جوه",
+   "src": "media/ph/2-5/movement-open.jpg",
+   "credit": {
+    "file": "A moving coil galvanometer. Wellcome M0016397.jpg",
+    "author": "Wellcome Collection",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_moving_coil_galvanometer._Wellcome_M0016397.jpg"
+   },
+   "caption": "من جوه حركة الملف المتحرك: الملف بين قطبَي المغناطيس، والنابض اللي بيرجّع المؤشر، والتدريج المقوّس فوق.",
+   "note": "صورة متحفية لحركة ملف متحرك مفتوحة؛ التدريج عليه أرقام محفورة بس، مفيش نص مطبوع."
+  },
+  {
+   "type": "image",
+   "label": "مجزئ حقيقي: شريط معدني قصير بين طرفين",
+   "src": "media/ph/2-5/shunt.jpg",
+   "credit": {
+    "file": "Shuntresistor50A.jpg",
+    "author": "Redecke (Wikimedia Commons)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Shuntresistor50A.jpg"
+   },
+   "caption": "مجزئ حقيقي: شريط معدني قصير تخين بين طرفين كبيرين، والسلك التخين داخل فيه من الناحيتين — أغلب التيار بيمر من الشريط ده، والجلفانومتر بياخد الجزء الصغير.",
+   "note": "اتقص من الصورة الأصلية (crop) عشان يتشال الجزء اللي فيه كتابة محفورة على العلبة السودا، فباقي الصورة الطرفين والشريط والسلك التخين بس."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "تركيب الأميتر: جلفانومتر + مجزئ صغير على التوازي",
+   "type": "svg"
+  },
+  {
+   "label": "توصيل الأميتر على التوالي في الدائرة مع بطارية وحمل",
+   "type": "svg"
+  },
+  {
+   "label": "رموز الأجهزة التلاتة في الدوائر (A / V / G)",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو في الدرس ده بعد المحاولة. اللي اتجرب: (1) بحث في كومنز بكلمات ammeter / moving coil meter / analog meter needle مع filetype:video وكمان Category:Videos of measuring instruments و Category:Videos of ammeters — مفيش أي كليب لأميتر مؤشري أو رقمي (النتايج كلها حاجات ملهاش علاقة، زي عدادات هواء ومقاطع أرشيفية). (2) كليب معمل حقيقي 'Кирхофов закон' (CC BY-SA 4.0) فيه أميترات مؤشرية والمؤشر بيتحرك فعلاً مع تغيير الريوستات، بس كل جهاز وشه فيه ماركة وكلمات مطبوعة (DNT وأسماء المديات)، والجهاز نفسه صغير في الكادر (حوالي 160×75 بكسل عند 720p)، فالقص اللي بيشيل الكتابة بيسيب مؤشر مش باين. (3) كليب قاعدة لنز (CC BY-SA 4.0) من درس الجلفانومتر: المؤشر مش بيتحرك بشكل واضح ووش الجهاز فيه أرقام وعلامة µA مطبوعة. فالسكشن نزل من غير فيديو، ومسجل هنا إني جربت التلاتة.",
+ "note": "3 صور حقيقية من ويكيميديا كومنز: أميتر معمل حقيقي (CC0)، حركة ملف متحرك مفتوحة (CC BY 4.0)، مجزئ حقيقي (Public domain، مع قص لإزالة الكتابة المحفورة). الصور اللي فيها ماركة أو كلمة إنجليزية اترفضت (An Ammeter.jpg فيها حبر أزرق مكتوب بالإيد، Ammeter.jpg فيها لوجو، Kelvin ammeter متحفي وعليه بطاقات مطبوعة، وصور المجزئات اللي عليها 2500A/60mV مطبوعة). الرسومات التلاتة SVG مرسومة. الدرس 6 صفحات والفوتر 'صفحة X من 6'.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص6) فيه اسم الملف والمؤلف والرخصة ولينك الرخصة ونوع التعديل لكل صورة."
+}

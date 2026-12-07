@@ -1,6 +1,6 @@
 /* ASCEND · قسم الوسائط في صفحة الدرس — يقرأ JSON لكل درس. */
 (function(){
-window.MEDIA_INDEX=window.MEDIA_INDEX||{'bi|0|2':'media/bi/1-3.json','ph|0|0':'media/ph/1-1.json','ph|0|1':'media/ph/1-2.json','ph|0|2':'media/ph/1-3.json','ph|0|3':'media/ph/1-4.json','ph|0|4':'media/ph/1-5.json','ph|1|0':'media/ph/2-1.json','ph|1|1':'media/ph/2-2.json','ph|1|2':'media/ph/2-3.json','ph|1|3':'media/ph/2-4.json','ph|1|5':'media/ph/2-6.json'};
+window.MEDIA_INDEX=window.MEDIA_INDEX||{'bi|0|2':'media/bi/1-3.json','ph|0|0':'media/ph/1-1.json','ph|0|1':'media/ph/1-2.json','ph|0|2':'media/ph/1-3.json','ph|0|3':'media/ph/1-4.json','ph|0|4':'media/ph/1-5.json','ph|1|0':'media/ph/2-1.json','ph|1|1':'media/ph/2-2.json','ph|1|2':'media/ph/2-3.json','ph|1|3':'media/ph/2-4.json','ph|1|4':'media/ph/2-5.json','ph|1|5':'media/ph/2-6.json'};
 var INDEX=window.MEDIA_INDEX;
 var cur=null, box=null;
 function key(){
