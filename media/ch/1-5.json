@@ -1,0 +1,44 @@
+{
+ "lesson": "ch|0|4",
+ "title": "الدرس الخامس: خواص الحديد وأكاسيده",
+ "document_name": "شرح ASCEND — خواص الحديد وأكاسيده · كيمياء الباب الأول",
+ "items": [
+  {
+   "type": "image",
+   "label": "سطح حديد صدئ",
+   "src": "media/ch/1-5/rust.jpg",
+   "credit": {
+    "file": "Rust and dirt.jpg",
+    "author": "Roger McLassus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rust_and_dirt.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "سطح حديد صدئ. الصدأ هو الناتج البطيء لتفاعل الحديد مع الأكسجين وبخار الماء في الهواء الرطب، وده اللي بيفسر ليه الحديد بيتآكل مع السنين."
+  },
+  {
+   "type": "image",
+   "label": "مسحوق أكسيد الحديد المغناطيسي",
+   "src": "media/ch/1-5/fe3o4.jpg",
+   "credit": {
+    "file": "Fe3O4.JPG",
+    "author": "Leiem",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Fe3O4.JPG",
+    "modification": "بدون تعديل"
+   },
+   "caption": "مسحوق أكسيد الحديد المغناطيسي Fe₃O₄. لونه أسود وهو الأكسيد الوحيد بين التلاتة اللي بينجذب للمغناطيس بقوة، وده اللي بيفسره كونه مختلطا من الحالتين."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط ترتيب أكاسيد الحديد حسب نسبة الأكسجين: FeO ثم Fe₃O₄ ثم Fe₂O₃ بسهم «أكسدة» على اتجاه زيادة الأكسجين، والأكسيد المغناطيسي Fe₃O₄ مختلط من أكسيدي الحديد (II) والحديد (III) معا (FeO·Fe₂O₃) ونسبته من الأكسجين بين الاتنين وليست أعلى من Fe₂O₃",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيغطي خواص الحديد النقي، والتركيب الإلكتروني 3d⁶ 4s² وحالتَي التأكسد +2 و+3، والتفاعلات الستة (الهواء، بخار الماء 500 °C، الكلور، الكبريت، الأحماض المخففة، حمض الكبريتيك المركز الساخن، والخمول مع حمض النيتريك المركز)، والأكاسيد الثلاثة وتحضيرها ونسب الحديد فيها 77.8% و70% و72.4%. كل المعادلات مطبوعة نصا في الصفحات مش صور.",
+ "credits_in_pdf": true,
+ "pages": 5
+}
