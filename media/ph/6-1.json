@@ -1,0 +1,45 @@
+{
+ "lesson": "ph|5|0",
+ "title": "الدرس الأول: نموذج بور",
+ "document_name": "شرح ASCEND — نموذج بور · فيزياء الباب السادس",
+ "items": [
+  {
+   "type": "image",
+   "label": "مؤتمر سولفاي ١٩٢٧",
+   "src": "media/ph/6-1/solvay-1927.jpg",
+   "credit": {
+    "file": "The 1927 Solvay Conference in Brussels",
+    "author": "aeroman3",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://www.flickr.com/photos/47430793@N08/33910314103",
+    "modification": "بدون تعديل"
+   },
+   "caption": "مؤتمر سولفاي ١٩٢٧: أكبر علماء الفيزياء الذرية في صورة واحدة، ومنهم بور وأينشتاين، وفيه نوقشت طبيعة الذرة وأطيافها."
+  },
+  {
+   "type": "image",
+   "label": "طيف الضوء الأبيض",
+   "src": "media/ph/6-1/prism-spectrum.jpg",
+   "credit": {
+    "file": "Visible Light Spectrum Experiment",
+    "author": "davidsancar",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/11847943@N02/2660124644",
+    "modification": "بدون تعديل"
+   },
+   "caption": "طيف الضوء الأبيض مستمر: كل لون طول موجي مختلف وطاقة فوتون مختلفة، بخلاف طيف الغاز الذي يظهر خطوطا عند طاقات محددة."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط مستويات الطاقة في ذرة الهيدروجين (n = 1 إلى 4) مع سهم انتقال من n = 3 إلى n = 2 وفوتون منبعث",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (aeroman3 صورة تاريخية بترخيص Public Domain Mark 1.0، وdavidsancar CC BY 2.0)، مفيش أي نص إنجليزي مطبوع ولا ماركة ولا علامة حقوق ولا واترمارك فيهما (اتأكدت بالعين على الصفحات المطبوعة)، وبدون أي تعديل. رسم واحد SVG مرسوم لمستويات الطاقة. ملف الشرح الأصلي في التطبيق صفحتان، والملف 3 صفحات (v3): الصورتين بقوا بارتفاع 220px، وضفت مثال محلول تالت (n=3 إلى n=2: 1.89 eV = 3.02×10⁻¹⁹ J والتردد 4.56×10¹⁴ Hz)، وجدول مستويات الطاقة (n والطاقة)، ومخطط SVG لمستويات الطاقة، وملاحظة ليه الطيف خطي مش مستمر. الأرقام اتعادت مرتين: 2.5 eV = 4.0×10⁻¹⁹ J و6.03×10¹⁴ Hz، وr₁ = 0.0525 nm وr₂ = 0.105 nm وr₃ = 0.157 nm، و10.2 eV = 1.63×10⁻¹⁸ J و2.46×10¹⁵ Hz، و1.89 eV = 3.02×10⁻¹⁹ J و4.56×10¹⁴ Hz.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص3): media/ph/6-1/solvay-1927.jpg — aeroman3 — Public Domain Mark 1.0 — بدون تعديل · media/ph/6-1/prism-spectrum.jpg — davidsancar — CC BY 2.0 — بدون تعديل، مع لينك الرخصة.",
+ "pages": 3,
+ "version": "v3 — شيل الفقرة المكررة من أول صفحة 3، وملء فراغ صفحة 1 (سطر عن أهمية مؤتمر سولفاي + صورة 238px)، وتكبير المخطط"
+}
