@@ -1,0 +1,62 @@
+{
+ "lesson": "ch|0|0",
+ "title": "الدرس الأول: العناصر الانتقالية — تعريفها وأهميتها (السلسلة الأولى)",
+ "document_name": "شرح ASCEND — العناصر الانتقالية: تعريفها وأهميتها · كيمياء الباب الأول",
+ "items": [
+  {
+   "type": "image",
+   "label": "قطع حديد مقطوعة",
+   "src": "media/ch/1-1/iron.jpg",
+   "credit": {
+    "file": "26--iron, cut pieces.JPG",
+    "author": "Silverhill",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:26--iron,_cut_pieces.JPG",
+    "modification": "بدون تعديل"
+   },
+   "caption": "قطع حديد مقطوعة. الحديد وحده بيمثل 5.1% من وزن القشرة الأرضية، يعني الجزء الأكبر من نسبة السلسلة كلها."
+  },
+  {
+   "type": "image",
+   "label": "كتلة نحاس طبيعي",
+   "src": "media/ch/1-1/copper.jpg",
+   "credit": {
+    "file": "Copper (29 Cu).jpg",
+    "author": "Hi-Res Images of Chemical Elements",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Copper_(29_Cu).jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "كتلة نحاس طبيعي. النحاس أول فلز عرفه الإنسان، وسبيكته مع القصدير هي البرونز، وبيستخدم في الكابلات الكهربية لأنه موصل جيد."
+  },
+  {
+   "type": "image",
+   "label": "بلورات تيتانيوم نقية",
+   "src": "media/ch/1-1/titanium.jpg",
+   "credit": {
+    "file": "Titanium crystals.jpg",
+    "author": "Hi-Res Images of Chemical Elements",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Titanium_crystals.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "بلورات تيتانيوم نقية. التيتانيوم شديد الصلابة كالصلب لكنه أقل منه كثافة، وسبائكه بتستخدم في الطائرات والمركبات الفضائية."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "موضع العناصر الانتقالية في الجدول الدوري: البلوك d في الوسط بين البلوك s على الشمال والبلوك p على اليمين",
+   "type": "svg"
+  },
+  {
+   "label": "مقارنة مستوى الطاقة ns بمستوى (n−1)d: امتلاء المستوى الفرعي d بعد المستوى s",
+   "type": "svg"
+  }
+ ],
+ "note": "تلات صور حقيقية من ويكيميديا كومنز (Silverhill بترخيص CC BY-SA 3.0، وHi-Res Images of Chemical Elements بترخيص CC BY 3.0)، مفيش أي نص إنجليزي مطبوع ولا ماركة ولا واترمارك ولا أشخاص ولا خلفية معمل فيهم (اتأكدت بالعين على الصفحات المطبوعة)، وبدون أي تعديل أو قص. في الدرس رسمان SVG مرسومان جوه الصفحة: موضع البلوك d في الجدول الدوري، ومقارنة مستوى الطاقة ns بـ (n−1)d. كل معادلات وأرقام الدرس مطبوعة نص في الصفحة مش صور. وفي آخر الدرس ٣ أسئلة اختيار من متعدد بإجاباتها مشروحة. الأرقام اتعادت مرتين: 5.1% × 1000 = 51 طن، و51 ÷ 1000 = 5.1% · مجموع الأعداد الذرية 21+22+23+24+25+26+27+28+29+30 = 255، و36 + 3 = 39 اللي بيدي الإترريوم Y · عدد أعمدة السلسلة الأولى 5 + 3 + 1 + 1 = 10. ملاحظة: الكتاب بيقول إن نسبة السلسلة الأولى حوالي 7% من القشرة، لكن مجموع نسب الجدول 5.9%، فالثابت في الصفحة هو أرقام الجدول ومعاها بوكس صغير «دقة الأرقام» بيوضح الفرق بدل ما يتغيّر أي رقم في السر.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5): media/ch/1-1/iron.jpg — Silverhill — CC BY-SA 3.0 — بدون تعديل · media/ch/1-1/copper.jpg — Hi-Res Images of Chemical Elements — CC BY 3.0 — بدون تعديل · media/ch/1-1/titanium.jpg — Hi-Res Images of Chemical Elements — CC BY 3.0 — بدون تعديل، مع لينك الرخصة لكل واحدة.",
+ "pages": 5
+}
