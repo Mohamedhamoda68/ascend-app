@@ -1,0 +1,60 @@
+{
+ "lesson": "ph|3|0",
+ "title": "الدرس الأول: التيار المتردد وقياسه (الأميتر الحراري)",
+ "document_name": "شرح ASCEND — التيار المتردد وقياسه (الأميتر الحراري) · فيزياء الباب الرابع",
+ "pages": 11,
+ "items": [
+  {
+   "type": "image",
+   "label": "محول توزيع حقيقي على عمود",
+   "src": "media/ph/4-1/pole-transformer.jpg",
+   "credit": {
+    "file": "Pole mounted transformer 4.jpg",
+    "author": "Sarang",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Pole_mounted_transformer_4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pole_mounted_transformer_4.jpg"
+   },
+   "caption": "محول توزيع حقيقي على عمود في الشارع: بياخد الجهد العالي من الشبكة وينزّله لجهد البيوت، والتيار اللي بيعدي فيه تيار متردد."
+  },
+  {
+   "type": "image",
+   "label": "سلك مقاومة بيسخن بالتيار",
+   "src": "media/ph/4-1/heating-coil.jpg",
+   "credit": {
+    "file": "Toaster-quartz element.JPG",
+    "author": "Cyungbluth",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Toaster-quartz_element.JPG"
+   },
+   "caption": "سلك مقاومة ملفوف في أنبوبة كوارتز بيسخن بالتيار لحد ما يبقى برتقالي متوهج، والحرارة بتعتمد على مربع شدة التيار مش على اتجاهه."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "الموجة الجيبية للتيار المتردد: القيمة العظمى والزمن الدوري",
+   "type": "svg"
+  },
+  {
+   "label": "تركيب الأميتر الحراري: سلك البلاتين والإيريديوم واللوحة والمؤشر والمجزئ",
+   "type": "svg"
+  },
+  {
+   "label": "تمدد السلك بالحرارة وتحويله لحركة مؤشر",
+   "type": "svg"
+  },
+  {
+   "label": "تدريج غير متساوٍ: مسافات واسعة عند القيم الصغيرة وضيقة عند الكبيرة",
+   "type": "svg"
+  },
+  {
+   "label": "دائرة مجزئ التيار: السلك والمجزئ على التوازي",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس. اتفحصت كومنز بجولات بحث بالإنجليزي والألماني والروسي عن الأميتر الحراري: كل صور الأجهزة الحقيقية فيها اسم مصنّع أو نص إنجليزي مطبوع على وش الجهاز (WESTON وAMPERES R.F. وغيرها) مش ممكن يتشال بالقص من غير ما القوس نفسه يختفي، فاترفضت. والدرس نزل برسمتين SVG للأجهزة وصورتين حقيقيتين نظيفتين.",
+ "note": "صورتين حقيقيتين من ويكيميديا كومنز: محول توزيع (Public domain) وسلك مقاومة متوهج (CC BY-SA 4.0)، وكل صورة مقصوصة ومكتوب لها المؤلف والرخصة ورابط الصفحة. الخمس رسومات SVG مرسومة (الموجة، تركيب الأميتر الحراري، تمدد السلك، التدريج غير المتساوي، دائرة المجزئ) ومعلّمة كرسومات مش صور. أي صورة فيها ماركة أو نص إنجليزي مطبوع اترفضت.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص11): Pole mounted transformer 4.jpg — Sarang — Public domain · Toaster-quartz element.JPG — Cyungbluth — CC BY-SA 4.0، مع لينك الرخصة لكل واحدة."
+}
