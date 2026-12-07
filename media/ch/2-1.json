@@ -1,0 +1,58 @@
+{
+ "lesson": "ch|1|0",
+ "title": "الدرس الأول: التحليل الوصفي وأنيونات حمض الهيدروكلوريك المخفف",
+ "document_name": "شرح ASCEND — التحليل الوصفي وأنيونات حمض الهيدروكلوريك المخفف · كيمياء الباب الثاني",
+ "items": [
+  {
+   "type": "image",
+   "label": "هيدروكسيد الكالسيوم الصلب",
+   "src": "media/ch/2-1/calcium-hydroxide.jpg",
+   "credit": {
+    "file": "Calcium hydroxide.jpg",
+    "author": "User:Walkerma",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Calcium_hydroxide.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "هيدروكسيد الكالسيوم الصلب اللي بيدوب في الماء ويكوّن ماء الجير. تعكير ماء الجير هو الكاشف التقليدي لثاني أكسيد الكربون."
+  },
+  {
+   "type": "image",
+   "label": "الكبريت الأصفر",
+   "src": "media/ch/2-1/sulfur.jpg",
+   "credit": {
+    "file": "Sulfur-sample.jpg",
+    "author": "Ben Mills",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Sulfur-sample.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "الكبريت الأصفر. راسب الكبريت ده هو اللي بيميز الثيوكبريتات عن باقي أنيونات المجموعة، لأنه الوحيد اللي بيطلع غاز SO₂ ومعاه راسب أصفر في نفس الوقت."
+  },
+  {
+   "type": "image",
+   "label": "محاليل برمنجنات البوتاسيوم",
+   "src": "media/ch/2-1/kmno4.jpg",
+   "credit": {
+    "file": "Potassium permanganate solutions 1.JPG",
+    "author": "Leiem",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Potassium_permanganate_solutions_1.JPG",
+    "modification": "بدون تعديل"
+   },
+   "caption": "محاليل برمنجنات البوتاسيوم البنفسجية بتركيزات مختلفة. الكبريتيت والثيوكبريتات والنيتريت عوامل مختزلة بتزيل اللون البنفسجي."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط مجموعات الكشف عن الأنيونات الثلاث: حمض الهيدروكلوريك المخفف (كربونات وبيكربونات وكبريتيت وكبريتيد وثيوكبريتات ونيتريت)، ثم حمض الكبريتيك المركز (كلوريد وبروميد ويوديد ونترات)، ثم كلوريد الباريوم (كبريتات وفوسفات)",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيغطي أهمية التحليل الكيميائي، والفرق بين التحليل الوصفي والكمي وترتيبهما، وتقسيم الأنيونات لثلاث مجموعات، والكشف عن أنيونات مجموعة حمض الهيدروكلوريك المخفف الستة بالغازات والرواسب مع معادلاتها. كل المعادلات مطبوعة نصا في الصفحات مش صور.",
+ "credits_in_pdf": true,
+ "pages": 5
+}
