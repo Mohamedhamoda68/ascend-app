@@ -1,0 +1,39 @@
+{
+ "lesson": "ph|7|0",
+ "title": "الدرس الأول: أشباه الموصلات النقية والمطعمة",
+ "document_name": "شرح ASCEND — أشباه الموصلات النقية والمطعمة · فيزياء الباب الثامن",
+ "items": [
+  {
+   "type": "image",
+   "label": "رقاقة سيليكون أحادية البلورة",
+   "src": "media/ph/8-1/silicon-chips.jpg",
+   "credit": {
+    "file": "Silicon Wafer 20190210.jpg",
+    "author": "Enrique Jiménez",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "رقاقة سيليكون أحادية البلورة: الذرات مرتبة بانتظام في الأبعاد الثلاثة، وعليها مئات الدوائر المتكاملة، وكل مربع صغير فيها شريحة كاملة."
+  },
+  {
+   "type": "image",
+   "label": "رقاقة سيليكون متعددة البلورات",
+   "src": "media/ph/8-1/silicon-wafer.jpg",
+   "credit": {
+    "file": "Multicrystalline silicon wafer with thin film iridescence.jpg",
+    "author": "Radiotrefoil",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Multicrystalline_silicon_wafer_with_thin_film_iridescence.jpg",
+    "modification": "مقصوصة من الوسط (3286×2041 ← 1129×718)"
+   },
+   "caption": "صورة مقربة لسطح رقاقة سيليكون متعددة البلورات: الحبيبات اتجاهاتها مختلفة، فتبدو بألوان متداخلة."
+  }
+ ],
+ "schematics": [],
+ "note": "5 صفحات بامتلاء 95% / 98% / 93% / 93% / 97%، مفيش نص مقطوع ولا فقرة مكررة في أول صفحة. صورتان حقيقيتان من ويكيميديا كومنز (CC BY-SA 2.0 وCC BY-SA 4.0) بدون أي تعديل، ما عدا الصورة الثانية مقصوصة من الوسط عشان تشيل خلفية المعمل (3286×2041 ← 1129×718)، ومفيش واترمارك ولا نص إنجليزي مطبوع ولا أشخاص. الرسوم التخطيطية (حزم الطاقة، الشبكة البلورية والفجوة، التطعيم بالنوعين n وp) SVG جوه الصفحات. الأرقام: 10²⁰ ÷ 10¹⁵ = 10⁵ cm⁻³، و10¹⁵ ÷ 10⁵ = 10¹⁰، و10²⁰ ÷ 10¹⁶ = 10⁴، وتيار الفجوات 3 µA والتيار الكلي 3 + 3 = 6 µA.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في ص5: media/ph/8-1/silicon-wafer.jpg — Radiotrefoil — CC BY-SA 4.0 — creativecommons.org/licenses/by-sa/4.0 (مقصوصة من الوسط 3286×2041 ← 1129×718) · media/ph/8-1/silicon-chips.jpg — Enrique Jiménez — CC BY-SA 2.0 — creativecommons.org/licenses/by-sa/2.0 (بدون تعديل).",
+ "pages": 5
+}
