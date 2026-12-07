@@ -1,0 +1,53 @@
+{
+ "lesson": "ch|2|2",
+ "title": "الدرس الثالث: أثر درجة الحرارة والضغط والعوامل الحفازة والضوء",
+ "document_name": "شرح ASCEND — أثر درجة الحرارة والضغط والعوامل الحفازة والضوء · كيمياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "بلورات كلوريد الكوبالت الثنائي المتهدرت",
+   "src": "media/ch/3-3/cobalt.jpg",
+   "credit": {
+    "file": "Cobalt(II) chloride hexahydrate.jpg",
+    "author": "User:Walkerma",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cobalt(II)_chloride_hexahydrate.jpg",
+    "modification": "قص شريط 2:1 من منتصف الصورة: من اليسار 0، ومن أعلى 152، بعرض 724 وارتفاع 362 (من أصل 724×706)"
+   },
+   "caption": "بلورات كلوريد الكوبالت الثنائي المتهدرت CoCl₂·6H₂O لونها وردي. بالتسخين بتفقد ماء التبلر ويتحوّل الملح للصورة اللامائية الزرقاء CoCl₂، وده الاتجاه الماص للحرارة، فرفع الحرارة بيخدمه. وبإضافة الماء بيرجع وردي تاني."
+  },
+  {
+   "type": "image",
+   "label": "مسحوق خامس أكسيد الفاناديوم",
+   "src": "media/ch/3-3/v2o5.jpg",
+   "credit": {
+    "file": "V2O5powder.jpg",
+    "author": "Materialscientist",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:V2O5powder.jpg",
+    "modification": "قص شريط 2:1: من اليسار 0، ومن أعلى 70، بعرض 700 وارتفاع 350 (من أصل 700×505)"
+   },
+   "caption": "مسحوق خامس أكسيد الفاناديوم V₂O₅ البرتقالي، الحفاز المستخدم في تصنيع حمض الكبريتيك بطريقة التلامس. وجوده بيقصّر الزمن اللازم للوصول لاتزان 2SO₂ + O₂ ⇌ 2SO₃، وبيسيب موضع الاتزان وثابته زي ما هما."
+  },
+  {
+   "type": "image",
+   "label": "غاز الكلور في أنبوبة زجاجية",
+   "src": "media/ch/3-3/chlorine.jpg",
+   "credit": {
+    "file": "Chlorine ampoule.jpg",
+    "author": "W. Oelen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Chlorine_ampoule.jpg",
+    "modification": "بدون تعديل (600×240 كاملة)"
+   },
+   "caption": "غاز الكلور الأخضر المصفر في أنبوبة زجاجية مقفولة. نفس الغاز لما بيدوب في الماء بيكوّن ماء الكلور، والاتزان اللي جواه بيتأثر بالضوء لأن الضوء بيحلل HClO ويسحبه من التفاعل."
+  }
+ ],
+ "schematics": [],
+ "note": "الدرس بيغطي العوامل اللي بتزح موضع الاتزان: درجة الحرارة (المؤثر الوحيد اللي بيغيّر ثابت الاتزان، ورفعها يخدم الماص)، والضغط (يخدم الطرف الأقل مولات غاز)، والعوامل الحفازة (بتسرّع الوصول وبس)، والضوء (يحلل HClO في ماء الكلور فيزح الاتزان). وفيه جدول ظروف الحرارة في هابر والتلامس وأوستفالد، ومثال محلول بالحساب على أثر الضغط (Kc = 1.25 وQ = 0.625 بعد تنصيف الحجم)، وجدول ملخص للمؤثرات، وخمسة أسئلة اختيار من متعدد بإجاباتها. كل المعادلات مطبوعة نصًا مش صور.",
+ "credits_in_pdf": true,
+ "pages": 7
+}
