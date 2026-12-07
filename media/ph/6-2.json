@@ -1,0 +1,39 @@
+{
+ "lesson": "ph|5|1",
+ "title": "الدرس الثاني: الطيف الخطي للهيدروجين",
+ "document_name": "شرح ASCEND — الطيف الخطي للهيدروجين · فيزياء الباب السادس",
+ "items": [
+  {
+   "type": "image",
+   "label": "الشمس بفلتر الهيدروجين ألفا",
+   "src": "media/ph/6-2/sun-halpha.jpg",
+   "credit": {
+    "file": "Hydrogen Alpha Sun",
+    "author": "upsidedown astronomer",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://www.flickr.com/photos/106648653@N05/40660814140",
+    "modification": "بدون تعديل"
+   },
+   "caption": "الشمس مصورة بفلتر الهيدروجين ألفا عند 656 نانومتر: الغاز الظاهر كله هيدروجين يبعث نفس الخط الأحمر الأول في متسلسلة بالمر، ولهذا نراه بهذا اللون."
+  },
+  {
+   "type": "image",
+   "label": "طيف الشمس بخطوط الامتصاص",
+   "src": "media/ph/6-2/sun-spectrum.jpg",
+   "credit": {
+    "file": "Sunlight spectrum with Fraunhofer Lines",
+    "author": "yellowcloud",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/63794141@N00/5794359801",
+    "modification": "بدون تعديل"
+   },
+   "caption": "طيف الشمس بخطوط الامتصاص السوداء: الغازات الباردة في طبقات الشمس تمتص أطوالا موجية محددة، فتظهر خطوطا مكان الألوان."
+  }
+ ],
+ "schematics": [],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (upsidedown astronomer بترخيص CC0 1.0، وyellowcloud CC BY 2.0)، مفيش أي نص إنجليزي مطبوع ولا ماركة ولا علامة حقوق ولا واترمارك فيهما (اتأكدت بالعين على الصفحات المطبوعة)، وبدون أي تعديل. مفيش رسومات SVG في الدرس. ملف الشرح الأصلي في التطبيق 3 صفحات، والملف 3 صفحات. الأرقام اتعادت مرتين: 1.89 eV و656 nm · 10.2 eV و121.6 nm · 2.057×10⁶ m⁻¹ و486 nm · 2.30×10⁶ m⁻¹ و434 nm.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص3): media/ph/6-2/sun-halpha.jpg — StephenGA — CC0 1.0 — بدون تعديل · media/ph/6-2/sun-spectrum.jpg — yellowcloud — CC BY 2.0 — بدون تعديل، مع لينك الرخصة.",
+ "pages": 3
+}
