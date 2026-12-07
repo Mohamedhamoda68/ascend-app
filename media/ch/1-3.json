@@ -1,0 +1,58 @@
+{
+ "lesson": "ch|0|2",
+ "title": "الدرس الثالث: الخواص العامة للسلسلة الانتقالية الأولى",
+ "document_name": "شرح ASCEND — الخواص العامة للسلسلة الانتقالية الأولى · كيمياء الباب الأول",
+ "items": [
+  {
+   "type": "image",
+   "label": "قطعة كوبالت نقية",
+   "src": "media/ch/1-3/cobalt.jpg",
+   "credit": {
+    "file": "Cobalt (27 Co).jpg",
+    "author": "Hi-Res Images of Chemical Elements",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cobalt_(27_Co).jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "قطعة كوبالت نقية. الكوبالت من الفلزات القليلة في السلسلة اللي بتظهر مغناطيسية حديدية، وكتلته 58.9 u أعلى من كتلة النيكل اللي بعده في العدد الذري."
+  },
+  {
+   "type": "image",
+   "label": "بلورات ماجنتيت",
+   "src": "media/ch/1-3/magnetite.jpg",
+   "credit": {
+    "file": "Magnetite-118736.jpg",
+    "author": "Robert M. Lavinsky",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnetite-118736.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "بلورات ماجنتيت، وهو أكسيد حديد طبيعي بينجذب للمغناطيس بقوة. الخاصية المغناطيسية في الحالة دي بترجع لإلكترونات مفردة في مستوى 3d."
+  },
+  {
+   "type": "image",
+   "label": "مقطع نيكل إلكتروليتي",
+   "src": "media/ch/1-3/nickel.jpg",
+   "credit": {
+    "file": "Electrolytic nickel section.jpg",
+    "author": "Hi-Res Images of Chemical Elements",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_nickel_section.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "مقطع نيكل إلكتروليتي. النيكل من الفلزات اللي بتستخدم عامل حفاز وفي السبائك، وصلادته ومقاومته للصدأ سببها الترابط القوي في الشبكة الفلزية."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "تدرج الكثافة (g/cm³) عبر السلسلة الانتقالية الأولى من السكانديوم للنحاس ثم انخفاضها عند الخارصين",
+   "type": "svg"
+  }
+ ],
+ "note": "تلات صور حقيقية من ويكيميديا كومنز (Hi-Res Images of Chemical Elements بترخيص CC BY 3.0 لصورتين، وRobert M. Lavinsky بترخيص CC BY-SA 3.0 للماجنتيت)، مفيش أي نص إنجليزي مطبوع ولا ماركة ولا واترمارك ولا أشخاص ولا خلفية معمل، وبدون أي تعديل أو قص (اتأكدت بالعين على الصفحات المطبوعة). في الدرس رسم SVG واحد مرسوم جوه الصفحة لتدرج الكثافة، وكل الأرقام والصيغ مطبوعة نص في الصفحة مش صور. الأرقام اتحسبت مرتين: 8.92 ÷ 3.10 = 2.88 (كثافة النحاس تقارب ثلاثة أمثال السكانديوم) · ترتيب الكتل Fe 55.9 ← Ni 58.7 ← Co 58.9 مقابل الترتيب بالعدد الذري Fe 26 ← Co 27 ← Ni 28 · أعلى كثافة Cu 8.92 ثم Ni 8.90 ثم Co 8.70 · أعلى انصهار Cr 1890 وأدنى Zn 420 · أعلى غليان Sc 3900 وأدنى Zn 907 · أنصاف أقطار الحديد والكروم والنيكل 1.16 و1.17 و1.15 Å متقاربة. وفي آخر الدرس ٣ أسئلة اختيار من متعدد بإجاباتها مشروحة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5): media/ch/1-3/cobalt.jpg — Hi-Res Images of Chemical Elements — CC BY 3.0 — بدون تعديل · media/ch/1-3/magnetite.jpg — Robert M. Lavinsky — CC BY-SA 3.0 — بدون تعديل · media/ch/1-3/nickel.jpg — Hi-Res Images of Chemical Elements — CC BY 3.0 — بدون تعديل، مع لينك الرخصة لكل واحدة.",
+ "pages": 5
+}
