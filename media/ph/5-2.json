@@ -1,0 +1,43 @@
+{
+ "lesson": "ph|4|1",
+ "title": "الدرس الثاني: تفسير بلانك والانبعاث الحراري",
+ "document_name": "شرح ASCEND — تفسير بلانك والانبعاث الحراري · فيزياء الباب الخامس",
+ "items": [
+  {
+   "type": "image",
+   "label": "فتيلة مصباح متوهجة",
+   "src": "media/ph/5-2/bulb-glow.jpg",
+   "credit": {
+    "file": "The last glow",
+    "author": "derpoly",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://www.flickr.com/photos/58038482@N03/8288583987",
+    "modification": "مقصوصة (قص الجزء السفلي من قاعدة المصباح لإخراج الكتابة الصغيرة)"
+   },
+   "caption": "فتيلة مصباح متوهجة: الكم عند ترددات الضوء المرئي صغير جدا، ولهذا لا نحس بالتكمية في حياتنا اليومية."
+  },
+  {
+   "type": "image",
+   "label": "حديد ساخن في ورشة",
+   "src": "media/ph/5-2/hot-metal.jpg",
+   "credit": {
+    "file": "Axe Forging",
+    "author": "alusch",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://www.flickr.com/photos/185077236@N04/52285173692"
+   },
+   "caption": "حديد ساخن في ورشة حدادة: لونه الأحمر دليل على حرارته، وطيفه متصل بقمة في تحت الأحمر."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "منحنى بلانك مقابل توقع رايلي وجينز (الكارثة فوق البنفسجية)",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (derpoly و alusch — CC BY-SA 2.0)، الأولى مقصوصة لإخراج الكتابة الصغيرة على قاعدة المصباح والثانية بدون تعديل، ومفيش نص إنجليزي مطبوع ولا ماركة في القص النهائي (اتأكدت بالعين على الصفحات المطبوعة). رسم واحد SVG. ملف الشرح الأصلي في التطبيق 3 صفحات نص بدون أي صورة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص3): derpoly — CC BY-SA 2.0 — مقصوصة · alusch — CC BY-SA 2.0 — بدون تعديل، مع لينك الرخصة.",
+ "pages": 3
+}
