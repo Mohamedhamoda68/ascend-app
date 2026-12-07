@@ -149,7 +149,8 @@ table.t th{color:var(--mut);font-weight:600;font-size:12.5px}
 .ibnone{margin-top:8px;font-size:12.5px;color:#8A6D1F;background:#FFF8E6;border:1px solid #F2E2B0;border-radius:7px;padding:6px 10px;display:inline-block}
 .sheet .wib{margin-top:1.5mm;padding:2mm;background:#F4F8FC;border:1px solid #cfe0ee;border-radius:1.5mm}
 .sheet .wib .ibt{font-size:11px;font-weight:700;color:#14506E}
-.sheet .wib .ibf{font-size:12.5px;font-weight:700;text-align:center;margin:1mm 0}
+.sheet .wib .ibf{font-size:12.5px;font-weight:700;text-align:center;margin:1mm 0;color:#0B2A3A}
+.sheet .wib .ibf .katex{color:#0B2A3A}
 .sheet .wib .ibl{font-size:10px;color:#0E7490;border:0;background:none;padding:0}
 .sheet .wnol{margin:2mm 0 0;padding-inline-start:5mm;font-size:10.5px;line-height:1.7}
 .sheet .wnote{font-size:10px;color:#5b7086;margin-top:1mm}
