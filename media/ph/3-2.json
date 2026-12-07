@@ -1,0 +1,81 @@
+{
+ "lesson": "ph|2|1",
+ "title": "الدرس الثاني: الحث المتبادل والحث الذاتي والتيارات الدوامية",
+ "document_name": "شرح ASCEND — الحث المتبادل والحث الذاتي والتيارات الدوامية · فيزياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "ملفان على قلب واحد (حث متبادل)",
+   "src": "media/ph/3-2/mutual-transformer.jpg",
+   "credit": {
+    "file": "Bifilar wound toroidal transformer.jpg",
+    "author": "Windell Oskay from Sunnyvale, CA, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bifilar_wound_toroidal_transformer.jpg"
+   },
+   "caption": "ملفين ملفوفين على قلب واحد بلونين مختلفين: ده الشكل العملي للحث المتبادل. أي تغيّر في تيار اللف الأول بيعدّي في القلب ويظهر قوة دافعة في اللف التاني."
+  },
+  {
+   "type": "image",
+   "label": "ملف نحاسي على قلب دائري",
+   "src": "media/ph/3-2/toroidal-coil.jpg",
+   "credit": {
+    "file": "Toroidal inductor.jpg",
+    "author": "Peripitus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toroidal_inductor.jpg"
+   },
+   "caption": "ملف نحاسي ملفوف على قلب دائري: اللفات قريبة من بعضها والقلب جواها، فالحث الذاتي بيكبر. ده الشكل اللي بتلاقيه في ملفات الخنق (choke) وفي مصادر القدرة."
+  },
+  {
+   "type": "image",
+   "label": "فرن حثي بيصهر معدن",
+   "src": "media/ph/3-2/induction-furnace.jpg",
+   "credit": {
+    "file": "Melting of metal with an induction heating furnace.jpg",
+    "author": "PowderBN",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Melting_of_metal_with_an_induction_heating_furnace.jpg"
+   },
+   "caption": "فرن حثي بيصهر معدن: التيارات الدوامية جوه المعدن نفسه هي اللي بتسخّنه، من غير لهب ولا تلامس."
+  },
+  {
+   "type": "image",
+   "label": "قلب مولد من شرائح معزولة",
+   "src": "media/ph/3-2/laminated-core.jpg",
+   "credit": {
+    "file": "Generator Core In progress.JPG",
+    "author": "Wtshymanski",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Generator_Core_In_progress.JPG",
+    "modification": "مقصوصة (قص على الشرائح نفسها لإزالة خلفية الورشة) — crop 300,430 → 760,700 من 1280×960"
+   },
+   "caption": "شرائح قلب مولد كهربي معزولة ومرصوصة على بعضها: كل شريحة معزولة عن اللي جنبها، فبتقطع مسار التيارات الدوامية، والحرارة المهدورة تقل والكفاءة تزيد."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "ملفان متجاوران على قلب واحد: تغيّر I₁ ⟶ تغيّر الفيض ⟶ emf₂",
+   "type": "svg"
+  },
+  {
+   "label": "الحث الذاتي: تيار الملف المتغيّر يولّد قوة دافعة معاكسة في نفس الملف",
+   "type": "svg"
+  },
+  {
+   "label": "هندسة الملف اللولبي: N و A و l",
+   "type": "svg"
+  },
+  {
+   "label": "تيارات دوامية داخل صفيحة معدنية في مجال متغيّر",
+   "type": "svg"
+  }
+ ],
+ "note": "أربع صور حقيقية من ويكيميديا كومنز، والمؤلف والرخصة ورابط صفحة الملف مسجلين لكل صورة. التلاتة الأولانيين «بدون تعديل»، وصورة القلب مقصوصة (قص على الشرائح نفسها) ومفيش فيها نص إنجليزي مطبوع ولا براند ولا واترمارك (اتأكدت بالعين على كل صورة بعد الاستخراج من الـPDF). الرسومات الأربعة SVG مرسومة، مش صور. ملف الشرح الأصلي في التطبيق 5 صفحات نص بدون أي صورة، فكل الصور من عندنا.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5): Windell Oskay — CC BY 2.0 · Peripitus — CC BY-SA 4.0 · PowderBN — CC BY 4.0 · Wtshymanski — CC BY-SA 3.0 — مقصوصة، مع لينك الرخصة و«بدون تعديل».",
+ "pages": 5
+}
