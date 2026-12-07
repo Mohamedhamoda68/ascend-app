@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASCEND · امتحان تجريبي — التيار وشدة التيار</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="app.css">
+<style>
+  body{padding:18px 0}
+  .twrap{max-width:1000px;margin:0 auto;padding:0 14px}
+  .qbox{background:#0F2433;border:1px solid #1B4A5E;border-radius:14px;padding:16px 18px;margin-bottom:14px}
+  .qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;color:#9FC4D6;font-size:13px}
+  .qtext{font-size:17.5px;line-height:2;color:#EAF6FF;margin-bottom:12px}
+  .opt{display:flex;gap:10px;align-items:flex-start;background:#0B2230;border:1px solid #1B4A5E;border-radius:10px;padding:11px 13px;margin-bottom:9px;cursor:pointer;font-size:16px;color:#EAF6FF;line-height:1.9}
+  .opt:hover{border-color:#2A6E88}
+  .opt .k{width:26px;height:26px;border-radius:50%;background:#12384A;display:grid;place-items:center;font-weight:800;font-size:13px;color:#7FE0F0;flex:0 0 auto}
+  .opt.right{border-color:#22C55E;background:#0C2E22}
+  .opt.right .k{background:#22C55E;color:#04231A}
+  .opt.wrong{border-color:#F43F5E;background:#33101A}
+  .opt.wrong .k{background:#F43F5E;color:#2A0710}
+  .opt.locked{cursor:default}
+  .navrow{display:flex;gap:8px;justify-content:space-between;margin:14px 0}
+  .grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .gn{width:34px;height:34px;border-radius:8px;border:1px solid #1B4A5E;background:#0B2230;color:#9FC4D6;display:grid;place-items:center;font-size:12.5px;cursor:pointer}
+  .gn.ok{background:#0C2E22;border-color:#22C55E;color:#7BE3A8}
+  .gn.no{background:#33101A;border-color:#F43F5E;color:#FF9DB0}
+  .gn.cur{outline:2px solid #7FE0F0}
+  .fullist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .fl{background:#0F2433;border:1px solid #1B4A5E;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#D8ECF6;line-height:1.85}
+  .fl .n{color:#7FE0F0;font-weight:800;margin-inline-end:6px}
+  .fl .idea{color:#9FC4D6;font-size:12px;margin-top:6px}
+  @media print{ body{padding:0} .twrap{max-width:none;padding:0} }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="printroot"></div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<script>
+(function () {
+  var LET = ['أ', 'ب', 'ج', 'د'];
+  var DAR = { easy: 'سهل', medium: 'متوسط', hard: 'صعب' };
+  var MAXQ = 60, app = document.getElementById('app'), printroot = document.getElementById('printroot');
+  var S = { bank: null, ideas: {}, pdf: '', qs: [], i: 0, ans: {}, done: false, endsAt: 0, tick: null, name: '' };
+
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+  function math(root) {
+    if (!window.renderMathInElement) return;
+    try { renderMathInElement(root || document.body, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], throwOnError: false }); } catch (e) {}
+  }
+  function pdfUrl(p) { return /^(https?:|\/|\.\.\/)/.test(p) ? p : '../' + p; }
+  function fmt(sec) { sec = Math.max(0, sec); var m = Math.floor(sec / 60), s = sec % 60; return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; }
+
+  function shortOf(q) {
+    var p0 = (q.source && q.source.parts && q.source.parts[0]) || {};
+    if (!p0.label) return 'بنك الدرس';
+    return [p0.label, p0.year].filter(function (z) { return z != null && z !== ''; }).join(' ');
+  }
+  function chip(q) {
+    return '<span class="srcchip" dir="rtl"><span class="c1">ثانوية عامة</span>' +
+      '<span class="c2">' + esc(shortOf(q)) + '</span>' +
+      '<span class="c3">' + (DAR[q.diff] || 'غير مصنّف') + '</span></span>';
+  }
+  function ideaHtml(ideaId) {
+    var it = S.ideas[ideaId];
+    if (!it) return '';
+    var pg = +it.page || 0, link = '';
+    if (pg && S.pdf) link = '<a class="ibl" href="' + esc(pdfUrl(S.pdf) + '#page=' + pg) + '" target="_blank" rel="noopener">الشرح صفحة ' + pg + '</a>';
+    var f = it.formula ? '<div class="ibf">' + (String(it.formula).indexOf('$') >= 0 ? esc(it.formula) : '$$' + esc(it.formula) + '$$') + '</div>' : '';
+    return '<div class="ideablk"><div class="ibt">' + esc(it.title || '') + '</div>' + f + link + '</div>';
+  }
+
+  function graded(all) {
+    var pools = { easy: [], medium: [], hard: [] };
+    all.forEach(function (q) { (pools[q.diff] || pools.medium).push(q); });
+    var order = ['easy', 'medium', 'hard'], take = {}, have = 0;
+    order.forEach(function (l) { take[l] = pools[l].slice(0, 20); have += take[l].length; });
+    for (var i = 0; i < 3 && have < MAXQ; i++) {
+      var l = order[i], extra = Math.min(MAXQ - have, pools[l].length - take[l].length);
+      if (extra > 0) { take[l] = pools[l].slice(0, take[l].length + extra); have += extra; }
+    }
+    return take.easy.concat(take.medium, take.hard);
+  }
+
+  function load() {
+    return Promise.all([
+      fetch('bank/ph-1-1.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
+      fetch('ideas/ph-1-1.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
+      fetch('lessons.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).catch(function () { return {}; })
+    ]).then(function (res) {
+      S.bank = res[0];
+      (res[1] || []).forEach(function (it) { S.ideas[it.idea_id] = it; });
+      S.pdf = (res[2] && res[2]['1-1'] && res[2]['1-1'].pdf) || '';
+      S.qs = graded(S.bank.questions || []);
+    });
+  }
+
+  function screenStart() {
+    app.innerHTML = '';
+    var w = el('div', 'twrap');
+    w.appendChild(el('div', 'hd', '<div><h1>امتحان تجريبي · التيار وشدة التيار</h1>' +
+      '<div class="sub">١-١ · ' + S.qs.length + ' سؤال متدرّج: أول ٢٠ سهل · ٢٠ متوسط · ٢٠ صعب · تصحيح فوري</div></div>'));
+    var card = el('div', 'card');
+    var l = el('label', 'f', '<span>اسم الطالب</span>');
+    var inp = el('input'); inp.type = 'text'; inp.placeholder = 'اكتب اسمك الأول';
+    l.appendChild(inp); card.appendChild(l);
+    card.appendChild(el('div', 'mut', 'المدة المقترحة ٩٠ دقيقة (سهل ×١ · متوسط ×١.٥ · صعب ×٢). الامتحان بيتصحّح فورًا مع كل اختيار.'));
+    var go = el('button', 'btn pri', 'ابدأ الامتحان');
+    go.style.marginTop = '14px';
+    go.onclick = function () {
+      var nm = inp.value.trim();
+      if (!nm) { inp.focus(); inp.style.outline = '2px solid var(--bad)'; return; }
+      S.name = nm; startExam();
+    };
+    card.appendChild(go);
+    w.appendChild(card); app.appendChild(w);
+    math(app);
+  }
+
+  function startExam() {
+    S.i = 0; S.ans = {}; S.done = false;
+    S.endsAt = Date.now() + 90 * 60000;
+    if (S.tick) clearInterval(S.tick);
+    S.tick = setInterval(function () {
+      var left = Math.round((S.endsAt - Date.now()) / 1000);
+      var t = document.getElementById('tt');
+      if (t) t.textContent = fmt(left);
+      if (left <= 0) { clearInterval(S.tick); finish(); }
+    }, 1000);
+    screenExam();
+  }
+
+  function screenExam() {
+    app.innerHTML = '';
+    var w = el('div', 'twrap');
+    var q = S.qs[S.i];
+    var hd = el('div', 'hd', '<div><h1>' + esc(S.name) + ' · امتحان تجريبي ١-١</h1>' +
+      '<div class="sub">سؤال ' + (S.i + 1) + ' من ' + S.qs.length + ' · الوقت المتبقي <b id="tt">90:00</b></div></div>');
+    w.appendChild(hd);
+
+    var box = el('div', 'qbox');
+    box.appendChild(el('div', 'qhead', '<span>سؤال ' + (S.i + 1) + '</span>' + chip(q)));
+    box.appendChild(el('div', 'qtext', esc(q.question)));
+    if (q.figure) {
+      var im = el('img'); im.src = '../' + q.figure; im.alt = '';
+      im.style.cssText = 'max-width:100%;border-radius:10px;margin:6px 0 12px;background:#fff;padding:6px';
+      box.appendChild(im);
+    }
+    var chosen = S.ans[q.id];
+    var opts = el('div');
+    (q.options || []).forEach(function (o, j) {
+      var c = 'opt';
+      if (chosen != null) {
+        c += ' locked';
+        if (j === q.options.findIndex(function (x) { return x.k === q.answer; })) c += ' right';
+        else if (chosen === j) c += ' wrong';
+      }
+      var d = el('div', c, '<span class="k">' + esc(o.k) + '</span><span>' + esc(o.t) + '</span>');
+      if (chosen == null) d.onclick = function () { S.ans[q.id] = j; screenExam(); };
+      opts.appendChild(d);
+    });
+    box.appendChild(opts);
+
+    if (chosen != null) {
+      var rightIx = (q.options || []).findIndex(function (x) { return x.k === q.answer; });
+      var ok = chosen === rightIx;
+      box.appendChild(el('div', 'mut', ok ? '<span class="ok">إجابة صحيحة ✓</span>' :
+        '<span style="color:var(--bad)">إجابة غلط — الصح: ' + esc((q.options[rightIx] || {}).k || '') + ') ' + esc((q.options[rightIx] || {}).t || '') + '</span>'));
+      if (q.explanation) box.appendChild(el('div', 'wexp', esc(q.explanation)));
+      box.appendChild(el('div', null, ideaHtml(q.idea_id)));
+    }
+    w.appendChild(box);
+
+    var nav = el('div', 'navrow');
+    var prev = el('button', 'btn', 'السابق'); prev.disabled = S.i === 0;
+    prev.onclick = function () { S.i--; screenExam(); };
+    var next = el('button', 'btn pri', S.i === S.qs.length - 1 ? 'إنهاء وعرض النتيجة' : 'التالي');
+    next.onclick = function () { if (S.i === S.qs.length - 1) finish(); else { S.i++; screenExam(); } };
+    nav.appendChild(next); nav.appendChild(prev);
+    w.appendChild(nav);
+
+    var grid = el('div', 'grid');
+    S.qs.forEach(function (x, ix) {
+      var c = 'gn';
+      if (S.ans[x.id] != null) {
+        var ri = (x.options || []).findIndex(function (o) { return o.k === x.answer; });
+        c += (S.ans[x.id] === ri ? ' ok' : ' no');
+      }
+      if (ix === S.i) c += ' cur';
+      var b = el('div', c, String(ix + 1));
+      b.onclick = function () { S.i = ix; screenExam(); };
+      grid.appendChild(b);
+    });
+    w.appendChild(grid);
+    app.appendChild(w);
+    math(app);
+  }
+
+  function finish() {
+    if (S.done) return;
+    S.done = true;
+    if (S.tick) clearInterval(S.tick);
+    var right = 0, wrong = 0, blank = 0;
+    S.qs.forEach(function (q) {
+      var ri = (q.options || []).findIndex(function (o) { return o.k === q.answer; });
+      var a = S.ans[q.id];
+      if (a == null) blank++; else if (a === ri) right++; else wrong++;
+    });
+    screenResult({ right: right, wrong: wrong, blank: blank, total: S.qs.length });
+  }
+
+  function screenResult(r) {
+    app.innerHTML = '';
+    printroot.innerHTML = '';
+    var pct = Math.round(100 * r.right / r.total);
+    var w = el('div', 'twrap');
+    var hd = el('div', 'hd', '<div><h1>نتيجة الامتحان التجريبي</h1><div class="sub">' + esc(S.name) + ' · التيار وشدة التيار · ١-١</div></div>');
+    w.appendChild(hd);
+    var card = el('div', 'card');
+    card.innerHTML = '<div style="font-size:34px;font-weight:900;color:#7FE0F0">' + r.right + ' / ' + r.total + ' · ' + pct + '%</div>' +
+      '<div class="mut" style="margin-top:8px">صحيحة ' + r.right + ' · غلط ' + r.wrong + ' · بدون إجابة ' + r.blank + '</div>';
+    var pr = el('button', 'btn pri', 'اطبع ورقة النتيجة A4');
+    pr.style.marginTop = '14px';
+    pr.onclick = function () { window.print(); };
+    card.appendChild(pr);
+    w.appendChild(card);
+
+    // ---- A4 sheet
+    var sh = el('div', 'sheet');
+    sh.appendChild(el('div', 'top', '<div class="brand">ASCEND<small>من تطوير محمد حموده · الثانوية العامة</small></div>' +
+      '<div class="who"><b>ورقة نتيجة امتحان تجريبي</b><br>الفيزياء · التيار وشدة التيار (١-١)<br>' + esc(S.name) + '</div>'));
+    sh.appendChild(el('h2', null, 'الدرجة: ' + r.right + ' من ' + r.total + ' — ' + pct + '%'));
+    sh.appendChild(el('div', 'meta', 'سهل ٢٠ · متوسط ٢٠ · صعب ٢٠ · تصحيح فوري'));
+    var tbl = el('table');
+    tbl.innerHTML = '<tr><th>#</th><th>السؤال</th><th>إجابتك</th><th>الصح</th></tr>';
+    S.qs.forEach(function (q, ix) {
+      var ri = (q.options || []).findIndex(function (o) { return o.k === q.answer; });
+      var a = S.ans[q.id];
+      var mine = a == null ? '—' : (q.options[a] || {}).k || '—';
+      var okc = (a === ri) ? 'ok' : 'no';
+      tbl.innerHTML += '<tr class="' + (a === ri ? '' : 'weak') + '"><td>' + (ix + 1) + '</td><td>' + esc((q.question || '').slice(0, 90)) +
+        ' ' + chip(q) + '</td><td class="' + okc + '">' + esc(mine) + '</td><td>' + esc(q.answer) + '</td></tr>';
+    });
+    sh.appendChild(tbl);
+    var ideas = el('div', 'appendix');
+    ideas.innerHTML = '<h3 class="sh">الأفكار والقوانين المستخدمة</h3><div class="wgrid">' +
+      S.qs.map(function (q) {
+        var it = S.ideas[q.idea_id]; if (!it) return '';
+        return '<div class="wcard"><div class="wchip">' + chip(q) + '</div><div class="wtxt">' + esc((q.question || '').slice(0, 80)) + '</div>' + ideaHtml(q.idea_id) + '</div>';
+      }).join('') + '</div>';
+    sh.appendChild(ideas);
+    sh.appendChild(el('div', 'stamp', 'ASCEND · ورقة مولّدة من بنك الدرس · ' + new Date().toLocaleDateString('ar-EG')));
+    printroot.appendChild(sh);
+
+    // ---- full lesson list
+    var all = el('div', 'card');
+    all.appendChild(el('h3', null, 'كل أسئلة الدرس (١-١) — ' + (S.bank.questions || []).length + ' سؤال'));
+    var list = el('div', 'fullist');
+    (S.bank.questions || []).forEach(function (q, ix) {
+      var it = S.ideas[q.idea_id];
+      list.appendChild(el('div', 'fl', '<span class="n">' + (ix + 1) + '.</span>' + esc(q.question) + ' ' + chip(q) +
+        (it ? '<div class="idea">فكرة: ' + esc(it.title) + '</div>' : '<div class="idea">راجع الدرس من أوله</div>')));
+    });
+    all.appendChild(list);
+    w.appendChild(all);
+    app.appendChild(w);
+    math(app); math(printroot);
+  }
+
+  load().then(screenStart).catch(function (e) {
+    app.innerHTML = '<div class="twrap"><div class="card" style="color:var(--bad)">تعذّر تحميل بيانات الدرس: ' + esc(e.message) + '</div></div>';
+  });
+})();
+</script>
+</body>
+</html>
