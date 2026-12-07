@@ -1,0 +1,66 @@
+{
+  "lesson": "ch|4|2",
+  "title": "الدرس الثالث: الميثان",
+  "document_name": "شرح ASCEND — الدرس الثالث: الميثان · كيمياء الباب الخامس",
+  "items": [
+    {
+      "type": "image",
+      "label": "مستنقع ماء راكد",
+      "src": "media/ch/5-3/swamp.jpg",
+      "credit": {
+        "file": "Scenic green swamp marsh and water vegetation.jpg",
+        "author": "Hornbaker Chelsi, U.S. Fish and Wildlife Service",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Scenic_green_swamp_marsh_and_water_vegetation.jpg",
+        "modification": "مقصوصة: من اليسار 0، ومن أعلى 1329، بعرض 2448 وارتفاع 1224"
+      },
+      "caption": "مستنقع ماء راكد بتتحلل فيه المواد العضوية. الفقاقيع اللي بتطلع من القاع هي ميثان، وده سبب تسميته غاز المستنقعات."
+    },
+    {
+      "type": "image",
+      "label": "شمع البارافين",
+      "src": "media/ch/5-3/paraffin.jpg",
+      "credit": {
+        "file": "Paraffin wax.jpg",
+        "author": "Cjp24",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Paraffin_wax.jpg",
+        "modification": "مقصوصة: من اليسار 0، ومن أعلى 173، بعرض 2048 وارتفاع 1024"
+      },
+      "caption": "قالب من شمع البارافين. الألكانات اللي فيها أكثر من سبعتاشر ذرة كربون مواد صلبة في درجة الحرارة العادية، وده اللي بيستخدم في الشموع والتشحيم."
+    },
+    {
+      "type": "image",
+      "label": "لهب موقد غاز",
+      "src": "media/ch/5-3/flame.jpg",
+      "credit": {
+        "file": "Gas stove burner flame.jpg",
+        "author": "Lisafern",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Gas_stove_burner_flame.jpg",
+        "modification": "بدون قص"
+      },
+      "caption": "لهب أزرق على شعلة موقد غاز. اللهب الأزرق علامة الاحتراق التام، لأن الغاز بيتحول لثاني أكسيد كربون وماء من غير كربون متخلف."
+    }
+  ],
+  "schematics": [
+    {
+      "label": "شكل ١: الصيغة البنائية للميثان، ذرة كربون واحدة في المركز ترتبط بأربع ذرات هيدروجين بأربع روابط سيجما",
+      "type": "svg"
+    },
+    {
+      "label": "شكل ٥: سلسلة استبدال الميثان بالكلور، من CH₄ إلى CH₃Cl ثم CH₂Cl₂ ثم CHCl₃ ثم CCl₄، كل خطوة تستبدل ذرة هيدروجين بذرة كلور",
+      "type": "svg"
+    },
+    {
+      "label": "شكل ٦: نواتج استبدال الإيثان بالكلور، كلورو إيثان و1,1 ثنائي كلورو إيثان و1,2 ثنائي كلورو إيثان",
+      "type": "svg"
+    }
+  ],
+  "note": "الدرس بيغطي الميثان كأبسط الألكانات: صيغته البنائية، ووجوده في الغاز الطبيعي ومناجم الفحم والمستنقعات، وتحضيره بالتقطير الجاف لأسيتات الصوديوم مع الجير الصودي ودور الجير الحي، وتدرج الحالة الفيزيائية ودرجة الغليان بعدد ذرات الكربون، واحتراق الألكانات بالقانون العام، واستبدال هيدروجينات الميثان بالكلور في أربع خطوات، واستخدامات المشتقات الهالوجينية وأثر الفريونات على الأوزون. كل الصيغ البنائية مرسومة SVG، وكل المعادلات مطبوعة نصا في الصفحات مش صور.",
+  "credits_in_pdf": true,
+  "pages": 9
+}
