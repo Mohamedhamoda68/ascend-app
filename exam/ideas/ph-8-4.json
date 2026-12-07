@@ -1,0 +1,105 @@
+[
+ {
+  "idea_id": "8-4-a",
+  "title": "الإشارات التماثلية والرقمية",
+  "formula": null,
+  "section_no": 1,
+  "page": 1,
+  "keywords": [
+   "الإشارة التماثلية",
+   "الإشارة الرقمية"
+  ]
+ },
+ {
+  "idea_id": "8-4-b",
+  "title": "النظام الثنائي",
+  "formula": null,
+  "section_no": 2,
+  "page": 1,
+  "keywords": [
+   "النظام الثنائي",
+   "العشري",
+   "ثنائي"
+  ]
+ },
+ {
+  "idea_id": "8-4-c",
+  "title": "المحولات بين التماثلي والرقمي",
+  "formula": null,
+  "section_no": 3,
+  "page": 2,
+  "keywords": []
+ },
+ {
+  "idea_id": "8-4-d",
+  "title": "بوابة العاكس",
+  "formula": null,
+  "section_no": 4,
+  "page": 2,
+  "keywords": [
+   "العاكس",
+   "الدخل",
+   "الخرج"
+  ]
+ },
+ {
+  "idea_id": "8-4-e",
+  "title": "بوابة التوافق",
+  "formula": "Y = A \\cdot B",
+  "section_no": 4,
+  "page": 3,
+  "keywords": [
+   "بوابة التوافق"
+  ]
+ },
+ {
+  "idea_id": "8-4-f",
+  "title": "بوابة الاختيار",
+  "formula": "Y = A + B",
+  "section_no": 4,
+  "page": 3,
+  "keywords": [
+   "بوابة الاختيار"
+  ]
+ },
+ {
+  "idea_id": "8-4-g",
+  "title": "بوابة النفي للتوافق NAND",
+  "formula": "Y = \\overline{A \\cdot B}",
+  "section_no": 4,
+  "page": 3,
+  "keywords": []
+ },
+ {
+  "idea_id": "8-4-h",
+  "title": "بوابة النفي للاختيار NOR",
+  "formula": "Y = \\overline{A + B}",
+  "section_no": 4,
+  "page": 3,
+  "keywords": [
+   "النفي للاختيار"
+  ]
+ },
+ {
+  "idea_id": "8-4-i",
+  "title": "تحليل دائرة منطقية",
+  "formula": null,
+  "section_no": 5,
+  "page": 4,
+  "keywords": [
+   "تحليل دائرة منطقية",
+   "جدول صواب"
+  ]
+ },
+ {
+  "idea_id": "8-4-j",
+  "title": "تطبيقات عملية للبوابات",
+  "formula": null,
+  "section_no": 6,
+  "page": 5,
+  "keywords": [
+   "إضاءة المدخل",
+   "البوابات"
+  ]
+ }
+]

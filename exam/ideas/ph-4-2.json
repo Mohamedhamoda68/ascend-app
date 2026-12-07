@@ -1,0 +1,109 @@
+[
+ {
+  "idea_id": "4-2-a",
+  "title": "الفكرة العامة: نفس التيار، تصرف مختلف",
+  "formula": null,
+  "section_no": 1,
+  "page": 1,
+  "keywords": [
+   "مقاومة أومية",
+   "مفاعلة العنصر"
+  ],
+  "synonyms": {
+   "المعاوقة": "الممانعة",
+   "المعاوقة الكلية": "الممانعة"
+  }
+ },
+ {
+  "idea_id": "4-2-b",
+  "title": "المقاومة: الجهد والتيار في نفس الطور",
+  "formula": "V = I R,\\quad P = I_{eff}^2 R",
+  "section_no": 2,
+  "page": 1,
+  "keywords": [
+   "المقاومة",
+   "نفس الطور",
+   "القدرة",
+   "حرارة"
+  ],
+  "synonyms": {}
+ },
+ {
+  "idea_id": "4-2-c",
+  "title": "الملف (المحث): يعارض تغير التيار",
+  "formula": "X_L = \\omega L = 2\\pi f L",
+  "section_no": 3,
+  "page": 2,
+  "keywords": [
+   "ملف",
+   "معامل الحث",
+   "المفاعلة الحثية"
+  ],
+  "synonyms": {
+   "معامل الحث الذاتي": "معامل الحث"
+  }
+ },
+ {
+  "idea_id": "4-2-d",
+  "title": "المكثف: يعارض الجهد ويمرر التردد العالي",
+  "formula": "X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}",
+  "section_no": 4,
+  "page": 2,
+  "keywords": [
+   "المكثف",
+   "السعة",
+   "سعته",
+   "ميكروفاراد"
+  ],
+  "synonyms": {}
+ },
+ {
+  "idea_id": "4-2-e",
+  "title": "زاوية الطور بين الجهد والتيار",
+  "formula": "\\phi_R = 0^\\circ,\\quad \\phi_L = 90^\\circ,\\quad \\phi_C = -90^\\circ",
+  "section_no": 5,
+  "page": 3,
+  "keywords": [
+   "زاوية الطور",
+   "فرق الطور",
+   "متقدم",
+   "متأخر",
+   "ربع دورة"
+  ],
+  "synonyms": {}
+ },
+ {
+  "idea_id": "4-2-f",
+  "title": "المفاعلة مع التردد: منحنيان متعاكسان",
+  "formula": "X_L \\propto f,\\qquad X_C \\propto \\frac{1}{f}",
+  "section_no": 6,
+  "page": 3,
+  "keywords": [
+   "المفاعلة",
+   "التردد"
+  ],
+  "synonyms": {}
+ },
+ {
+  "idea_id": "4-2-g",
+  "title": "الطاقة في الملف والمكثف: تخزين وإرجاع",
+  "formula": "W_L = \\tfrac{1}{2} L I^2,\\quad W_C = \\tfrac{1}{2} C V^2",
+  "section_no": 7,
+  "page": 4,
+  "keywords": [
+   "الطاقة",
+   "متوسط القدرة",
+   "مجال مغناطيسي"
+  ],
+  "synonyms": {}
+ },
+ {
+  "idea_id": "4-2-h",
+  "title": "المفاعلة في الأجهزة اليومية",
+  "formula": null,
+  "section_no": 8,
+  "page": 4,
+  "keywords": [],
+  "synonyms": {}
+ }
+]

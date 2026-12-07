@@ -1,0 +1,136 @@
+[
+ {
+  "idea_id": "4-3-a",
+  "title": "الممانعة ولماذا لا تجمع المفاعلات جمعًا عاديًّا",
+  "formula": "Z = \\dfrac{V_{eff}}{I_{eff}}",
+  "section_no": 1,
+  "page": 1,
+  "keywords": [],
+  "synonyms": {
+   "معاوقة": "الممانعة"
+  }
+ },
+ {
+  "idea_id": "4-3-b",
+  "title": "دائرة مقاومة وملف على التوالي",
+  "formula": "Z = \\sqrt{R^2 + X_L^2}",
+  "section_no": 2,
+  "page": 1,
+  "keywords": [
+   "المفاعلة الحثية",
+   "متأخر عن الجهد",
+   "زاوية الطور",
+   "المقاومة الأومية",
+   "التيار الكلي"
+  ]
+ },
+ {
+  "idea_id": "4-3-c",
+  "title": "ملف حث حقيقي",
+  "formula": null,
+  "section_no": 2,
+  "page": 2,
+  "keywords": [
+   "ملف حث حقيقي",
+   "أكبر من المقاومة"
+  ]
+ },
+ {
+  "idea_id": "4-3-d",
+  "title": "دائرة مقاومة ومكثف على التوالي",
+  "formula": "Z = \\sqrt{R^2 + X_C^2}",
+  "section_no": 3,
+  "page": 2,
+  "keywords": [
+   "المفاعلة السعوية",
+   "متقدم على الجهد"
+  ]
+ },
+ {
+  "idea_id": "4-3-e",
+  "title": "مكثف حقيقي في دائرة مقاومة ومكثف",
+  "formula": null,
+  "section_no": 3,
+  "page": 2,
+  "keywords": [
+   "مكثف فيلم حقيقي معزول",
+   "سعته",
+   "المفاعلة السعوية"
+  ]
+ },
+ {
+  "idea_id": "4-3-f",
+  "title": "دائرة R-L-C والمفاعلتان المتعاكستان",
+  "formula": "Z = \\sqrt{R^2 + (X_L - X_C)^2}",
+  "section_no": 4,
+  "page": 2,
+  "keywords": []
+ },
+ {
+  "idea_id": "4-3-g",
+  "title": "الطابع الحثي والطابع السعوي للدائرة",
+  "formula": null,
+  "section_no": 4,
+  "page": 2,
+  "keywords": [
+   "الدائرة حثية",
+   "الدائرة سعوية"
+  ]
+ },
+ {
+  "idea_id": "4-3-h",
+  "title": "حالة الرنين",
+  "formula": "Z = R",
+  "section_no": 4,
+  "page": 2,
+  "keywords": [
+   "حالة رنين",
+   "أقل قيمة",
+   "نفس الطور",
+   "مقاومة صرفة"
+  ]
+ },
+ {
+  "idea_id": "4-3-i",
+  "title": "مثلث الممانعة",
+  "formula": null,
+  "section_no": 5,
+  "page": 3,
+  "keywords": [],
+  "synonyms": {
+   "معاوقة": "الممانعة"
+  }
+ },
+ {
+  "idea_id": "4-3-j",
+  "title": "معامل القدرة",
+  "formula": "\\cos\\varphi = \\dfrac{R}{Z}",
+  "section_no": 6,
+  "page": 3,
+  "keywords": [
+   "معامل القدرة",
+   "جيب تمام"
+  ]
+ },
+ {
+  "idea_id": "4-3-k",
+  "title": "القدرة الحقيقية المستهلكة",
+  "formula": "P = I^2 R = V I \\cos\\varphi",
+  "section_no": 6,
+  "page": 3,
+  "keywords": [
+   "القدرة الحقيقية",
+   "القدرة المستهلكة"
+  ]
+ },
+ {
+  "idea_id": "4-3-l",
+  "title": "تحسين معامل القدرة في الأحمال الحثية",
+  "formula": null,
+  "section_no": 6,
+  "page": 3,
+  "keywords": [
+   "الأحمال الحثية"
+  ]
+ }
+]
