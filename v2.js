@@ -61,7 +61,7 @@
   }
 
   /* ---------- lesson page ---------- */
-  var TYPE={'شرح':{bg:'#EAF1FB',fg:'#2E6BA8'},'ملخص':{bg:'#F1E9FA',fg:'#7A3E9D'},'أسئلة':{bg:'#E9F6EE',fg:'#1F7A4D'},'إجابات':{bg:'#EAF1FB',fg:'#2E6BA8'},'مراجعة':{bg:'#FDEFE3',fg:'#C06B22'}};
+  var TYPE={'شرح':{bg:'#EAF1FB',fg:'#2E6BA8'},'ملخص':{bg:'#F1E9FA',fg:'#7A3E9D'},'أسئلة':{bg:'#E9F6EE',fg:'#1F7A4D'},'إجابات':{bg:'#EAF1FB',fg:'#2E6BA8'},'مراجعة':{bg:'#FDEFE3',fg:'#C06B22'},'بنك أسئلة':{bg:'#E9F6EE',fg:'#1F7A4D'}};
   function cleanTitle(t){
     t=String(t||'');
     t=t.replace(/^الدرس\s+[^:]{1,40}:\s*/,'');
