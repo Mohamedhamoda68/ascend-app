@@ -1,0 +1,42 @@
+{
+ "lesson": "ph|2|4",
+ "title": "الدرس الخامس: المحول الكهربي وكفاءته",
+ "document_name": "شرح ASCEND — المحول الكهربي وكفاءته · فيزياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "محول توزيع على عمود",
+   "src": "media/ph/3-5/pole-transformer.jpg",
+   "credit": {
+    "file": "Utility Transformer and Mounting Structure",
+    "author": "Chris Hunkeler",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://www.flickr.com/photos/14913305@N00/46941764902"
+   },
+   "caption": "محول توزيع على عمود: العلبة المعدنية جواها القلب والملفان، وبيركب على العمود قبل توصيل الكهرباء للبيوت."
+  },
+  {
+   "type": "image",
+   "label": "محول قدرة في محطة",
+   "src": "media/ph/3-5/substation-transformer.jpg",
+   "credit": {
+    "file": "Transformer",
+    "author": "cowlet",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/17189662@N00/36528536"
+   },
+   "caption": "محول قدرة في محطة: العوازل الطويلة على السطح هي مداخل الأسلاك، والجسم المعدني جواه القلب والزيت الذي يعزل ويبرد."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "ملفان على قلب حديدي مغلق: الابتدائي والثانوي",
+   "type": "svg"
+  }
+ ],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (مفيش نص إنجليزي مطبوع ولا ماركة ولا واترمارك فيهما، اتأكدت بالعين على الصفحات المطبوعة)، والاتنين بدون تعديل. الرسم الواحد SVG مرسوم. ملف الشرح الأصلي في التطبيق 4 صفحات نص بدون أي صورة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص4) بسطرين: Chris Hunkeler — CC BY-SA 2.0 — بدون تعديل · cowlet — CC BY 2.0 — بدون تعديل، مع لينك الرخصة.",
+ "pages": 4
+}
