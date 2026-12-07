@@ -1,0 +1,52 @@
+{
+ "lesson": "ph|3|3",
+ "title": "الدرس الرابع: الدائرة المهتزة ودائرة الرنين (التوليف)",
+ "document_name": "شرح ASCEND — الدائرة المهتزة ودائرة الرنين (التوليف) · فيزياء الباب الرابع",
+ "pages": 10,
+ "items": [
+  {
+   "type": "image",
+   "label": "مكثف متغير السعة معزول",
+   "src": "media/ph/4-4/capacitor.jpg",
+   "credit": {
+    "file": "Radio Tuning Capacitor.jpg",
+    "author": "Tyler C.",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_Tuning_Capacitor.jpg"
+   },
+   "caption": "مكثف متغير السعة حقيقي: الألواح بتدخل في بعض لما تلف المحور فتزيد السعة، وده اللي بيغير تردد الرنين ويختار المحطة."
+  },
+  {
+   "type": "image",
+   "label": "ملف حث هوائي",
+   "src": "media/ph/4-4/coil.jpg",
+   "credit": {
+    "file": "Small solenoid.jpg",
+    "author": "MetaNest",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Small_solenoid.jpg"
+   },
+   "caption": "ملف حث هوائي حقيقي: الحث الذاتي بيعتمد على عدد اللفات ومساحة المقطع وطول الملف."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "حلقة مقفولة فيها مكثف وملف واتجاه التيار",
+   "type": "svg"
+  },
+  {
+   "label": "منحنى الاهتزاز المتخامد (الشحنة ضد الزمن)",
+   "type": "svg"
+  },
+  {
+   "label": "منحنى الرنين (التيار ضد التردد) مع تردد الرنين",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس. الصورتين حقيقيتين ومعزولتين، اتفحصوا بالعين بعد القص، ومفيش فيهم أي نص إنجليزي أو ماركة.",
+ "note": "صورتين حقيقيتين من ويكيميديا كومنز (مكثف متغير CC0، وملف حث هوائي CC BY-SA 3.0)، كل واحدة مقصوصة ومكتوب لها المؤلف والرخصة والرابط. تلات رسومات SVG مرسومة (حلقة LC، منحنى التخامد، منحنى الرنين). الأسئلة: 13 سؤال من بنك الباب الرابع (ph|3|3) + 8 أسئلة من إعداد ASCEND معلّمة في قسم لوحدها، و10 أمثلة محلولة.",
+ "credits_in_pdf": "Radio Tuning Capacitor.jpg — Tyler C. — CC0 — https://creativecommons.org/publicdomain/zero/1.0/ · Small solenoid.jpg — MetaNest — CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/"
+}
