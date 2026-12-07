@@ -1,0 +1,57 @@
+{
+ "lesson": "ph|3|2",
+ "title": "الدرس الثالث: دوائر المقاومة والملف والمكثف والممانعة",
+ "document_name": "شرح ASCEND — دوائر المقاومة والملف والمكثف والممانعة · فيزياء الباب الرابع",
+ "pages": 7,
+ "items": [
+  {
+   "type": "image",
+   "label": "ملف حث على قلب حلقي",
+   "src": "media/ph/4-3/inductor.jpg",
+   "credit": {
+    "file": "Toroidal Inductor-Simple with Return Winding.JPG",
+    "author": "Constant314",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Toroidal_Inductor-Simple_with_Return_Winding.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Toroidal_Inductor-Simple_with_Return_Winding.JPG"
+   },
+   "caption": "ملف حث حقيقي: مع المقاومة على التوالي، الممانعة بتطلع أكبر من المقاومة ومن المفاعلة، والتيار بيتأخر عن الجهد."
+  },
+  {
+   "type": "image",
+   "label": "مكثف فيلم حقيقي معزول",
+   "src": "media/ph/4-3/capacitor.jpg",
+   "credit": {
+    "file": "Soviet film capacitors 01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Soviet_film_capacitors_01.jpg"
+   },
+   "caption": "مكثف فيلم حقيقي معزول على خلفية نضيفة، مكتوب عليه سعته وجهد التشغيل. مع المقاومة على التوالي، التيار في الدايرة بيبقى متقدم على الجهد."
+  },
+  {
+   "type": "image",
+   "label": "مقاومات حقيقية",
+   "src": "media/ph/4-3/resistors.jpg",
+   "credit": {
+    "file": "Electronic-Axial-Lead-Resistors-Array.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"
+   },
+   "caption": "مقاومات حقيقية: هي الجزء اللي بيستهلك القدرة فعلًا في الدايرة، لأن الملف والمكثف المثاليين بيخزنوا الطاقة ويرجعوها."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مثلث الممانعة في الدواير التلاتة: المقاومة أفقية، والمفاعلة رأسية، والممانعة هي الوتر، والزاوية φ هي زاوية الطور",
+   "type": "svg"
+  }
+ ],
+ "videos": [],
+ "video_note": "مفيش فيديو مستخدم في الدرس. الصور التلاتة حقيقية ومعزولة واتفحصت بالعين بعد القص، ومفيش فيها ماركة ولا نص إنجليزي مطبوع.",
+ "note": "تلات صور حقيقية من ويكيميديا كومنز (مقاومات Public domain، وملف حث Public domain، ومكثف فيلم CC0)، وكل صورة مقصوصة ومكتوب لها المؤلف والرخصة ورابط الصفحة. رسم مثلث الممانعة SVG مرسوم ومعلم كرسم مش صورة. الأسئلة: 11 سؤال من بنك الباب الرابع (ph|3|2) + 5 أسئلة من إعداد ASCEND معلّمة في قسم لوحدها.",
+ "credits_in_pdf": "Electronic-Axial-Lead-Resistors-Array.jpg — Evan-Amos — Public domain — https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg · Toroidal Inductor-Simple with Return Winding.JPG — Constant314 — Public domain — https://commons.wikimedia.org/wiki/File:Toroidal_Inductor-Simple_with_Return_Winding.JPG · Soviet film capacitors 01.jpg — Retired electrician — CC0 — https://creativecommons.org/publicdomain/zero/1.0/"
+}
