@@ -1,112 +1,478 @@
 {
  "lesson": "6-3",
- "title": "الدرس الثالث: المطياف وأنواع الأطياف",
+ "title": "المطياف وأنواع الأطياف",
  "chapter": 6,
+ "archive_lesson_no": 31,
  "questions": [
   {
-   "n": 1,
-   "text": "يوضع المنشور في المطياف عند:",
+   "id": "PH-L31-0001",
+   "question": "الشكل التخطيطي المقابل يوضح قطع بصرية في تركيب المطياف فإن القطعة التي تعمل على: (1) تفريق الأطياف طبقًا لطولها الموجي هي ..........",
    "options": [
-    "الزاوية الحرجة",
-    "زاوية الانحراف الصغرى",
-    "زاوية 90 درجة",
-    "أي زاوية عشوائية"
+    {
+     "k": "أ",
+     "t": "(1)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)"
+    },
+    {
+     "k": "ج",
+     "t": "(3)"
+    },
+    {
+     "k": "د",
+     "t": "(4)"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 1 — ص1",
-   "diff": null
+   "explanation": "المنشور (2) يفرّق الأطياف حسب طولها الموجي لاختلاف معامل الانكسار",
+   "figure": "figs/ph/31/PH-L31-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 2,
-   "text": "خطوط فراونهوفر في طيف الشمس مثال على طيف:",
+   "id": "PH-L31-0002",
+   "question": "الشكل التخطيطي المقابل يوضح قطع بصرية في تركيب المطياف فإن القطعة التي تعمل على: (2) تجميع أشعة كل لون في بؤرة خاصة على المستوى البؤري هي ..........",
    "options": [
-    "الانبعاث",
-    "المتصل",
-    "الحيود",
-    "الامتصاص"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "الطيف الناتج عن عودة ذرات مثارة إلى مستوى أدنى طاقته:",
-   "options": [
-    "الانبعاث",
-    "الامتصاص",
-    "المتصل",
-    "الحراري"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 3 — ص1",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "الطيف الذي يظهر على شكل خطوط مضيئة على خلفية مظلمة هو طيف:",
-   "options": [
-    "الامتصاص",
-    "المتصل",
-    "الانبعاث",
-    "الامتصاص الجزيئي"
+    {
+     "k": "أ",
+     "t": "(1)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)"
+    },
+    {
+     "k": "ج",
+     "t": "(3)"
+    },
+    {
+     "k": "د",
+     "t": "(4)"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "العدسة (3) تجمع أشعة كل لون في بؤرة خاصة على المستوى البؤري",
+   "figure": "figs/ph/31/PH-L31-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 61,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "الشق في المطياف موضوع في:",
+   "id": "PH-L31-0003",
+   "question": "ينشأ طيف الانبعاث للعناصر نتيجة انتقال إلكترون في الذرة من ..........",
    "options": [
-    "المستوى البؤري للعدسة الشيئية",
-    "البؤرة الرئيسية للعدسة المجمعة",
-    "مركز المنضدة الدوارة",
-    "بؤرة العدسة العينية"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 5 — ص1",
-   "diff": null
-  },
-  {
-   "n": 6,
-   "text": "خطوط الامتصاص في طيف غاز تتفق في موضعها مع خطوط انبعاثه لأن:",
-   "options": [
-    "تركيب الغاز يتغير عند تسخينه",
-    "الامتصاص يحدث في الضوء المرئي فقط",
-    "الانبعاث أطول موجيًا دائمًا",
-    "نفس الغاز له نفس مستويات الطاقة في الحالتين"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 6 — ص2",
-   "diff": null
-  },
-  {
-   "n": 7,
-   "text": "وظيفة العدسة الشيئية في تلسكوب المطياف:",
-   "options": [
-    "تجمع الأشعة التي لها نفس اللون في نقطة واحدة في المستوى البؤري",
-    "تحول الضوء الساقط إلى أشعة متوازية",
-    "تضبط اتساع الشق",
-    "تفصل الضوء إلى ألوانه"
+    {
+     "k": "أ",
+     "t": "مستوى طاقة أعلى إلى مستوى أقل"
+    },
+    {
+     "k": "ب",
+     "t": "مستوى طاقة أقل إلى مستوى أعلى"
+    },
+    {
+     "k": "ج",
+     "t": "المستوى الأرضي إلى النواة"
+    },
+    {
+     "k": "د",
+     "t": "المستوى الأرضي إلى خارج الذرة"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 02 — سؤال 7 — ص2",
-   "diff": null
+   "explanation": "طيف الانبعاث ينتج عن انتقال إلكترون من مستوى طاقة أعلى إلى مستوى أقل",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0004",
+   "question": "أي من الرسومات التالية يعبر عن طيف الامتصاص لعنصر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "طيف الامتصاص: خطوط معتمة على خلفية ملونة",
+   "figure": "figs/ph/31/PH-L31-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 64,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0005",
+   "question": "الشكل المقابل يوضح طيف ناتج من مطياف، فأي الاختيارات التالية يمثل مصدر هذا الطيف؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مصباح تنجستين"
+    },
+    {
+     "k": "ب",
+     "t": "مصباح نيون"
+    },
+    {
+     "k": "ج",
+     "t": "غاز ساخن"
+    },
+    {
+     "k": "د",
+     "t": "ضوء أبيض بعد مروره بغاز"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الطيف المتصل ينتج من الأجسام المتوهجة الصلبة مثل مصباح التنجستين",
+   "figure": "figs/ph/31/PH-L31-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 65,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0006",
+   "question": "عند مرور ضوء أبيض (الطيف (1)) خلال غاز كما بالشكل ثم إمرار الطيف الناتج (الطيف (2)) خلال مطياف نحصل على ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طيف متصل"
+    },
+    {
+     "k": "ب",
+     "t": "طيف انبعاث خطي"
+    },
+    {
+     "k": "ج",
+     "t": "خطوط مظلمة على خلفية مضيئة"
+    },
+    {
+     "k": "د",
+     "t": "خطوط مضيئة على خلفية مظلمة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الضوء الأبيض متصل ويمر في غاز فيمتص الغاز أطوالًا محددة فيظهر طيف الامتصاص: خطوط مظلمة على خلفية مضيئة",
+   "figure": "figs/ph/31/PH-L31-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 67,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0007",
+   "question": "الشكل المقابل يمثل انتقالات محتملة a، b، c، d، e للإلكترونات في ذرات الهيدروجين، فأي من الاختيارات التالية يمثل خطوط الطيف المتكونة في المطياف نتيجة هذه الانتقالات؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "نحدد الانتقالات: $a: 4 \\to 3 \\quad d: 5 \\to 3 \\quad c: 4 \\to 2 \\quad b: 3 \\to 1 \\quad e: 2 \\to 1$ الخط (c) فقط في المرئي (b) و (e) فوق بنفسجية: الأقصر $\\lambda$ يسار والأطول يمين (d) و (a) تحت حمراء الترتيب: b e | c | d a",
+   "figure": "figs/ph/31/PH-L31-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 68,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0008",
+   "question": "أى الأشكال التالية تعبر عن طيف الانبعاث الناتج من غاز الهيدروجين ؟ (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "طيف الانبعاث الخطى لغاز الهيدروجين خطوط ملونة على خلفية سوداء.",
+   "figure": "figs/ph/31/PH-L31-0008.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0009",
+   "question": "عند النظر خلال العدسة العينية لكل مطياف نرصد .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فى الشكل (1) : طيف امتصاص خطى ، فى الشكل (2) : طيف انبعاث خطى"
+    },
+    {
+     "k": "ب",
+     "t": "فى الشكل (1) : طيف انبعاث خطى ، فى الشكل (2) : طيف مستمر"
+    },
+    {
+     "k": "ج",
+     "t": "فى الشكل (1) : طيف مستمر ، فى الشكل (2) : طيف امتصاص خطى"
+    },
+    {
+     "k": "د",
+     "t": "فى الشكل (1) : طيف امتصاص خطى ، فى الشكل (2) : طيف مستمر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الشكل (1) : ضوء المصباح المتوهج مباشرة يعطى طيفًا مستمرًا. الشكل (2) : ضوء المصباح يمر خلال الغاز فيعطى طيف امتصاص خطى.",
+   "figure": "figs/ph/31/PH-L31-0009.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L31-0010",
+   "question": "خطوط فرونهوفر فى الطيف الشمسى تمثل .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طيف انبعاث خطى"
+    },
+    {
+     "k": "ب",
+     "t": "طيف امتصاص خطى"
+    },
+    {
+     "k": "ج",
+     "t": "طيف مستمر"
+    },
+    {
+     "k": "د",
+     "t": "طيف أحادى اللون"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "خطوط فرونهوفر خطوط معتمة فى الطيف الشمسى نتيجة امتصاص الغازات المحيطة بالشمس، فهى طيف امتصاص خطى.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:مطياف وأطياف",
+   "diff": "medium",
+   "diff_source": "auto"
   }
  ]
 }

@@ -263,10 +263,39 @@
       '</div>'+
       '<div class="v2note">'+(files.length?('الدرس فيه <b>'+files.length+' ملفات</b>'+(pages?' · '+pages+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
       '<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>'+
+      '<div id="v2exbar" class="v2exbar"></div>'+
       '<div class="v2files">'+cards+'</div>'+
       (Q.list.length?('<button class="v2drill" onclick="V2.openQuiz()">تدرّب على الدرس · '+Q.list.length+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'');
+    try{ examBar(); }catch(e){}
     window.scrollTo(0,0);
   };
+  /* ---------- زرار الدرس: امتحان الكتروني + تنزيل PDF ---------- */
+  var EXM=null, EXMW=false;
+  function examMap(cb){
+    if(EXM) return cb(EXM);
+    if(EXMW){ setTimeout(function(){ examMap(cb); },120); return; }
+    EXMW=true;
+    fetch('exam/lessons.json',{cache:'force-cache'}).then(function(r){ return r.ok?r.json():{}; })
+      .then(function(m){ EXM=m||{}; cb(EXM); }).catch(function(){ EXM={}; cb(EXM); });
+  }
+  function examBar(){
+    var c=cur(); if(!c||!c.lesson||c.s!=='ph') return;
+    var bar=document.getElementById('v2exbar'); if(!bar) return;
+    var s=(window.ALL||[]).find(function(x){return x.id===c.s;}); if(!s) return;
+    var u=(s.units||[])[c.i]; if(!u||!u.lessons) return;
+    var reals=(u.lessons||[]).filter(function(L){ return !(/بنك أسئلة/.test(L.t||'')||/كاملًا/.test(L.t||'')); });
+    var pos=reals.indexOf(c.lesson); if(pos<0) return;
+    var id=(c.i+1)+'-'+(pos+1);
+    var files=lessonFiles()||[];
+    var dl=files.filter(function(f){return f.k==='شرح';})[0]||files[0];
+    examMap(function(map){
+      var b=document.getElementById('v2exbar'); if(!b) return;
+      var h='';
+      if(map[id]&&map[id].ready) h+='<a class="v2exgo" href="exam/app.html?s=exam&amp;les='+encodeURIComponent(id)+'">ادخل الامتحان الإلكتروني</a>';
+      if(dl&&dl.p) h+='<a class="v2exdl" href="'+encodeURI(String(dl.p))+'" download>نزّل PDF</a>';
+      b.innerHTML=h;
+    });
+  }
   V2.openFile=function(i){
     var files=lessonFiles(); var f=files[i]; if(!f) return;
     try{ NBPDF.open(String(f.p).replace(/'/g,''), String(f.t||'').replace(/'/g,'')); }

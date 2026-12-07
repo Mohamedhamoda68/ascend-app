@@ -52,7 +52,7 @@ input:focus,select:focus{outline:2px solid var(--cy);outline-offset:1px}
 .qhead{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-bottom:10px}
 .qtext{font-size:19px;font-weight:700;line-height:1.75;margin:0 0 14px}
 .figwrap{display:flex;justify-content:center;margin:0 0 14px}
-.qimg{max-width:100%;max-height:230px;width:auto;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
+.qimg{max-width:100%;width:auto;border-radius:10px;border:1px solid var(--line);display:block;background:#fff}
 .opts{display:flex;flex-direction:column;gap:9px}
 .opt{display:flex;align-items:flex-start;gap:11px;border:1px solid var(--line);background:#0E1D31;
   border-radius:12px;padding:12px 14px;cursor:pointer;font-size:16px;line-height:1.6}
@@ -141,3 +141,15 @@ table.t th{color:var(--mut);font-weight:600;font-size:12.5px}
 /* keep rendered math LTR inside RTL Arabic text */
 .katex{direction:ltr;unicode-bidi:isolate;display:inline-block;vertical-align:baseline}
 .katex-display{margin:.4em 0}
+
+.ideablk{border:1px solid #1E4257;border-radius:10px;padding:11px 13px;margin-top:10px;background:#0F2537}
+.ideablk .ibt{font-weight:700;font-size:14.5px;color:#8FE3F5}
+.ideablk .ibf{font-size:18px;font-weight:700;text-align:center;margin:8px 0;color:#EAF6FF;line-height:1.95}
+.ideablk .ibl{display:inline-block;margin-top:4px;font-size:13px;color:#7FE0F0;text-decoration:none;border:1px solid #1B5E75;border-radius:8px;padding:6px 12px;background:#0C3A4A;font-weight:600}
+.ibnone{margin-top:8px;font-size:12.5px;color:#8A6D1F;background:#FFF8E6;border:1px solid #F2E2B0;border-radius:7px;padding:6px 10px;display:inline-block}
+.sheet .wib{margin-top:1.5mm;padding:2mm;background:#F4F8FC;border:1px solid #cfe0ee;border-radius:1.5mm}
+.sheet .wib .ibt{font-size:11px;font-weight:700;color:#14506E}
+.sheet .wib .ibf{font-size:12.5px;font-weight:700;text-align:center;margin:1mm 0}
+.sheet .wib .ibl{font-size:10px;color:#0E7490;border:0;background:none;padding:0}
+.sheet .wnol{margin:2mm 0 0;padding-inline-start:5mm;font-size:10.5px;line-height:1.7}
+.sheet .wnote{font-size:10px;color:#5b7086;margin-top:1mm}

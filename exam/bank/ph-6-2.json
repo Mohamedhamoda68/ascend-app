@@ -1,112 +1,1982 @@
 {
  "lesson": "6-2",
- "title": "الدرس الثاني: الطيف الخطي للهيدروجين",
+ "title": "الطيف الخطي للهيدروجين",
  "chapter": 6,
+ "archive_lesson_no": 30,
  "questions": [
   {
-   "n": 1,
-   "text": "الانتقال إلى المستوى الثاني في ذرة الهيدروجين يعطي سلسلة:",
+   "id": "PH-L30-0001",
+   "question": "لينتقل إلكترون من مستوى طاقة أقل $E_1$ إلى مستوى طاقة أعلى $E_2$، فإن الذرة ..........",
    "options": [
-    "ليمان",
-    "بالمر",
-    "باشن",
-    "فوند"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 1 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "طاقة المستوى الثاني في ذرة الهيدروجين تساوي:",
-   "options": [
-    "−13.6 eV",
-    "−1.51 eV",
-    "+3.4 eV",
-    "−3.4 eV"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 2 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "أقصر طول موجي بين سلاسل طيف الهيدروجين يخص سلسلة:",
-   "options": [
-    "ليمان",
-    "بالمر",
-    "باشن",
-    "فوند"
+    {
+     "k": "أ",
+     "t": "تمتص فوتون طاقته تساوي $(E_2 - E_1)$"
+    },
+    {
+     "k": "ب",
+     "t": "تبعث فوتون طاقته تساوي $(E_1 - E_2)$"
+    },
+    {
+     "k": "ج",
+     "t": "تمتص فوتون طاقته تساوي $(E_1 + E_2)$"
+    },
+    {
+     "k": "د",
+     "t": "تبعث فوتون طاقته تساوي $(E_1 + E_2)$"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 3 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الذرة تمتص فوتونًا طاقته تساوي فرق الطاقة بين المستويين $h\\nu = E_2 - E_1$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 4,
-   "text": "الطول الموجي للفوتون الناتج عن انتقال الإلكترون من المستوى الثاني إلى المستوى الأول يقارب:",
+   "id": "PH-L30-0002",
+   "question": "انتقل إلكترون ذرة الهيدروجين من المستوى الذي طاقته −3.4 eV إلى المستوى الذي طاقته −13.6 eV، فهذا يعني أن ذرة الهيدروجين ..........",
    "options": [
-    "656 nm",
-    "1875 nm",
-    "122 nm",
-    "4000 nm"
+    {
+     "k": "أ",
+     "t": "امتصت فوتون طاقته 10.2 eV"
+    },
+    {
+     "k": "ب",
+     "t": "امتصت فوتون طاقته 17 eV"
+    },
+    {
+     "k": "ج",
+     "t": "أطلقت فوتون طاقته 10.2 eV"
+    },
+    {
+     "k": "د",
+     "t": "أطلقت فوتون طاقته 17 eV"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 4 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الانتقال من L إلى K يصدر فوتونًا طاقته $E = 13.6 - 3.4 = 10.2\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "طاقة تأين ذرة الهيدروجين وهي في مستوى الأرض تساوي:",
+   "id": "PH-L30-0003",
+   "question": "أطول طول موجي في مجموعة ليمان ينبعث عند انتقال الإلكترون بين المستويات ..........",
    "options": [
-    "3.4 eV",
-    "13.6 eV",
-    "10.2 eV",
-    "1.51 eV"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 5 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 6,
-   "text": "عند انتقال الإلكترون في ذرة الهيدروجين من المستوى الثالث إلى المستوى الثاني فإن طاقة الفوتون المنبعث تساوي:",
-   "options": [
-    "3.4 eV",
-    "10.2 eV",
-    "0.66 eV",
-    "1.89 eV"
+    {
+     "k": "أ",
+     "t": "$n = 3 \\rightarrow n = 2$"
+    },
+    {
+     "k": "ب",
+     "t": "$n = \\infty \\rightarrow n = 2$"
+    },
+    {
+     "k": "ج",
+     "t": "$n = \\infty \\rightarrow n = 1$"
+    },
+    {
+     "k": "د",
+     "t": "$n = 2 \\rightarrow n = 1$"
+    }
    ],
    "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 6 — ص2 · يغطي الدرسين",
-   "diff": null
+   "explanation": "أطول طول موجي = أقل طاقة في متسلسلة ليمان: الانتقال من $n=2$ إلى $n=1$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 7,
-   "text": "كلما زاد رقم المستوى في ذرة الهيدروجين فإن الفرق بين طاقته وطاقة المستوى الذي يليه:",
+   "id": "PH-L30-0004",
+   "question": "أعلى تردد لفوتون ينبعث في مجموعة براكت ينتج من انتقال الإلكترون بين مستويي الطاقة ..........",
    "options": [
-    "يقل",
-    "يزداد",
-    "لا يتغير",
-    "يساوي صفرًا"
+    {
+     "k": "أ",
+     "t": "$n = 5 \\rightarrow n = 4$"
+    },
+    {
+     "k": "ب",
+     "t": "$n = 4 \\rightarrow n = 3$"
+    },
+    {
+     "k": "ج",
+     "t": "$n = \\infty \\rightarrow n = 4$"
+    },
+    {
+     "k": "د",
+     "t": "$n = \\infty \\rightarrow n = 3$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أعلى تردد = أكبر فرق طاقة في براكت (النهاية عند $n=4$): الانتقال من $\\infty$ إلى 4",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0005",
+   "question": "الشكل المقابل يمثل انتقالات ممكنة للإلكترون في ذرة الهيدروجين، فإن الفوتون الناتج عن: (1) الانتقال (a) طاقته تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.2 \\times 10^{-18}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$1.9 \\times 10^{-18}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$1.6 \\times 10^{-18}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$1.1 \\times 10^{-18}$ J"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الانتقال (a) من L إلى K: $\\Delta E = 13.6 - 3.4 = 10.2\\ eV$ $E = 10.2\\times1.6\\times10^{-19} = 1.6\\times10^{-18}\\ J$",
+   "figure": "figs/ph/30/PH-L30-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0006",
+   "question": "الشكل المقابل يمثل انتقالات ممكنة للإلكترون في ذرة الهيدروجين، فإن الفوتون الناتج عن: (2) الانتقال (b) تردده يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$2.1 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$2.5 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$2.9 \\times 10^{15}$ Hz"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الانتقال (b) من M إلى K: $\\Delta E = 13.6 - 1.51 = 12.09\\ eV$ $\\nu = \\frac{E}{h} = \\frac{12.09\\times1.6\\times10^{-19}}{6.625\\times10^{-34}} = 2.9\\times10^{15}\\ Hz$",
+   "figure": "figs/ph/30/PH-L30-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0007",
+   "question": "الشكل المقابل يمثل انتقالات ممكنة للإلكترون في ذرة الهيدروجين، فإن الفوتون الناتج عن: (3) الانتقال (c) طوله الموجي يساوي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "328 nm"
+    },
+    {
+     "k": "ب",
+     "t": "657 nm"
+    },
+    {
+     "k": "ج",
+     "t": "948 nm"
+    },
+    {
+     "k": "د",
+     "t": "984 nm"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الانتقال (c) من M إلى L: $\\Delta E = 3.4 - 1.51 = 1.89\\ eV$ $\\lambda = \\frac{1240}{1.89} \\approx 657\\ nm$",
+   "figure": "figs/ph/30/PH-L30-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0008",
+   "question": "الشكل المقابل يمثل انتقالات ممكنة للإلكترون في ذرة الهيدروجين، فإن الفوتون الناتج عن: (4) الانتقال (d) كمية تحركه تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$5.44 \\times 10^{-27}$ kg.m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$2.72 \\times 10^{-27}$ kg.m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$1.36 \\times 10^{-27}$ kg.m/s"
+    },
+    {
+     "k": "د",
+     "t": "$1.12 \\times 10^{-27}$ kg.m/s"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الانتقال (d) من N إلى L: $\\Delta E = 3.4 - 0.85 = 2.55\\ eV$ $p = \\frac{E}{c} = \\frac{2.55\\times1.6\\times10^{-19}}{3\\times10^8} = 1.36\\times10^{-27}\\ kg \\cdot m/s$",
+   "figure": "figs/ph/30/PH-L30-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0009",
+   "question": "الشكل المقابل يمثل انتقالات ممكنة للإلكترون في ذرة الهيدروجين، فإن الفوتون الناتج عن: (5) الانتقال (e) كتلته المكافئة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.2 \\times 10^{-36}$ kg"
+    },
+    {
+     "k": "ب",
+     "t": "$2.4 \\times 10^{-36}$ kg"
+    },
+    {
+     "k": "ج",
+     "t": "$3.6 \\times 10^{-36}$ kg"
+    },
+    {
+     "k": "د",
+     "t": "$4.8 \\times 10^{-36}$ kg"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 01 — سؤال 7 — ص2 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الانتقال (e) من N إلى M: $\\Delta E = 1.51 - 0.85 = 0.66\\ eV$ $m = \\frac{E}{c^2} = \\frac{0.66\\times1.6\\times10^{-19}}{9\\times10^{16}} = 1.2\\times10^{-36}\\ kg$",
+   "figure": "figs/ph/30/PH-L30-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0010",
+   "question": "أقصر طول موجي في متسلسلة بالمر يساوي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3943 Å"
+    },
+    {
+     "k": "ب",
+     "t": "3850 Å"
+    },
+    {
+     "k": "ج",
+     "t": "3653 Å"
+    },
+    {
+     "k": "د",
+     "t": "3450 Å"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أقصر طول موجي في بالمر = أكبر طاقة (من $\\infty$ إلى 2) $\\lambda = \\frac{12400}{3.4} \\approx 3653\\ \\mathring{A}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0011",
+   "question": "أقصر طول موجي في متسلسلة فوند يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "21652 Å"
+    },
+    {
+     "k": "ب",
+     "t": "22834 Å"
+    },
+    {
+     "k": "ج",
+     "t": "23161 Å"
+    },
+    {
+     "k": "د",
+     "t": "23558 Å"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أقصر طول موجي في بفند (من $\\infty$ إلى 5) $\\lambda = \\frac{12400}{0.544} \\approx 22834\\ \\mathring{A}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0012",
+   "question": "النسبة بين أكبر طول موجي في متسلسلة ليمان وأكبر طول موجي في متسلسلة بالمر في طيف ذرة الهيدروجين ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{5}{27}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{3}{23}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{7}{27}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{9}{31}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أكبر $\\lambda$ في كل متسلسلة = أقل طاقة $\\frac{\\lambda_{L}}{\\lambda_{B}} = \\frac{\\Delta E_{3\\to2}}{\\Delta E_{2\\to1}}$ $= \\frac{\\frac{1}{4}-\\frac{1}{9}}{1-\\frac{1}{4}} = \\frac{5}{27}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0013",
+   "question": "النسبة بين أكبر طول موجي إلى أقل طول موجي في متسلسلة ليمان لطيف ذرة الهيدروجين تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{25}{9}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{17}{6}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{9}{5}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{4}{3}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في ليمان أكبر $\\lambda$ من 2→1 وأقل $\\lambda$ من $\\infty$→1 $\\frac{\\lambda_{max}}{\\lambda_{min}} = \\frac{\\Delta E_{\\infty\\to1}}{\\Delta E_{2\\to1}} = \\frac{1}{3/4} = \\frac{4}{3}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0014",
+   "question": "إذا كان أقصر طول موجي في متسلسلة ليمان (λ)، فإن أقصر طول موجي في متسلسلة بالمر هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{\\lambda}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{\\lambda}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "2 λ"
+    },
+    {
+     "k": "د",
+     "t": "4 λ"
+    }
+   ],
+   "answer": "د",
+   "explanation": "أقصر $\\lambda$ في ليمان: $\\lambda = \\frac{hc}{13.6}$ وفي بالمر: $\\lambda' = \\frac{hc}{3.4} = 4\\lambda$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0015",
+   "question": "في ذرة الهيدروجين إذا كان $\\nu_1$ أقل تردد في متسلسلة باشن و $\\nu_2$ أقل تردد في متسلسلة بالمر، تكون النسبة $\\left(\\frac{\\nu_1}{\\nu_2}\\right)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{7}{20}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{4}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{20}{7}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{5}{2}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أقل تردد في باشن (4→3) ، وأقل تردد في بالمر (3→2) $\\frac{\\nu_1}{\\nu_2} = \\frac{\\frac{1}{9}-\\frac{1}{16}}{\\frac{1}{4}-\\frac{1}{9}} = \\frac{7}{20}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0016",
+   "question": "في ذرة الهيدروجين إذا كانت طاقة المستوى الثاني هي (−E)، فإن طاقة المستوى الثالث ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "−9 E"
+    },
+    {
+     "k": "ب",
+     "t": "$-\\dfrac{E}{9}$"
+    },
+    {
+     "k": "ج",
+     "t": "$-\\dfrac{4}{9}$ E"
+    },
+    {
+     "k": "د",
+     "t": "$-\\dfrac{9}{4}$ E"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$E_n \\propto \\frac{1}{n^2}$ $\\frac{E_3}{E_2} = \\frac{4}{9}$ $E_3 = -\\frac{4}{9}E$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0018",
+   "question": "الشكل المقابل يمثل عدة انتقالات A، B، C، D، E لإلكترون ذرة الهيدروجين بين مستويات الطاقة، أي هذه الانتقالات يعطي خطًا طيفيًا يقع في متسلسلة بالمر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "A، B"
+    },
+    {
+     "k": "ب",
+     "t": "A، C"
+    },
+    {
+     "k": "ج",
+     "t": "E فقط"
+    },
+    {
+     "k": "د",
+     "t": "B، D"
+    }
+   ],
+   "answer": "د",
+   "explanation": "خطوط بالمر تنتهي عند المستوى الثاني وهي الخطان B (3→2) و D (4→2)",
+   "figure": "figs/ph/30/PH-L30-0018.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0019",
+   "question": "الشكل التالي يمثل مناطق الطيف الكهرومغناطيسي، إذا كان الخط y يمثل خط طيف أحمر منبعث من ذرة الهيدروجين، أي مناطق الطيف الموضحة يقع بها الطيف المنبعث من ذرة الهيدروجين عند انتقال الإلكترون من مستوى الطاقة (O) إلى مستوى الطاقة (M)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المنطقة A"
+    },
+    {
+     "k": "ب",
+     "t": "المنطقة B"
+    },
+    {
+     "k": "ج",
+     "t": "المنطقة C"
+    },
+    {
+     "k": "د",
+     "t": "المنطقة D"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الانتقال من 5 إلى 3 من متسلسلة باشن وهي في منطقة تحت الحمراء فهو المنطقة D",
+   "figure": "figs/ph/30/PH-L30-0019.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0020",
+   "question": "الفوتون الذي يمكن أن تمتصه ذرة الهيدروجين لتثار من مستواها الأرضي إلى مستوى أعلى ينتمي لمنطقة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "موجات الراديو"
+    },
+    {
+     "k": "ب",
+     "t": "الضوء المرئي"
+    },
+    {
+     "k": "ج",
+     "t": "الأشعة فوق البنفسجية"
+    },
+    {
+     "k": "د",
+     "t": "الأشعة تحت الحمراء"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الانتقال إلى المستوى K (ليمان) وهي في منطقة فوق البنفسجية",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0021",
+   "question": "عند مرور فوتونان (a)، (b) طاقتها 4.91 eV، 10.2 eV على الترتيب بذرة هيدروجين في مستواها الأرضي، أي من الفوتونين يمكن أن تمتصه الذرة وتثار؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفوتون (a)"
+    },
+    {
+     "k": "ب",
+     "t": "الفوتون (b)"
+    },
+    {
+     "k": "ج",
+     "t": "كلا الفوتونين"
+    },
+    {
+     "k": "د",
+     "t": "ليس أي من الفوتونين"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الذرة لا تمتص إلا فوتونًا طاقته تساوي فرق طاقة بين مستويين بالضبط $E_2 - E_1 = 10.2\\ eV$ فالفوتون (b) فقط يمتص",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0022",
+   "question": "النسبة بين كمية حركة فوتون منبعث من متسلسلة ليمان وكمية حركة فوتون منبعث من متسلسلة بالمر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تساوي الواحد الصحيح"
+    },
+    {
+     "k": "ب",
+     "t": "أكبر من الواحد الصحيح"
+    },
+    {
+     "k": "ج",
+     "t": "أقل من الواحد الصحيح"
+    },
+    {
+     "k": "د",
+     "t": "المعلومات غير كافية لتحديد الإجابة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ليمان فروق طاقتها أكبر من بالمر $p = \\frac{E}{c}$ فزخم فوتون ليمان أكبر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0023",
+   "question": "الشكل المقابل يوضح عدة احتمالات لانتقال الإلكترون في ذرة الهيدروجين ويؤدي كل منها إلى انبعاث أحد الأطوال الموجية للطيف الخطي من ذرة الهيدروجين، فأي من الاختيارات التالية صحيح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda_A < \\lambda_B$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\lambda_C < \\lambda_D$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\lambda_D < \\lambda_B$"
+    },
+    {
+     "k": "د",
+     "t": "$\\lambda_A < \\lambda_D$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\lambda = \\frac{hc}{\\Delta E}$ انتقال A (من L إلى K) فرق طاقته أكبر من انتقال D (من N إلى L) فـ $\\lambda_A < \\lambda_D$",
+   "figure": "figs/ph/30/PH-L30-0023.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0024",
+   "question": "إذا علمت أن أقصر طول موجي في إحدى متسلسلات طيف ذرة الهيدروجين 14610 Å، فإن اسم هذه المتسلسلة وأكبر طول موجي بها هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم المتسلسلة: باشن، أكبر طول موجي بها: 9671 Å"
+    },
+    {
+     "k": "ب",
+     "t": "اسم المتسلسلة: براكت، أكبر طول موجي بها: 9671 Å"
+    },
+    {
+     "k": "ج",
+     "t": "اسم المتسلسلة: فوند، أكبر طول موجي بها: 60443 Å"
+    },
+    {
+     "k": "د",
+     "t": "اسم المتسلسلة: براكت، أكبر طول موجي بها: 40594 Å"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$E = \\frac{12400}{14610} = 0.85\\ eV$ أي الانتقال من $\\infty$ إلى $n=4$ وهي متسلسلة براكت وأكبر طول موجي فيها (من 5 إلى 4): $\\lambda = 40594\\ \\mathring{A}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0025",
+   "question": "الشكل المقابل يوضح احتمالين لانتقال الإلكترون في ذرة الهيدروجين، فإن نسبة الطول الموجي للفوتون الناتج عن الانتقال A إلى الطول الموجي للفوتون الناتج عن الانتقال B $\\left(\\frac{\\lambda_A}{\\lambda_B}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{E_L - E_K}{E_N - E_K}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{E_N - E_K}{E_L - E_K}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{E_L}{E_N}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{E_N}{E_L}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda = \\frac{hc}{\\Delta E}$ $\\frac{\\lambda_A}{\\lambda_B} = \\frac{\\Delta E_B}{\\Delta E_A} = \\frac{E_N - E_K}{E_L - E_K}$",
+   "figure": "figs/ph/30/PH-L30-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0028",
+   "question": "ذرة هيدروجين في المستوى الأرضي أُثيرت بواسطة فوتون طوله الموجي 975 Å، فيكون المستوى الذي أُثيرت إليه الذرة وعدد خطوط الطيف المحتمل انبعاثها عند استرخاء الذرة على الترتيب هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "L، 6"
+    },
+    {
+     "k": "ب",
+     "t": "L، 1"
+    },
+    {
+     "k": "ج",
+     "t": "N، 6"
+    },
+    {
+     "k": "د",
+     "t": "N، 1"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$E = \\frac{12400}{975} = 12.72\\ eV$ المستوى $n=4$ (N) عدد الخطوط الممكنة: $\\frac{4\\times3}{2} = 6$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0029",
+   "question": "عند انتقال إلكترون ذرة الهيدروجين من المستوى الخامس إلى المستوى الثاني يكون الطول الموجي للإشعاع الصادر هو .......... (علمًا بأن: $E_1 = -13.6$ eV)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2283 Å"
+    },
+    {
+     "k": "ب",
+     "t": "4349.4 Å"
+    },
+    {
+     "k": "ج",
+     "t": "6959 Å"
+    },
+    {
+     "k": "د",
+     "t": "12421.9 Å"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الانتقال من 5 إلى 2: $\\Delta E = 3.4 - 0.544 = 2.856\\ eV$ $\\lambda = \\frac{12400}{2.856} \\approx 4349\\ \\mathring{A}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0030",
+   "question": "انبعث من ذرة الهيدروجين فوتون طوله الموجي 486.3 nm فإن: (1) طاقة الفوتون تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 eV"
+    },
+    {
+     "k": "ب",
+     "t": "2.55 eV"
+    },
+    {
+     "k": "ج",
+     "t": "3 eV"
+    },
+    {
+     "k": "د",
+     "t": "3.55 eV"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$E = \\frac{hc}{\\lambda} = \\frac{1240}{486.3} \\approx 2.55\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0031",
+   "question": "انبعث من ذرة الهيدروجين فوتون طوله الموجي 486.3 nm فإن: (2) المستويين اللذين انتقل بينهما الإلكترون هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المستوى الرابع إلى المستوى الأول"
+    },
+    {
+     "k": "ب",
+     "t": "المستوى الرابع إلى المستوى الثاني"
+    },
+    {
+     "k": "ج",
+     "t": "المستوى الثالث إلى المستوى الأول"
+    },
+    {
+     "k": "د",
+     "t": "المستوى الثالث إلى المستوى الثاني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "طاقة الفوتون 2.55 eV $E_4 - E_2 = 3.4 - 0.85 = 2.55\\ eV$ فالانتقال من المستوى الرابع إلى الثاني",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0032",
+   "question": "عند مرور ضوء مصباح التنجستين خلال بخار الصوديوم وتحليل الضوء الخارج من بخار الصوديوم، فإننا نحصل على ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خطوط ملونة على خلفية معتمة"
+    },
+    {
+     "k": "ب",
+     "t": "خطوط ملونة على خلفية بيضاء"
+    },
+    {
+     "k": "ج",
+     "t": "خطوط معتمة على خلفية ملونة"
+    },
+    {
+     "k": "د",
+     "t": "منطقة متصلة ملونة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الضوء الأبيض (المتصل) يمر في بخار الصوديوم فيمتص أطوالًا موجية محددة فنحصل على خطوط معتمة على خلفية ملونة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 63,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0033",
+   "question": "الشكل البياني المقابل يمثل طيف ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مستمر"
+    },
+    {
+     "k": "ب",
+     "t": "انبعاث خطي"
+    },
+    {
+     "k": "ج",
+     "t": "امتصاص خطي"
+    },
+    {
+     "k": "د",
+     "t": "أحادي اللون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الرسم يمثل شدة الإشعاع لكل الأطوال الموجية بدون انقطاع فهو طيف مستمر",
+   "figure": "figs/ph/30/PH-L30-0033.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 66,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0034",
+   "question": "أكبر طول موجى للطيف المرئى المنبعث من ذرة الهيدروجين يساوى تقريبًا .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "6760 Å"
+    },
+    {
+     "k": "ب",
+     "t": "5670 Å"
+    },
+    {
+     "k": "ج",
+     "t": "6576 Å"
+    },
+    {
+     "k": "د",
+     "t": "7570 Å"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أكبر طول موجى فى الطيف المرئى (بالمر) عند الانتقال من n = 3 إلى n = 2 $\\Delta E = 13.6(\\frac{1}{4} - \\frac{1}{9}) = 1.89\\ eV$ ، $\\lambda \\approx 6576\\ \\text{\\AA}$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0035",
+   "question": "طبقًا لنموذج بور لذرة الهيدروجين ومن الشكل الموضح، أى الاختيارات التالية يكون صحيحًا عند عودة الإلكترون من أحد مستويات الطاقة الأعلى إلى هذا المستوى ؟ (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ينتج فوتون فى منطقة الأشعة فوق البنفسجية"
+    },
+    {
+     "k": "ب",
+     "t": "ينتج فوتون فى منطقة الأشعة تحت الحمراء"
+    },
+    {
+     "k": "ج",
+     "t": "ينتج فوتون فى منطقة الطيف المرئى"
+    },
+    {
+     "k": "د",
+     "t": "ينتج فوتون فى منطقة أشعة إكس"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عدد الموجات حول المدار 5 فهو المستوى n = 5 العودة إلى n = 5 (متسلسلة فوند) تعطى أشعة تحت حمراء.",
+   "figure": "figs/ph/30/PH-L30-0035.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0036",
+   "question": "الشكل التخطيطى المقابل يمثل انتقالين محتملين للإلكترون فى ذرة الهيدروجين، فإن النسبة بين كمية حركة الفوتون (X) إلى كمية حركة الفوتون (Y) = .......... (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{55.5}{148}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{128}{7}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{27}{128}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{148}{55.5}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$P_L = \\frac{E}{c}$ فالنسبة = نسبة الطاقات $\\Delta E_X = 13.6(\\frac{1}{4} - \\frac{1}{16}) = 13.6 \\times \\frac{3}{16}$ ، $\\Delta E_Y = 13.6(1 - \\frac{1}{9}) = 13.6 \\times \\frac{8}{9}$ $\\frac{(P_L)_X}{(P_L)_Y} = \\frac{3}{16} \\times \\frac{9}{8} = \\frac{27}{128}$",
+   "figure": "figs/ph/30/PH-L30-0036.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0037",
+   "question": "الشكل المقابل يبين احتمالين لانتقال الإلكترون فى ذرة الهيدروجين، فإن النسبة بين الطولين الموجيين $(\\frac{\\lambda_1}{\\lambda_2})$ للفوتونين الناتجين تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{20}{7}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{7}{20}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{9}{4}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{27}{5}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\Delta E_1 = 13.6(\\frac{1}{9} - \\frac{1}{16}) = 13.6 \\times \\frac{7}{144}$ ، $\\Delta E_2 = 13.6(\\frac{1}{4} - \\frac{1}{9}) = 13.6 \\times \\frac{20}{144}$ $\\frac{\\lambda_1}{\\lambda_2} = \\frac{\\Delta E_2}{\\Delta E_1} = \\frac{20}{7}$",
+   "figure": "figs/ph/30/PH-L30-0037.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0038",
+   "question": "فى ضوء دراستك، أطول طول موجى فى المتسلسلات الخمسة لطيف ذرة الهيدروجين هو عند عودة الإلكترون المثار من المستوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "∞ إلى المستوى الأول"
+    },
+    {
+     "k": "ب",
+     "t": "∞ إلى المستوى الخامس"
+    },
+    {
+     "k": "ج",
+     "t": "السادس إلى المستوى الخامس"
+    },
+    {
+     "k": "د",
+     "t": "الثانى إلى المستوى الأول"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أطول طول موجى = أقل فرق طاقة، وهو الانتقال من المستوى السادس إلى الخامس (متسلسلة فوند).",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0039",
+   "question": "مجموعة من ذرات الهيدروجين أُثيرت بحيث أصبح الإلكترون فى كل منها فى مستوى الطاقة الخامس ويمكن للإلكترون الانتقال بين أى مستويين من تلك المستويات، فإن عدد متسلسلات الطيف التى يمكن أن تنبعث من الذرة هو .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4"
+    },
+    {
+     "k": "ب",
+     "t": "6"
+    },
+    {
+     "k": "ج",
+     "t": "8"
+    },
+    {
+     "k": "د",
+     "t": "10"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "من المستوى الخامس يمكن العودة إلى المستويات 4 ، 3 ، 2 ، 1 فتنبعث 4 متسلسلات (فوند تتطلب n = 6 فلا تنبعث).",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:متسلسلات الهيدروجين",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0040",
+   "question": "يوضح الشكل (1) مخطط الطاقة لذرة مثارة تعطى أطوالًا موجية نتيجة انتقال الإلكترون من مستوى طاقة أعلى إلى مستوى طاقة أقل، ويوضح الشكل (2) هذه الأطوال الموجية، فإن الطول الموجى (S) يساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "620 nm"
+    },
+    {
+     "k": "ب",
+     "t": "775 nm"
+    },
+    {
+     "k": "ج",
+     "t": "516.7 nm"
+    },
+    {
+     "k": "د",
+     "t": "710.4 nm"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "387.5 nm أقصر طول موجى فهو الانتقال $E_3 \\to E_1$ ، و 1033.3 nm أطولها $E_3 \\to E_2$ (S) هو $E_2 \\to E_1$ : $\\frac{1}{\\lambda_S} = \\frac{1}{387.5} - \\frac{1}{1033.3}$ $\\lambda_S = 620\\ nm$",
+   "figure": "figs/ph/30/PH-L30-0040.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0041",
+   "question": "عند مرور ضوء أبيض خلال غاز، أى الأشكال التالية يعبر عن الطيف الناتج ؟ (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مرور ضوء أبيض خلال غاز يعطى طيف امتصاص خطى : خلفية من ألوان الطيف بها خطوط سوداء.",
+   "figure": "figs/ph/30/PH-L30-0041.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0042",
+   "question": "ينتقل إلكترون بين مستويين طاقة فى ذرة ما مطلقًا فوتونًا، بافتراض أن طاقة المستويين كما هو ممثل بالشكل، فإن نوع الطيف وطاقة الفوتون هما .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نوع الطيف : امتصاص خطى ، طاقة الفوتون : 3 E"
+    },
+    {
+     "k": "ب",
+     "t": "نوع الطيف : انبعاث خطى ، طاقة الفوتون : 3 E"
+    },
+    {
+     "k": "ج",
+     "t": "نوع الطيف : مستمر ، طاقة الفوتون : 5 E"
+    },
+    {
+     "k": "د",
+     "t": "نوع الطيف : انبعاث خطى ، طاقة الفوتون : 5 E"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "انتقال الإلكترون من مستوى أعلى إلى أدنى يعطى طيف انبعاث خطى. طاقة الفوتون $= 4E - E = 3E$",
+   "figure": "figs/ph/30/PH-L30-0042.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0043",
+   "question": "من الشكل المقابل، نوعا الطيف (1) والطيف (2) على الترتيب هما .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طيف مستمر ، طيف مستمر"
+    },
+    {
+     "k": "ب",
+     "t": "طيف مستمر ، طيف خطى"
+    },
+    {
+     "k": "ج",
+     "t": "طيف خطى ، طيف خطى"
+    },
+    {
+     "k": "د",
+     "t": "طيف خطى ، طيف مستمر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الهيدروجين المتوهج يعطى طيفًا خطيًا، والليزر أحادى الطول الموجى تقريبًا فطيفه خطى.",
+   "figure": "figs/ph/30/PH-L30-0043.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0044",
+   "question": "يوضح الشكل طيفين (N) ، (M) تم استقبالهما كل على حدة على اللوح الفوتوغرافى بجهاز الإسبكتروميتر، فإن الطيفين هما .......... (دور أول ٢٥) (لاحظ أن : الأجزاء التى ظهرت ملونة على اللوح الفوتوجرافى ممثلة باللون الأبيض فى الشكل)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لغازين مختلفين ، وكلاهما طيف امتصاص"
+    },
+    {
+     "k": "ب",
+     "t": "لنفس الغاز حيث الطيف (M) طيف انبعاث ، والطيف (N) طيف امتصاص"
+    },
+    {
+     "k": "ج",
+     "t": "لغازين مختلفين ، وكلاهما طيف انبعاث"
+    },
+    {
+     "k": "د",
+     "t": "لنفس الغاز حيث الطيف (N) طيف انبعاث ، والطيف (M) طيف امتصاص"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الطيف (N) خطوط ملونة على خلفية سوداء : طيف انبعاث، والطيف (M) خطوط سوداء على خلفية ملونة : طيف امتصاص. والخطوط فى نفس المواضع فهما لنفس الغاز.",
+   "figure": "figs/ph/30/PH-L30-0044.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L30-0045",
+   "question": "يوضح الشكل التخطيطى حزمة ضوئية متوازية صادرة من مصباح تنجستين متوهج، تمر الحزمة خلال منشور ثلاثى ثم تسقط على لوح فوتوغرافى حساس، ماذا يحدث للطيف المتكون على اللوح الفوتوغرافى عند وضع عينة من غاز بارد بين المصباح والمنشور فى مسار ضوء المصباح ؟ (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يختفى الطيف المستمر للمصباح، وتظهر خطوط سوداء مميزة لنوع الغاز"
+    },
+    {
+     "k": "ب",
+     "t": "يختفى الطيف المستمر للمصباح، وتظهر خطوط طيف ملونة مميزة لنوع الغاز"
+    },
+    {
+     "k": "ج",
+     "t": "تظهر خطوط طيف ملونة مميزة لنوع الغاز بالإضافة للطيف المستمر للمصباح"
+    },
+    {
+     "k": "د",
+     "t": "تظهر خطوط سوداء مميزة لنوع الغاز تتخلل الطيف المستمر للمصباح"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الغاز البارد يمتص من الطيف المستمر الأطوال الموجية المميزة له، فتظهر خطوط سوداء تتخلل الطيف المستمر.",
+   "figure": "figs/ph/30/PH-L30-0045.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "default:انتقالات",
+   "diff": "medium",
+   "diff_source": "auto"
   }
  ]
 }

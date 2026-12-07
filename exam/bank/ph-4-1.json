@@ -1,232 +1,1700 @@
 {
  "lesson": "4-1",
- "title": "الدرس الأول: التيار المتردد وقياسه (الأميتر الحراري)",
+ "title": "التيار المتردد وقياسه (الأميتر الحراري)",
  "chapter": 4,
+ "archive_lesson_no": 19,
  "questions": [
   {
-   "n": 1,
-   "text": "فى جهاز الأميتر الحرارى كمية الحرارة المتولدة فى سلك البلاتين والإيريديوم نتيجة مرور تيار كهربى متردد تتناسب طرديًا مع..........",
+   "id": "PH-L19-0001",
+   "question": "الشكل المقابل يمثل تركيب أحد أجهزة القياس الكهربية، فإن: (1) فكرة عمل هذا الجهاز تعتمد على ..........",
    "options": [
-    "1/Veff²",
-    "Ieff",
-    "Imax",
-    "Veff²"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2021 — سؤال 29",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "يثبت سلك الأميتر الحرارى على لوحة معدنية لها نفس معامل تمدده الحرارى وذلك..........",
-   "options": [
-    "لإعادة المؤشر بسرعة للصفر عند فصل التيار",
-    "لتقليل كفاءة الجهاز فى القياس",
-    "للتخلص من الخطأ الصفرى",
-    "لزيادة مقدار التمدد الحرارى للسلك"
+    {
+     "k": "أ",
+     "t": "التيارات الدوامية"
+    },
+    {
+     "k": "ب",
+     "t": "التأثير المغناطيسي للتيار الكهربي"
+    },
+    {
+     "k": "ج",
+     "t": "التأثير الحراري للتيار الكهربي"
+    },
+    {
+     "k": "د",
+     "t": "الحث الكهرومغناطيسي"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "امتحان تجريبي مايو 2021 — سؤال 23",
-   "diff": null
+   "explanation": "الأميتر الحراري يعمل بالتأثير الحراري للتيار: التيار يسخن سلك البلاتين والإيريديوم فيتمدد فيتحرك المؤشر ولا يعتمد على اتجاه التيار فيقيس المتردد والمستمر",
+   "figure": "figs/ph/19/PH-L19-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
   },
   {
-   "n": 3,
-   "text": "يلاحظ فى جهاز الأميتر الحرارى أن المؤشر يتحرك على تدريج أقسامه غير متساوية لأن..........",
+   "id": "PH-L19-0002",
+   "question": "الشكل المقابل يمثل تركيب أحد أجهزة القياس الكهربية، فإن: (3) الجزء المصنوع من البلاتين إيريديوم هو ..........",
    "options": [
-    "الأميتر الحرارى يقيس القيمة العظمى للتيار المتردد",
-    "مؤشر الأميتر الحرارى يتحرك ببطء عند بدء مرور التيار",
-    "كمية الحرارة المتولدة تتناسب طرديًا مع شدة التيار",
-    "كمية الحرارة المتولدة تتناسب طرديًا مع مربع شدة التيار"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور أول 2022 — سؤال 28",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "فى الأميتر الحرارى، عند تقليل قيمة مجزئ التيار مع ثبات القيمة الفعالة للتيار الكهربى المار فى الدائرة فإن..........",
-   "options": [
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تقل، المقاومة الكلية للأميتر: تزداد",
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تقل، المقاومة الكلية للأميتر: تقل",
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تزداد، المقاومة الكلية للأميتر: تقل",
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تزداد، المقاومة الكلية للأميتر: تزداد"
+    {
+     "k": "أ",
+     "t": "المكون (1)"
+    },
+    {
+     "k": "ب",
+     "t": "المكون (2)"
+    },
+    {
+     "k": "ج",
+     "t": "المكون (3)"
+    },
+    {
+     "k": "د",
+     "t": "المكون (4)"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور أول 2023 — سؤال 26",
-   "diff": null
+   "explanation": "السلك المصنوع من البلاتين والإيريديوم هو السلك الذي يمر فيه التيار ويسخن فيتمدد وهو المكون رقم (2)",
+   "figure": "figs/ph/19/PH-L19-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "يمر تيار كهربى قيمته (I) خلال سلك الأميتر الحرارى، فعند زيادة قيمة التيار المار خلال سلك الأميتر الحرارى إلى (2I)، فإن مقدار..........",
+   "id": "PH-L19-0003",
+   "question": "الشكل المقابل يمثل تركيب أحد أجهزة القياس الكهربية، فإن: (4) وظيفة المكون (3) هي ..........",
    "options": [
-    "تمدد السلك: يزداد، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن: تزداد إلى الضعف",
-    "تمدد السلك: يقل، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن: تقل إلى النصف",
-    "تمدد السلك: يزداد، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن: تزداد إلى 4 أمثالها",
-    "تمدد السلك: يقل، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن: تقل إلى ربع قيمتها"
+    {
+     "k": "أ",
+     "t": "جعل تدريج الجهاز منتظم"
+    },
+    {
+     "k": "ب",
+     "t": "زيادة مدى قياس الجهاز"
+    },
+    {
+     "k": "ج",
+     "t": "جعل خيط الحرير مشدودًا دائمًا"
+    },
+    {
+     "k": "د",
+     "t": "تسخين الجهاز عند مرور التيار"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2023 — سؤال 26",
-   "diff": null
+   "explanation": "المكون (3) هو الزنبرك يشد خيط الحرير دائمًا لتعويض تمدد السلك وإرجاعه عند البرودة",
+   "figure": "figs/ph/19/PH-L19-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 6,
-   "text": "فى الأميتر الحرارى، عند استبدال مجزئ التيار بآخر ذى قيمة أقل مع ثبات القيمة الفعالة للتيار الكهربى المار فى الدائرة، فإن..........",
+   "id": "PH-L19-0004",
+   "question": "في جهاز الأميتر الحراري القدرة الحرارية المتولدة في سلك البلاتين والإيريديوم نتيجة مرور تيار كهربي متردد خلاله تتناسب طرديًا مع ..........",
    "options": [
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تزداد، المقاومة الكلية للأميتر: تزداد",
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تقل، المقاومة الكلية للأميتر: تقل",
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تزداد، المقاومة الكلية للأميتر: تقل",
-    "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم: تقل، المقاومة الكلية للأميتر: تزداد"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2024 — سؤال 26",
-   "diff": null
-  },
-  {
-   "n": 7,
-   "text": "قراءة الأميتر الحرارى فى دائرة تيار متردد تمثل..........",
-   "options": [
-    "القيمة المتوسطة لدورة كاملة من دورات التيار المتردد",
-    "القيمة العظمى للتيار المتردد",
-    "القيمة اللحظية للتيار المتردد",
-    "القيمة الفعالة للتيار المتردد"
+    {
+     "k": "أ",
+     "t": "القيمة الفعالة للتيار"
+    },
+    {
+     "k": "ب",
+     "t": "مقلوب القيمة الفعالة للتيار"
+    },
+    {
+     "k": "ج",
+     "t": "القيمة العظمى للتيار"
+    },
+    {
+     "k": "د",
+     "t": "مربع القيمة الفعالة للتيار"
+    }
    ],
    "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور أول 2025 — سؤال 27",
-   "diff": null
+   "explanation": "الطاقة الحرارية المتولدة في السلك $H = I^2Rt$ فهي تتناسب مع مربع القيمة الفعالة للتيار $I_{rms}^2$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 8,
-   "text": "لا يصلح التيار المتردد بشكل مباشر فى..........",
+   "id": "PH-L19-0005",
+   "question": "ينتج عن مرور تيار متردد قيمته العظمى 14 A في سلك الأميتر الحراري قدرة حرارية معينة، فإنه لإنتاج نفس القدرة الحرارية في السلك يجب أن يمر به تيار مستمر شدته تقريبًا ..........",
    "options": [
-    "إنارة المصابيح",
-    "تشغيل الأجهزة المنزلية",
-    "شحن البطاريات",
-    "تشغيل المحولات الكهربية"
+    {
+     "k": "أ",
+     "t": "7 A"
+    },
+    {
+     "k": "ب",
+     "t": "10 A"
+    },
+    {
+     "k": "ج",
+     "t": "14 A"
+    },
+    {
+     "k": "د",
+     "t": "20 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "القيمة الفعالة للتيار المتردد تعطي نفس القدرة الحرارية لتيار مستمر $I_{rms} = \\frac{I_{max}}{\\sqrt{2}} = \\frac{14}{1.414} \\approx 10\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0006",
+   "question": "في الشكل المقابل أميتر حراري يمر به تيار كهربي قيمته (I)، عند إنقاص قيمة المجزئ $(R_s)$ وإمرار نفس التيار (I) في الأميتر، ماذا يحدث لـ: (1) مدى ودقة الأميتر على الترتيب؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يقل، تقل"
+    },
+    {
+     "k": "ب",
+     "t": "يقل، تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "يزداد، تقل"
+    },
+    {
+     "k": "د",
+     "t": "يزداد، تزداد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "",
+   "figure": "figs/ph/19/PH-L19-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0007",
+   "question": "أي الأشكال التالية يعبر بشكل صحيح عن تدريج جهاز الأميتر الحراري؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الانحراف يتناسب مع القدرة الحرارية $H \\propto I^2$ فالتدريج غير منتظم: القسم عند بداية التدريج ضيق ويتسع كلما اتجهنا للنهاية أي أن الانحراف عند $2I$ يساوي أربعة أمثاله عند $I$، وهذا في الشكل (د)",
+   "figure": "figs/ph/19/PH-L19-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0008",
+   "question": "إذا انحرف مؤشر الأميتر الحراري عند مرور تيار متردد قيمته الفعالة I كما بالشكل المقابل، أي الأشكال التالية يعبر عن موضع مؤشر الأميتر الحراري بصورة صحيحة عند مرور تيار متردد بالأميتر قيمته الفعالة 2 I؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "النموذج الاسترشادي 2025 — سؤال 89",
-   "diff": null
+   "explanation": "الانحراف $\\propto I^2$ فعند $2I$ يصبح الانحراف $4$ أمثال الانحراف عند $I$ فإذا كان $I$ عند القسم الأول يكون $2I$ عند القسم الرابع، وهذا في الشكل (ج)",
+   "figure": "figs/ph/19/PH-L19-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
   },
   {
-   "n": 9,
-   "text": "عند مرور تيار متردد قيمته الفعالة (I) خلال أميتر حرارى كانت القدرة الكهربية المستهلكة فى سلك الإيريديوم البلاتينى (Pw)، فإن القيمة الفعالة للتيار المتردد التى تجعل القدرة الكهربية المستهلكة فى نفس الأميتر الحرارى (2Pw) تساوى..........",
+   "id": "PH-L19-0009",
+   "question": "قام طالب بتقسيم المسافة بين موضع الصفر (O) وموضع أقصى قراءة ممكنة (D) على تدريج أميتر حراري إلى أربعة أقسام متساوية كما بالشكل المقابل، فإن القسم الذي يدل على أكبر تغير لقيمة التيار هو ..........",
    "options": [
-    "I",
-    "√2 I",
-    "0.5 I",
-    "2I"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "النموذج الاسترشادي 2025 — سؤال 90",
-   "diff": null
-  },
-  {
-   "n": 10,
-   "text": "فى الأميتر الحرارى عند استبدال سلك البلاتين والإيريديوم بسلك آخر من معدن معامل التمدد الحرارى له أقل وإمرار نفس قيمة التيار فيه، فإن زاوية انحراف المؤشر..........",
-   "options": [
-    "تزداد",
-    "تقل",
-    "لا تتغير",
-    "تنعدم"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "النموذج الاسترشادي 2025 — سؤال 91",
-   "diff": null
-  },
-  {
-   "n": 11,
-   "text": "لا يصلح أميتر الملف المتحرك لقياس التيار المتردد لأن:",
-   "options": [
-    "مقاومته كبيرة جدًا",
-    "اتجاه التيار وشدته يتغيران باستمرار",
-    "يحتاج إلى تسخين",
-    "تردده منخفض"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 01 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 12,
-   "text": "تدريج الأميتر الحراري غير منتظم لأن:",
-   "options": [
-    "الحرارة الناتجة تتناسب مع شدة التيار",
-    "الجهد يتناسب مع شدة التيار",
-    "المقاومة تتناسب مع شدة التيار",
-    "الحرارة الناتجة تتناسب مع مربع شدة التيار"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 01 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 13,
-   "text": "القيمة الفعالة للتيار المتردد هي:",
-   "options": [
-    "قيمة التيار المستمر الذي يعطي نفس كمية الحرارة في نفس المقاومة ونفس الزمن",
-    "أكبر قيمة يصل إليها التيار في الدورة",
-    "متوسط شدته الحسابي في الدورة",
-    "القيمة عند بداية الدورة"
+    {
+     "k": "أ",
+     "t": "OA"
+    },
+    {
+     "k": "ب",
+     "t": "AB"
+    },
+    {
+     "k": "ج",
+     "t": "BC"
+    },
+    {
+     "k": "د",
+     "t": "CD"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 01 — سؤال 3 — ص1",
-   "diff": null
+   "explanation": "$\\theta \\propto I^2 \\Rightarrow I \\propto \\sqrt{\\theta}$ والأقسام متساوية التيار عند نهاية كل قسم: $\\sqrt{1}$ ، $\\sqrt{2}$ ، $\\sqrt{3}$ ، $\\sqrt{4}$ أي $1$ ، $1.41$ ، $1.73$ ، $2$ التغير في القسم الأول $1$ وهو الأكبر، ثم $0.41$ ثم $0.32$ ثم $0.27$ فالقسم $OA$ هو الأكبر تغيرًا",
+   "figure": "figs/ph/19/PH-L19-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 14,
-   "text": "العلاقة بين القيمة العظمى والقيمة الفعالة للتيار المتردد الجيبي:",
+   "id": "PH-L19-0010",
+   "question": "الشكل المقابل يمثل تدريج أميتر حراري، فإن قيمتي الزاويتين $(\\theta_1)$، $(\\theta_2)$ المبينتين على الشكل هما على الترتيب ..........",
    "options": [
-    "العظمى تساوي الفعالة مقسومة على جذر اثنين",
-    "القيمتان متساويتان",
-    "العظمى تساوي الفعالة مضروبة في جذر اثنين",
-    "الفعالة أكبر من العظمى"
+    {
+     "k": "أ",
+     "t": "20°، 40°"
+    },
+    {
+     "k": "ب",
+     "t": "40°، 50°"
+    },
+    {
+     "k": "ج",
+     "t": "30°، 50°"
+    },
+    {
+     "k": "د",
+     "t": "30°، 40°"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 01 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "الانحراف يتناسب مع $I^2$ فنحسبه عند كل قسم: $I = 1 \\rightarrow 10^\\circ$ $I = 2 \\rightarrow 4\\times10^\\circ = 40^\\circ$ ، $I = 3 \\rightarrow 9\\times10^\\circ = 90^\\circ$ $\\theta_1 = 40^\\circ - 10^\\circ = 30^\\circ$ ، $\\theta_2 = 90^\\circ - 40^\\circ = 50^\\circ$",
+   "figure": "figs/ph/19/PH-L19-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "hard",
+   "diff_source": "auto"
   },
   {
-   "n": 15,
-   "text": "الأميتر الحراري يقيس:",
+   "id": "PH-L19-0011",
+   "question": "الشكل البياني المقابل يمثل التيار المتردد المار في دائرة كهربية تحتوي على أميتر حراري، فإن قراءة الأميتر الحراري تعادل القيمة اللحظية للتيار بعد مرور زمن من بداية دورة التيار تساوي ..........",
    "options": [
-    "شدة التيار المستمر فقط",
-    "شدة التيار المتردد والمستمر معًا",
-    "فرق الجهد بين طرفي الدائرة",
-    "المقاومة الكلية للدائرة"
+    {
+     "k": "أ",
+     "t": "0.5 ms"
+    },
+    {
+     "k": "ب",
+     "t": "1 ms"
+    },
+    {
+     "k": "ج",
+     "t": "2 ms"
+    },
+    {
+     "k": "د",
+     "t": "4 ms"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 01 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "الأميتر الحراري يقرأ القيمة الفعالة $I_{rms} = \\frac{I_{max}}{\\sqrt{2}} = 0.707\\,I_{max}$ $I = I_{max}\\sin\\left(\\frac{2\\pi}{T}t\\right)$ والزمن الدوري $T = 8\\ ms$ $\\sin\\left(\\frac{2\\pi}{T}t\\right) = 0.707 \\Rightarrow \\frac{2\\pi}{T}t = 45^\\circ \\Rightarrow t = \\frac{T}{8} = 1\\ ms$",
+   "figure": "figs/ph/19/PH-L19-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0012",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين زاوية انحراف مؤشر الأميتر الحراري (θ) والكمية (x)، فأي المنحنيات (a)، (b)، (c)، (d) المبينة يمثل هذه العلاقة بشكل صحيح، إذا كانت الكمية (x) هي: (1) القدرة الكهربية المستهلكة في سلك البلاتين إيريديوم؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المنحنى (a)"
+    },
+    {
+     "k": "ب",
+     "t": "المنحنى (b)"
+    },
+    {
+     "k": "ج",
+     "t": "المنحنى (c)"
+    },
+    {
+     "k": "د",
+     "t": "المنحنى (d)"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الانحراف في الأميتر الحراري يتناسب مع القدرة المستهلكة في السلك $H \\propto P$ فالعلاقة خط مستقيم يمر بنقطة الأصل وهو المنحنى (a)",
+   "figure": "figs/ph/19/PH-L19-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0013",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين زاوية انحراف مؤشر الأميتر الحراري (θ) والكمية (x)، فأي المنحنيات (a)، (b)، (c)، (d) المبينة يمثل هذه العلاقة بشكل صحيح، إذا كانت الكمية (x) هي: (2) قيمة التيار الكهربي المار في سلك البلاتين إيريديوم؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المنحنى (a)"
+    },
+    {
+     "k": "ب",
+     "t": "المنحنى (b)"
+    },
+    {
+     "k": "ج",
+     "t": "المنحنى (c)"
+    },
+    {
+     "k": "د",
+     "t": "المنحنى (d)"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الانحراف يتناسب مع $I^2$ فالعلاقة بين $\\theta$ و $I$ منحنى من الدرجة الثانية يبدأ من الصفر وهو المنحنى (b)",
+   "figure": "figs/ph/19/PH-L19-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0014",
+   "question": "الدائرة الكهربية المقابلة تستخدم في معايرة الأميتر الحراري، لوحظ أن مؤشر الأميتر ذو الملف المتحرك يشير إلى الصفر تمامًا بينما يشير مؤشر الأميتر الحراري إلى قراءة أكبر من الصفر، فهذا يعني أن معامل تمدد اللوحة المثبت عليها سلك الإيريديوم بلاتين .......... معامل تمدد ذلك السلك.",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أكبر من"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من"
+    },
+    {
+     "k": "ج",
+     "t": "يساوي"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مؤشر الملف المتحرك عند الصفر فلا يمر تيار في السلك وانحراف الحراري سببه ارتفاع درجة الحرارة المحيطة، فتمدد السلك أكثر من اللوحة المثبت عليها فمعامل تمدد اللوحة أقل من معامل تمدد السلك",
+   "figure": "figs/ph/19/PH-L19-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0015",
+   "question": "أميتر حراري وأميتر ذو ملف متحرك يتصلان في دائرة كهربية كما بالشكل المقابل، عند غلق المفتاح (K)، أي الأميترين يثبت مؤشره أولًا عند قراءة محددة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأميتر الحراري"
+    },
+    {
+     "k": "ب",
+     "t": "الأميتر ذو الملف المتحرك"
+    },
+    {
+     "k": "ج",
+     "t": "مؤشرا الأميترين يثبتان معًا"
+    },
+    {
+     "k": "د",
+     "t": "مؤشرا الأميترين لا يتحركان عن موضع الصفر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الملف المتحرك يتحرك مؤشره بمجرد مرور التيار فيثبت عند قراءته بسرعة أما الحراري فيحتاج زمنًا لتسخين السلك وتمدده قبل أن يستقر",
+   "figure": "figs/ph/19/PH-L19-0015.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0016",
+   "question": "كل شكل من الأشكال الآتية يمثل تدريجًا لجهاز من ثلاثة أجهزة قياس كهربية (1)، (2)، (3)، أي هذه الأجهزة يستخدم: (2) لقياس القيمة الفعالة للتيار المتردد؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجهاز 1"
+    },
+    {
+     "k": "ب",
+     "t": "الجهاز 2"
+    },
+    {
+     "k": "ج",
+     "t": "الجهاز 3"
+    },
+    {
+     "k": "د",
+     "t": "الجهازان 1، 3"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الجهاز (3) تدريجه غير منتظم فهو أميتر حراري، وهو يقيس القيمة الفعالة للتيار المتردد",
+   "figure": "figs/ph/19/PH-L19-0016.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0017",
+   "question": "كل شكل من الأشكال الآتية يمثل تدريجًا لجهاز من ثلاثة أجهزة قياس كهربية (1)، (2)، (3)، أي هذه الأجهزة يستخدم: (4) لتحديد اتجاه التيار في الدائرة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجهاز 1"
+    },
+    {
+     "k": "ب",
+     "t": "الجهاز 2"
+    },
+    {
+     "k": "ج",
+     "t": "الجهاز 3"
+    },
+    {
+     "k": "د",
+     "t": "الجهازان 1، 3"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الجهاز (1) صفره في المنتصف فينحرف المؤشر يمينًا أو يسارًا حسب اتجاه التيار",
+   "figure": "figs/ph/19/PH-L19-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0018",
+   "question": "يثبت سلك الأميتر الحرارى على لوحة معدنية لها نفس معامل تمدده الحرارى وذلك .......... (تجريبى / مايو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لإعادة المؤشر بسرعة للصفر عند فصل التيار"
+    },
+    {
+     "k": "ب",
+     "t": "لتقليل كفاءة الجهاز فى القياس"
+    },
+    {
+     "k": "ج",
+     "t": "للتخلص من الخطأ الصفرى"
+    },
+    {
+     "k": "د",
+     "t": "لزيادة مقدار التمدد الحرارى للسلك"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تمدد اللوحة مع السلك بنفس القدر عند تغير حرارة الجو فلا يتحرك المؤشر، فنتخلص من الخطأ الصفرى.",
+   "figure": null,
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0019",
+   "question": "عند معايرة تدريج جهاز الأميتر الحرارى، انحرف مؤشر الأميتر الحرارى عند مرور تيار متردد قيمته الفعالة I كما بالشكل المقابل، أى الأشكال التالية يعبر عن موضع مؤشر الأميتر الحرارى بصورة صحيحة عند مرور تيار متردد بالأميتر قيمته الفعالة 2I ؟ (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحرارة المتولدة تتناسب مع مربع شدة التيار، فانحراف المؤشر عند 2I يساوى 4 أمثال انحرافه عند I تقريبًا.",
+   "figure": "figs/ph/19/PH-L19-0019.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0020",
+   "question": "قام طلاب بعمل رسم تخطيطى لجهاز الأميتر الحرارى، مَنْ الطالب الذى قام بعمل رسم تخطيطى لتدريج الأميتر الحرارى بصورة صحيحة ؟ (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الطالب (أ)"
+    },
+    {
+     "k": "ب",
+     "t": "الطالب (ب)"
+    },
+    {
+     "k": "ج",
+     "t": "الطالب (ج)"
+    },
+    {
+     "k": "د",
+     "t": "الطالب (د)"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الانحراف يتناسب مع $I^2$ فتكون الأقسام متقاربة عند البداية ومتباعدة عند النهاية.",
+   "figure": "figs/ph/19/PH-L19-0020.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0021",
+   "question": "فى جهاز الأميتر الحرارى كمية الحرارة المتولدة فى سلك البلاتين والإيريديوم نتيجة مرور تيار كهربى متردد تتناسب طرديًا مع .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{V_{eff}^2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$I_{eff}$"
+    },
+    {
+     "k": "ج",
+     "t": "$I_{max}$"
+    },
+    {
+     "k": "د",
+     "t": "$V_{eff}^2$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$Q = I_{eff}^2 R t = \\frac{V_{eff}^2}{R}t$ فالحرارة تتناسب طرديًا مع $V_{eff}^2$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0022",
+   "question": "يلاحظ فى جهاز الأميتر الحرارى أن المؤشر يتحرك على تدريج أقسامه غير متساوية لأن .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأميتر الحرارى يقيس القيمة العظمى للتيار المتردد"
+    },
+    {
+     "k": "ب",
+     "t": "مؤشر الأميتر الحرارى يتحرك ببطء عند بدء مرور التيار"
+    },
+    {
+     "k": "ج",
+     "t": "كمية الحرارة المتولدة تتناسب طرديًا مع شدة التيار"
+    },
+    {
+     "k": "د",
+     "t": "كمية الحرارة المتولدة تتناسب طرديًا مع مربع شدة التيار"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$Q \\propto I^2$ فيكون التدريج غير منتظم.",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0023",
+   "question": "فى إحدى الدول التى تتميز بجو حار جدًا أراد طالب استخدام الأميتر الحرارى الموجود فى معمل المدرسة غير مكيف الهواء، أى شكلين يوضحا وضع مؤشر الأميتر الحرارى بشكل صحيح عند درجة حرارة المعمل ؟ (دور ثانٍ ٢٢) (علمًا بأن : XY شريحة من مادة لها نفس معامل تمدد سلك البلاتين والإيريديوم)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الشكلان 2 و 4"
+    },
+    {
+     "k": "ب",
+     "t": "الشكلان 1 و 3"
+    },
+    {
+     "k": "ج",
+     "t": "الشكلان 2 و 3"
+    },
+    {
+     "k": "د",
+     "t": "الشكلان 1 و 4"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بدون الشريحة XY يتمدد السلك بحرارة الجو فينحرف المؤشر عن الصفر كما بالشكل (2). مع الشريحة XY تتمدد بنفس قدر السلك فيبقى المؤشر عند الصفر كما بالشكل (4).",
+   "figure": "figs/ph/19/PH-L19-0023.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0024",
+   "question": "الشكل يمثل تدريج أميتر حرارى والمسافات بين الأقسام على الشكل متساوية، فإذا مر تيار كهربى شدته I فى سلك الجهاز انحرف المؤشر إلى القسم V، أى من الاختيارات التالية يمثل شدة التيار المار فى سلك الجهاز عندما ينحرف المؤشر إلى القسم Y ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2I"
+    },
+    {
+     "k": "ب",
+     "t": "3I"
+    },
+    {
+     "k": "ج",
+     "t": "4I"
+    },
+    {
+     "k": "د",
+     "t": "5I"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الانحراف يتناسب مع $I^2$ Y يمثل 4 أقسام و V قسم واحد: $\\frac{I_Y^2}{I^2} = 4 \\Rightarrow I_Y = 2I$",
+   "figure": "figs/ph/19/PH-L19-0024.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0025",
+   "question": "فى الأميتر الحرارى، عند تقليل قيمة مجزئ التيار مع ثبات القيمة الفعالة للتيار الكهربى المار فى الدائرة فإن .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تقل ، المقاومة الكلية للأميتر : تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تقل ، المقاومة الكلية للأميتر : تقل"
+    },
+    {
+     "k": "ج",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تزداد ، المقاومة الكلية للأميتر : تقل"
+    },
+    {
+     "k": "د",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تزداد ، المقاومة الكلية للأميتر : تزداد"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تقليل مقاومة المجزئ يزيد التيار المار فيه فيقل التيار المار فى السلك فتقل القدرة الحرارية فيه. والمجزئ متصل على التوازى مع السلك فتقل المقاومة الكلية.",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0026",
+   "question": "يمر تيار كهربى قيمته (I) خلال سلك الأميتر الحرارى، فعند زيادة قيمة التيار المار خلال سلك الأميتر الحرارى إلى (2I)، فإن مقدار .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تمدد السلك : يزداد ، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن : تزداد إلى الضعف"
+    },
+    {
+     "k": "ب",
+     "t": "تمدد السلك : يقل ، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن : تقل إلى النصف"
+    },
+    {
+     "k": "ج",
+     "t": "تمدد السلك : يزداد ، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن : تزداد إلى 4 أمثالها"
+    },
+    {
+     "k": "د",
+     "t": "تمدد السلك : يقل ، الطاقة الحرارية المتولدة فى السلك خلال وحدة الزمن : تقل إلى ربع قيمتها"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$P = I^2 R$ عند مضاعفة التيار تزداد الطاقة الحرارية 4 أمثال فيزداد تمدد السلك.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0027",
+   "question": "الأشكال التخطيطية التالية تمثل محاولات بعض الطلاب للتعبير عن تركيب الأميتر الحرارى، أى هذه الأشكال يعبر عن التركيب الصحيح للأميتر الحرارى ؟ (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(1)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)"
+    },
+    {
+     "k": "ج",
+     "t": "(3)"
+    },
+    {
+     "k": "د",
+     "t": "(4)"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأميتر الحرارى سلكه من البلاتين والإيريديوم وتدريجه غير منتظم (أقسام متقاربة فى البداية متباعدة فى النهاية) : الشكل (3).",
+   "figure": "figs/ph/19/PH-L19-0027.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0028",
+   "question": "فى الأميتر الحرارى، عند استبدال مجزئ التيار بآخر ذى قيمة أقل مع ثبات القيمة الفعالة للتيار الكهربى المار فى الدائرة، فإن .......... (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تزداد ، المقاومة الكلية للأميتر : تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تقل ، المقاومة الكلية للأميتر : تقل"
+    },
+    {
+     "k": "ج",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تزداد ، المقاومة الكلية للأميتر : تقل"
+    },
+    {
+     "k": "د",
+     "t": "القدرة الحرارية المتولدة فى سلك البلاتين والإيريديوم : تقل ، المقاومة الكلية للأميتر : تزداد"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تقل مقاومة المجزئ فيزداد التيار فيه ويقل التيار فى سلك البلاتين والإيريديوم فتقل القدرة الحرارية. وتقل المقاومة الكلية لأن المجزئ متصل على التوازى.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0029",
+   "question": "الشكل المقابل يمثل انحرافين لمؤشر أميتر حرارى من وضع الصفر، فإن قيمة θ₁ بدلالة θ تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$5\\theta$"
+    },
+    {
+     "k": "ب",
+     "t": "$10\\theta$"
+    },
+    {
+     "k": "ج",
+     "t": "$15\\theta$"
+    },
+    {
+     "k": "د",
+     "t": "$20\\theta$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الانحراف يتناسب مع $I^2$ فانحراف 4I يساوى 16 مثل انحراف I $\\theta_1 = 16\\theta - \\theta = 15\\theta$",
+   "figure": "figs/ph/19/PH-L19-0029.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0030",
+   "question": "لا يصلح التيار المتردد بشكل مباشر فى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إنارة المصابيح"
+    },
+    {
+     "k": "ب",
+     "t": "تشغيل الأجهزة المنزلية"
+    },
+    {
+     "k": "ج",
+     "t": "شحن البطاريات"
+    },
+    {
+     "k": "د",
+     "t": "تشغيل المحولات الكهربية"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "شحن البطاريات يحتاج تيارًا مستمرًا فى اتجاه واحد.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0031",
+   "question": "عند مرور تيار متردد قيمته الفعالة (I) خلال أميتر حرارى كانت القدرة الكهربية المستهلكة فى سلك الإيريديوم البلاتينى ($P_w$)، فإن القيمة الفعالة للتيار المتردد التى تجعل القدرة الكهربية المستهلكة فى نفس الأميتر الحرارى ($2P_w$) تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$I$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\sqrt{2}\\,I$"
+    },
+    {
+     "k": "ج",
+     "t": "$0.5\\,I$"
+    },
+    {
+     "k": "د",
+     "t": "$2I$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$P_w = I^2 R$ $2P_w = I'^2 R \\Rightarrow I' = \\sqrt{2}\\,I$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0032",
+   "question": "فى الأميتر الحرارى عند استبدال سلك البلاتين والإيريديوم بسلك آخر من معدن معامل التمدد الحرارى له أقل وإمرار نفس قيمة التيار فيه، فإن زاوية انحراف المؤشر .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "تنعدم"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "معامل التمدد أقل فيتمدد السلك بقدر أقل فتقل زاوية انحراف المؤشر.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0033",
+   "question": "يوضح الشكل المقابل تدريج أميتر حرارى وعدة قيم للتيار حيث إن : ($\\Delta I_1$) يمثل التغير فى قيمة التيار من صفر إلى الموضع X ($\\Delta I_2$) يمثل التغير فى قيمة التيار من الموضع X إلى الموضع Y ($\\Delta I_3$) يمثل التغير فى قيمة التيار من الموضع Y إلى الموضع Z فإذا كانت الزوايا الموضحة متساوية، فإن الترتيب الصحيح للتغيرات فى قيمة التيار هو .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\Delta I_1 > \\Delta I_2 > \\Delta I_3$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\Delta I_1 = \\Delta I_2 = \\Delta I_3$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\Delta I_1 < \\Delta I_2 < \\Delta I_3$"
+    },
+    {
+     "k": "د",
+     "t": "$\\Delta I_1 < \\Delta I_2 > \\Delta I_3$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الزاوية تتناسب مع $I^2$ فالأقسام المتساوية فى الزاوية تقابل تغيرات تيار تقل كلما ازداد التيار. $\\Delta I_1 > \\Delta I_2 > \\Delta I_3$",
+   "figure": "figs/ph/19/PH-L19-0033.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0034",
+   "question": "أى الأشكال البيانية الآتية يوضح العلاقة بين كمية الحرارة (Q) المتولدة فى سلك (البلاتين - إيريديوم) وقيمة التيار المار فيه (I) ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$Q \\propto I^2$ فالعلاقة منحنى يزداد ميله (قطع مكافئ).",
+   "figure": "figs/ph/19/PH-L19-0034.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default:ترتيب درس الأرشيف",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0035",
+   "question": "قراءة الأميتر الحرارى فى دائرة تيار متردد تمثل .......... (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "القيمة المتوسطة لدورة كاملة من دورات التيار المتردد"
+    },
+    {
+     "k": "ب",
+     "t": "القيمة العظمى للتيار المتردد"
+    },
+    {
+     "k": "ج",
+     "t": "القيمة اللحظية للتيار المتردد"
+    },
+    {
+     "k": "د",
+     "t": "القيمة الفعالة للتيار المتردد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الأميتر الحرارى يقيس القيمة الفعالة للتيار المتردد.",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L19-0036",
+   "question": "أربع دوائر كهربية مختلفة بكل منها أميتر حرارى، والأشكال البيانية w ، x ، y ، z التالية تمثل كل منها العلاقة بين قيمة التيار (I) المار بالأميتر والزمن (t)، فإن الترتيب الصحيح للأشكال البيانية حسب قراءة الأميتر الحرارى هو .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$z < x < y < w$"
+    },
+    {
+     "k": "ب",
+     "t": "$w < z < y < x$"
+    },
+    {
+     "k": "ج",
+     "t": "$x < y < z < w$"
+    },
+    {
+     "k": "د",
+     "t": "$x < y = z < w$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "القراءة = القيمة الفعالة: w : $\\frac{2I_0}{\\sqrt{2}} = 1.41\\,I_0$ ، x : $0.5\\,I_0$ y : $\\frac{I_0}{\\sqrt{2}} = 0.71\\,I_0$ ، z : $I_0$ $x < y < z < w$",
+   "figure": "figs/ph/19/PH-L19-0036.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:أميتر حراري",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

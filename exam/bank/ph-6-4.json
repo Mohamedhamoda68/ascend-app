@@ -1,97 +1,1465 @@
 {
  "lesson": "6-4",
- "title": "الدرس الرابع: الأشعة السينية",
+ "title": "الأشعة السينية",
  "chapter": 6,
+ "archive_lesson_no": 32,
  "questions": [
   {
-   "n": 1,
-   "text": "الطول الموجي للإشعاع المميز يتوقف على:",
+   "id": "PH-L32-0001",
+   "question": "عند مرور أشعة X عموديًا على مجال مغناطيسي قوي ومنتظم، فإنها ..........",
    "options": [
-    "جهد الأنبوبة",
-    "عنصر الهدف",
-    "تيار الفتيل",
-    "زمن التشغيل"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "ينتج الإشعاع المتصل في أنبوبة الأشعة السينية بسبب:",
-   "options": [
-    "قفز إلكترون من مستوى داخلي",
-    "انشطار النواة",
-    "انعكاس الأشعة عن جدار الأنبوبة",
-    "كبح الإلكترونات داخل مادة الهدف"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "يستخدم حيود الأشعة السينية في دراسة:",
-   "options": [
-    "التركيب البلوري",
-    "درجة حرارة النجوم",
-    "الجاذبية",
-    "سرعة الضوء"
+    {
+     "k": "أ",
+     "t": "لا تنحرف عن مسارها"
+    },
+    {
+     "k": "ب",
+     "t": "تنحرف في اتجاه معاكس لاتجاه المجال"
+    },
+    {
+     "k": "ج",
+     "t": "تنحرف عموديًا على اتجاه المجال"
+    },
+    {
+     "k": "د",
+     "t": "تزداد سرعتها"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 3 — ص1",
-   "diff": null
+   "explanation": "أشعة X غير مشحونة (موجات كهرومغناطيسية) فلا تنحرف في المجال المغناطيسي",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 69,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 4,
-   "text": "أقصر طول موجي في طيف الأشعة السينية المتصل يتوقف على:",
+   "id": "PH-L32-0002",
+   "question": "مقدرة أشعة X الناتجة من أنبوبة كولدج على اختراق الأجسام لا تعتمد على ..........",
    "options": [
-    "نوع عنصر الهدف",
-    "تيار الفتيل",
-    "فرق الجهد بين الفتيل والهدف",
-    "زمن التعرض"
+    {
+     "k": "أ",
+     "t": "مدى الأطوال الموجية للأشعة الناتجة"
+    },
+    {
+     "k": "ب",
+     "t": "طاقة الإلكترونات التي تصطدم بالهدف"
+    },
+    {
+     "k": "ج",
+     "t": "شدة تيار الفتيلة"
+    },
+    {
+     "k": "د",
+     "t": "فرق الجهد المطبق بين المهبط والمصعد"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "قدرة الاختراق تعتمد على طاقة الفوتون (فرق الجهد) ولا تعتمد على شدة التيار (تؤثر على الشدة فقط)",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 70,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "المادة التي يصنع منها هدف أنبوبة الأشعة السينية عادة هي:",
+   "id": "PH-L32-0003",
+   "question": "إنتاج أشعة X في أنبوبة كولدج يمثل نموذجًا لبقاء الطاقة، ما الترتيب الصحيح لتحولات الطاقة بدءًا من انطلاق الإلكترونات من الفتيلة حتى اصطدامها بالهدف؟",
    "options": [
-    "النحاس",
-    "التنجستن",
-    "الرصاص",
-    "الألومنيوم"
+    {
+     "k": "أ",
+     "t": "طاقة ميكانيكية ثم طاقة كهربية ثم طاقة كهرومغناطيسية"
+    },
+    {
+     "k": "ب",
+     "t": "طاقة كهرومغناطيسية ثم طاقة ميكانيكية ثم طاقة كهربية"
+    },
+    {
+     "k": "ج",
+     "t": "طاقة كهربية ثم طاقة ميكانيكية ثم طاقة كهرومغناطيسية"
+    },
+    {
+     "k": "د",
+     "t": "طاقة كهربية ثم طاقة كهرومغناطيسية ثم طاقة ميكانيكية"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الطاقة الكهربية للمصدر تتحول إلى طاقة حركة للإلكترونات ثم تتحول عند الاصطدام إلى طاقة كهرومغناطيسية (أشعة X)",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 71,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0004",
+   "question": "لا يمكن أن يصدر عن ذرة هيدروجين مثارة طيف لأشعة X وذلك لأن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة المستوى K بها أقل من طاقة فوتونات أشعة X"
+    },
+    {
+     "k": "ب",
+     "t": "طاقة المستوى K بها أعلى من طاقة فوتونات أشعة X"
+    },
+    {
+     "k": "ج",
+     "t": "طاقة المستوى L بها أعلى من طاقة فوتونات أشعة X"
+    },
+    {
+     "k": "د",
+     "t": "طاقة المستوى M بها أعلى من طاقة فوتونات أشعة X"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أشعة X تحتاج طاقة كبيرة (آلاف eV) وطاقة K في الهيدروجين (13.6 eV) أقل بكثير من طاقة فوتونات X",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 72,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0005",
+   "question": "في أنبوبة كولدج إذا تم زيادة فرق الجهد بين طرفي الفتيلة للضعف، فإن الطول الموجي للطيف الخطي للأشعة السينية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يزداد للضعف"
+    },
+    {
+     "k": "ب",
+     "t": "يقل للنصف"
+    },
+    {
+     "k": "ج",
+     "t": "لا يتغير"
+    },
+    {
+     "k": "د",
+     "t": "يزداد إلى ثلاثة أمثال"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الطول الموجي الأدنى يعتمد على فرق الجهد بين الفتيلة والهدف أما جهد تسخين الفتيلة فلا يؤثر عليه فلا يتغير",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 73,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0006",
+   "question": "أي من الأشكال البيانية التالية يمثل العلاقة بين أقصى طاقة حركة $(KE)_{max}$ يكتسبها الإلكترون المنبعث من الكاثود في أنبوبة كولدج وفرق الجهد (V) بين الآنود والكاثود؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "$KE_{max} = eV$ علاقة طردية خطية تمر بنقطة الأصل",
+   "figure": "figs/ph/32/PH-L32-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 76,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 6,
-   "text": "تزداد شدة الأشعة السينية الخارجة من الأنبوبة عند:",
+   "id": "PH-L32-0007",
+   "question": "أي من الأشكال البيانية التالية يمثل العلاقة بين أقصى تردد (ν) لفوتونات الطيف المستمر للأشعة السينية المتولدة من أنبوبة كولدج وفرق الجهد (V) بين الآنود والكاثود؟",
    "options": [
-    "زيادة فرق الجهد وحده",
-    "تقليل زمن التعرض",
-    "تسخين الهدف",
-    "زيادة تيار الفتيل"
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\nu_{max} = \\frac{eV}{h}$ علاقة طردية خطية تمر بنقطة الأصل",
+   "figure": "figs/ph/32/PH-L32-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 77,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0008",
+   "question": "الشكل المقابل يمثل أنبوبة كولدج، أي من الاختيارات التالية يؤدي لتغير أقصر طول موجي للطيف المستمر للأشعة السينية الصادرة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تغير فرق الجهد $V_1$"
+    },
+    {
+     "k": "ب",
+     "t": "تغير فرق الجهد $V_2$"
+    },
+    {
+     "k": "ج",
+     "t": "تغير مادة المكون (1)"
+    },
+    {
+     "k": "د",
+     "t": "تغير مادة المكون (2)"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أقصر طول موجي: $\\lambda_{min} = \\frac{hc}{eV_2}$ فيتغير بتغيير فرق الجهد $V_2$ بين الفتيلة والهدف",
+   "figure": "figs/ph/32/PH-L32-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0009",
+   "question": "الشكل التخطيطي المقابل يوضح أنبوبة كولدج فشلت في إنتاج أشعة سينية بالرغم من أن قيمتي فرق الجهد $V_1$، $V_2$ مناسبين، فلكي تنتج الأنبوبة أشعة سينية يجب ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "صناعة المكون (1) من ملف تسخين"
+    },
+    {
+     "k": "ب",
+     "t": "صناعة المكون (2) من الألومنيوم"
+    },
+    {
+     "k": "ج",
+     "t": "عكس أقطاب مصدر الجهد $V_1$"
+    },
+    {
+     "k": "د",
+     "t": "عكس أقطاب مصدر الجهد $V_2$"
+    }
    ],
    "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 6 — ص2",
-   "diff": null
+   "explanation": "الإلكترونات يجب أن تتسارع نحو الهدف والهدف يجب أن يكون الأنود (موجب) في الشكل الهدف موصول بالقطب السالب فنعكس أقطاب المصدر $V_2$",
+   "figure": "figs/ph/32/PH-L32-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 79,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0010",
+   "question": "الشكل البياني المقابل يمثل طيف الأشعة السينية المنبعث من أنبوبة كولدج قبل وبعد إجراء تغيير ما، كما هو ممثل في المنحنيين (1)، (2) على الترتيب، فإن هذا التغير قد حدث بسبب ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زيادة كل من فرق الجهد بين الآنود والكاثود والعدد الذري لمادة الهدف"
+    },
+    {
+     "k": "ب",
+     "t": "إنقاص كل من فرق الجهد بين الآنود والكاثود والعدد الذري لمادة الهدف"
+    },
+    {
+     "k": "ج",
+     "t": "زيادة تيار الفتيلة وإنقاص العدد الذري لمادة الهدف"
+    },
+    {
+     "k": "د",
+     "t": "زيادة تيار الفتيلة فقط"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المنحنيان لهما نفس $\\lambda_{min}$ ونفس مواضع القمم وشدة (2) أكبر فتغيّر تيار الفتيلة فقط",
+   "figure": "figs/ph/32/PH-L32-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 82,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0011",
+   "question": "الشكل المقابل يوضح العلاقة بين شدة الأشعة السينية والطول الموجي لها (λ) الناتجة من أنبوبتي كولدج يعملان على فرق جهدين مختلفين $V_1$، $V_2$ وهدفين من عنصرين مختلفين عددهما الذري $Z_1$، $Z_2$، لذلك فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلاقة بين $V_1$ و $V_2$: $V_1 > V_2$، العلاقة بين $Z_1$ و $Z_2$: $Z_1 > Z_2$"
+    },
+    {
+     "k": "ب",
+     "t": "العلاقة بين $V_1$ و $V_2$: $V_1 > V_2$، العلاقة بين $Z_1$ و $Z_2$: $Z_1 < Z_2$"
+    },
+    {
+     "k": "ج",
+     "t": "العلاقة بين $V_1$ و $V_2$: $V_1 < V_2$، العلاقة بين $Z_1$ و $Z_2$: $Z_1 = Z_2$"
+    },
+    {
+     "k": "د",
+     "t": "العلاقة بين $V_1$ و $V_2$: $V_1 < V_2$، العلاقة بين $Z_1$ و $Z_2$: $Z_1 < Z_2$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "(1) له $\\lambda_{min}$ أصغر فـ $V_1 > V_2$ خطوط (2) عند أطوال موجية أقصر فهو لعنصر عدده الذري أكبر $Z_1 < Z_2$",
+   "figure": "figs/ph/32/PH-L32-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 83,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0012",
+   "question": "الشكل البياني المقابل يمثل طيف الأشعة السينية المنبعث من أنبوبة كولدج، أي من الأشكال البيانية التالية يمثل مقارنة بين هذا الطيف والطيف الصادر عن الأنبوبة بعد زيادة تيار الفتيلة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة تيار الفتيلة تزيد عدد الإلكترونات فتزداد شدة الأشعة وتبقى $\\lambda_{min}$ ومواضع القمم كما هي",
+   "figure": "figs/ph/32/PH-L32-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 84,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0013",
+   "question": "الشكل البياني المقابل يمثل طيف الأشعة السينية المنبعث من أنبوبة كولدج، أي من الأشكال البيانية التالية يمثل مقارنة بين هذا الطيف والطيف الصادر عن الأنبوبة بعد زيادة فرق الجهد بين الآنود والكاثود؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "زيادة فرق الجهد تقلل $\\lambda_{min}$ وتزيد الشدة وتبقى مواضع القمم ثابتة",
+   "figure": "figs/ph/32/PH-L32-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 85,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0014",
+   "question": "إذا علمت أن أقصر طول موجي للأشعة السينية الصادرة من أنبوبة كولدج 0.414 Å، فإن: (1) أعلى طاقة لفوتونات الأشعة السينية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.6 \\times 10^{-16}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$4.8 \\times 10^{-16}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$1.6 \\times 10^{-15}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$4.8 \\times 10^{-15}$ J"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$E_{max} = \\frac{hc}{\\lambda_{min}} = \\frac{12400}{0.414} \\approx 3\\times10^{4}\\ eV$ $E = 3\\times10^4 \\times 1.6\\times10^{-19} = 4.8\\times10^{-15}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 86,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0015",
+   "question": "إذا علمت أن أقصر طول موجي للأشعة السينية الصادرة من أنبوبة كولدج 0.414 Å، فإن: (2) فرق الجهد بين المصعد والمهبط يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$10 \\times 10^{3}$ V"
+    },
+    {
+     "k": "ب",
+     "t": "$28 \\times 10^{3}$ V"
+    },
+    {
+     "k": "ج",
+     "t": "$30 \\times 10^{3}$ V"
+    },
+    {
+     "k": "د",
+     "t": "$48 \\times 10^{3}$ V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$V = \\frac{hc}{e\\lambda_{min}} = \\frac{12400}{0.414}$ $V = 30\\times10^3\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 87,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0016",
+   "question": "إذا كان فرق الجهد بين المصعد والمهبط لأنبوبة توليد الأشعة السينية هو 13255 V، فإن أعلى تردد للطيف المستمر لهذه الأشعة هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$3.2 \\times 10^{19}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$2 \\times 10^{19}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$3.2 \\times 10^{18}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$2 \\times 10^{18}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\nu_{max} = \\frac{eV}{h}$ $\\nu_{max} = \\frac{1.6\\times10^{-19}\\times13255}{6.625\\times10^{-34}} = 3.2\\times10^{18}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 88,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0017",
+   "question": "في أنبوبة توليد الأشعة السينية كانت أقصى طاقة حركة للإلكترون المعجل $5 \\times 10^{-18}$ J، فإن أقصر طول موجي للأشعة الناتجة يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.325 \\times 10^{-8}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$3.975 \\times 10^{-8}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$1.325 \\times 10^{-9}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$3.975 \\times 10^{-9}$ m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda_{min} = \\frac{hc}{KE}$ $\\lambda_{min} = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{5\\times10^{-18}} = 3.975\\times10^{-8}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 89,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0018",
+   "question": "الشكل المقابل يوضح طيف أشعة إكس المنبعثة من أنبوبة كولدج، فإن: (1) فرق الجهد بين الفتيلة والهدف يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$31.05 \\times 10^{3}$ V"
+    },
+    {
+     "k": "ب",
+     "t": "$3.22 \\times 10^{3}$ V"
+    },
+    {
+     "k": "ج",
+     "t": "$9.7 \\times 10^{4}$ V"
+    },
+    {
+     "k": "د",
+     "t": "$2.01 \\times 10^{4}$ V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$V = \\frac{hc}{e\\lambda_{min}}$ $V = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{1.6\\times10^{-19}\\times0.4\\times10^{-10}} = 31.05\\times10^3\\ V$",
+   "figure": "figs/ph/32/PH-L32-0018.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 90,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0019",
+   "question": "الشكل المقابل يوضح طيف أشعة إكس المنبعثة من أنبوبة كولدج، فإن: (2) أعلى تردد لأشعة X الصادرة هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$3.75 \\times 10^{16}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$3.75 \\times 10^{18}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$7.5 \\times 10^{16}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$7.5 \\times 10^{18}$ Hz"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\nu_{max} = \\frac{c}{\\lambda_{min}}$ $\\nu_{max} = \\frac{3\\times10^8}{0.4\\times10^{-10}} = 7.5\\times10^{18}\\ Hz$",
+   "figure": "figs/ph/32/PH-L32-0019.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 91,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0020",
+   "question": "الشكل (1) يمثل بيانيًا العلاقة بين شدة الأشعة السينية المنبعثة من أنبوبة كولدج والطاقة (E) للفوتون من هذه الأشعة، والشكل (2) يمثل الانتقالات الحادثة داخل إحدى ذرات مادة الهدف المستخدم في تلك الأنبوبة والمسببة للطيف الخطي الممثل بالشكل (1)، مستعينًا بالشكلين (1)، (2)، فإن: (1) فرق الجهد بين الآنود والكاثود في الأنبوبة يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 kV"
+    },
+    {
+     "k": "ب",
+     "t": "59.3 kV"
+    },
+    {
+     "k": "ج",
+     "t": "67.2 kV"
+    },
+    {
+     "k": "د",
+     "t": "100 kV"
+    }
+   ],
+   "answer": "د",
+   "explanation": "أعلى طاقة للفوتونات في الطيف المستمر 100 keV $eV = 100\\ keV$ $V = 100\\ kV$",
+   "figure": "figs/ph/32/PH-L32-0020.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 92,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0021",
+   "question": "الشكل (1) يمثل بيانيًا العلاقة بين شدة الأشعة السينية المنبعثة من أنبوبة كولدج والطاقة (E) للفوتون من هذه الأشعة، والشكل (2) يمثل الانتقالات الحادثة داخل إحدى ذرات مادة الهدف المستخدم في تلك الأنبوبة والمسببة للطيف الخطي الممثل بالشكل (1)، مستعينًا بالشكلين (1)، (2)، فإن: (2) طاقتا المستويين K، M في ذرات مادة الهدف على الترتيب هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "−57 keV، −2.3 keV"
+    },
+    {
+     "k": "ب",
+     "t": "−69.5 keV، −2.3 keV"
+    },
+    {
+     "k": "ج",
+     "t": "−49.1 keV، −4.6 keV"
+    },
+    {
+     "k": "د",
+     "t": "−69.5 keV، −4.6 keV"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "قيمة الانتقال الأول 59.3 keV والثاني 67.2 keV $E_K = -10.2 - 59.3 = -69.5\\ keV$ $E_M = -69.5 + 67.2 = -2.3\\ keV$",
+   "figure": "figs/ph/32/PH-L32-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 93,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0022",
+   "question": "في أنبوبة كولدج، إذا كان أقصر طول موجي للأشعة السينية الصادرة هو 25 pm، فإن الطول الموجي المصاحب لأسرع الإلكترونات المصطدمة بالهدف يساوي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4 pm"
+    },
+    {
+     "k": "ب",
+     "t": "4.5 pm"
+    },
+    {
+     "k": "ج",
+     "t": "5 pm"
+    },
+    {
+     "k": "د",
+     "t": "5.5 pm"
+    }
+   ],
+   "answer": "د",
+   "explanation": "أقصى طاقة للإلكترون: $KE = \\frac{hc}{\\lambda_{min}}$ الطول الموجي المصاحب للإلكترون: $\\lambda_e = \\frac{h}{\\sqrt{2 m KE}} = \\sqrt{\\frac{h\\lambda_{min}}{2mc}}$ $\\lambda_e \\approx 5.5\\ pm$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 98,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0023",
+   "question": "يمر شعاعان Z، Y بين لوحين متوازيين مشحونين كما بالشكل المقابل، فإن الشعاعين ينتميان على الترتيب إلى ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أشعة الكاثود، أشعة X"
+    },
+    {
+     "k": "ب",
+     "t": "أشعة X، أشعة الكاثود"
+    },
+    {
+     "k": "ج",
+     "t": "أشعة X، ليزر"
+    },
+    {
+     "k": "د",
+     "t": "ليزر، أشعة الكاثود"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الشعاع Y لا ينحرف فهو أشعة X الشعاع Z ينحرف نحو اللوح الموجب فهو أشعة الكاثود (إلكترونات)",
+   "figure": "figs/ph/32/PH-L32-0023.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 100,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0024",
+   "question": "أربعة أنواع مختلفة من الأشعة الكهرومغناطيسية تسقط على لوح سميك من الرصاص كما بالشكل المقابل، أي من هذه الأشعة يقطع مسافة أطول خلال لوح الرصاص؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأشعة تحت الحمراء"
+    },
+    {
+     "k": "ب",
+     "t": "الأشعة فوق البنفسجية"
+    },
+    {
+     "k": "ج",
+     "t": "الأشعة السينية"
+    },
+    {
+     "k": "د",
+     "t": "أشعة الراديو"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أشعة X أعلى طاقة من الأشعة الأخرى في الشكل فهي الأكثر نفاذًا وتقطع أطول مسافة داخل الرصاص",
+   "figure": "figs/ph/32/PH-L32-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 101,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0025",
+   "question": "فى أنبوبة كولدج، إذا كانت أقصى سرعة للإلكترونات عند الاصطدام بمادة الهدف تساوى $7.34 \\times 10^{6}\\ m/s$، فإن أقل طول موجى لمدى أشعة (X) الناتجة يساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8.11 nm"
+    },
+    {
+     "k": "ب",
+     "t": "$0.811 \\times 10^{-9}\\ m$"
+    },
+    {
+     "k": "ج",
+     "t": "0.059 nm"
+    },
+    {
+     "k": "د",
+     "t": "$5.9 \\times 10^{-10}\\ m$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$KE = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 9.1 \\times 10^{-31} \\times (7.34 \\times 10^{6})^2 = 2.45 \\times 10^{-17}\\ J$ $\\lambda_{min} = \\frac{hc}{KE} = \\frac{6.625 \\times 10^{-34} \\times 3 \\times 10^{8}}{2.45 \\times 10^{-17}} = 8.11 \\times 10^{-9}\\ m = 8.11\\ nm$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0026",
+   "question": "استُخدم عنصر كهدف فى أنبوبة كولدج لإنتاج أشعة X فانطلق منه فوتون تردده $5.43 \\times 10^{18}\\ Hz$ عندما انتقل إلكترون فى ذرة مثارة بين مستويين بها طاقة أحدهما 1.5 keV −، فتكون طاقة المستوى الآخر تساوى .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "− 24 keV"
+    },
+    {
+     "k": "ب",
+     "t": "− 22.5 keV"
+    },
+    {
+     "k": "ج",
+     "t": "− 27 keV"
+    },
+    {
+     "k": "د",
+     "t": "− 25.5 keV"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$E = h\\upsilon = 6.625 \\times 10^{-34} \\times 5.43 \\times 10^{18} = 3.6 \\times 10^{-15}\\ J = 22.5\\ keV$ طاقة المستوى الآخر $= -1.5 - 22.5 = -24\\ keV$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0027",
+   "question": "فى أنبوبة كولدج لتوليد الأشعة السينية، إذا انطلق أحد الإلكترونات نحو الهدف بطاقة 70 keV وأصبحت طاقته 54.5 keV نتيجة تشتته، فإن الطول الموجى لفوتون الطيف المستمر للأشعة السينية الناتج فى هذه الحالة يساوى .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.01 \\times 10^{-11}\\ m$"
+    },
+    {
+     "k": "ب",
+     "t": "$2.28 \\times 10^{-11}\\ m$"
+    },
+    {
+     "k": "ج",
+     "t": "$8.01 \\times 10^{-11}\\ m$"
+    },
+    {
+     "k": "د",
+     "t": "$8.77 \\times 10^{-11}\\ m$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الطاقة المفقودة $= 70 - 54.5 = 15.5\\ keV$ $\\lambda = \\frac{hc}{E} = \\frac{6.625 \\times 10^{-34} \\times 3 \\times 10^{8}}{15.5 \\times 10^{3} \\times 1.6 \\times 10^{-19}} = 8.01 \\times 10^{-11}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0028",
+   "question": "يمثل الشكل قيم بعض مستويات الطاقة لعنصر ما مستخدم كهدف فى أنبوبة كولدج، عند انتقال إلكترون كما بالشكل فإن الطول الموجى لفوتون أشعة X الناتج = .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$9 \\times 10^{-10}\\ m$"
+    },
+    {
+     "k": "ب",
+     "t": "$3.6 \\times 10^{-11}\\ m$"
+    },
+    {
+     "k": "ج",
+     "t": "$6 \\times 10^{-10}\\ m$"
+    },
+    {
+     "k": "د",
+     "t": "$1.9 \\times 10^{-11}\\ m$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\Delta E = -8.3 - (-74) = 65.7\\ keV$ $\\lambda = \\frac{hc}{\\Delta E} = \\frac{6.625 \\times 10^{-34} \\times 3 \\times 10^{8}}{65.7 \\times 10^{3} \\times 1.6 \\times 10^{-19}} = 1.9 \\times 10^{-11}\\ m$",
+   "figure": "figs/ph/32/PH-L32-0028.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0029",
+   "question": "الشكل المقابل يمثل رسم تخطيطى لأنبوبة كولدج للحصول على الأشعة السينية، فإن العنصر المسئول عن تعجيل الإلكترونات المنبعثة من الفتيلة هو .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(1)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)"
+    },
+    {
+     "k": "ج",
+     "t": "(3)"
+    },
+    {
+     "k": "د",
+     "t": "(4)"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فرق الجهد العالى (1) بين الفتيلة والهدف يعجل الإلكترونات المنبعثة من الفتيلة. أما البطارية (2) فتسخن الفتيلة.",
+   "figure": "figs/ph/32/PH-L32-0029.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0030",
+   "question": "يوضح الشكل البيانى العلاقة بين شدة الأشعة السينية (I) الصادرة من أنبوبة كولدج والطول الموجى (λ) لها، عند زيادة فرق الجهد بين الهدف والفتيلة، فإن الفرق بين قيمتى $(\\lambda_k)$ ، $(\\lambda_o)$ .......... (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يصبح مساويًا لقيمة $(\\lambda_o)$"
+    },
+    {
+     "k": "ب",
+     "t": "يقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا يتغير"
+    },
+    {
+     "k": "د",
+     "t": "يزداد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "زيادة فرق الجهد تقلل $\\lambda_o$ و $\\lambda_k$ لا يتغير، فيزداد الفرق بينهما.",
+   "figure": "figs/ph/32/PH-L32-0030.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L32-0031",
+   "question": "يمثل الشكل البيانى العلاقة بين شدة الأشعة السينية (I) الناتجة فى أنبوبة كولدج والطول الموجى ($\\lambda$)، بينما يمثل المخطط انتقالات إلكترونات مادة الهدف بين مستويات طاقتها أثناء عملية الإنتاج، باستخدام البيانات المعطاة على الشكلين، أى الاختيارات التالية يعبر بشكل صحيح عن : الطول الموجى الناتج من الانتقال (X) ، الطول الموجى الناتج من الانتقال (Y) ، الطول الموجى الذى يعتمد على فرق الجهد بين الفتيلة والهدف على الترتيب ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda_1$ ، $\\lambda_2$ ، $\\lambda_3$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\lambda_3$ ، $\\lambda_2$ ، $\\lambda_1$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\lambda_3$ ، $\\lambda_2$ ، $\\lambda_2$"
+    },
+    {
+     "k": "د",
+     "t": "$\\lambda_2$ ، $\\lambda_3$ ، $\\lambda_1$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الانتقال X (من $n = 2$ إلى $n = 1$) طاقته أقل فطوله الموجى أكبر $\\lambda_3$ ، والانتقال Y (من $n = 3$ إلى $n = 1$) ينتج $\\lambda_2$ أقصر طول موجى $\\lambda_1$ (بداية الطيف المتصل) يعتمد على فرق الجهد : $\\lambda_{min} = \\frac{hc}{eV}$",
+   "figure": "figs/ph/32/PH-L32-0031.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:أنبوبة كولدج",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

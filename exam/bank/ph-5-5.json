@@ -1,82 +1,1277 @@
 {
  "lesson": "5-5",
- "title": "الدرس الخامس: ضغط الإشعاع والطول الموجي للفوتون",
+ "title": "ضغط الإشعاع والطول الموجي للفوتون",
  "chapter": 5,
+ "archive_lesson_no": 27,
  "questions": [
   {
-   "n": 1,
-   "text": "كمية حركة الفوتون:",
+   "id": "PH-L27-0001",
+   "question": "اصطدم فوتون أشعة X طوله الموجي 7 Å بإلكترون حر فزادت طاقة حركة الإلكترون بمقدار $1.853 \\times 10^{-18}$ J، فإن الطول الموجي لفوتون أشعة X المشتت يساوي ..........",
    "options": [
-    "hλ",
-    "h÷λ",
-    "hc",
-    "hνc"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 03 — سؤال 1 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "يثبت تأثير كومبتون:",
-   "options": [
-    "الطبيعة الموجية فقط",
-    "قانون أوم",
-    "الحث",
-    "الطبيعة الجسيمية للضوء"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 03 — سؤال 2 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "الفوتون ذو الطول الموجي الأقصر يكون:",
-   "options": [
-    "أكبر طاقة وكتلة مكافئة",
-    "أقل طاقة",
-    "نفس الطاقة",
-    "بلا كتلة مكافئة"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 03 — سؤال 3 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "الكتلة المكافئة لفوتون طوله الموجي λ تساوي:",
-   "options": [
-    "hλ÷c",
-    "hc÷λ",
-    "h ÷ (c λ)",
-    "صفر عند كل الأطوال الموجية"
+    {
+     "k": "أ",
+     "t": "5.6 Å"
+    },
+    {
+     "k": "ب",
+     "t": "7.46 Å"
+    },
+    {
+     "k": "ج",
+     "t": "7.046 Å"
+    },
+    {
+     "k": "د",
+     "t": "8.2 Å"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 03 — سؤال 4 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "$E_1 = \\frac{hc}{\\lambda_1} = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{7\\times10^{-10}} = 2.84\\times10^{-16}\\ J$ $E_2 = E_1 - 1.853\\times10^{-18} = 2.82\\times10^{-16}\\ J$ $\\lambda_2 = \\frac{hc}{E_2} = 7.046\\ \\mathring{A}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "hard",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "بعد تصادم الفوتون بإلكترون حر في تأثير كومبتون:",
+   "id": "PH-L27-0002",
+   "question": "الكتلة المكافئة لفوتون من أشعة كهرومغناطيسية طولها الموجي 100 nm تساوي ..........",
    "options": [
-    "يزيد تردده ويقل طوله الموجي",
-    "يقل تردده ويزيد طوله الموجي",
-    "يبقى تردده كما هو",
-    "يتحول الفوتون إلى إلكترون"
+    {
+     "k": "أ",
+     "t": "$4.42 \\times 10^{-31}$ kg"
+    },
+    {
+     "k": "ب",
+     "t": "$4.42 \\times 10^{-32}$ kg"
+    },
+    {
+     "k": "ج",
+     "t": "$2.2 \\times 10^{-34}$ kg"
+    },
+    {
+     "k": "د",
+     "t": "$2.21 \\times 10^{-35}$ kg"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$m = \\frac{E}{c^2} = \\frac{h}{\\lambda c}$ $m = \\frac{6.625\\times10^{-34}}{10^{-7}\\times3\\times10^8} = 2.2\\times10^{-35}\\ kg$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0003",
+   "question": "فوتون طوله الموجي λ وتردده ν تكون كمية تحركه هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{h}{\\lambda}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{h\\nu}{\\lambda}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{hc}{\\lambda}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{h\\nu}{c^2}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$P_L = \\frac{h}{\\lambda}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0004",
+   "question": "شعاع ضوئي أحادي اللون طول موجته λ يسقط عدد n من فوتوناته على سطح، فإن الطاقة الكلية الساقطة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{hc}{n\\lambda}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{n\\lambda}{hc}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{nhc}{\\lambda}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{nc}{\\lambda}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "طاقة الفوتون $\\frac{hc}{\\lambda}$ والطاقة الكلية لـ $n$ فوتون: $E = \\frac{nhc}{\\lambda}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0005",
+   "question": "فوتون من طيف طوله الموجي 770 nm، فإن: (1) طاقته تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.58 \\times 10^{-22}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$2.58 \\times 10^{-21}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$2.58 \\times 10^{-20}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$2.58 \\times 10^{-19}$ J"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$E = \\frac{hc}{\\lambda} = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{770\\times10^{-9}}$ $E = 2.58\\times10^{-19}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0006",
+   "question": "فوتون من طيف طوله الموجي 770 nm، فإن: (2) كتلته المكافئة وهو متحرك تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.87 \\times 10^{-37}$ kg"
+    },
+    {
+     "k": "ب",
+     "t": "$2.87 \\times 10^{-36}$ kg"
+    },
+    {
+     "k": "ج",
+     "t": "$2.58 \\times 10^{-38}$ kg"
+    },
+    {
+     "k": "د",
+     "t": "$2.58 \\times 10^{-35}$ kg"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 03 — سؤال 5 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "$m = \\frac{E}{c^2} = \\frac{2.58\\times10^{-19}}{9\\times10^{16}}$ $m = 2.87\\times10^{-36}\\ kg$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0007",
+   "question": "فوتون من طيف طوله الموجي 770 nm، فإن: (3) كمية حركته تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$8.6 \\times 10^{-28}$ kg.m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$8.6 \\times 10^{-29}$ kg.m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$7.7 \\times 10^{-30}$ kg.m/s"
+    },
+    {
+     "k": "د",
+     "t": "$7.7 \\times 10^{-29}$ kg.m/s"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$P_L = \\frac{h}{\\lambda} = \\frac{6.625\\times10^{-34}}{770\\times10^{-9}}$ $P_L = 8.6\\times10^{-28}\\ kg \\cdot m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0008",
+   "question": "أي من الأشكال البيانية التالية يوضح العلاقة بين طاقة الفوتون (E) وطول موجته (λ)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$E = \\frac{hc}{\\lambda}$ علاقة عكسية، والرسم منحنى زائدي",
+   "figure": "figs/ph/27/PH-L27-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0009",
+   "question": "شعاع ضوئي طاقة فوتوناته E سقط عموديًا على سطح عاكس، فإن مقدار التغير في كمية حركة الفوتون عند انعكاسه يساوي .......... (حيث (c) هي سرعة الضوء)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{E}{c}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{2E}{c}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{2E}{c^2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{E}{c^2}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التغير في كمية الحركة عند الانعكاس العمودي: $\\Delta P = P - (-P) = 2P = \\frac{2E}{c}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0010",
+   "question": "فوتونات من إشعاع طوله الموجي λ تسقط على سطح ما، فإذا كانت المسافات البينية بين جسيمات السطح في حدود 0.01 λ، فإن معظم هذه الفوتونات ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تتداخل عند السطح"
+    },
+    {
+     "k": "ب",
+     "t": "تنفذ من السطح على استقامتها"
+    },
+    {
+     "k": "ج",
+     "t": "تنكسر داخل السطح"
+    },
+    {
+     "k": "د",
+     "t": "تنعكس عن السطح"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الأطوال الموجية للفوتونات أكبر بكثير من المسافات بين الجسيمات فيرى الفوتون السطح كلًا واحدًا وينعكس عنه",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0011",
+   "question": "حزمة من ضوء أحادي اللون طوله الموجي λ سقطت عموديًا على سطح عاكس، فكان عدد الفوتونات المرتدة عن السطح في الثانية الواحدة هو $\\phi_L$، فإن القوة المؤثرة على السطح تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2\\,\\dfrac{hc}{\\lambda}\\,\\phi_L$"
+    },
+    {
+     "k": "ب",
+     "t": "$2\\,\\dfrac{h\\lambda}{c}\\,\\phi_L$"
+    },
+    {
+     "k": "ج",
+     "t": "$2\\,\\dfrac{\\lambda c}{h}\\,\\phi_L$"
+    },
+    {
+     "k": "د",
+     "t": "$2\\,\\dfrac{h}{\\lambda}\\,\\phi_L$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "القوة = معدل التغير في كمية الحركة: $F = 2\\,\\frac{h}{\\lambda}\\,\\phi_L$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0012",
+   "question": "إذا ارتد شعاع ضوئي أحادي اللون عموديًا عن سطح عاكس بمعدل $10^{20}$ Photon/s، فتأثر السطح بقوة مقدارها $2 \\times 10^{-7}$ N، فإن تردد هذا الضوء يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$7.2 \\times 10^{-16}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$2.7 \\times 10^{16}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$3.75 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$4.5 \\times 10^{14}$ Hz"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$F = 2\\,\\frac{h}{\\lambda}\\,\\phi_L$ $\\lambda = \\frac{2h\\phi_L}{F} = \\frac{2\\times6.625\\times10^{-34}\\times10^{20}}{2\\times10^{-7}} = 6.625\\times10^{-7}\\ m$ $\\nu = \\frac{c}{\\lambda} = 4.5\\times10^{14}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0013",
+   "question": "عدة حزم ضوئية أحادية الطول الموجي تسقط عموديًا على سطح عاكس، أي من الأشكال البيانية التالية يمثل العلاقة بين القوة (F) التي تؤثر بها كل حزمة على السطح والقدرة $(P_w)$ لكل منها؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "القوة على السطح: $F = \\frac{2P_w}{c}$ علاقة طردية خطية تمر بنقطة الأصل",
+   "figure": "figs/ph/27/PH-L27-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0014",
+   "question": "عدة حزم من إشعاعات كهرومغناطيسية أحادية الطول الموجي تسقط عموديًا بنفس المعدل $(\\phi_L)$ على سطح عاكس، والشكل البياني المقابل يمثل العلاقة بين مقدار القوة (F) التي تؤثر بها كل حزمة على السطح ومقلوب الطول الموجي $\\left(\\frac{1}{\\lambda}\\right)$ لفوتونات هذه الحزمة، فإن معدل سقوط فوتونات أي من هذه الحزم $(\\phi_L)$ يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$7.5 \\times 10^{17}$ Photon/s"
+    },
+    {
+     "k": "ب",
+     "t": "$1.5 \\times 10^{18}$ Photon/s"
+    },
+    {
+     "k": "ج",
+     "t": "$3 \\times 10^{18}$ Photon/s"
+    },
+    {
+     "k": "د",
+     "t": "$6 \\times 10^{18}$ Photon/s"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$F = 2\\,\\phi_L\\,h\\cdot\\frac{1}{\\lambda}$ $\\text{slope} = \\frac{6\\times10^{-9}}{3\\times10^{6}} = 2\\times10^{-15}$ $\\phi_L = \\frac{2\\times10^{-15}}{2\\times6.625\\times10^{-34}} = 1.5\\times10^{18}\\ Photon/s$",
+   "figure": "figs/ph/27/PH-L27-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0015",
+   "question": "الرسم المقابل يوضح سطحين عاكسين X، Y سقط عليهما حزمتان من الأشعة الضوئية بترددين مختلفين ولكن بنفس القدرة، فأي من الأشكال التالية يمثل نسبة القوتين اللتين تؤثر بهما الحزمتين على السطح عند انعكاسهما؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لنفس القدرة والانعكاس الكامل: $F = \\frac{2P_w}{c}$ القوة لا تعتمد على التردد فالقوتان متساويتان",
+   "figure": "figs/ph/27/PH-L27-0015.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0016",
+   "question": "تنعكس حزمة من الأشعة الكهرومغناطيسية قدرتها 10 W عموديًا عن سطح جسم عاكس كتلته 10 kg، فإن القوة التي تؤثر بها الحزمة على سطح الجسم تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$6.67 \\times 10^{-7}$ N"
+    },
+    {
+     "k": "ب",
+     "t": "$3.3 \\times 10^{-4}$ N"
+    },
+    {
+     "k": "ج",
+     "t": "$6.67 \\times 10^{-8}$ N"
+    },
+    {
+     "k": "د",
+     "t": "$6.67 \\times 10^{-3}$ N"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$F = \\frac{2P_w}{c} = \\frac{2\\times10}{3\\times10^8}$ $F = 6.67\\times10^{-8}\\ N$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0017",
+   "question": "سقط ضوء طوله الموجي 6000 Å على سطح فلز وكانت القدرة الساقطة 39.6 W، فإذا علمت أن 1% فقط من الفوتونات الساقطة تحرر إلكترونات، فإن عدد الإلكترونات التي تتحرر من سطح الفلز في الثانية الواحدة يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$12 \\times 10^{16}$ إلكترون"
+    },
+    {
+     "k": "ب",
+     "t": "$1.2 \\times 10^{18}$ إلكترون"
+    },
+    {
+     "k": "ج",
+     "t": "$12 \\times 10^{18}$ إلكترون"
+    },
+    {
+     "k": "د",
+     "t": "$1.2 \\times 10^{15}$ إلكترون"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عدد فوتونات الشعاع في الثانية: $n = \\frac{P\\lambda}{hc} = \\frac{39.6\\times6000\\times10^{-10}}{6.625\\times10^{-34}\\times3\\times10^8} = 1.2\\times10^{20}$ 1% منها فقط حررت إلكترونات: $1.2\\times10^{18}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0018",
+   "question": "سقط ضوء طول موجته 4500 Å على سطح فلز دالة الشغل له $3.36 \\times 10^{-19}$ J فإن: (1) أقصى سرعة للإلكترونات المنبعثة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.22 \\times 10^{5}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$2.34 \\times 10^{5}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$3.75 \\times 10^{5}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$4.82 \\times 10^{5}$ m/s"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$E = \\frac{hc}{\\lambda} = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{4500\\times10^{-10}} = 4.417\\times10^{-19}\\ J$ $KE = 4.417\\times10^{-19} - 3.36\\times10^{-19} = 1.057\\times10^{-19}\\ J$ $v = \\sqrt{\\frac{2KE}{m}} = 4.82\\times10^{5}\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0019",
+   "question": "سقط ضوء طول موجته 4500 Å على سطح فلز دالة الشغل له $3.36 \\times 10^{-19}$ J فإن: (2) الطول الموجي للموجة المصاحبة لحركة أسرع الإلكترونات الكهروضوئية المنبعثة من سطح الفلز يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5 \\times 10^{-9}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$2.3 \\times 10^{-9}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$5.8 \\times 10^{-9}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$7.2 \\times 10^{-9}$ m"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\lambda = \\frac{h}{mv} = \\frac{6.625\\times10^{-34}}{9.1\\times10^{-31}\\times4.82\\times10^{5}}$ $\\lambda = 1.5\\times10^{-9}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0020",
+   "question": "فوتون x طوله الموجى 320 nm، وفوتون y طوله الموجى 240 nm، فإن النسبة بين كمية تحرك الفوتون x وكمية تحرك الفوتون y $\\frac{(P_L)_x}{(P_L)_y}$ تساوى .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{4}{3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{3}{4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{4}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{3}{1}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$P_L = \\frac{h}{\\lambda}$ $\\frac{(P_L)_x}{(P_L)_y} = \\frac{240}{320} = \\frac{3}{4}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0021",
+   "question": "اصطدم فوتون لأشعة (X) طولها الموجى $4 \\times 10^{-9}\\ m$ بإلكترون ساكن، ففقد 0.1% من طاقته، فإن الطول الموجى للفوتون المشتت بعد التصادم يساوى .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$3.996 \\times 10^{-9}\\ m$"
+    },
+    {
+     "k": "ب",
+     "t": "$4.002 \\times 10^{-9}\\ m$"
+    },
+    {
+     "k": "ج",
+     "t": "$4.004 \\times 10^{-9}\\ m$"
+    },
+    {
+     "k": "د",
+     "t": "$4.008 \\times 10^{-9}\\ m$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$E' = 0.999E$ و $E \\propto \\frac{1}{\\lambda}$ $\\lambda' = \\frac{4 \\times 10^{-9}}{0.999} = 4.004 \\times 10^{-9}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0022",
+   "question": "فوتون طاقته hυ، فإن كمية حركته وطوله الموجى هما .......... (دور أول ٢٤) (علمًا بأن : h هو ثابت بلانك ، υ هو تردد الفوتون)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كمية الحركة : $\\frac{h\\upsilon}{c}$ ، الطول الموجى : $\\frac{\\upsilon}{c}$"
+    },
+    {
+     "k": "ب",
+     "t": "كمية الحركة : $\\frac{h\\upsilon}{c}$ ، الطول الموجى : $\\frac{c}{\\upsilon}$"
+    },
+    {
+     "k": "ج",
+     "t": "كمية الحركة : $\\frac{c}{h\\upsilon}$ ، الطول الموجى : $\\frac{\\upsilon}{c}$"
+    },
+    {
+     "k": "د",
+     "t": "كمية الحركة : $\\frac{c}{h\\upsilon}$ ، الطول الموجى : $\\frac{c}{\\upsilon}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$P_L = \\frac{E}{c} = \\frac{h\\upsilon}{c}$ و $\\lambda = \\frac{c}{\\upsilon}$",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0023",
+   "question": "تسقط فوتونات عموديًا على سطح عاكس بمعدل $\\phi_L$، إذا كانت طاقة الفوتون الواحد hυ، فإن التغير فى كمية التحرك للفوتون نتيجة انعكاسه يساوى .......... (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{2h}{\\upsilon}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{h\\upsilon}{2c}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{h\\upsilon}{c}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{2h\\upsilon}{c}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ينعكس الفوتون فتنعكس كمية تحركه : $\\Delta P = 2P_L = \\frac{2h\\upsilon}{c}$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0024",
+   "question": "حزمة من ضوء أحادى الطول الموجى تسقط عموديًا على سطح عاكس، والشكل البيانى المقابل يمثل العلاقة بين مقدار القوة (F) التى تؤثر بها الحزمة على السطح عند انعكاسها ومعدل سقوط فوتونات الحزمة على السطح $(\\phi_L)$، فإن ميل الخط البيانى يمثل .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة الفوتون"
+    },
+    {
+     "k": "ب",
+     "t": "تردد الفوتون"
+    },
+    {
+     "k": "ج",
+     "t": "ضعف كمية تحرك الفوتون"
+    },
+    {
+     "k": "د",
+     "t": "نصف كمية تحرك الفوتون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$F = 2P_L\\phi_L$ الميل $= \\frac{\\Delta F}{\\Delta \\phi_L} = 2P_L$ (ضعف كمية تحرك الفوتون)",
+   "figure": "figs/ph/27/PH-L27-0024.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0025",
+   "question": "عند سقوط حزمة من الفوتونات كمية حركة كل فوتون منها X بمعدل Y فوتون / ثانية عموديًا على سطح عاكس، فإن القوة التى يتأثر بها السطح تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "XY"
+    },
+    {
+     "k": "ب",
+     "t": "4 XY"
+    },
+    {
+     "k": "ج",
+     "t": "2 XY"
+    },
+    {
+     "k": "د",
+     "t": "0.5 XY"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$F = 2P_L\\phi_L = 2XY$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:ضغط الإشعاع",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0026",
+   "question": "اصطدم فوتون من أشعة جاما طوله الموجى $(\\lambda_1)$ مع إلكترون حر تصحب حركته موجة طولها $(\\lambda_2)$ فتشتت كل منهما، فإن .......... (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الطول الموجى للفوتون $(\\lambda_1)$ : يزداد ، الطول الموجى المصاحب للإلكترون $(\\lambda_2)$ : يزداد"
+    },
+    {
+     "k": "ب",
+     "t": "الطول الموجى للفوتون $(\\lambda_1)$ : يقل ، الطول الموجى المصاحب للإلكترون $(\\lambda_2)$ : يقل"
+    },
+    {
+     "k": "ج",
+     "t": "الطول الموجى للفوتون $(\\lambda_1)$ : يزداد ، الطول الموجى المصاحب للإلكترون $(\\lambda_2)$ : يقل"
+    },
+    {
+     "k": "د",
+     "t": "الطول الموجى للفوتون $(\\lambda_1)$ : يقل ، الطول الموجى المصاحب للإلكترون $(\\lambda_2)$ : يزداد"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يفقد الفوتون طاقة فيزيد طوله الموجى، ويكتسب الإلكترون طاقة فتزيد سرعته ويقل طول موجته المصاحبة.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L27-0028",
+   "question": "فوتون (A) طوله الموجى ($\\lambda$) وفوتون آخر (B) طوله الموجى ($2\\lambda$) ينتشران فى الهواء، فإن الكتلة المكافئة للفوتون (A) .......... الكتلة المكافئة للفوتون (B). (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضعف"
+    },
+    {
+     "k": "ب",
+     "t": "أربعة أمثال"
+    },
+    {
+     "k": "ج",
+     "t": "ربع"
+    },
+    {
+     "k": "د",
+     "t": "نصف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$m = \\frac{h}{c\\lambda}$ ، الكتلة المكافئة تتناسب عكسيًا مع الطول الموجى، والطول الموجى للفوتون A نصف الطول الموجى للفوتون B فتكون كتلته ضعفها.",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:طول موجي للفوتون",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

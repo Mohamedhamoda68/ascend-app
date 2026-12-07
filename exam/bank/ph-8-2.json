@@ -1,97 +1,2499 @@
 {
  "lesson": "8-2",
- "title": "الدرس الثاني: الوصلة الثنائية (الديود)",
+ "title": "الوصلة الثنائية (الديود)",
  "chapter": 8,
+ "archive_lesson_no": 38,
  "questions": [
   {
-   "n": 1,
-   "text": "تُثبت شدة المجال الكهربى الناشئ داخل الوصلة الثنائية عند درجة حرارة محددة عندما..........",
+   "id": "PH-L38-0001",
+   "question": "أي من الأشكال البيانية التالية يمثل العلاقة بين تركيز الإلكترونات الحرة (n) وتركيز أيونات الألومنيوم $(N_A^-)$ في بلورة شبه موصل من النوع (p-type)؟",
    "options": [
-    "تنتقل جميع الفجوات من المنطقة p إلى المنطقة n بالوصلة",
-    "تنتقل جميع الإلكترونات الحرة من المنطقة n إلى المنطقة p بالوصلة",
-    "تتساوى شدتى تيار الانتشار وتيار الانسياب داخل الوصلة",
-    "تصبح كل منطقة بالوصلة متعادلة كهربيًا"
-   ],
-   "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2023 — سؤال 43",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "في التوصيل الأمامي للدايود يوصل الطرف p بـ:",
-   "options": [
-    "القطب السالب للبطارية",
-    "القطب الموجب للبطارية",
-    "الأرض",
-    "أي قطب كان"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 02 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "منطقة الانتقال في الوصلة الثنائية تحتوي على:",
-   "options": [
-    "إلكترونات حرة فقط",
-    "فجوات حرة فقط",
-    "جزيئات متعادلة",
-    "أيونات مكشوفة بلا إلكترونات ولا فجوات حرة"
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
    ],
    "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 02 — سؤال 2 — ص1",
-   "diff": null
+   "explanation": "في p-type: $n p = n_i^2$ $p \\approx N_A^-$ $n = \\frac{n_i^2}{N_A^-}$ علاقة عكسية فالشكل قطع زائد",
+   "figure": "figs/ph/38/PH-L38-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 4,
-   "text": "دايود مقاومته في الاتجاه الأمامي 100 أوم ،ووصل بجهد 5 فولت في الاتجاه الأمامي ،فإن شدة التيار:",
+   "id": "PH-L38-0002",
+   "question": "عند توصيل الوصلة الثنائية مع بطارية توصيلًا عكسيًا ..........",
    "options": [
-    "50 مللي أمبير",
-    "5 مللي أمبير",
-    "500 مللي أمبير",
-    "صفر"
+    {
+     "k": "أ",
+     "t": "يزداد الجهد الحاجز وتزداد المقاومة"
+    },
+    {
+     "k": "ب",
+     "t": "يقل الجهد الحاجز وتقل المقاومة"
+    },
+    {
+     "k": "ج",
+     "t": "يزداد الجهد الحاجز وتقل المقاومة"
+    },
+    {
+     "k": "د",
+     "t": "لا يتغير الجهد الحاجز أو المقاومة"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 02 — سؤال 3 — ص1",
-   "diff": null
+   "explanation": "في التوصيل العكسي يزداد الجهد الحاجز وتزداد المقاومة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "الدايود الذي يستخدم في التوليف الإلكتروني لأجهزة الاستقبال يعمل في:",
+   "id": "PH-L38-0003",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين شدة التيار (I) المار في وصلة ثنائية وفرق الجهد (V) بين طرفيها، فيكون الجهد الحاجز لهذه الوصلة هو ..........",
    "options": [
-    "التوصيل الأمامي بجهد كبير",
-    "درجة حرارة عالية جدًا",
-    "التوصيل العكسي",
-    "مجال مغناطيسي خارجي"
+    {
+     "k": "أ",
+     "t": "1.2 V"
+    },
+    {
+     "k": "ب",
+     "t": "0.8 V"
+    },
+    {
+     "k": "ج",
+     "t": "0.7 V"
+    },
+    {
+     "k": "د",
+     "t": "صفر"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 02 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "الجهد الحاجز هو الجهد الذي يبدأ عنده مرور التيار بوضوح $0.7\\ V$",
+   "figure": "figs/ph/38/PH-L38-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 6,
-   "text": "في التوصيل العكسي للدايود يوصل القطب الموجب للبطارية بـ:",
+   "id": "PH-L38-0004",
+   "question": "المنطقة القاحلة في الوصلة الثنائية لها مقاومة كهربية كبيرة بسبب ..........",
    "options": [
-    "الطرف p",
-    "الطرف n",
-    "الأرض",
-    "طرفي الدايود معًا"
+    {
+     "k": "أ",
+     "t": "عدم احتوائها على حاملات شحنة"
+    },
+    {
+     "k": "ب",
+     "t": "احتوائها على عدد كبير من حاملات الشحنة"
+    },
+    {
+     "k": "ج",
+     "t": "احتوائها على إلكترونات حرة فقط"
+    },
+    {
+     "k": "د",
+     "t": "احتوائها على فجوات فقط"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "منطقة النضوب خالية من حاملات الشحنة الحرة فمقاومتها كبيرة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0005",
+   "question": "قراءة الأميتر بالدائرة الموضحة هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "صفر"
+    },
+    {
+     "k": "ب",
+     "t": "1 mA"
+    },
+    {
+     "k": "ج",
+     "t": "10 mA"
+    },
+    {
+     "k": "د",
+     "t": "30 mA"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "البطارية 2 V تعاكس البطارية 1 V المحصلة 1 V في الاتجاه العكسي للوصلة فلا يمر تيار",
+   "figure": "figs/ph/38/PH-L38-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0006",
+   "question": "أي من الدوائر الكهربية التالية لا يمر التيار الكهربي خلالها؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "في الشكل (ج) القطب الموجب للبطارية متصل بالمنطقة n فالتوصيل عكسي ولا يمر تيار",
+   "figure": "figs/ph/38/PH-L38-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0007",
+   "question": "الشكل المقابل يوضح وصلة ثنائية من السيليكون، فإذا كانت المنطقة X بها ذرات من عنصر الزرنيخ والمنطقة Y بها ذرات من عنصر البورون، فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نوع المنطقة X: p، نوع المنطقة Y: n، نوع التوصيل: أمامي"
+    },
+    {
+     "k": "ب",
+     "t": "نوع المنطقة X: n، نوع المنطقة Y: p، نوع التوصيل: أمامي"
+    },
+    {
+     "k": "ج",
+     "t": "نوع المنطقة X: p، نوع المنطقة Y: n، نوع التوصيل: عكسي"
+    },
+    {
+     "k": "د",
+     "t": "نوع المنطقة X: n، نوع المنطقة Y: p، نوع التوصيل: عكسي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الزرنيخ خماسي فالمنطقة X من النوع n، والبورون ثلاثي فالمنطقة Y من النوع p القطب الموجب متصل بالمنطقة n فالتوصيل عكسي",
+   "figure": "figs/ph/38/PH-L38-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0008",
+   "question": "إذا كانت a، b ترمزان إلى حاملات الشحنة السائدة في منطقتي الوصلة الثنائية (n، p) على الترتيب، أي من الأشكال التالية يعبر عن اتجاهي حركتهما في حالة التوصيل الأمامي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في التوصيل الأمامي تتحرك الحاملات السائدة في كل منطقة نحو الوصلة",
+   "figure": "figs/ph/38/PH-L38-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0009",
+   "question": "الشكل الذي يوضح دايود موصل توصيلًا أماميًا هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "التوصيل الأمامي: جهد الطرف p أكبر من جهد الطرف n $10\\ V > -5\\ V$",
+   "figure": "figs/ph/38/PH-L38-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0010",
+   "question": "الشكل المقابل يوضح جزء من دائرة كهربية، باعتبار مقاومة الوصلة الثنائية مهملة في حالة التوصيل الأمامي ولانهائية في حالة التوصيل العكسي، تكون شدة التيار الكهربي المار هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0"
+    },
+    {
+     "k": "ب",
+     "t": "$10^{-2}$ A"
+    },
+    {
+     "k": "ج",
+     "t": "$10^{2}$ A"
+    },
+    {
+     "k": "د",
+     "t": "$10^{-3}$ A"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 02 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "التوصيل الأمامي والمقاومة مهملة $I = \\frac{4-1}{300} = 10^{-2}\\ A$",
+   "figure": "figs/ph/38/PH-L38-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0011",
+   "question": "في الدائرة المقابلة إذا كانت قراءة الفولتميتر تساوي صفرًا تقريبًا فإن العنصر X هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قراءة الفولتميتر صفر تعني أن الوصلة عكسية فلا يمر تيار وهي الوصلة التي اتجاه سهمها عكس اتجاه التيار",
+   "figure": "figs/ph/38/PH-L38-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0012",
+   "question": "عند توصيل مكون ما بين طرفي أوميتر كان وضع المؤشر كما في الشكل (1) وعندما عُكس وضع المكون بين طرفي الأوميتر كان وضع المؤشر كما في الشكل (2)، فإن هذا المكون هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "بلورة سيليكون نقية"
+    },
+    {
+     "k": "ب",
+     "t": "بلورة سيليكون n-type"
+    },
+    {
+     "k": "ج",
+     "t": "بلورة سيليكون p-type"
+    },
+    {
+     "k": "د",
+     "t": "وصلة ثنائية"
+    }
+   ],
+   "answer": "د",
+   "explanation": "القراءة تتغير بعكس الطرفين: مقاومة صغيرة في وضع وكبيرة في الآخر هذه خاصية الوصلة الثنائية",
+   "figure": "figs/ph/38/PH-L38-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0013",
+   "question": "أوميتر يشير مؤشره إلى صفر تدريجه عند توصيل طرفيه معًا، إذا علمت أن مقاومة الوصلة الثنائية مهملة في حالة التوصيل الأمامي ولانهائية في حالة التوصيل الخلفي، فعند توصيل وصلة ثنائية بين طرفي الأوميتر، أي الأشكال التالية يبين الموضع الصحيح لمؤشره؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "التوصيل في الشكل (د) عكسي المقاومة لانهائية فالمؤشر عند أقصى اليسار",
+   "figure": "figs/ph/38/PH-L38-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0014",
+   "question": "وصلة ثنائية يمكن تمثيلها بمقاومة قدرها 100 Ω في حالة التوصيل الأمامي ومقاومة قدرها مالانهاية في حالة التوصيل العكسي، وُصلت الوصلة الثنائية بفرق جهد 5 V بحيث تتصل المنطقة p بالجهد الموجب مرة ثم تم عكسه لتتصل المنطقة p بالجهد السالب مرة أخرى، فإن شدة التيار المار في الوصلة الثنائية في الحالتين على الترتيب هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0، 0"
+    },
+    {
+     "k": "ب",
+     "t": "0.05 A، 0"
+    },
+    {
+     "k": "ج",
+     "t": "0، 0.05 A"
+    },
+    {
+     "k": "د",
+     "t": "0.05 A، 0.05 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الأمامي: $I = \\frac{5}{100} = 0.05\\ A$ العكسي: المقاومة لانهائية فالتيار صفر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0015",
+   "question": "في الدائرة الكهربية الموضحة بالشكل المقابل، كانت قراءة الفولتميتر 1.5 V وفرق الجهد بين طرفي الدايود 0.5 V والقدرة الكهربية المستهلكة خلاله 100 mW، فإن قيمة المقاومة R هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2.5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "5 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "7.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "10 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = \\frac{P}{V_D} = \\frac{0.1}{0.5} = 0.2\\ A$ $V_R = 1.5 - 0.5 = 1\\ V$ $R = \\frac{V_R}{I} = \\frac{1}{0.2} = 5\\ \\Omega$",
+   "figure": "figs/ph/38/PH-L38-0015.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0016",
+   "question": "تتكون الدائرة الكهربية المبينة بالشكل من عمود كهربي قوته الدافعة الكهربية $V_B$ ومقاومته الداخلية مهملة وثلاث مقاومات أومية متماثلة (a، b، c) ودايود مقاومته في حالة التوصيل الأمامي نفس قيمة المقاومة الأومية لأي منها ومالانهاية في حالة التوصيل العكسي، فإن النسبة بين قراءتي الأميتر قبل وبعد عكس توصيل الوصلة الثنائية على الترتيب تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{2}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{2}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{3}{2}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الوصلة أمامية ومقاومتها $R$ على التوازي مع c $R_{c,D} = \\frac{R}{2} \\qquad R_{ab} = \\frac{R}{2}$ $R_1 = \\frac{R}{2} + \\frac{R}{2} = R$ بعد العكس تصبح الوصلة مفتوحة $R_2 = R + \\frac{R}{2} = \\frac{3R}{2}$ $\\frac{I_1}{I_2} = \\frac{R_2}{R_1} = \\frac{3}{2}$",
+   "figure": "figs/ph/38/PH-L38-0016.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0017",
+   "question": "في الدائرة الكهربية الموضحة بالشكل، إذا كانت مقاومة الوصلة الثنائية في حالة التوصيل الأمامي مهملة وفي حالة التوصيل الخلفي لانهائية، تكون قراءة الأميتر هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{V_B}{3R}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{V_B}{2R}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{2V_B}{3R}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{3V_B}{2R}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الوصلة اليمنى عكسية فلا يمر تيار من البطارية اليمنى الدائرة اليسرى فقط: $I = \\frac{V_B}{R + R} = \\frac{V_B}{2R}$",
+   "figure": "figs/ph/38/PH-L38-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0018",
+   "question": "في الدائرة الموضحة بالشكل باعتبار أن مقاومة الوصلة الثنائية في حالة التوصيل الأمامي مهملة وفي حالة التوصيل العكسي لانهائية، تكون قيمتي $I_1$، $I_2$ على الترتيب هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0، 0"
+    },
+    {
+     "k": "ب",
+     "t": "5 mA، 5 mA"
+    },
+    {
+     "k": "ج",
+     "t": "5 mA، 0"
+    },
+    {
+     "k": "د",
+     "t": "0، 5 mA"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الوصلة السفلية تعطي مسارًا بلا مقاومة فتقصر $12\\ k\\Omega$ والفرع $14\\ k\\Omega$ $I_1 = 0$ $I_2 = \\frac{10}{2\\times 10^3} = 5\\ mA$",
+   "figure": "figs/ph/38/PH-L38-0018.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0019",
+   "question": "في الشكل المقابل، بإهمال المقاومة الداخلية للمصدر وبفرض أن مقاومة الوصلتين الثنائيتين في حالة التوصيل الأمامي مهملة وفي حالة التوصيل العكسي مالانهاية، تكون شدة التيار المار في المقاومة 40 Ω هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0"
+    },
+    {
+     "k": "ب",
+     "t": "0.06 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.1 A"
+    },
+    {
+     "k": "د",
+     "t": "0.12 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الوصلة في فرع $30\\ \\Omega$ عكسية فلا يمر فيه تيار $I = \\frac{6}{40 + 60} = 0.06\\ A$",
+   "figure": "figs/ph/38/PH-L38-0019.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 46,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0020",
+   "question": "ماذا يحدث لقراءة الأميتر (A) عند عكس وضع الوصلة الثنائية في الدائرة الموضحة بالشكل المقابل؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "تصبح صفرًا"
+    },
+    {
+     "k": "د",
+     "t": "لا تتغير"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عند عكس الوصلة ينقطع الفرع الأوسط تتعاكس البطاريتان في الحلقة الباقية فتتلاشى المحصلة ويصبح التيار صفرًا",
+   "figure": "figs/ph/38/PH-L38-0020.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0021",
+   "question": "مصباحان A، B متماثلان تم توصيلهما مع وصلة ثنائية وبطارية بعدة طرق، في أي الأشكال التالية يضيء المصباح A؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(1)، (3)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)، (3)"
+    },
+    {
+     "k": "ج",
+     "t": "(2)، (4)"
+    },
+    {
+     "k": "د",
+     "t": "(3)، (4)"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "في (1) و (4) الوصلة عكسية فيطفأ المصباح A المصباح A يضيء في (2) و (3)",
+   "figure": "figs/ph/38/PH-L38-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0022",
+   "question": "في الدوائر التالية إذا علمت أن المصباحين لهما نفس المقاومة وقيمتها تساوي خمسة أمثال مقاومة الوصلة الثنائية في حالة التوصيل الأمامي، ففي أي منها تكون شدة إضاءة المصباح A أقل من شدة إضاءة المصباح B؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في (د) فرعا المصباحين على التوازي مقاومة فرع A تساوي $5R + R = 6R$ ومقاومة فرع B تساوي $R$ فتيار B أكبر وإضاءته أشد",
+   "figure": "figs/ph/38/PH-L38-0022.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0023",
+   "question": "ملف لولبي يتصل بمقاومة أومية (R) ووصلة ثنائية، أثناء اقتراب مغناطيس من الملف كما بالشكل المقابل، فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الملف: يتولد به emf، المقاومة: يمر بها تيار كهربي"
+    },
+    {
+     "k": "ب",
+     "t": "الملف: يتولد به emf، المقاومة: لا يمر بها تيار كهربي"
+    },
+    {
+     "k": "ج",
+     "t": "الملف: لا يتولد به emf، المقاومة: يمر بها تيار كهربي"
+    },
+    {
+     "k": "د",
+     "t": "الملف: لا يتولد به emf، المقاومة: لا يمر بها تيار كهربي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اقتراب المغناطيس يولد emf في الملف لكن التيار الناتج عكس اتجاه توصيل الوصلة فلا يمر تيار",
+   "figure": "figs/ph/38/PH-L38-0023.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0024",
+   "question": "سلك مستقيم طويل (xy) يمر به تيار كهربي موضوع موازيًا لسلك مستقيم (ab) مقاومته (R) مدمج في دائرة كهربية كما بالشكل المقابل، إذا كانت مقاومة الوصلة الثنائية مهملة في حالة التوصيل الأمامي ولانهائية في حالة التوصيل العكسي، ماذا يحدث لمقدار القوة المغناطيسية المتبادلة بين السلكين (ab)، (xy) عند غلق المفتاح (K)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يقل للنصف"
+    },
+    {
+     "k": "ب",
+     "t": "يزداد للضعف"
+    },
+    {
+     "k": "ج",
+     "t": "ينعدم"
+    },
+    {
+     "k": "د",
+     "t": "لا يتغير"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "قبل الغلق: $R_t = 2R + R + R = 4R$ بعد الغلق تقصر الوصلة الأمامية $2R$: $R_t = R + R = 2R$ التيار يتضاعف فتتضاعف القوة",
+   "figure": "figs/ph/38/PH-L38-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 51,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0025",
+   "question": "الشكل المقابل يوضح دينامو يتصل بمقاومة أومية (R) ووصلة ثنائية، فإن المقاومة (R) ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يمر بها تيار كهربي اتجاهه دائمًا من x إلى y"
+    },
+    {
+     "k": "ب",
+     "t": "يمر بها تيار كهربي اتجاهه دائمًا من y إلى x"
+    },
+    {
+     "k": "ج",
+     "t": "يمر بها تيار كهربي متردد"
+    },
+    {
+     "k": "د",
+     "t": "لا يمر بها تيار كهربي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الحلقة المنقسمة تجعل التيار الخارجي في اتجاه واحد واتجاهه هنا عكس توصيل الوصلة فلا يمر تيار",
+   "figure": "figs/ph/38/PH-L38-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 52,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0026",
+   "question": "مصباحان متشابهان M، N تم توصيلهما ببطارية ومكثف ووصلة ثنائية كما هو موضح في الدائرة الكهربية المقابلة، أي المصباحين يومض لحظة غلق المفتاح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "M فقط"
+    },
+    {
+     "k": "ب",
+     "t": "N فقط"
+    },
+    {
+     "k": "ج",
+     "t": "M، N"
+    },
+    {
+     "k": "د",
+     "t": "لا يومض أي من المصباحين"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المكثف يمر فيه التيار لحظة الشحن فيومض المصباح M الوصلة في فرع N عكسية فلا يضيء",
+   "figure": "figs/ph/38/PH-L38-0026.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0027",
+   "question": "مصباحان متماثلان P، Q موصلين في دائرة كهربية مع وصلة ثنائية كما هو موضح في الشكل المقابل، ماذا يحدث لإضاءة المصباحين على الترتيب عند غلق المفتاح S؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ينطفئ، ينطفئ"
+    },
+    {
+     "k": "ب",
+     "t": "يظل مضيء، ينطفئ"
+    },
+    {
+     "k": "ج",
+     "t": "ينطفئ، يظل مضيء"
+    },
+    {
+     "k": "د",
+     "t": "يظل مضيء، يظل مضيء"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الوصلة في وضع عكسي فغلق المفتاح لا يغير شيئًا يظل المصباحان مضيئين",
+   "figure": "figs/ph/38/PH-L38-0027.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0028",
+   "question": "مصباحان x، y متماثلان تم توصيلهما مع عدة وصلات ثنائية عن طريق أربعة مفاتيح كما موضح بالدائرة الكهربية المقابلة، باعتبار أن مقاومة كل وصلة ثنائية في حالة التوصيل الأمامي R وفي حالة التوصيل العكسي مالانهاية، فأي مفتاحين بعد إغلاقهما معًا تزداد شدة إضاءة المصباح (x) وتقل شدة إضاءة المصباح (y)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المفتاحين $(K_1)$، $(K_3)$"
+    },
+    {
+     "k": "ب",
+     "t": "المفتاحين $(K_2)$، $(K_4)$"
+    },
+    {
+     "k": "ج",
+     "t": "المفتاحين $(K_1)$، $(K_4)$"
+    },
+    {
+     "k": "د",
+     "t": "المفتاحين $(K_2)$، $(K_3)$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المصباحان على التوالي غلق K3 يقصر المصباح y فيزداد تيار المصباح x الوصلة في فرع K2 عكسية فلا تؤثر",
+   "figure": "figs/ph/38/PH-L38-0028.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0029",
+   "question": "في الشكل المقابل إشارة كهربية تمر خلال وصلة ثنائية مثالية، أي الأشكال البيانية الآتية يمثل إشارة الخرج $(V_{out})$ عبر المقاومة R؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الوصلة تمرر الجزء الموجب فقط يظهر على المقاومة 5 V ويحذف الجزء السالب",
+   "figure": "figs/ph/38/PH-L38-0029.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0030",
+   "question": "يتم تصميم بعض الوصلات الثنائية لتصدر ضوءًا عند توصيلها أماميًا فقط وتسمى هذه الوصلات بالدايود الضوئي، فإذا تم توصيل ثلاث من هذه الوصلات بمصدر متردد منخفض التردد كما هو موضح بالدائرة المقابلة، فأي من الاختيارات التالية صحيح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تضيء الوصلة X عند إضاءة الوصلة Z فقط"
+    },
+    {
+     "k": "ب",
+     "t": "تضيء الوصلة Z عند انطفاء الوصلة X فقط"
+    },
+    {
+     "k": "ج",
+     "t": "تضيء الوصلة Y عند انطفاء الوصلة X فقط"
+    },
+    {
+     "k": "د",
+     "t": "تضيء الثلاث وصلات دائمًا"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "X و Z على التوالي فيضيئان معًا في نصف الدورة الذي تمر فيه Z والوصلة Y لا تضيء",
+   "figure": "figs/ph/38/PH-L38-0030.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0031",
+   "question": "من الدائرة المقابلة، الشكل البياني الذي يمثل العلاقة بين قيمة التيار (I) المار في المقاومة R والزمن (t) هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "وصلة واحدة تعطي توحيد نصف موجة نصف الدورة يمر ونصفها صفر",
+   "figure": "figs/ph/38/PH-L38-0031.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0032",
+   "question": "الشكل المقابل يوضح أربع وصلات ثنائية موصلة في دائرة كهربية، فإن الشكل البياني الذي يمثل العلاقة بين قيمة التيار (I) المار في المقاومة R والزمن (t) هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "القنطرة بأربع وصلات تعطي توحيد موجة كاملة التيار في المقاومة في اتجاه واحد في نصفي الدورة",
+   "figure": "figs/ph/38/PH-L38-0032.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0033",
+   "question": "في الشكل المقابل إذا علمت أن مقاومة الوصلة الثنائية في حالة التوصيل الأمامي هي R وفي حالة التوصيل العكسي مالانهاية، فإن الشكل البياني الذي يمثل العلاقة بين قيمة التيار (I) المار في المقاومة R قبل غلق المفتاح K منحنى (1) وبعد غلقه منحنى (2) والزمن (t) هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "قبل غلق K: $I = \\frac{V}{2R}$ في النصف الموجب فقط بعد غلق K تقصر الوصلة: $I = \\frac{V}{R}$ في النصفين",
+   "figure": "figs/ph/38/PH-L38-0033.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 61,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0034",
+   "question": "الشكل البياني المعبر عن العلاقة بين جهد الخرج $(V_{out})$ والزمن (t) للدائرة الموضحة بالشكل المقابل هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المحول ذو نقطة المنتصف مع وصلتين يعطي توحيد موجة كاملة كل وصلة تأخذ نصف دورة بالتناوب",
+   "figure": "figs/ph/38/PH-L38-0034.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0035",
+   "question": "في الدائرة المقابلة إذا كانت مقاومة الوصلات الثنائية مهملة في حالة التوصيل الأمامي ولانهائية في حالة التوصيل العكسي، يكون الشكل البياني المعبر عن التيار المار خلال المقاومة بين النقطتين a، b هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "النصف الموجب: الوصلتان أماميتان فتبقى $R$ فقط $I = \\frac{V}{R}$ النصف السالب: الوصلتان عكسيتان $I = \\frac{V}{3R}$ النصف الموجب أكبر ثلاث مرات",
+   "figure": "figs/ph/38/PH-L38-0035.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 63,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0036",
+   "question": "في الشكل الموضح إذا كانت الوصلات الثنائية مهملة المقاومة في حالة التوصيل الأمامي ومقاومتها لانهائية في حالة التوصيل العكسي، أي من الأشكال البيانية التالية يمثل العلاقة بين قيمة التيار المار في المقاومة R والزمن (t)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "النصف الموجب يمر في فرع $5R$: $I = \\frac{V}{6R}$ النصف السالب يمر في فرع $2R$: $I = \\frac{V}{3R}$ النصف السالب ضعف الموجب",
+   "figure": "figs/ph/38/PH-L38-0036.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 64,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0037",
+   "question": "يوضح الشكل البيانى العلاقة بين تركيز الإلكترونات الحرة (n) ومقلوب تركيز الفجوات $(\\frac{1}{p})$ وذلك لبلورتين (x) ، (y) غير نقيتين من مادة شبه موصلة، فإن النسبة بين تركيز الإلكترونات الحرة فى البلورة النقية (x) $[n_{ix}]$ إلى تركيز الفجوات فى البلورة النقية (y) $[n_{iy}]$ = .......... (دور ثان ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{25}{9}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{25}{36}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{5}{6}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{5}{3}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$n \\times p = n_i^2$ البلورة (x) : $n_i^2 = 3.125 \\times 10^8 \\times \\frac{10^{13}}{5} = 6.25 \\times 10^{20}$ ، $n_{ix} = 2.5 \\times 10^{10}$ البلورة (y) : $n_i^2 = 2.25 \\times 10^8 \\times \\frac{10^{13}}{10} = 2.25 \\times 10^{20}$ ، $n_{iy} = 1.5 \\times 10^{10}$ $\\frac{n_{ix}}{n_{iy}} = \\frac{2.5}{1.5} = \\frac{5}{3}$",
+   "figure": "figs/ph/38/PH-L38-0037.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثان 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0038",
+   "question": "فى الدائرة الكهربية التى أمامك، إذا علمت أن مقاومة كل دايود فى حالة التوصيل الأمامى تساوى $0.75\\ \\Omega$ ولانهاية فى حالة التوصيل العكسى، فإنه عند غلق المفتاحين $K_1$ ، $K_2$ تكون قراءة الفولتميتر هى .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 V"
+    },
+    {
+     "k": "ب",
+     "t": "0 V"
+    },
+    {
+     "k": "ج",
+     "t": "6 V"
+    },
+    {
+     "k": "د",
+     "t": "4 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الدايود فى الفرع العلوى توصيل أمامى والسفلى توصيل عكسى فلا يمر به تيار. $I = \\frac{V_B}{R + r} = \\frac{6}{2 + 0.75 + 1.25} = 1.5\\ A$ $V = IR = 1.5 \\times 2 = 3\\ V$",
+   "figure": "figs/ph/38/PH-L38-0038.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0039",
+   "question": "فى الدائرة الكهربية الموضحة، بفرض أن مقاومة الدايود فى حالة التوصيل الأمامى $= 0.3\\ \\Omega$ ومقاومته فى حالة التوصيل العكسى لانهائية، فإن قراءة الأميتر تساوى .......... (دور ثان ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2.94 A"
+    },
+    {
+     "k": "ب",
+     "t": "3.33 A"
+    },
+    {
+     "k": "ج",
+     "t": "2.71 A"
+    },
+    {
+     "k": "د",
+     "t": "3.57 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الدايود توصيل أمامى ومقاومته $0.3\\ \\Omega$ على التوازى مع $0.6\\ \\Omega$ : $R_{//} = \\frac{0.3 \\times 0.6}{0.3 + 0.6} = 0.2\\ \\Omega$ $I = \\frac{10}{1.8 + 0.2 + 1} = 3.33\\ A$",
+   "figure": "figs/ph/38/PH-L38-0039.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثان 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0040",
+   "question": "يوضح الشكل دائرة كهربية بها ثلاثة مصابيح X ، Y ، Z متصلة كما بالشكل، عند فتح $(K_1)$ وغلق $(K_2)$ أى الاختيارات يمثل التغير الصحيح فى إضاءة المصابيح ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المصباح (Y) يضىء والمصباح (X) يظل مضىء"
+    },
+    {
+     "k": "ب",
+     "t": "المصباح (X) ينطفئ والمصباح (Z) ينطفئ"
+    },
+    {
+     "k": "ج",
+     "t": "المصباح (Y) لا يضىء والمصباح (Z) ينطفئ"
+    },
+    {
+     "k": "د",
+     "t": "المصباح (X) ينطفئ والمصباح (Z) يظل مضىء"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند فتح $K_1$ وغلق $K_2$ تنعكس قطبية المصدر. فيصبح دايود المصباح (X) فى توصيل عكسى فينطفئ، ودايود (Y) توصيل أمامى فيضىء، والمصباح (Z) فى الخط الرئيسى يظل مضيئًا.",
+   "figure": "figs/ph/38/PH-L38-0040.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0041",
+   "question": "فى الشكل إذا كانت مقاومة الدايود فى حالة التوصيل الأمامى $2\\ \\Omega$، وفى حالة التوصيل العكسى لانهائية، أى الحالات التالية تجعل القدرة المستهلكة فى المصباح أكبر ما يمكن ؟ (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$K_1$ مغلق ، $K_2$ مغلق ، $K_3$ مغلق"
+    },
+    {
+     "k": "ب",
+     "t": "$K_1$ مغلق ، $K_2$ مفتوح ، $K_3$ مفتوح"
+    },
+    {
+     "k": "ج",
+     "t": "$K_1$ مغلق ، $K_2$ مغلق ، $K_3$ مفتوح"
+    },
+    {
+     "k": "د",
+     "t": "$K_1$ مغلق ، $K_2$ مفتوح ، $K_3$ مغلق"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بغلق المفاتيح الثلاثة تتصل الوصلات الأمامية على التوازى فتقل المقاومة الكلية للدائرة. فيزداد التيار المار فى المصباح وتكون القدرة المستهلكة فيه أكبر ما يمكن.",
+   "figure": "figs/ph/38/PH-L38-0041.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0042",
+   "question": "تُثبت شدة المجال الكهربى الناشئ داخل الوصلة الثنائية عند درجة حرارة محددة عندما .......... (دور ثان ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تنتقل جميع الفجوات من المنطقة p إلى المنطقة n بالوصلة"
+    },
+    {
+     "k": "ب",
+     "t": "تنتقل جميع الإلكترونات الحرة من المنطقة n إلى المنطقة p بالوصلة"
+    },
+    {
+     "k": "ج",
+     "t": "تتساوى شدتى تيار الانتشار وتيار الانسياب داخل الوصلة"
+    },
+    {
+     "k": "د",
+     "t": "تصبح كل منطقة بالوصلة متعادلة كهربيًا"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يثبت المجال داخل الوصلة عند حدوث الاتزان، أى عندما تتساوى شدتا تيار الانتشار وتيار الانسياب.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثان 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0043",
+   "question": "فى الشكلين المقابلين دائرتان كهربيتان تحتوى كل منهما على وصلتين ثنائيتين، إذا علمت أن مقاومة الوصلة الثنائية فى حالة التوصيل الأمامى مهملة وفى حالة التوصيل الخلفى لانهائية، فعند غلق المفتاح K فى الدائرتين فإن .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المصباح (1) : ينطفئ ، المصباح (2) : لا تتأثر شدة إضاءته"
+    },
+    {
+     "k": "ب",
+     "t": "المصباح (1) : تزيد شدة إضاءته ، المصباح (2) : ينطفئ"
+    },
+    {
+     "k": "ج",
+     "t": "المصباح (1) : تقل شدة إضاءته ، المصباح (2) : تزيد شدة إضاءته"
+    },
+    {
+     "k": "د",
+     "t": "المصباح (1) : لا تتأثر شدة إضاءته ، المصباح (2) : تقل شدة إضاءته"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فى الدائرة (1) عند غلق K يمر التيار فى دايود توصيل أمامى مقاومته مهملة فيقصر المصباح (1) فينطفئ. فى الدائرة (2) الدايود المتصل مع K توصيل عكسى فلا يمر به تيار، فلا تتأثر إضاءة المصباح (2).",
+   "figure": "figs/ph/38/PH-L38-0043.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0044",
+   "question": "إذا وصِّل دايود وبطارية مهملة المقاومة الأومية ومقاومة أومية كما بالشكل المقابل، فإن فرق الجهد بين النقطتين a ، b = .......... (علمًا بأن : مقاومة الدايود فى حالة التوصيل الأمامى مهملة، وفى حالة التوصيل العكسى مالانهاية) (دور ثان ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 V"
+    },
+    {
+     "k": "ب",
+     "t": "0 V"
+    },
+    {
+     "k": "ج",
+     "t": "2 V"
+    },
+    {
+     "k": "د",
+     "t": "6 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الدايود فى حالة توصيل عكسى فلا يمر تيار فى الدائرة. لا يوجد هبوط جهد على المقاومة $30\\ \\Omega$ فتكون $V_{ab} = 0$",
+   "figure": "figs/ph/38/PH-L38-0044.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثان 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0045",
+   "question": "فى أى من الدوائر الكهربية الآتية تكون المقاومة الكهربية لمرور التيار الكهربى أكبر ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "فى الدائرة (ب) الوصلة فى حالة توصيل عكسى فتكون مقاومتها أكبر.",
+   "figure": "figs/ph/38/PH-L38-0045.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0046",
+   "question": "يوضح التمثيل البيانى منحنى خواص (I ، V) لدايود، عند أى نقطة من النقاط الموضحة على الشكل البيانى تكون مقاومة الدايود أعلى ما يمكن ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "S"
+    },
+    {
+     "k": "ب",
+     "t": "P"
+    },
+    {
+     "k": "ج",
+     "t": "Q"
+    },
+    {
+     "k": "د",
+     "t": "T"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند النقطة T (منطقة التوصيل العكسى) لا يمر تيار تقريبًا فتكون المقاومة أعلى ما يمكن.",
+   "figure": "figs/ph/38/PH-L38-0046.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0047",
+   "question": "فى الشكل، لكى يضىء المصباح (A) يجب أن يتحرك السلك MN .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يمين الصفحة"
+    },
+    {
+     "k": "ب",
+     "t": "يسار الصفحة"
+    },
+    {
+     "k": "ج",
+     "t": "عمودى على الصفحة للداخل"
+    },
+    {
+     "k": "د",
+     "t": "عمودى على الصفحة للخارج"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يتولد فى السلك MN بحركته قوة دافعة مستحثة اتجاهها بقاعدة فلمنج لليد اليمنى. بحركة السلك يمين الصفحة يكون اتجاه التيار المستحث فى اتجاه التوصيل الأمامى لدايود المصباح (A) فيضىء.",
+   "figure": "figs/ph/38/PH-L38-0047.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0048",
+   "question": "وُصلت وصلة p-n (دايود) بمصدر تيار مستمر خارجى، أى الأشكال بالاختيارات التالية يوضح بصورة صحيحة اتجاه التيار الاصطلاحى (I) وسُمك المنطقة الفاصلة (d) واتجاهات وشدة المجال الكهربى الناشئ عن البطارية $(E_X)$ والمجال الكهربى الداخلى $(E_D)$ ومحصلة المجال الكهربى الناتج $(E_F)$ المؤثر على الوصلة p-n ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "فى التوصيل الأمامى (القطب الموجب بالمنطقة p) يكون $E_X$ عكس $E_D$ فتقل المحصلة $E_F$ ويقل سمك المنطقة الفاصلة ويمر التيار، وهو الشكل (ب).",
+   "figure": "figs/ph/38/PH-L38-0048.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0049",
+   "question": "يوضح الشكل جزءًا من دائرة كهربية، إذا علمت أن الجهد الكهربى عند a هو $V_a$ ، وعند b هو $V_b$ ، وكان $V_b$ أكبر من $V_a$ ، فإن شدة التيار I الذى يمر عبر المقاومة 12 أوم وذلك بدلالة قيمتى $V_a$ ، $V_b$ تتعين من العلاقة .......... (علمًا بأن : مقاومة الوصلة الثنائية فى حالة التوصيل الأمامى مهملة وفى حالة التوصيل العكسى لانهائية) (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{5(V_b - V_a)}{48}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{V_b - V_a}{32}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{V_b - V_a}{20}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{V_b - V_a}{15}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$V_b > V_a$ فالدايود فى توصيل عكسى ولا يمر تيار فى فرعه. $R_{//} = \\frac{12 \\times 36}{12 + 36} = 9\\ \\Omega$ ، $R_{eq} = 9 + 6 = 15\\ \\Omega$ $I_{total} = \\frac{V_b - V_a}{15}$ $I_{12} = \\frac{36}{48} \\times \\frac{V_b - V_a}{15} = \\frac{V_b - V_a}{20}$",
+   "figure": "figs/ph/38/PH-L38-0049.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0050",
+   "question": "الشكل التخطيطى يوضح وصلة ثنائية غير متصلة بمصدر جهد، ماذا يحدث عند توصيل الطرف (A) بالقطب الموجب لعمود كهربى، والطرف (B) بقطبه السالب ؟ (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المنطقة D : يزداد سُمكها ، الإلكترونات الحرة والفجوات : تتجه نحو المنطقة D"
+    },
+    {
+     "k": "ب",
+     "t": "المنطقة D : يقل سُمكها ، الإلكترونات الحرة والفجوات : تتراكم عند الطرفين A ، B"
+    },
+    {
+     "k": "ج",
+     "t": "المنطقة D : يقل سُمكها ، الإلكترونات الحرة والفجوات : تتجه نحو المنطقة D"
+    },
+    {
+     "k": "د",
+     "t": "المنطقة D : يزداد سُمكها ، الإلكترونات الحرة والفجوات : تتراكم عند الطرفين A ، B"
+    }
+   ],
+   "answer": "د",
+   "explanation": "توصيل المنطقة n (الطرف A) بالقطب الموجب والمنطقة p (الطرف B) بالقطب السالب توصيل عكسى. فيزداد سمك المنطقة D وتنجذب الإلكترونات الحرة والفجوات بعيدًا عنها فتتراكم عند الطرفين A ، B",
+   "figure": "figs/ph/38/PH-L38-0050.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0051",
+   "question": "فى الدائرة الموضحة بالشكل وصلة ثنائية متصلة بمصدر متردد ومقاومة أومية R ، أى الأشكال البيانية الآتية يمثل العلاقة بين قيمة التيار (I) المار خلال المقاومة الأومية (R) والزمن (t) ؟ (دور ثان ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الوصلة الثنائية تسمح بمرور التيار فى اتجاه واحد فقط، فيكون التيار مقومًا نصف موجيًا (الشكل د).",
+   "figure": "figs/ph/38/PH-L38-0051.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثان 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0052",
+   "question": "يمثل الشكل دائرتين كهربيتين (1) ، (2)، إذا علمت أن مقاومة الدايود فى حالة التوصيل الأمامى تساوى (R) ومقاومته لانهائية فى حالة التوصيل العكسى، فإن النسبة بين شدتى التيار المار فى الدائرتين $(\\frac{I_2}{I_1})$ = .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{1}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{4}{1}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "فى الدائرة (1) يمر التيار فى فرع الدايود الأمامى مع 3R : $R_1 = R + 3R = 4R$ فى الدائرة (2) ينعكس الاتجاه فيمر التيار فى الفرع الآخر مع R : $R_2 = R + R = 2R$ $\\frac{I_2}{I_1} = \\frac{R_1}{R_2} = \\frac{4R}{2R} = \\frac{2}{1}$",
+   "figure": "figs/ph/38/PH-L38-0052.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L38-0053",
+   "question": "مصباح (X) متصل مع وصلة ثنائية ومصدر تيار متردد جهده الفعال (V) وبطارية قوتها الدافعة الكهربية ($V_B$) بحيث ($V_B = V$)، مهمل مقاومتهما الداخلية ومفتاحين ($K_1$) و($K_2$) كما موضح بالشكل، إذا علمت أن مقاومة الوصلة الثنائية مهملة فى حالة التوصيل الأمامى ولا نهائية فى حالة التوصيل العكسى، فإن إضاءة المصباح تكون .......... (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "متساوية فى حالة غلق ($K_1$) أو ($K_2$)."
+    },
+    {
+     "k": "ب",
+     "t": "منعدمة فى حالة غلق ($K_1$) أو ($K_2$)."
+    },
+    {
+     "k": "ج",
+     "t": "أعلى فى حالة غلق ($K_1$) فقط."
+    },
+    {
+     "k": "د",
+     "t": "أعلى فى حالة غلق ($K_2$) فقط."
+    }
+   ],
+   "answer": "ج",
+   "explanation": "البطارية تجعل الوصلة الثنائية فى حالة توصيل أمامى فيمر بالمصباح تيار مستمر طوال الوقت بجهد $V_B$ مع المصدر المتردد تمرر الوصلة نصف الموجة فقط (تقويم نصف موجى) فتقل القدرة المستهلكة فى المصباح.",
+   "figure": "figs/ph/38/PH-L38-0053.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:وصلة ثنائية",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

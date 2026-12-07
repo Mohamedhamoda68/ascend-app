@@ -1,82 +1,2371 @@
 {
  "lesson": "5-3",
- "title": "الدرس الثالث: الظاهرة الكهروضوئية وتفسير أينشتين",
+ "title": "الظاهرة الكهروضوئية وتفسير أينشتين",
  "chapter": 5,
+ "archive_lesson_no": 25,
  "questions": [
   {
-   "n": 1,
-   "text": "لا ينبعث إلكترون ضوئي إذا كان:",
+   "id": "PH-L25-0001",
+   "question": "في الظاهرة الكهروضوئية، إذا كانت طاقة الفوتون الساقط على سطح الفلز $(E_1)$ وطاقة حركة الإلكترون الذي يحرره من السطح $(E_2)$ فإن النسبة $\\left(\\frac{E_1}{E_2}\\right)$ ..........",
    "options": [
-    "طاقة الفوتون أكبر من دالة الشغل",
-    "طاقة الفوتون أقل من دالة الشغل",
-    "الشدة منخفضة فقط",
-    "الشدة عالية"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 02 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "زيادة شدة الضوء (ν ثابت وأكبر من ν₀) تزيد:",
-   "options": [
-    "طاقة حركة كل إلكترون",
-    "التردد الحرج",
-    "دالة الشغل",
-    "عدد الإلكترونات (التيار)"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 02 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "التردد الحرج يتوقف على:",
-   "options": [
-    "نوع الفلز",
-    "شدة الضوء",
-    "زمن التعريض",
-    "فرق الجهد"
+    {
+     "k": "أ",
+     "t": "أكبر من الواحد الصحيح"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من الواحد الصحيح"
+    },
+    {
+     "k": "ج",
+     "t": "تساوي الواحد الصحيح"
+    },
+    {
+     "k": "د",
+     "t": "غير محددة"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 02 — سؤال 3 — ص1",
-   "diff": null
+   "explanation": "$E_1 = \\phi + KE = E_2 + \\phi$ فالفوتون أكبر طاقة من الإلكترون المتحرر $\\frac{E_1}{E_2} > 1$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 4,
-   "text": "معادلة أينشتاين للتأثير الكهروضوئي تنص على أن:",
+   "id": "PH-L25-0002",
+   "question": "في تجربة لخلية كهروضوئية أضيء سطح المهبط بضوء أحادي اللون تردده أكبر من التردد الحرج للمعدن ثم أُعيدت التجربة باستخدام ضوء له نفس الطول الموجي للضوء الأول ولكن شدته الضوئية ضعف الشدة الضوئية للأول، فإن الكمية التي يزداد مقدارها إلى الضعف هي ..........",
    "options": [
-    "طاقة حركة الإلكترون تساوي طاقة الفوتون زائد دالة الشغل",
-    "دالة الشغل تساوي طاقة الفوتون مضروبة في التردد",
-    "طاقة حركة الإلكترون العظمى تساوي طاقة الفوتون ناقص دالة الشغل",
-    "طاقة الفوتون تساوي دالة الشغل وحدها عند أي تردد"
+    {
+     "k": "أ",
+     "t": "طاقة الفوتون الواحد"
+    },
+    {
+     "k": "ب",
+     "t": "النهاية العظمى لطاقة حركة الإلكترونات المنبعثة"
+    },
+    {
+     "k": "ج",
+     "t": "دالة الشغل للمعدن"
+    },
+    {
+     "k": "د",
+     "t": "شدة التيار الكهروضوئي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مضاعفة الشدة تزيد عدد الفوتونات للضعف فيزداد عدد الإلكترونات للضعف أي شدة التيار الكهروضوئي",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 46,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0003",
+   "question": "عند سقوط شعاع ضوئي طوله الموجي 591.5 nm على سطح معدن السيزيوم، انبعثت إلكترونات كهروضوئية بالكاد من سطحه فلكي تنبعث منه إلكترونات طاقتها 1.81 eV، فإنه يلزم سقوط شعاع طوله الموجي يساوي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "318 nm"
+    },
+    {
+     "k": "ب",
+     "t": "520 nm"
+    },
+    {
+     "k": "ج",
+     "t": "650 nm"
+    },
+    {
+     "k": "د",
+     "t": "720 nm"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "دالة الشغل: $\\phi = \\frac{1240}{591.5} = 2.096\\ eV$ طاقة الفوتون اللازم: $E = 2.096 + 1.81 = 3.906\\ eV$ $\\lambda = \\frac{1240}{3.906} \\approx 318\\ nm$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0004",
+   "question": "عند سقوط إشعاع كهرومغناطيسي أحادي الطول الموجي على مهبط خلية كهروضوئية مر تيار كهروضوئي في دائرتها، فإن معدل انبعاث الإلكترونات من مهبط الخلية يقل ولا ينعدم بتقليل ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طول موجة الضوء الساقط"
+    },
+    {
+     "k": "ب",
+     "t": "تردد الضوء الساقط"
+    },
+    {
+     "k": "ج",
+     "t": "سرعة الضوء الساقط"
+    },
+    {
+     "k": "د",
+     "t": "شدة الضوء الساقط"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المعدل يقل بتقليل شدة الضوء فيقل عدد الفوتونات ولا ينعدم",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0005",
+   "question": "الشكل المقابل يوضح ضوء صادر عن مصباح كهربي يسقط على خلية كهروضوئية فيسبب مرور تيار كهروضوئي، فإذا زادت شدة إضاءة المصباح، فإن شدة التيار الكهروضوئي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل ولا تنعدم"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "تنعدم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة إضاءة المصباح تزيد عدد الفوتونات فيزداد التيار الكهروضوئي",
+   "figure": "figs/ph/25/PH-L25-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 51,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0006",
+   "question": "إذا تضاعف تردد الضوء الساقط على سطح فلز، فإن دالة الشغل لهذا الفلز ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد للضعف"
+    },
+    {
+     "k": "ب",
+     "t": "تقل للنصف"
+    },
+    {
+     "k": "ج",
+     "t": "تظل ثابتة"
+    },
+    {
+     "k": "د",
+     "t": "تزداد لأربعة أمثال"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 02 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "دالة الشغل خاصية للفلز ولا تعتمد على تردد الضوء فتظل ثابتة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "فلز دالة شغله 3.31 × 10⁻¹⁹ جول ،تردده الحرج يساوي:",
+   "id": "PH-L25-0007",
+   "question": "سقط ضوء على سطح فلز بحيث كان تردده أكبر من التردد الحرج للسطح، فأي من الأشكال البيانية التالية يمثل العلاقة بين سرعة الإلكترونات (v) المنبعثة ومعدل سقوط الفوتونات $\\left(\\frac{N}{t}\\right)$ على السطح؟",
    "options": [
-    "2 × 10¹⁴ Hz",
-    "5 × 10¹⁴ Hz",
-    "5 × 10¹⁵ Hz",
-    "3.3 × 10¹⁴ Hz"
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "السرعة لا تتغير بتغير الشدة فالعلاقة خط أفقي",
+   "figure": "figs/ph/25/PH-L25-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0008",
+   "question": "عند سقوط ضوء على سطح فلز بتردد أقل من التردد الحرج للسطح، أي من الأشكال البيانية التالية يمثل العلاقة بين معدل انبعاث الإلكترونات $\\left(\\frac{N_2}{t}\\right)$ من السطح ومعدل سقوط الفوتونات $\\left(\\frac{N_1}{t}\\right)$ على السطح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التردد أقل من الحرج فلا تنبعث إلكترونات $\\frac{N_2}{t} = 0$ لأي قيمة $\\frac{N_1}{t}$",
+   "figure": "figs/ph/25/PH-L25-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0009",
+   "question": "عند سقوط ضوء على سطح فلز بتردد أكبر من التردد الحرج للسطح، أي من الأشكال البيانية التالية يمثل العلاقة بين معدل انبعاث الإلكترونات $\\left(\\frac{N_2}{t}\\right)$ من السطح ومعدل سقوط الفوتونات $\\left(\\frac{N_1}{t}\\right)$ على السطح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 02 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "التردد أكبر من الحرج: كل فوتون يحرر إلكترونًا $\\frac{N_2}{t} \\propto \\frac{N_1}{t}$ خط مستقيم من الأصل",
+   "figure": "figs/ph/25/PH-L25-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0010",
+   "question": "الشكل المقابل يمثل العلاقة بين تردد الضوء الساقط على أسطح ثلاثة فلزات A، B، D وأقصى طاقة حركة للإلكترونات المنبعثة منها، فإذا كانت دوال الشغل لهذه الفلزات هي $E_A$، $E_B$، $E_D$ فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$E_A < E_B < E_D$"
+    },
+    {
+     "k": "ب",
+     "t": "$E_A = E_B < E_D$"
+    },
+    {
+     "k": "ج",
+     "t": "$E_A > E_B > E_D$"
+    },
+    {
+     "k": "د",
+     "t": "$E_A = E_B = E_D$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الخطوط متوازية (الميل $h$) دالة الشغل $\\phi = h\\nu_0$ $\\nu_A < \\nu_B < \\nu_D \\Rightarrow E_A < E_B < E_D$",
+   "figure": "figs/ph/25/PH-L25-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0011",
+   "question": "ثلاثة أسطح معدنية (x)، (y)، (z)، السطحان (x)، (y) من السيزيوم والسطح (z) من الفضة، سقط على كل منها إشعاع كهرومغناطيسي طوله الموجي λ، $\\frac{2}{3}$ λ، λ على الترتيب فانبعثت إلكترونات كهروضوئية من الأسطح الثلاثة، إذا علمت أن دالة الشغل للسيزيوم أقل من نظيرتها للفضة، فإن الترتيب الصحيح للأسطح الثلاثة من حيث أقصى سرعة للإلكترونات المنبعثة منها هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "z < y < x"
+    },
+    {
+     "k": "ب",
+     "t": "z > y > x"
+    },
+    {
+     "k": "ج",
+     "t": "x = z < y"
+    },
+    {
+     "k": "د",
+     "t": "z < x < y"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$x, y$ من السيزيوم و $z$ من الفضة (دالة شغل أكبر) $KE = \\frac{hc}{\\lambda} - \\phi$ $y$ طوله الموجي أقصر من $x$ فسرعته أكبر $z$ أقل سرعة لأن دالته أكبر $z < x < y$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 61,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0012",
+   "question": "إذا علمت أن دالة الشغل لكل من البوتاسيوم والفضة هي 1.8 eV، 4.73 eV على الترتيب، أي الأشكال البيانية الآتية يمثل العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من كل منهما وتردد الضوء الساقط (ν) على كل منهما؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "البوتاسيوم دالته أقل (1.8 eV) فتردده الحرج أقل الخطان متوازيان (الميل $h$) وخط البوتاسيوم على اليسار",
+   "figure": "figs/ph/25/PH-L25-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0013",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من سطحين معدنيين (1)، (2) والطول الموجي (λ) للفوتونات الساقطة على كل منهما، فأي المعدنين دالة الشغل له أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المعدن (1)"
+    },
+    {
+     "k": "ب",
+     "t": "المعدن (2)"
+    },
+    {
+     "k": "ج",
+     "t": "المعدنين لهما نفس دالة الشغل"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عند نفس الطول الموجي طاقة الحركة للمعدن (2) أقل فدالة الشغل له أكبر",
+   "figure": "figs/ph/25/PH-L25-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 63,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0014",
+   "question": "سقط إشعاع كهرومغناطيسي أحادي الطول الموجي على سطح معدني دالة الشغل له 3 eV، فأي الاختيارات الآتية يمكن أن يمثل طاقة الفوتون الساقط على هذا السطح والقيمة العظمى لطاقة حركة الإلكترونات المنبعثة منه؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة الفوتون الساقط: 2 eV، القيمة العظمى لطاقة حركة الإلكترونات: 1 eV"
+    },
+    {
+     "k": "ب",
+     "t": "طاقة الفوتون الساقط: 2 eV، القيمة العظمى لطاقة حركة الإلكترونات: 5 eV"
+    },
+    {
+     "k": "ج",
+     "t": "طاقة الفوتون الساقط: 4 eV، القيمة العظمى لطاقة حركة الإلكترونات: 1 eV"
+    },
+    {
+     "k": "د",
+     "t": "طاقة الفوتون الساقط: 4 eV، القيمة العظمى لطاقة حركة الإلكترونات: 2 eV"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$KE = E_{photon} - \\phi$ يجب أن تكون طاقة الفوتون أكبر من 3 eV $4 - 3 = 1\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 66,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0015",
+   "question": "سقط إشعاع كهرومغناطيسي تردده ν على سطح فلز دالة الشغل له 3 eV فانطلقت إلكترونات من سطحه طاقتها الحركية العظمى 2 eV، فإذا استُبدل الإشعاع الساقط بإشعاع آخر تردده 2 ν فإن الطاقة الحركية العظمى للإلكترونات المنبعثة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "7 eV"
+    },
+    {
+     "k": "ب",
+     "t": "6 eV"
+    },
+    {
+     "k": "ج",
+     "t": "5 eV"
+    },
+    {
+     "k": "د",
+     "t": "4 eV"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$h\\nu = \\phi + KE = 3 + 2 = 5\\ eV$ $2h\\nu = 10\\ eV$ $KE' = 10 - 3 = 7\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 67,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0016",
+   "question": "سطح معدن التردد الحرج له $\\nu_c$ سقط عليه شعاع ضوئي تردده $5\\nu_c$ فانبعثت منه إلكترونات كهروضوئية بسرعة قصوى $8 \\times 10^6$ m/s، فإذا أصبح تردد شعاع الضوء الساقط $2\\nu_c$ فإن السرعة القصوى للإلكترونات المنبعثة تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$6 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$4 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$8 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$1 \\times 10^{6}$ m/s"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$KE \\propto (\\nu - \\nu_c)$ و $v \\propto \\sqrt{KE}$ $\\frac{KE_2}{KE_1} = \\frac{2-1}{5-1} = \\frac{1}{4}$ $\\frac{v_2}{v_1} = \\frac{1}{2}$ $v_2 = 4\\times10^6\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 68,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0017",
+   "question": "سقط إشعاع كهرومغناطيسي أحادي الطول الموجي على كل من سطحين معدنيين (x)، (y) دالة الشغل لهما 3 eV، 4 eV على الترتيب، فإن القيمة العظمى لطاقة حركة الإلكترونات المنبعثة من السطحين على الترتيب يمكن أن تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(x): 1 eV، (y): 2 eV"
+    },
+    {
+     "k": "ب",
+     "t": "(x): 2 eV، (y): 1 eV"
+    },
+    {
+     "k": "ج",
+     "t": "(x): 3 eV، (y): 1 eV"
+    },
+    {
+     "k": "د",
+     "t": "(x): 2 eV، (y): 2 eV"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "نفس الفوتون على السطحين: $KE_x - KE_y = \\phi_y - \\phi_x = 4 - 3 = 1\\ eV$ فالسطح الأقل دالة شغل يعطي طاقة حركة أكبر بـ 1 eV",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 69,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0018",
+   "question": "في تجربة الخلية الكهروضوئية عند استخدام إشعاع كهرومغناطيسي طوله الموجي λ كانت أقصى طاقة حركة للإلكترونات المنبعثة هي KE، فإذا استخدم إشعاع آخر طوله الموجي $\\frac{\\lambda}{2}$ فإن أقصى طاقة حركة للإلكترونات المنبعثة تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مساوية للصفر"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من 2 KE وأكبر من KE"
+    },
+    {
+     "k": "ج",
+     "t": "2 KE"
+    },
+    {
+     "k": "د",
+     "t": "أكبر من 2 KE"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$KE = \\frac{hc}{\\lambda} - \\phi$ $KE' = \\frac{2hc}{\\lambda} - \\phi = 2KE + \\phi$ فهي أكبر من $2KE$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 70,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0019",
+   "question": "عند سقوط ضوء طوله الموجي 623 nm على سطح معدن تحررت إلكترونات بسرعة $4.6 \\times 10^5$ m/s، فإن: (1) دالة الشغل لهذا السطح تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.23 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$3.19 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$4.15 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$4.6 \\times 10^{-19}$ J"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$E = \\frac{1240}{623} = 1.99\\ eV$ $KE = \\frac{1}{2}mv^2 = 9.6\\times10^{-20}\\ J$ $\\phi = E - KE = 2.23\\times10^{-19}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 71,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0020",
+   "question": "عند سقوط ضوء طوله الموجي 623 nm على سطح معدن تحررت إلكترونات بسرعة $4.6 \\times 10^5$ m/s، فإن: (2) التردد الحرج لهذا السطح يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$6.94 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$6.26 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$4.81 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$3.37 \\times 10^{14}$ Hz"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\nu_0 = \\frac{\\phi}{h} = \\frac{2.23\\times10^{-19}}{6.625\\times10^{-34}}$ $\\nu_0 = 3.37\\times10^{14}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 72,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0021",
+   "question": "إذا كان التردد الحرج لسطح معدن يقع ضمن ترددات منطقة الضوء الأزرق، فإن الأشعة الساقطة على سطح هذا المعدن والتي تسمح للإلكترونات بالانبعاث منه تكون في منطقة الأشعة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تحت الحمراء"
+    },
+    {
+     "k": "ب",
+     "t": "فوق البنفسجية"
+    },
+    {
+     "k": "ج",
+     "t": "الراديوية"
+    },
+    {
+     "k": "د",
+     "t": "الحمراء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التردد الحرج في منطقة الأزرق فالأشعة التي تحرر إلكترونات ترددها أعلى منه فهي فوق البنفسجية",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 74,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0022",
+   "question": "أربعة فوتونات x، y، z، k طاقاتها 6 eV، 5 eV، 4 eV، 3 eV على الترتيب سقطت كل على حدة على سطح معدني دالة الشغل له $E_w$ فانبعث من السطح ثلاثة إلكترونات، فإن دالة الشغل $E_w$ لهذا السطح تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$6\\ eV > E_w > 5\\ eV$"
+    },
+    {
+     "k": "ب",
+     "t": "$5\\ eV > E_w > 4\\ eV$"
+    },
+    {
+     "k": "ج",
+     "t": "$4\\ eV > E_w > 3\\ eV$"
+    },
+    {
+     "k": "د",
+     "t": "$3\\ eV > E_w$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفوتونات 4 و 5 و 6 eV حررت إلكترونات والفوتون 3 eV لم يحرر $3 < \\phi < 4\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 75,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0023",
+   "question": "إذا كانت دالة الشغل لسطح معدن $3.3125 \\times 10^{-19}$ J، فإن التردد الحرج لهذا المعدن يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4.5 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$4.8 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$5 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$5.5 \\times 10^{14}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\nu_0 = \\frac{\\phi}{h} = \\frac{3.3125\\times10^{-19}}{6.625\\times10^{-34}} = 5\\times10^{14}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 77,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0024",
+   "question": "إذا كانت دالة الشغل لسطح معدن 2.48 eV، فإن أكبر طول موجي للضوء الساقط يعمل على تحرر إلكترونات من السطح يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$5 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$5.5 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$6 \\times 10^{-7}$ m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda = \\frac{1240}{2.48} = 500\\ nm = 5\\times10^{-7}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0025",
+   "question": "عند سقوط ضوء أحادي اللون (a) طوله الموجي 4000 Å على سطح فلز انبعثت منه إلكترونات بسرعة مقدارها $5.3 \\times 10^5$ m/s، فإذا سقط ضوء آخر أحادي اللون (b) طوله الموجي 5500 Å على سطح نفس الفلز فإن الضوء (b) ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تردده أكبر من التردد الحرج للفلز"
+    },
+    {
+     "k": "ب",
+     "t": "تردده أقل من التردد الحرج للفلز"
+    },
+    {
+     "k": "ج",
+     "t": "تردده يساوي التردد الحرج للفلز"
+    },
+    {
+     "k": "د",
+     "t": "يحرر إلكترونات من الفلز بسرعة أكبر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الضوء (a): $E = \\frac{12400}{4000} = 3.1\\ eV$ $KE = 0.8\\ eV \\Rightarrow \\phi = 2.3\\ eV$ الضوء (b): $E = \\frac{12400}{5500} = 2.25\\ eV < \\phi$ فتردده أقل من الحرج",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 79,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0026",
+   "question": "الشكل البياني المقابل يوضح العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من سطح معدن والتردد (ν) للضوء الساقط عليه، معتمدًا على الشكل فإن: (1) التردد الحرج لسطح المعدن يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.4 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$2.5 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$3 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$4.8 \\times 10^{14}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الخط يقطع محور التردد عند $3\\times10^{14}\\ Hz$ وهو التردد الحرج",
+   "figure": "figs/ph/25/PH-L25-0026.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 80,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0027",
+   "question": "الشكل البياني المقابل يوضح العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من سطح معدن والتردد (ν) للضوء الساقط عليه، معتمدًا على الشكل فإن: (2) الطول الموجي للضوء الذي يسبب انبعاث إلكترونات بطاقة حركة عظمى $20 \\times 10^{-20}$ J يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1 \\times 10^{-6}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$5 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$1.67 \\times 10^{-15}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$3 \\times 10^{-15}$ m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\phi = h\\nu_0 = 6.625\\times10^{-34}\\times3\\times10^{14} = 2\\times10^{-19}\\ J$ $E = KE + \\phi = 20\\times10^{-20} + 20\\times10^{-20} = 4\\times10^{-19}\\ J$ $\\lambda = \\frac{hc}{E} = 5\\times10^{-7}\\ m$",
+   "figure": "figs/ph/25/PH-L25-0027.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 81,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0028",
+   "question": "الشكل المقابل يمثل العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من سطح فلز والتردد (ν) للضوء الساقط عليه، فإذا علمت أن دالة الشغل لسطح هذا الفلز $5 \\times 10^{-19}$ J، فإن قيمة X تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$5 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$1 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$2 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$3 \\times 10^{-19}$ J"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الخط يبدأ من $\\nu_1$ وهو التردد الحرج فـ $\\phi = h\\nu_1 = 5\\times10^{-19}\\ J$ عند $2\\nu_1$: $KE = 2h\\nu_1 - h\\nu_1 = h\\nu_1$ $X = 5\\times10^{-19}\\ J$",
+   "figure": "figs/ph/25/PH-L25-0028.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 84,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0029",
+   "question": "سقط ضوء تردده ν على سطح معدن، دالة الشغل له $E_w$ فبلغت أقصى طاقة حركة للإلكترونات المنبعثة KE، فإذا تضاعف تردد الضوء الساقط فإن أقصى طاقة حركة للإلكترونات المنبعثة تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 KE"
+    },
+    {
+     "k": "ب",
+     "t": "$2\\,KE - E_w$"
+    },
+    {
+     "k": "ج",
+     "t": "$2\\,KE + E_w$"
+    },
+    {
+     "k": "د",
+     "t": "$2\\,KE + 2\\,E_w$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$h\\nu = KE + E_w$ $h(2\\nu) = 2KE + 2E_w$ $KE' = 2KE + 2E_w - E_w = 2KE + E_w$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 86,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0030",
+   "question": "إذا كان الطول الموجي الحرج للخارصين 3000 Å، فإن دالة الشغل له تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4.42 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$2.21 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$3.3 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$6.625 \\times 10^{-19}$ J"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\phi = \\frac{hc}{\\lambda_0} = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{3000\\times10^{-10}}$ $\\phi = 6.625\\times10^{-19}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 87,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0031",
+   "question": "سقط إشعاع طوله الموجي 3000 Å على سطح معدن فانبعثت منه إلكترونات كهروضوئية طاقة حركتها العظمى 0.5 eV، فإذا سقط إشعاع آخر طوله الموجي 2000 Å على سطح نفس المعدن، فإن طاقة الحركة العظمى للإلكترونات الكهروضوئية تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "صفر"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من 0.5 eV وأكبر من صفر"
+    },
+    {
+     "k": "ج",
+     "t": "0.5 eV"
+    },
+    {
+     "k": "د",
+     "t": "أكبر من 0.5 eV"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\phi = \\frac{12400}{3000} - 0.5 = 3.63\\ eV$ $KE' = \\frac{12400}{2000} - 3.63 = 2.57\\ eV$ أكبر من $0.5\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 88,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0032",
+   "question": "الشكل المقابل يوضح ضوء أحادي اللون يسقط بنفس الشدة على سطحين مختلفين (x، y) التردد الحرج لهما $\\frac{1}{3}$ ν، $\\frac{1}{2}$ ν على الترتيب، فأي من الأشكال البيانية التالية يمثل نسب طاقة الحركة للإلكترونات المنبعثة من السطحين؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$KE = h\\nu - h\\nu_c$ $KE_x = h\\nu\\left(1-\\frac{1}{3}\\right) = \\frac{2}{3}h\\nu$ $KE_y = h\\nu\\left(1-\\frac{1}{2}\\right) = \\frac{1}{2}h\\nu$ $\\frac{KE_x}{KE_y} = \\frac{4}{3}$",
+   "figure": "figs/ph/25/PH-L25-0032.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 89,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0033",
+   "question": "في تجربتين مختلفتين لدراسة الظاهرة الكهروضوئية سقطت على سطحين من نفس الفلز حزمتين من الأشعة الكهرومغناطيسية ترددهما $4 \\times 10^{15}$ Hz، $6 \\times 10^{15}$ Hz فكانت النسبة بين أقصى طاقة حركة للإلكترونات المنطلقة في التجربتين على الترتيب هي 1 : 3، فإن التردد الحرج لهذا السطح يكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$10^{15}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$3 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$4 \\times 10^{15}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{KE_1}{KE_2} = \\frac{6\\times10^{15}-\\nu_0}{4\\times10^{15}-\\nu_0} = 3$ $6\\times10^{15} - \\nu_0 = 12\\times10^{15} - 3\\nu_0$ $\\nu_0 = 3\\times10^{15}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 93,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0034",
+   "question": "الجدول المقابل يوضح شدة الإشعاع والتردد لثلاثة أطياف (A، B، C) استُخدم كل منها على حدة لإضاءة سطح معدني دالة الشغل له $3.056 \\times 10^{-19}$ J، فأي من هذه الأطياف (A، B، C) يمكنه تحرير أكبر عدد من الإلكترونات في الثانية الواحدة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "A"
+    },
+    {
+     "k": "ب",
+     "t": "B"
+    },
+    {
+     "k": "ج",
+     "t": "C"
+    },
+    {
+     "k": "د",
+     "t": "B، C معًا"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\nu_0 = \\frac{3.056\\times10^{-19}}{6.625\\times10^{-34}} = 4.6\\times10^{14}\\ Hz$ الطيف A تردده أقل من الحرج فلا يحرر B و C يحرران، وعدد الإلكترونات يتناسب مع الشدة فالطيف B (الشدة المتوسطة) أكبر عددًا من C",
+   "figure": "figs/ph/25/PH-L25-0034.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 94,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0035",
+   "question": "الشكل المقابل يوضح حدوث الظاهرة الكهروضوئية لسطح معدن معين دالة الشغل له $\\frac{1}{2}$ hν، أي من الأشكال التالية يعبر عن سطح من نفس المعدن؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\phi = \\frac{1}{2}h\\nu$ $KE = h\\nu - \\frac{1}{2}h\\nu = \\frac{1}{2}h\\nu$ عند $2\\nu$: $KE' = 2h\\nu - \\frac{1}{2}h\\nu = \\frac{3}{2}h\\nu = 3KE$",
+   "figure": "figs/ph/25/PH-L25-0035.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 95,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0036",
+   "question": "سقط ضوء على سطح معدن دالة الشغل له 3 eV، فإن: (1) أقل تردد للضوء يؤدي إلى انبعاث الإلكترونات الكهروضوئية يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4.5 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$1.21 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$7.25 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$4.5 \\times 10^{14}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\nu_0 = \\frac{\\phi}{h} = \\frac{3\\times1.6\\times10^{-19}}{6.625\\times10^{-34}} = 7.25\\times10^{14}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 96,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0037",
+   "question": "سقط ضوء على سطح معدن دالة الشغل له 3 eV، فإن: (2) أكبر طول موجي للضوء يؤدي إلى انبعاث الإلكترونات الكهروضوئية هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.07 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$4.14 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$6.67 \\times 10^{-8}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$1.07 \\times 10^{-8}$ m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda_{max} = \\frac{hc}{\\phi} = \\frac{12400}{3} \\approx 4140\\ \\mathring{A}$ $= 4.14\\times10^{-7}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 97,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0038",
+   "question": "سقط ضوء على سطح معدن دالة الشغل له 3 eV، فإن: (3) تردد الضوء الذي يؤدي إلى انبعاث إلكترونات كهروضوئية طاقة حركتها العظمى 2 eV هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$3.03 \\times 10^{14}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$1.21 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$2.71 \\times 10^{15}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$E = \\phi + KE = 3 + 2 = 5\\ eV$ $\\nu = \\frac{5\\times1.6\\times10^{-19}}{6.625\\times10^{-34}} = 1.21\\times10^{15}\\ Hz$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 98,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0039",
+   "question": "في الأشكال الآتية انبعثت إلكترونات لها نفس طاقة الحركة العظمى من سطح كل فلز، أي من هذه الفلزات تكون دالة الشغل لسطحها أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فلز X"
+    },
+    {
+     "k": "ب",
+     "t": "فلز Y"
+    },
+    {
+     "k": "ج",
+     "t": "فلز Z"
+    },
+    {
+     "k": "د",
+     "t": "فلز M"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\phi = E_{photon} - KE$ مع نفس $KE$ فأكبر دالة شغل لأعلى طاقة فوتون (الأزرق) وهو الفلز Y",
+   "figure": "figs/ph/25/PH-L25-0039.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 101,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0040",
+   "question": "سقط ضوء أحادي اللون طوله الموجي λ على سطح معدن فكانت طاقة الحركة للإلكترونات المنبعثة $1.6 \\times 10^{-19}$ J وعندما سقط ضوء آخر أحادي اللون طوله الموجي $\\frac{\\lambda}{2}$ على نفس السطح كانت طاقة الحركة للإلكترونات المنبعثة $6.4 \\times 10^{-19}$ J، فإن دالة الشغل لهذا السطح تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.2 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$1.6 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$2.4 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$3.2 \\times 10^{-19}$ J"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$KE_1 = E - \\phi = 1.6\\times10^{-19}$ $KE_2 = 2E - \\phi = 6.4\\times10^{-19}$ بالطرح $E = 4.8\\times10^{-19}\\ J$ $\\phi = 4.8 - 1.6 = 3.2\\times10^{-19}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 102,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0041",
+   "question": "عند زيادة تردد الفوتونات الساقطة على سطح المعدن في الخلية الكهروضوئية بنسبة 20% تزداد طاقة حركة الإلكترونات المنبعثة من سطح المعدن من 0.5 eV إلى 0.8 eV، فتكون دالة الشغل لهذا المعدن هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$6.4 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$4.8 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$3.2 \\times 10^{-19}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$1.6 \\times 10^{-19}$ J"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$E - \\phi = 0.5$ و $1.2E - \\phi = 0.8$ بالطرح: $0.2E = 0.3 \\Rightarrow E = 1.5\\ eV$ $\\phi = 1.5 - 0.5 = 1\\ eV = 1.6\\times10^{-19}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 103,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0042",
+   "question": "فى الشكل المقابل عند سقوط أحد الأطوال الموجية للضوء الأخضر على سطح معدن السيزيوم تحررت منه إلكترونات بالكاد، أى شكل من الأشكال الآتية تتحرر فيه الإلكترونات من سطح السيزيوم مكتسبة طاقة حركة ؟ (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الضوء الأخضر يحرر الإلكترونات بالكاد (تردده = التردد الحرج). الضوء الأزرق تردده أكبر، فتتحرر الإلكترونات بطاقة حركة.",
+   "figure": "figs/ph/25/PH-L25-0042.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0043",
+   "question": "يوضح الشكل المقابل العلاقة بين شدة التيار الكهروضوئى وشدة الضوء الساقط على مهبط ثلاث خلايا كهروضوئية من فلزات مختلفة (X ، Y ، Z)، فأى فلز يكون التردد الحرج له أكبر من تردد الضوء الساقط ؟ (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفلز (X)"
+    },
+    {
+     "k": "ب",
+     "t": "الفلز (Y)"
+    },
+    {
+     "k": "ج",
+     "t": "الفلز (Z)"
+    },
+    {
+     "k": "د",
+     "t": "جميع الفلزات"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لا ينتج تيار من الفلز (Z) مهما زادت شدة الضوء، فالتردد الحرج له أكبر من تردد الضوء الساقط.",
+   "figure": "figs/ph/25/PH-L25-0043.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0044",
+   "question": "يمثل الشكل البيانى العلاقة بين طاقة حركة الإلكترونات المنطلقة من أسطح أربعة معادن (A ، B ، C ، D) وتردد الضوء الساقط على سطح كل منها، أى الترددات يسمح بانبعاث إلكترونات من سطحى المعدنين (A ، B) فقط ولا يسمح بانبعاث إلكترونات من سطحى المعدنين (C ، D) ؟ (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\upsilon_3$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\upsilon_5$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\upsilon_2$"
+    },
+    {
+     "k": "د",
+     "t": "$\\upsilon_4$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التردد الحرج للمعدن B بين $\\upsilon_2$ و $\\upsilon_3$ وللمعدن C بين $\\upsilon_3$ و $\\upsilon_4$ فالتردد $\\upsilon_3$ يحرر الإلكترونات من A و B فقط.",
+   "figure": "figs/ph/25/PH-L25-0044.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0045",
+   "question": "يوضح الشكل سطحًا معدنيًا X التردد الحرج لمعدنه يساوى $\\upsilon_c$، تم إسقاط فوتون عليه تردده $(\\upsilon_1 = 2\\upsilon_c)$ فتحرر الإلكترون بطاقة حركية عظمى قدرها $(KE)_1$، عند استبدال الفوتون بآخر تردده $(\\upsilon_2 = 4\\upsilon_c)$ تحرر الإلكترون بطاقة حركية عظمى قدرها $(KE)_2$، فإن النسبة $\\frac{(KE)_1}{(KE)_2}$ = .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{1}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{1}{4}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{8}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$KE = h\\upsilon - h\\upsilon_c$ $(KE)_1 = h\\upsilon_c$ ، $(KE)_2 = 3h\\upsilon_c$ $\\frac{(KE)_1}{(KE)_2} = \\frac{1}{3}$",
+   "figure": "figs/ph/25/PH-L25-0045.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0046",
+   "question": "سطح معدنى دالة الشغل لمعدنه $(E_w)$، أُسقط عليه فوتون طاقته $(E_1)$ والتى تساوى ثلاثة أمثال دالة الشغل للمعدن فتحرر الإلكترون بسرعة (v)، وعند استبدال الفوتون الأول بآخر طاقته $(E_2)$ والتى تساوى سبعة أمثال دالة الشغل للمعدن، فإن الإلكترون سيتحرر بسرعة .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\sqrt{3}\\ v$"
+    },
+    {
+     "k": "ب",
+     "t": "$3\\ v$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\sqrt{6}\\ v$"
+    },
+    {
+     "k": "د",
+     "t": "$6\\ v$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$KE = E - E_w$ $\\frac{1}{2}mv^2 = 2E_w$ و $\\frac{1}{2}mv'^2 = 6E_w$ $v' = \\sqrt{3}\\ v$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0047",
+   "question": "سقط إشعاع كهرومغناطيسى على ثلاثة أسطح من معادن مختلفة A ، B ، C، فتحرر من سطح كل منها إلكترونات كهروضوئية، فإذا كان ترتيب دالة الشغل لهذه المعادن $(E_w)_C > (E_w)_B > (E_w)_A$، أى من الاختيارات التالية يعبر عن الترتيب الصحيح للقيمة العظمى لطاقة حركة الإلكترونات الكهروضوئية ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$(KE)_B < (KE)_A < (KE)_C$"
+    },
+    {
+     "k": "ب",
+     "t": "$(KE)_C < (KE)_B < (KE)_A$"
+    },
+    {
+     "k": "ج",
+     "t": "$(KE)_A < (KE)_C < (KE)_B$"
+    },
+    {
+     "k": "د",
+     "t": "$(KE)_C < (KE)_A < (KE)_B$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "نفس الإشعاع، و $KE = E - E_w$ فكلما زادت دالة الشغل قلت طاقة الحركة : $(KE)_C < (KE)_B < (KE)_A$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0048",
+   "question": "الشكل المقابل يمثل مخطط طاقة ربط الإلكترونات فى سطح معدن، فإن دالة الشغل لسطح المعدن تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2.5 eV"
+    },
+    {
+     "k": "ب",
+     "t": "3 eV"
+    },
+    {
+     "k": "ج",
+     "t": "3.5 eV"
+    },
+    {
+     "k": "د",
+     "t": "4 eV"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "دالة الشغل = أقل طاقة لتحرير إلكترون = طاقة ربط أعلى مستوى = 2.5 eV",
+   "figure": "figs/ph/25/PH-L25-0048.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0050",
+   "question": "الشكل يوضح التأثير الكهروضوئى فى حالتين (X ، Y)، فى الحالة (X) يسقط ضوء أزرق خافت على السطح المعدنى، وفى الحالة (Y) يسقط ضوء أحمر عالى الشدة على نفس السطح المعدنى، بفرض انبعاث إلكترونات من السطح المعدنى فى الحالتين، قارن بين الإلكترونات الكهروضوئية المنبعثة فى الحالتين (من حيث : السرعة القصوى لانبعاثها - معدل انبعاثها). (دور أول ٢٥)",
+   "options": [],
+   "answer": "-1",
+   "explanation": "",
+   "figure": "figs/ph/25/PH-L25-0050.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0051",
+   "question": "فى الشكل دائرة خلية كهروضوئية تسقط عليها حزمة من ضوء أحادى اللون، يسجل الأميتر قراءة تدل على وجود تيار كهروضوئى ضعيف الشدة بالدائرة، لزيادة شدة التيار الكهروضوئى بالدائرة، ما الإجراء اللازم تنفيذه بالنسبة : (دور ثانٍ ٢٥) (١) لطريقة توصيل البطارية بالدائرة ؟ (٢) لخصائص الضوء الساقط على الخلية ؟",
+   "options": [],
+   "answer": "-1",
+   "explanation": "",
+   "figure": "figs/ph/25/PH-L25-0051.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L25-0052",
+   "question": "يوضح الشكل البيانى العلاقة بين أقصى طاقة حركة للإلكترونات الكهروضوئية المنبعثة من معدنين مختلفين (X) و(Y) وتردد الضوء الساقط عليهما فى الخلية الكهروضوئية كل على حدة، أى الاختيارات الآتية تعبر بشكل صحيح عن العلاقة بين دالتى الشغل للمعدنين، وأقصى طاقة حركة للإلكترونات الكهروضوئية المنبعثة من المعدنين عند تردد معين على الترتيب ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$(E_W)_Y > (E_W)_X$ ، $(K.E_{max})_X > (K.E_{max})_Y$"
+    },
+    {
+     "k": "ب",
+     "t": "$(E_W)_Y < (E_W)_X$ ، $(K.E_{max})_X < (K.E_{max})_Y$"
+    },
+    {
+     "k": "ج",
+     "t": "$(E_W)_Y < (E_W)_X$ ، $(K.E_{max})_X > (K.E_{max})_Y$"
+    },
+    {
+     "k": "د",
+     "t": "$(E_W)_Y > (E_W)_X$ ، $(K.E_{max})_X < (K.E_{max})_Y$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التردد الحرج للمعدن Y أكبر فدالة شغله أكبر : $E_W = h\\upsilon_c$ عند نفس التردد : $K.E_{max} = h\\upsilon - E_W$ فتكون أقصى طاقة حركة لإلكترونات X أكبر.",
+   "figure": "figs/ph/25/PH-L25-0052.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:كهروضوئية",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

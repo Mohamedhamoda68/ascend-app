@@ -1,157 +1,1982 @@
 {
  "lesson": "8-1",
- "title": "الدرس الأول: أشباه الموصلات النقية والمطعمة",
+ "title": "أشباه الموصلات النقية والمطعمة",
  "chapter": 8,
+ "archive_lesson_no": 37,
  "questions": [
   {
-   "n": 1,
-   "text": "إذا علمت أن تركيز الإلكترونات الحرة فى بلورة الجرمانيوم النقية فى حالة الاتزان الديناميكى الحرارى يساوى 2 × 10⁸ cm⁻³، فإن تركيز الفجوات المتوقع..........",
+   "id": "PH-L37-0001",
+   "question": "بلورة السيليكون أو الجرمانيوم النقية تصبح عازلة تمامًا للكهرباء عند درجة حرارة ..........",
    "options": [
-    "أكبر من 2 × 10⁸ cm⁻³",
-    "يساوى 2 × 10⁸ cm⁻³",
-    "أقل من 2 × 10⁸ cm⁻³",
-    "يساوى صفرًا"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور أول 2021 — سؤال 47",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "بفرض خفض درجة حرارة بلورة سيليكون (Si) نقية وسلك من النحاس إلى درجة الصفر المطلق (0 K)، فإن التوصيلية الكهربية..........",
-   "options": [
-    "تنعدم للسيليكون وتزداد للنحاس",
-    "تنعدم لكل من السيليكون والنحاس",
-    "تزداد لكل من السيليكون والنحاس",
-    "تزداد للسيليكون وتنعدم للنحاس"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2021 — سؤال 47",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "عند تبريد بلورة الجرمانيوم (Ge) النقية إلى درجة الصفر المئوى (0°C)، فإن التوصيلية الكهربية لها..........",
-   "options": [
-    "تزداد",
-    "تقل",
-    "تنعدم",
-    "لا تتغير"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "امتحان تجريبي يونيو 2021 — سؤال 47",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "إذا كان تركيز الفجوات فى بلورة شبه موصل نقى 10¹¹ cm⁻³، ثم طُعمت بشوائب من نوع واحد فأصبح تركيز الفجوات 10⁹ cm⁻³، فأى الاختيارات التالية صحيح ؟",
-   "options": [
-    "تركيز الإلكترونات 10² cm⁻³، الشوائب: فوسفور",
-    "تركيز الإلكترونات 10² cm⁻³، الشوائب: ألومنيوم",
-    "تركيز الإلكترونات 10¹³ cm⁻³، الشوائب: بورون",
-    "تركيز الإلكترونات 10¹³ cm⁻³، الشوائب: أنتيمون"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2024 — سؤال 43",
-   "diff": null
-  },
-  {
-   "n": 5,
-   "text": "فى بلورة شبه موصل نقى، كان تركيز الإلكترونات الحرة أو الفجوات بها 1.5 × 10¹² cm⁻³، عند إضافة ذرات شائبة خماسية التكافؤ بتركيز 2 × 10¹³ cm⁻³، وذرات شائبة ثلاثية التكافؤ بتركيز 1 × 10¹³ cm⁻³، فإن..........",
-   "options": [
-    "البلورة من النوع الموجب (p)، تركيز الفجوات 1 × 10¹³ cm⁻³",
-    "البلورة من النوع الموجب (p)، تركيز الفجوات 2.25 × 10¹¹ cm⁻³",
-    "البلورة من النوع السالب (n)، تركيز الفجوات 1 × 10¹³ cm⁻³",
-    "البلورة من النوع السالب (n)، تركيز الفجوات 2.25 × 10¹¹ cm⁻³"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "النموذج الاسترشادي 2026 — سؤال 42",
-   "diff": null
-  },
-  {
-   "n": 6,
-   "text": "التطعيم بذرة فوسفور خماسية التكافؤ يعطي شبه موصل من:",
-   "options": [
-    "النوع p",
-    "النوع n",
-    "شبه موصل نقي",
-    "عازل تام"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 01 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 7,
-   "text": "في شبه موصل نقي عند ارتفاع درجة الحرارة:",
-   "options": [
-    "تقل الموصلية",
-    "تثبت الموصلية كما هي",
-    "تنعدم الفجوات",
-    "تزداد الإلكترونات والفجوات بالتساوي"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 01 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 8,
-   "text": "شبه موصل من النوع n زاد فيه تركيز الشائبة المانحة زيادة كبيرة ،فإن تركيز الفجوات:",
-   "options": [
-    "يقل بازدياد التطعيم",
-    "يزداد بازدياد التطعيم",
-    "يساوي تركيز الإلكترونات",
-    "يصبح صفرًا تمامًا"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 01 — سؤال 3 — ص1",
-   "diff": null
-  },
-  {
-   "n": 9,
-   "text": "الشوائب القابلة التي تعطي النوع p تكون من عنصر:",
-   "options": [
-    "خماسي التكافؤ",
-    "رباعي التكافؤ",
-    "ثلاثي التكافؤ",
-    "ثماني التكافؤ"
+    {
+     "k": "أ",
+     "t": "0°C"
+    },
+    {
+     "k": "ب",
+     "t": "273°C"
+    },
+    {
+     "k": "ج",
+     "t": "−273°C"
+    },
+    {
+     "k": "د",
+     "t": "273 K"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 01 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "عند الصفر المطلق تنعدم الإلكترونات الحرة فتصبح البلورة النقية عازلة تمامًا $0\\ K = -273\\ ^\\circ C$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 10,
-   "text": "ذرة الشائبة الثلاثية التكافؤ داخل بلورة السيليكون تتحول إلى أيون:",
+   "id": "PH-L37-0002",
+   "question": "الشكل المقابل يوضح جزء من بلورة سيليكون نقية عند درجة حرارة الغرفة بها رابطة تساهمية غير مكتملة بين الذرة (X) والذرة (Y) وذلك لأن أحد إلكتروني الرابطة ..........",
    "options": [
-    "موجب",
-    "سالب",
-    "متعادل",
-    "لا تتأين إطلاقًا"
+    {
+     "k": "أ",
+     "t": "تنافر مع الإلكترون الآخر في الرابطة"
+    },
+    {
+     "k": "ب",
+     "t": "اكتسب طاقة من الوسط المحيط تكفي لتحرره"
+    },
+    {
+     "k": "ج",
+     "t": "انتقل إلى مستوى طاقة داخلي في الذرة (X)"
+    },
+    {
+     "k": "د",
+     "t": "اكتسبته الذرة (Y)"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الثامن — الدرس 01 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "الإلكترون اكتسب طاقة من الوسط تكفي لكسر الرابطة فتحرر وتكونت فجوة",
+   "figure": "figs/ph/37/PH-L37-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0003",
+   "question": "شريحة من النحاس وبلورة من الجرمانيوم تم تبريدهما من 300 K إلى 200 K، فإن المقاومة الكهربية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد لكل منهما"
+    },
+    {
+     "k": "ب",
+     "t": "تقل لكل منهما"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد لشريحة النحاس بينما تقل لبلورة الجرمانيوم"
+    },
+    {
+     "k": "د",
+     "t": "تقل لشريحة النحاس بينما تزداد لبلورة الجرمانيوم"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مقاومة النحاس تقل بالتبريد مقاومة شبه الموصل (الجرمانيوم) تزداد بالتبريد لأن إلكتروناته الحرة تقل",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0004",
+   "question": "في بلورة شبه موصل نقية عند درجة حرارة 25°C يكون تركيز الإلكترونات الحرة = تركيز الفجوات = $n_i$، أي من الأشكال البيانية الآتية يمثل تركيز الإلكترونات الحرة (n) وتركيز الفجوات (p) عند درجة حرارة 50°C؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في البلورة النقية تركيز الإلكترونات يساوي تركيز الفجوات دائمًا ورفع الحرارة يزيدهما معًا فيصبحان أكبر من $n_i$",
+   "figure": "figs/ph/37/PH-L37-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0005",
+   "question": "بلورتي سيليكون نقيتين A، B عند درجتي حرارة $t_1$، $t_2$ على الترتيب (حيث $t_2 > t_1$)، فإن العلاقة الرياضية التي تعبر عن تركيز الإلكترونات الحرة (n) وتركيز الفجوات (p) في البلورتين هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$n_A + n_B = p_A + p_B$"
+    },
+    {
+     "k": "ب",
+     "t": "$n_A + p_A = n_B + p_B$"
+    },
+    {
+     "k": "ج",
+     "t": "$n_A \\times p_A = n_B \\times p_B$"
+    },
+    {
+     "k": "د",
+     "t": "$n_B - n_A > p_B - p_A$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "في كل بلورة نقية $n_A = p_A$ $n_B = p_B$ $n_A + n_B = p_A + p_B$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0006",
+   "question": "ثلاث بلورات سيليكون نقية x، y، z، البلورة (x) في حالة اتزان ديناميكي حراري، والبلورة (y) يتم رفع درجة حرارتها، والبلورة (z) يتم خفض درجة حرارتها، فأي البلورات: (1) تحتوي على حاملات شحنة موجبة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البلورة (x)"
+    },
+    {
+     "k": "ب",
+     "t": "البلورة (y)"
+    },
+    {
+     "k": "ج",
+     "t": "البلورة (z)"
+    },
+    {
+     "k": "د",
+     "t": "البلورات الثلاث"
+    }
+   ],
+   "answer": "د",
+   "explanation": "كل البلورات النقية فيها فجوات (حاملات موجبة) وإلكترونات حرة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0007",
+   "question": "ثلاث بلورات سيليكون نقية x، y، z، البلورة (x) في حالة اتزان ديناميكي حراري، والبلورة (y) يتم رفع درجة حرارتها، والبلورة (z) يتم خفض درجة حرارتها، فأي البلورات: (2) يتزايد بها تركيز حاملات الشحنة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البلورة (x)"
+    },
+    {
+     "k": "ب",
+     "t": "البلورة (y)"
+    },
+    {
+     "k": "ج",
+     "t": "البلورة (z)"
+    },
+    {
+     "k": "د",
+     "t": "البلورات الثلاث"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "رفع الحرارة يزيد تركيز حاملات الشحنة في البلورة (y)",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0008",
+   "question": "ثلاث بلورات سيليكون نقية x، y، z، البلورة (x) في حالة اتزان ديناميكي حراري، والبلورة (y) يتم رفع درجة حرارتها، والبلورة (z) يتم خفض درجة حرارتها، فأي البلورات: (3) تتزايد مقاومتها النوعية؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البلورة (x)"
+    },
+    {
+     "k": "ب",
+     "t": "البلورة (y)"
+    },
+    {
+     "k": "ج",
+     "t": "البلورة (z)"
+    },
+    {
+     "k": "د",
+     "t": "البلورات الثلاث"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "خفض الحرارة يقلل الحاملات فتزداد المقاومة النوعية للبلورة (z)",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0009",
+   "question": "العنصر الذي تُطعم به بلورة السيليكون فتتحول إلى شبه موصل من النوع (n) هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البورون (ثلاثي التكافؤ)"
+    },
+    {
+     "k": "ب",
+     "t": "الأنتيمون (خماسي التكافؤ)"
+    },
+    {
+     "k": "ج",
+     "t": "النيكل (ثنائي التكافؤ)"
+    },
+    {
+     "k": "د",
+     "t": "الألومنيوم (ثلاثي التكافؤ)"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الأنتيمون خماسي التكافؤ فيعطي بلورة من النوع n",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0010",
+   "question": "عند زيادة نسبة الشوائب الثلاثية في بلورة شبه موصل p-type، فإن التوصيلية الكهربية للبلورة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة الشوائب الثلاثية تزيد عدد الفجوات فتزداد التوصيلية",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0011",
+   "question": "بلورة شبه موصل p-type تركيز الفجوات بها X، عند إضافة شوائب خماسية إلى البلورة بتركيز $\\frac{1}{2}$ X، فإن التوصيلية الكهربية لها ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تظل دون تغيير"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الشوائب الخماسية تعطي إلكترونات تتحد مع الفجوات فتقل الفجوات من $X$ إلى $\\frac{X}{2}$ وتقل التوصيلية",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0012",
+   "question": "حاملات الشحنة السائدة في البلورة (p-type) هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الإلكترونات الحرة"
+    },
+    {
+     "k": "ب",
+     "t": "الفجوات"
+    },
+    {
+     "k": "ج",
+     "t": "الأيونات الموجبة"
+    },
+    {
+     "k": "د",
+     "t": "الأيونات السالبة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الحاملات السائدة في البلورة p-type هي الفجوات",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0013",
+   "question": "بلورة سيليكون مُطعمة بذرات من عنصر خماسي التكافؤ، فعند الاتزان تكون النسبة بين تركيز الفجوات وتركيز الإلكترونات الحرة على الترتيب ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أقل من الواحد"
+    },
+    {
+     "k": "ب",
+     "t": "أكبر من الواحد"
+    },
+    {
+     "k": "ج",
+     "t": "تساوي الواحد"
+    },
+    {
+     "k": "د",
+     "t": "المعلومات غير كافية لتحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "في البلورة n-type الإلكترونات أكثر من الفجوات فالنسبة بين تركيز الفجوات وتركيز الإلكترونات أقل من الواحد",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0014",
+   "question": "بلورة شبه الموصل من النوع n تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "سالبة الشحنة"
+    },
+    {
+     "k": "ب",
+     "t": "متعادلة كهربيًا"
+    },
+    {
+     "k": "ج",
+     "t": "موجبة الشحنة"
+    },
+    {
+     "k": "د",
+     "t": "عازلة كهربيًا"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بلورة n-type متعادلة كهربيًا لأن عدد البروتونات يساوي عدد الإلكترونات",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0015",
+   "question": "في بلورة شبه الموصل غير النقي إذا كان تركيزا الإلكترونات الحرة والفجوات هما n، p على الترتيب، فمن المؤكد أن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "n > p"
+    },
+    {
+     "k": "ب",
+     "t": "n < p"
+    },
+    {
+     "k": "ج",
+     "t": "n = p"
+    },
+    {
+     "k": "د",
+     "t": "n ≠ p"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في البلورة غير النقية يختلف تركيز الإلكترونات عن تركيز الفجوات $n \\neq p$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0016",
+   "question": "الشكل المقابل يوضح إلكترونات مستوى الطاقة الأخير لعنصر $_{49}X$، فإذا طُعمت بلورة شبه موصل نقي بذرات هذا العنصر فإن البلورة الناتجة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "n، ومتعادلة الشحنة"
+    },
+    {
+     "k": "ب",
+     "t": "p، وموجبة الشحنة"
+    },
+    {
+     "k": "ج",
+     "t": "p، ومتعادلة الشحنة"
+    },
+    {
+     "k": "د",
+     "t": "n، وسالبة الشحنة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "العنصر له 3 إلكترونات في مستواه الأخير فهو ثلاثي التكافؤ فالبلورة p-type: الفجوات هي السائدة والبلورة متعادلة",
+   "figure": "figs/ph/37/PH-L37-0016.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0017",
+   "question": "الشكل البياني الذي يمثل العلاقة بين تركيز الإلكترونات الحرة (n) وتركيز الفجوات (p) في بلورة السيليكون النقية عند رفع درجة حرارتها هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "في البلورة النقية $n = p$ فالعلاقة خط مستقيم يمر بنقطة الأصل",
+   "figure": "figs/ph/37/PH-L37-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0018",
+   "question": "أي من الدوائر الآتية تكون المقاومة الكهربية لمرور التيار الكهربي بها أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المقاومة أكبر ما يمكن في البلورة النقية عند أقل درجة حرارة 200 K",
+   "figure": "figs/ph/37/PH-L37-0018.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0019",
+   "question": "بلورتان نقيتان a، b من السيليكون عند درجتي حرارة مختلفتين حيث $(t_b < t_a)$ تم تطعيمهما بذرات من الفوسفور، والشكل البياني المقابل يمثل العلاقة بين تركيز الفجوات (p) بالبلورة غير النقية ومقلوب تركيز الإلكترونات الحرة $\\left(\\frac{1}{n}\\right)$ بها، فإن النسبة بين تركيزي الفجوات في البلورتين النقيتين قبل التطعيم $\\left(\\frac{p_a}{p_b}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3"
+    },
+    {
+     "k": "ب",
+     "t": "$\\sqrt{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{\\sqrt{3}}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "في البلورة النقية قبل التطعيم: $p = n_i$ بعد التطعيم: $p = n_i^2 \\cdot \\frac{1}{n}$ الميل يساوي $n_i^2$ $\\frac{n_{ia}^2}{n_{ib}^2} = \\frac{\\tan 60^\\circ}{\\tan 30^\\circ} = 3$ $\\frac{p_a}{p_b} = \\frac{n_{ia}}{n_{ib}} = \\sqrt{3}$",
+   "figure": "figs/ph/37/PH-L37-0019.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0020",
+   "question": "بلورة شبه موصل نقية يتم تطعيمها بذرات من الفوسفور، والشكل البياني المقابل يمثل العلاقة بين تركيز الفجوات (p) بالبلورة وتركيز الإلكترونات الحرة (n) بها، فإن: (1) تركيز الإلكترونات الحرة في بلورة شبه الموصل النقية يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$10^{10}$ $cm^{-3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$10^{11}$ $cm^{-3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$10^{12}$ $cm^{-3}$"
+    },
+    {
+     "k": "د",
+     "t": "$10^{22}$ $cm^{-3}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$n_i^2 = n\\,p = 10^{12} \\times 10^{10} = 10^{22}$ $n_i = 10^{11}\\ cm^{-3}$",
+   "figure": "figs/ph/37/PH-L37-0020.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0021",
+   "question": "بلورة شبه موصل نقية يتم تطعيمها بذرات من الفوسفور، والشكل البياني المقابل يمثل العلاقة بين تركيز الفجوات (p) بالبلورة وتركيز الإلكترونات الحرة (n) بها، فإن: (2) قيمة (x) على الشكل تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5 \\times 10^{12}$ $cm^{-3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$2 \\times 10^{12}$ $cm^{-3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$2.5 \\times 10^{12}$ $cm^{-3}$"
+    },
+    {
+     "k": "د",
+     "t": "$3 \\times 10^{12}$ $cm^{-3}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$n = \\frac{n_i^2}{p} = \\frac{10^{22}}{0.5\\times 10^{10}}$ $x = 2\\times 10^{12}\\ cm^{-3}$",
+   "figure": "figs/ph/37/PH-L37-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0022",
+   "question": "ثلاث بلورات سيليكون نقية متماثلة a، b، c، طُعمت البلورة (b) بذرات من الألومنيوم بتركيز (X) $cm^{-3}$، وطُعمت البلورة (c) بذرات فوسفور بنفس التركيز (X) $cm^{-3}$، إذا كانت لهم نفس درجة الحرارة، فإن الترتيب الصحيح للبلورات حسب تركيز الإلكترونات الحرة في كل منها بعد التطعيم هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "a = b = c"
+    },
+    {
+     "k": "ب",
+     "t": "c > b > a"
+    },
+    {
+     "k": "ج",
+     "t": "a < b = c"
+    },
+    {
+     "k": "د",
+     "t": "c > a > b"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المطعمة بالفوسفور (c) تزيد إلكتروناتها عن $n_i$ النقية (a) إلكتروناتها تساوي $n_i$ المطعمة بالألومنيوم (b) تقل إلكتروناتها عن $n_i$ $c > a > b$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0023",
+   "question": "إذا كان تركيز الإلكترونات الحرة والفجوات في بلورة سيليكون مطعمة بشوائب من الزرنيخ هما $10^{13}$ $cm^{-3}$، $10^{9}$ $cm^{-3}$ على الترتيب، فإن تركيز كل من الإلكترونات الحرة والفجوات في بلورة السيليكون النقية يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$10^{9}$ $cm^{-3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$10^{10}$ $cm^{-3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$10^{11}$ $cm^{-3}$"
+    },
+    {
+     "k": "د",
+     "t": "$10^{13}$ $cm^{-3}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$n_i^2 = n\\,p = 10^{13} \\times 10^{9} = 10^{22}$ $n_i = 10^{11}\\ cm^{-3}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0024",
+   "question": "بلورة شبه موصل تحتوي على إلكترونات حرة تركيزها $5 \\times 10^{13}$ $cm^{-3}$ وفجوات تركيزها $8 \\times 10^{12}$ $cm^{-3}$، فتكون بلورة شبه الموصل ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "n-type"
+    },
+    {
+     "k": "ب",
+     "t": "p-type"
+    },
+    {
+     "k": "ج",
+     "t": "موجبة الشحنة"
+    },
+    {
+     "k": "د",
+     "t": "نقية"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الإلكترونات الحرة أكثر من الفجوات فالبلورة من النوع n",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0025",
+   "question": "بلورتان نقيتان متماثلتان x، y من السيليكون تركيز الإلكترونات الحرة أو الفجوات بهما $10^{12}$ $cm^{-3}$، فإذا طُعمت البلورة x بذرات الأنتيمون بتركيز $10^{14}$ $cm^{-3}$ وطُعمت البلورة y بذرات الألومنيوم بتركيز $10^{14}$ $cm^{-3}$، فإن النسبة بين تركيزي الفجوات في البلورتين $\\left(\\frac{p_x}{p_y}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$10^{-2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$10^{-4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$10^{-6}$"
+    },
+    {
+     "k": "د",
+     "t": "$10^{-8}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$p_x = \\frac{n_i^2}{N_D} = \\frac{10^{24}}{10^{14}} = 10^{10}$ $p_y \\approx N_A = 10^{14}$ $\\frac{p_x}{p_y} = 10^{-4}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0026",
+   "question": "إذا كان تركيز الإلكترونات الحرة أو الفجوات في بلورة السيليكون النقية $10^{8}$ $cm^{-3}$ وأُضيف إليها ذرات ألومنيوم بتركيز $10^{10}$ $cm^{-3}$، فإن تركيزي الفجوات والإلكترونات الحرة في هذه الحالة عند تمام تأين الذرات الشائبة على الترتيب هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفجوات: $10^{10}$ $cm^{-3}$، الإلكترونات الحرة: $10^{8}$ $cm^{-3}$"
+    },
+    {
+     "k": "ب",
+     "t": "الفجوات: $10^{8}$ $cm^{-3}$، الإلكترونات الحرة: $10^{10}$ $cm^{-3}$"
+    },
+    {
+     "k": "ج",
+     "t": "الفجوات: $10^{6}$ $cm^{-3}$، الإلكترونات الحرة: $10^{10}$ $cm^{-3}$"
+    },
+    {
+     "k": "د",
+     "t": "الفجوات: $10^{10}$ $cm^{-3}$، الإلكترونات الحرة: $10^{6}$ $cm^{-3}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الفجوات تساوي تركيز الألومنيوم $p = 10^{10}\\ cm^{-3}$ $n = \\frac{n_i^2}{p} = \\frac{(10^{8})^2}{10^{10}} = 10^{6}\\ cm^{-3}$ الترتيب المطلوب: الفجوات ثم الإلكترونات",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0027",
+   "question": "في الدائرة الموضحة، أي من الاحتمالات التالية يؤدي إلى زيادة قراءة جهاز المللي أميتر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عكس أقطاب البطارية"
+    },
+    {
+     "k": "ب",
+     "t": "عكس وضع المكون y"
+    },
+    {
+     "k": "ج",
+     "t": "زيادة درجة حرارة المكون x"
+    },
+    {
+     "k": "د",
+     "t": "زيادة درجة حرارة المكون z"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مقاومة شبه الموصل (السيليكون) تقل برفع الحرارة فيزداد التيار",
+   "figure": "figs/ph/37/PH-L37-0027.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0028",
+   "question": "الدائرة الكهربية المقابلة تتكون من عدة نبائط وأربعة مصابيح متماثلة فإن عدد المصابيح المضاءة في الدائرة هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1"
+    },
+    {
+     "k": "ب",
+     "t": "2"
+    },
+    {
+     "k": "ج",
+     "t": "3"
+    },
+    {
+     "k": "د",
+     "t": "4"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المكثف يقطع التيار المستمر فمصباح فرعه لا يضيء تضيء المصابيح الثلاثة الباقية",
+   "figure": "figs/ph/37/PH-L37-0028.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode.2b3bbebb.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0029",
+   "question": "عند تبريد بلورة الجرمانيوم (Ge) النقية إلى درجة الصفر المئوى (0°C)، فإن التوصيلية الكهربية لها .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "تنعدم"
+    },
+    {
+     "k": "د",
+     "t": "لا تتغير"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بخفض درجة الحرارة تقل الروابط المكسورة فيقل تركيز الإلكترونات الحرة والفجوات، فتقل التوصيلية.",
+   "figure": null,
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0030",
+   "question": "إذا علمت أن تركيز الإلكترونات الحرة فى بلورة الجرمانيوم النقية فى حالة الاتزان الديناميكى الحرارى يساوى $2 \\times 10^8\\ cm^{-3}$، فإن تركيز الفجوات المتوقع .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أكبر من $2 \\times 10^8\\ cm^{-3}$"
+    },
+    {
+     "k": "ب",
+     "t": "يساوى $2 \\times 10^8\\ cm^{-3}$"
+    },
+    {
+     "k": "ج",
+     "t": "أقل من $2 \\times 10^8\\ cm^{-3}$"
+    },
+    {
+     "k": "د",
+     "t": "يساوى صفرًا"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "فى البلورة النقية $n = p = n_i$ فتركيز الفجوات يساوى $2 \\times 10^8\\ cm^{-3}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0031",
+   "question": "بفرض خفض درجة حرارة بلورة سيليكون (Si) نقية وسلك من النحاس إلى درجة الصفر المطلق (0 K)، فإن التوصيلية الكهربية .......... (دور ثان ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تنعدم للسيليكون وتزداد للنحاس"
+    },
+    {
+     "k": "ب",
+     "t": "تنعدم لكل من السيليكون والنحاس"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد لكل من السيليكون والنحاس"
+    },
+    {
+     "k": "د",
+     "t": "تزداد للسيليكون وتنعدم للنحاس"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "عند 0 K لا توجد إلكترونات حرة ولا فجوات فى السيليكون فتنعدم توصيليته. أما النحاس فتقل مقاومته بخفض درجة الحرارة فتزداد توصيليته.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثان 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0032",
+   "question": "يوضح الجدول تركيز حاملات الشحنة لأربع عينات من نفس مادة شبه موصل نقى عند درجات حرارة مختلفة، أى الاختيارات التالية يعبر عن الترتيب الصحيح لدرجة حرارة هذه العينات ؟ (دور أول ٢٢) العينة W : $1.6 \\times 10^{16}\\ m^{-3}$ ، العينة X : $1.5 \\times 10^{11}\\ cm^{-3}$ العينة Y : $1.6 \\times 10^{15}\\ m^{-3}$ ، العينة Z : $1.5 \\times 10^{10}\\ cm^{-3}$",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$T_W > T_Y > T_X > T_Z$"
+    },
+    {
+     "k": "ب",
+     "t": "$T_X > T_W > T_Z > T_Y$"
+    },
+    {
+     "k": "ج",
+     "t": "$T_Z > T_X > T_Y > T_W$"
+    },
+    {
+     "k": "د",
+     "t": "$T_Y > T_Z > T_W > T_X$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "نوحد الوحدات : $1.6 \\times 10^{16}\\ m^{-3} = 1.6 \\times 10^{10}\\ cm^{-3}$ ، $1.6 \\times 10^{15}\\ m^{-3} = 1.6 \\times 10^9\\ cm^{-3}$ تركيز حاملات الشحنة يزداد بزيادة درجة الحرارة : $X : 1.5 \\times 10^{11}$ ثم $W : 1.6 \\times 10^{10}$ ثم $Z : 1.5 \\times 10^{10}$ ثم $Y : 1.6 \\times 10^9$ $T_X > T_W > T_Z > T_Y$",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0033",
+   "question": "فى الشكل أربع بلورات متساوية الأبعاد من السيليكون وموضح على كل منها درجة حرارتها ونوع الشائبة وتركيزها إن وجدت، فإن ترتيب البلورات حسب التوصيلية الكهربية هو .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$A > B > C > D$"
+    },
+    {
+     "k": "ب",
+     "t": "$D > C > B > A$"
+    },
+    {
+     "k": "ج",
+     "t": "$B = C = D > A$"
+    },
+    {
+     "k": "د",
+     "t": "$C = D > B > A$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التوصيلية تزداد بزيادة تركيز الشوائب وبزيادة درجة الحرارة. D (شوائب $10^{14}$) أكبر من C (شوائب $10^{12}$) أكبر من B (نقية 300 K) أكبر من A (نقية 290 K).",
+   "figure": "figs/ph/37/PH-L37-0033.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0034",
+   "question": "أى الأشكال البيانية الآتية يوضح العلاقة بين التوصيلية الكهربية لكل من بلورة شبه موصل نقى وسلك من النحاس ودرجة الحرارة المطلقة ؟ (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "توصيلية شبه الموصل النقى تزداد بارتفاع درجة الحرارة، وتوصيلية النحاس تقل بارتفاع درجة الحرارة.",
+   "figure": "figs/ph/37/PH-L37-0034.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0035",
+   "question": "بلورتان نقيتان متماثلتان من الجرمانيوم، تركيز حاملات الشحنة بكل منهما $(n = p = 10^{10}\\ cm^{-3})$، طُعمت كل منهما بذرات عنصر ما بتركيز $10^{12}\\ cm^{-3}$ للحصول على بلورتين (1) ، (2) كما بالشكل، فإن نوعى البلورتين المتكونتين ونسبتى نوعى حاملات الشحنة فيهما هما .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البلورة (1) : n-type ، البلورة (2) : p-type ، $\\frac{p_1}{p_2} = 10^4$ ، $\\frac{n_1}{n_2} = 10^{-4}$"
+    },
+    {
+     "k": "ب",
+     "t": "البلورة (1) : n-type ، البلورة (2) : p-type ، $\\frac{p_1}{p_2} = 10^{-4}$ ، $\\frac{n_1}{n_2} = 10^4$"
+    },
+    {
+     "k": "ج",
+     "t": "البلورة (1) : p-type ، البلورة (2) : n-type ، $\\frac{p_1}{p_2} = 10^4$ ، $\\frac{n_1}{n_2} = 10^{-4}$"
+    },
+    {
+     "k": "د",
+     "t": "البلورة (1) : p-type ، البلورة (2) : n-type ، $\\frac{p_1}{p_2} = 10^{-4}$ ، $\\frac{n_1}{n_2} = 10^4$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "البلورة (1) مطعمة بالأنتيمون (خماسى) : n-type ، $n_1 = 10^{12}$ ، $p_1 = \\frac{(10^{10})^2}{10^{12}} = 10^8$ البلورة (2) مطعمة بالبورون (ثلاثى) : p-type ، $p_2 = 10^{12}$ ، $n_2 = 10^8$ $\\frac{p_1}{p_2} = 10^{-4}$ ، $\\frac{n_1}{n_2} = 10^4$",
+   "figure": "figs/ph/37/PH-L37-0035.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0036",
+   "question": "إذا كان تركيز الفجوات فى بلورة شبه موصل نقى $10^{11}\\ cm^{-3}$، ثم طُعمت بشوائب من نوع واحد فأصبح تركيز الفجوات $10^9\\ cm^{-3}$، فأى الاختيارات التالية صحيح ؟ (دور ثان ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تركيز الإلكترونات $10^2\\ cm^{-3}$ ، الشوائب : فوسفور"
+    },
+    {
+     "k": "ب",
+     "t": "تركيز الإلكترونات $10^2\\ cm^{-3}$ ، الشوائب : ألومنيوم"
+    },
+    {
+     "k": "ج",
+     "t": "تركيز الإلكترونات $10^{13}\\ cm^{-3}$ ، الشوائب : بورون"
+    },
+    {
+     "k": "د",
+     "t": "تركيز الإلكترونات $10^{13}\\ cm^{-3}$ ، الشوائب : أنتيمون"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قل تركيز الفجوات فالشوائب خماسية (معطية) مثل الأنتيمون. $n = \\frac{n_i^2}{p} = \\frac{(10^{11})^2}{10^9} = 10^{13}\\ cm^{-3}$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثان 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0037",
+   "question": "العنصر الذى لا يعطى شبه موصل من النوع الموجب عندما تُطعم به بلورة السيليكون هو .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البورون $(B^{+3})$"
+    },
+    {
+     "k": "ب",
+     "t": "الأنتيمون $(Sb^{+5})$"
+    },
+    {
+     "k": "ج",
+     "t": "النيكل $(Ni^{+2})$"
+    },
+    {
+     "k": "د",
+     "t": "الألومنيوم $(Al^{+3})$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الشائبة الثلاثية (البورون والألومنيوم) تعطى النوع الموجب p أما الأنتيمون فخماسى يعطى النوع السالب n",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0038",
+   "question": "عند رفع درجة حرارة ملف من النحاس وبلورة سيليكون فإن التوصيلية الكهربية .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد للنحاس وتقل للسيليكون"
+    },
+    {
+     "k": "ب",
+     "t": "تقل للنحاس وتزداد للسيليكون"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد لكل منهما"
+    },
+    {
+     "k": "د",
+     "t": "تقل لكل منهما"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بارتفاع درجة الحرارة تزداد مقاومة النحاس فتقل توصيليته، وتزداد توصيلية السيليكون.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0039",
+   "question": "يمكن زيادة المقاومة النوعية لبلورة جرمانيوم نقية عن طريق .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إضافة شائبة خماسية"
+    },
+    {
+     "k": "ب",
+     "t": "تقليل درجة حرارتها"
+    },
+    {
+     "k": "ج",
+     "t": "تسليط أشعة ذات تردد عالى عليها"
+    },
+    {
+     "k": "د",
+     "t": "إضافة شائبة ثلاثية"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تقليل درجة حرارة شبه الموصل النقى يقلل تركيز حاملات الشحنة فتزداد مقاومته النوعية.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0040",
+   "question": "بلورتان متماثلتان A ، B لشبه موصل نقى، درجة حرارة البلورة A هى $T_1$ ، ودرجة حرارة البلورة B هى $T_2$ ، إذا كانت درجة حرارة الوسط هى $T_0$ حيث $(T_1 > T_0 > T_2)$ ، عند حدوث الاتزان الحرارى لكل من البلورتين مع الوسط، فإن التوصيلية الكهربية للبلورة A .......... والمقاومة النوعية للبلورة B .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل ، تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد ، تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد ، تقل"
+    },
+    {
+     "k": "د",
+     "t": "تقل ، تزداد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "البلورة A تبرد من $T_1$ إلى $T_0$ فتقل توصيليتها. البلورة B تسخن من $T_2$ إلى $T_0$ فتزداد توصيليتها وتقل مقاومتها النوعية.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0041",
+   "question": "بلورتان مختلفتان (x) ، (y) عند درجة حرارة معينة، تم توصيل كل منهما على حدة فى دائرة كهربية مغلقة كما هو موضح بالشكل، البلورة x لشبه موصل نقى، بينما البلورة (y) لموصل معدنى، عند زيادة الجزء المأخوذ من مقاومة الريوستات تقل قراءة المللى أميتر (mA) بكل دائرة، أى الإجراءات الآتية يمكن أن تجعل قراءة المللى أميتر تعود كما كانت ؟ (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "رفع درجة حرارة البلورة (x) ، وخفض درجة حرارة البلورة (y)"
+    },
+    {
+     "k": "ب",
+     "t": "رفع درجة حرارة البلورة (y) ، وخفض درجة حرارة البلورة (x)"
+    },
+    {
+     "k": "ج",
+     "t": "رفع درجة حرارة كلا البلورتين (x) ، (y)"
+    },
+    {
+     "k": "د",
+     "t": "خفض درجة حرارة كلا البلورتين (x) ، (y)"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لإعادة التيار نقلل مقاومة كل بلورة : شبه الموصل (x) تقل مقاومته برفع درجة حرارته، والموصل المعدنى (y) تقل مقاومته بخفض درجة حرارته.",
+   "figure": "figs/ph/37/PH-L37-0041.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L37-0042",
+   "question": "فى بلورة شبه موصل نقى، كان تركيز الإلكترونات الحرة أو الفجوات بها $1.5 \\times 10^{12}\\ cm^{-3}$، عند إضافة ذرات شائبة خماسية التكافؤ بتركيز $2 \\times 10^{13}\\ cm^{-3}$، وذرات شائبة ثلاثية التكافؤ بتركيز $1 \\times 10^{13}\\ cm^{-3}$، فإن .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البلورة من النوع الموجب (p) ، تركيز الفجوات $1 \\times 10^{13}\\ cm^{-3}$"
+    },
+    {
+     "k": "ب",
+     "t": "البلورة من النوع الموجب (p) ، تركيز الفجوات $2.25 \\times 10^{11}\\ cm^{-3}$"
+    },
+    {
+     "k": "ج",
+     "t": "البلورة من النوع السالب (n) ، تركيز الفجوات $1 \\times 10^{13}\\ cm^{-3}$"
+    },
+    {
+     "k": "د",
+     "t": "البلورة من النوع السالب (n) ، تركيز الفجوات $2.25 \\times 10^{11}\\ cm^{-3}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "صافى تركيز الشوائب المعطية $= 2 \\times 10^{13} - 1 \\times 10^{13} = 1 \\times 10^{13}\\ cm^{-3}$ فالبلورة من النوع n $p = \\frac{n_i^2}{n} = \\frac{(1.5 \\times 10^{12})^2}{10^{13}} = 2.25 \\times 10^{11}\\ cm^{-3}$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "أشباه الموصلات",
+    "file": "./questions/physics/physics_3rd_sec_ar_diode_past.74cfab46.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/electronics/"
+   },
+   "mapping_rule": "keyword:شبه موصل",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

@@ -1,97 +1,1119 @@
 {
  "lesson": "6-5",
- "title": "الدرس الخامس: طيف الأشعة السينية وتطبيقاتها",
+ "title": "طيف الأشعة السينية وتطبيقاتها",
  "chapter": 6,
+ "archive_lesson_no": 33,
  "questions": [
   {
-   "n": 1,
-   "text": "الطول الموجي للإشعاع المميز يتوقف على:",
+   "id": "PH-L33-0001",
+   "question": "يتوقف الطول الموجي للطيف المميز للأشعة السينية على ..........",
    "options": [
-    "جهد الأنبوبة",
-    "عنصر الهدف",
-    "تيار الفتيل",
-    "زمن التشغيل"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 1 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "ينتج الإشعاع المتصل في أنبوبة الأشعة السينية بسبب:",
-   "options": [
-    "قفز إلكترون من مستوى داخلي",
-    "انشطار النواة",
-    "انعكاس الأشعة عن جدار الأنبوبة",
-    "كبح الإلكترونات داخل مادة الهدف"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 2 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "يستخدم حيود الأشعة السينية في دراسة:",
-   "options": [
-    "التركيب البلوري",
-    "درجة حرارة النجوم",
-    "الجاذبية",
-    "سرعة الضوء"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 3 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "أقصر طول موجي في طيف الأشعة السينية المتصل يتوقف على:",
-   "options": [
-    "نوع عنصر الهدف",
-    "تيار الفتيل",
-    "فرق الجهد بين الفتيل والهدف",
-    "زمن التعرض"
+    {
+     "k": "أ",
+     "t": "شدة التيار المار بالفتيلة"
+    },
+    {
+     "k": "ب",
+     "t": "فرق الجهد بين الفتيلة والهدف"
+    },
+    {
+     "k": "ج",
+     "t": "نوع مادة الهدف"
+    },
+    {
+     "k": "د",
+     "t": "ضغط الهواء داخل الأنبوبة"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 4 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الطيف المميز (الخطي) يتوقف على نوع مادة الهدف لأنه ناتج من انتقالات داخل ذرات الهدف",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 74,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "المادة التي يصنع منها هدف أنبوبة الأشعة السينية عادة هي:",
+   "id": "PH-L33-0002",
+   "question": "فوتونان للأشعة السينية z، y ناتجان من أنبوبة كولدج، الفوتون z نتج عن انتقال إلكترون بين مستويين للطاقة في ذرة التنجستين كما بالشكل (1) والفوتون y نتج عن مرور إلكترون بالقرب من نواة ذرة التنجستين كما بالشكل (2)، أي الفوتونين ينتمي للطيف المستمر للأشعة السينية؟",
    "options": [
-    "النحاس",
-    "التنجستن",
-    "الرصاص",
-    "الألومنيوم"
+    {
+     "k": "أ",
+     "t": "الفوتون (y)"
+    },
+    {
+     "k": "ب",
+     "t": "الفوتون (z)"
+    },
+    {
+     "k": "ج",
+     "t": "كلا الفوتونين"
+    },
+    {
+     "k": "د",
+     "t": "ليس أي من الفوتونين"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الفوتون z ناتج من انتقال بين مستويين (طيف خطي مميز) الفوتون y ناتج من تباطؤ الإلكترون قرب النواة (طيف مستمر) فالفوتون (y) للطيف المستمر",
+   "figure": "figs/ph/33/PH-L33-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 75,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0003",
+   "question": "الشكل المقابل يمثل العلاقة بين الطول الموجي (λ) لأشعة X المتولدة من أنبوبة كولدج وشدتها، فإذا زاد فرق الجهد بين الفتيلة والهدف تقل قيمة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda_1$ فقط"
+    },
+    {
+     "k": "ب",
+     "t": "$\\lambda_2$ فقط"
+    },
+    {
+     "k": "ج",
+     "t": "كل من $\\lambda_1$ و $\\lambda_2$"
+    },
+    {
+     "k": "د",
+     "t": "ليس أي من $\\lambda_1$ و $\\lambda_2$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة فرق الجهد تقلل $\\lambda_{min}$ فقط ($\\lambda_1$) أما الخطوط المميزة ($\\lambda_2$) فتعتمد على مادة الهدف",
+   "figure": "figs/ph/33/PH-L33-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 80,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0004",
+   "question": "يمثل الشكل طيف الأشعة السينية المنبعث من أنبوبة كولدج، أي الأطوال الموجية ينبعث نتيجة انتقال إلكترون في ذرة الهدف من مستوى طاقة أعلى إلى مستوى قريب من النواة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الطول الموجي (m)"
+    },
+    {
+     "k": "ب",
+     "t": "الطول الموجي (o)"
+    },
+    {
+     "k": "ج",
+     "t": "الطول الموجي (n)"
+    },
+    {
+     "k": "د",
+     "t": "الطول الموجي (p)"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 5 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الخط المميز هو القمة الحادة (o) ينتج من انتقال إلكترون من مستوى أعلى إلى مستوى قريب من النواة",
+   "figure": "figs/ph/33/PH-L33-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 81,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 6,
-   "text": "تزداد شدة الأشعة السينية الخارجة من الأنبوبة عند:",
+   "id": "PH-L33-0005",
+   "question": "إذا علمت أن شدة التيار الناتج عن تيار الإلكترونات في أنبوبة كولدج 7 mA عند استخدام فرق جهد بين الفتيلة والهدف قدره 30 kV، فإن: (1) أقصى طاقة للإلكترونات التي تصطدم بالهدف يساوي ..........",
    "options": [
-    "زيادة فرق الجهد وحده",
-    "تقليل زمن التعرض",
-    "تسخين الهدف",
-    "زيادة تيار الفتيل"
+    {
+     "k": "أ",
+     "t": "$4.8 \\times 10^{-14}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$4.8 \\times 10^{-15}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$4.8 \\times 10^{-16}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$4.8 \\times 10^{-18}$ J"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$KE_{max} = eV$ $KE_{max} = 1.6\\times10^{-19}\\times30\\times10^3 = 4.8\\times10^{-15}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 94,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0006",
+   "question": "إذا علمت أن شدة التيار الناتج عن تيار الإلكترونات في أنبوبة كولدج 7 mA عند استخدام فرق جهد بين الفتيلة والهدف قدره 30 kV، فإن: (2) أقصى سرعة للإلكترون لحظة وصوله إلى الهدف هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$72.63 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$51.36 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$10.27 \\times 10^{7}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$1.1 \\times 10^{8}$ m/s"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{1}{2} m v^2 = eV$ $v = \\sqrt{\\frac{2eV}{m}} = \\sqrt{\\frac{2\\times4.8\\times10^{-15}}{9.11\\times10^{-31}}}$ $v = 10.27\\times10^7\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 95,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0007",
+   "question": "إذا علمت أن شدة التيار الناتج عن تيار الإلكترونات في أنبوبة كولدج 7 mA عند استخدام فرق جهد بين الفتيلة والهدف قدره 30 kV، فإن: (3) عدد الإلكترونات التي تصل إلى الهدف كل ثانية هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4.375 \\times 10^{13}$ electrons"
+    },
+    {
+     "k": "ب",
+     "t": "$4.375 \\times 10^{16}$ electrons"
+    },
+    {
+     "k": "ج",
+     "t": "$4.375 \\times 10^{19}$ electrons"
+    },
+    {
+     "k": "د",
+     "t": "$4.375 \\times 10^{22}$ electrons"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عدد الإلكترونات في الثانية $n = \\frac{I}{e} = \\frac{7\\times10^{-3}}{1.6\\times10^{-19}}$ $n = 4.375\\times10^{16}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 96,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0008",
+   "question": "إذا علمت أن شدة التيار الناتج عن تيار الإلكترونات في أنبوبة كولدج 7 mA عند استخدام فرق جهد بين الفتيلة والهدف قدره 30 kV، فإن: (4) أقصر طول موجي للأشعة السينية الصادرة يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "414 Å"
+    },
+    {
+     "k": "ب",
+     "t": "41.4 Å"
+    },
+    {
+     "k": "ج",
+     "t": "4.14 Å"
+    },
+    {
+     "k": "د",
+     "t": "0.414 Å"
+    }
    ],
    "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السادس — الدرس 03 — سؤال 6 — ص2 · يغطي الدرسين",
-   "diff": null
+   "explanation": "$\\lambda_{min} = \\frac{hc}{eV} = \\frac{12400}{30000}$ $\\lambda_{min} = 0.414\\ \\mathring{A}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 97,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0009",
+   "question": "الشكل المقابل يوضح صورة لليد ملتقطة بواسطة الأشعة السينية، فإن استخدام الأشعة السينية في تصوير العظام والكشف عن أماكن الكسور بها يعتمد على ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مداها الطيفي الواسع"
+    },
+    {
+     "k": "ب",
+     "t": "كبر سرعتها"
+    },
+    {
+     "k": "ج",
+     "t": "قصر طولها الموجي"
+    },
+    {
+     "k": "د",
+     "t": "طبيعتها الموجية"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأشعة السينية قصيرة الطول الموجي فتنفذ من الأنسجة وتُمتص في العظام",
+   "figure": "figs/ph/33/PH-L33-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum.32ace6ab.json",
+    "group": "أسئلة",
+    "position": 99,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0010",
+   "question": "فى أنبوبة كولدج الموضحة بالشكل لتوليد الأشعة السينية كان الهدف مصنوع من عنصر عدده الذرى 42، فلكى نحصل على أطوال موجية أكبر للطيف المميز للأشعة السينية يجب أن يتغير الهدف إلى عنصر عدده الذرى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "29"
+    },
+    {
+     "k": "ب",
+     "t": "74"
+    },
+    {
+     "k": "ج",
+     "t": "82"
+    },
+    {
+     "k": "د",
+     "t": "55"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الطول الموجى للطيف المميز يقل بزيادة العدد الذرى للهدف، فللحصول على أطوال موجية أكبر نستخدم عددًا ذريًا أقل : 29",
+   "figure": "figs/ph/33/PH-L33-0010.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0011",
+   "question": "يوضح الشكل التخطيطى بعضًا من مستويات الطاقة لعنصر التنجستين المستخدم كهدف فى أنبوبة «كولدج»، أدى اصطدام الإلكترون (x) بالإلكترون (y) إلى طرد الإلكترون (y) خارج الذرة، فما احتمالات طاقة فوتونات الطيف المميز الناتج ؟ (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "70 keV ، 69 keV"
+    },
+    {
+     "k": "ب",
+     "t": "68 keV ، 14 keV"
+    },
+    {
+     "k": "ج",
+     "t": "72 keV ، 1 keV"
+    },
+    {
+     "k": "د",
+     "t": "57 keV ، 67 keV"
+    }
+   ],
+   "answer": "د",
+   "explanation": "يُطرد الإلكترون (y) من المستوى K فينتقل إليه إلكترون من مستوى أعلى : من L : $-12 - (-69) = 57\\ keV$ ، من M : $-2 - (-69) = 67\\ keV$",
+   "figure": "figs/ph/33/PH-L33-0011.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0012",
+   "question": "الشكل المقابل يمثل العلاقة البيانية بين شدة الإشعاع والطول الموجى لطيف الأشعة السينية، فإن الطول الموجى الذى يقل بزيادة العدد الذرى لمادة الهدف هو .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda_2$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\lambda_4$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\lambda_1$"
+    },
+    {
+     "k": "د",
+     "t": "$\\lambda_3$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\lambda_2$ عند قمة حادة فهو من الطيف المميز، والطيف المميز يقل طوله الموجى بزيادة العدد الذرى للهدف. أما $\\lambda_1$ فيتوقف على فرق الجهد فقط.",
+   "figure": "figs/ph/33/PH-L33-0012.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0013",
+   "question": "الشكل البيانى المقابل يمثل العلاقة بين شدة الإشعاع والطول الموجى للأشعة السينية الصادرة من أنبوبة كولدج، فإن النسبة بين أقل تردد للطيف المميز إلى أعلى تردد للطيف المستمر تساوى .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.58"
+    },
+    {
+     "k": "ب",
+     "t": "1.75"
+    },
+    {
+     "k": "ج",
+     "t": "2"
+    },
+    {
+     "k": "د",
+     "t": "0.5"
+    }
+   ],
+   "answer": "د",
+   "explanation": "أقل تردد للطيف المميز يقابل أكبر طول موجى مميز 0.7 Å، وأعلى تردد للطيف المستمر يقابل أقل طول موجى 0.35 Å $\\frac{\\upsilon_1}{\\upsilon_2} = \\frac{0.35}{0.7} = 0.5$",
+   "figure": "figs/ph/33/PH-L33-0013.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0014",
+   "question": "الشكل المقابل يمثل العلاقة بين شدة الأشعة السينية والطول الموجى لها، فيكون الطول الموجى للأشعة السينية المميزة الذى يقابل أقصى كمية حركة لفوتوناتها .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.04 nm"
+    },
+    {
+     "k": "ب",
+     "t": "0.08 nm"
+    },
+    {
+     "k": "ج",
+     "t": "0.12 nm"
+    },
+    {
+     "k": "د",
+     "t": "0.16 nm"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$P_L = \\frac{h}{\\lambda}$ فأقصى كمية حركة تقابل أقصر طول موجى مميز : 0.08 nm",
+   "figure": "figs/ph/33/PH-L33-0014.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0015",
+   "question": "الشكل البيانى المقابل يمثل العلاقة بين شدة الإشعاع والطول الموجى لطيف الأشعة السينية، فإن الطول الموجى لطيف الأشعة السينية الذى ينتج عن انتقال الإلكترونات داخل ذرات مادة الهدف من مستوى طاقة عالٍ $(E_2)$ إلى مستوى طاقة أقل $(E_1)$ هو .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda_1$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\lambda_3$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\lambda_2$"
+    },
+    {
+     "k": "د",
+     "t": "$\\lambda_4$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الانتقال بين مستويين يعطى الطيف المميز (قمة حادة) وهو $\\lambda_3$",
+   "figure": "figs/ph/33/PH-L33-0015.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0016",
+   "question": "أقل طول موجى مميز للأشعة السينية فى الشكل المقابل مقداره .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8 nm"
+    },
+    {
+     "k": "ب",
+     "t": "10 nm"
+    },
+    {
+     "k": "ج",
+     "t": "4 nm"
+    },
+    {
+     "k": "د",
+     "t": "6 nm"
+    }
+   ],
+   "answer": "د",
+   "explanation": "القمم الحادة عند 6 nm و 10 nm، فأقل طول موجى مميز 6 nm",
+   "figure": "figs/ph/33/PH-L33-0016.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0017",
+   "question": "الشكل البيانى يوضح العلاقة بين شدة الأشعة السينية الناتجة من أنبوبة كولدج والطول الموجى لها، فعند زيادة كل من شدة تيار الفتيلة وفرق الجهد بين الآنود والكاثود فى الأنبوبة، فإن .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda_1$ : تزداد ، $\\lambda_2$ : لا تتغير ، $\\lambda_3$ : لا تتغير ، شدة الإشعاع : تقل"
+    },
+    {
+     "k": "ب",
+     "t": "$\\lambda_1$ : تقل ، $\\lambda_2$ : تزداد ، $\\lambda_3$ : لا تتغير ، شدة الإشعاع : لا تتغير"
+    },
+    {
+     "k": "ج",
+     "t": "$\\lambda_1$ : تقل ، $\\lambda_2$ : لا تتغير ، $\\lambda_3$ : لا تتغير ، شدة الإشعاع : تزداد"
+    },
+    {
+     "k": "د",
+     "t": "$\\lambda_1$ : تزداد ، $\\lambda_2$ : لا تتغير ، $\\lambda_3$ : لا تتغير ، شدة الإشعاع : تزداد"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "زيادة فرق الجهد تقلل $\\lambda_1$ (أقل طول موجى)، والطيف المميز $\\lambda_2$ ، $\\lambda_3$ لا يتغير. وزيادة تيار الفتيلة وفرق الجهد تزيد شدة الإشعاع.",
+   "figure": "figs/ph/33/PH-L33-0017.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0018",
+   "question": "الأساس العلمى لاستخدام الأشعة السينية فى دراسة التركيب البلورى للمواد الصلبة يعتمد على .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قابليتها للحيود عند مرورها خلال البلورات"
+    },
+    {
+     "k": "ب",
+     "t": "شدتها"
+    },
+    {
+     "k": "ج",
+     "t": "المدى الطيفى الواسع لها"
+    },
+    {
+     "k": "د",
+     "t": "الطبيعة الكمية لها"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تعتمد دراسة التركيب البلورى على حيود الأشعة السينية عند مرورها خلال البلورات.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0019",
+   "question": "فى أنبوبة كولدج استُخدم هدف من التنجستين $W_{(74)}$ لإنتاج الأشعة السينية، فكان أحد الأطوال الموجية المميزة لأشعة إكس يساوى $1.8 \\times 10^{-11}\\ m$، إذا تم تغيير الهدف بآخر من الموليبدنيوم $Mo_{(42)}$ فإن أحد الأطوال الموجية المميزة المحتملة لأشعة إكس يساوى .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5 \\times 10^{-3}\\ nm$"
+    },
+    {
+     "k": "ب",
+     "t": "$4.9 \\times 10^{-3}\\ nm$"
+    },
+    {
+     "k": "ج",
+     "t": "$2.8 \\times 10^{-4}\\ nm$"
+    },
+    {
+     "k": "د",
+     "t": "$7.1 \\times 10^{-2}\\ nm$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الموليبدنيوم عدده الذرى أقل فطوله الموجى المميز أكبر من $1.8 \\times 10^{-11}\\ m = 1.8 \\times 10^{-2}\\ nm$ والاختيار الوحيد الأكبر $7.1 \\times 10^{-2}\\ nm$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0020",
+   "question": "الشكل (1) يمثل بيانيًا طيف الأشعة السينية المنبعث من أنبوبة كولدج، بينما الشكل (2) يمثل بعض انتقالات الإلكترونات بين مستويات الطاقة فى ذرة الهدف، أى الاختيارات التالية يعبر عن تردد مميز للأشعة السينية والانتقال المسبب له ؟ (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$5 \\times 10^{18}\\ Hz$ ، من المستوى (M) إلى المستوى (K)"
+    },
+    {
+     "k": "ب",
+     "t": "$5 \\times 10^{18}\\ Hz$ ، من المستوى (M) إلى المستوى (L)"
+    },
+    {
+     "k": "ج",
+     "t": "$5.3 \\times 10^{18}\\ Hz$ ، من المستوى (M) إلى المستوى (K)"
+    },
+    {
+     "k": "د",
+     "t": "$5.3 \\times 10^{18}\\ Hz$ ، من المستوى (M) إلى المستوى (L)"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "القمة ذات التردد الأعلى $5 \\times 10^{18}\\ Hz$ تقابل الانتقال الأكبر طاقة من M إلى K",
+   "figure": "figs/ph/33/PH-L33-0020.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0021",
+   "question": "فى أنبوبة كولدج الموضحة بالشكل المقابل كان الهدف مصنوعًا من عنصر عدده الذرى 42، فإذا أُعيدت التجربة باستخدام هدف آخر عدده الذرى 76 مع زيادة فرق الجهد بين طرفى الأنبوبة، فأى الاختيارات الآتية يمثل اختيارًا صحيحًا ؟ (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الطول الموجى للطيف المميز : يزداد ، أقل طول موجى للطيف المستمر : يزداد"
+    },
+    {
+     "k": "ب",
+     "t": "الطول الموجى للطيف المميز : يقل ، أقل طول موجى للطيف المستمر : يقل"
+    },
+    {
+     "k": "ج",
+     "t": "الطول الموجى للطيف المميز : يقل ، أقل طول موجى للطيف المستمر : يزداد"
+    },
+    {
+     "k": "د",
+     "t": "الطول الموجى للطيف المميز : يزداد ، أقل طول موجى للطيف المستمر : يقل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "زيادة العدد الذرى تقلل الطول الموجى للطيف المميز. وزيادة فرق الجهد تقلل أقل طول موجى للطيف المستمر.",
+   "figure": "figs/ph/33/PH-L33-0021.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0022",
+   "question": "يوضح الشكل البيانى المقابل العلاقة بين شدة الأشعة السينية وطاقة الفوتونات الناتجة عن أنبوبة كولدج، فإذا استُبدلت مادة الهدف بأخرى ذات عدد ذرى أقل مع ثبوت فرق الجهد بين الكاثود والآنود، أى الأشكال الآتية يمكن أن يوضح الطيف الناتج ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "بثبوت فرق الجهد تبقى أقصى طاقة للطيف المستمر كما هى. والعدد الذرى الأقل يجعل قمم الطيف المميز عند طاقات أقل (تنزاح لليسار).",
+   "figure": "figs/ph/33/PH-L33-0022.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0023",
+   "question": "الشكل البيانى يمثل العلاقة بين شدة الأشعة السينية والطول الموجى للأشعة المتولدة فى أنبوبة كولدج، أى الأطوال الموجية بالشكل يمثل الطيف المميز لمادة الهدف ؟ (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.1 Å ، 0.5 Å"
+    },
+    {
+     "k": "ب",
+     "t": "0.6 Å ، 0.5 Å"
+    },
+    {
+     "k": "ج",
+     "t": "0.1 Å ، 0.6 Å"
+    },
+    {
+     "k": "د",
+     "t": "0.6 Å ، 1 Å"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الطيف المميز هو القمم الحادة عند 0.5 Å و 0.6 Å",
+   "figure": "figs/ph/33/PH-L33-0023.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L33-0024",
+   "question": "يوضح الشكل البيانى العلاقة بين شدة الإشعاع (I) والطول الموجى (λ) لأشعة سينية منبعثة من أنبوبة كولدج، احسب : (تجريبى ٢٣) (١) أكبر طاقة للفوتونات المنطلقة. (٢) طاقة أحد الفوتونات المنطلقة فى الأشعة المميزة.",
+   "options": [],
+   "answer": "-1",
+   "explanation": "",
+   "figure": "figs/ph/33/PH-L33-0024.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الأطياف الذرية",
+    "file": "./questions/physics/physics_3rd_sec_ar_atomic_spectrum_past.8052f048.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/atomic-spectrum/"
+   },
+   "mapping_rule": "keyword:طيف مميز/تطبيقات",
+   "diff": "medium",
+   "diff_source": "auto"
   }
  ]
 }

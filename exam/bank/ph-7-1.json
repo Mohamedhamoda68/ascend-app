@@ -1,112 +1,1935 @@
 {
  "lesson": "7-1",
- "title": "الدرس الأول: الانبعاث التلقائي والمستحث وخواص الليزر",
+ "title": "الانبعاث التلقائي والمستحث وخواص الليزر",
  "chapter": 7,
+ "archive_lesson_no": 34,
  "questions": [
   {
-   "n": 1,
-   "text": "الانبعاث المستحث يحدث عند سقوط فوتون على ذرة:",
+   "id": "PH-L34-0001",
+   "question": "أي نوعي الانبعاث التلقائي أم المستحث يكون سائدًا في المصدر الضوئي الموضح بالشكل؟",
    "options": [
-    "في الحالة الأرضية",
-    "مثارة قبل انتهاء عمر مستواها",
-    "مؤينة",
-    "باردة تمامًا"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "فوتونات الليزر تتميز بأنها:",
-   "options": [
-    "عشوائية الطور",
-    "متعددة الألوان",
-    "تتبع قانون التربيع العكسي",
-    "مترابطة ومتوازية"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "الانبعاث السائد في المصابيح العادية هو:",
-   "options": [
-    "التلقائي",
-    "المستحث",
-    "الكهروضوئي",
-    "الحراري المستحث"
+    {
+     "k": "أ",
+     "t": "الانبعاث التلقائي"
+    },
+    {
+     "k": "ب",
+     "t": "الانبعاث المستحث"
+    },
+    {
+     "k": "ج",
+     "t": "يحدث كلاهما بنفس النسبة"
+    },
+    {
+     "k": "د",
+     "t": "المعلومات غير كافية لتحديد الإجابة"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 3 — ص1",
-   "diff": null
+   "explanation": "المصباح العادي ينبعث منه الضوء تلقائيًا بدون مؤثر خارجي",
+   "figure": "figs/ph/34/PH-L34-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 4,
-   "text": "أول ليزر عملي أنتج سنة 1960 كان من:",
+   "id": "PH-L34-0002",
+   "question": "النسبة بين فترة عُمر الذرة في مستوى الإثارة غير المستقر وفترة عُمر الذرة في مستوى الإثارة شبه المستقر ..........",
    "options": [
-    "أنبوبة كوارتز بها هيليوم ونيون",
-    "بلورة زرنيخيد الغاليوم",
-    "بلورة ياقوت مطعمة بالكروم",
-    "غاز ثاني أكسيد الكربون"
+    {
+     "k": "أ",
+     "t": "أكبر من الواحد الصحيح"
+    },
+    {
+     "k": "ب",
+     "t": "تساوي الواحد الصحيح"
+    },
+    {
+     "k": "ج",
+     "t": "أقل من الواحد الصحيح"
+    },
+    {
+     "k": "د",
+     "t": "المعلومات غير كافية لتحديد الإجابة"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "عمر الإثارة العادية 10^-8 s وعمر شبه المستقر 10^-3 s $\\frac{10^{-8}}{10^{-3}}=10^{-5}<1$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "الفوتون الناتج عن الانبعاث المستحث يكون مطابقًا للفوتون الساقط في:",
+   "id": "PH-L34-0003",
+   "question": "الشكل المقابل يمثل ذرتين X، Y لوسط فعال، فإذا مر فوتون طاقته $(E_2 - E_1)$ بكل ذرة منهما، فإن العملية التي تحدث لكل منهما هي ..........",
    "options": [
-    "الطور فقط",
-    "التردد والطور والاتجاه",
-    "التردد فقط",
-    "الاتجاه فقط"
+    {
+     "k": "أ",
+     "t": "X: انبعاث تلقائي، Y: انبعاث مستحث"
+    },
+    {
+     "k": "ب",
+     "t": "X: امتصاص، Y: انبعاث مستحث"
+    },
+    {
+     "k": "ج",
+     "t": "X: انبعاث مستحث، Y: انبعاث تلقائي"
+    },
+    {
+     "k": "د",
+     "t": "X: انبعاث تلقائي، Y: امتصاص"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "X في المستوى الأدنى فيمتص الفوتون Y في المستوى الأعلى فيحدث انبعاث مستحث",
+   "figure": "figs/ph/34/PH-L34-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 6,
-   "text": "شدة شعاع الليزر لا تخضع لقانون التربيع العكسي لأن:",
+   "id": "PH-L34-0004",
+   "question": "الشكل التخطيطي المقابل يوضح ذرة مثارة لم تنقضِ فترة العمر لها، ما طاقة الفوتون الذي يسبب انبعاثًا مستحثًا لها؟",
    "options": [
-    "طاقته أكبر من طاقة المصباح",
-    "طوله الموجي أقصر",
-    "ينتج داخل مرايا عاكسة",
-    "الحزمة غير متفرقة وأشعتها متوازية"
+    {
+     "k": "أ",
+     "t": "3.4 eV"
+    },
+    {
+     "k": "ب",
+     "t": "10.2 eV"
+    },
+    {
+     "k": "ج",
+     "t": "13.6 eV"
+    },
+    {
+     "k": "د",
+     "t": "17 eV"
+    }
    ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 6 — ص2",
-   "diff": null
+   "answer": "ب",
+   "explanation": "الذرة مثارة ولم ينقض عمرها: فوتون طاقته تساوي فرق المستويين يسبب انبعاثًا مستحثًا $E=-3.4-(-13.6)=10.2\\ eV$",
+   "figure": "figs/ph/34/PH-L34-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 7,
-   "text": "من خواص شعاع الليزر أن فوتوناته:",
+   "id": "PH-L34-0005",
+   "question": "الأشكال التالية تمثل الموجات المصاحبة لحركة فوتونات، أي زوج من هذه الموجات يكون لفوتونين مترابطين؟",
    "options": [
-    "مترابطة زمنيًا ومكانيًا",
-    "عشوائية الطور",
-    "متعددة الأطوال الموجية",
-    "تنتشر في جميع الاتجاهات"
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفوتونات المترابطة لها نفس التردد ونفس الاتجاه ونفس الطور",
+   "figure": "figs/ph/34/PH-L34-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0006",
+   "question": "الشكل المقابل يُعد تمثيلًا لعملية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الانبعاث التلقائي"
+    },
+    {
+     "k": "ب",
+     "t": "الامتصاص التلقائي"
+    },
+    {
+     "k": "ج",
+     "t": "الانبعاث المستحث"
+    },
+    {
+     "k": "د",
+     "t": "الامتصاص المستحث"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "دخل فوتون واحد وخرج فوتونان متماثلان: انبعاث مستحث",
+   "figure": "figs/ph/34/PH-L34-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0007",
+   "question": "الشكل المقابل يُعد تمثيلًا لحالة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "انبعاث تلقائي"
+    },
+    {
+     "k": "ب",
+     "t": "انبعاث مستحث"
+    },
+    {
+     "k": "ج",
+     "t": "امتصاص"
+    },
+    {
+     "k": "د",
+     "t": "إسكان معكوس"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الذرة في المستوى الأدنى ابتلعت الفوتون وانتقلت إلى الأعلى: امتصاص",
+   "figure": "figs/ph/34/PH-L34-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0008",
+   "question": "الشكل المقابل يوضح ذرة مثارة في مستوى الطاقة $E_1$، فأي من العبارات الآتية توضح الشرط اللازم لحدوث الانبعاث المستحث من هذه الذرة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "انتهاء فترة العمر لها في المستوى $E_1$"
+    },
+    {
+     "k": "ب",
+     "t": "اصطدام إلكترون حر بها طاقته $(E_1 - E_0)$"
+    },
+    {
+     "k": "ج",
+     "t": "سقوط فوتون عليها طاقته $(E_1 - E_0)$"
+    },
+    {
+     "k": "د",
+     "t": "اصطدام ذرة مثارة أخرى في المستوى $E_1$ بها"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يلزم سقوط فوتون طاقته تساوي فرق المستويين $E=E_1-E_0$",
+   "figure": "figs/ph/34/PH-L34-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0009",
+   "question": "أي من الحالات التالية يمكن أن يمثل حالة ذرة يحدث بها انبعاث مستحث بواسطة فوتون طاقته E؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الذرة مثارة في E1 والفوتون الساقط طاقته $E=E_1-E_0$",
+   "figure": "figs/ph/34/PH-L34-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0010",
+   "question": "يحدث الانبعاث التلقائي لفوتون من ذرة مثارة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عند سقوط فوتون على ذرة مثارة"
+    },
+    {
+     "k": "ب",
+     "t": "بتأثير فوتون منخفض التردد"
+    },
+    {
+     "k": "ج",
+     "t": "بدون مؤثر خارجي"
+    },
+    {
+     "k": "د",
+     "t": "بتأثير فوتون عالي التردد"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الانبعاث التلقائي يحدث بدون مؤثر خارجي",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0011",
+   "question": "في الشكل المقابل ذرتان (x)، (y) من عنصر واحد تمت إثارتهما معًا في نفس اللحظة إلى المستوى $(E_1)$، عند عودة الذرتان إلى مستواهما الأرضي $(E_0)$ بحيث تعود الذرة (x) وينبعث منها فوتون بالانبعاث التلقائي وتعود الذرة (y) بتأثير فوتون خارجي وينبعث منها فوتون بالانبعاث المستحث، فأي مما يأتي يختلف للذرتين (x)، (y)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة الفوتون المنبعث من الذرة"
+    },
+    {
+     "k": "ب",
+     "t": "المدة التي تقضيها الذرة في المستوى $(E_1)$"
+    },
+    {
+     "k": "ج",
+     "t": "سرعة الفوتون المنبعث من الذرة"
+    },
+    {
+     "k": "د",
+     "t": "كل ما سبق متماثل للذرتين"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "x تعود تلقائيًا، و y تعود بتأثير فوتون قبل انتهاء عمرها طاقة الفوتونين وسرعتهما واحدة، والمختلف هو المدة التي قضتها كل ذرة في E1",
+   "figure": "figs/ph/34/PH-L34-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0012",
+   "question": "ذرتان (1)، (2) لنفس العنصر تمت إثارة كل منهما إلى مستوى طاقة فترة عُمره $10^{-3}$ s، فإذا عادت كل منهما للمستوى الأرضي بعد قضائها في مستوى الإثارة زمنًا قدره $10^{-5}$ s، $10^{-3}$ s على الترتيب، فإن ذلك حدث في ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الذرة (1): بتأثير فوتون خارجي، الذرة (2): بتأثير فوتون خارجي"
+    },
+    {
+     "k": "ب",
+     "t": "الذرة (1): بتأثير فوتون خارجي، الذرة (2): بدون مؤثر خارجي"
+    },
+    {
+     "k": "ج",
+     "t": "الذرة (1): بدون مؤثر خارجي، الذرة (2): بتأثير فوتون خارجي"
+    },
+    {
+     "k": "د",
+     "t": "الذرة (1): بدون مؤثر خارجي، الذرة (2): بدون مؤثر خارجي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عمر المستوى 10^-3 s الذرة (1) عادت بعد 10^-5 s أي قبل انتهاء عمرها: بتأثير فوتون الذرة (2) عادت بعد 10^-3 s أي بعد انتهاء عمرها: بدون مؤثر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0013",
+   "question": "الشكل البياني الذي يمثل العلاقة بين شدة إشعاع مصباح كهربي ومربع المسافة $(d^2)$ التي يقطعها الإشعاع مبتعدًا عن المصباح هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 01 — سؤال 7 — ص2",
-   "diff": null
+   "explanation": "شدة المصباح العادي تتناسب عكسيًا مع مربع المسافة $I\\propto\\frac{1}{d^2}$",
+   "figure": "figs/ph/34/PH-L34-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0014",
+   "question": "الشكل البياني الذي يمثل العلاقة بين شدة إشعاع مصدر الليزر والمسافة (d) التي يقطعها الإشعاع مبتعدًا عن المصدر هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "شدة الليزر لا تتغير بالابتعاد عن المصدر",
+   "figure": "figs/ph/34/PH-L34-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0015",
+   "question": "النسبة بين سرعة ضوء شعاع الليزر في الفراغ وسرعة ضوء المصادر الضوئية العادية في الفراغ ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أكبر من الواحد الصحيح"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من الواحد الصحيح"
+    },
+    {
+     "k": "ج",
+     "t": "تساوي الواحد الصحيح"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "سرعة الضوء في الفراغ واحدة لكل المصادر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0016",
+   "question": "الخاصية المشتركة بين فوتونات الليزر وفوتونات أشعة X أنها ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مترابطة"
+    },
+    {
+     "k": "ب",
+     "t": "أحادية الطول الموجي"
+    },
+    {
+     "k": "ج",
+     "t": "لها نفس السرعة في الفراغ"
+    },
+    {
+     "k": "د",
+     "t": "لها نفس الطاقة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كل الفوتونات الضوئية والسينية سرعتها في الفراغ سرعة الضوء",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0017",
+   "question": "لا تتبع أشعة الليزر قانون التربيع العكسي في الضوء لأن فوتوناتها ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مترابطة"
+    },
+    {
+     "k": "ب",
+     "t": "تتشتت على جسيمات الهواء"
+    },
+    {
+     "k": "ج",
+     "t": "ذات طول موجي واحد"
+    },
+    {
+     "k": "د",
+     "t": "ذات زاوية انفراج كبيرة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فوتونات الليزر مترابطة ومتوازية فلا تتفرق ولا تضعف بالبعد",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0018",
+   "question": "الحزمة الضوئية لأشعة الليزر متوازية، وهذا يعني أن فوتوناتها لها نفس ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاتجاه"
+    },
+    {
+     "k": "ب",
+     "t": "التردد"
+    },
+    {
+     "k": "ج",
+     "t": "الشدة"
+    },
+    {
+     "k": "د",
+     "t": "الطول الموجي"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "متوازية يعني أن لها نفس الاتجاه",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0019",
+   "question": "إذا كانت شدة شعاع ليزر على بُعد 10 cm من مصدره مقدارها I، فتكون شدته على بُعد 20 cm مقدارها ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 I"
+    },
+    {
+     "k": "ب",
+     "t": "I"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{I}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{I}{4}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "شدة الليزر لا تتغير بالبعد فتبقى I",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0020",
+   "question": "في الشكل الموضح إذا تم تشغيل مصدر الليزر فإن النسبة بين شدة شعاع الليزر عند النقطتين x، y $\\left(\\frac{I_x}{I_y}\\right)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{1}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{4}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{4}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{2}{1}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "شدة الليزر ثابتة عند النقطتين $\\frac{I_x}{I_y}=1$",
+   "figure": "figs/ph/34/PH-L34-0020.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0021",
+   "question": "الشكل المقابل يوضح مسار أشعة ضوء عادي، فإن النسبة بين سعة الموجة الضوئية عند النقطة y وسعة الموجة الضوئية عند النقطة x $\\left(\\frac{A_y}{A_x}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{1}{4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{8}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{16}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "سعة الموجة تتناسب عكسيًا مع البعد $A\\propto\\frac{1}{d}$ $\\frac{A_y}{A_x}=\\frac{d}{2d}=\\frac{1}{2}$",
+   "figure": "figs/ph/34/PH-L34-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0022",
+   "question": "الشكل المقابل يوضح سطحين مستويين متماثلين (x، y) موضوعين على بُعدين مختلفين ($d_1$، $d_2$) على جانبي مصدر ضوئي، فإذا كانت شدة الإضاءة على السطح (x) 2.25 مرة قدر شدة الإضاءة على السطح (y) فإن النسبة $\\left(\\frac{d_1}{d_2}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{4}{9}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{2}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{3}{4}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{I_x}{I_y}=\\frac{d_2^2}{d_1^2}=2.25$ $\\frac{d_2}{d_1}=1.5$ $\\frac{d_1}{d_2}=\\frac{2}{3}$",
+   "figure": "figs/ph/34/PH-L34-0022.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0023",
+   "question": "ترجع أحادية اللون في أشعة الليزر إلى أن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جميع ذرات الوسط الفعال تثار إلى مستوى طاقة واحد غير مستقر"
+    },
+    {
+     "k": "ب",
+     "t": "جميع ذرات الوسط الفعال تكون في مستوى الطاقة الأرضي"
+    },
+    {
+     "k": "ج",
+     "t": "جميع الفوتونات المنبعثة بالانبعاث المستحث يكون لها نفس الطاقة"
+    },
+    {
+     "k": "د",
+     "t": "جميع الفوتونات المنبعثة بالانبعاث المستحث تتضخم عند مرورها بين المرآتين العاكستين"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كل الفوتونات المنبعثة بالانبعاث المستحث لها نفس الطاقة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0024",
+   "question": "طيفان (x)، (y)، الطيف (x) لليزر والطيف (y) ضوء عادي، تم تحليل كل منهما بشكل مستقل بواسطة مطياف، أي من الأشكال البيانية التالية يمكن أن يعبر عن العلاقة بين الشدة (I) والطول الموجي (λ) للطيفين؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "طيف الليزر خط ضيق وشدته عالية وطيف الضوء العادي عريض",
+   "figure": "figs/ph/34/PH-L34-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0025",
+   "question": "الشكل المقابل يوضح كيفية تكوين صورة لجسم على لوح فوتوغرافي، فإن: (1) مجموعة الأشعة التي تختلف فيما بينها في الشدة هي مجموعة الأشعة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(1)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)"
+    },
+    {
+     "k": "ج",
+     "t": "(3)"
+    },
+    {
+     "k": "د",
+     "t": "(4)"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأشعة (3) المنعكسة من أجزاء الجسم المختلفة تختلف في الشدة",
+   "figure": "figs/ph/34/PH-L34-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0026",
+   "question": "حزمة من أشعة ليزر نصف قطرها (r) و شدتها (I) عند مصدرها. (دور أول ٢١) فإن شدتها و قطرها على بعد m 15 من المصدر ...",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا تتغير لا يتغير"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد يزداد"
+    },
+    {
+     "k": "ج",
+     "t": "تقل يقل"
+    },
+    {
+     "k": "د",
+     "t": "تقل يزداد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أشعة الليزر متوازية ومترابطة ولا تخضع لقانون التربيع العكسى. فلا تتغير شدتها ولا قطرها تقريبًا.",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0027",
+   "question": "فوتون تردده ν سقط على ذره مثارة كما بالشكل المقابل (تجريبى / يونيو ٢١) أي الأشكال التالية تعبر عن خصائص الانبعاث المستحث؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "فى الانبعاث المستحث يسقط فوتون تردده ν على الذرة المثارة فتعود لمستواها وينطلق فوتونان كل منهما تردده ν (متطابقان).",
+   "figure": "figs/ph/34/PH-L34-0027.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0028",
+   "question": "النقاء الطيفي لأشعة الليزر يعني أن فوتوناتها ... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لها اتجاه واحد"
+    },
+    {
+     "k": "ب",
+     "t": "لها طول موجي واحد تقريبا"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتبع قانون التبريع العكسي"
+    },
+    {
+     "k": "د",
+     "t": "متفقة في الطور"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "النقاء الطيفى يعنى أن فوتونات الليزر لها طول موجى واحد تقريبًا.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0029",
+   "question": "صورة الطاقة المستخدمة في إثارة ذرات الوسط الفعال في ليزر الصبغات السائلة هي ... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضوئية"
+    },
+    {
+     "k": "ب",
+     "t": "حرارية"
+    },
+    {
+     "k": "ج",
+     "t": "كهربية"
+    },
+    {
+     "k": "د",
+     "t": "كيميائية"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ذرات الوسط الفعال فى ليزر الصبغات السائلة تثار بطاقة ضوئية.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0030",
+   "question": "إذا كان فرق الطور بين موجتي ليزر بعد انعكاسهما عن جسم $2\\pi$ (دور أول ٢٣) فإن فرق المسار بينهما ...",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\lambda$"
+    },
+    {
+     "k": "ب",
+     "t": "$2\\lambda$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\pi$"
+    },
+    {
+     "k": "د",
+     "t": "$2\\pi$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\Delta x = \\frac{\\lambda}{2\\pi} \\Delta\\phi = \\frac{\\lambda}{2\\pi} \\times 2\\pi = \\lambda$",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0031",
+   "question": "مصدران ضوئيان أحدهما يصدر ضوء عادي أحادي اللون (أزرق) و الأخر يصدر ليزر في منطقة الطيف الأحمر (تجريبى ٢٣) أي من الاعتبارات التالية يعتبر صحيحا؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فوتونات الليزر مترابطة و لها طاقة أعلى"
+    },
+    {
+     "k": "ب",
+     "t": "فوتونات الضوء العادي مترابطة و لها طاقة أقل"
+    },
+    {
+     "k": "ج",
+     "t": "فوتونات الليزر غير مترابطة و لها طاقة أعلى"
+    },
+    {
+     "k": "د",
+     "t": "فوتونات الضوء العادي غير مترابطة و لها طاقة أعلى"
+    }
+   ],
+   "answer": "د",
+   "explanation": "فوتونات الضوء العادى غير مترابطة. الضوء الأزرق تردده أكبر من الأحمر فطاقة فوتونه $E = h\\nu$ أعلى.",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0032",
+   "question": "في الشكل التالي حتى يحدث انبعاث مستحث يجب أن تكون طاقة الفوتون (X) ... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$E + E_0$"
+    },
+    {
+     "k": "ب",
+     "t": "$E - E_0$"
+    },
+    {
+     "k": "ج",
+     "t": "$2(E - E_0)$"
+    },
+    {
+     "k": "د",
+     "t": "$2(E + E_0)$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "حتى يحدث انبعاث مستحث يجب أن تساوى طاقة الفوتون الساقط فرق الطاقة بين المستويين. $X = E - E_0$",
+   "figure": "figs/ph/34/PH-L34-0032.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0033",
+   "question": "الأشكال التخطيطية 1و2و3و4 تمثل خطوات الحصول على فوتونات الليزر (دور ثان ٢٢) فإن الترتيب الصحيح لخطوات الحصول على شعاع الليزر هو ...",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1 -->2 --> 4 --> 3$"
+    },
+    {
+     "k": "ب",
+     "t": "$4 --> 1 --> 2 --> 3$"
+    },
+    {
+     "k": "ج",
+     "t": "$2 --> 1 --> 4 --> 3$"
+    },
+    {
+     "k": "د",
+     "t": "$1 --> 4 --> 2 --> 3$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "(1) ذرات فى المستوى الأرضى ثم (4) إثارة وإسكان معكوس ثم (2) انبعاث تلقائى يبدأ العملية ثم (3) انبعاث مستحث بفوتونين مترابطين.",
+   "figure": "figs/ph/34/PH-L34-0033.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0034",
+   "question": "الأشكال البيانية الأتية تعبر عن العلاقة بين شدة الإشعاع و البعد عن المصدر d (دور أول ٢٢) فإن الشكل الذي يعبر عن شعاع ليزر هو ...",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1"
+    },
+    {
+     "k": "ب",
+     "t": "2"
+    },
+    {
+     "k": "ج",
+     "t": "3"
+    },
+    {
+     "k": "د",
+     "t": "4"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "شدة شعاع الليزر لا تتغير تقريبًا بالبعد عن المصدر، فالخط أفقى (الشكل 3).",
+   "figure": "figs/ph/34/PH-L34-0034.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0035",
+   "question": "الشكلان البيانيان يوضحان مدى طيفين 1 و 2 صادرين عن مصدرين ضوئيين. (دور أول ٢٤) عندما قطع الطيف الصادر عن كل من المصدرين مسافة d كانت شدة الطيف 2 تساوي 2I وشدة الطيف 1 تساوي 2I. فإذا أصبحت المسافة التي يقطعها كل طيف من المصدر هي 2d فإن شدتي الطيفين 1 و 2 على الترتيب ...",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2I,\\frac{I}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$I,\\frac{I}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{I}{4},2I$"
+    },
+    {
+     "k": "د",
+     "t": "$I,\\frac{I}{4}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الطيف (1) عريض (ضوء عادى) يخضع لقانون التربيع العكسى : بمضاعفة المسافة تقل شدته للربع. $2I \\times \\frac{1}{4} = \\frac{I}{2}$ الطيف (2) ضيق (ليزر) تظل شدته I",
+   "figure": "figs/ph/34/PH-L34-0035.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0036",
+   "question": "يعبر الشكل المقابل عن إلكترون موجود في المستوى الأول لذرة ما (دور ثان ٢٤) سقط فوتون طاقته $E=E_4 - E_1$ فأثير الإلكترون إلى مستوى أعلى و قبل انتهاء فترة العمر للإلكترون في المستوى الذي أثير إليه سقط فوتون أخر طاقته $E=E_4-E_3$ على الإلكترون المثار فأي الاختيارات الأتية صحيح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يعود الإلكترون من N إلى K و يحدث انبعاث مستحث"
+    },
+    {
+     "k": "ب",
+     "t": "يعود الإلكترون من N إلى M و يحدث انبعاث تلقائي"
+    },
+    {
+     "k": "ج",
+     "t": "يعود الإلكترون من N إلى M و يحدث انبعاث مستحث"
+    },
+    {
+     "k": "د",
+     "t": "يعود الإلكترون من N إلى K و يحدث انبعاث تلقائي"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفوتون الثانى طاقته $E_4 - E_3$ يحدث انبعاثًا مستحثًا فيعود الإلكترون من N إلى M وينطلق فوتونان مترابطان.",
+   "figure": "figs/ph/34/PH-L34-0036.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0037",
+   "question": "لديك أربعة أشكال تمثل مراحل إنتاج الليزر , أي من الأشكال يعبر عن طيف الانبعاث؟ (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1"
+    },
+    {
+     "k": "ب",
+     "t": "2"
+    },
+    {
+     "k": "ج",
+     "t": "3"
+    },
+    {
+     "k": "د",
+     "t": "4"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "طيف الانبعاث ينتج عند انتقال الذرة من مستوى أعلى إلى مستوى أقل مع انطلاق فوتون (الشكل 2).",
+   "figure": "figs/ph/34/PH-L34-0037.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0038",
+   "question": "لديك أربعة أشكال تمثل مراحل إنتاج الليزر , أي من الأشكال يعبر عن مفهوم النقاء الطيفي الذري؟ (دور ثان ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1"
+    },
+    {
+     "k": "ب",
+     "t": "2"
+    },
+    {
+     "k": "ج",
+     "t": "3"
+    },
+    {
+     "k": "د",
+     "t": "4"
+    }
+   ],
+   "answer": "د",
+   "explanation": "النقاء الطيفى : الفوتونان المنطلقان لهما نفس التردد ν (الشكل 4).",
+   "figure": "figs/ph/34/PH-L34-0038.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثان 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0039",
+   "question": "يسقط فوتون طاقته $(E_2 - E_1)$ على كل من الذرتين (X) ، (Y) لوسط فعال كما بالشكل المقابل، ما العملية التى تحدث لكل من الذرتين ؟ (دور ثان ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الذرة (X) : انبعاث مستحث ، الذرة (Y) : انبعاث تلقائى"
+    },
+    {
+     "k": "ب",
+     "t": "الذرة (X) : انبعاث تلقائى ، الذرة (Y) : انبعاث مستحث"
+    },
+    {
+     "k": "ج",
+     "t": "الذرة (X) : انبعاث تلقائى ، الذرة (Y) : ضخ ضوئى"
+    },
+    {
+     "k": "د",
+     "t": "الذرة (X) : ضخ ضوئى ، الذرة (Y) : انبعاث مستحث"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الذرة (X) فى المستوى $E_1$ تمتص الفوتون فتثار (ضخ ضوئى). الذرة (Y) مثارة فى $E_2$ فيحدث لها انبعاث مستحث.",
+   "figure": "figs/ph/34/PH-L34-0039.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثان 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0040",
+   "question": "عند إضاءة جسم بأشعة ليزر، أى الأشكال البيانية التالية يعبر بشكل صحيح عن العلاقة بين فرق الطور ($\\Delta\\theta$) وفرق المسار ($\\Delta X$) بين موجتى ليزر بعد انعكاسهما عن الجسم ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\Delta\\theta = \\frac{2\\pi}{\\lambda}\\Delta X$ علاقة طردية : عند $\\Delta X = 0.25\\lambda$ يكون $\\Delta\\theta = 0.5\\pi$ وعند $\\Delta X = \\lambda$ يكون $\\Delta\\theta = 2\\pi$",
+   "figure": "figs/ph/34/PH-L34-0040.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L34-0041",
+   "question": "يوضح الشكل أربعة مخططات لمستويات طاقة لذرات مثارة لم تنته فترة العمر لها فى المستوى شبه المستقر ($E_2$)، أى المخططات ينتج ثلاثة فوتونات مترابطة بعد عمليات الانبعاث المستحث لكل الذرات الموضحة ؟ علمًا بأن الفوتونات الساقطة مترابطة وطاقة كل منها تساوى ($E_2 - E_1$) (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "كل فوتون ساقط يحث ذرة مثارة على انبعاث فوتون مماثل له، فعدد الفوتونات الناتجة = عدد الفوتونات الساقطة + عدد الذرات المثارة. فى المخطط (أ) : $2 + 1 = 3$ فوتونات مترابطة.",
+   "figure": "figs/ph/34/PH-L34-0041.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:انبعاث وخواص الليزر",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

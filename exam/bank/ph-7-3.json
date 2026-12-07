@@ -1,112 +1,807 @@
 {
  "lesson": "7-3",
- "title": "الدرس الثالث: تطبيقات الليزر والهولوجرام",
+ "title": "تطبيقات الليزر والهولوجرام",
  "chapter": 7,
+ "archive_lesson_no": 36,
  "questions": [
   {
-   "n": 1,
-   "text": "دور الهيليوم في ليزر الهيليوم نيون:",
+   "id": "PH-L36-0001",
+   "question": "أي من الأشكال التالية يمثل مرور أشعة ليزر (الهيليوم – نيون) خلال منشور ثلاثي متساوي الأضلاع في وضع النهاية الصغرى للانحراف؟",
    "options": [
-    "إصدار شعاع الليزر مباشرة",
-    "نقل طاقة الإثارة إلى ذرات النيون",
-    "تبريد الأنبوبة",
-    "العمل كمرآة عاكسة"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 1 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "العناصر الأساسية الثلاثة في أي ليزر هي:",
-   "options": [
-    "عدسة ومنشور وشق",
-    "مولد ومحول ومحرك",
-    "فتيل ومهبط ومصعد",
-    "وسط فعال ومصدر طاقة وتجويف رنيني"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 2 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "لا يعمل الليزر دون:",
-   "options": [
-    "انعكاس التعداد",
-    "تيار متردد",
-    "مجال مغناطيسي",
-    "ضغط عال"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 3 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "يحتاج الليزر إلى مستوى شبه مستقر لأن:",
-   "options": [
-    "طاقته أعلى مستوى في الذرة",
-    "يعطي ضوءًا مرئيًا",
-    "عمره أطول فيتجمع فيه عدد كافٍ من الذرات المثارة",
-    "يمنع تسخين الأنبوبة"
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 4 — ص1 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الليزر له طول موجي واحد فلا يتحلل في المنشور في وضع النهاية الصغرى للانحراف يسير الشعاع داخل المنشور موازيًا للقاعدة",
+   "figure": "figs/ph/36/PH-L36-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "إحدى مرآتي التجويف الرنيني تكون شبه شفافة لكي:",
+   "id": "PH-L36-0002",
+   "question": "الخاصية التي تسمح باستخدام أشعة الليزر في الهولوجرام هي ..........",
    "options": [
-    "ترتد الفوتونات داخلها إلى ما لا نهاية",
-    "يخرج جزء من الإشعاع في صورة شعاع ليزر",
-    "تمنع خروج الضوء من الأنبوبة",
-    "تحول الضوء إلى حرارة"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 5 — ص1 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 6,
-   "text": "نسبة الهيليوم إلى النيون في ليزر الهيليوم نيون تقريبًا:",
-   "options": [
-    "واحد إلى عشرة",
-    "متساويتان",
-    "مئة إلى واحد",
-    "عشرة إلى واحد"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 6 — ص2 · يغطي الدرسين",
-   "diff": null
-  },
-  {
-   "n": 7,
-   "text": "الفوتونات التي تساهم في التضخيم داخل أنبوبة الليزر هي التي:",
-   "options": [
-    "اتجاهها موازٍ لمحور الأنبوبة",
-    "اتجاهها عمودي على المحور",
-    "تخرج من جوانب الأنبوبة",
-    "تنعكس عن جدار الأنبوبة"
+    {
+     "k": "أ",
+     "t": "أن فوتوناتها مترابطة"
+    },
+    {
+     "k": "ب",
+     "t": "أن أشعتها متوازية"
+    },
+    {
+     "k": "ج",
+     "t": "أنها تحتفظ بشدة ثابتة"
+    },
+    {
+     "k": "د",
+     "t": "أن لها شدة عالية"
+    }
    ],
    "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب السابع — الدرس 02 — سؤال 7 — ص2 · يغطي الدرسين",
-   "diff": null
+   "explanation": "الهولوجرام يعتمد على تداخل الفوتونات، فيلزم أن تكون مترابطة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0003",
+   "question": "استُخدم شعاع ليزر طوله الموجي λ في التصوير المجسم فكان فرق الطور بين شعاعين من الأشعة المنعكسة عن الجسم $\\frac{\\pi}{2}$، فإن فرق المسار بينهما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{\\lambda}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{\\lambda}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "2 λ"
+    },
+    {
+     "k": "د",
+     "t": "4 λ"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\Delta x=\\frac{\\lambda}{2\\pi}\\Delta\\phi$ $\\Delta x=\\frac{\\lambda}{2\\pi}\\times\\frac{\\pi}{2}=\\frac{\\lambda}{4}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0004",
+   "question": "الشكل المقابل يمثل موجتي ليزر منعكستين عن نقطتين A، B على جسم في عملية التصوير الثلاثي، فإذا كان فرق المسار بينهما 3164 Å، فإن الطول الموجي لليزر يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1582 Å"
+    },
+    {
+     "k": "ب",
+     "t": "3164 Å"
+    },
+    {
+     "k": "ج",
+     "t": "4746 Å"
+    },
+    {
+     "k": "د",
+     "t": "6328 Å"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الموجتان متعاكستان في الطور: فرق الطور π $\\Delta x=\\frac{\\lambda}{2}$ $\\lambda=2\\times3164=6328\\ \\mathring{A}$",
+   "figure": "figs/ph/36/PH-L36-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0005",
+   "question": "الشكل المقابل يوضح كيفية تكوين صورة لجسم على لوح فوتوغرافي، فإن: (2) مجموعة الأشعة التي تختلف فيما بينها في الطور هي مجموعة الأشعة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "(1)"
+    },
+    {
+     "k": "ب",
+     "t": "(2)"
+    },
+    {
+     "k": "ج",
+     "t": "(3)"
+    },
+    {
+     "k": "د",
+     "t": "(4)"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "والأشعة (3) نفسها تختلف في الطور بسبب اختلاف المسافات",
+   "figure": "figs/ph/36/PH-L36-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0006",
+   "question": "الشكل المقابل يوضح كيفية تكوين صورة لجسم على لوح فوتوغرافي، فإن: (3) الصورة المتكونة على اللوح الفوتوغرافي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تشبه الجسم وثنائية الأبعاد"
+    },
+    {
+     "k": "ب",
+     "t": "تشبه الجسم وثلاثية الأبعاد"
+    },
+    {
+     "k": "ج",
+     "t": "مشفرة على هيئة هُدب تداخل"
+    },
+    {
+     "k": "د",
+     "t": "تشبه الجسم ومكبرة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "اللوح يسجل هدب تداخل بين شعاع الجسم والشعاع المرجعي",
+   "figure": "figs/ph/36/PH-L36-0006.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0007",
+   "question": "تعتمد عملية قياس المسافات البعيدة باستخدام أشعة ليزر على خاصية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "النقاء الطيفي لليزر"
+    },
+    {
+     "k": "ب",
+     "t": "توازي أشعة الليزر"
+    },
+    {
+     "k": "ج",
+     "t": "التأثير الحراري لأشعة الليزر"
+    },
+    {
+     "k": "د",
+     "t": "كبر سرعة الليزر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "قياس المسافات يعتمد على توازي حزمة الليزر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0008",
+   "question": "يستخدم الليزر في عملية التئام شبكية العين عند انفصالها اعتمادًا على ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ترابط فوتوناته"
+    },
+    {
+     "k": "ب",
+     "t": "تأثيره الحراري"
+    },
+    {
+     "k": "ج",
+     "t": "نقاءه الطيفي"
+    },
+    {
+     "k": "د",
+     "t": "كبر سرعته"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الالتئام يعتمد على التأثير الحراري لشعاع الليزر",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser.2608a5e1.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0009",
+   "question": "يستخد الليزر في التصوير المجسم , و ذلك لأن أشعة الليزر تتميز ب ... (دور ثان ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "شدتها العالية"
+    },
+    {
+     "k": "ب",
+     "t": "تأثيرها على الألواح الفوتوغرافية"
+    },
+    {
+     "k": "ج",
+     "t": "ترابط فوتوناتها"
+    },
+    {
+     "k": "د",
+     "t": "أحادية الطول الموجي"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التصوير المجسم يعتمد على تداخل الأشعة، وهذا يتطلب ترابط فوتونات الليزر.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثان 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0010",
+   "question": "إذا كان فرق الطور بين موجتين منعكستين عن الجسم في التصوير المجسم يساوي $\\frac{\\pi}{4}$ فأي الاختيارات التالية يعبر عن فرق المسار بينهما؟ (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{\\lambda}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{\\lambda}{4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{\\lambda}{8}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{\\lambda}{16}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\Delta\\phi = \\frac{2\\pi}{\\lambda} \\Delta x$ $\\frac{\\pi}{4} = \\frac{2\\pi}{\\lambda} \\Delta x$ $\\Delta x = \\frac{\\lambda}{8}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0011",
+   "question": "في عملية التصوير ثلاثي الأبعاد باستخدام الليزر (دور أول ٢٤) أي من الأشعة التالية يوجد اختلاف في الطور فيما بينهما؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأشعة الساقطة من المصدر الضوئي على المراة المستوية"
+    },
+    {
+     "k": "ب",
+     "t": "الأشعة الساقطة من المصدر الضوئي على الجسم"
+    },
+    {
+     "k": "ج",
+     "t": "الأشعة المنعكسة عن المراة المستوية إلى اللوح الفوتوغرافي"
+    },
+    {
+     "k": "د",
+     "t": "الأشعة المنعكسة عن الجسم إلى اللوح الفوتوغرافي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الأشعة المنعكسة عن الجسم تختلف فى الطور لاختلاف المسافات التى تقطعها من تضاريس سطح الجسم.",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0012",
+   "question": "استخدام الليزر في المجالات العسكرية في تدمير الصواريخ يعتمد على ... (دور ثان ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة شعاع الليزر"
+    },
+    {
+     "k": "ب",
+     "t": "النقاء الطيفي لشعاع الليزر"
+    },
+    {
+     "k": "ج",
+     "t": "ترابط فوتونات شعاع الليزر"
+    },
+    {
+     "k": "د",
+     "t": "الطبيعة الموجية لضوء الليزر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تدمير الصواريخ يحتاج طاقة عالية، فيعتمد على طاقة شعاع الليزر.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثان 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0013",
+   "question": "في عملية التصوير ثلاثي الأبعاد لجسم باستخدام الليزر كان فرق المسار بين موجتي ليزر (دور ثان ٢١) منعكستين عن الجسم $\\frac{2}{3}\\lambda$ فإن فرق الطور بين هاتين الموجتين يساوي ...",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{3\\pi}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{4\\pi}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\pi$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{3\\pi}{2}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\Delta\\phi = \\frac{2\\pi}{\\lambda} \\Delta x = \\frac{2\\pi}{\\lambda} \\times \\frac{2}{3}\\lambda = \\frac{4\\pi}{3}$",
+   "figure": null,
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0014",
+   "question": "تعبر الأشكال البيانية التالية عن العلاقة بين شدة الإشعاع والطول الموجي $(\\lambda)$ لعدة مصادر ضوئية بنفس مقياس الرسم. (دور ثان ٢٢) أي شكل يمثل الإشعاع الذي يمكن استخدامه في التصوير المجسم؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التصوير المجسم يحتاج ضوء أحادى الطول الموجى تقريبًا (نقاء طيفى)، فالمنحنى الأضيق (أ).",
+   "figure": "figs/ph/36/PH-L36-0014.png",
+   "source": {
+    "category": "مصدر غير مذكور",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "مصدر غير مذكور",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0015",
+   "question": "الشكل المقابل يوضح كيفية تكوين الهولوجرام , أي الاختيارات التالية يمثل الأشعة المرجعية التي تساهم في تكوين هدب التداخل؟ (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "B , C"
+    },
+    {
+     "k": "ب",
+     "t": "A , B"
+    },
+    {
+     "k": "ج",
+     "t": "C فقط"
+    },
+    {
+     "k": "د",
+     "t": "B فقط"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأشعة المرجعية هى المنعكسة عن المرآة شبه المنفذة إلى اللوح دون أن تسقط على الجسم، وهى (C).",
+   "figure": "figs/ph/36/PH-L36-0015.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0016",
+   "question": "فى التصوير ثلاثى الأبعاد، سقطت حزمة مترابطة من أشعة ليزر طولها الموجى (λ) على جسم، فإذا كان الفرق فى المسير بين موجتى ليزر منعكستين عن الجسم يساوى (2λ)، فإن الفرق فى الطور بينهما يساوى .......... (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$3\\pi$"
+    },
+    {
+     "k": "ب",
+     "t": "$2\\pi$"
+    },
+    {
+     "k": "ج",
+     "t": "$4\\pi$"
+    },
+    {
+     "k": "د",
+     "t": "$6\\pi$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\Delta\\phi = \\frac{2\\pi}{\\lambda} \\Delta x = \\frac{2\\pi}{\\lambda} \\times 2\\lambda = 4\\pi$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L36-0017",
+   "question": "يوضح الشكل ظهور صورتين (1) ، (2) عند سقوط أشعة ليزر على هولوجرام، فأى الاختيارات الآتية يوضح خصائص كل صورة ؟ (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الصورة (1) : حقيقية ، الصورة (2) : حقيقية"
+    },
+    {
+     "k": "ب",
+     "t": "الصورة (1) : تخيلية ، الصورة (2) : حقيقية"
+    },
+    {
+     "k": "ج",
+     "t": "الصورة (1) : حقيقية ، الصورة (2) : تخيلية"
+    },
+    {
+     "k": "د",
+     "t": "الصورة (1) : تخيلية ، الصورة (2) : تخيلية"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الصورة (1) فى جهة الناظر تتكون من تلاقى الأشعة فعليًا فهى حقيقية. الصورة (2) خلف الهولوجرام فهى تخيلية.",
+   "figure": "figs/ph/36/PH-L36-0017.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الليزر",
+    "file": "./questions/physics/physics_3rd_sec_ar_laser_official.3adbb982.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/laser/"
+   },
+   "mapping_rule": "keyword:تطبيقات/هولوجرام",
+   "diff": "medium",
+   "diff_source": "auto"
   }
  ]
 }

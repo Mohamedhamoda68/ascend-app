@@ -1,142 +1,6083 @@
 {
  "lesson": "4-2",
- "title": "الدرس الثاني: المقاومة والمحث والمكثف في دائرة تيار متردد",
+ "title": "المقاومة والمحث والمكثف في دائرة تيار متردد",
  "chapter": 4,
+ "archive_lesson_no": 20,
  "questions": [
   {
-   "n": 1,
-   "text": "عدد من ملفات الحث المتماثلة مهملة المقاومة الأومية وُصلت معًا على التوالى مع مصدر تيار متردد تردده 50/π Hz فكانت المفاعلة الحثية الكلية لها 40 Ω، وعند توصيلها معًا على التوازى مع نفس المصدر كانت المفاعلة الحثية الكلية لها 2.5 Ω، بإهمال الحث المتبادل بين الملفات فإن معامل الحث الذاتى لكل ملف يساوى..........",
+   "id": "PH-L20-0001",
+   "question": "الشكل المقابل يمثل تركيب أحد أجهزة القياس الكهربية، فإن: (2) المقاومة R تعمل على ..........",
    "options": [
-    "0.1 H",
-    "0.2 H",
-    "0.3 H",
-    "0.4 H"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور أول 2021 — سؤال 29",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "مكثف سعته الكهربية 10 µF تم توصيله بمولد ذبذبات تردده 1000 Hz له قوة دافعة كهربية عظمى مقدارها 5 V فتكون القيمة العظمى للتيار الكهربى المار فى دائرة المكثف تساوى تقريبًا..........",
-   "options": [
-    "0.6 A",
-    "1.2 A",
-    "0.8 A",
-    "0.3 A"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "امتحان تجريبي مايو 2021 — سؤال 26",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "إذا كانت المفاعلة الحثية للملف = (440 L) أوم حيث (L) معامل الحث الذاتى للملف، فإن السرعة الزاوية هى..........",
-   "options": [
-    "440 rad/s",
-    "140 rad/s",
-    "70 rad/s",
-    "80 rad/s"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "النموذج الاسترشادي 2025 — سؤال 97",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "دائرة كهربية تتكون من مصدر متردد تردده 100/π Hz ومجموعة من المكثفات المتماثلة سعة كل منها C، عندما وصلت المكثفات معًا على التوالى، كانت المفاعلة السعوية بالدائرة 200 Ω وعندما وصلت المكثفات معًا على التوازى، كانت المفاعلة السعوية بالدائرة 12.5 Ω فإن عدد المكثفات يكون..........",
-   "options": [
-    "4 مكثفات",
-    "8 مكثفات",
-    "12 مكثف",
-    "16 مكثف"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "امتحان مصر دور ثانٍ 2025 — سؤال 29",
-   "diff": null
-  },
-  {
-   "n": 5,
-   "text": "ملف معامل حثه 0.7 هنري على تردد 50 هرتز، ممانعته الحثية تساوي:",
-   "options": [
-    "22 Ω",
-    "220 Ω",
-    "2200 Ω",
-    "35 Ω"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 02 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 6,
-   "text": "الجهد على المكثف بالنسبة للتيار في دائرة تيار متردد:",
-   "options": [
-    "يسبق التيار بزاوية 90 درجة",
-    "في نفس الطور مع التيار",
-    "يسبق التيار بزاوية 45 درجة",
-    "يتأخر عن التيار بزاوية 90 درجة"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 02 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 7,
-   "text": "مكثفان سعتاهما 24 و 48 ميكروفاراد موصلان على التوالي، السعة المكافئة تساوي:",
-   "options": [
-    "16 μF",
-    "72 μF",
-    "36 μF",
-    "24 μF"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 02 — سؤال 3 — ص1",
-   "diff": null
-  },
-  {
-   "n": 8,
-   "text": "عند زيادة تردد المصدر في دائرة تحتوي ملفًا ومكثفًا:",
-   "options": [
-    "تقل الممانعة الحثية وتزداد الممانعة السعوية",
-    "تزداد الممانعتان معًا",
-    "تزداد الممانعة الحثية وتقل الممانعة السعوية",
-    "لا تتغير أي منهما"
+    {
+     "k": "أ",
+     "t": "سرعة تسخين السلك"
+    },
+    {
+     "k": "ب",
+     "t": "جعل خيط الحرير مشدودًا دائمًا"
+    },
+    {
+     "k": "ج",
+     "t": "زيادة مدى قياس شدة التيار"
+    },
+    {
+     "k": "د",
+     "t": "زيادة مقاومة الجهاز"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 02 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "المقاومة $R$ موصلة على التوازي مع السلك فهي مجزئ تيار تمرر الجزء الأكبر من التيار فيزداد مدى قياس شدة التيار",
+   "figure": "figs/ph/20/PH-L20-0001.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
   },
   {
-   "n": 9,
-   "text": "الممانعة الحثية لملف في دائرة تيار مستمر:",
+   "id": "PH-L20-0002",
+   "question": "في الدائرة الكهربية المقابلة، إذا أصبحت الساق الحديدية داخل تجويف الملف فإن قراءة الفولتميتر ..........",
    "options": [
-    "تساوي مقاومته الأومية",
-    "تساوي صفرًا لأن التردد صفر",
-    "أكبر ما يمكن",
-    "تعتمد على سعة المكثف"
+    {
+     "k": "أ",
+     "t": "تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد ثم تقل"
+    },
+    {
+     "k": "د",
+     "t": "تظل ثابتة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "إدخال الساق الحديدية يزيد معامل الحث الذاتي $L$ فتزداد $X_L$ وتزداد $Z$ فيقل التيار وتقل قراءة الفولتميتر $V = IR$",
+   "figure": "figs/ph/20/PH-L20-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0003",
+   "question": "في الدائرة المبينة بالشكل إذا تم تغيير مصدر التيار المتردد بآخر مستمر جهده مساوٍ للقيمة الفعالة لجهد المصدر المتردد تكون النسبة بين القيمة الفعالة للتيار المار في الدائرة في الحالة الأولى إلى شدة التيار المار في الدائرة في الحالة الثانية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تساوي صفر"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من الواحد"
+    },
+    {
+     "k": "ج",
+     "t": "تساوي واحد"
+    },
+    {
+     "k": "د",
+     "t": "أكبر من الواحد"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الرابع — الدرس 02 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "في الحالة الأولى المصدر متردد: $I_1 = \\frac{V}{Z}$ في الحالة الثانية مصدر مستمر: $I_2 = \\frac{V}{R}$ لأن الملف لا تتولد له مفاعلة $\\frac{I_1}{I_2} = \\frac{R}{Z} < 1$ لأن $Z > R$",
+   "figure": "figs/ph/20/PH-L20-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0004",
+   "question": "الشكل المقابل يمثل تركيب أحد أجهزة القياس الكهربية، فإن: (5) التيار الكهربي يمر خلال ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المكون (1)، المكون (3)"
+    },
+    {
+     "k": "ب",
+     "t": "المكون (2)، المكون (5)"
+    },
+    {
+     "k": "ج",
+     "t": "المكون (1)، المقاومة R"
+    },
+    {
+     "k": "د",
+     "t": "المكون (2)، المقاومة R"
+    }
+   ],
+   "answer": "د",
+   "explanation": "التيار المار في الجهاز يتفرع بين السلك (2) والمقاومة $R$ الموصلة معه على التوازي أما الخيط والزنبرك والمؤشر فلا يمر فيها تيار",
+   "figure": "figs/ph/20/PH-L20-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0005",
+   "question": "في الدائرة المقابلة المعاوقة الكلية Z تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "48 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "14 Ω"
+    },
+    {
+     "k": "د",
+     "t": "10 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$Z = \\sqrt{R^2 + X_L^2} = \\sqrt{6^2 + 8^2} = 10\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0006",
+   "question": "سلك الإيريديوم البلاتيني لأميتر حراري يتصل بمجزئ تيار على التوازي والأميتر متصل بدائرة يمر بها تيار متردد قيمته الفعالة I، فإذا تم زيادة مقاومة مجزئ التيار ومر في الدائرة نفس قيمة التيار (I) فإن القدرة الحرارية المتولدة في السلك ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة مقاومة المجزئ تقلل التيار المار فيه، فيمر في السلك تيار أكبر لنفس التيار الكلي $H = I^2Rt$ فتزداد القدرة الحرارية في السلك",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0007",
+   "question": "في الشكل المقابل أميتر حراري يمر به تيار كهربي قيمته (I)، عند إنقاص قيمة المجزئ $(R_s)$ وإمرار نفس التيار (I) في الأميتر، ماذا يحدث لـ: (2) قوة الشد في الملف الزنبركي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "عند إنقاص المجزئ يقل التيار المار في السلك فيقل تسخينه ويقل تمدده فيبقى الزنبرك مشدودًا أكثر فتزداد قوة الشد فيه",
+   "figure": "figs/ph/20/PH-L20-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0008",
+   "question": "في الدائرة الكهربية الموضحة بالشكل المقابل إذا تم غلق المفتاح K، فإن زاوية الطور بين الجهد الكلي والتيار بالدائرة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل بمقدار 45°"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد بمقدار 63.4°"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد بمقدار 45°"
+    },
+    {
+     "k": "د",
+     "t": "تزداد بمقدار 18.4°"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قبل غلق $K$: الدائرة $R$ مع $X_L$ على التوالي فـ $\\tan\\varphi = \\frac{R}{R} = 1 \\Rightarrow \\varphi = 45^\\circ$ بعد غلق $K$: المقاومتان على التوازي $\\frac{R}{2}$ فـ $\\tan\\varphi = \\frac{R}{R/2} = 2 \\Rightarrow \\varphi = 63.4^\\circ$ فتزداد الزاوية بمقدار $63.4 - 45 = 18.4^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0008.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0009",
+   "question": "في الدائرة الكهربية الموضحة بالشكل أميتر حراري مقاومته R يتصل بمصدر متردد جهده الفعال V، عند غلق المفتاح $K_1$ فقط انحرف مؤشر الأميتر بزاوية θ من موضع الصفر، وعند غلق المفتاح $K_2$ فقط انحرف مؤشر الأميتر بزاوية 9θ من موضع الصفر، فإن المقاومة $R_x$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4 R"
+    },
+    {
+     "k": "ب",
+     "t": "2 R"
+    },
+    {
+     "k": "ج",
+     "t": "R"
+    },
+    {
+     "k": "د",
+     "t": "0.5 R"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الانحراف يتناسب مع $I^2$ فـ $\\frac{I_2^2}{I_1^2} = 9 \\Rightarrow I_2 = 3I_1$ $I = \\frac{V}{R_t}$ فالمقاومة الكلية تقل إلى الثلث: $R + 5R = 3\\,(R + R_x)$ $R_x = R$",
+   "figure": "figs/ph/20/PH-L20-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0010",
+   "question": "في الدائرة الكهربية الموضحة بالشكل عند غلق المفتاح K مر تيار كهربي شدته 1 A فانحرف مؤشر كل أميتر بزاوية متساوية، وعند مرور تيار كهربي شدته 2 A انحرف مؤشر الأميتر x بزاوية θ، فإن مؤشر الأميتر y ينحرف بزاوية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أصغر من θ"
+    },
+    {
+     "k": "ب",
+     "t": "أكبر من θ"
+    },
+    {
+     "k": "ج",
+     "t": "تساوي θ"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الأميتران على التوالي فيمر فيهما نفس التيار الملف المتحرك انحرافه يتناسب مع $I$ والحراري انحرافه يتناسب مع $I^2$ عند $1\\ A$ يتساوى الانحرافان ($\\theta_0$)، وعند $2\\ A$ يصبح انحراف $x$ يساوي $2\\theta_0 = \\theta$ وانحراف $y$ يساوي $4\\theta_0 = 2\\theta$ فهو أكبر من $\\theta$",
+   "figure": "figs/ph/20/PH-L20-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0011",
+   "question": "في الشكل المقابل المعاوقة الكلية للدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "17 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "13 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "12.2 Ω"
+    },
+    {
+     "k": "د",
+     "t": "7 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_L = 2\\pi fL = 2\\pi\\times50\\times\\frac{7}{440} = 5\\ \\Omega$ (بأخذ $\\pi = \\frac{22}{7}$) $Z = \\sqrt{R^2 + X_L^2} = \\sqrt{12^2 + 5^2} = 13\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0012",
+   "question": "كل شكل من الأشكال الآتية يمثل تدريجًا لجهاز من ثلاثة أجهزة قياس كهربية (1)، (2)، (3)، أي هذه الأجهزة يستخدم: (1) لقياس شدة التيار المستمر فقط؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجهاز 1"
+    },
+    {
+     "k": "ب",
+     "t": "الجهاز 2"
+    },
+    {
+     "k": "ج",
+     "t": "الجهاز 3"
+    },
+    {
+     "k": "د",
+     "t": "الجهازان 1، 3"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الجهاز (1) صفره في المنتصف وتدريجه منتظم، فهو ملف متحرك يقيس التيار المستمر فقط الجهاز (3) تدريجه غير منتظم ($\\theta \\propto I^2$) فهو حراري يقيس المستمر والمتردد والجهاز (2) صفره عند اليمين و $\\infty$ عند اليسار فهو أوميتر",
+   "figure": "figs/ph/20/PH-L20-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0013",
+   "question": "كل شكل من الأشكال الآتية يمثل تدريجًا لجهاز من ثلاثة أجهزة قياس كهربية (1)، (2)، (3)، أي هذه الأجهزة يستخدم: (3) لقياس قيمة مقاومة أومية مجهولة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجهاز 1"
+    },
+    {
+     "k": "ب",
+     "t": "الجهاز 2"
+    },
+    {
+     "k": "ج",
+     "t": "الجهاز 3"
+    },
+    {
+     "k": "د",
+     "t": "الجهازان 1، 3"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الجهاز (2) صفره عند اليمين و $\\infty$ عند اليسار فهو أوميتر يقيس المقاومة المجهولة",
+   "figure": "figs/ph/20/PH-L20-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0014",
+   "question": "في الدائرة المقابلة يكون الجهد المتردد عبر المقاومة (R) ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "متفق في الطور مع التيار"
+    },
+    {
+     "k": "ب",
+     "t": "متقدم على التيار بزاوية طور 90°"
+    },
+    {
+     "k": "ج",
+     "t": "متأخر في الطور عن التيار $\\dfrac{3}{4}$ دورة"
+    },
+    {
+     "k": "د",
+     "t": "يساوي التيار عدديًا"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المقاومة عديمة الحث لا تؤثر على الطور، فالجهد على طرفيها متفق في الطور مع التيار",
+   "figure": "figs/ph/20/PH-L20-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0015",
+   "question": "مصدر تيار متردد يتصل بمقاومة أومية مقدارها 100 Ω، فإذا كانت القوة الدافعة الكهربية اللحظية للمصدر تحسب من العلاقة $V = 424.27 \\sin \\omega t$، فإن القدرة المستهلكة في المقاومة الأومية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "760 W"
+    },
+    {
+     "k": "ب",
+     "t": "820 W"
+    },
+    {
+     "k": "ج",
+     "t": "850 W"
+    },
+    {
+     "k": "د",
+     "t": "900 W"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V_{max} = 424.27\\ V \\Rightarrow V_{rms} = \\frac{424.27}{\\sqrt{2}} = 300\\ V$ $P = \\frac{V_{rms}^2}{R} = \\frac{300^2}{100} = 900\\ W$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0016",
+   "question": "في الدائرة المقابلة يكون الجهد عبر المقاومة $R_1$ .......... الجهد عبر المقاومة $R_2$",
+   "options": [
+    {
+     "k": "أ",
+     "t": "متقدمًا بزاوية طور 40° على"
+    },
+    {
+     "k": "ب",
+     "t": "متقدمًا بزاوية طور 50° على"
+    },
+    {
+     "k": "ج",
+     "t": "متأخرًا بزاوية طور 50° عن"
+    },
+    {
+     "k": "د",
+     "t": "له نفس طور"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المقاومتان على التوالي فيمر فيهما نفس التيار والجهد على كل مقاومة متفق في الطور مع التيار، فللجهدين نفس الطور",
+   "figure": "figs/ph/20/PH-L20-0016.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0017",
+   "question": "مصباحان متماثلان (x)، (y)، المصباح (x) متصل بدينامو القيمة العظمى لجهده 60 V وتردده 50 Hz كما مبين بالدائرة (1) والمصباح (y) متصل بمصدر مستمر قوته الدافعة الكهربية 60 V مهمل المقاومة الداخلية ويمكن تغيير جهده كما مبين بالدائرة (2)، فإنه لكي تكون شدتا إضاءة المصباحين متساوية يمكن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زيادة $(V_B)$ إلى $60\\sqrt{2}$ V"
+    },
+    {
+     "k": "ب",
+     "t": "إنقاص $(V_B)$ إلى 30 V"
+    },
+    {
+     "k": "ج",
+     "t": "زيادة تردد الدينامو إلى $50\\sqrt{2}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "إنقاص تردد الدينامو إلى $\\dfrac{50}{\\sqrt{2}}$ Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المصباح $y$ يضيء بجهد مستمر $60\\ V$ أي أن القيمة الفعالة المكافئة المطلوبة $60\\ V$ المصباح $x$ جهده الفعال $\\frac{V_{max}}{\\sqrt{2}}$ وهو أقل من $60\\ V$، والمطلوب $V_{max} = 60\\sqrt{2}\\ V$ $V_{max} = NBA\\,2\\pi f$ تتناسب مع $f$ فيلزم زيادة التردد من $50$ إلى $50\\sqrt{2}\\ Hz$",
+   "figure": "figs/ph/20/PH-L20-0017.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0018",
+   "question": "ثلاث مقاومات قيمها R، 2 R، 6 R تتصل بمصدر متردد كما مبين بالدائرة الكهربية المقابلة، إذا كانت القيمة اللحظية لفرق الجهد بين طرفي المصدر تعطى من المعادلة $V = 300\\sqrt{2} \\sin (100 \\pi t)$، والقيمة الفعالة للتيار المار في الفرع (cd) تساوي 1 A، فإن: (1) القيمة اللحظية للتيار الكلي المار في الدائرة تعطى من العلاقة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$I = 3 \\sin (100 \\pi t)$"
+    },
+    {
+     "k": "ب",
+     "t": "$I = 3\\sqrt{2} \\sin (100 \\pi t)$"
+    },
+    {
+     "k": "ج",
+     "t": "$I = 3 \\sin \\left(100 \\pi t + \\dfrac{\\pi}{2}\\right)$"
+    },
+    {
+     "k": "د",
+     "t": "$I = 3\\sqrt{2} \\sin \\left(100 \\pi t + \\dfrac{\\pi}{2}\\right)$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفرع $cd$: $V_{rms} = 300\\ V$ و $I_{rms} = 1\\ A$ فمقاومته $6R = 300\\ \\Omega \\Rightarrow R = 50\\ \\Omega$ الفرع $ab$: $3R = 150\\ \\Omega \\Rightarrow I_{rms} = \\frac{300}{150} = 2\\ A$ التيار الكلي $I_{rms} = 2 + 1 = 3\\ A$ ومنه $I_{max} = 3\\sqrt{2}\\ A$ والدائرة مقاومات فقط فالتيار متفق في الطور مع الجهد: $I = 3\\sqrt{2}\\sin(100\\pi t)$",
+   "figure": "figs/ph/20/PH-L20-0018.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0019",
+   "question": "ثلاث مقاومات قيمها R، 2 R، 6 R تتصل بمصدر متردد كما مبين بالدائرة الكهربية المقابلة، إذا كانت القيمة اللحظية لفرق الجهد بين طرفي المصدر تعطى من المعادلة $V = 300\\sqrt{2} \\sin (100 \\pi t)$، والقيمة الفعالة للتيار المار في الفرع (cd) تساوي 1 A، فإن: (2) قيمة المقاومة (R) تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "25 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "50 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "100 Ω"
+    },
+    {
+     "k": "د",
+     "t": "200 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفرع $cd$ مقاومته $6R$ يمر فيه $1\\ A$ وجهده الفعال $\\frac{300\\sqrt{2}}{\\sqrt{2}} = 300\\ V$ $6R = \\frac{300}{1} = 300\\ \\Omega \\Rightarrow R = 50\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0019.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0020",
+   "question": "إذا كان فرق الجهد (V) بين طرفي ملف حث عديم المقاومة الأومية متصل بمصدر متردد يتغير مع الزمن (t) كما بالشكل البياني المقابل، فإن الشكل البياني الذي يعبر عن تغير التيار (I) المار في الملف مع الزمن (t) خلال نفس الفترة هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التيار في ملف الحث يتأخر عن الجهد بزاوية $90^\\circ$ أي ربع دورة الزمن الدوري $4\\ ms$ فالتأخر $1\\ ms$: الجهد يبلغ قمته عند $1\\ ms$ فيبلغ التيار قمته عند $2\\ ms$ فيبدأ التيار من قيمته الصغرى السالبة عند $t = 0$ وهذا في الشكل (أ)",
+   "figure": "figs/ph/20/PH-L20-0020.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0021",
+   "question": "ملفا حث متماثلان (x)، (y) متصلان معًا في دائرة كهربية كما بالشكل (1)، والشكل (2) يمثل فرق الطور بين متجهي الجهد الكلي (V) والتيار (I) بهذه الدائرة، أي الأشكال الآتية يمثل فرق الطور بين متجهي الجهد الكلي (V) والتيار (I) بالدائرة بعد فتح المفتاح (K)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "زاوية الطور تعتمد على النسبة $\\frac{X_L}{R}$ للملف، وهي واحدة للملفين المتماثلين قبل الفتح: $\\tan\\varphi = \\frac{X_L}{R} = \\tan 45^\\circ = 1$ بعد فتح $K$ يصبح الملفان على التوالي: $\\tan\\varphi = \\frac{2X_L}{2R} = 1$ فتبقى الزاوية $45^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0021.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0022",
+   "question": "تيار متردد قيمته الفعالة 100 mA يمر خلال ملف حث عديم المقاومة الأومية معامل حثه الذاتي 0.1 H، فإذا كان تردد التيار 50 Hz فإن فرق الجهد الفعال بين طرفي الملف يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3.14 V"
+    },
+    {
+     "k": "ب",
+     "t": "31.4 V"
+    },
+    {
+     "k": "ج",
+     "t": "314 V"
+    },
+    {
+     "k": "د",
+     "t": "3140 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$X_L = 2\\pi f L = 2\\pi\\times50\\times0.1 = 31.4\\ \\Omega$ $V = I\\,X_L = 0.1\\times31.4 = 3.14\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0023",
+   "question": "دينامو تيار متردد مهمل المقاومة الداخلية يتصل طرفاه بملف حث مهمل المقاومة الأومية، أي الأشكال البيانية الآتية يمثل العلاقة بين: (1) المفاعلة الحثية $(X_L)$ للملف والتردد (f) لدوران ملف الدينامو؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$X_L = 2\\pi f L$ فالمفاعلة الحثية تتناسب طرديًا مع التردد والعلاقة خط مستقيم يمر بنقطة الأصل",
+   "figure": "figs/ph/20/PH-L20-0023.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0024",
+   "question": "دينامو تيار متردد مهمل المقاومة الداخلية يتصل طرفاه بملف حث مهمل المقاومة الأومية، أي الأشكال البيانية الآتية يمثل العلاقة بين: (2) قيمة التيار (I) المار في الملف والتردد (f) لدوران ملف الدينامو؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "القوة الدافعة العظمى للدينامو تتناسب مع التردد: $V_{max} = NBA\\,2\\pi f$ $I = \\frac{V}{X_L} = \\frac{NBA\\,2\\pi f}{2\\pi f L} = \\frac{NBA}{L}$ فالتيار ثابت لا يتغير مع التردد",
+   "figure": "figs/ph/20/PH-L20-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0025",
+   "question": "دينامو تيار متردد مهمل المقاومة الداخلية يتصل طرفاه بملف حث مهمل المقاومة الأومية، أي الأشكال البيانية الآتية يمثل العلاقة بين: (3) القدرة الكهربية $(P_w)$ المستهلكة في الملف والتردد (f) لدوران ملف الدينامو؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ملف الحث عديم المقاومة لا يستهلك قدرة: $P_w = V_{rms}I_{rms}\\cos 90^\\circ = 0$ فالعلاقة خط على محور التردد عند الصفر",
+   "figure": "figs/ph/20/PH-L20-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0026",
+   "question": "وصل ملف حث عديم المقاومة يمكن تغيير معامل حثه الذاتي بمصدر جهد متردد تردده f، والشكل البياني المقابل يمثل العلاقة بين المفاعلة الحثية للملف $(X_L)$ ومعامل حثه الذاتي (L)، فإن تردد التيار (f) يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "150.1 Hz"
+    },
+    {
+     "k": "ب",
+     "t": "159.1 Hz"
+    },
+    {
+     "k": "ج",
+     "t": "162.1 Hz"
+    },
+    {
+     "k": "د",
+     "t": "165.1 Hz"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ميل الخط $= \\frac{X_L}{L} = \\frac{300}{0.3} = 1000 = 2\\pi f$ $f = \\frac{1000}{2\\pi} = 159.1\\ Hz$",
+   "figure": "figs/ph/20/PH-L20-0026.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0027",
+   "question": "الشكل المقابل يمثل العلاقة البيانية بين المفاعلة الحثية لملف وتردد التيار المار فيه، فيكون معامل الحث الذاتي للملف ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.01 H"
+    },
+    {
+     "k": "ب",
+     "t": "0.02 H"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{100\\pi}$ H"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{50\\pi}$ H"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$X_L = 2\\pi f L \\Rightarrow L = \\frac{8}{2\\pi\\times400}$ $L = \\frac{1}{100\\pi}\\ H$",
+   "figure": "figs/ph/20/PH-L20-0027.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0028",
+   "question": "إذا وصل ملف بمصدر تيار مستمر قوته الدافعة الكهربية 11 V كانت شدة التيار المار فيه 2.2 A وعند توصيل الملف بمصدر تيار متردد تردده 50 Hz وقوته الدافعة الكهربية 13 V كانت شدة التيار في الملف 1 A، فإن معامل الحث الذاتي للملف هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.01 H"
+    },
+    {
+     "k": "ب",
+     "t": "0.025 H"
+    },
+    {
+     "k": "ج",
+     "t": "0.03 H"
+    },
+    {
+     "k": "د",
+     "t": "0.038 H"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مع التيار المستمر لا توجد مفاعلة: $R = \\frac{V}{I} = \\frac{11}{2.2} = 5\\ \\Omega$ مع المتردد: $Z = \\frac{13}{1} = 13\\ \\Omega \\Rightarrow X_L = \\sqrt{13^2 - 5^2} = 12\\ \\Omega$ $L = \\frac{X_L}{2\\pi f} = \\frac{12}{2\\pi\\times50} = 0.038\\ H$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0029",
+   "question": "الشكل البياني المقابل يبين العلاقة بين المفاعلة الحثية $(X_L)$ لملفي حث معامل الحث الذاتي لهما $L_1$، $L_2$ والتردد (f) للتيار المتردد المار في كل منهما فإن العلاقة بينهما هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$L_1 = L_2 \\neq 0$"
+    },
+    {
+     "k": "ب",
+     "t": "$L_1 > L_2$"
+    },
+    {
+     "k": "ج",
+     "t": "$L_1 < L_2$"
+    },
+    {
+     "k": "د",
+     "t": "$L_1 = L_2 = 0$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_L = 2\\pi f L$ فميل الخط يتناسب مع $L$ ميل $L_1$ أكبر من ميل $L_2$ فـ $L_1 > L_2$",
+   "figure": "figs/ph/20/PH-L20-0029.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0030",
+   "question": "ملفان لولبيان A، B متصلان معًا على التوالي بدينامو تيار متردد يمكن تغيير سرعة دوران ملفه، والشكل المقابل يمثل العلاقة البيانية بين المفاعلة الحثية $(X_L)$ لكل من الملفين والسرعة الزاوية (ω) لدوران ملف الدينامو، فإن النسبة بين معاملي الحث الذاتي للملفين $\\left(\\frac{L_A}{L_B}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.02"
+    },
+    {
+     "k": "ب",
+     "t": "0.15"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{\\sqrt{3}}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{\\sqrt{3}}{3}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$X_L = \\omega L$ فميل الخط $= L = \\tan\\theta$ الخط A زاويته $45^\\circ$ فـ $L_A = \\tan 45^\\circ = 1$ الخط B زاويته $45^\\circ + 15^\\circ = 60^\\circ$ فـ $L_B = \\tan 60^\\circ = \\sqrt{3}$ $\\frac{L_A}{L_B} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$",
+   "figure": "figs/ph/20/PH-L20-0030.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0031",
+   "question": "ملف حث عديم المقاومة الأومية وُصل بمصدر تيار متردد وكان فرق الجهد اللحظي بين طرفي الملف يُعطى من العلاقة $V = 66 \\sin (116 \\pi t)$، فإذا كانت القيمة العظمى للتيار الذي يمر في الدائرة 2 A فإن معامل الحث الذاتي للملف يساوي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.02 H"
+    },
+    {
+     "k": "ب",
+     "t": "0.05 H"
+    },
+    {
+     "k": "ج",
+     "t": "0.06 H"
+    },
+    {
+     "k": "د",
+     "t": "0.09 H"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$X_L = \\frac{V_{max}}{I_{max}} = \\frac{66}{2} = 33\\ \\Omega$ $L = \\frac{X_L}{\\omega} = \\frac{33}{116\\pi} = 0.09\\ H$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0032",
+   "question": "اتصل ملف حث بطرفي مصدر متردد، فكانت القيمة اللحظية لكل من فرق الجهد عبر الملف والتيار المار به تعطى من خلال المعادلتين الآتيتين: (1) $V = 200 \\sin (50 \\pi t)$ (2) $I = 2 \\sin \\left(50 \\pi t - \\frac{\\pi}{2}\\right)$ فإن معامل الحث الذاتي للملف وتردد المصدر هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معامل الحث الذاتي: $\\dfrac{2}{\\pi}$ H، تردد المصدر: 25 Hz"
+    },
+    {
+     "k": "ب",
+     "t": "معامل الحث الذاتي: $\\dfrac{2}{\\pi}$ H، تردد المصدر: 50 Hz"
+    },
+    {
+     "k": "ج",
+     "t": "معامل الحث الذاتي: π H، تردد المصدر: 25 Hz"
+    },
+    {
+     "k": "د",
+     "t": "معامل الحث الذاتي: π H، تردد المصدر: 50 Hz"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\omega = 50\\pi \\Rightarrow f = \\frac{\\omega}{2\\pi} = 25\\ Hz$ $X_L = \\frac{200}{2} = 100\\ \\Omega \\Rightarrow L = \\frac{X_L}{\\omega} = \\frac{100}{50\\pi} = \\frac{2}{\\pi}\\ H$ والتيار متأخر $\\frac{\\pi}{2}$ عن الجهد كما في الملف الحثي",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0033",
+   "question": "دائرة تتكون من ملف حث عديم المقاومة الأومية ومصدر تيار متردد ثابت التردد يمكن تغيير قوته الدافعة الكهربية، فإن الشكل البياني الذي يمثل العلاقة بين القيمة الفعالة للتيار المتردد $(I_{eff})$ والقيمة الفعالة لفرق الجهد $(V_L)_{eff}$ بين طرفي الملف هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التردد ثابت فالمفاعلة $X_L$ ثابتة $I_{eff} = \\frac{(V_L)_{eff}}{X_L}$ فالعلاقة خط مستقيم يمر بنقطة الأصل",
+   "figure": "figs/ph/20/PH-L20-0033.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 46,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0034",
+   "question": "عدة ملفات حث لولبية مختلفة في عدد اللفات وكل منها مساحته $(A_0)$ وطوله 79 cm ومعامل النفاذية المغناطيسية لقلبه $2 \\times 10^{-3}$ T.m/A ويمر به تيار متردد تردده 50 Hz، والشكل البياني المقابل يمثل العلاقة بين المفاعلة الحثية $(X_L)$ لكل من الملفات ومربع عدد اللفات $(N^2)$ لها، فإن مساحة أي من الملفات $(A_0)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "6.28 cm²"
+    },
+    {
+     "k": "ب",
+     "t": "12.6 cm²"
+    },
+    {
+     "k": "ج",
+     "t": "25.1 cm²"
+    },
+    {
+     "k": "د",
+     "t": "62.8 cm²"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_L = 2\\pi f L$ و $L = \\frac{\\mu N^2 A_0}{\\ell}$ فـ $X_L = \\frac{2\\pi f\\mu A_0}{\\ell}N^2$ ميل الخط $k = \\frac{X_L}{N^2} = \\frac{10}{10^4} = 10^{-3}$ $A_0 = \\frac{k\\,\\ell}{2\\pi f\\mu} = \\frac{10^{-3}\\times0.79}{2\\pi\\times50\\times2\\times10^{-3}} = 1.26\\times10^{-3}\\ m^2 = 12.6\\ cm^2$",
+   "figure": "figs/ph/20/PH-L20-0034.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0035",
+   "question": "الشكل المقابل يوضح ملفين لولبيين a، b لهما نفس الطول وعدد اللفات ومساحة مقطع الملف b ضعف مساحة مقطع الملف a، فإن نسبة المفاعلة الحثية لهما $\\left(\\frac{(X_L)_a}{(X_L)_b}\\right)$ إذا وصلا بنفس المصدر المتردد تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{3}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{2}{1}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$L = \\frac{\\mu N^2 A}{\\ell}$ فالمعامل يتناسب مع المساحة: $L_b = 2L_a$ $X_L \\propto L$ لنفس التردد فـ $\\frac{(X_L)_a}{(X_L)_b} = \\frac{1}{2}$",
+   "figure": "figs/ph/20/PH-L20-0035.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0036",
+   "question": "في الشكل المقابل ملف حث معامل حثه الذاتي L متصل بمصدر تيار متردد تردده f فكانت المفاعلة الحثية للملف $X_L$، فإذا قُطع الملف لثلاثة أجزاء متماثلة ووُصل جزء واحد منها مع نفس المصدر الكهربي، فإن معامل الحث الذاتي للملف والمفاعلة الحثية له على الترتيب يصبحان ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{L}{3}$، $\\dfrac{X_L}{3}$"
+    },
+    {
+     "k": "ب",
+     "t": "3 L، $\\dfrac{X_L}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{L}{3}$، 3 $X_L$"
+    },
+    {
+     "k": "د",
+     "t": "3 L، 3 $X_L$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "كل جزء له $\\frac{N}{3}$ لفة وطوله $\\frac{\\ell}{3}$ $L' = \\frac{\\mu\\left(\\frac{N}{3}\\right)^2A}{\\frac{\\ell}{3}} = \\frac{1}{3}\\cdot\\frac{\\mu N^2A}{\\ell} = \\frac{L}{3}$ $X_L' = 2\\pi fL' = \\frac{X_L}{3}$",
+   "figure": "figs/ph/20/PH-L20-0036.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0037",
+   "question": "ملف حث قلبه هوائي معامل حثه الذاتي L، متصل بمصدر تيار متردد تردده f فكانت مفاعلته الحثية $X_L$، فإذا أُدخل ساق من الحديد المطاوع داخل الملف فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معامل الحث الذاتي: يزداد، المفاعلة الحثية: تقل"
+    },
+    {
+     "k": "ب",
+     "t": "معامل الحث الذاتي: يقل، المفاعلة الحثية: تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "معامل الحث الذاتي: يزداد، المفاعلة الحثية: تزداد"
+    },
+    {
+     "k": "د",
+     "t": "معامل الحث الذاتي: يقل، المفاعلة الحثية: تقل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "إدخال الحديد المطاوع يزيد النفاذية المغناطيسية للقلب $L = \\frac{\\mu N^2A}{\\ell}$ فيزداد $L$ وتزداد معه $X_L = 2\\pi fL$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0038",
+   "question": "دائرة تيار متردد تحتوي على مصدر متردد وعنصرين نقيين x، y متصلين على التوالي والشكل البياني المقابل يوضح تغير كل من الجهد $(V_x)$، $(V_y)$ بالفولت، والتيار (I) بالأمبير مع الزمن فإن: (4) معاوقة الدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "2 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "2.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "3.5 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التيار الأعظم من الرسم $I_{max} = 4\\ A$ والجهد الأعظم للمصدر $10\\ V$ $Z = \\frac{V_{max}}{I_{max}} = \\frac{10}{4} = 2.5\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0038.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 51,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0039",
+   "question": "ملف حثه الذاتي 0.7 H مهمل المقاومة وُصل مع مصدر تيار متردد قوته الدافعة 120 V وتردده 50 Hz، فتكون: (2) القيمة الفعالة للتيار المار في الدائرة هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.4 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.55 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.6 A"
+    },
+    {
+     "k": "د",
+     "t": "1.09 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = \\frac{V}{X_L} = \\frac{120}{220} = 0.55\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 52,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0040",
+   "question": "مصدر متردد القيمة العظمى لجهده 100 V اتصل طرفاه بملف حث مهمل المقاومة الأومية عدد لفاته 132 لفة مساحة كل منها $10^{-3}$ m² ومعامل النفاذية المغناطيسية لقلب الملف $2 \\times 10^{-3}$ T.m/A فكانت القيمة العظمى للتيار المار به 4 A وتتأخر عن القيمة العظمى للجهد بزمن 6.25 ms، فإن طول الملف يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "17.5 cm"
+    },
+    {
+     "k": "ب",
+     "t": "35 cm"
+    },
+    {
+     "k": "ج",
+     "t": "70 cm"
+    },
+    {
+     "k": "د",
+     "t": "100 cm"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_L = \\frac{V_{max}}{I_{max}} = \\frac{100}{4} = 25\\ \\Omega$ التيار يتأخر ربع دورة: $\\frac{T}{4} = 6.25\\ ms \\Rightarrow T = 25\\ ms \\Rightarrow f = 40\\ Hz$ $L = \\frac{X_L}{2\\pi f} = \\frac{25}{2\\pi\\times40} = 0.0995\\ H$ $\\ell = \\frac{\\mu N^2A}{L} = \\frac{2\\times10^{-3}\\times132^2\\times10^{-3}}{0.0995} = 0.35\\ m = 35\\ cm$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0041",
+   "question": "في الدائرة الموضحة بالشكل إذا كانت سعة المكثف $C_1$ تكون زاوية الطور بين التيار والجهد الكلي 30°، وإذا تم تغيير سعة المكثف إلى $C_2$ تصبح زاوية الطور 60° فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$C_2 = \\dfrac{C_1}{3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$C_2 = \\dfrac{2 C_1}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$C_2 = \\dfrac{2 C_1}{5}$"
+    },
+    {
+     "k": "د",
+     "t": "$C_2 = \\dfrac{3 C_1}{5}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\tan\\varphi = \\frac{X_C}{R}$ و $X_C \\propto \\frac{1}{C}$ فـ $\\tan\\varphi \\propto \\frac{1}{C}$ $\\frac{C_2}{C_1} = \\frac{\\tan\\varphi_1}{\\tan\\varphi_2} = \\frac{\\tan 30^\\circ}{\\tan 60^\\circ} = \\frac{1/\\sqrt{3}}{\\sqrt{3}} = \\frac{1}{3}$",
+   "figure": "figs/ph/20/PH-L20-0041.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0042",
+   "question": "مصدران مترددان (1)، (2) لهما نفس القيمة الفعالة للجهد، اتصل طرفا المصدر (1) بملف حث (x) مهمل المقاومة الأومية، واتصل طرفا المصدر (2) بملف حث (y) مهمل المقاومة الأومية، والشكل البياني المقابل يمثل تغير قيمة التيار (I) المار بالملفين مع الزمن (t)، فإن النسبة بين معاملي الحث الذاتي للملفين $\\left(\\frac{L_x}{L_y}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "2"
+    },
+    {
+     "k": "د",
+     "t": "4"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$X_L = 2\\pi fL = \\frac{V}{I}$ والجهد الفعال واحد للمصدرين، فـ $L = \\frac{V}{2\\pi f I}$ من الرسم: تردد $y$ ضعف تردد $x$ (دورتان مقابل دورة)، وتياره العظمى ضعف تيار $x$ $\\frac{L_x}{L_y} = \\frac{f_y}{f_x}\\times\\frac{I_y}{I_x} = 2\\times2 = 4$",
+   "figure": "figs/ph/20/PH-L20-0042.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0043",
+   "question": "في الدائرة الموضحة إذا كانت القيمة الفعالة للتيار المار في الدائرة 2 A، فإن قيمة R تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "6 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "8 Ω"
+    },
+    {
+     "k": "د",
+     "t": "12 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$V_R = \\sqrt{V^2 - V_C^2} = \\sqrt{20^2 - 12^2} = 16\\ V$ $R = \\frac{V_R}{I} = \\frac{16}{2} = 8\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0043.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0044",
+   "question": "في الدائرة الموضحة أمامك خمسة ملفات حثية، إذا علمت أن معامل الحث الذاتي لكل منها 50 mH، فإن معامل الحث الذاتي الكلي بين النقطتين A، B هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "50 mH"
+    },
+    {
+     "k": "ب",
+     "t": "100 mH"
+    },
+    {
+     "k": "ج",
+     "t": "150 mH"
+    },
+    {
+     "k": "د",
+     "t": "200 mH"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الشبكة قنطرة: الفرع $L_2 \\rightarrow L_4$ والفرع $L_1 \\rightarrow L_5$ والملف $L_3$ بين $C$ و $D$ الملفات متساوية فنسبة $\\frac{L_2}{L_4} = \\frac{L_1}{L_5}$ فالقنطرة متزنة ولا يمر تيار في $L_3$ فيُهمل $L_2 + L_4 = 100\\ mH$ على التوازي مع $L_1 + L_5 = 100\\ mH$ $L_t = \\frac{100}{2} = 50\\ mH$",
+   "figure": "figs/ph/20/PH-L20-0044.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0045",
+   "question": "في الدائرة الموضحة إذا كانت قيمة التيار المار في الدائرة 0.5 A، فإن $L_1$ يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.6 H"
+    },
+    {
+     "k": "ب",
+     "t": "0.9 H"
+    },
+    {
+     "k": "ج",
+     "t": "1.8 H"
+    },
+    {
+     "k": "د",
+     "t": "1.9 H"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\omega = 2\\pi f = 2\\pi\\times\\frac{500}{\\pi} = 1000\\ rad/s$ $X_L = \\frac{V}{I} = \\frac{300}{0.5} = 600\\ \\Omega \\Rightarrow L_t = \\frac{600}{1000} = 0.6\\ H$ الملفان $L_3$ و $L_2$ على التوالي: $1.8\\ H$ وعلى التوازي مع $L_1$ $\\frac{1.8\\,L_1}{1.8 + L_1} = 0.6 \\Rightarrow 1.2\\,L_1 = 1.08 \\Rightarrow L_1 = 0.9\\ H$",
+   "figure": "figs/ph/20/PH-L20-0045.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 64,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0046",
+   "question": "تتكون الدائرة المقابلة من ملفات حث عديمة المقاومة الأومية ومصدر متردد، فإن قيمة التيار المار في كل من الملفين $L_2$، $L_3$ هما على الترتيب .......... (علمًا بأن: π = 3.14)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 A، 20 A"
+    },
+    {
+     "k": "ب",
+     "t": "80 A، 20 A"
+    },
+    {
+     "k": "ج",
+     "t": "80 A، 40 A"
+    },
+    {
+     "k": "د",
+     "t": "80 A، 80 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$L_2$ و $L_3$ على التوازي: $\\frac{10\\times40}{10 + 40} = 8\\ mH$ ويتصلان مع $L_1$ على التوالي: $L_t = 20\\ mH$ $X_L = 2\\pi\\times50\\times0.02 = 6.28\\ \\Omega \\Rightarrow I = \\frac{628}{6.28} = 100\\ A$ الجهد على المتوازيين $V = I\\,X_{L_{23}} = 100\\times(2\\pi\\times50\\times0.008) = 251.2\\ V$ $I_3 = \\frac{251.2}{2\\pi\\times50\\times0.04} = 20\\ A$ ، $I_2 = \\frac{251.2}{2\\pi\\times50\\times0.01} = 80\\ A$",
+   "figure": "figs/ph/20/PH-L20-0046.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 65,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0047",
+   "question": "إذا كانت سعة مكثف 3 μF وكان فرق الجهد بين لوحيه هو 1 V، فإن الشحنة المتراكمة على أحد لوحيه هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 mC"
+    },
+    {
+     "k": "ب",
+     "t": "0.03 mC"
+    },
+    {
+     "k": "ج",
+     "t": "0.003 mC"
+    },
+    {
+     "k": "د",
+     "t": "0.333 mC"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$Q = CV = 3\\times10^{-6}\\times1 = 3\\times10^{-6}\\ C = 0.003\\ mC$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 70,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0048",
+   "question": "في الدائرة الكهربية الموضحة بالشكل بعد غلق المفتاح K وتمام شحن المكثف، فإن .......... (علمًا بأن: $e = 1.6 \\times 10^{-19}$ C)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نوع الشحنة على اللوح (y): سالبة، عدد الإلكترونات المتراكمة على اللوح (x): $1.25 \\times 10^{14}$"
+    },
+    {
+     "k": "ب",
+     "t": "نوع الشحنة على اللوح (y): سالبة، عدد الإلكترونات المتراكمة على اللوح (x): $2.5 \\times 10^{14}$"
+    },
+    {
+     "k": "ج",
+     "t": "نوع الشحنة على اللوح (y): موجبة، عدد الإلكترونات المتراكمة على اللوح (x): $1.25 \\times 10^{14}$"
+    },
+    {
+     "k": "د",
+     "t": "نوع الشحنة على اللوح (y): موجبة، عدد الإلكترونات المتراكمة على اللوح (x): $2.5 \\times 10^{14}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "البطاريتان متعاكستان فالجهد الصافي على المكثف $V = 4 - 2 = 2\\ V$ الجهد الأكبر (البطارية $4\\ V$) عند اللوح $y$ فاللوح $y$ موجب واللوح $x$ سالب $Q = CV = 10\\times10^{-6}\\times2 = 2\\times10^{-5}\\ C$ عدد الإلكترونات على $x$: $N = \\frac{Q}{e} = \\frac{2\\times10^{-5}}{1.6\\times10^{-19}} = 1.25\\times10^{14}$",
+   "figure": "figs/ph/20/PH-L20-0048.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 71,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0049",
+   "question": "في الدائرة الموضحة لحظة غلق المفتاح K فإن قيمة التيار المار في الدائرة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد بمرور الزمن"
+    },
+    {
+     "k": "ب",
+     "t": "تقل ثم تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "تنعدم عند تمام شحن المكثف"
+    },
+    {
+     "k": "د",
+     "t": "تزداد وتقل طبقًا لمنحنى جيبي"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عند لحظة الغلق يمر أكبر تيار والمكثف فارغ ثم يقل التيار مع شحن المكثف حتى ينعدم عند تمام الشحن (يساوي جهد المكثف جهد البطارية)",
+   "figure": "figs/ph/20/PH-L20-0049.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 74,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0050",
+   "question": "أربعة مكثفات x، y، z، k متصلة معًا على التوازي مع مصدر كهربي مستمر يمكن تغيير جهده، والشكل البياني المقابل يمثل العلاقة بين كمية الشحنة (Q) على كل مكثف وفرق الجهد (V) بين لوحيه، فأي من هذه المكثفات له سعة أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "x"
+    },
+    {
+     "k": "ب",
+     "t": "y"
+    },
+    {
+     "k": "ج",
+     "t": "z"
+    },
+    {
+     "k": "د",
+     "t": "k"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$Q = CV$ فميل الخط $= C$ الخط $x$ أكبرها ميلًا فسعته أكبر",
+   "figure": "figs/ph/20/PH-L20-0050.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 75,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0051",
+   "question": "في الدائرة الموضحة إذا كانت زاوية الطور بين التيار والجهد الكلي هي 45°، فإن زاوية الطور بينهما عندما: (1) يوصل المكثف بمكثف آخر سعته C على التوالي تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "26.57°"
+    },
+    {
+     "k": "ب",
+     "t": "−63.4°"
+    },
+    {
+     "k": "ج",
+     "t": "63.4°"
+    },
+    {
+     "k": "د",
+     "t": "−26.57°"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "في البداية $\\tan\\varphi = \\frac{X_C}{R} = 1$ مكثف آخر سعته $C$ على التوالي يجعل $X_C' = 2X_C$ (السعة المكافئة $\\frac{C}{2}$) فـ $\\tan\\varphi' = 2$ $\\varphi' = 63.4^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0051.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 75,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0052",
+   "question": "الشكل (1) يمثل العلاقة البيانية بين كمية الشحنة الكهربية (Q) المتراكمة على لوحي كل من ثلاثة مكثفات x، y، z وفرق الجهد (V) بين لوحي كل منها، فإذا وصلت المكثفات الثلاثة كما بالشكل (2) فإن السعة المكافئة بين النقطتين a، b تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "6 μF"
+    },
+    {
+     "k": "ب",
+     "t": "8 μF"
+    },
+    {
+     "k": "ج",
+     "t": "10 μF"
+    },
+    {
+     "k": "د",
+     "t": "12 μF"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$C = \\frac{Q}{V}$ من الميل: $C_x = \\frac{24}{1} = 24\\ \\mu F$ ، $C_y = \\frac{24}{3} = 8\\ \\mu F$ ، $C_z = \\frac{12}{3} = 4\\ \\mu F$ $y$ و $z$ على التوازي: $8 + 4 = 12\\ \\mu F$ وهي على التوالي مع $x$ $C_t = \\frac{12\\times24}{12 + 24} = 8\\ \\mu F$",
+   "figure": "figs/ph/20/PH-L20-0052.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 76,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0053",
+   "question": "في الدائرة الموضحة إذا كانت زاوية الطور بين التيار والجهد الكلي هي 45°، فإن زاوية الطور بينهما عندما: (2) توصل المقاومة بمقاومة أخرى مقدارها R على التوالي تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "26.57°"
+    },
+    {
+     "k": "ب",
+     "t": "−63.4°"
+    },
+    {
+     "k": "ج",
+     "t": "−26.57°"
+    },
+    {
+     "k": "د",
+     "t": "63.4°"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "في البداية $X_C = R$ مقاومة أخرى $R$ على التوالي تجعل المقاومة $2R$ فـ $\\tan\\varphi' = \\frac{X_C}{2R} = \\frac{1}{2}$ $\\varphi' = 26.57^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0053.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 76,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0054",
+   "question": "مكثفان سعتهما $C_1$، $C_2$، عند توصيلهما معًا على التوالي تكون السعة الكلية لهما 2 μF، وعند توصيلهما معًا على التوازي تصبح السعة الكلية لهما 9 μF، فإن سعتي المكثفين $(C_1)$، $(C_2)$ هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4 μF، 5 μF"
+    },
+    {
+     "k": "ب",
+     "t": "3 μF، 6 μF"
+    },
+    {
+     "k": "ج",
+     "t": "4 μF، 4 μF"
+    },
+    {
+     "k": "د",
+     "t": "2 μF، 9 μF"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "على التوازي: $C_1 + C_2 = 9$ وعلى التوالي: $\\frac{C_1C_2}{C_1 + C_2} = 2$ $C_1C_2 = 18$ $C_1$ و $C_2$ هما $3\\ \\mu F$ و $6\\ \\mu F$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 77,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0055",
+   "question": "في الدائرة الموضحة، إذا كانت القيمة الفعالة للتيار المار في الدائرة هي 0.02 A فتكون قيمة المقاومة R هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "11590.91 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "10000 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "9872.64 Ω"
+    },
+    {
+     "k": "د",
+     "t": "8409.81 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$Z = \\frac{V}{I} = \\frac{200}{0.02} = 10000\\ \\Omega$ $X_C = \\frac{1}{2\\pi fC} = \\frac{1}{2\\pi\\times50\\times2\\times10^{-6}} = 1591.5\\ \\Omega$ $R = \\sqrt{Z^2 - X_C^2} = \\sqrt{10000^2 - 1591.5^2} = 9872.6\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0055.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 77,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0056",
+   "question": "في الشكل المقابل إذا كانت سعة كل مكثف 1 pF تكون السعة الكلية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4 pF"
+    },
+    {
+     "k": "ب",
+     "t": "3 pF"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{2}$ pF"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{2}{5}$ pF"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المكثفان على التوازي: $1 + 1 = 2\\ pF$ ثم على التوالي مع مكثفين: $\\frac{1}{C_t} = \\frac{1}{2} + \\frac{1}{1} + \\frac{1}{1} = \\frac{5}{2}$ $C_t = \\frac{2}{5}\\ pF$",
+   "figure": "figs/ph/20/PH-L20-0056.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0057",
+   "question": "في الدائرة الموضحة، تكون قيمة سعة المكثف التي تكون عندها: (1) القيمة الفعالة للتيار المار 0.25 A هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.53 μF"
+    },
+    {
+     "k": "ب",
+     "t": "2.65 μF"
+    },
+    {
+     "k": "ج",
+     "t": "3.42 μF"
+    },
+    {
+     "k": "د",
+     "t": "4.59 μF"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$Z = \\frac{V}{I} = \\frac{500}{0.25} = 2000\\ \\Omega$ $X_C = \\sqrt{Z^2 - R^2} = \\sqrt{2000^2 - 1000^2} = 1732\\ \\Omega$ $C = \\frac{1}{2\\pi fX_C} = \\frac{1}{2\\pi\\times60\\times1732} = 1.53\\ \\mu F$",
+   "figure": "figs/ph/20/PH-L20-0057.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0058",
+   "question": "في الشكل المقابل إذا كانت سعة كل مكثف C تكون السعة الكلية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.5 C"
+    },
+    {
+     "k": "ب",
+     "t": "3 C"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{2}{3}$ C"
+    },
+    {
+     "k": "د",
+     "t": "C"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المكثفان الموصلان على التوازي: $C + C = 2C$ ويتصلان على التوالي مع المكثف الأول $C_t = \\frac{C\\times2C}{C + 2C} = \\frac{2}{3}C$",
+   "figure": "figs/ph/20/PH-L20-0058.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 79,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0059",
+   "question": "في الدائرة الموضحة، تكون قيمة سعة المكثف التي تكون عندها: (2) زاوية الطور بين التيار والجهد الكلي (−45°) تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5.3 μF"
+    },
+    {
+     "k": "ب",
+     "t": "4.33 μF"
+    },
+    {
+     "k": "ج",
+     "t": "2.65 μF"
+    },
+    {
+     "k": "د",
+     "t": "1.42 μF"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "زاوية الطور $45^\\circ$ تعني $\\tan\\varphi = \\frac{X_C}{R} = 1 \\Rightarrow X_C = R = 1000\\ \\Omega$ $C = \\frac{1}{2\\pi fX_C} = \\frac{1}{2\\pi\\times60\\times1000} = 2.65\\ \\mu F$",
+   "figure": "figs/ph/20/PH-L20-0059.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 79,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0060",
+   "question": "ثلاثة مكثفات سعتها $C_1$، $C_2$، $C_3$ متصلة معًا على التوازي والمجموعة متصلة بين قطبي بطارية، فإذا كانت $(C_3 > C_2 > C_1)$ وكان مقدار الشحنة المتراكمة على لوح كل مكثف هي $Q_1$، $Q_2$، $Q_3$ على الترتيب، فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$Q_3 > Q_2 > Q_1$"
+    },
+    {
+     "k": "ب",
+     "t": "$Q_1 > Q_3 > Q_2$"
+    },
+    {
+     "k": "ج",
+     "t": "$Q_1 > Q_2 > Q_3$"
+    },
+    {
+     "k": "د",
+     "t": "$Q_1 = Q_2 = Q_3$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "على التوازي يتساوى فرق الجهد على المكثفات $Q = CV$ فالشحنة تتناسب مع السعة: $Q_3 > Q_2 > Q_1$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 80,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0061",
+   "question": "في الشكل المقابل عدة مكثفات سعة كل منها 24 pF، فإن السعة الكلية لمجموعة المكثفات تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4.8 pF"
+    },
+    {
+     "k": "ب",
+     "t": "16.8 pF"
+    },
+    {
+     "k": "ج",
+     "t": "20 pF"
+    },
+    {
+     "k": "د",
+     "t": "24 pF"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفرع العلوي ثلاثة مكثفات على التوالي: $\\frac{24}{3} = 8\\ pF$ الفرع السفلي مكثفان على التوالي: $\\frac{24}{2} = 12\\ pF$ الفرعان على التوازي: $8 + 12 = 20\\ pF$",
+   "figure": "figs/ph/20/PH-L20-0061.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 81,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0062",
+   "question": "لديك مجموعة من المكثفات المتماثلة سعة كل منها 15 μF، فإن طريقة التوصيل التي تكون فيها السعة المكافئة لهذه المجموعة 10 μF هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المطلوب $10\\ \\mu F = \\frac{2}{3}\\times15$ مكثفان على التوازي $30\\ \\mu F$ ويتصلان على التوالي مع مكثف ثالث $15\\ \\mu F$ $C_t = \\frac{30\\times15}{30 + 15} = 10\\ \\mu F$ وهذا في الشكل (ب)",
+   "figure": "figs/ph/20/PH-L20-0062.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 82,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0063",
+   "question": "مجموعة مكثفات السعة الكلية لها 48 μF، يراد تقليل السعة الكلية لها إلى 30 μF عن طريق إضافة مكثف إلى هذه المجموعة فتكون سعة المكثف اللازم إضافته وطريقة توصيله هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "64 μF، على التوالي"
+    },
+    {
+     "k": "ب",
+     "t": "80 μF، على التوالي"
+    },
+    {
+     "k": "ج",
+     "t": "64 μF، على التوازي"
+    },
+    {
+     "k": "د",
+     "t": "80 μF، على التوازي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لتقليل السعة نضيف مكثفًا على التوالي $\\frac{1}{30} = \\frac{1}{48} + \\frac{1}{C} \\Rightarrow \\frac{1}{C} = \\frac{8 - 5}{240} = \\frac{1}{80}$ $C = 80\\ \\mu F$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 83,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0064",
+   "question": "الشكل المقابل يوضح أربعة مكثفات متصلة معًا بواسطة أربعة مفاتيح، أي من هذه المفاتيح عند فتحها تخفض السعة الكلية بمقدار 1.5 μF؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$K_1$"
+    },
+    {
+     "k": "ب",
+     "t": "$K_2$"
+    },
+    {
+     "k": "ج",
+     "t": "$K_3$"
+    },
+    {
+     "k": "د",
+     "t": "$K_4$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عند غلق المفاتيح كلها: $C_1 = 12 + 6 = 18\\ \\mu F$ و $C_2 = 3 + 6 = 9\\ \\mu F$ على التوالي: $\\frac{18\\times9}{27} = 6\\ \\mu F$ المطلوب أن تصبح السعة $6 - 1.5 = 4.5\\ \\mu F$ عند فتح $K_3$: $C_2 = 6\\ \\mu F$ فـ $C_t = \\frac{18\\times6}{18 + 6} = 4.5\\ \\mu F$",
+   "figure": "figs/ph/20/PH-L20-0064.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 84,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0065",
+   "question": "الشكل المقابل يوضح مكثفين x، y متصلين على التوالي، أي من الأشكال البيانية التالية يمثل نسب فرق الجهد بين طرفي كل منهما عند توصيلهما بمصدر تيار متردد؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المكثفان على التوالي فالشحنة واحدة $Q$ $V = \\frac{Q}{C}$ فجهد المكثف $x$ (سعته $C$) ضعف جهد $y$ (سعته $2C$) وهذا في الشكل (د)",
+   "figure": "figs/ph/20/PH-L20-0065.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 85,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0066",
+   "question": "ثلاثة مكثفات (x)، (y)، (z) سعتها C، 2 C، $\\frac{1}{2}$ C على الترتيب متصلة معًا ومع جهد مستمر كما بالشكل المقابل، فإن الترتيب الصحيح للمكثفات الثلاثة من حيث الشحنة المتكونة على كل منها هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$y > x > z$"
+    },
+    {
+     "k": "ب",
+     "t": "$z > x > y$"
+    },
+    {
+     "k": "ج",
+     "t": "$z = y > x$"
+    },
+    {
+     "k": "د",
+     "t": "$z > y > x$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$x$ و $y$ على التوازي: $C + 2C = 3C$ ويتصلان على التوالي مع $z$ شحنة $z$ تساوي الشحنة الكلية $Q$ وهي أكبر شحنة الشحنة تنقسم بين $x$ و $y$ بنسبة سعتيهما $1 : 2$ فـ $Q_y = \\frac{2}{3}Q > Q_x = \\frac{1}{3}Q$ فالترتيب $z > y > x$",
+   "figure": "figs/ph/20/PH-L20-0066.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 86,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0067",
+   "question": "في الدائرة الكهربية الموضحة مصدر مستمر جهده 120 V يتصل بثلاثة مكثفات x، y، z، فإن: (1) فرق الجهد بين طرفي كل من المكثفين x، z على الترتيب هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "120 V، 60 V"
+    },
+    {
+     "k": "ب",
+     "t": "40 V، 80 V"
+    },
+    {
+     "k": "ج",
+     "t": "80 V، 40 V"
+    },
+    {
+     "k": "د",
+     "t": "60 V، 20 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$y$ و $z$ على التوازي: $2 + 4 = 6\\ \\mu F$ ويتصلان على التوالي مع $x$ $C_t = \\frac{3\\times6}{3 + 6} = 2\\ \\mu F \\Rightarrow Q = C_tV = 2\\times120 = 240\\ \\mu C$ $V_x = \\frac{Q}{C_x} = \\frac{240}{3} = 80\\ V$ $V_z = V_y = 120 - 80 = 40\\ V$",
+   "figure": "figs/ph/20/PH-L20-0067.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 87,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0068",
+   "question": "في الدائرة الكهربية الموضحة مصدر مستمر جهده 120 V يتصل بثلاثة مكثفات x، y، z، فإن: (2) الشحنة الكهربية المتراكمة على المكثفين x، y على الترتيب تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "240 μC، 80 μC"
+    },
+    {
+     "k": "ب",
+     "t": "120 μC، 160 μC"
+    },
+    {
+     "k": "ج",
+     "t": "80 μC، 120 μC"
+    },
+    {
+     "k": "د",
+     "t": "160 μC، 120 μC"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "من الجزء السابق الشحنة الكلية $Q = 240\\ \\mu C$ وهي شحنة $x$ لأنه على التوالي مع المجموعة $V_y = 40\\ V \\Rightarrow Q_y = C_yV_y = 2\\times40 = 80\\ \\mu C$",
+   "figure": "figs/ph/20/PH-L20-0068.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 88,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0069",
+   "question": "دائرة كهربية تتكون من عدة مكثفات مختلفة السعة متصلة مع مصدر كهربي مهمل المقاومة الداخلية كما موضح بالشكل، أي من هذه المكثفات يكون مشحونًا بأكبر كمية شحنة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$C_1$"
+    },
+    {
+     "k": "ب",
+     "t": "$C_2$"
+    },
+    {
+     "k": "ج",
+     "t": "$C_3$"
+    },
+    {
+     "k": "د",
+     "t": "$C_4$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$C_1$ و $C_2$ على التوازي: $3C$ و $C_3$ و $C_4$ على التوازي: $7C$ وهما على التوالي $C_t = \\frac{3C\\times7C}{10C} = 2.1\\,C \\Rightarrow Q = 2.1\\,CV$ $V_{12} = \\frac{Q}{3C} = 0.7\\,V$ و $V_{34} = \\frac{Q}{7C} = 0.3\\,V$ $Q_1 = 0.7\\,CV$ ، $Q_2 = 1.4\\,CV$ ، $Q_3 = 0.9\\,CV$ ، $Q_4 = 1.2\\,CV$ فأكبر شحنة على $C_2$",
+   "figure": "figs/ph/20/PH-L20-0069.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 89,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0070",
+   "question": "مكثفان غير مشحونين متصلان ببطارية قوتها الدافعة الكهربية 24 V كما بالدائرة المقابلة، عند توصيل المفتاح (S) في الوضع (1) حتى تمام شحن المكثف $C_1$ ثم توصيل المفتاح في الوضع (2)، فإن فرق الجهد بين طرفي المكثف $C_1$ يصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 V"
+    },
+    {
+     "k": "ب",
+     "t": "10 V"
+    },
+    {
+     "k": "ج",
+     "t": "20 V"
+    },
+    {
+     "k": "د",
+     "t": "15 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "في الوضع (1) يشحن $C_1$ بجهد البطارية: $Q = C_1V = 100\\times24 = 2400\\ pC$ في الوضع (2) تتوزع الشحنة على $C_1$ و $C_2$ على التوازي ولا تتغير الشحنة الكلية $V' = \\frac{Q}{C_1 + C_2} = \\frac{2400}{120} = 20\\ V$",
+   "figure": "figs/ph/20/PH-L20-0070.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 90,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0071",
+   "question": "يتصل مكثف مشحون سعته $C_1$ بمكثف غير مشحون سعته 3 $C_1$ بواسطة مفتاح K كما بالشكل، عند غلق المفتاح K فإن شحنة المكثف $C_1$ ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد للضعف"
+    },
+    {
+     "k": "ب",
+     "t": "تقل للنصف"
+    },
+    {
+     "k": "ج",
+     "t": "تقل للثلث"
+    },
+    {
+     "k": "د",
+     "t": "تقل للربع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الشحنة تتوزع بين المكثفين على التوازي بنسبة سعتيهما ($C_1 : 3C_1 = 1 : 3$) فتصبح شحنة $C_1$ ربع الشحنة الكلية، أي تقل للربع",
+   "figure": "figs/ph/20/PH-L20-0071.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 91,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0072",
+   "question": "مكثفان مشحونان (x)، (y) سعتهما C، 2 C على الترتيب وفرق الجهد عبرهما متساوٍ متصلان ببعضهما عن طريق مفتاح (K) كما بالشكل المقابل، ماذا يحدث لفرق الجهد عبر كل من المكثفين (x)، (y) على الترتيب بعد غلق المفتاح (K)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يتغير، لا يتغير"
+    },
+    {
+     "k": "ب",
+     "t": "يقل، يقل"
+    },
+    {
+     "k": "ج",
+     "t": "يزداد، يقل"
+    },
+    {
+     "k": "د",
+     "t": "يقل، يزداد"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اللوحان المتصلان عبر المفتاح مختلفا الشحنة، فتلغي الشحنتان بعضهما جزئيًا $Q_x = CV$ و $Q_y = 2CV$ فالشحنة الباقية $2CV - CV = CV$ تتوزع على السعتين على التوازي $V' = \\frac{CV}{C + 2C} = \\frac{V}{3}$ فيقل فرق الجهد على كل منهما",
+   "figure": "figs/ph/20/PH-L20-0072.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 92,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0073",
+   "question": "الشكل المقابل يوضح مخطط اتجاهي لفرق الجهد والتيار في دائرة تيار متردد، فإن هذه الدائرة يمكن أن تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "RLC فقط"
+    },
+    {
+     "k": "ب",
+     "t": "RL فقط"
+    },
+    {
+     "k": "ج",
+     "t": "RC فقط"
+    },
+    {
+     "k": "د",
+     "t": "RL أو RLC"
+    }
+   ],
+   "answer": "د",
+   "explanation": "متجه التيار يتأخر عن متجه الجهد بزاوية $45^\\circ$ فالدائرة حثية وهذا يحدث في دائرة $RL$ أو دائرة $RLC$ إذا كانت $X_L > X_C$",
+   "figure": "figs/ph/20/PH-L20-0073.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 92,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0074",
+   "question": "مكثفان مشحونان (x)، (y) سعتهما C، 2 C وفرق الجهد عبرهما 1 V، 2.5 V على الترتيب متصلان عن طريق مفتاح كما بالشكل المقابل، بعد غلق المفتاح فإن فرق الجهد عبر المكثف (x) ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يظل 1 V"
+    },
+    {
+     "k": "ب",
+     "t": "يصبح 2 V"
+    },
+    {
+     "k": "ج",
+     "t": "يصبح 3 V"
+    },
+    {
+     "k": "د",
+     "t": "يصبح 4 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اللوحان المتصلان متفقا الشحنة فتتجمع الشحنتان $Q_x = C\\times1 = C$ و $Q_y = 2C\\times2.5 = 5C$ $V' = \\frac{Q_x + Q_y}{C + 2C} = \\frac{6C}{3C} = 2\\ V$",
+   "figure": "figs/ph/20/PH-L20-0074.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 93,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0075",
+   "question": "في الدائرة الكهربية المبينة بالشكل، تكون: (1) قيمة كل من $I_1$، $I_3$ على الترتيب تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 A، 2 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.75 A، 0.75 A"
+    },
+    {
+     "k": "ج",
+     "t": "1.25 A، 0.5 A"
+    },
+    {
+     "k": "د",
+     "t": "1.25 A، 1.25 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "في الحالة المستقرة لا يمر تيار في الفرع الذي به المكثف: $I_2 = 0$ فيمر نفس التيار في $R_1$ و $R_3$: $I_1 = I_3 = \\frac{15}{7 + 5} = 1.25\\ A$",
+   "figure": "figs/ph/20/PH-L20-0075.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 96,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0076",
+   "question": "في الدائرة الكهربية المبينة بالشكل، تكون: (2) الشحنة المتراكمة على أحد لوحي المكثف تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.125 μC"
+    },
+    {
+     "k": "ب",
+     "t": "0.5 μC"
+    },
+    {
+     "k": "ج",
+     "t": "3.2 μC"
+    },
+    {
+     "k": "د",
+     "t": "5.5 μC"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "من الجزء السابق $I_3 = 1.25\\ A$ فالجهد بين طرفي $R_3$ هو $V = 1.25\\times5 = 6.25\\ V$ لا يمر تيار في $R_2$ فلا يسقط عليها جهد، ويكون جهد المكثف الفرق بين $6.25\\ V$ وجهد البطارية $6\\ V$ $V_C = 6.25 - 6 = 0.25\\ V$ ومنه $Q = CV_C = 2\\times0.25 = 0.5\\ \\mu C$",
+   "figure": "figs/ph/20/PH-L20-0076.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 97,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0077",
+   "question": "في دائرة التيار المتردد الموضحة: (1) تكون قيمة المعاوقة الكلية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1000 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "2000 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "5000 Ω"
+    },
+    {
+     "k": "د",
+     "t": "$1000\\sqrt{2}$ Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\omega = 2\\pi f = 2\\pi\\times\\frac{500}{\\pi} = 1000\\ rad/s$ $X_L = \\omega L = 1000\\times2 = 2000\\ \\Omega$ ، $X_C = \\frac{1}{\\omega C} = \\frac{1}{1000\\times10^{-6}} = 1000\\ \\Omega$ $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{1000^2 + 1000^2} = 1000\\sqrt{2}\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0077.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 99,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0078",
+   "question": "مكثف ثابت السعة متصل مباشرةً بمصدر تيار متردد تردده f فكانت مفاعلته السعوية $X_C$، فإذا زاد تردد التيار إلى ثلاثة أمثال فإن مفاعلته السعوية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد لثلاثة أمثال"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد لتسعة أمثال"
+    },
+    {
+     "k": "ج",
+     "t": "تقل للثلث"
+    },
+    {
+     "k": "د",
+     "t": "تظل كما هي"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$X_C = \\frac{1}{2\\pi fC}$ فالمفاعلة السعوية تتناسب عكسيًا مع التردد عند زيادة التردد ثلاثة أمثال تقل المفاعلة للثلث",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 101,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0079",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين المفاعلة السعوية $(X_C)$ لمكثف متغير السعة متصل بمصدر جهد متردد تردده f ومقلوب سعة المكثف $\\left(\\frac{1}{C}\\right)$، فإن قيمة تردد التيار f تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "52.55 Hz"
+    },
+    {
+     "k": "ب",
+     "t": "64.54 Hz"
+    },
+    {
+     "k": "ج",
+     "t": "79.55 Hz"
+    },
+    {
+     "k": "د",
+     "t": "81.48 Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$X_C = \\frac{1}{2\\pi f}\\times\\frac{1}{C}$ فميل الخط $= \\frac{1}{2\\pi f}$ الميل $= \\frac{2000}{1000\\times10^3} = 2\\times10^{-3}$ $f = \\frac{1}{2\\pi\\times2\\times10^{-3}} = 79.55\\ Hz$",
+   "figure": "figs/ph/20/PH-L20-0079.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 102,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0080",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين المفاعلة السعوية $(X_C)$ لمكثفين سعتهما $C_1$، $C_2$ والتردد (f) فإن العلاقة بينهما هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$C_1 = C_2$"
+    },
+    {
+     "k": "ب",
+     "t": "$C_1 > C_2$"
+    },
+    {
+     "k": "ج",
+     "t": "$C_1 < C_2$"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديدها"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_C = \\frac{1}{2\\pi fC}$ فعند نفس التردد المفاعلة تتناسب عكسيًا مع السعة المنحنى (1) أقل مفاعلة من (2) فسعته أكبر: $C_1 > C_2$",
+   "figure": "figs/ph/20/PH-L20-0080.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 103,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0081",
+   "question": "مصدر تيار متردد يمكن تغيير تردده مع بقاء القيمة الفعالة لجهده ثابتة وُصل مع مكثف سعته C كما هو موضح بالشكل، فأي من الأشكال البيانية التالية يمثل العلاقة بين القيمة الفعالة لتيار الدائرة $(I_{eff})$ والتردد الزاوي (ω) للمصدر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I_{eff} = \\frac{V}{X_C} = V\\,\\omega C$ والجهد ثابت فالتيار يتناسب طرديًا مع $\\omega$: خط مستقيم يمر بنقطة الأصل",
+   "figure": "figs/ph/20/PH-L20-0081.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 104,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0082",
+   "question": "مكثف سعته $\\frac{7000}{11}$ μF متصل بمصدر تيار متردد 20 V تردده 50 Hz، فإن: (2) قيمة التيار المار بالدائرة هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1 A"
+    },
+    {
+     "k": "ب",
+     "t": "2 A"
+    },
+    {
+     "k": "ج",
+     "t": "3 A"
+    },
+    {
+     "k": "د",
+     "t": "4 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I = \\frac{V}{X_C} = \\frac{20}{5} = 4\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 107,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0083",
+   "question": "الشكل المقابل يوضح دائرتين تحتوي كل منهما على مصدر تيار متردد ومكثف فإذا كان $\\frac{(X_C)_1}{(X_C)_2} = \\frac{2}{3}$، فإن ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{C_1}{C_2} = \\dfrac{3}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{C_1}{C_2} = \\dfrac{6}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{C_1}{C_2} = \\dfrac{8}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{C_1}{C_2} = \\dfrac{1}{12}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_C \\propto \\frac{1}{fC}$ فـ $\\frac{(X_C)_1}{(X_C)_2} = \\frac{f_2C_2}{f_1C_1} = \\frac{4fC_2}{fC_1} = \\frac{2}{3}$ $\\frac{C_1}{C_2} = \\frac{4\\times3}{2} = 6$",
+   "figure": "figs/ph/20/PH-L20-0083.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 108,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0084",
+   "question": "مكثف سعته $\\frac{700}{22}$ μF متصل بطرفي مصدر متردد القيمة اللحظية لجهده تعطى من المعادلة $V = 100 \\sin (200 \\pi t)$، فإن القيمة اللحظية للتيار المار في الدائرة تعطى من المعادلة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$I = 2 \\sin (200 \\pi t)$"
+    },
+    {
+     "k": "ب",
+     "t": "$I = 0.5 \\sin \\left(200 \\pi t + \\dfrac{\\pi}{2}\\right)$"
+    },
+    {
+     "k": "ج",
+     "t": "$I = 2 \\sin \\left(200 \\pi t - \\dfrac{\\pi}{2}\\right)$"
+    },
+    {
+     "k": "د",
+     "t": "$I = 2 \\sin \\left(200 \\pi t + \\dfrac{\\pi}{2}\\right)$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\omega = 200\\pi$ فـ $X_C = \\frac{1}{\\omega C} = \\frac{1}{200\\pi\\times\\frac{700}{22}\\times10^{-6}} = 50\\ \\Omega$ $I_{max} = \\frac{V_{max}}{X_C} = \\frac{100}{50} = 2\\ A$ التيار في المكثف يسبق الجهد بزاوية $\\frac{\\pi}{2}$ فـ $I = 2\\sin\\left(200\\pi t + \\frac{\\pi}{2}\\right)$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 109,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0085",
+   "question": "مصدر متردد جهده الفعال 500 V وتردده $\\frac{100}{\\pi}$ Hz يتصل بمجموعة من المكثفات كما بالشكل المقابل، فيمر بالدائرة تيار قيمته الفعالة 2 A، فإن قيمة سعة المكثف C تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "15 μF"
+    },
+    {
+     "k": "ب",
+     "t": "10 μF"
+    },
+    {
+     "k": "ج",
+     "t": "20 μF"
+    },
+    {
+     "k": "د",
+     "t": "50 μF"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\omega = 2\\pi f = 2\\pi\\times\\frac{100}{\\pi} = 200\\ rad/s$ $X_C = \\frac{V}{I} = \\frac{500}{2} = 250\\ \\Omega \\Rightarrow C_t = \\frac{1}{\\omega X_C} = \\frac{1}{200\\times250} = 20\\ \\mu F$ $30$ و $15$ على التوالي: $\\frac{30\\times15}{45} = 10\\ \\mu F$ وهما على التوازي مع $C$ $10 + C = 20 \\Rightarrow C = 10\\ \\mu F$",
+   "figure": "figs/ph/20/PH-L20-0085.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 111,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0086",
+   "question": "من الدائرة الكهربية الموضحة، تكون: (2) قيمة التيار المار بالدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.51 A"
+    },
+    {
+     "k": "ب",
+     "t": "1 A"
+    },
+    {
+     "k": "ج",
+     "t": "2.85 A"
+    },
+    {
+     "k": "د",
+     "t": "4 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$Z = 5\\ \\Omega$ من الجزء السابق $I = \\frac{V}{Z} = \\frac{20}{5} = 4\\ A$",
+   "figure": "figs/ph/20/PH-L20-0086.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 113,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "default",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0087",
+   "question": "ثلاثة مكثفات سعتها 10، 20، 30 ميكروفاراد وُصلت على التوالي بمصدر كهربي قوته الدافعة الكهربية 200 فولت وتردده 42 هيرتز، فإن: (2) قيمة التيار المار في الدائرة هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3.16 A"
+    },
+    {
+     "k": "ب",
+     "t": "1.58 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.29 A"
+    },
+    {
+     "k": "د",
+     "t": "0.14 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$X_C = 695\\ \\Omega$ من الجزء السابق $I = \\frac{V}{X_C} = \\frac{200}{695} = 0.29\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 114,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0088",
+   "question": "مصدر متردد جهده 400 V وتردده 50 Hz يتصل بمجموعة من المكثفات كما بالشكل المقابل، فإن قيمة التيار الكلي المار في المصدر الكهربي تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.94 A"
+    },
+    {
+     "k": "ب",
+     "t": "2.03 A"
+    },
+    {
+     "k": "ج",
+     "t": "4.02 A"
+    },
+    {
+     "k": "د",
+     "t": "5.03 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الفرع العلوي: $30$ و $15$ على التوالي $= 10\\ \\mu F$ الفرع السفلي: $30$ و $60$ على التوالي $= \\frac{30\\times60}{90} = 20\\ \\mu F$ الفروع الثلاثة على التوازي: $C_t = 10 + 10 + 20 = 40\\ \\mu F$ $X_C = \\frac{1}{2\\pi\\times50\\times40\\times10^{-6}} = 79.6\\ \\Omega \\Rightarrow I = \\frac{400}{79.6} = 5.03\\ A$",
+   "figure": "figs/ph/20/PH-L20-0088.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 115,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0089",
+   "question": "من الشكل المقابل تكون ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$: 12 V، $V_2$: 5 V، $V_3$: 5 V"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$: 10 V، $V_2$: 8 V، $V_3$: 4 V"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$: 12 V، $V_2$: 6 V، $V_3$: 4 V"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$: 4 V، $V_2$: 6 V، $V_3$: 12 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المكثفات على التوالي فالتيار واحد وجهد كل مكثف يتناسب عكسيًا مع سعته $V_1 : V_2 : V_3 = \\frac{1}{1} : \\frac{1}{2} : \\frac{1}{3} = 6 : 3 : 2$ مجموع النسب $11$ يقابل $22\\ V$ فكل وحدة $2\\ V$ $V_1 = 12\\ V$ ، $V_2 = 6\\ V$ ، $V_3 = 4\\ V$",
+   "figure": "figs/ph/20/PH-L20-0089.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1.6287b678.json",
+    "group": "أسئلة",
+    "position": 116,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0090",
+   "question": "في الدائرة الموضحة زاوية الطور بين الجهد الكلي والتيار 30°، وعند توصيل المكثف بآخر مماثل له على التوازي تصبح زاوية الطور بين الجهد الكلي والتيار ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "22.65°"
+    },
+    {
+     "k": "ب",
+     "t": "36.24°"
+    },
+    {
+     "k": "ج",
+     "t": "40.89°"
+    },
+    {
+     "k": "د",
+     "t": "50.92°"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\tan30^\\circ = \\frac{X_L - X_C}{R} = \\frac{X_L - \\frac{1}{2}X_L}{R} \\Rightarrow X_L = 2R\\tan30^\\circ = 1.155\\,R$ توصيل مكثف مماثل على التوازي يضاعف السعة فتصبح $X_C' = \\frac{X_L}{4}$ $\\tan\\varphi' = \\frac{X_L - \\frac{1}{4}X_L}{R} = 0.75\\times1.155 = 0.866$ $\\varphi' = 40.89^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0090.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 118,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0091",
+   "question": "في الشكل (1) دائرة تيار متردد (RLC)، والشكل (2) يمثل بيانيًا تغير كل من الجهد الكلي (V) بالدائرة والتيار (I) المار بها مع الزمن (t)، فإن المفاعلة السعوية $(X_C)$ للمكثف تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{R}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "R"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{3}{2}$ R"
+    },
+    {
+     "k": "د",
+     "t": "3 R"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "من الشكل (2) قمة $V$ عند $\\frac{T}{8}$ وقمة $I$ عند $\\frac{T}{4}$ فالجهد يسبق التيار بـ $\\frac{T}{8}$ أي $\\varphi = 45^\\circ$ $\\tan\\varphi = \\frac{X_L - X_C}{R} = \\frac{2R - X_C}{R} = 1$ $X_C = R$",
+   "figure": "figs/ph/20/PH-L20-0091.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2.5eb3abc7.json",
+    "group": "أسئلة",
+    "position": 120,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0092",
+   "question": "فى الدائرة الكهربية الموضحة، عند غلق المفتاح (K) فإن زاوية الطور بين الجهد الكلى (V) والتيار (I) .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزيد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "تصبح صفرًا"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "غلق K يقصر إحدى المقاومتين فتقل المقاومة الكلية. $\\tan\\theta = \\frac{X_L}{R}$ فتزيد زاوية الطور.",
+   "figure": "figs/ph/20/PH-L20-0092.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0093",
+   "question": "فى الدائرة الكهربية الموضحة، عند استبدال المصدر بآخر له تردد أقل مع ثبات (V) فإن .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المفاعلة الحثية للملف : تقل ، زاوية الطور بين الجهد الكلى والتيار : تزيد"
+    },
+    {
+     "k": "ب",
+     "t": "المفاعلة الحثية للملف : تزيد ، زاوية الطور بين الجهد الكلى والتيار : تقل"
+    },
+    {
+     "k": "ج",
+     "t": "المفاعلة الحثية للملف : تقل ، زاوية الطور بين الجهد الكلى والتيار : تقل"
+    },
+    {
+     "k": "د",
+     "t": "المفاعلة الحثية للملف : تزيد ، زاوية الطور بين الجهد الكلى والتيار : تزيد"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$X_L = 2\\pi f L$ فتقل المفاعلة الحثية بنقص التردد. $\\tan\\theta = \\frac{X_L}{R}$ فتقل زاوية الطور.",
+   "figure": "figs/ph/20/PH-L20-0093.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0094",
+   "question": "فى الدائرة الكهربية الموضحة، عند غلق المفتاح (K) فإن زاوية الطور بين الجهد الكلى (V) والتيار (I) .......... (دور ثانٍ ٢١ ، استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تبقى ثابتة"
+    },
+    {
+     "k": "ج",
+     "t": "تزيد"
+    },
+    {
+     "k": "د",
+     "t": "تصبح صفرًا"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "غلق K يجعل المقاومتين على التوازى فتقل المقاومة الكلية للنصف. $\\tan\\theta = \\frac{X_L}{R}$ فتزيد زاوية الطور.",
+   "figure": "figs/ph/20/PH-L20-0094.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     },
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0095",
+   "question": "فى الدائرة المقابلة، ملف حث (مهمل المقاومة الأومية) تتوزع لفاته بانتظام عند قص $\\frac{1}{4}$ طول الملف وتوصيل الباقى فى الدائرة دون تغيير باقى العوامل، فإن زاوية الطور بين الجهد الكلى والتيار تقل بمقدار .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$8.13^\\circ$"
+    },
+    {
+     "k": "ب",
+     "t": "$36.87^\\circ$"
+    },
+    {
+     "k": "ج",
+     "t": "$30.96^\\circ$"
+    },
+    {
+     "k": "د",
+     "t": "$14.04^\\circ$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$L = \\frac{\\mu A N^2}{\\ell}$ ، بقص الربع يصبح $N' = \\frac{3}{4}N$ و $\\ell' = \\frac{3}{4}\\ell$ فيصبح $L' = \\frac{3}{4}L$ قبل القص : $\\tan\\theta_1 = 1$ ، $\\theta_1 = 45^\\circ$ بعد القص : $\\tan\\theta_2 = 0.75$ ، $\\theta_2 = 36.87^\\circ$ $\\Delta\\theta = 8.13^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0095.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0096",
+   "question": "وصل سلك مستقيم بمصدر متردد فكانت القيمة الفعالة للتيار المار به تساوى I، ثم لف السلك على هيئة ملف حث ووصل بنفس المصدر، فإن القيمة الفعالة للتيار المار به .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تظل ثابتة"
+    },
+    {
+     "k": "ج",
+     "t": "تزيد"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لف السلك على هيئة ملف يضيف مفاعلة حثية فتزداد المعاوقة ويقل التيار.",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0097",
+   "question": "الشكل البيانى المقابل يمثل العلاقة بين شدة تيار مستمر (I) والزمن (t)، أى من الأشكال البيانية التالية يمثل التيار المتردد الذى يعطى نفس الطاقة الحرارية فى نفس المقاومة خلال نفس الزمن والتى يولدها التيار المستمر ؟ (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يجب أن تكون القيمة الفعالة للتيار المتردد 141.4 A $I_{max} = \\sqrt{2} \\times 141.4 = 200\\ A$ فى (ج) الزمن الدورى 20 ms فعند 2.5 ms تكون الزاوية $45^\\circ$ $I = 200 \\sin 45^\\circ = 100\\sqrt{2}\\ A$ وهو ما يوضحه الشكل.",
+   "figure": "figs/ph/20/PH-L20-0097.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0098",
+   "question": "فى الدائرة الكهربية الموضحة، تكون زاوية الطور بين فرق الجهد الكلى $V_t$ والتيار الكهربى I = .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$38^\\circ$"
+    },
+    {
+     "k": "ب",
+     "t": "$35^\\circ$"
+    },
+    {
+     "k": "ج",
+     "t": "$-38^\\circ$"
+    },
+    {
+     "k": "د",
+     "t": "$-35^\\circ$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\omega = 400\\ rad/s$ ، المكثفان على التوازى $C = 80\\ \\mu F$ $X_C = \\frac{1}{400 \\times 80 \\times 10^{-6}} = 31.25\\ \\Omega$ $\\tan\\theta = \\frac{-31.25}{40}$ ، $\\theta = -38^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0098.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0099",
+   "question": "فى الدائرة الموضحة كانت زاوية الطور بين الجهد الكلى والتيار ($-45^\\circ$)، عند غلق المفتاح K تصبح الزاوية .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$0^\\circ$"
+    },
+    {
+     "k": "ب",
+     "t": "$-26.6^\\circ$"
+    },
+    {
+     "k": "ج",
+     "t": "$-63.4^\\circ$"
+    },
+    {
+     "k": "د",
+     "t": "$-90^\\circ$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "قبل الغلق $\\tan\\theta = -1$ أى $X_C = R$ بعد الغلق تتضاعف السعة فتصبح $X_C = \\frac{R}{2}$ $\\tan\\theta = -\\frac{1}{2}$ ، $\\theta = -26.6^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0099.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0100",
+   "question": "الشكل المقابل يوضح دائرة RLC موصلة بمصدر تيار متردد قوته الدافعة الكهربية 200 V وتردده 50 Hz، فإن المعاوقة الكلية للدائرة تساوى تقريبًا .......... (تجريبى / مايو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "40 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "50 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "100 Ω"
+    },
+    {
+     "k": "د",
+     "t": "30 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_L = 2 \\times \\frac{22}{7} \\times 50 \\times \\frac{7}{22} = 100\\ \\Omega$ $X_C = \\frac{1}{2\\pi \\times 50 \\times 5.3 \\times 10^{-5}} = 60\\ \\Omega$ $Z = \\sqrt{30^2 + 40^2} = 50\\ \\Omega$",
+   "figure": "figs/ph/20/PH-L20-0100.png",
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0101",
+   "question": "فى الدائرة الكهربية الموضحة بالشكل، إذا تم استبدال الملف بآخر له نفس الطول ونفس مساحة المقطع ونفس مادة السلك، وعدد لفاته ضعف عدد لفات الملف الأصلى، فإن النسبة بين (معاوقة الدائرة فى الحالة الثانية) إلى (معاوقة الدائرة فى الحالة الأولى) = .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\sqrt{10}$"
+    },
+    {
+     "k": "ب",
+     "t": "$20\\sqrt{10}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{1}{\\sqrt{10}}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{20\\sqrt{2}}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "قبل الاستبدال $X_L = X_C$ فتكون $Z_1 = R = 20\\ \\Omega$ $L \\propto N^2$ فتصبح $X_L = 80\\ \\Omega$ $Z_2 = \\sqrt{20^2 + (80 - 20)^2} = 20\\sqrt{10}\\ \\Omega$ $\\frac{Z_2}{Z_1} = \\sqrt{10}$",
+   "figure": "figs/ph/20/PH-L20-0101.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "تابع دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_2_past.b1ad507f.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0102",
+   "question": "تمثل الأشكال التالية أربع دوائر كهربية بكل منها مقاومة R والمصادر الكهربية فى كل منها مهملة المقاومة الأومية، فإن الدائرة التى تكون القدرة المستهلكة بها أكبر هى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$P = \\frac{V_{eff}^2}{R}$ (أ) $\\frac{V^2}{R}$ ، (ب) $V_{eff} = \\sqrt{2}V$ فتكون $\\frac{2V^2}{R}$ (ج) $\\frac{V^2}{R}$ ، (د) $\\frac{4V^2}{R}$",
+   "figure": "figs/ph/20/PH-L20-0102.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0103",
+   "question": "يوضح الشكل ملفات حث عديمة المقاومة الأومية متصلة بمصدر متردد، فإن جهد المصدر المتردد يساوى .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 V"
+    },
+    {
+     "k": "ب",
+     "t": "40 V"
+    },
+    {
+     "k": "ج",
+     "t": "120 V"
+    },
+    {
+     "k": "د",
+     "t": "80 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\omega = 2\\pi f = 1000\\ rad/s$ الفرع العلوى : $L = 0.4 + 0.2 = 0.6\\ H$ ويمر به 0.2 A $V = I\\omega L = 0.2 \\times 1000 \\times 0.6 = 120\\ V$",
+   "figure": "figs/ph/20/PH-L20-0103.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0104",
+   "question": "يوضح الشكل مصدر متردد جهده اللحظى يعطى بالعلاقة $V = 200\\sin(100\\pi t)$ متصل بملف حث (X) حثه الذاتى L عديم المقاومة الأومية، فإذا علمت أن القيمة الفعالة للتيار المار بالدائرة هى 2 A، فما قيمة معامل الحث الذاتى لملف آخر عديم المقاومة الأومية يتصل مع الملف (X) حتى تزداد القيمة الفعالة للتيار المار بالدائرة للضعف ؟ وما طريقة توصيله مع الملف (X) ؟ (تجريبى / مايو ٢١ ، استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.22 H ، على التوالى"
+    },
+    {
+     "k": "ب",
+     "t": "0.22 H ، على التوازى"
+    },
+    {
+     "k": "ج",
+     "t": "0.11 H ، على التوالى"
+    },
+    {
+     "k": "د",
+     "t": "0.11 H ، على التوازى"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V_{eff} = \\frac{200}{\\sqrt{2}} = 141.4\\ V$ $X_L = \\frac{141.4}{2} = 70.7\\ \\Omega$ $L = \\frac{X_L}{\\omega} = \\frac{70.7}{100\\pi} = 0.225\\ H$ لمضاعفة التيار تقل المفاعلة للنصف فيوصل ملف مماثل 0.22 H على التوازى.",
+   "figure": "figs/ph/20/PH-L20-0104.png",
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     },
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0105",
+   "question": "ثلاثة ملفات حث مهملة المقاومة الأومية متصلة معًا كما بالشكل، إذا كانت القيمة الفعالة للتيار الكهربى المار فى الدائرة 5 A وبإهمال الحث المتبادل بين هذه الملفات فإن قيمة L تساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.6 H"
+    },
+    {
+     "k": "ب",
+     "t": "0.4 H"
+    },
+    {
+     "k": "ج",
+     "t": "0.3 H"
+    },
+    {
+     "k": "د",
+     "t": "0.2 H"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\omega = 2\\pi f = 200\\ rad/s$ $X_L = \\frac{200}{5} = 40\\ \\Omega \\Rightarrow L_{eq} = 0.2\\ H$ الفرع العلوى $0.1 + 0.2 = 0.3\\ H$ على التوازى مع L $\\frac{0.3 L}{0.3 + L} = 0.2 \\Rightarrow L = 0.6\\ H$",
+   "figure": "figs/ph/20/PH-L20-0105.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0106",
+   "question": "أربعة ملفات حث مهملة المقاومة الأومية معامل الحث الذاتى لكل منها 50 mH متصلة معًا كما بالدائرة المقابلة، فإذا كانت القيمة الفعالة للتيار المار فى الدائرة 10 A وبإهمال الحث المتبادل بين الملفات فإن تردد هذا التيار يساوى تقريبًا .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 Hz"
+    },
+    {
+     "k": "ب",
+     "t": "50 Hz"
+    },
+    {
+     "k": "ج",
+     "t": "10 Hz"
+    },
+    {
+     "k": "د",
+     "t": "60 Hz"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كل فرع ملفان على التوالى $0.1\\ H$ والفرعان على التوازى : $L = 0.05\\ H$ $X_L = \\frac{31.4}{10} = 3.14\\ \\Omega$ $f = \\frac{X_L}{2\\pi L} = \\frac{3.14}{2 \\times 3.14 \\times 0.05} = 10\\ Hz$",
+   "figure": "figs/ph/20/PH-L20-0106.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0107",
+   "question": "عندما يتصل مصدر متردد (50 Hz ، 220 V) بملف حثه الذاتى L مهمل المقاومة الأومية كما بالشكل يمر تيار قيمته 2 A خلال الملف، فإن قيمة معامل الحث الذاتى L هى .......... (π = 3.14) (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.7 H"
+    },
+    {
+     "k": "ب",
+     "t": "0.35 H"
+    },
+    {
+     "k": "ج",
+     "t": "4.4 H"
+    },
+    {
+     "k": "د",
+     "t": "0.04 H"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_L = \\frac{220}{2} = 110\\ \\Omega$ $L = \\frac{110}{2 \\times 3.14 \\times 50} = 0.35\\ H$",
+   "figure": "figs/ph/20/PH-L20-0107.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0108",
+   "question": "ملف حثه الذاتى (L) مهمل المقاومة الأومية أدمج فى دائرتين للتيار المتردد كما هو موضح بالشكل، فإن النسبة بين تيار الدائرة (1) إلى تيار الدائرة (2) = .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{1}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{4}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{2}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$I = \\frac{V}{2\\pi f L}$ $\\frac{I_1}{I_2} = \\frac{220/50}{110/100} = \\frac{4}{1}$",
+   "figure": "figs/ph/20/PH-L20-0108.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0109",
+   "question": "من البيانات الموضحة على الشكل تكون القيمة الفعالة للتيار المار فى الدائرة تساوى .......... (علمًا بأن : المقاومة الأومية بالدائرة مهملة) (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.05 mA"
+    },
+    {
+     "k": "ب",
+     "t": "0.5 mA"
+    },
+    {
+     "k": "ج",
+     "t": "5 mA"
+    },
+    {
+     "k": "د",
+     "t": "50 mA"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\omega = 1000\\ rad/s$ كل فرع $1\\ H$ والفرعان على التوازى : $L = 0.5\\ H$ $X_L = 500\\ \\Omega$ $I = \\frac{25}{500} = 0.05\\ A = 50\\ mA$",
+   "figure": "figs/ph/20/PH-L20-0109.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0110",
+   "question": "ثلاثة ملفات حث مهملة المقاومة الأومية متصلة مع مصدر تيار متردد كما بالشكل، فإن معامل الحث الذاتى للملف (L) الذى يسمح بمرور تيار كهربى فى الدائرة قيمته 3 A مقداره .......... (بفرض إهمال الحث المتبادل بين الملفات) (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.08 mH"
+    },
+    {
+     "k": "ب",
+     "t": "80 mH"
+    },
+    {
+     "k": "ج",
+     "t": "40 mH"
+    },
+    {
+     "k": "د",
+     "t": "120 mH"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\omega = 100\\ rad/s$ ، $X_L = \\frac{12}{3} = 4\\ \\Omega \\Rightarrow L_{eq} = 0.04\\ H$ $\\frac{(0.04 + L) \\times 0.06}{0.1 + L} = 0.04$ $L = 0.08\\ H = 80\\ mH$",
+   "figure": "figs/ph/20/PH-L20-0110.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0111",
+   "question": "يوضح الشكل المقابل دائرة كهربية بها عدة ملفات حث متصلة معًا، فإن النسبة بين (المفاعلة الحثية الكلية عند غلق K₁ بينما K₂ مفتوح) إلى (المفاعلة الحثية الكلية عند غلق K₂ بينما K₁ مفتوح) = .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{2}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{3}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{3}{2}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند غلق K₁ فقط : $\\frac{X_L}{2} + X_L = 1.5\\,X_L$ عند غلق K₂ فقط : يقصر K₂ المجموعة اليمنى ويبقى $X_L$ النسبة $= \\frac{1.5\\,X_L}{X_L} = \\frac{3}{2}$",
+   "figure": "figs/ph/20/PH-L20-0111.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0112",
+   "question": "إذا كان فرق الجهد (V) بين طرفى ملف حث عديم المقاومة الأومية متصل بمصدر متردد يتغير مع الزمن (t) كما بالشكل البيانى المقابل، فإن الشكل البيانى الذى يعبر عن تغير التيار (I) المار فى الملف مع الزمن (t) خلال نفس الفترة هو .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فى الملف يتأخر التيار عن الجهد بزاوية $90^\\circ$ (ربع دورة = 1 ms). فيبدأ التيار من قيمته العظمى السالبة ويصل للصفر عند 1 ms ولقيمته العظمى عند 2 ms",
+   "figure": "figs/ph/20/PH-L20-0112.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0113",
+   "question": "إذا كانت المفاعلة الحثية للملف = (440 L) أوم حيث (L) معامل الحث الذاتى للملف، فإن السرعة الزاوية هى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "440 rad/s"
+    },
+    {
+     "k": "ب",
+     "t": "140 rad/s"
+    },
+    {
+     "k": "ج",
+     "t": "70 rad/s"
+    },
+    {
+     "k": "د",
+     "t": "80 rad/s"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$X_L = \\omega L = 440L \\Rightarrow \\omega = 440\\ rad/s$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0114",
+   "question": "يمثل الشكل مصدر تيار متردد تردده (f) متصل مع عدة ملفات حث عديمة المقاومة الأومية، إذا كانت قيمة التيار المار بالملف (3L) هى (I)، فإن فرق الجهد بين النقطتين a ، b يساوى .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4I\\pi Lf$"
+    },
+    {
+     "k": "ب",
+     "t": "$2I\\pi Lf$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{1}{2}I\\pi Lf$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{4}I\\pi Lf$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$3L \\parallel L = \\frac{3L}{4}$ تيار الملف (3L) هو I فيكون تيار الملف L هو 3I والتيار الكلى 4I $V_{ab} = 4I \\times \\omega \\frac{L}{2} = 2I\\omega L = 4\\pi I L f$",
+   "figure": "figs/ph/20/PH-L20-0114.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0115",
+   "question": "مكثف سعته الكهربية 10 µF تم توصيله بمولد ذبذبات تردده 1000 Hz له قوة دافعة كهربية عظمى مقدارها 5 V فتكون القيمة العظمى للتيار الكهربى المار فى دائرة المكثف تساوى تقريبًا .......... (تجريبى / مايو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.6 A"
+    },
+    {
+     "k": "ب",
+     "t": "1.2 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.8 A"
+    },
+    {
+     "k": "د",
+     "t": "0.3 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$X_C = \\frac{1}{2\\pi f C} = \\frac{1}{2\\pi \\times 1000 \\times 10 \\times 10^{-6}} = 15.9\\ \\Omega$ $I_{max} = \\frac{5}{15.9} = 0.3\\ A$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0116",
+   "question": "فى الدائرتين الكهربيتين الموضحتين إذا علمت أن سعة كل مكثف (C)، فإن النسبة بين (المفاعلة السعوية المكافئة بالدائرة (1)) إلى (المفاعلة السعوية المكافئة بالدائرة (2)) تساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{8}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{8}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "(1) : 4 مكثفات على التوالى $\\frac{C}{4}$ فتكون $X_1 = \\frac{4}{2\\pi f C}$ (2) : مجموعتان على التوالى كل منهما 2C فتكون C و $X_2 = \\frac{1}{2\\pi (2f) C}$ $\\frac{X_1}{X_2} = 8$",
+   "figure": "figs/ph/20/PH-L20-0116.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0117",
+   "question": "الشكل يعبر عن دائرة تحتوى على مصدر جهد متردد وأميتر حرارى مهمل المقاومة الأومية ومكثف، فتكون قراءة الأميتر الحرارى هى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.02 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.2 A"
+    },
+    {
+     "k": "ج",
+     "t": "2 A"
+    },
+    {
+     "k": "د",
+     "t": "20 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_C = \\frac{1}{2\\pi \\times \\frac{500}{\\pi} \\times 10^{-6}} = 1000\\ \\Omega$ $I = \\frac{200}{1000} = 0.2\\ A$",
+   "figure": "figs/ph/20/PH-L20-0117.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0118",
+   "question": "الشكل المقابل يعبر عن دائرة كهربية تحتوى على أميتر حرارى مهمل المقاومة الأومية ومكثف ومصدر تيار متردد، فتكون القيمة الفعالة لجهد المصدر هى .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2.5 V"
+    },
+    {
+     "k": "ب",
+     "t": "250 V"
+    },
+    {
+     "k": "ج",
+     "t": "25 V"
+    },
+    {
+     "k": "د",
+     "t": "2500 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$X_C = \\frac{1}{2\\pi \\times \\frac{200}{\\pi} \\times 10^{-6}} = 2500\\ \\Omega$ $V = 0.1 \\times 2500 = 250\\ V$",
+   "figure": "figs/ph/20/PH-L20-0118.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 46,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0119",
+   "question": "توضح الأشكال التالية أربعة مكثفات متكافئة سعة كل منها (C)، أى شكل يجب توصيله بين النقطتين a ، b لغلق الدائرة الكهربية الموضحة بحيث تكون قيمة التيار أكبر ما يمكن ؟ (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أكبر تيار يعنى أقل مفاعلة أى أكبر سعة : المكثفات الأربعة على التوازى $4C$",
+   "figure": "figs/ph/20/PH-L20-0119.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0120",
+   "question": "فى الدائرتين الموضحتين، إذا علمت أن سعة كل مكثف (C) فإن النسبة بين (المفاعلة السعوية بالدائرة (2)) إلى (المفاعلة السعوية بالدائرة (1)) = .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{2}{1}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{1}{4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{4}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{2}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "(1) : مجموعتان على التوالى كل منهما 2C فتكون السعة C (2) : فرعان على التوازى كل منهما مكثفان على التوالى فتكون السعة C $\\frac{X_2}{X_1} = \\frac{f_1}{f_2} = \\frac{1}{2}$",
+   "figure": "figs/ph/20/PH-L20-0120.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0121",
+   "question": "توضح الأشكال التالية أربع طرق مختلفة لتوصيل ثلاثة مكثفات سعة كل منها (C)، أى شكل يجب توصيله بين النقطتين a ، b لغلق الدائرة الكهربية الموضحة بحيث تكون قيمة التيار أقل ما يمكن ؟ (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الشكل (1)"
+    },
+    {
+     "k": "ب",
+     "t": "الشكل (2)"
+    },
+    {
+     "k": "ج",
+     "t": "الشكل (3)"
+    },
+    {
+     "k": "د",
+     "t": "الشكل (4)"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أقل تيار يعنى أكبر مفاعلة أى أقل سعة : الثلاثة على التوالى $\\frac{C}{3}$ الشكل (2).",
+   "figure": "figs/ph/20/PH-L20-0121.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0122",
+   "question": "يوضح الشكل المقابل توصيل مكثفين على التوالى سعة كل منهما (C)، عند توصيل مكثف آخر على التوازى بين النقطتين A ، B سعته تساوى نصف سعة أحد المكثفين، تكون السعة الكلية للمكثفات الثلاثة تساوى .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "C"
+    },
+    {
+     "k": "ب",
+     "t": "2C"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{C}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{3}{2}C$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المكثفان على التوالى $\\frac{C}{2}$ ومعهما على التوازى $\\frac{C}{2}$ $C_{total} = \\frac{C}{2} + \\frac{C}{2} = C$",
+   "figure": "figs/ph/20/PH-L20-0122.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0123",
+   "question": "يوضح الشكل البيانى العلاقة بين قيمة التيار المتردد (I) المار فى دائرة كهربية تحتوى على مكثف والزمن (t)، أى الأشكال البيانية التالية يمثل العلاقة بين فرق الجهد (V) عبر لوحى المكثف والزمن (t) خلال نفس الفترة ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فى المكثف يتأخر الجهد عن التيار بزاوية $90^\\circ$",
+   "figure": "figs/ph/20/PH-L20-0123.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 51,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0124",
+   "question": "فى الدائرة الكهربية المبينة بالشكل، تكون النسبة بين سعتى مجموعة المكثفات قبل وبعد غلق المفتاح (K) على الترتيب هى .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{7}{11}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{11}{7}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{6}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{6}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "قبل غلق K : $C_1 \\parallel C_3 = 0.5 + 3 = 3.5\\ \\mu F$ بعد غلق K : الثلاثة على التوازى $5.5\\ \\mu F$ $\\frac{3.5}{5.5} = \\frac{7}{11}$",
+   "figure": "figs/ph/20/PH-L20-0124.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 52,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0125",
+   "question": "الشكل يمثل مكثفين (1) ، (2)، المكثف (1) مشحون بشحنة 60 µC والمكثف (2) غير مشحون، أى الاختيارات التالية يمثل كمية الشحنة النهائية على كل من المكثفين بعد غلق المفتاح (K) ؟ (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$Q_1 = 40\\ \\mu C$ ، $Q_2 = 20\\ \\mu C$"
+    },
+    {
+     "k": "ب",
+     "t": "$Q_1 = 20\\ \\mu C$ ، $Q_2 = 40\\ \\mu C$"
+    },
+    {
+     "k": "ج",
+     "t": "$Q_1 = 30\\ \\mu C$ ، $Q_2 = 30\\ \\mu C$"
+    },
+    {
+     "k": "د",
+     "t": "$Q_1 = 0$ ، $Q_2 = 60\\ \\mu C$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بعد غلق K يتساوى الجهد فتتوزع الشحنة بنسبة السعة. $Q_1 = 60 \\times \\frac{1}{3} = 20\\ \\mu C$ ، $Q_2 = 40\\ \\mu C$",
+   "figure": "figs/ph/20/PH-L20-0125.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0126",
+   "question": "وُصلت ثلاثة مكثفات سعة كل منها (12 µF) بمصدر مستمر جهده 20 V بطريقتين مختلفتين كما بالشكلين (A ، B)، فتكون النسبة بين الشحنة المتكونة على كل مكثف فى الدائرة (A) والشحنة المتكونة على كل مكثف فى الدائرة (B) ($\\frac{Q_A}{Q_B}$) هى .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{9}{1}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{1}{9}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{3}{1}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{3}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "(A) على التوازى : $Q_A = 12 \\times 20 = 240\\ \\mu C$ (B) على التوالى : $V = \\frac{20}{3}$ و $Q_B = 80\\ \\mu C$ $\\frac{Q_A}{Q_B} = \\frac{3}{1}$",
+   "figure": "figs/ph/20/PH-L20-0126.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0127",
+   "question": "الشكل المقابل يمثل جزء من دائرة كهربية فإذا كانت الشحنة على أحد لوحى المكثف ($C_3$) تساوى 2.4 mC، فإن الفولتميتر (V) يقرأ .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "10 V"
+    },
+    {
+     "k": "ب",
+     "t": "20 V"
+    },
+    {
+     "k": "ج",
+     "t": "100 V"
+    },
+    {
+     "k": "د",
+     "t": "200 V"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V_{AB} = \\frac{Q_3}{C_3} = \\frac{2.4 \\times 10^{-3}}{8 \\times 10^{-6}} = 300\\ V$ $C_1 , C_2$ على التوالى : $C = 2\\ \\mu F$ و $Q = 600\\ \\mu C$ الفولتميتر على $C_1$ : $V = \\frac{600}{3} = 200\\ V$",
+   "figure": "figs/ph/20/PH-L20-0127.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0128",
+   "question": "يوضح الشكل دائرة تيار متردد تتكون من مصدر متردد ومجموعة من المكثفات، مستعينًا بالبيانات المسجلة على الشكل، فإن المفاعلة السعوية المكافئة بالدائرة تساوى .......... (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{4.8}{\\pi}\\ k\\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{1}{\\pi}\\ k\\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$2\\pi\\ k\\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$\\pi\\ k\\Omega$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "السعة المكافئة للمجموعة $10\\ \\mu F$ $X_C = \\frac{1}{2\\pi \\times 50 \\times 10^{-5}} = \\frac{1000}{\\pi}\\ \\Omega = \\frac{1}{\\pi}\\ k\\Omega$",
+   "figure": "figs/ph/20/PH-L20-0128.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L20-0129",
+   "question": "توضح الدائرة الكهربية ثلاثة مكثفات متصلة معًا ببطارية قوتها الدافعة الكهربية 6 V، أى الاختيارات الآتية يعبر بشكل صحيح عن الشحنة المتراكمة على المكثف $6\\ \\mu F$ ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "9 µC"
+    },
+    {
+     "k": "ب",
+     "t": "18 µC"
+    },
+    {
+     "k": "ج",
+     "t": "44 µC"
+    },
+    {
+     "k": "د",
+     "t": "22 µC"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المكثفان $2\\ \\mu F$ ، $4\\ \\mu F$ على التوازى يكافئان $6\\ \\mu F$ ، ومع المكثف $6\\ \\mu F$ على التوالى : $C' = 3\\ \\mu F$ $Q = C'V = 3 \\times 10^{-6} \\times 6 = 18 \\times 10^{-6}\\ C$ وهى نفس شحنة المكثف $6\\ \\mu F$ لاتصاله على التوالى.",
+   "figure": "figs/ph/20/PH-L20-0129.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "دوائر التيار المتردد",
+    "file": "./questions/physics/physics_3rd_sec_ar_AC_1_past.57601235.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ac-circuits/"
+   },
+   "mapping_rule": "keyword:عنصر منفرد",
+   "diff": "hard",
+   "diff_source": "auto"
   }
  ]
 }

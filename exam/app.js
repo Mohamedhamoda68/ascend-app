@@ -19,6 +19,7 @@
   var app = document.getElementById('app');
   var printroot = document.getElementById('printroot');
   var S = { manifest: [], cache: {}, exam: null, i: 0, tick: null };
+  var IDEAS = {}, LMAP = null;
 
   /* ---------- utils ---------- */
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
@@ -74,7 +75,8 @@
       id: q.id || '',
       src: src, srcUrl: srcUrl, arc: arc,
       ref: q.archive_ref || '',
-      diff: diff
+      diff: diff,
+      idea: (q.idea_id || null)
     };
   }
   function normBank(raw) {
@@ -82,6 +84,47 @@
       lesson: raw.lesson, title: raw.title || ('الدرس ' + raw.lesson), chapter: raw.chapter,
       questions: (raw.questions || []).map(normQ)
     };
+  }
+
+  /* ---------- ideas (افكار الدرس) + خريطة ملفات الشرح ---------- */
+  function pdfUrl(p) { return /^(https?:|\/|\.\.\/)/.test(p) ? p : '../' + p; }
+  function getLessonMap() {
+    if (LMAP) return Promise.resolve(LMAP);
+    return fetch('lessons.json', { cache: 'force-cache' })
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .then(function (m) { LMAP = m || {}; return LMAP; })
+      .catch(function () { LMAP = {}; return LMAP; });
+  }
+  function getIdeas(lesson) {
+    if (IDEAS[lesson]) return Promise.resolve(IDEAS[lesson]);
+    return fetch('ideas/ph-' + lesson + '.json', { cache: 'force-cache' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (arr) {
+        var m = {};
+        (arr || []).forEach(function (x) { if (x && x.idea_id) m[x.idea_id] = x; });
+        IDEAS[lesson] = m; return m;
+      })
+      .catch(function () { IDEAS[lesson] = {}; return {}; });
+  }
+  function ensureIdeas(qs) {
+    var ls = {};
+    qs.forEach(function (x) { if (x.lesson) ls[x.lesson] = 1; });
+    return Promise.all(Object.keys(ls).map(getIdeas))
+      .then(function () { return getLessonMap(); });
+  }
+  function ideaHtml(lesson, ideaId, cls) {
+    if (!ideaId) return '';
+    var m = IDEAS[lesson] || {}, it = m[ideaId];
+    if (!it) return '';
+    var pg = +it.page || 0, lm = LMAP && LMAP[lesson], link = '';
+    if (pg && lm && lm.pdf) {
+      link = '<a class="ibl" href="' + esc(pdfUrl(lm.pdf) + '#page=' + pg) +
+        '" target="_blank" rel="noopener">الشرح صفحة ' + pg + '</a>';
+    }
+    return '<div class="ideablk ' + (cls || '') + '">' +
+      '<div class="ibt">' + esc(it.title || '') + '</div>' +
+      (it.formula ? '<div class="ibf">' + (String(it.formula).indexOf('$') >= 0 ? esc(it.formula) : '$$' + esc(it.formula) + '$$') + '</div>' : '') +
+      link + '</div>';
   }
 
   /* ---------- data: manifest + lazy lesson load ---------- */
@@ -353,6 +396,9 @@
 
   /* ---------- finish ---------- */
   function finish(auto) {
+    ensureIdeas(S.exam.qs).then(function () { doFinish(auto); });
+  }
+  function doFinish(auto) {
     if (S.tick) { clearInterval(S.tick); S.tick = null; }
     var e = S.exam, elapsed = Math.round((Date.now() - e.startedAt) / 1000);
     var per = {}, right = 0, wrong = 0, blank = 0, detail = [];
@@ -363,7 +409,8 @@
       var ok = (a != null && a === q.answer);
       if (a == null) blank++; else if (ok) { right++; per[x.lesson].c++; } else wrong++;
       detail.push({ text: q.text, options: q.options, answer: q.answer, chosen: (a == null ? null : a),
-        explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: ok });
+        explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: ok,
+        lesson: x.lesson, idea: q.idea });
     });
     var res = { name: e.name, label: e.label, at: Date.now(), elapsed: elapsed, minutes: e.minutes,
       total: e.qs.length, right: right, wrong: wrong, blank: blank, auto: !!auto, per: per, detail: detail };
@@ -422,6 +469,9 @@
       });
       box.appendChild(ol);
       if (q.explain) box.appendChild(el('div', 'exp', esc(q.explain)));
+      var ibh = ideaHtml(q.lesson, q.idea);
+      if (ibh) box.insertAdjacentHTML('beforeend', ibh);
+      else if (!q.ok) box.insertAdjacentHTML('beforeend', '<div class="ibnone">راجع الدرس من أوله</div>');
       if (q.src) box.appendChild(el('div', 'src', 'المصدر: ' + esc(q.src) +
         (q.srcUrl ? ' · <a href="' + esc(q.srcUrl) + '" target="_blank" rel="noopener" style="color:var(--cy)">صفحة الأرشيف</a>' : '')));
       rev.appendChild(box);
@@ -451,9 +501,11 @@
     });
     var grade = pct >= 85 ? 'ممتاز' : pct >= 75 ? 'جيد جدًا' : pct >= 65 ? 'جيد' : pct >= 50 ? 'مقبول' : 'يحتاج مراجعة';
     var allWrong = res.detail.filter(function (q) { return !q.ok; });
-    var wrongs = allWrong.slice(0, 6);
+    var withIdea = allWrong.filter(function (q) { return q.idea && (IDEAS[q.lesson] || {})[q.idea]; });
+    var noIdea = allWrong.filter(function (q) { return !(q.idea && (IDEAS[q.lesson] || {})[q.idea]); });
+    var wrongs = withIdea.slice(0, 6);
     var wHtml = '';
-    if (wrongs.length >= 2) {
+    if (wrongs.length) {
       wHtml = '<div class="appendix"><h3 class="sh">الأسئلة اللي محتاجة مراجعة — أول ' + wrongs.length +
         ' من ' + allWrong.length + '</h3>' +
         '<div class="wgrid">' + wrongs.map(function (q) {
@@ -462,8 +514,21 @@
             '<div class="wtxt">' + esc(q.text) + '</div>' +
             '<div class="wans">الصح: <b>' + LET[q.answer] + ') ' + esc(q.options[q.answer] || '') + '</b></div>' +
             (q.explain ? '<div class="wexp">' + esc(q.explain) + '</div>' : '') +
+            ideaHtml(q.lesson, q.idea, 'wib') +
             '</div>';
         }).join('') + '</div></div>';
+    }
+    if (noIdea.length) {
+      wHtml += '<div class="appendix"><h3 class="sh">راجع الدرس من أوله</h3>' +
+        '<div class="wnote">الأسئلة دي مطابقتش فكرة محددة في الدرس، فالأفضل تراجع الدرس من أوله.</div>' +
+        '<ol class="wnol">' + noIdea.slice(0, 10).map(function (q) {
+          var lm = LMAP && LMAP[q.lesson];
+          var lk = (lm && lm.pdf) ? ' <a href="' + esc(pdfUrl(lm.pdf) + '#page=1') +
+            '" target="_blank" rel="noopener">افتح الدرس</a>' : '';
+          return '<li>' + esc(q.text) + lk + '</li>';
+        }).join('') + '</ol>' +
+        (noIdea.length > 10 ? '<div class="wnote">و' + (noIdea.length - 10) + ' سؤال كمان في نفس الحالة.</div>' : '') +
+        '</div>';
     }
     printroot.innerHTML =
       '<div class="sheet">' +

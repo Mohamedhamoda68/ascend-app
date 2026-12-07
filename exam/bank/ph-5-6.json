@@ -1,82 +1,2969 @@
 {
  "lesson": "5-6",
- "title": "الدرس السادس: الطبيعة الموجية للجسيم والمجهر الإلكتروني",
+ "title": "الطبيعة الموجية للجسيم والمجهر الإلكتروني",
  "chapter": 5,
+ "archive_lesson_no": 28,
  "questions": [
   {
-   "n": 1,
-   "text": "الطول الموجي المصاحب لجسيم:",
+   "id": "PH-L28-0001",
+   "question": "من خصائص أشعة الكاثود أنها ..........",
    "options": [
-    "mv÷h",
-    "h ÷ (m v)",
-    "hmv",
-    "h÷m"
-   ],
-   "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 04 — سؤال 1 — ص1",
-   "diff": null
-  },
-  {
-   "n": 2,
-   "text": "قدرة التمييز العالية للمجهر الإلكتروني سببها:",
-   "options": [
-    "شدة الضوء",
-    "العدسات الزجاجية",
-    "الحرارة",
-    "طول موجة الإلكترونات قصير جدًا"
-   ],
-   "answer": "د",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 04 — سؤال 2 — ص1",
-   "diff": null
-  },
-  {
-   "n": 3,
-   "text": "إلكترونات متسارعة بجهد أكبر يكون طولها الموجي:",
-   "options": [
-    "أقصر",
-    "أطول",
-    "ثابت",
-    "لا موجة"
-   ],
-   "answer": "أ",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 04 — سؤال 3 — ص1",
-   "diff": null
-  },
-  {
-   "n": 4,
-   "text": "إلكترون تسارع من السكون بفرق جهد كهربي ،أي العلاقات الآتية تعطي سرعته؟",
-   "options": [
-    "√(2 m V ÷ e)",
-    "2eV÷m",
-    "√(2 e V ÷ m)",
-    "√(e V ÷ m)"
+    {
+     "k": "أ",
+     "t": "موجات كهرومغناطيسية"
+    },
+    {
+     "k": "ب",
+     "t": "ذات سرعة ثابتة"
+    },
+    {
+     "k": "ج",
+     "t": "جسيمات مشحونة"
+    },
+    {
+     "k": "د",
+     "t": "جسيمات غير مشحونة"
+    }
    ],
    "answer": "ج",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 04 — سؤال 4 — ص1",
-   "diff": null
+   "explanation": "أشعة الكاثود جسيمات مشحونة (إلكترونات)",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
   },
   {
-   "n": 5,
-   "text": "جسيم كتلته 9.1 × 10⁻³¹ كجم وسرعته 40 مترًا في الثانية ،طول موجة دي برولي المصاحب له يساوي:",
+   "id": "PH-L28-0002",
+   "question": "الشكل المقابل يمثل أنبوبة أشعة الكاثود، أي من الأجزاء في الأنبوبة: (1) مصدر للإلكترونات؟",
    "options": [
-    "1.82 × 10⁻³⁵ m",
-    "1.82 × 10⁻⁵ m",
-    "8.7 × 10⁻¹² m",
-    "4.1 × 10⁻⁵ m"
+    {
+     "k": "أ",
+     "t": "الجزء (1)"
+    },
+    {
+     "k": "ب",
+     "t": "الجزء (2)"
+    },
+    {
+     "k": "ج",
+     "t": "الجزء (3)"
+    },
+    {
+     "k": "د",
+     "t": "الجزء (4)"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الجزء (1) هو الفتيلة التي تنبعث منها الإلكترونات",
+   "figure": "figs/ph/28/PH-L28-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0003",
+   "question": "الشكل المقابل يمثل أنبوبة أشعة الكاثود، أي من الأجزاء في الأنبوبة: (2) مسئول عن تغيير موضع اصطدام الشعاع الإلكتروني بالشاشة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجزء (1)"
+    },
+    {
+     "k": "ب",
+     "t": "الجزء (2)"
+    },
+    {
+     "k": "ج",
+     "t": "الجزء (3)"
+    },
+    {
+     "k": "د",
+     "t": "الجزء (4)"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الجزء (4) هو لوحا الانحراف المسؤولان عن تغيير موضع الاصطدام بالشاشة",
+   "figure": "figs/ph/28/PH-L28-0003.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0004",
+   "question": "الشكل المقابل يمثل أنبوبة أشعة الكاثود، أي من الأجزاء في الأنبوبة: (3) يتم التحكم عن طريقه في شدة الإضاءة على الشاشة الفلورسية؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجزء (1)"
+    },
+    {
+     "k": "ب",
+     "t": "الجزء (2)"
+    },
+    {
+     "k": "ج",
+     "t": "الجزء (3)"
+    },
+    {
+     "k": "د",
+     "t": "الجزء (4)"
+    }
    ],
    "answer": "ب",
-   "explain": "",
-   "img": null,
-   "src": "ASCEND — الباب الخامس — الدرس 04 — سؤال 5 — ص1",
-   "diff": null
+   "explanation": "الجزء (2) هو الشبكة التي تتحكم في عدد الإلكترونات فتتحكم في شدة الإضاءة",
+   "figure": "figs/ph/28/PH-L28-0004.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0005",
+   "question": "ما الشكل الذي يبين الجهود الكهربية الصحيحة المستخدمة لتكوين صورة على شاشة أنبوبة أشعة الكاثود؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفتيلة (الكاثود) سالبة والشبكة سالبة قليلًا والأنودان موجبان لتسريع الإلكترونات",
+   "figure": "figs/ph/28/PH-L28-0005.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0006",
+   "question": "في أنبوبة أشعة الكاثود عند تغيير جهد الشبكة من −20 V إلى −50 V ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد شدة الإضاءة على الشاشة الفلورسية"
+    },
+    {
+     "k": "ب",
+     "t": "تقل شدة الإضاءة على الشاشة الفلورسية"
+    },
+    {
+     "k": "ج",
+     "t": "يزداد انحراف الشعاع الإلكتروني"
+    },
+    {
+     "k": "د",
+     "t": "يقل انحراف الشعاع الإلكتروني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "زيادة سالبية الشبكة تقلل عدد الإلكترونات المارة فتقل شدة الإضاءة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0007",
+   "question": "في أنبوبة أشعة الكاثود عند تلف الفتيلة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد شدة الإضاءة على الشاشة الفلورسية"
+    },
+    {
+     "k": "ب",
+     "t": "تقل شدة الإضاءة على الشاشة الفلورسية"
+    },
+    {
+     "k": "ج",
+     "t": "لا تضيء الشاشة الفلورسية"
+    },
+    {
+     "k": "د",
+     "t": "يقل انحراف الشعاع الإلكتروني"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفتيلة هي مصدر الإلكترونات فإذا تلفت لا تنبعث إلكترونات ولا تضيء الشاشة",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0008",
+   "question": "في أنبوبة أشعة الكاثود عند عدم توصيل الشبكة بأي إشارة كهربية ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يمكن التحكم في مسار الشعاع الإلكتروني إلى الشاشة"
+    },
+    {
+     "k": "ب",
+     "t": "لا تضيء الشاشة الفلورسية"
+    },
+    {
+     "k": "ج",
+     "t": "يرتد الشعاع الإلكتروني إلى الكاثود"
+    },
+    {
+     "k": "د",
+     "t": "تظل شدة الإضاءة على الشاشة ثابتة تقريبًا"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الشبكة هي التي تغير شدة الإضاءة ولا إشارة عليها فتبقى الشدة ثابتة تقريبًا",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0009",
+   "question": "أي من الاختيارات التالية يعبر عن الشكل الظاهر على شاشة أنبوبة أشعة الكاثود عند عدم عمل نظام تحريك الشعاع؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند عدم عمل نظام التحريك لا ينحرف الشعاع فيظهر نقطة مضيئة واحدة على الشاشة",
+   "figure": "figs/ph/28/PH-L28-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0010",
+   "question": "ماذا يحدث لمسار أشعة الكاثود عند توصيل جهد مستمر بين طرفي الجزء (X)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ينحرف الشعاع الإلكتروني تجاه اللوح ذو الجهد السالب"
+    },
+    {
+     "k": "ب",
+     "t": "ينحرف الشعاع الإلكتروني تجاه اللوح ذو الجهد الموجب"
+    },
+    {
+     "k": "ج",
+     "t": "لا ينحرف الشعاع الإلكتروني"
+    },
+    {
+     "k": "د",
+     "t": "لا يمر الشعاع الإلكتروني من الجزء (X)"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الإلكترونات سالبة فتنجذب نحو اللوح الموجب فينحرف الشعاع نحوه",
+   "figure": "figs/ph/28/PH-L28-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0011",
+   "question": "تعتمد طاقة حركة الإلكترونات عند وصولها للآنود في أنبوبة أشعة الكاثود على ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مساحة سطح الكاثود"
+    },
+    {
+     "k": "ب",
+     "t": "نوع مادة الآنود"
+    },
+    {
+     "k": "ج",
+     "t": "فرق الجهد بين لوحي نظام توجيه الشعاع"
+    },
+    {
+     "k": "د",
+     "t": "فرق الجهد بين الآنود والكاثود"
+    }
+   ],
+   "answer": "د",
+   "explanation": "طاقة حركة الإلكترونات عند الأنود تعتمد على فرق الجهد بين الأنود والكاثود $KE = eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0012",
+   "question": "في أنبوبة أشعة الكاثود، إذا زاد فرق الجهد بين الآنود والكاثود مع عدم تغير درجة حرارة الفتيلة، فإن معدل انبعاث الإلكترونات من الفتيلة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يزداد"
+    },
+    {
+     "k": "ب",
+     "t": "يقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا يتغير"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "معدل الانبعاث من الفتيلة يتحكم فيه تسخينها فلا يتغير بتغير فرق الجهد",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0013",
+   "question": "في أنبوبة أشعة الكاثود تصل أقصى سرعة للإلكترون إلى v عند تعجيله بفرق جهد مقداره V، فإذا زاد فرق الجهد المؤثر على الإلكترون إلى 2 V، فإن أقصى سرعة للإلكترون تصبح ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 v"
+    },
+    {
+     "k": "ب",
+     "t": "$\\sqrt{2}$ v"
+    },
+    {
+     "k": "ج",
+     "t": "4 v"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{2}$ v"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$KE = eV = \\frac{1}{2}mv^2$ $v \\propto \\sqrt{V}$ $v' = \\sqrt{2}\\,v$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0014",
+   "question": "الشكل البياني الذي يمثل العلاقة بين مربع أقصى سرعة $(v^2)$ للإلكترونات التي تصل إلى المصعد في أنبوبة أشعة الكاثود وفرق الجهد (V) بين المصعد والمهبط هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$v^2 = \\frac{2eV}{m}$ علاقة طردية خطية تمر بنقطة الأصل",
+   "figure": "figs/ph/28/PH-L28-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0015",
+   "question": "إذا كان فرق الجهد بين المصعد والمهبط في أنبوبة أشعة الكاثود 1000 V، فإن: (1) طاقة الحركة العظمى للإلكترونات هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.6 \\times 10^{-15}$ J"
+    },
+    {
+     "k": "ب",
+     "t": "$1.6 \\times 10^{-16}$ J"
+    },
+    {
+     "k": "ج",
+     "t": "$1.6 \\times 10^{-17}$ J"
+    },
+    {
+     "k": "د",
+     "t": "$32 \\times 10^{-18}$ J"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$KE = eV = 1.6\\times10^{-19}\\times1000 = 1.6\\times10^{-16}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0016",
+   "question": "إذا كان فرق الجهد بين المصعد والمهبط في أنبوبة أشعة الكاثود 1000 V، فإن: (2) أقصى سرعة للإلكترون المنبعث من الكاثود عند وصوله للآنود تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.88 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$1.88 \\times 10^{7}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$3.52 \\times 10^{5}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$3.52 \\times 10^{4}$ m/s"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$v = \\sqrt{\\frac{2eV}{m}} = \\sqrt{\\frac{2\\times1.6\\times10^{-19}\\times1000}{9.1\\times10^{-31}}}$ $v = 1.88\\times10^{7}\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0017",
+   "question": "انبعاث إلكترونات من سطح كاثود خلية كهروضوئية يعتمد على ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نوع مادة الآنود وشدة الضوء الساقط"
+    },
+    {
+     "k": "ب",
+     "t": "نوع مادة الكاثود وتردد الضوء الساقط"
+    },
+    {
+     "k": "ج",
+     "t": "نوع مادة الآنود وتردد الضوء الساقط"
+    },
+    {
+     "k": "د",
+     "t": "نوع مادة الكاثود وشدة الضوء الساقط"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الانبعاث يتوقف على نوع مادة الكاثود (دالة الشغل) وتردد الضوء الساقط",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0018",
+   "question": "أي من الأشكال البيانية التالية يمثل العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من كاثود خلية كهروضوئية وشدة الضوء أحادي اللون الساقط على الكاثود؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$KE_{max}$ لا تعتمد على شدة الضوء فالرسم خط أفقي",
+   "figure": "figs/ph/28/PH-L28-0018.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0019",
+   "question": "سقط إشعاع كهرومغناطيسي بتردد ما على كاثود خلية كهروضوئية فانبعثت منه إلكترونات بطاقة حركة عظمى معينة، ثم تم تغيير الإشعاع الساقط على الكاثود بإشعاع ذو تردد أعلى، فإن المقدار الذي لا يتغير هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة الفوتون الساقط"
+    },
+    {
+     "k": "ب",
+     "t": "سرعة الفوتون الساقط"
+    },
+    {
+     "k": "ج",
+     "t": "الطاقة العظمى للإلكترون المنبعث"
+    },
+    {
+     "k": "د",
+     "t": "أقصى سرعة للإلكترون المنبعث"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "سرعة الفوتون ثابتة دائمًا ($c$) مهما تغير تردده",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0020",
+   "question": "إذا كانت كتلة جسيم متحرك m وطول الموجة المادية المصاحبة لحركته λ، فإن سرعة الجسيم تحسب من العلاقة ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$v = \\dfrac{h}{m\\lambda}$"
+    },
+    {
+     "k": "ب",
+     "t": "$v = \\dfrac{hm}{\\lambda}$"
+    },
+    {
+     "k": "ج",
+     "t": "$v = \\dfrac{\\lambda}{hm}$"
+    },
+    {
+     "k": "د",
+     "t": "$v = \\dfrac{2h}{m\\lambda}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\lambda = \\frac{h}{mv}$ $v = \\frac{h}{m\\lambda}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:دي برولي",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0021",
+   "question": "إذا كان طول موجة دي برولي المصاحبة لحركة جسيم كتلته m هو λ، فإن طاقة الحركة للجسيم تساوي .......... (حيث (h) ثابت بلانك)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{2mh^2}{\\lambda^2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{\\lambda^2}{2mh^2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{h}{2m\\lambda}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{h^2}{2m\\lambda^2}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$KE = \\frac{P^2}{2m}$ و $P = \\frac{h}{\\lambda}$ $KE = \\frac{h^2}{2m\\lambda^2}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:دي برولي",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0022",
+   "question": "أي من الأشكال البيانية التالية يمثل العلاقة بين طاقة الحركة العظمى لإلكترونات التيار الكهروضوئي $(KE)_{max}$ ومقلوب الطول الموجي للأشعة الساقطة على كاثود الخلية الكهروضوئية $\\left(\\frac{1}{\\lambda}\\right)$؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$KE_{max} = \\frac{hc}{\\lambda} - \\phi$ خط مستقيم يقطع محور $\\frac{1}{\\lambda}$ عند قيمة موجبة",
+   "figure": "figs/ph/28/PH-L28-0022.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0023",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين طول موجة دي برولي المصاحبة لحركة جسيم (λ) ومقلوب سرعة هذا الجسيم $\\left(\\frac{1}{v}\\right)$، فإن كتلة هذا الجسيم تساوي .......... (علمًا بأن: ثابت بلانك = $6.6 \\times 10^{-34}$ J.s)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.3 \\times 10^{-19}$ kg"
+    },
+    {
+     "k": "ب",
+     "t": "$2.3 \\times 10^{-19}$ kg"
+    },
+    {
+     "k": "ج",
+     "t": "$3.3 \\times 10^{-19}$ kg"
+    },
+    {
+     "k": "د",
+     "t": "$4.3 \\times 10^{-19}$ kg"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\lambda = \\frac{h}{m}\\cdot\\frac{1}{v}$ $\\text{slope} = \\frac{6\\times10^{-20}}{3\\times10^{-5}} = 2\\times10^{-15} = \\frac{h}{m}$ $m = \\frac{6.6\\times10^{-34}}{2\\times10^{-15}} = 3.3\\times10^{-19}\\ kg$",
+   "figure": "figs/ph/28/PH-L28-0023.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:دي برولي",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0024",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنبعثة من كاثود خلية كهروضوئية وتردد الضوء الساقط (ν) على كاثود تلك الخلية، فإن خارج قسمة القيمة a على القيمة b يمثل ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ثابت بلانك"
+    },
+    {
+     "k": "ب",
+     "t": "التردد الحرج"
+    },
+    {
+     "k": "ج",
+     "t": "دالة الشغل"
+    },
+    {
+     "k": "د",
+     "t": "طاقة الفوتون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$KE = h\\nu - \\phi$ الميل $= h$ والمقطع على محور $KE$ هو $-\\phi = -a$ $\\frac{a}{b} = \\frac{\\phi}{\\nu_0} = h$",
+   "figure": "figs/ph/28/PH-L28-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0025",
+   "question": "الشكل المقابل يعبر عن العلاقة بين أقصى طاقة حركة للإلكترونات المنبعثة من سطح كاثود خلية كهروضوئية وتردد الضوء الساقط عليه، فأي من الكميات التالية يعبر عن ثابت بلانك؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "D"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{D}{B + A}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{A}{B}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{C}{B - A}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$h = \\text{slope} = \\frac{C}{B - A}$",
+   "figure": "figs/ph/28/PH-L28-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 64,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0026",
+   "question": "إذا زادت طاقة حركة جسيم إلى 16 مرة، تكون نسبة التغير في الطول الموجي لدى برولي هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "25%"
+    },
+    {
+     "k": "ب",
+     "t": "50%"
+    },
+    {
+     "k": "ج",
+     "t": "60%"
+    },
+    {
+     "k": "د",
+     "t": "75%"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$KE = \\frac{P^2}{2m}$ فإذا زادت 16 مرة زادت $P$ بمقدار 4 مرات $\\lambda = \\frac{h}{P}$ تصبح $\\frac{1}{4}$ أي تقل بنسبة 75%",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 67,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:دي برولي",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0027",
+   "question": "في الميكروسكوب الإلكتروني، المكون الذي يعمل على تركيز الشعاع الإلكتروني هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الآنود"
+    },
+    {
+     "k": "ب",
+     "t": "الكاثود"
+    },
+    {
+     "k": "ج",
+     "t": "الفتيلة"
+    },
+    {
+     "k": "د",
+     "t": "العدسات المغناطيسية"
+    }
+   ],
+   "answer": "د",
+   "explanation": "العدسات المغناطيسية تركز شعاع الإلكترونات في الميكروسكوب الإلكتروني وتعمل عمل العدسات في الميكروسكوب الضوئي",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 70,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0028",
+   "question": "في الميكروسكوب الإلكتروني، أي الاختيارات التالية يعبر عن تسلسل النتائج التي تحدث عند زيادة فرق الجهد بين المصعد والمهبط؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة حركة الإلكترونات: تزداد، الطول الموجي المصاحب للإلكترون: يزداد، القدرة التحليلية للميكروسكوب: تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "طاقة حركة الإلكترونات: تزداد، الطول الموجي المصاحب للإلكترون: يقل، القدرة التحليلية للميكروسكوب: تقل"
+    },
+    {
+     "k": "ج",
+     "t": "طاقة حركة الإلكترونات: تزداد، الطول الموجي المصاحب للإلكترون: يقل، القدرة التحليلية للميكروسكوب: تزداد"
+    },
+    {
+     "k": "د",
+     "t": "طاقة حركة الإلكترونات: تقل، الطول الموجي المصاحب للإلكترون: يقل، القدرة التحليلية للميكروسكوب: تقل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "زيادة فرق الجهد تزيد طاقة حركة الإلكترونات فيقل الطول الموجي $\\lambda = \\frac{h}{\\sqrt{2meV}}$ وتزداد القدرة التحليلية",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 71,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0029",
+   "question": "إذا كان الطول الموجي اللازم استخدامه في مجهر إلكتروني لرصد جسيم هو 1 Å، فإن: (1) أقصى سرعة للإلكترونات المستخدمة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$7.28 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$7.28 \\times 10^{7}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$3.28 \\times 10^{5}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$3.28 \\times 10^{4}$ m/s"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$v = \\frac{h}{m\\lambda} = \\frac{6.625\\times10^{-34}}{9.1\\times10^{-31}\\times10^{-10}}$ $v = 7.28\\times10^{6}\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 72,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0030",
+   "question": "في خلية كهروضوئية عند سقوط ضوء أصفر على سطح الكاثود لم تنبعث منه إلكترونات، بينما عند سقوط ضوء أزرق على سطح الكاثود انبعثت منه إلكترونات بمعدل معين، فإذا سقط ضوء أحمر على سطح نفس الكاثود، فإن معدل انبعاث الإلكترونات ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يزداد"
+    },
+    {
+     "k": "ب",
+     "t": "يقل ولا ينعدم"
+    },
+    {
+     "k": "ج",
+     "t": "ينعدم"
+    },
+    {
+     "k": "د",
+     "t": "لا يتغير"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأحمر تردده أقل من الأصفر الذي لم يحرر إلكترونات فلا تنبعث إلكترونات ينعدم المعدل",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 73,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "easy",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0031",
+   "question": "إذا كان الطول الموجي اللازم استخدامه في مجهر إلكتروني لرصد جسيم هو 1 Å، فإن: (2) فرق الجهد بين المصعد والمهبط يساوي تقريبًا ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "662 V"
+    },
+    {
+     "k": "ب",
+     "t": "325 V"
+    },
+    {
+     "k": "ج",
+     "t": "442 V"
+    },
+    {
+     "k": "د",
+     "t": "151 V"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V = \\frac{h^2}{2em\\lambda^2}$ $V = \\left(\\frac{12.27}{\\lambda(\\mathring{A})}\\right)^2 = 150.6\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 73,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0032",
+   "question": "إذا استُخدم فرق جهد 500 V بين الآنود والكاثود لميكروسكوب إلكتروني، فإن طول موجة دي برولي المصاحبة لشعاع الإلكترونات يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.1 \\times 10^{-10}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$5.49 \\times 10^{-11}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$7.76 \\times 10^{-11}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$4.14 \\times 10^{-12}$ m"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda = \\frac{12.27\\times10^{-10}}{\\sqrt{V}} = \\frac{12.27\\times10^{-10}}{\\sqrt{500}}$ $\\lambda = 5.49\\times10^{-11}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 74,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0033",
+   "question": "عند تعرض إلكترون في مجهر إلكتروني لفرق جهد مقداره 20 kV، فإن: (1) سرعته عند مروره خلال المصعد تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$59.3 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$83.9 \\times 10^{6}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$2.7 \\times 10^{7}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$7 \\times 10^{7}$ m/s"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$v = \\sqrt{\\frac{2eV}{m}} = \\sqrt{\\frac{2\\times1.6\\times10^{-19}\\times20000}{9.1\\times10^{-31}}}$ $v = 83.9\\times10^{6}\\ m/s$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 75,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0034",
+   "question": "سقط إشعاع كهرومغناطيسي طوله الموجي 3100 Å على كاثود خلية كهروضوئية فانبعثت منه إلكترونات كهروضوئية أقصى قيمة لطاقة حركتها 2.5 eV، فإن دالة الشغل لسطح مادة الكاثود تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3.1 eV"
+    },
+    {
+     "k": "ب",
+     "t": "2.4 eV"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 eV"
+    },
+    {
+     "k": "د",
+     "t": "0.9 eV"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$E = \\frac{12400}{3100} = 4\\ eV$ $\\phi = E - KE = 4 - 2.5 = 1.5\\ eV$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 76,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0035",
+   "question": "عند تعرض إلكترون في مجهر إلكتروني لفرق جهد مقداره 20 kV، فإن: (2) الطول الموجي المصاحب لحركته يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.04 \\times 10^{-19}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$1.04 \\times 10^{-16}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$8.68 \\times 10^{-12}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$2.7 \\times 10^{-10}$ m"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\lambda = \\frac{h}{mv} = \\frac{6.625\\times10^{-34}}{9.1\\times10^{-31}\\times83.9\\times10^{6}}$ $\\lambda = 8.68\\times10^{-12}\\ m$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 76,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0036",
+   "question": "إذا استُخدم ميكروسكوب إلكتروني لفحص جسيم مرتين، في المرة الأولى استخدم فرق جهد 16 kV وفي المرة الثانية 25 kV، فإن النسبة بين أقصى سرعة للإلكترونات في المرتين $\\left(\\frac{(v_{max})_1}{(v_{max})_2}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{3}{4}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{2}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{4}{5}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{5}{7}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$v \\propto \\sqrt{V}$ $\\frac{v_1}{v_2} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 77,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0037",
+   "question": "استُخدم ميكروسكوب إلكتروني لفحص جسيم مرتين، في المرة الأولى استُخدم فرق جهد $(V_1)$، فكانت كمية تحرك أسرع الإلكترونات $(P_L)$، وفي المرة الثانية استخدم فرق جهد $(V_2)$ فكانت كمية تحرك أسرع الإلكترونات $(4 P_L)$، فإن النسبة بين فرق الجهد $\\left(\\frac{V_1}{V_2}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{1}{4}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{16}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{16}{1}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$P = \\sqrt{2meV}$ فـ $V \\propto P^2$ $\\frac{V_1}{V_2} = \\left(\\frac{P_L}{4P_L}\\right)^2 = \\frac{1}{16}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0038",
+   "question": "في الميكروسكوب الإلكتروني، استُخدمت ثلاثة فروق جهد مختلفة 9 V، 4 V، V، فإن النسبة بين: (1) أقصى طاقة لحركة الإلكترونات في الحالات الثلاث على الترتيب تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "9 : 4 : 1"
+    },
+    {
+     "k": "ب",
+     "t": "3 : 2 : 1"
+    },
+    {
+     "k": "ج",
+     "t": "$\\sqrt{3} : \\sqrt{2} : 1$"
+    },
+    {
+     "k": "د",
+     "t": "1 : 4 : 9"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$KE = eV$ علاقة طردية $9V : 4V : V = 9 : 4 : 1$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 79,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0039",
+   "question": "في الميكروسكوب الإلكتروني، استُخدمت ثلاثة فروق جهد مختلفة 9 V، 4 V، V، فإن النسبة بين: (2) الطول الموجي للموجات المصاحبة لحركة الإلكترونات في الحالات الثلاث على الترتيب تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "9 : 4 : 1"
+    },
+    {
+     "k": "ب",
+     "t": "2 : 3 : 6"
+    },
+    {
+     "k": "ج",
+     "t": "$\\sqrt{3} : \\sqrt{2} : 1$"
+    },
+    {
+     "k": "د",
+     "t": "3 : 2 : 1"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda \\propto \\frac{1}{\\sqrt{V}}$ $\\frac{1}{3} : \\frac{1}{2} : 1 = 2 : 3 : 6$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton.3991b8ce.json",
+    "group": "أسئلة",
+    "position": 80,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0040",
+   "question": "في خلية كهروضوئية أُسقطت أشعة ضوئية مختلفة أحادية اللون على الكاثود والشكل البياني المقابل يوضح العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنطلقة والتردد (ν) للضوء الساقط، فإن: (1) الطول الموجي الحرج لمادة الكاثود يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$2.07 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ب",
+     "t": "$6.9 \\times 10^{-7}$ m"
+    },
+    {
+     "k": "ج",
+     "t": "$2.07 \\times 10^{-8}$ m"
+    },
+    {
+     "k": "د",
+     "t": "$6.9 \\times 10^{-8}$ m"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\phi = 9.6\\times10^{-19}\\ J$ من المقطع على محور $KE$ $\\lambda_0 = \\frac{hc}{\\phi} = \\frac{6.625\\times10^{-34}\\times3\\times10^8}{9.6\\times10^{-19}}$ $\\lambda_0 = 2.07\\times10^{-7}\\ m$",
+   "figure": "figs/ph/28/PH-L28-0040.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 82,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0041",
+   "question": "في خلية كهروضوئية أُسقطت أشعة ضوئية مختلفة أحادية اللون على الكاثود والشكل البياني المقابل يوضح العلاقة بين طاقة الحركة العظمى $(KE)_{max}$ للإلكترونات المنطلقة والتردد (ν) للضوء الساقط، فإن: (2) تردد الضوء الساقط حتى يتحرر إلكترون من سطح الكاثود مكتسبًا طاقة حركة عظمى $9.6 \\times 10^{-19}$ J هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.45 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ب",
+     "t": "$2.9 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "ج",
+     "t": "$5.8 \\times 10^{15}$ Hz"
+    },
+    {
+     "k": "د",
+     "t": "$19.2 \\times 10^{15}$ Hz"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\phi = 9.6\\times10^{-19}\\ J$ $h\\nu = KE + \\phi = 19.2\\times10^{-19}\\ J$ $\\nu = \\frac{19.2\\times10^{-19}}{6.625\\times10^{-34}} = 2.9\\times10^{15}\\ Hz$",
+   "figure": "figs/ph/28/PH-L28-0041.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 83,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0042",
+   "question": "الجدول المقابل يوضح الأطوال الموجية لبعض ألوان الطيف المرئي، فإذا سقطت هذه الألوان على كاثود خلية كهروضوئية دالة الشغل لسطحه 2.2 eV، فإن: (1) الألوان التي تتسبب في انبعاث إلكترونات كهروضوئية عند سقوطها على كاثود الخلية هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأحمر والأصفر فقط"
+    },
+    {
+     "k": "ب",
+     "t": "الأزرق والبنفسجي فقط"
+    },
+    {
+     "k": "ج",
+     "t": "البنفسجي فقط"
+    },
+    {
+     "k": "د",
+     "t": "الأخضر والأزرق والبنفسجي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\lambda_0 = \\frac{12400}{2.2} = 5636\\ \\mathring{A}$ الألوان التي طولها الموجي أقل من ذلك: الأخضر (5625) والأزرق والبنفسجي",
+   "figure": "figs/ph/28/PH-L28-0042.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 99,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0043",
+   "question": "الجدول المقابل يوضح الأطوال الموجية لبعض ألوان الطيف المرئي، فإذا سقطت هذه الألوان على كاثود خلية كهروضوئية دالة الشغل لسطحه 2.2 eV، فإن: (2) أكبر سرعة للإلكترونات المنبعثة عند سقوط هذه الألوان على سطح الكاثود هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$445 \\times 10^{3}$ m/s"
+    },
+    {
+     "k": "ب",
+     "t": "$13.38 \\times 10^{3}$ m/s"
+    },
+    {
+     "k": "ج",
+     "t": "$5.64 \\times 10^{5}$ m/s"
+    },
+    {
+     "k": "د",
+     "t": "$5.41 \\times 10^{4}$ m/s"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أكبر سرعة للون الأقصر طولًا (البنفسجي 4000 Å) $KE = \\frac{12400}{4000} - 2.2 = 0.9\\ eV = 1.44\\times10^{-19}\\ J$ $v = \\sqrt{\\frac{2KE}{m}} = 5.64\\times10^{5}\\ m/s$",
+   "figure": "figs/ph/28/PH-L28-0043.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body.e394b080.json",
+    "group": "أسئلة",
+    "position": 100,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0044",
+   "question": "يُستخدم مجهر إلكترونى لفحص فيروسين مختلفين (x) ، (y)، إذا علمت أن أبعاد الفيروس (x) تساوى 1 nm بينما أبعاد الفيروس (y) تساوى 4 nm، فإن النسبة بين فرق الجهد بين المصعد والمهبط اللازم لرؤية الفيروس (x) إلى فرق الجهد اللازم لرؤية الفيروس (y) تساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "16"
+    },
+    {
+     "k": "ب",
+     "t": "8"
+    },
+    {
+     "k": "ج",
+     "t": "4"
+    },
+    {
+     "k": "د",
+     "t": "2"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الطول الموجى المستخدم يتناسب مع أبعاد الفيروس، و $\\lambda \\propto \\frac{1}{\\sqrt{V}}$ $\\frac{V_x}{V_y} = (\\frac{\\lambda_y}{\\lambda_x})^2 = (\\frac{4}{1})^2 = 16$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0045",
+   "question": "فى المجهر الإلكترونى عند زيادة فرق الجهد بين الكاثود والآنود من 25 kV إلى 100 kV، فإن الطول الموجى المصاحب لحركة شعاع الإلكترونات .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يقل إلى النصف"
+    },
+    {
+     "k": "ب",
+     "t": "يزداد إلى الضعف"
+    },
+    {
+     "k": "ج",
+     "t": "يقل إلى الربع"
+    },
+    {
+     "k": "د",
+     "t": "يزداد أربع مرات"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\lambda \\propto \\frac{1}{\\sqrt{V}}$ $\\frac{\\lambda_2}{\\lambda_1} = \\sqrt{\\frac{25}{100}} = \\frac{1}{2}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0046",
+   "question": "الشكل البيانى المقابل يعبر عن العلاقة بين طاقة الحركة العظمى للإلكترونات المنبعثة من الخلية الكهروضوئية وتردد الضوء الساقط على الكاثود، أى من الأطوال الموجية التالية يسبب تحرر إلكترونات مكتسبة طاقة حركة مقدارها $6.6 \\times 10^{-20}\\ J$ ؟ (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$5.5 \\times 10^{-7}\\ m$"
+    },
+    {
+     "k": "ب",
+     "t": "$5.3 \\times 10^{-7}\\ m$"
+    },
+    {
+     "k": "ج",
+     "t": "$5.6 \\times 10^{-7}\\ m$"
+    },
+    {
+     "k": "د",
+     "t": "$5.7 \\times 10^{-7}\\ m$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "من الشكل $\\upsilon_c = 45 \\times 10^{13}\\ Hz$ $\\upsilon = \\upsilon_c + \\frac{KE}{h} = 45 \\times 10^{13} + \\frac{6.6 \\times 10^{-20}}{6.625 \\times 10^{-34}} \\approx 55 \\times 10^{13}\\ Hz$ $\\lambda = \\frac{c}{\\upsilon} = \\frac{3 \\times 10^{8}}{5.5 \\times 10^{14}} = 5.5 \\times 10^{-7}\\ m$",
+   "figure": "figs/ph/28/PH-L28-0046.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0047",
+   "question": "إذا علمت أن طاقة الفوتون المستخدم فى الميكروسكوب الضوئى تساوى $496.88 \\times 10^{-21}\\ J$ وكمية حركة الإلكترون فى الشعاع الإلكترونى المستخدم فى الميكروسكوب الإلكترونى تساوى $7.626 \\times 10^{-23}\\ kg.m.s^{-1}$، لذا يمكن رؤية جسيم أبعاده 400 nm بواسطة .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الميكروسكوب الضوئى فقط"
+    },
+    {
+     "k": "ب",
+     "t": "الميكروسكوب الضوئى والإلكترونى"
+    },
+    {
+     "k": "ج",
+     "t": "الميكروسكوب الإلكترونى فقط"
+    },
+    {
+     "k": "د",
+     "t": "العين فقط"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda_{ph} = \\frac{hc}{E} = \\frac{6.625 \\times 10^{-34} \\times 3 \\times 10^{8}}{496.88 \\times 10^{-21}} = 400\\ nm$ $\\lambda_e = \\frac{h}{P} = \\frac{6.625 \\times 10^{-34}}{7.626 \\times 10^{-23}} = 8.7 \\times 10^{-12}\\ m$ الطول الموجى فى الحالتين لا يزيد عن أبعاد الجسيم، فيمكن رؤيته بالميكروسكوبين.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0048",
+   "question": "يُستخدم مجهر إلكترونى لفحص فيروسين مختلفين (A) ، (B) وسجلت بيانات الفحص كما بالجدول : الفيروس A : أبعاده (قطره) 10 nm ، فرق الجهد اللازم لرؤيته 1.5 kV الفيروس B : أبعاده (قطره) X ، فرق الجهد اللازم لرؤيته 37.5 kV فإن قيمة (X) تساوى .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1 nm"
+    },
+    {
+     "k": "ب",
+     "t": "0.4 nm"
+    },
+    {
+     "k": "ج",
+     "t": "0.8 nm"
+    },
+    {
+     "k": "د",
+     "t": "2 nm"
+    }
+   ],
+   "answer": "د",
+   "explanation": "أبعاد الفيروس تتناسب مع الطول الموجى، و $\\lambda \\propto \\frac{1}{\\sqrt{V}}$ $X = 10 \\times \\sqrt{\\frac{1.5}{37.5}} = 2\\ nm$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0049",
+   "question": "الشكل البيانى المقابل يمثل العلاقة بين طاقة الحركة العظمى للإلكترونات المنبعثة من سطح كاثود خلية كهروضوئية وتردد الضوء الساقط، فتكون دالة الشغل للسطح هى .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2.7 eV"
+    },
+    {
+     "k": "ب",
+     "t": "0.27 eV"
+    },
+    {
+     "k": "ج",
+     "t": "0.027 eV"
+    },
+    {
+     "k": "د",
+     "t": "27 eV"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "من الشكل $\\upsilon_c = 6.6 \\times 10^{14}\\ Hz$ $E_w = h\\upsilon_c = 6.625 \\times 10^{-34} \\times 6.6 \\times 10^{14} = 4.37 \\times 10^{-19}\\ J = 2.7\\ eV$",
+   "figure": "figs/ph/28/PH-L28-0049.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0050",
+   "question": "يُستخدم مجهر إلكترونى لرؤية فيروس أبعاده X، وذلك باستعمال فرق جهد قدره V، فإذا استُبدل الفيروس بآخر أبعاده $\\frac{1}{10}X$ يجب زيادة فرق الجهد بمقدار .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "100 V"
+    },
+    {
+     "k": "ب",
+     "t": "9 V"
+    },
+    {
+     "k": "ج",
+     "t": "99 V"
+    },
+    {
+     "k": "د",
+     "t": "10 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الطول الموجى يجب أن يصبح $\\frac{1}{10}$ قيمته، و $\\lambda \\propto \\frac{1}{\\sqrt{V}}$ فرق الجهد يصبح 100 V أى يزيد بمقدار 99 V",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0051",
+   "question": "عند تغيير جهد الشبكة فى أنبوبة أشعة الكاثود من (12 V −) إلى (4 V −) مع ثبوت فرق الجهد بين الآنود والكاثود، أى من الاختيارات التالية صحيح ؟ (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معدل مرور الإلكترونات خلال الشبكة : يقل ، شدة إضاءة الشاشة : تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "معدل مرور الإلكترونات خلال الشبكة : يزداد ، شدة إضاءة الشاشة : تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "معدل مرور الإلكترونات خلال الشبكة : يقل ، شدة إضاءة الشاشة : تقل"
+    },
+    {
+     "k": "د",
+     "t": "معدل مرور الإلكترونات خلال الشبكة : يزداد ، شدة إضاءة الشاشة : تقل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0052",
+   "question": "فى الميكروسكوب الإلكترونى، تكون نسبة أقصى سرعة للإلكترونات عند استخدام فرق جهد قدره 60 kV إلى أقصى سرعة للإلكترونات عند استخدام فرق جهد قدره 20 kV هى .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{1}{\\sqrt{3}}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\sqrt{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "3"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{3}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$eV = \\frac{1}{2}mv^2$ فالسرعة $\\propto \\sqrt{V}$ $\\frac{v_1}{v_2} = \\sqrt{\\frac{60}{20}} = \\sqrt{3}$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0053",
+   "question": "عند سقوط فوتونات من ضوء تردده (υ) بمعدل $\\phi_L$ على كاثود خلية كهروضوئية كانت شدة التيار الكهروضوئى الناتج 3 mA، وعند زيادة معدل سقوط الفوتونات لنفس الضوء على الكاثود للضعف، فإن .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "شدة التيار : 3 mA ، دالة الشغل : تظل كما هى"
+    },
+    {
+     "k": "ب",
+     "t": "شدة التيار : 3 mA ، دالة الشغل : تقل للنصف"
+    },
+    {
+     "k": "ج",
+     "t": "شدة التيار : 6 mA ، دالة الشغل : تظل كما هى"
+    },
+    {
+     "k": "د",
+     "t": "شدة التيار : 9 mA ، دالة الشغل : تزيد للضعف"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "شدة التيار تتناسب مع معدل سقوط الفوتونات فتصبح 6 mA ودالة الشغل خاصية لمادة الكاثود فلا تتغير.",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0054",
+   "question": "إذا كان فرق الجهد المستخدم بين الآنود والكاثود فى أنبوبة أشعة الكاثود 500 V، فإن أقصى طاقة حركة للإلكترونات المنبعثة من الكاثود تساوى .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$4 \\times 10^{-17}\\ J$"
+    },
+    {
+     "k": "ب",
+     "t": "$8 \\times 10^{-17}\\ J$"
+    },
+    {
+     "k": "ج",
+     "t": "$12 \\times 10^{-17}\\ J$"
+    },
+    {
+     "k": "د",
+     "t": "$16 \\times 10^{-17}\\ J$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$KE = eV = 1.6 \\times 10^{-19} \\times 500 = 8 \\times 10^{-17}\\ J$",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "إشعاع الجسم الأسود",
+    "file": "./questions/physics/physics_3rd_sec_ar_black_body_past.874a156a.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:أشعة الكاثود — أقرب درس: حزمة إلكترونات",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0055",
+   "question": "القدرة التحليلية للميكروسكوب الإلكترونى عالية وهذا يعود إلى أن الإلكترونات المعجلة لها .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "طاقة حركة عالية ويصحبها طول موجى قصير"
+    },
+    {
+     "k": "ب",
+     "t": "طاقة حركة عالية ويصحبها طول موجى طويل"
+    },
+    {
+     "k": "ج",
+     "t": "طاقة حركة منخفضة ويصحبها طول موجى قصير"
+    },
+    {
+     "k": "د",
+     "t": "طاقة حركة منخفضة ويصحبها طول موجى طويل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الإلكترونات المعجلة لها طاقة حركة عالية فيصحبها طول موجى قصير $\\lambda = \\frac{h}{mv}$",
+   "figure": null,
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0057",
+   "question": "استُخدم فرق جهد (V) فى ميكروسكوب إلكترونى لرؤية فيروس أبعاده 20 nm، فلكى يمكن رؤية فيروس آخر أبعاده 15 nm، فإن فرق الجهد المستخدم يجب .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زيادته بمقدار 0.78 V"
+    },
+    {
+     "k": "ب",
+     "t": "إنقاصه بمقدار 0.78 V"
+    },
+    {
+     "k": "ج",
+     "t": "زيادته بمقدار 0.5 V"
+    },
+    {
+     "k": "د",
+     "t": "إنقاصه بمقدار 0.5 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$\\frac{\\lambda_2}{\\lambda_1} = \\frac{15}{20} = \\frac{3}{4}$ و $\\lambda \\propto \\frac{1}{\\sqrt{V}}$ $V_2 = \\frac{16}{9}V = 1.78\\ V$ أى يزيد بمقدار 0.78 V",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0058",
+   "question": "ميكروسكوب إلكترونى استُخدم فيه فرق جهد ليكسب الإلكترونات سرعة قدرها $1.8 \\times 10^{7}\\ m/s$ وذلك لرؤية فيروس طوله 300 Å، إذا علمت أن ثابت بلانك يساوى $6.625 \\times 10^{-34}\\ J.s$ وكتلة الإلكترون تساوى $9.1 \\times 10^{-31}\\ kg$ فإن .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "رؤية الفيروس بالميكروسكوب : غير ممكنة ، الطول الموجى المصاحب للشعاع الإلكترونى : 0.4 Å"
+    },
+    {
+     "k": "ب",
+     "t": "رؤية الفيروس بالميكروسكوب : ممكنة ، الطول الموجى المصاحب للشعاع الإلكترونى : 0.4 Å"
+    },
+    {
+     "k": "ج",
+     "t": "رؤية الفيروس بالميكروسكوب : ممكنة ، الطول الموجى المصاحب للشعاع الإلكترونى : 4 Å"
+    },
+    {
+     "k": "د",
+     "t": "رؤية الفيروس بالميكروسكوب : غير ممكنة ، الطول الموجى المصاحب للشعاع الإلكترونى : 4 Å"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$\\lambda = \\frac{h}{mv} = \\frac{6.625 \\times 10^{-34}}{9.1 \\times 10^{-31} \\times 1.8 \\times 10^{7}} = 4 \\times 10^{-11}\\ m = 0.4\\ \\text{\\AA}$ الطول الموجى أقل من أبعاد الفيروس (300 Å) فرؤيته ممكنة.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0059",
+   "question": "عند استخدام مجهر ضوئى لرؤية جسم أبعاده X، فإن أقل كمية حركة للفوتون فى شعاع الضوء المستخدم يمكن أن تساوى .......... (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{h}{3X}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{h}{X}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{3h}{X}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{X}{h}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يجب ألا يزيد الطول الموجى عن X، و $P_L = \\frac{h}{\\lambda}$ أقل كمية حركة $= \\frac{h}{X}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0060",
+   "question": "إذا استُخدم فرق جهد 300 V بين الآنود والكاثود فى الميكروسكوب الإلكترونى، فإن قيمة كل من .......... (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أقصى سرعة للإلكترونات المنطلقة : $1.027 \\times 10^{7}\\ m/s$ ، الطول الموجى المصاحب : 7.09 Å"
+    },
+    {
+     "k": "ب",
+     "t": "أقصى سرعة للإلكترونات المنطلقة : $1.027 \\times 10^{7}\\ m/s$ ، الطول الموجى المصاحب : 0.07 nm"
+    },
+    {
+     "k": "ج",
+     "t": "أقصى سرعة للإلكترونات المنطلقة : $1 \\times 10^{8}\\ m/s$ ، الطول الموجى المصاحب : 0.07 Å"
+    },
+    {
+     "k": "د",
+     "t": "أقصى سرعة للإلكترونات المنطلقة : $1 \\times 10^{8}\\ m/s$ ، الطول الموجى المصاحب : 7.09 nm"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$v = \\sqrt{\\frac{2eV}{m}} = \\sqrt{\\frac{2 \\times 1.6 \\times 10^{-19} \\times 300}{9.1 \\times 10^{-31}}} = 1.027 \\times 10^{7}\\ m/s$ $\\lambda = \\frac{h}{mv} = \\frac{6.625 \\times 10^{-34}}{9.1 \\times 10^{-31} \\times 1.027 \\times 10^{7}} = 7.09 \\times 10^{-11}\\ m = 0.07\\ nm$",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0061",
+   "question": "تعتمد فكرة عمل الميكروسكوب الإلكترونى على .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الطبيعة الموجية للإلكترونات"
+    },
+    {
+     "k": "ب",
+     "t": "الطبيعة الجسيمية للإلكترونات"
+    },
+    {
+     "k": "ج",
+     "t": "الطبيعة الموجية للفوتونات"
+    },
+    {
+     "k": "د",
+     "t": "الطبيعة الجسيمية للفوتونات"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يعتمد الميكروسكوب الإلكترونى على الطبيعة الموجية للإلكترونات (موجات دى برولى).",
+   "figure": null,
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0062",
+   "question": "إذا تم تعجيل الإلكترونات فى ميكروسكوب إلكترونى حتى وصلت طاقتها إلى $10^{4}\\ eV$، فما أقصر طول موجى للموجة المصاحبة للإلكترونات المستخدمة ؟ (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "12 Å"
+    },
+    {
+     "k": "ب",
+     "t": "0.012 Å"
+    },
+    {
+     "k": "ج",
+     "t": "1.2 Å"
+    },
+    {
+     "k": "د",
+     "t": "0.12 Å"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$\\lambda = \\frac{h}{\\sqrt{2mKE}} = \\frac{6.625 \\times 10^{-34}}{\\sqrt{2 \\times 9.1 \\times 10^{-31} \\times 10^{4} \\times 1.6 \\times 10^{-19}}} = 1.2 \\times 10^{-11}\\ m = 0.12\\ \\text{\\AA}$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "hard",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0063",
+   "question": "فى الميكروسكوب الإلكترونى، عند زيادة فرق الجهد المستخدم لتعجيل الشعاع الإلكترونى من (X) إلى (4X)، فإن الطول الموجى المصاحب للشعاع الإلكترونى .......... (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يقل للربع"
+    },
+    {
+     "k": "ب",
+     "t": "يزداد إلى 4 أمثال"
+    },
+    {
+     "k": "ج",
+     "t": "يقل للنصف"
+    },
+    {
+     "k": "د",
+     "t": "يزداد للضعف"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\lambda \\propto \\frac{1}{\\sqrt{V}}$ وبزيادة فرق الجهد 4 مرات يقل الطول الموجى للنصف.",
+   "figure": null,
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
+  },
+  {
+   "id": "PH-L28-0064",
+   "question": "عندما يتم تعجيل الإلكترونات فى مجهر إلكترونى بفرق جهد يساوى (V)، فإنها تتحرك بسرعة قصوى (v)، وعند زيادة فرق الجهد إلى (9V) فإن السرعة القصوى التى تتحرك بها الإلكترونات تزداد بمقدار .......... (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8v"
+    },
+    {
+     "k": "ب",
+     "t": "9v"
+    },
+    {
+     "k": "ج",
+     "t": "2v"
+    },
+    {
+     "k": "د",
+     "t": "3v"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$\\frac{1}{2}mv^2 = eV$ فتتناسب السرعة طرديًا مع $\\sqrt{V}$ عند $9V$ تصبح السرعة $3v$ فتزداد بمقدار $2v$",
+   "figure": null,
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "الطبيعة الموجية للجسيم",
+    "file": "./questions/physics/physics_3rd_sec_ar_kompton_past.92298914.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/modern-physics/wave-particle-duality/"
+   },
+   "mapping_rule": "keyword:مجهر إلكتروني",
+   "diff": "medium",
+   "diff_source": "auto"
   }
  ]
 }
