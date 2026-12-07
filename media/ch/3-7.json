@@ -1,0 +1,53 @@
+{
+ "lesson": "ch|2|6",
+ "title": "الدرس السابع: تأين الماء",
+ "document_name": "شرح ASCEND — تأين الماء · كيمياء الباب الثالث",
+ "items": [
+  {
+   "type": "image",
+   "label": "ماء نقي في كوب",
+   "src": "media/ch/3-7/water.jpg",
+   "credit": {
+    "file": "Water splashing out of a full clear, glass cup. (15055172195).jpg",
+    "author": "USEPA Environmental-Protection-Agency",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Water_splashing_out_of_a_full_clear,_glass_cup._(15055172195).jpg",
+    "modification": "مقصوصة: من اليسار 0، ومن أعلى 600، بعرض 1280 وارتفاع 490"
+   },
+   "caption": "ماء نقي في كوب. حتى الماء النقي فيه أيونات H⁺ و OH⁻ بس بتركيز صغير جدًا 10⁻⁷ مول/لتر لكل واحد منهم عند 25 °م."
+  },
+  {
+   "type": "image",
+   "label": "ورق عبّاد الشمس",
+   "src": "media/ch/3-7/litmus.jpg",
+   "credit": {
+    "file": "Litmus paper.JPG",
+    "author": "Chemicalinterest",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Litmus_paper.JPG",
+    "modification": "مقصوصة: من اليسار 60، ومن أعلى 265، بعرض 1120 وارتفاع 429"
+   },
+   "caption": "ورق عبّاد الشمس الأحمر والأزرق. الورق الأزرق بيحمرّ في الوسط الحمضي، والورق الأحمر بيزرّق في الوسط القاعدي، وده أسهل اختبار مبتدئ لنوع الوسط قبل قياس pH بالجهاز."
+  },
+  {
+   "type": "image",
+   "label": "ليمون",
+   "src": "media/ch/3-7/lemon.jpg",
+   "credit": {
+    "file": "Lemon - whole and split.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg",
+    "modification": "مقصوصة: من اليسار 0، ومن أعلى 170، بعرض 1280 وارتفاع 367"
+   },
+   "caption": "ليمون. عصير الليمون حمضي (pH حوالي 2.2) بسبب حمض الستريك، وده مثال طبيعي على وسط فيه [H⁺] أكبر من [OH⁻] بمراحل."
+  }
+ ],
+ "schematics": [],
+ "note": "الدرس بيغطي التأين الذاتي للماء، وثابت تأين الماء K_w وتغيّره بالحرارة، وحساب [H⁺] و[OH⁻] و pH و pOH، والأوساط التلاتة، وعلاقة K_a بـ K_b اللي بتساوي K_w عند نفس درجة الحرارة. كل المعادلات والأرقام مطبوعة نصا في الصفحات مش صور، وفيه 6 أسئلة اختيار من متعدد بإجابة واحدة صحيحة لكل سؤال.",
+ "credits_in_pdf": true,
+ "pages": 5
+}
