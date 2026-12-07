@@ -1,0 +1,299 @@
+/* ASCEND · قسم الامتحانات جوه التطبيق — بنفس هوية التطبيق (v2)
+   الشاشات: EXI.pick(مادة) · EXI.index(مادة) أبواب · EXI.chapter(مادة، باب) دروس · EXI.run(مادة، درس)
+   البيانات: exam/bank/index.json + exam/lessons.json + exam/bank/ph-<درس>.json + exam/pdf/ph-<درس>.pdf
+   قراءة فقط: مفيش أي تعديل على بيانات الامتحانات. */
+(function () {
+  var EXI = window.EXI = {};
+  var ESC = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var MTH2 = function (t) { try { return window.MTH ? MTH(t) : ESC(t); } catch (e) { return ESC(t); } };
+  var LET = { 'أ': 0, 'ب': 1, 'ج': 2, 'د': 3 };
+  var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
+  var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
+
+  var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
+  function letterOnly(q) {
+    var o = (q && q.options) || []; if (o.length !== 4) return false;
+    return o.every(function (z) { var t = (z && z.t != null) ? String(z.t).trim() : ''; return LETSET[t] === 1; });
+  }
+  function subjColor(id) { try { if (window.SC && window.SC[id]) return window.SC[id]; } catch (e) { } return SC[id] || '#22d3ee'; }
+  function go(code) { try { st = code; R(); } catch (e) { } }
+  function mainEl() { return document.getElementById('main'); }
+  function headHTML(title, back) {
+    return '<div class="v2head" id="v2head"><div class="v2hb"><button class="v2back" aria-label="رجوع" onclick="' + back + '">' +
+      '<svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>' +
+      '<div class="v2h1">' + ESC(title) + '</div></div>' +
+      '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>';
+  }
+  function ready() { document.body.classList.add('v2chap'); document.body.classList.remove('v2les', 'v2q', 'v2unit'); }
+  function unitsOf(id) { try { var s = (window.ALL || []).filter(function (x) { return x.id === id; })[0]; return (s && s.units) || []; } catch (e) { return []; } }
+  function num(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  var DIFF = [['easy', 'سهل'], ['medium', 'متوسط'], ['hard', 'صعب']];
+  var MAXQ = 60;
+  function diffOf(q) { var d = String((q && q.diff) || '').toLowerCase(); return (d === 'easy' || d === 'medium' || d === 'hard') ? d : 'other'; }
+  function mkSets(qs) {
+    var by = {}; (qs || []).forEach(function (q) { var d = diffOf(q); (by[d] = by[d] || []).push(q); });
+    var out = [];
+    function chunk(arr) {
+      var n = arr.length; if (!n) return [];
+      var parts = Math.ceil(n / MAXQ) || 1;
+      var base = Math.floor(n / parts), rem = n % parts, i = 0, out2 = [];
+      for (var k = 0; k < parts; k++) { var sz = base + (k < rem ? 1 : 0); out2.push(arr.slice(i, i + sz)); i += sz; }
+      return out2;
+    }
+    function push(d, label, arr) {
+      var ch = chunk(arr), parts = ch.length;
+      ch.forEach(function (g, i) {
+        out.push({ k: d + ':' + (i + 1), d: d, label: label, part: i + 1, parts: parts, n: g.length, qs: g });
+      });
+    }
+    var big = [], sm = [];
+    DIFF.forEach(function (p) { var a = by[p[0]] || []; if (a.length >= 20) big.push([p[0], p[1], a]); else if (a.length) sm = sm.concat(a); });
+    var oth = by.other || [];
+    if (oth.length >= 20) big.push(['other', 'غير مصنف', oth]); else sm = sm.concat(oth);
+    var total = (qs || []).length;
+    if (total < 20) { push('all', 'امتحان الدرس', qs || []); return out; }
+    if (sm.length >= 20) big.push(['mixed', 'متنوع', sm]);
+    else if (sm.length && big.length) { big.sort(function (a, b) { return b[2].length - a[2].length; }); big[0][2] = big[0][2].concat(sm); }
+    else if (sm.length) big.push(['mixed', 'متنوع', sm]);
+    big.forEach(function (g) { push(g[0], g[1], g[2]); });
+    return out;
+  }
+  function banksFor(sid, target) {
+    if (String(target).indexOf('ch') === 0) {
+      var ch = String(target).slice(2);
+      var rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0 && String(x.chapter) === String(ch); });
+      return Promise.all(rows.map(function (x) {
+        return fetch('exam/bank/' + x.file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+      })).then(function (bs) { var out = []; bs.forEach(function (b) { if (b && b.questions) out = out.concat(b.questions); }); return out; });
+    }
+    return fetch('exam/bank/ph-' + target + '.json', { cache: 'force-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      .then(function (b) { return (b && b.questions) || []; });
+  }
+
+  /* ============ 1) اختيارين على صفحة المادة ============ */
+  EXI.pick = function (s) {
+    var c = subjColor(s.id), m = mainEl(); if (!m) return; ready();
+    var nL = 0; try { nL = (s.units || []).reduce(function (a, u) { return a + ((u.lessons || []).length); }, 0); } catch (e) { }
+    m.innerHTML = headHTML(s.name, "st={};R()") +
+      '<div class="expick" style="--c:' + c + '">' +
+      '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'study\'};R()">' +
+      '<span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5z"/><path d="M8 7h7M8 11h7"/></svg></span>' +
+      '<b>الشرح والملخص</b><span class="exsub">فيديو · شرح · ملخص · مراجعة · أسئلة · إجابات</span>' +
+      '<span class="exgo">' + num(nL) + ' درس</span></button>' +
+      '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'exam\'};R()">' +
+      '<span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 3h6a2 2 0 0 1 2 2h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1a2 2 0 0 1 2-2z"/><path d="M8.5 13l2 2 4-4.5"/></svg></span>' +
+      '<b>الامتحانات</b><span class="exsub">امتحان إلكتروني وملف PDF لكل درس</span>' +
+      '<span class="exgo" id="exgoN">ادخل</span></button></div>';
+    loadIndex().then(function (d) { var e = document.getElementById('exgoN'); if (!e) return; var k = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(s.id + '-') === 0; }).length; if (k) e.textContent = num(k) + ' امتحان'; });
+    window.scrollTo(0, 0);
+  };
+
+  /* ============ 2) فهرس الأبواب ============ */
+  function loadIndex() {
+    if (IDX && MAP) return Promise.resolve({ idx: IDX, map: MAP });
+    return Promise.all([
+      fetch('exam/bank/index.json', { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+      fetch('exam/lessons.json', { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('exam/bank/counts.json', { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('exam/figs/ph/opt/index.json', { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    ]).then(function (a) { IDX = a[0] || []; MAP = a[1] || {}; CNT = a[2] || {}; OPT = a[3] || {}; return { idx: IDX, map: MAP, cnt: CNT, opt: OPT }; });
+  }
+  function countOf(d, x) { var c = (d && d.cnt && d.cnt[x.lesson]); if (typeof c === 'number') return c; return (x.count || 0); }
+
+  EXI.index = function (s) {
+    var c = subjColor(s.id), m = mainEl(); if (!m) return; ready();
+    m.innerHTML = headHTML('امتحانات ' + s.name, "st={s:'" + s.id + "'};R()") + '<div id="exbody"><div class="mut" style="padding:18px 4px">جارٍ التحميل…</div></div>';
+    loadIndex().then(function (d) {
+      var body = document.getElementById('exbody'); if (!body) return;
+      var mine = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(s.id + '-') === 0; });
+      if (!mine.length) {
+        body.innerHTML = '<div class="exempty" style="--c:' + c + '"><div class="exeic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M9 3h6a2 2 0 0 1 2 2h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1a2 2 0 0 1 2-2z"/><path d="M8.5 13l2 2 4-4.5"/></svg></div>' +
+          '<b>الامتحانات لسه بتتبني</b><p class="mut">بنك أسئلة ' + ESC(s.name) + ' مش جاهز لسه. الشرح والملخص كامل ومتاح من دلوقتي.</p>' +
+          '<button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'study\'};R()">افتح الشرح والملخص</button></div>';
+        return;
+      }
+      var byCh = {}, tot = 0;
+      mine.forEach(function (x) { tot += countOf(d, x); (byCh[x.chapter] = byCh[x.chapter] || []).push(x); });
+      var units = unitsOf(s.id);
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + num(Object.keys(byCh).length) + ' أبواب</b><span>' + num(mine.length) + ' امتحان</span><span>' + num(tot) + ' سؤال</span></div>';
+      Object.keys(byCh).sort(function (a, b) { return a - b; }).forEach(function (ch) {
+        var arr = byCh[ch], n = 0;
+        arr.forEach(function (x) { n += countOf(d, x); });
+        var t = (units[ch - 1] && units[ch - 1].t) || ('الباب ' + ch);
+        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + '};R()">' +
+          '<span class="exchn">' + num(ch) + '</span>' +
+          '<span class="exchb"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b>' +
+          '<span class="mut">' + num(arr.length) + ' دروس · ' + num(n) + ' سؤال</span></span>' +
+          '<span class="exchev"><svg width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></button>';
+      });
+      body.innerHTML = html;
+    });
+  };
+
+  /* ============ 3) دروس الباب: امتحان إلكتروني + PDF ============ */
+  EXI.chapter = function (s, ch) {
+    var c = subjColor(s.id), m = mainEl(); if (!m) return; ready();
+    m.innerHTML = headHTML('الباب ' + num(ch), "st={s:'" + s.id + "',pane:'exam'};R()") + '<div id="exbody"><div class="mut" style="padding:18px 4px">جارٍ التحميل…</div></div>';
+    loadIndex().then(function (d) {
+      var body = document.getElementById('exbody'); if (!body) return;
+      var arr = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(s.id + '-') === 0 && String(x.chapter) === String(ch); });
+      var units = unitsOf(s.id), t = (units[ch - 1] && units[ch - 1].t) || ('الباب ' + ch);
+      if (!arr.length) { body.innerHTML = '<div class="exempty" style="--c:' + c + '"><b>مفيش امتحانات في الباب ده لسه</b><p class="mut">هيتضاف قريب.</p></div>'; return; }
+      var chN = 0; arr.forEach(function (x) { chN += countOf(d, x); });
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b><span>' + num(arr.length) + ' دروس</span><span>' + num(chN) + ' سؤال</span></div>' +
+        '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>الباب كامل</b>' +
+        '<span class="mut">امتحان شامل على كل دروس الباب · ' + num(chN) + ' سؤال</span></div>' +
+        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',exl:\'ch' + ch + '\'};R()">امتحان الباب</button></div></div>';
+      html += arr.map(function (x) {
+        var n = countOf(d, x);
+        return '<div class="exrow" style="--c:' + c + '"><div class="exrb"><b>' + ESC(x.title || x.lesson) + '</b>' +
+          '<span class="mut">' + num(n) + ' سؤال · الدرس <span dir="ltr" style="display:inline-block">' + ESC(x.lesson) + '</span></span></div>' +
+          '<div class="exacts">' +
+          '<button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',exl:\'' + ESC(x.lesson) + '\'};R()">امتحان إلكتروني</button>' +
+          '<a class="exghost" href="exam/pdf/ph-' + ESC(x.lesson) + '.pdf" target="_blank" rel="noopener">ملف الامتحان PDF</a>' +
+          '</div></div>';
+      }).join('');
+      body.innerHTML = html;
+    });
+  };
+
+  /* ============ 4) اختيار الامتحان (بالصعوبة) ثم تشغيله ============ */
+  function mapQ(q) {
+    var img = (OPT && OPT[q.id]) || null;
+    var opts = (q.options || []).map(function (o) { return (o && (o.t != null ? o.t : o)) || ''; });
+    var a = (typeof q.answer === 'string' && LET[q.answer] != null) ? LET[q.answer] : (typeof q.answer === 'number' ? q.answer : -1);
+    if (img && img.o && img.o.length === 4) {
+      opts = img.o.map(function (p) { return '@@' + p; });
+      if (typeof img.a === 'number' && img.a >= 0) a = img.a;
+      return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false };
+    }
+    return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q) };
+  }
+  function optHTML(txt) {
+    if (String(txt).indexOf('@@') === 0) return '<img class="exoimg" src="exam/' + ESC(String(txt).slice(2)) + '" alt="لوحة" loading="lazy">';
+    return MTH2(txt);
+  }
+  var SETS = {};
+  EXI.open = function (sid, target, ch, key) {
+    var m = mainEl(); if (!m) return;
+    if (!key) m.innerHTML = headHTML('اختر الامتحان', "st={s:'" + sid + "',pane:'exam',ch:" + (ch || 1) + "};R()") + '<div id="exbody"><div class="mut" style="padding:18px 4px">جارٍ التحميل…</div></div>';
+    loadIndex().then(function () {
+      return banksFor(sid, target).then(function (qs) {
+        var vis = qs.filter(function (q) { return !q.off_syllabus; });
+        var sets = mkSets(vis);
+        SETS[target] = sets;
+        if (key) {
+          var one = sets.filter(function (x) { return x.k === key; })[0];
+          if (!one) { var b = document.getElementById('exbody'); if (b) b.innerHTML = '<div class="warn">الامتحان ده مش موجود.</div>'; return; }
+          return EXI.start(sid, target, one, ch);
+        }
+        EXI.sets(sid, target, ch, sets, vis.length);
+      });
+    });
+  };
+  EXI.sets = function (sid, target, ch, sets, total) {
+    var c = subjColor(sid), body = document.getElementById('exbody'); if (!body) return;
+    var isCh = String(target).indexOf('ch') === 0;
+    var head = '<div class="exsum" style="--c:' + c + '"><b>' + (isCh ? ('الباب كامل · الباب ' + num(String(target).slice(2))) : ('الدرس ' + ESC(target))) + '</b>' +
+      '<span>' + num(total) + ' سؤال</span><span>' + num(sets.length) + ' امتحان</span></div>';
+    var rows = sets.map(function (st) {
+      var lab = st.label + (st.parts > 1 ? (' · الجزء ' + num(st.part)) : '');
+      return '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb"><b>' + ESC(lab) + '</b>' +
+        '<span class="mut">' + num(st.n) + ' سؤال</span></div>' +
+        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + sid + '\',pane:\'exam\',ch:' + (ch || 1) + ',exl:\'' + ESC(target) + '\',exk:\'' + st.k + '\'};R()">ابدأ</button></div></div>';
+    }).join('');
+    var pdf = (!isCh) ? '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb"><b>ملف الامتحان PDF</b><span class="mut">كل أسئلة الدرس + مفتاح الإجابة</span></div>' +
+      '<div class="exacts"><a class="exghost" href="exam/pdf/ph-' + ESC(target) + '.pdf" target="_blank" rel="noopener">افتح الـPDF</a></div></div>' : '';
+    body.innerHTML = head + rows + pdf;
+    window.scrollTo(0, 0);
+  };
+  EXI.start = function (sid, target, set, ch) {
+    var m = mainEl(); if (!m) return;
+    lessonNow = target; lessonTag = set.label + (set.parts > 1 ? (' · ج' + set.part) : ''); qi = 0; ans = {};
+    document.body.classList.add('v2q'); document.body.classList.remove('v2les', 'v2chap', 'v2unit');
+    Q = (set.qs || []).map(mapQ);
+    if (!Q.length) { m.innerHTML = '<div class="warn">الامتحان ده فاضي.</div>'; return; }
+    EXI.quiz();
+  };
+  var lessonTag = '';
+
+  EXI.quiz = function () {
+    var m = mainEl(); if (!m) return;
+    var q = Q[qi]; if (!q) return EXI.result();
+    var answered = ans[qi];
+    var pct = (100 * (qi + 1) / Q.length).toFixed(2);
+    var tags = '<span class="v2tag" style="background:#F1E9EA;color:#8A4B3B">امتحان ' + ESC(lessonTag || lessonNow) + '</span>';
+    if (q.diff === 'easy') tags += '<span class="v2tag" style="background:#E9F6EE;color:#1F7A4D">سهل</span>';
+    else if (q.diff === 'medium') tags += '<span class="v2tag" style="background:#FCF3E3;color:#8A6A24">متوسط</span>';
+    else if (q.diff === 'hard') tags += '<span class="v2tag" style="background:#F1E9FA;color:#6B2D8C">صعب</span>';
+    var opts = q.o.map(function (o, j) {
+      var cls = 'v2opt', mark = '';
+      if (answered != null) {
+        if (j === q.a) { cls += ' ok'; mark = '<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>'; }
+        else if (j === answered) { cls += ' no'; mark = '<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg>'; }
+      }
+      return '<button class="' + cls + '" ' + (answered != null ? 'disabled' : '') + ' onclick="EXI.answer(' + j + ')"><span class="rd">' + mark + '</span><span>' + optHTML(o) + '</span></button>';
+    }).join('');
+    var why = '';
+    if (answered != null) {
+      var ok = answered === q.a, corr = q.a >= 0 ? ('الإجابة الصحيحة: ' + q.o[q.a]) : '';
+      why = '<div class="v2why"><h3 class="' + (ok ? '' : 'bad') + '">' + (ok ? 'برافو عليك!' : 'مش المرة دي') + '</h3><p>' + MTH2(q.why || corr) + '</p></div>';
+    }
+    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + '" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
+    var hint = (q.lo && q.fig) ? '<div class="exhint">اختر اللوحة الصحيحة من الشكل</div>' : '';
+    m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+      '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
+      '<div class="v2tags">' + tags + '</div>' +
+      '<div class="v2qt">' + MTH2(q.q) + '</div>' + fig + opts + hint + why +
+      '<button class="v2next" ' + (answered == null ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
+    window.scrollTo(0, 0);
+  };
+
+  EXI.answer = function (j) {
+    if (ans[qi] != null) return;
+    ans[qi] = j;
+    try {
+      var T = NBx.tools() || {}; T.practice = T.practice || { seen: 0, correct: 0, wrong: 0 };
+      T.practice.seen++; if (j === Q[qi].a) T.practice.correct++; else T.practice.wrong++;
+      NBx.saveTools(T);
+    } catch (e) { }
+    EXI.quiz();
+  };
+  EXI.next = function () { if (qi + 1 < Q.length) { qi++; EXI.quiz(); } else EXI.result(); };
+  EXI.close = function () { document.body.classList.remove('v2q'); go({ s: 'ph', pane: 'exam', ch: (lessonNow || '1-1').split('-')[0] }); };
+  EXI.backSets = function () { document.body.classList.remove('v2q'); go({ s: 'ph', pane: 'exam', ch: (lessonNow || '1-1').split('-')[0], exl: lessonNow }); };
+
+  EXI.result = function () {
+    var m = mainEl(); if (!m) return;
+    var right = 0, wrongList = [], rightList = [];
+    Q.forEach(function (q, i) { if (ans[i] === q.a) { right++; rightList.push([i, q]); } else wrongList.push([i, q]); });
+    var pc = Q.length ? Math.round(100 * right / Q.length) : 0;
+    var rate = pc >= 85 ? 'ممتاز' : pc >= 70 ? 'كويس' : pc >= 50 ? 'محتاج مراجعة' : 'ابدأ من الشرح';
+    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">امتحان ' + ESC(lessonNow) + ' · ' + Q.length + ' سؤال</div></div>' +
+      '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + Q.length + ' · ' + ESC(rate) + '</div>' +
+      '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (Q.length - right) + '</span></div></div>';
+    function block(list, title) {
+      if (!list.length) return '';
+      return '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">' + title + '</div></div>' + list.map(function (it) {
+        var i = it[0], q = it[1];
+        return '<div class="v2rbody"><div class="v2rtitle">' + MTH2(q.q) + '</div>' +
+          '<div class="v2rreveal"><b>الصح: ' + optHTML(q.o[q.a] || '') + '</b>' + (ans[i] != null && ans[i] !== q.a ? ' · إجابتك: ' + optHTML(q.o[ans[i]] || '') : '') + '</div>' +
+          (q.why ? '<div class="mut" style="margin-top:6px">' + MTH2(q.why) + '</div>' : '') + '</div>';
+      }).join('');
+    }
+    html += block(wrongList, 'اللي غلط (' + wrongList.length + ')');
+    html += block(rightList.slice(0, 10), 'اللي صح (' + rightList.length + ')' + (rightList.length > 10 ? ' · أول ١٠' : ''));
+    var ch = (lessonNow || '1-1').split('-')[0];
+    html += '<div class="row" style="gap:10px;margin:18px 0 8px;flex-wrap:wrap">' +
+      '<button class="exbtn" onclick="st={s:\'ph\',pane:\'exam\',ch:' + ch + ',exl:\'' + ESC(lessonNow) + '\'};R()">كل امتحانات الدرس</button>' +
+      '<button class="exghost" onclick="st={s:\'ph\',pane:\'exam\',ch:' + ch + '};R()">ارجع للدروس</button></div>';
+    m.innerHTML = html;
+    try {
+      var T = NBx.tools() || {}; T.results = T.results || []; T.results.push({ c: right, n: Q.length, t: Date.now(), l: lessonNow });
+      if (T.results.length > 60) T.results = T.results.slice(-60);
+      NBx.saveTools(T);
+    } catch (e) { }
+    window.scrollTo(0, 0);
+  };
+})();

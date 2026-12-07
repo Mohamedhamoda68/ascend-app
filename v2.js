@@ -291,7 +291,7 @@
     examMap(function(map){
       var b=document.getElementById('v2exbar'); if(!b) return;
       var h='';
-      if(map[id]&&map[id].ready) h+='<a class="v2exgo" href="exam/app.html?s=exam&amp;les='+encodeURIComponent(id)+'">ادخل الامتحان الإلكتروني</a>';
+      if(map[id]) h+='<a class="v2exgo" href="#" onclick="st={s:\'ph\',exl:\''+id+'\'};R();return false">ادخل الامتحان الإلكتروني</a>';
       if(dl&&dl.p) h+='<a class="v2exdl" href="'+encodeURI(String(dl.p))+'" download>نزّل PDF</a>';
       b.innerHTML=h;
     });
