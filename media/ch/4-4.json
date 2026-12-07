@@ -1,0 +1,76 @@
+{
+ "lesson": "ch|3|3",
+ "title": "الدرس الرابع: تآكل المعادن",
+ "document_name": "شرح ASCEND — الدرس الرابع: تآكل المعادن · كيمياء الباب الرابع",
+ "items": [
+  {
+   "type": "image",
+   "label": "سطح حديد صدّأ",
+   "src": "media/ch/4-4/rust.jpg",
+   "credit": {
+    "file": "Rust on iron.jpg",
+    "author": "Laitr Keiows",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rust_on_iron.jpg",
+    "modification": "مقصوصة: من اليسار 0، ومن أعلى 300، بعرض 1920 وارتفاع 768"
+   },
+   "caption": "شكل 1: سطح حديد صدّأ. الطبقة البنية المحمرة دي هي الصدأ، وهي طبقة مسامية هشة ما بتحميش الحديد اللي تحتها، عكس اللي بيحصل في الألومنيوم اللي بيغطي نفسه بطبقة أكسيد متماسكة."
+  },
+  {
+   "type": "image",
+   "label": "مسمار صلب متآكل",
+   "src": "media/ch/4-4/bolt.jpg",
+   "credit": {
+    "file": "Rust screw.jpg",
+    "author": "User:Paulnasca",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rust_screw.jpg",
+    "modification": "مقصوصة: من اليسار 60، ومن أعلى 140، بعرض 900 وارتفاع 450"
+   },
+   "caption": "شكل 2: مسمار صلب اتآكل لحد ما فقد شكله. التآكل بياكل الفلز من السطح للجوه، فبيقلل مقطعه، والجزء اللي شايل حمل ممكن يتكسر قبل معاده."
+  },
+  {
+   "type": "image",
+   "label": "سطح صلب مجلفن",
+   "src": "media/ch/4-4/galv.jpg",
+   "credit": {
+    "file": "Galvanized surface.jpg",
+    "author": "Splarka",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Galvanized_surface.jpg",
+    "modification": "مقصوصة: من اليسار 0، ومن أعلى 120، بعرض 900 وارتفاع 360"
+   },
+   "caption": "شكل 3: سطح صلب مجلفن. النقشة البلورية اللي على السطح دي طبقة الخارصين اللي اتكوّنت لما الصلب اتغمر في الخارصين المنصهر، وهي اللي بتعزل الحديد عن الوسط."
+  },
+  {
+   "type": "image",
+   "label": "قطب مضحي من الماغنسيوم",
+   "src": "media/ch/4-4/anode.jpg",
+   "credit": {
+    "file": "Opferanode.Magnesium.Waermespeicher.jpg",
+    "author": "Bautsch",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Opferanode.Magnesium.Waermespeicher.jpg",
+    "modification": "مقصوصة: من اليسار 110، ومن أعلى 100، بعرض 1700 وارتفاع 680"
+   },
+   "caption": "شكل 4: قطب مضحي من الماغنسيوم بيتحط جوه سخانات المياه. الماغنسيوم أنشط من الحديد بكتير، فبيتأكسد هو ويتآكل بدل جسم السخان، وبيتغير كل فترة."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "مخطط: خلية الصدأ على سطح الحديد. الكربون الشائب بيعمل كاثود بيختزل الأكسجين المذاب، والحديد حواليه أنود بيدوب، والإلكترونات بتمشي في المعدن نفسه من الحديد للكربون.",
+   "type": "svg"
+  },
+  {
+   "label": "مخطط: نفس الخدش في طلاء القصدير وجلفنة الخارصين. القصدير أقل نشاطًا فالحديد هو اللي بيتآكل، والخارصين أنشط فهو اللي بيتآكل والحديد تحته سليم.",
+   "type": "svg"
+  }
+ ],
+ "note": "الدرس بيغطي معنى التآكل وخسارته، والفرق بينه وبين الاحتراق (التآكل أكسدة كهروكيميائية بطيئة في درجة حرارة الغرفة، مش أكسدة سريعة بحرارة وضوء)، وليه الفلز الصناعي بيتآكل أسرع من النقي، وقاعدة الملامسة بين فلزين، وخلية الصدأ خطوة بخطوة بالمعادلات (الأنود والكاثود والإلكتروليت، Fe → Fe²⁺ + 2e⁻، و O₂ + 2H₂O + 4e⁻ → 4OH⁻، والمعادلة الكلية 4Fe + 3O₂ + 6H₂O → 4Fe(OH)₃، والصدأ Fe₂O₃·nH₂O)، وعوامل التآكل، وطرق الحماية كلها: العزل بالدهان والزيت، والطلاء بالقصدير، والجلفنة بالخارصين، والقطب المضحي بالماغنسيوم، وربطها بسلسلة الجهود من الدرس التاني. كل المعادلات والأرقام مطبوعة نصا في الصفحات مش صور، وكل الصيغ معزولة LTR، والملف اتشغّل عليه fix_tounicode فطبقة النص سليمة. ويشمل ٤ صور حقيقية بعرض العمود، وجدولين ومخططين، وأمثلة محسوبة، وستاشر سؤال اختيار من متعدد، وست جمل صح أو غلط. الأرقام: Mg/Fe = 1.93، Zn/Fe = 0.32، Fe/Sn = 0.30، Mg/Cu = 2.71، Sn/Cu = 0.48، Fe/Cu = 0.78 فولت، والجهود المستخدمة: Mg −2.37، Zn −0.76، Fe −0.44، Sn −0.14، Cu +0.34، Ag +0.80 فولت.",
+ "credits_in_pdf": true,
+ "pages": 12
+}
