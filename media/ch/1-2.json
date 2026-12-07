@@ -1,0 +1,58 @@
+{
+ "lesson": "ch|0|1",
+ "title": "الدرس الثاني: التركيب الإلكتروني وحالات التأكسد",
+ "document_name": "شرح ASCEND — التركيب الإلكتروني وحالات التأكسد · كيمياء الباب الأول",
+ "items": [
+  {
+   "type": "image",
+   "label": "قطعة كروم نقية",
+   "src": "media/ch/1-2/chromium.jpg",
+   "credit": {
+    "file": "Chromium (24 Cr).jpg",
+    "author": "Hi-Res Images of Chemical Elements",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Chromium_(24_Cr).jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "قطعة كروم نقية. الكروم بيشذ عن الترتيب المتوقع في الذرة، لكنه في مركباته بيظهر حالات +6 و+3 و+2، وأشهرها ثاني كرومات البوتاسيوم البرتقالي."
+  },
+  {
+   "type": "image",
+   "label": "بلورات فاناديوم نقية",
+   "src": "media/ch/1-2/vanadium.jpg",
+   "credit": {
+    "file": "Vanadium (23 V).jpg",
+    "author": "Hi-Res Images of Chemical Elements",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Vanadium_(23_V).jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "بلورات فاناديوم نقية. الفاناديوم بيظهر خمس حالات تأكسد من +2 لـ +5، وده اللي بيخليه مثال الكتاب في تعدد الحالات."
+  },
+  {
+   "type": "image",
+   "label": "قطعة منجنيز نقية",
+   "src": "media/ch/1-2/manganese.jpg",
+   "credit": {
+    "file": "Mangan 1-crop.jpg",
+    "author": "Tomihahndorf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Mangan_1-crop.jpg",
+    "modification": "بدون تعديل"
+   },
+   "caption": "قطعة منجنيز نقية. المنجنيز بيوصل لأعلى حالة تأكسد في السلسلة +7، وهي حالة البرمنجنات البنفسجي، وده اللي بيخليه أقوى عامل مؤكسد في الدرس."
+  }
+ ],
+ "schematics": [
+  {
+   "label": "صناديق أوربيتالات 4s و3d للكروم والمنجنيز والنحاس: 4s¹ 3d⁵ و4s² 3d⁵ و4s¹ 3d¹⁰",
+   "type": "svg"
+  }
+ ],
+ "note": "تلات صور حقيقية من ويكيميديا كومنز (Hi-Res Images of Chemical Elements بترخيص CC BY 3.0 لصورتين، وTomihahndorf بترخيص CC BY-SA 3.0)، مفيش أي نص إنجليزي مطبوع ولا ماركة ولا واترمارك ولا أشخاص ولا خلفية معمل، وبدون أي تعديل أو قص (اتأكدت بالعين على الصفحات المطبوعة). في الدرس رسم SVG واحد مرسوم جوه الصفحة لصناديق أوربيتالات 4s و3d، وكل الصيغ الكيميائية والتركيبات الإلكترونية مطبوعة نص في الصفحة مش صور. الأرقام اتحسبت مرتين: K₂Cr₂O₇: 2(+1) + 2x + 7(−2) = 0 ومنها x = +6 · KMnO₄: 1(+1) + x + 4(−2) = 0 ومنها x = +7 · [Fe(CN)₆]³⁻: x + 6(−1) = −3 ومنها x = +3 · Mn²⁺ بعد فقد إلكتروني 4s يبقى [Ar] 3d⁵ وفيه 5 إلكترونات مفردة · طاقات تأين الفاناديوم 648 و1364 و2858 و4643 و6523 متدرجة بلا قفزة بين خطوتين متجاورتين. وفي آخر الدرس ٣ أسئلة اختيار من متعدد بإجاباتها مشروحة.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص5): media/ch/1-2/chromium.jpg — Hi-Res Images of Chemical Elements — CC BY 3.0 — بدون تعديل · media/ch/1-2/vanadium.jpg — Hi-Res Images of Chemical Elements — CC BY 3.0 — بدون تعديل · media/ch/1-2/manganese.jpg — Tomihahndorf — CC BY-SA 3.0 — بدون تعديل، مع لينك الرخصة لكل واحدة.",
+ "pages": 5
+}
