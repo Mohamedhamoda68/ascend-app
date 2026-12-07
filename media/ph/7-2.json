@@ -1,0 +1,39 @@
+{
+ "lesson": "ph|6|1",
+ "title": "الدرس الثاني: الفعل الليزري وليزر الهيليوم نيون",
+ "document_name": "شرح ASCEND — الفعل الليزري وليزر الهيليوم نيون · فيزياء الباب السابع",
+ "items": [
+  {
+   "type": "image",
+   "label": "أنبوب وميض (مصباح تفريغ غازي)",
+   "src": "media/ph/7-2/flashtube.jpg",
+   "credit": {
+    "file": "Argon flashtube ion spectral radiation.JPG",
+    "author": "Zaereth",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Argon_flashtube_ion_spectral_radiation.JPG",
+    "modification": "مقصوصة من الوسط: 1280×370 ← 740×370"
+   },
+   "caption": "أنبوب وميض: مصباح تفريغ غازي يمر فيه تيار كهربي فيتوهج ضوءا شديدا، وده المصدر اللي يضخ وسط ليزر الياقوت."
+  },
+  {
+   "type": "image",
+   "label": "قضيب ياقوت متوهج",
+   "src": "media/ph/7-2/ruby-rod.jpg",
+   "credit": {
+    "file": "Ruby rod (manmade) fluorescing 1.jpg",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruby_rod_(manmade)_fluorescing_1.jpg",
+    "modification": "مقصوصة من الوسط: 1280×368 ← 736×368"
+   },
+   "caption": "قضيب ياقوت صناعي متوهج بالأحمر وهو يستقبل الضوء المثير: ده الوسط الفعال في لحظة الضخ."
+  }
+ ],
+ "schematics": [],
+ "note": "5 صفحات بامتلاء 100% / 100% / 98% / 96% / 96%، مفيش نص مقطوع ولا فقرة مكررة في أول صفحة. صورتان حقيقيتان من ويكيميديا كومنز (Zaereth ملكية عامة، وJames St. John بترخيص CC BY 2.0)، مقصوصتان من الوسط ومكتوب القص في بوكس المصادر جوه الصفحة الأخيرة. الرسومات التخطيطية اتعملت SVG جوه الصفحات: عناصر الليزر التلاتة، والتجويف الخارجي والداخلي، والإسكان المعكوس، ومخطط مستويات الطاقة في ليزر الهيليوم نيون. الأرقام: ν = 4.74×10¹⁴ Hz، E = 3.14×10⁻¹⁹ J = 1.96 eV، و1240 ÷ 632.8 = 1.96، محسوبة بالبايثون.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في ص5: media/ph/7-2/flashtube.jpg — Zaereth — Public domain — creativecommons.org/publicdomain/mark/1.0 (مقصوصة من الوسط 1280×370 ← 740×370) · media/ph/7-2/ruby-rod.jpg — James St. John — CC BY 2.0 — creativecommons.org/licenses/by/2.0 (مقصوصة من الوسط 1280×368 ← 736×368).",
+ "pages": 5
+}
