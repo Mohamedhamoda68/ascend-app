@@ -1,0 +1,40 @@
+{
+ "lesson": "ph|4|4",
+ "title": "الدرس الخامس: ضغط الإشعاع والطول الموجي للفوتون",
+ "document_name": "شرح ASCEND — ضغط الإشعاع والطول الموجي للفوتون · فيزياء الباب الخامس",
+ "items": [
+  {
+   "type": "image",
+   "label": "ذيل مذنب",
+   "src": "media/ph/5-5/comet-tail.jpg",
+   "credit": {
+    "file": "C/2020 F3 (NEOWISE) on 7-9-20",
+    "author": "HypatiaPhoto",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://www.flickr.com/photos/160078282@N02/50095827766",
+    "modification": "بدون تعديل"
+   },
+   "caption": "ذيل مذنب: ذيل الغبار بيتدفع بعيدا عن الشمس بضغط الإشعاع، لأن الفوتونات تحمل زخما وتنقل جزءا منه للجزيئات."
+  },
+  {
+   "type": "image",
+   "label": "شعاعي ليزر متقاطعان",
+   "src": "media/ph/5-5/laser.jpg",
+   "credit": {
+    "file": "Crossed Red and Green Laser Beams",
+    "author": "FastLizard4",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://www.flickr.com/photos/25649741@N04/5545262799",
+    "modification": "بدون تعديل"
+   },
+   "caption": "شعاعا ليزر متقاطعان: حزمة الفوتونات هنا في صورة موجة لها شدة، ونستخدم نموذج الفوتون عند التعامل مع إلكترون واحد."
+  }
+ ],
+ "schematics": [],
+ "note": "صورتان حقيقيتان من Flickr عن طريق Openverse (HypatiaPhoto CC BY 2.0 (صورة فوتوغرافية حقيقية لذيل مذنب) و FastLizard4 CC BY-SA 2.0)، مفيش نص إنجليزي مطبوع ولا ماركة ولا واترمارك فيهما (اتأكدت بالعين على الصفحات المطبوعة)، وبدون أي تعديل. مفيش رسومات SVG في الدرس لأنه كله معادلات وجداول ومقارنات نصية. ملف الشرح الأصلي في التطبيق 3 صفحات. الأرقام كلها اتعادت مرتين، والكتلة المكافئة مطبوعة 5.81×10⁻³⁶ kg (الصح) وتحتها سطر صغير يوضح إن 5.81×10⁻²⁷ kg المطبوعة في الكتاب خطأ مطبعي في الأس.",
+ "credits_in_pdf": "بوكس «مصادر الصور» في آخر صفحة (ص3): media/ph/5-5/comet-tail.jpg — HypatiaPhoto — CC BY 2.0 — بدون تعديل · media/ph/5-5/laser.jpg — FastLizard4 — CC BY-SA 2.0 — بدون تعديل، مع لينك الرخصة.",
+ "pages": 3,
+ "version": "v2 — استبدال صورة الشراع (رندر 3D وعليها علامة حقوق) بصورة فوتوغرافية حقيقية لذيل مذنب"
+}
