@@ -90,6 +90,7 @@
       ref: q.archive_ref || '',
       diff: diff,
       idea: (q.idea_id || null),
+      off: !!q.off_syllabus,
       short: (function () {
         var p0 = (q.source && q.source.parts && q.source.parts[0]) || {};
         var lab = p0.label ? String(p0.label) : '';
@@ -99,6 +100,9 @@
         return [lab, yr].filter(function (z) { return z !== ''; }).join(' ');
       })()
     };
+  }
+  function qsOf(b) {
+    return (b.questions || []).filter(function (q) { return !q.off; });
   }
   function normBank(raw) {
     return {
@@ -176,7 +180,7 @@
       .then(function (banks) {
         var qs = [];
         banks.forEach(function (b) {
-          b.questions.forEach(function (q) { qs.push({ q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }); });
+          qsOf(b).forEach(function (q) { qs.push({ q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }); });
         });
         return qs;
       });
@@ -185,7 +189,7 @@
     return Promise.all(S.manifest.map(function (x) { return getLesson(x.lesson); })).then(function (banks) {
       var qs = [];
       banks.forEach(function (b) {
-        b.questions.forEach(function (q) { qs.push({ q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }); });
+        qsOf(b).forEach(function (q) { qs.push({ q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }); });
       });
       return qs;
     });
@@ -353,7 +357,7 @@
         var id = sel.value;
         busy('بحمّل أسئلة الدرس…');
         getLesson(id).then(function (b) {
-          var all = b.questions.map(function (q) { return { q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }; });
+          var all = qsOf(b).map(function (q) { return { q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }; });
           if (!all.length) { setPool([], ''); choiceWrap.innerHTML = ''; return; }
           renderChoices(lessonExams(all, b));
         }).catch(function (e) { info.innerHTML = '<span style="color:var(--bad)">' + esc(e.message) + '</span>'; });
@@ -671,7 +675,7 @@
   loadManifest().then(function () {
     if (P.s === 'exam' || P.s === 'result' || P.s === 'print') {
       return getLesson(P.les || '2-4').then(function (b) {
-        var qs = b.questions.map(function (q) { return { q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }; });
+        var qs = qsOf(b).map(function (q) { return { q: q, lesson: b.lesson, title: b.title, chapter: b.chapter }; });
         S.exam = { name: P.name || 'محمد حموده', label: 'امتحان درس · ' + b.title, qs: qs,
           minutes: suggestMinutes(qs), startedAt: Date.now() - 420000, endsAt: Date.now() + 900000, answers: {} };
         if (P.s === 'exam') {
