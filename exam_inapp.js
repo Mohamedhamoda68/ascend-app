@@ -27,7 +27,7 @@
       '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>';
   }
   function ready() { document.body.classList.add('v2chap'); document.body.classList.remove('v2les', 'v2q', 'v2unit'); }
-  function unitsOf(id) { try { var s = (window.ALL || []).filter(function (x) { return x.id === id; })[0]; return (s && s.units) || []; } catch (e) { return []; } }
+  function unitsOf(id) { try { var A = (window.ALL_SUBJ ? ALL_SUBJ() : (window.ALL || [])) || []; var s = A.filter(function (x) { return x.id === id; })[0]; return (s && s.units) || []; } catch (e) { return []; } }
   function num(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   var PL = {
     ch: { zero: 'مفيش أبواب', one: 'باب واحد', two: 'بابين', few: 'أبواب', many: 'باب' },
