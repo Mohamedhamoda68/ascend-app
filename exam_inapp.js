@@ -81,7 +81,7 @@
       bs.forEach(function (b) {
         if (!b) return;
         (b.passages || []).forEach(function (x) { if (x && x.id) psg[x.id] = x.text || ''; });
-        (b.questions || []).forEach(function (q) { out.push(q); });
+        (b.questions || []).forEach(function (q) { if (q && !q.text_unverified) out.push(q); });
       });
       out.forEach(function (q) { if (q.passage_id && psg[q.passage_id]) q._psg = psg[q.passage_id]; });
       return out;
@@ -283,7 +283,7 @@
     var perCh = {};
     banks.forEach(function (b) {
       if (!b) return;
-      var good = (b.qs || []).filter(function (q) { return q && q.type !== 'essay' && !q.off_syllabus; });
+      var good = (b.qs || []).filter(function (q) { return q && q.type !== 'essay' && !q.off_syllabus && !q.text_unverified; });
       if (good.length) perCh[b.ch] = (perCh[b.ch] || []).concat(good);
     });
     var chs = Object.keys(perCh), tot = 0;
