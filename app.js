@@ -3,9 +3,9 @@ const $=s=>document.querySelector(s),NBx=window.NB;
 let S=NBx.prog();const save=()=>NBx.saveProg(S);
 const esc=NBx.esc,ATTR=NBx.attr;
 window.ALL_SUBJ=()=>ALL;
-const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN].filter(Boolean);
+const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN,window.SUBJ_GEO].filter(Boolean);
 const PENDING=[['bi','الأحياء'],['ar','اللغة العربية']].filter(p=>!ALL.find(s=>s.id==p[0]));
-const SC={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA'};
+const SC={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA',geo:'#C9A227'};
 // content status per subject (honest, not derived from progress)
 const STAT={ph:['full','مبني من الكتاب الرسمي'],ch:['partial','جزئي: بقي قسم التأسيس'],en:['full','مبني من الكتاب الرسمي (مع ثغرات مذكورة داخل الدروس)']};
 const stOf=s=>STAT[s.id]||['partial','جزئي'];

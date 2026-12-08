@@ -53,7 +53,7 @@ window.NBF_DATA={"ar_c10l1": {"defs": "files/ar/ar_c10l1/ar_c10l1_defs.pdf", "no
 (function(){
 const D=window.NBF_DATA||{};
 const KINDS=[['notes','ملزمة الشرح','#27C8F0'],['review','مراجعة سريعة','#F4C65B'],['laws','القوانين','#A78BFA'],['defs','التعريفات','#35D69A'],['questions','أسئلة وتدريبات','#FF8A65'],['answers','إجابات','#F59E0B']];
-const SUBS=[['ph','الفيزياء','SUBJ_PH','#27C8F0'],['ch','الكيمياء','SUBJ_CH','#35D69A'],['bi','الأحياء','SUBJ_BI','#81D99B'],['ar','اللغة العربية','SUBJ_AR','#F4C65B'],['en','اللغة الإنجليزية','SUBJ_EN','#A78BFA']];
+const SUBS=[['ph','الفيزياء','SUBJ_PH','#27C8F0'],['ch','الكيمياء','SUBJ_CH','#35D69A'],['bi','الأحياء','SUBJ_BI','#81D99B'],['ar','اللغة العربية','SUBJ_AR','#F4C65B'],['en','اللغة الإنجليزية','SUBJ_EN','#A78BFA'],['geo','الجيولوجيا','SUBJ_GEO','#C9A227']];
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 window.NBF={screen(){
  let tot=0;Object.keys(D).forEach(k=>tot+=Object.keys(D[k]).length);
@@ -79,7 +79,7 @@ window.NBF={screen(){
 // "تراكمات الطالب": mark backlog lessons, enter available days/minutes, get an adjustable study schedule. Local only (localStorage key nib_backlog).
 (function(){
 const SK='nib_backlog';
-const SUBS=[['ph','الفيزياء','SUBJ_PH','#27C8F0'],['ch','الكيمياء','SUBJ_CH','#35D69A'],['bi','الأحياء','SUBJ_BI','#81D99B'],['ar','اللغة العربية','SUBJ_AR','#F4C65B'],['en','اللغة الإنجليزية','SUBJ_EN','#A78BFA']];
+const SUBS=[['ph','الفيزياء','SUBJ_PH','#27C8F0'],['ch','الكيمياء','SUBJ_CH','#35D69A'],['bi','الأحياء','SUBJ_BI','#81D99B'],['ar','اللغة العربية','SUBJ_AR','#F4C65B'],['en','اللغة الإنجليزية','SUBJ_EN','#A78BFA'],['geo','الجيولوجيا','SUBJ_GEO','#C9A227']];
 const DAYS=['السبت','الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];const JS2IDX=[1,2,3,4,5,6,0]; // JS getDay (0=Sun) -> index in DAYS
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const $m=()=>document.getElementById('main');
