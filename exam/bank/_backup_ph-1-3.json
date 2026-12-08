@@ -1,0 +1,5672 @@
+{
+ "lesson": "1-3",
+ "title": "قانون أوم للدائرة المغلقة",
+ "chapter": 1,
+ "archive_lesson_no": 3,
+ "questions": [
+  {
+   "id": "PH-L03-0001",
+   "question": "مصدر كهربي قوته الدافعة الكهربية 8 V ومقاومته الداخلية r، فإن فرق الجهد بين طرفيه في حالة مرور تيار كهربي في دائرته ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يساوي 8 V"
+    },
+    {
+     "k": "ب",
+     "t": "أقل من 8 V"
+    },
+    {
+     "k": "ج",
+     "t": "أكبر من 8 V"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة إلا بمعرفة قيمة r"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عند مرور تيار يكون فرق الجهد بين القطبين أقل من القوة الدافعة $V=V_B-Ir$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0002",
+   "question": "في الدائرة الكهربية المقابلة عند زيادة المقاومة المتغيرة (S) فإن قراءة الفولتميتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل حتى تنعدم"
+    },
+    {
+     "k": "ج",
+     "t": "تظل كما هي"
+    },
+    {
+     "k": "د",
+     "t": "تقل ولا تنعدم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة المقاومة المتغيرة تقلل التيار فيقل الفقد داخل البطارية $V=V_B-Ir$ فتزداد القراءة",
+   "figure": "figs/ph/03/PH-L03-0002.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0003",
+   "question": "عند توصيل بطارية قوتها الدافعة الكهربية 6 V بمقاومة 10 Ω مر تيار شدته 0.5 A، فإن المقاومة الداخلية للبطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "1 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "2 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I=\\frac{V_B}{R+r}$ $0.5=\\frac{6}{10+r}$ $r=2\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0004",
+   "question": "ثلاث مقاومات 3 Ω، 6 Ω، 4 Ω متصلة معًا على التوالي ببطارية قوتها الدافعة الكهربية 30 V ومقاومتها الداخلية 2 Ω، فإن: المقاومة الكلية للدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "11 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "13 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "15 Ω"
+    },
+    {
+     "k": "د",
+     "t": "19 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R_t=3+6+4+2=15\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0005",
+   "question": "ثلاث مقاومات 3 Ω، 6 Ω، 4 Ω متصلة معًا على التوالي ببطارية قوتها الدافعة الكهربية 30 V ومقاومتها الداخلية 2 Ω، فإن: شدة التيار المار في الدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 A"
+    },
+    {
+     "k": "ب",
+     "t": "1 A"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 A"
+    },
+    {
+     "k": "د",
+     "t": "2 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I=\\frac{30}{15}=2\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0006",
+   "question": "ثلاث مقاومات 3 Ω، 6 Ω، 4 Ω متصلة معًا على التوالي ببطارية قوتها الدافعة الكهربية 30 V ومقاومتها الداخلية 2 Ω، فإن: فرق الجهد بين طرفي المقاومة 6 Ω يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "6 V"
+    },
+    {
+     "k": "ب",
+     "t": "8 V"
+    },
+    {
+     "k": "ج",
+     "t": "12 V"
+    },
+    {
+     "k": "د",
+     "t": "18 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$V=2\\times6=12\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0007",
+   "question": "في الدائرة الكهربية الموضحة عند إنقاص $R_V$ فإن قراءة الفولتميتر (V) ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل حتى تنعدم"
+    },
+    {
+     "k": "ج",
+     "t": "تظل ثابتة"
+    },
+    {
+     "k": "د",
+     "t": "تقل ولا تنعدم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الفولتميتر يقيس فرق الجهد على المقاومة R نقص المقاومة المتغيرة يزيد التيار $V=IR$",
+   "figure": "figs/ph/03/PH-L03-0007.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0008",
+   "question": "تتناسب شدة التيار المار خلال بطارية عند غلق دائرتها الخارجية تناسبًا عكسيًا مع ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "القوة الدافعة الكهربية للبطارية"
+    },
+    {
+     "k": "ب",
+     "t": "المقاومة الداخلية للبطارية"
+    },
+    {
+     "k": "ج",
+     "t": "المقاومة المكافئة الخارجية للدائرة"
+    },
+    {
+     "k": "د",
+     "t": "المقاومة الكلية للدائرة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I=\\frac{V_B}{R+r}$ التيار يتناسب عكسيًا مع المقاومة الكلية",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0009",
+   "question": "في الدائرة الموضحة بالشكل إذا احترقت فتيلة أحد المصباحين، فإن قراءة الفولتميتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل ولا تساوي صفر"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "تساوي صفر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المصباحان على التوالي، فاحتراق فتيلة يجعل الدائرة مفتوحة كأن فيها مفتاحًا مفتوحًا التيار يصير صفرًا $V=V_B-Ir=V_B$ فتزداد القراءة وتصل إلى القوة الدافعة",
+   "figure": "figs/ph/03/PH-L03-0009.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0010",
+   "question": "في الدائرة الموضحة أمامك عند غلق المفتاح S، فإن قراءتي الفولتميتر والأميتر على الترتيب ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل، تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تقل، تزيد"
+    },
+    {
+     "k": "ج",
+     "t": "تزيد، تقل"
+    },
+    {
+     "k": "د",
+     "t": "تزيد، تزيد"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "غلق S يضيف فرعًا على التوازي فتقل المقاومة الكلية التيار الكلي يزداد (الأميتر) $V=V_B-I(r+R_1)$ فتقل قراءة الفولتميتر",
+   "figure": "figs/ph/03/PH-L03-0010.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0011",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين فرق الجهد بين قطبي بطارية (V) وشدة التيار المار بها (I)، فتكون: المقاومة الداخلية للبطارية هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "2 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.45 Ω"
+    },
+    {
+     "k": "د",
+     "t": "0.9 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$r=\\left|\\frac{\\Delta V}{\\Delta I}\\right|=\\frac{8-1}{4-0.5}=2\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0011.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0012",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين فرق الجهد بين قطبي بطارية (V) وشدة التيار المار بها (I)، فتكون: القوة الدافعة الكهربية للبطارية هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "7 V"
+    },
+    {
+     "k": "ب",
+     "t": "7.5 V"
+    },
+    {
+     "k": "ج",
+     "t": "8 V"
+    },
+    {
+     "k": "د",
+     "t": "9 V"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V_B=V+Ir$ $V_B=8+0.5\\times2=9\\ V$",
+   "figure": "figs/ph/03/PH-L03-0012.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0013",
+   "question": "الشكل البياني المقابل يمثل العلاقة بين فرق الجهد بين قطبي عمودين كهربيين (x)، (y) وشدة التيار المار في دائرة كل منهما، فتكون النسبة بين المقاومتين الداخليتين $\\left(\\frac{r_x}{r_y}\\right)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{1}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{\\sqrt{3}}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\sqrt{\\dfrac{3}{2}}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الميل يمثل المقاومة الداخلية $\\frac{r_x}{r_y}=\\frac{\\tan30^\\circ}{\\tan60^\\circ}=\\frac{1}{3}$",
+   "figure": "figs/ph/03/PH-L03-0013.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-j"
+  },
+  {
+   "id": "PH-L03-0014",
+   "question": "الشكل (1) يمثل بيانيًا العلاقة بين قراءة الفولتميتر (V) وقراءة الأميتر (A) عند تغيير قيمة المقاومة (R) في الدائرة الكهربية المبينة بالشكل (2)، إذا كانت المقاومة الداخلية للبطارية 0.25 Ω، أي مما يأتي يمثل قيمتين محتملتين للنقطتين (x)، (y) المبينتين على الشكل البياني؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "x = 8 V، y = 8 A"
+    },
+    {
+     "k": "ب",
+     "t": "x = 8 V، y = 2 A"
+    },
+    {
+     "k": "ج",
+     "t": "x = 2 V، y = 8 A"
+    },
+    {
+     "k": "د",
+     "t": "x = 2 V، y = 4 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "النقطة x هي القوة الدافعة والنقطة y هي تيار القصر $I_{sc}=\\frac{V_B}{r}=\\frac{2}{0.25}=8\\ A$",
+   "figure": "figs/ph/03/PH-L03-0014.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0015",
+   "question": "في الدائرة الكهربية المبينة بالشكل إذا كانت قراءة الأميتر 1 A تكون قراءة الفولتميتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 V"
+    },
+    {
+     "k": "ب",
+     "t": "6 V"
+    },
+    {
+     "k": "ج",
+     "t": "7 V"
+    },
+    {
+     "k": "د",
+     "t": "9 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V_B=I(3+R+r)$ $10=1\\times(3+R+1)$ $R=6\\ \\Omega$ $V=1\\times6=6\\ V$",
+   "figure": "figs/ph/03/PH-L03-0015.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0016",
+   "question": "سلك معدني طوله 30 m ومساحة مقطعه 0.3 cm² والمقاومة النوعية لمادته $5 \\times 10^{-7}$ Ω.m وصل على التوالي مع مقاومة مقدارها 8.5 Ω وبطارية قوتها الدافعة الكهربية 18 V ومقاومتها الداخلية 1 Ω، فإن شدة التيار المار في الدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.9 A"
+    },
+    {
+     "k": "ب",
+     "t": "1.8 A"
+    },
+    {
+     "k": "ج",
+     "t": "3.6 A"
+    },
+    {
+     "k": "د",
+     "t": "4.2 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_w=\\frac{\\rho L}{A}$ $R_w=\\frac{5\\times10^{-7}\\times30}{0.3\\times10^{-4}}$ $R_w=0.5\\ \\Omega$ $I=\\frac{18}{0.5+8.5+1}=1.8\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0017",
+   "question": "وُصلت بطارية قوتها الدافعة الكهربية 6 V ومقاومتها الداخلية 1 Ω وأميتر مقاومته مهملة ومقاومة ثابتة R وريوستات معًا على التوالي، فعند ضبط الزالق عند بداية الريوستات مر بالدائرة تيار شدته 0.6 A وعند ضبط الزالق عند نهاية الريوستات مر بالدائرة تيار شدته 0.1 A، فإن: المقاومة R تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "6 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "9 Ω"
+    },
+    {
+     "k": "د",
+     "t": "12 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عند بداية الريوستات تكون مقاومته صفرًا $6=0.6(R+1)$ $R=9\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0018",
+   "question": "وُصلت بطارية قوتها الدافعة الكهربية 6 V ومقاومتها الداخلية 1 Ω وأميتر مقاومته مهملة ومقاومة ثابتة R وريوستات معًا على التوالي، فعند ضبط الزالق عند بداية الريوستات مر بالدائرة تيار شدته 0.6 A وعند ضبط الزالق عند نهاية الريوستات مر بالدائرة تيار شدته 0.1 A، فإن: أقصى قيمة لمقاومة الريوستات تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "15 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "27 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "38 Ω"
+    },
+    {
+     "k": "د",
+     "t": "50 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عند نهاية الريوستات تكون مقاومته أكبر ما يمكن $6=0.1(9+R_{max}+1)$ $R_{max}=50\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0019",
+   "question": "مقاومتان $R_1 = 6$ Ω، $R_2 = 4$ Ω وصلتا معًا على التوازي بين طرفي مصدر كهربي قوته الدافعة الكهربية 6 V ومقاومته الداخلية 0.1 Ω، فإن: شدة التيار المار في الدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.3 A"
+    },
+    {
+     "k": "ب",
+     "t": "2.4 A"
+    },
+    {
+     "k": "ج",
+     "t": "3.6 A"
+    },
+    {
+     "k": "د",
+     "t": "4 A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_p=\\frac{6\\times4}{10}=2.4\\ \\Omega$ $I=\\frac{6}{2.4+0.1}=2.4\\ A$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0020",
+   "question": "مقاومتان $R_1 = 6$ Ω، $R_2 = 4$ Ω وصلتا معًا على التوازي بين طرفي مصدر كهربي قوته الدافعة الكهربية 6 V ومقاومته الداخلية 0.1 Ω، فإن: القدرة الكهربية المستهلكة في الدائرة (داخل وخارج المصدر) تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "14.4 W"
+    },
+    {
+     "k": "ب",
+     "t": "15 W"
+    },
+    {
+     "k": "ج",
+     "t": "18.3 W"
+    },
+    {
+     "k": "د",
+     "t": "21.9 W"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$P=V_BI=6\\times2.4=14.4\\ W$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0021",
+   "question": "مقاومتان $R_1 = 6$ Ω، $R_2 = 4$ Ω وصلتا معًا على التوازي بين طرفي مصدر كهربي قوته الدافعة الكهربية 6 V ومقاومته الداخلية 0.1 Ω، فإن: القدرة الكهربية المستهلكة في $R_1$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "12.2 W"
+    },
+    {
+     "k": "ب",
+     "t": "9.3 W"
+    },
+    {
+     "k": "ج",
+     "t": "6.1 W"
+    },
+    {
+     "k": "د",
+     "t": "5.53 W"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V=2.4\\times2.4=5.76\\ V$ $P_1=\\frac{V^2}{R_1}=\\frac{5.76^2}{6}=5.53\\ W$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0022",
+   "question": "في الدائرة المقابلة إذا كانت قراءة الأميتر $A_1$ هي 1 A وقراءة الأميتر $A_2$ هي 2 A والمقاومة الداخلية للبطارية (r) هي 1 Ω، فإن: قيمة المقاومة R هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "4.5 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "9 Ω"
+    },
+    {
+     "k": "د",
+     "t": "13 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "للفرعين نفس فرق الجهد (فرق جهد البطارية) $V=2\\times4.5=9\\ V$ $R=\\frac{9}{1}=9\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0022.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0023",
+   "question": "في الدائرة المقابلة إذا كانت قراءة الأميتر $A_1$ هي 1 A وقراءة الأميتر $A_2$ هي 2 A والمقاومة الداخلية للبطارية (r) هي 1 Ω، فإن: القوة الدافعة الكهربية للبطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "14 V"
+    },
+    {
+     "k": "ب",
+     "t": "12 V"
+    },
+    {
+     "k": "ج",
+     "t": "9 V"
+    },
+    {
+     "k": "د",
+     "t": "8 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V=2\\times4.5=9\\ V$ $I=1+2=3\\ A$ $V_B=V+Ir$ $V_B=9+3\\times1=12\\ V$",
+   "figure": "figs/ph/03/PH-L03-0023.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0024",
+   "question": "في الدائرة الكهربية الموضحة بالشكل إذا كانت قراءة الفولتميتر 6 V، فإن المقاومة R تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "3 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "4.8 Ω"
+    },
+    {
+     "k": "د",
+     "t": "6 Ω"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الفولتميتر موصول على R والمقاومة 3Ω معًا $6=\\frac{12(R+3)}{R+3+4+1}$ $R=2\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0024.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0025",
+   "question": "في الدائرة الموضحة، فرق الجهد بين b، c يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 V"
+    },
+    {
+     "k": "ب",
+     "t": "10 V"
+    },
+    {
+     "k": "ج",
+     "t": "15 V"
+    },
+    {
+     "k": "د",
+     "t": "20 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R_{ab}=\\frac{(7+3)\\times10}{20}=5\\ \\Omega$ $R_{bc}=\\frac{(10+5)\\times15}{30}=7.5\\ \\Omega$ $I=\\frac{27}{5+7.5+1}=2\\ A$ $V_{bc}=2\\times7.5=15\\ V$",
+   "figure": "figs/ph/03/PH-L03-0025.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0026",
+   "question": "في الدائرة الكهربية المقابلة، إذا كانت قراءة الفولتميتر 8 V، فإن القوة الدافعة الكهربية للبطارية $(V_B)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8 V"
+    },
+    {
+     "k": "ب",
+     "t": "10 V"
+    },
+    {
+     "k": "ج",
+     "t": "12 V"
+    },
+    {
+     "k": "د",
+     "t": "14 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفولتميتر يقيس فرق جهد البطارية $R_{bottom}=\\frac{2\\times2}{4}+3=4\\ \\Omega$ $R_{ext}=\\frac{4\\times4}{8}=2\\ \\Omega$ $I=\\frac{8}{2}=4\\ A$ $V_B=8+4\\times1=12\\ V$",
+   "figure": "figs/ph/03/PH-L03-0026.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0027",
+   "question": "في الشكل المقابل إذا كان التيار المار في المقاومة 6 Ω يساوي 1 A، فإن: قراءة الأميتر (A) تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3.4 A"
+    },
+    {
+     "k": "ب",
+     "t": "3 A"
+    },
+    {
+     "k": "ج",
+     "t": "2.8 A"
+    },
+    {
+     "k": "د",
+     "t": "2 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المقاومتان 6Ω و 3Ω على التوازي $V=1\\times6=6\\ V$ $I_A=\\frac{6}{3}=2\\ A$",
+   "figure": "figs/ph/03/PH-L03-0027.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0028",
+   "question": "في الشكل المقابل إذا كان التيار المار في المقاومة 6 Ω يساوي 1 A، فإن: قراءة الفولتميتر (V) تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1 V"
+    },
+    {
+     "k": "ب",
+     "t": "3 V"
+    },
+    {
+     "k": "ج",
+     "t": "6 V"
+    },
+    {
+     "k": "د",
+     "t": "9 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$I=1+2=3\\ A$ $V=3\\times2=6\\ V$",
+   "figure": "figs/ph/03/PH-L03-0028.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0029",
+   "question": "في الشكل المقابل إذا كان التيار المار في المقاومة 6 Ω يساوي 1 A، فإن: القوة الدافعة الكهربية للبطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "11 V"
+    },
+    {
+     "k": "ب",
+     "t": "13 V"
+    },
+    {
+     "k": "ج",
+     "t": "15 V"
+    },
+    {
+     "k": "د",
+     "t": "19 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R_p=\\frac{6\\times3}{9}=2\\ \\Omega$ $V_B=3\\times(2+2+1)=15\\ V$",
+   "figure": "figs/ph/03/PH-L03-0029.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0030",
+   "question": "ثلاث مقاومات 8 Ω، 6 Ω، 16 Ω متصلة معًا بطريقة معينة ثم وُصلت المجموعة مع مصدر تيار كهربي مقاومته الداخلية 1.2 Ω وعند غلق الدائرة كان فرق الجهد عبر المقاومة 8 Ω يساوي 2 V وعبر المقاومة 6 Ω يساوي 6 V وعبر المقاومة 16 Ω يساوي 4 V، فإن القوة الدافعة الكهربية للمصدر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "6 V"
+    },
+    {
+     "k": "ب",
+     "t": "7.5 V"
+    },
+    {
+     "k": "ج",
+     "t": "9 V"
+    },
+    {
+     "k": "د",
+     "t": "12 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المقاومتان 8Ω و 16Ω على التوالي، وهما على التوازي مع 6Ω $I_1=\\frac{2}{8}=0.25\\ A$ $I_2=\\frac{6}{6}=1\\ A$ $I=1.25\\ A$ $V_B=6+1.25\\times1.2=7.5\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 30,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0031",
+   "question": "في الدائرة المقابلة، قراءة الفولتميتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_B - 2Ir$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_B + Ir$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{IR}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "$2IR$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفولتميتر يقيس فرق جهد البطارية المقاومتان R على التوازي $V=I\\times\\frac{R}{2}$",
+   "figure": "figs/ph/03/PH-L03-0031.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 31,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0032",
+   "question": "في الدائرة المقابلة إذا كانت المقاومة الداخلية للبطارية $\\frac{1}{4}$R، فإن قراءة الفولتميتر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{2}{3} V_B$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{5}{4} V_B$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{5} V_B$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{4}{5} V_B$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V=V_B\\frac{R}{R+r}=V_B\\frac{R}{R+\\frac{R}{4}}$ $V=\\frac{4}{5}V_B$",
+   "figure": "figs/ph/03/PH-L03-0032.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0033",
+   "question": "في الدائرة الكهربية الموضحة بالشكل عند غلق المفتاح K، فإن قراءتي الأميتر (A) والفولتميتر (V) ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قراءة الأميتر تزداد، قراءة الفولتميتر تقل"
+    },
+    {
+     "k": "ب",
+     "t": "قراءة الأميتر تقل، قراءة الفولتميتر تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "قراءة الأميتر تزداد، قراءة الفولتميتر تزداد"
+    },
+    {
+     "k": "د",
+     "t": "قراءة الأميتر تقل، قراءة الفولتميتر تقل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "غلق K يضيف فرعًا على التوازي فتقل المقاومة الكلية التيار الكلي يزداد فيزداد جهد المقاومة 3Ω (الفولتميتر) جهد المجموعة المتوازية يقل فيقل تيار الأميتر",
+   "figure": "figs/ph/03/PH-L03-0033.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0034",
+   "question": "ماذا يحدث لقراءة كل من الأميتر والفولتميتر على الترتيب عند زيادة قيمة المقاومة المتغيرة S في الدائرة الكهربية المقابلة؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد، تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد، تقل"
+    },
+    {
+     "k": "ج",
+     "t": "تقل، تزداد"
+    },
+    {
+     "k": "د",
+     "t": "تقل، تقل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة المقاومة المتغيرة تزيد المقاومة الخارجية فيقل التيار الكلي فيقل الفقد داخل البطارية وتزداد قراءة الفولتميتر $I_A=\\frac{V}{R}$ فيزداد تيار الأميتر",
+   "figure": "figs/ph/03/PH-L03-0034.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 34,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": "1-3-g"
+  },
+  {
+   "id": "PH-L03-0035",
+   "question": "الشكل المقابل يوضح دائرة كهربية مغلقة، فعند زيادة المقاومة المتغيرة (S) فإن قراءتي الفولتميترين $V_1$، $V_2$ على الترتيب ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد، تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل، تقل"
+    },
+    {
+     "k": "ج",
+     "t": "تزداد، تقل"
+    },
+    {
+     "k": "د",
+     "t": "تقل، تزداد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة المقاومة المتغيرة تزيد المقاومة الخارجية فرق جهد البطارية (V2) يزداد $V_1=V\\frac{S}{S+R}$ فتزداد V1 أيضًا",
+   "figure": "figs/ph/03/PH-L03-0035.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 35,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0036",
+   "question": "في الدائرة الكهربية الموضحة إذا قلت قيمة المقاومة المتغيرة (S) فأي النسب التالية تقل؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{V_1}{V_B}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{V_2}{V_1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{V_B}{V_2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{V_1}{V_2}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "نقص المقاومة المتغيرة يزيد التيار $V_1=IR\\uparrow\\ ,\\ V_2=V_B-Ir\\downarrow$ النسبة التي تقل هي $\\frac{V_2}{V_1}$",
+   "figure": "figs/ph/03/PH-L03-0036.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 36,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0037",
+   "question": "إذا كان لديك مجموعة من المقاومات الكهربية قيمة كل منها 8 Ω، ما عدد هذه المقاومات وكيفية توصيلها معًا بين النقطتين X، Y لكي يمر في الدائرة تيار شدته 2 A؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مقاومتان، على التوالي"
+    },
+    {
+     "k": "ب",
+     "t": "ثلاث مقاومات، على التوالي"
+    },
+    {
+     "k": "ج",
+     "t": "أربع مقاومات، على التوازي"
+    },
+    {
+     "k": "د",
+     "t": "ست مقاومات، على التوازي"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R_t=\\frac{24}{2}=12\\ \\Omega$ $R_{XY}=12-9-1=2\\ \\Omega$ $\\frac{8}{n}=2\\Rightarrow n=4$ أربع مقاومات على التوازي",
+   "figure": "figs/ph/03/PH-L03-0037.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 37,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0038",
+   "question": "في الدائرة الكهربية الموضحة بالشكل إذا كانت شدة التيار المار بالدائرة في حالة غلق المفتاح K أكبر منها في حالة فتحه بمقدار 0.5 A، فإن القوة الدافعة الكهربية للبطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8.2 V"
+    },
+    {
+     "k": "ب",
+     "t": "9.4 V"
+    },
+    {
+     "k": "ج",
+     "t": "10.3 V"
+    },
+    {
+     "k": "د",
+     "t": "11.7 V"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$R_{closed}=\\frac{7.5\\times15}{22.5}=5\\ \\Omega$ $\\frac{V_B}{5+1.5}-\\frac{V_B}{7.5+1.5}=0.5$ $V_B=11.7\\ V$",
+   "figure": "figs/ph/03/PH-L03-0038.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 38,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0039",
+   "question": "الشكل المقابل يوضح أربع مقاومات متصلة في شكل مربع ABCD، فإن: النقطتين اللتين يجب توصيل بطارية مقاومتها الداخلية 1 Ω بهما ليمر تيار شدته 0.25 A في جميع المقاومات هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "A، B"
+    },
+    {
+     "k": "ب",
+     "t": "B، D"
+    },
+    {
+     "k": "ج",
+     "t": "C، D"
+    },
+    {
+     "k": "د",
+     "t": "A، C"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لتساوي التيار تُوصل البطارية بين نقطتين يكون المساران بينهما متساويين $R_{BAD}=10+40=50\\ \\Omega$ $R_{BCD}=20+30=50\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0039.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 39,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0040",
+   "question": "الشكل المقابل يوضح أربع مقاومات متصلة في شكل مربع ABCD، فإن: إذا وُصلت بطارية مقاومتها الداخلية 1 Ω بين النقطتين اللتين تجعلان التيار المار في جميع المقاومات 0.25 A، فإن قيمة القوة الدافعة الكهربية لهذه البطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "13 V"
+    },
+    {
+     "k": "ب",
+     "t": "26 V"
+    },
+    {
+     "k": "ج",
+     "t": "35 V"
+    },
+    {
+     "k": "د",
+     "t": "40 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$I=0.25+0.25=0.5\\ A$ $R_{BD}=\\frac{50\\times50}{100}=25\\ \\Omega$ $V_B=0.5\\times(25+1)=13\\ V$",
+   "figure": "figs/ph/03/PH-L03-0040.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 40,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0041",
+   "question": "في الشكل المقابل دائرة كهربية تتكون من بطارية $V_B$ مقاومتها الداخلية 1 Ω متصلة مع أربع مقاومات $R_1$، $R_2$، $R_3$، $R_4$ يمر في $R_1$ تيار شدته 0.3 A وفي $R_2$ تيار شدته 0.3 A وفي $R_3$ تيار شدته 0.4 A وفي $R_4$ تيار شدته 0.2 A، فإن: القوة الدافعة الكهربية $V_B$ للمصدر تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5.4 V"
+    },
+    {
+     "k": "ب",
+     "t": "6.9 V"
+    },
+    {
+     "k": "ج",
+     "t": "7.13 V"
+    },
+    {
+     "k": "د",
+     "t": "9.51 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "R1 و R2 على التوالي فلهما نفس التيار $I=0.3+0.4+0.2=0.9\\ A$ $V=0.4\\times15=6\\ V$ $V_B=6+0.9\\times1=6.9\\ V$",
+   "figure": "figs/ph/03/PH-L03-0041.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 41,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0042",
+   "question": "في الشكل المقابل دائرة كهربية تتكون من بطارية $V_B$ مقاومتها الداخلية 1 Ω متصلة مع أربع مقاومات $R_1$، $R_2$، $R_3$، $R_4$ يمر في $R_1$ تيار شدته 0.3 A وفي $R_2$ تيار شدته 0.3 A وفي $R_3$ تيار شدته 0.4 A وفي $R_4$ تيار شدته 0.2 A، فإن: المقاومة الكلية للدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "30 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "14 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "7.67 Ω"
+    },
+    {
+     "k": "د",
+     "t": "13.34 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R_t=\\frac{V_B}{I}=\\frac{6.9}{0.9}=7.67\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0042.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 42,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-c"
+  },
+  {
+   "id": "PH-L03-0043",
+   "question": "في الدائرة الكهربية الموضحة بالشكل، قراءتي الفولتميترين $V_1$، $V_2$ هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$ = 2.25 V، $V_2$ = 5.5 V"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$ = 4.8 V، $V_2$ = 4.8 V"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$ = 2.25 V، $V_2$ = 2.25 V"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$ = 4.8 V، $V_2$ = 2.4 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الدائرة على التوالي $I=\\frac{6}{8+2}=0.6\\ A$ $V_2=0.6\\times8=4.8\\ V$ $V_1=6-0.6\\times2=4.8\\ V$",
+   "figure": "figs/ph/03/PH-L03-0043.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 43,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0044",
+   "question": "تتصل مقاومة (R) ببطارية مقاومتها الداخلية (r) ومفتاح كما بالدائرة الكهربية المقابلة، إذا كانت قراءة الفولتميتر $(V_o)$ عندما يكون المفتاح مفتوح وعند غلق المفتاح أصبحت قراءته $0.8 V_o$، فإن النسبة $\\left(\\frac{R}{r}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1"
+    },
+    {
+     "k": "ب",
+     "t": "2"
+    },
+    {
+     "k": "ج",
+     "t": "4"
+    },
+    {
+     "k": "د",
+     "t": "8"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مفتاح مفتوح: القراءة هي القوة الدافعة مفتاح مغلق: القراءة هي فرق جهد R $0.8V_0=V_0\\frac{R}{R+r}$ $\\frac{R}{r}=4$",
+   "figure": "figs/ph/03/PH-L03-0044.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 44,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0045",
+   "question": "في الدائرة المقابلة عندما يكون المفتاح K مفتوحًا يقرأ الفولتميتر 12 V، وعندما يكون المفتاح K مغلقًا يقرأ الفولتميتر 9 V ويقرأ الأميتر 1.5 A، فإن: قيمة المقاومة الداخلية للبطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "1 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "2 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المفتاح مفتوح: القراءة هي القوة الدافعة $V_B=12\\ V$ المفتاح مغلق: الفقد داخل البطارية $12-9=1.5\\times r$ $r=2\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0045.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 45,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0046",
+   "question": "في الدائرة المقابلة عندما يكون المفتاح K مفتوحًا يقرأ الفولتميتر 12 V، وعندما يكون المفتاح K مغلقًا يقرأ الفولتميتر 9 V ويقرأ الأميتر 1.5 A، فإن: قيمة المقاومة R تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "4 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "6 Ω"
+    },
+    {
+     "k": "د",
+     "t": "8 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R=\\frac{9}{1.5}=6\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0046.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 46,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0047",
+   "question": "في الدائرة الكهربية الموضحة بالشكل إذا كانت المقاومة الداخلية للبطارية 2 Ω وقراءة الفولتميتر والمفتاح K مفتوح 12 V وعند غلق المفتاح K أصبحت قراءته 10 V، فإن: شدة التيار المار في الدائرة في حالة غلق المفتاح K هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4 A"
+    },
+    {
+     "k": "ب",
+     "t": "3 A"
+    },
+    {
+     "k": "ج",
+     "t": "2 A"
+    },
+    {
+     "k": "د",
+     "t": "1 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المفتاح مفتوح: القراءة هي القوة الدافعة $I=\\frac{12-10}{2}=1\\ A$",
+   "figure": "figs/ph/03/PH-L03-0047.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 47,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0048",
+   "question": "في الدائرة الكهربية الموضحة بالشكل إذا كانت المقاومة الداخلية للبطارية 2 Ω وقراءة الفولتميتر والمفتاح K مفتوح 12 V وعند غلق المفتاح K أصبحت قراءته 10 V، فإن: قيمة المقاومة R هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "10 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "15 Ω"
+    },
+    {
+     "k": "د",
+     "t": "20 Ω"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$R_{ext}=\\frac{10}{1}=10\\ \\Omega$ $R_{ext}=\\frac{R}{2}$ $R=20\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0048.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 48,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0049",
+   "question": "في الدائرة الكهربية المقابلة، فولتميتر يتصل عبر بطارية قوتها الدافعة الكهربية $(V_B)$ ومقاومتها الداخلية (r)، فإن الفولتميتر يعطي قراءة تساوي صفر عند غلق ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المفتاح $K_1$ فقط"
+    },
+    {
+     "k": "ب",
+     "t": "المفتاحين $K_1$، $K_2$ فقط"
+    },
+    {
+     "k": "ج",
+     "t": "المفتاحين $K_1$، $K_3$ فقط"
+    },
+    {
+     "k": "د",
+     "t": "المفاتيح الثلاثة $K_1$، $K_2$، $K_3$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بغلق المفاتيح الثلاثة تُقصر المقاومة R فتكون المقاومة الخارجية صفرًا $V=V_B-Ir=0$",
+   "figure": "figs/ph/03/PH-L03-0049.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 49,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0050",
+   "question": "في الدائرة الكهربية المقابلة إذا كان مؤشر الأميتر $(A_2)$ يستقر عند الصفر، فإن قراءة الأميتر $(A_1)$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3.5 A"
+    },
+    {
+     "k": "ب",
+     "t": "2.5 A"
+    },
+    {
+     "k": "ج",
+     "t": "2 A"
+    },
+    {
+     "k": "د",
+     "t": "1.5 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأميتر A2 يقرأ صفرًا فالقنطرة متزنة $\\frac{3}{6}=\\frac{9}{R}\\Rightarrow R=18\\ \\Omega$ $R_{ext}=\\frac{12\\times24}{36}=8\\ \\Omega$ $I=\\frac{20}{8+2}=2\\ A$",
+   "figure": "figs/ph/03/PH-L03-0050.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 50,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0051",
+   "question": "مصدر كهربي متصل بموصل (x) منتظم المقطع عن طريق زالق كما بالدائرة الكهربية المقابلة، ماذا يحدث لقراءة الفولتميتر (V) عند زيادة طول الجزء الذي يمر به التيار الكهربي من الموصل؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديد الإجابة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "زيادة الطول تزيد مقاومة الموصل فيقل التيار $V=V_B-Ir$ فتزداد القراءة",
+   "figure": "figs/ph/03/PH-L03-0051.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 51,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0052",
+   "question": "في الدائرة الكهربية الموضحة موصلان (x)، (y) منتظما المقطع من نفس المعدن طولهما (ℓ)، (2ℓ) وقطرا مقطعيهما (d)، $\\left(\\frac{d}{2}\\right)$ على الترتيب يمكن أن يتصلا عن طريق مفتاح له طريقين ببطارية المقاومة الداخلية لها (r)، والجدول التالي يسجل قراءة الفولتميتر عند تغيير نقطة اتصال المفتاح: عدم اتصال المفتاح بأي من النقطتين (a) أو (b): $V_1$ اتصال المفتاح بالنقطة (a): $V_2$ اتصال المفتاح بالنقطة (b): $V_3$ فإن الترتيب الصحيح للقراءات الثلاث للفولتميتر هو ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1 = V_2 = V_3$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1 > V_2 > V_3$"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1 > V_3 > V_2$"
+    },
+    {
+     "k": "د",
+     "t": "$V_3 > V_2 > V_1$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "V1 في الدائرة المفتوحة: القراءة هي القوة الدافعة $R\\propto\\frac{L}{d^2}$ $\\frac{R_y}{R_x}=\\frac{2}{1}\\times\\frac{d^2}{(d/2)^2}=8$ كلما زادت المقاومة الخارجية زادت القراءة $V_1>V_3>V_2$",
+   "figure": "figs/ph/03/PH-L03-0052.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 52,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0053",
+   "question": "في الدائرة الكهربية المقابلة تكون قيمة القوة الدافعة الكهربية للبطارية هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "25 V"
+    },
+    {
+     "k": "ب",
+     "t": "30 V"
+    },
+    {
+     "k": "ج",
+     "t": "35 V"
+    },
+    {
+     "k": "د",
+     "t": "45 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_{ext}=\\frac{R}{2}+2R=2.5R$ $I=\\frac{20}{2R}=\\frac{10}{R}$ $V_B=I(2.5R+0.5R)=30\\ V$",
+   "figure": "figs/ph/03/PH-L03-0053.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 53,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0054",
+   "question": "ثلاث مقاومات متماثلة وُصلت مع بطارية مقاومتها الداخلية (r) بأربع طرق مختلفة كما مبين بالدوائر الآتية، في أي من هذه الدوائر تكون قراءة الفولتميتر أكبر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "القراءة هي فرق جهد البطارية $V=V_B\\frac{R_{ext}}{R_{ext}+r}$ أكبر قراءة عند أكبر مقاومة خارجية",
+   "figure": "figs/ph/03/PH-L03-0054.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 54,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0055",
+   "question": "ما التغيير الذي نجريه في الدائرة المقابلة لتزداد شدة التيار المار في المصباح؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إضافة مقاومة على التوازي مع المقاومة الموجودة بالدائرة"
+    },
+    {
+     "k": "ب",
+     "t": "إضافة مقاومة على التوالي مع المقاومة الموجودة بالدائرة"
+    },
+    {
+     "k": "ج",
+     "t": "إزالة أحد العمودين"
+    },
+    {
+     "k": "د",
+     "t": "نقل المصباح إلى النقطة P"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لزيادة التيار نقلل المقاومة الكلية المقاومة الموصولة على التوازي تقلل المقاومة المكافئة",
+   "figure": "figs/ph/03/PH-L03-0055.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 55,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0056",
+   "question": "الشكل المقابل يمثل دائرة كهربية مغلقة، فأي من المكونات الآتية يمثل العنصر X الذي يجعل مؤشر الفولتميتر ينحرف إلى 4 V؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V_X=20-4=16\\ V$ $\\frac{R_X}{R}=\\frac{16}{4}=4$ $R_X=4R$",
+   "figure": "figs/ph/03/PH-L03-0056.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 56,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0057",
+   "question": "في الدائرة التي أمامك تكون قراءة الفولتميتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "7.64 V"
+    },
+    {
+     "k": "ب",
+     "t": "2.36 V"
+    },
+    {
+     "k": "ج",
+     "t": "2 V"
+    },
+    {
+     "k": "د",
+     "t": "1.64 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "البطاريتان متعاكستان في الحلقة $I=\\frac{5-2}{0.2+2+0.3}=1.2\\ A$ البطارية الثانية تُشحن $V=2+1.2\\times0.3=2.36\\ V$",
+   "figure": "figs/ph/03/PH-L03-0057.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 57,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0058",
+   "question": "في الدائرة الكهربية المقابلة إذا قمنا بإزالة أحد عمودي البطارية وتوصيل مقاومة أخرى على التوالي مع المقاومة R فإن قراءة الفولتميتر ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "تقل"
+    },
+    {
+     "k": "ج",
+     "t": "تظل كما هي"
+    },
+    {
+     "k": "د",
+     "t": "لا يمكن تحديدها"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المقاومة الداخلية صفر فالقراءة هي القوة الدافعة الكلية إزالة عمود تنقصها فتقل القراءة",
+   "figure": "figs/ph/03/PH-L03-0058.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 58,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0059",
+   "question": "في الدائرة الموضحة بالشكل إذا كانت المقاومة الداخلية لكل عمود 2 Ω، فإن: قيمة المقاومة الكلية الخارجية للدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "10 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "20 Ω"
+    },
+    {
+     "k": "د",
+     "t": "25 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الفروع الثلاثة على التوازي $\\frac{1}{R_p}=\\frac{1}{20}+\\frac{1}{30}+\\frac{1}{60}$ $R_p=10\\ \\Omega$ $R_{ext}=10+10=20\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0059.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 59,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-c"
+  },
+  {
+   "id": "PH-L03-0060",
+   "question": "في الدائرة الموضحة بالشكل إذا كانت المقاومة الداخلية لكل عمود 2 Ω، فإن: شدة التيار الكلي المار بالدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.25 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.5 A"
+    },
+    {
+     "k": "ج",
+     "t": "0.75 A"
+    },
+    {
+     "k": "د",
+     "t": "1 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$V_B=6+12=18\\ V$ $r=2+2=4\\ \\Omega$ $I=\\frac{18}{20+4}=0.75\\ A$",
+   "figure": "figs/ph/03/PH-L03-0060.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 60,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0061",
+   "question": "الشكل المقابل يوضح أربعة أعمدة كهربية متماثلة، القوة الدافعة الكهربية لكل منها 12 V، موصلة مع مصباح كهربي، إذا كانت شدة التيار الكهربي المار في الدائرة 0.5 A وكانت القدرة المستهلكة في المصباح 23 W، فإن المقاومة الداخلية لكل عمود تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "1 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 Ω"
+    },
+    {
+     "k": "د",
+     "t": "2 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V_B=4\\times12=48\\ V$ $V_{lamp}=\\frac{P}{I}=\\frac{23}{0.5}=46\\ V$ $48-46=0.5\\times r_t$ $r_t=4\\ \\Omega\\Rightarrow r=1\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0061.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 61,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0062",
+   "question": "في الدائرة الكهربية الموضحة، عند فتح المفتاح $K_1$ وغلق المفتاح $K_2$، أي من الاختيارات الآتية يوضح ما يحدث لكل من اتجاه التيار المار في المقاومة R وقراءة الأميتر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اتجاه التيار يظل كما هو، قراءة الأميتر تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "اتجاه التيار ينعكس، قراءة الأميتر تقل"
+    },
+    {
+     "k": "ج",
+     "t": "اتجاه التيار يظل كما هو، قراءة الأميتر تقل"
+    },
+    {
+     "k": "د",
+     "t": "اتجاه التيار ينعكس، قراءة الأميتر تزداد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "",
+   "figure": "figs/ph/03/PH-L03-0062.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 62,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0063",
+   "question": "في الدائرة الكهربية المقابلة، إذا كانت قراءة الفولتميتر $V_1$ والمفتاح K مفتوح 4 V، فإذا علمت أن $(V_B)_2 > (V_B)_1$ تكون قراءة كل من الفولتميترين $V_1$، $V_2$ بعد غلق المفتاح K هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$ = 3 V، $V_2$ = 11.5 V"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$ = 3 V، $V_2$ = 8 V"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$ = 4.5 V، $V_2$ = 11.5 V"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$ = 4.5 V، $V_2$ = 8 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "V1 في الدائرة المفتوحة يقرأ فرق القوتين $V_{B2}=8+4=12\\ V$ $I=\\frac{12-8}{0.5+0.5+3}=1\\ A$ V1 موصول على المفتاح والمقاومة 3Ω معًا $V_1=1\\times3=3\\ V$ البطارية الثانية تُفرغ $V_2=12-1\\times0.5=11.5\\ V$",
+   "figure": "figs/ph/03/PH-L03-0063.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 63,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0064",
+   "question": "من الدائرة المقابلة: شدة التيار المار في الدائرة تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{2}{3}$ A"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{3}{2}$ A"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{2}$ A"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{4}$ A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "البطاريتان متعاكستان $I=\\frac{4-2}{2+1+5}=\\frac{1}{4}\\ A$",
+   "figure": "figs/ph/03/PH-L03-0064.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 64,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0065",
+   "question": "من الدائرة المقابلة: فرق الجهد بين النقطتين a، b يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{7}{2}$ V"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{5}{3}$ V"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{4}{9}$ V"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{2}{3}$ V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "البطارية الأولى تُفرغ $V_{ab}=4-Ir_1$ $V_{ab}=4-\\frac{1}{4}\\times2=\\frac{7}{2}\\ V$",
+   "figure": "figs/ph/03/PH-L03-0065.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 65,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0066",
+   "question": "من الدائرة المقابلة: فرق الجهد بين النقطتين b، c يساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.4 V"
+    },
+    {
+     "k": "ب",
+     "t": "2.25 V"
+    },
+    {
+     "k": "ج",
+     "t": "0.625 V"
+    },
+    {
+     "k": "د",
+     "t": "1.6 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "البطارية الثانية تُشحن (يدخل التيار قطبها الموجب) $V_{cb}=2+Ir_2$ $=2+\\frac{1}{4}\\times1=2.25\\ V$",
+   "figure": "figs/ph/03/PH-L03-0066.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 66,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0067",
+   "question": "في الدائرة الكهربية المقابلة، تكون قراءة الفولتميتر هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "20 V"
+    },
+    {
+     "k": "ب",
+     "t": "10 V"
+    },
+    {
+     "k": "ج",
+     "t": "5 V"
+    },
+    {
+     "k": "د",
+     "t": "0"
+    }
+   ],
+   "answer": "د",
+   "explanation": "البطاريتان على التوالي في نفس الاتجاه $R_{ext}=\\frac{6\\times3}{9}=2\\ \\Omega$ $I=\\frac{20}{2+3+1}=\\frac{10}{3}\\ A$ $V=10-\\frac{10}{3}\\times3=0$",
+   "figure": "figs/ph/03/PH-L03-0067.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 67,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0068",
+   "question": "يتم شحن بطارية قوتها الدافعة الكهربية 8 V ومقاومتها الداخلية 0.4 Ω بمصدر مقاومته الداخلية 0.4 Ω فمر في الدائرة تيار 2.5 A، بإهمال مقاومة أسلاك الدائرة تكون القوة الدافعة الكهربية للمصدر المستخدم في شحن البطارية هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "12 V"
+    },
+    {
+     "k": "ب",
+     "t": "11 V"
+    },
+    {
+     "k": "ج",
+     "t": "10 V"
+    },
+    {
+     "k": "د",
+     "t": "6 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "البطارية تُشحن $V_{source}=V_B+I(r_1+r_2)$ $=8+2.5\\times0.8=10\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 68,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0069",
+   "question": "في الدائرة الموضحة إذا كانت القدرة المستهلكة في المقاومة 4 Ω هي 16 W، فإن قيمة r تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.25 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.5 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "1 Ω"
+    },
+    {
+     "k": "د",
+     "t": "2 Ω"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "البطاريتان متعاكستان $I=\\sqrt{\\frac{P}{R}}=\\sqrt{\\frac{16}{4}}=2\\ A$ $22-10=2(4+2r)$ $r=1\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0069.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 69,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-h"
+  },
+  {
+   "id": "PH-L03-0070",
+   "question": "كل دائرة من الدوائر الكهربية الآتية تتكون من فولتميتر ومقاومة أومية (R) وبطاريتان لكل منهما مقاومة داخلية (r)، ففي أي من هذه الدوائر تكون لقراءة الفولتميتر قيمة أكبر من القوة الدافعة الكهربية $(V_B)$؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أ"
+    },
+    {
+     "k": "ب",
+     "t": "ب"
+    },
+    {
+     "k": "ج",
+     "t": "ج"
+    },
+    {
+     "k": "د",
+     "t": "د"
+    }
+   ],
+   "answer": "د",
+   "explanation": "القراءة أكبر من القوة الدافعة فقط للبطارية التي تُشحن $V=V_B+Ir$",
+   "figure": "figs/ph/03/PH-L03-0070.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 70,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "easy",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0071",
+   "question": "في الدائرة المقابلة تكون النسبة $\\frac{V_2}{V_1}$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{5}{11}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{2}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{7}{11}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{1}{1}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "البطاريتان متعاكستان $I=\\frac{2V_B-V_B}{\\frac{R}{2}+\\frac{R}{2}+2R}=\\frac{V_B}{3R}$ $V_1=2V_B-I\\frac{R}{2}=\\frac{11}{6}V_B$ البطارية الثانية تُشحن $V_2=V_B+I\\frac{R}{2}=\\frac{7}{6}V_B$ $\\frac{V_2}{V_1}=\\frac{7}{11}$",
+   "figure": "figs/ph/03/PH-L03-0071.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 71,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0072",
+   "question": "من الدائرة الموضحة بالشكل: قراءة الأميتر $A_1$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "2 A"
+    },
+    {
+     "k": "ب",
+     "t": "5 A"
+    },
+    {
+     "k": "ج",
+     "t": "7 A"
+    },
+    {
+     "k": "د",
+     "t": "10 A"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "البطاريتان متعاكستان $V_B=12-2=10\\ V$ $r=1+2=3\\ \\Omega$ المقاومة المكافئة للمجموعة 2Ω $I_1=\\frac{10}{2+3}=2\\ A$",
+   "figure": "figs/ph/03/PH-L03-0072.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 72,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0073",
+   "question": "من الدائرة الموضحة بالشكل: قراءة الأميتر $A_2$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.5 A"
+    },
+    {
+     "k": "ب",
+     "t": "1 A"
+    },
+    {
+     "k": "ج",
+     "t": "1.5 A"
+    },
+    {
+     "k": "د",
+     "t": "2 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "فرق الجهد على المجموعة $V=2\\times2=4\\ V$ جهد النقطة العلوية 2V لأن المقاومتين متساويتان $I_{bottom}=\\frac{4}{1+3}=1\\ A$ $I_{vertical}=\\frac{4-2}{4}=0.5\\ A$ $I_{A_2}=1+0.5=1.5\\ A$",
+   "figure": "figs/ph/03/PH-L03-0073.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 73,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0074",
+   "question": "في الدائرة الكهربية المقابلة، إذا كانت قراءتي الفولتميترين $(V_1)$، $(V_2)$ هما 16 V، 6 V على الترتيب، فإن قيمة المقاومة (R) والقوة الدافعة الكهربية $(V_B)_1$ على الترتيب هما ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "R = 3 Ω، $(V_B)_1$ = 16 V"
+    },
+    {
+     "k": "ب",
+     "t": "R = 4 Ω، $(V_B)_1$ = 10 V"
+    },
+    {
+     "k": "ج",
+     "t": "R = 3 Ω، $(V_B)_1$ = 18 V"
+    },
+    {
+     "k": "د",
+     "t": "R = 4 Ω، $(V_B)_1$ = 18 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$I=\\frac{6}{R}\\ ,\\ V_{B1}=16+I$ $V_{B1}-8=I(2+R)$ $8+\\frac{6}{R}=\\frac{12}{R}+6$ $R=3\\ \\Omega\\ ,\\ V_{B1}=18\\ V$",
+   "figure": "figs/ph/03/PH-L03-0074.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 74,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0075",
+   "question": "كل شكل من الأشكال التالية يمثل دائرة كهربية تتكون من ثلاث مقاومات متماثلة اتصلت بثلاثة أعمدة متماثلة ومهملة المقاومة الداخلية بثلاث طرق مختلفة، فإن النسبة بين شدة التيارات $I_1 : I_2 : I_3$ هي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$9 : 1 : 3$"
+    },
+    {
+     "k": "ب",
+     "t": "$2 : 3 : 1$"
+    },
+    {
+     "k": "ج",
+     "t": "$3 : 6 : 2$"
+    },
+    {
+     "k": "د",
+     "t": "$1 : 4 : 9$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الشكل (١): ثلاث بطاريات على التوالي $I_1=\\frac{3E}{R}$ الشكل (٢): واحدة تعاكس اثنتين فالمحصلة E $I_2=\\frac{E}{3R}$ $I_3=\\frac{1}{2}\\times\\frac{3E}{1.5R}=\\frac{E}{R}$ $I_3:I_2:I_1=3:1:9$",
+   "figure": "figs/ph/03/PH-L03-0075.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 75,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0076",
+   "question": "وُصل عمود كهربي مع مقاومة قدرها 1.9 Ω فمر تيار شدته 0.5 A وعندما استبدلت هذه المقاومة بمقاومة أخرى قدرها 10.6 Ω هبطت قيمة شدة التيار إلى 0.125 A، فإن القوة الدافعة الكهربية للعمود تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "5.3 V"
+    },
+    {
+     "k": "ب",
+     "t": "3.31 V"
+    },
+    {
+     "k": "ج",
+     "t": "2.7 V"
+    },
+    {
+     "k": "د",
+     "t": "1.45 V"
+    }
+   ],
+   "answer": "د",
+   "explanation": "القوة الدافعة ثابتة في الحالتين $0.5(1.9+r)$ $=0.125(10.6+r)$ $r=1\\ \\Omega$ $V_B=0.5\\times2.9=1.45\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 76,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0077",
+   "question": "عمود كهربي متصل مع مقاومة R فكانت شدة التيار المار فيها هي I وعندما وصلت مقاومة أخرى $\\frac{R}{2}$ مع المقاومة الأولى على التوازي زادت شدة التيار المار في الدائرة إلى الضعف، فإن المقاومة الداخلية للعمود الكهربي تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3R"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{R}{3}$"
+    },
+    {
+     "k": "ج",
+     "t": "6R"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{R}{6}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_p=\\frac{R\\times R/2}{R+R/2}=\\frac{R}{3}$ $2\\left(\\frac{R}{3}+r\\right)=R+r$ $r=\\frac{R}{3}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 77,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0078",
+   "question": "مقاومة أومية R اتصلت ببطاريتين مختلفتين كل على حدة كما مبين بالدائرتين المقابلتين، فإذا كانت قراءتي الفولتميتر متساويتين وتساوي 3 V، فإن النسبة بين المقاومتين الداخليتين للبطاريتين $\\left(\\frac{r_1}{r_2}\\right)$ تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{2}{3}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{3}{2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{1}{3}$"
+    },
+    {
+     "k": "د",
+     "t": "3"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V=V_B\\frac{R}{R+r}$ $3=6\\frac{R}{R+r_1}\\Rightarrow r_1=R$ $3=4\\frac{R}{R+r_2}\\Rightarrow r_2=\\frac{R}{3}$ $\\frac{r_1}{r_2}=3$",
+   "figure": "figs/ph/03/PH-L03-0078.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 78,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0079",
+   "question": "سلكان متماثلان مصنوعان من نفس المادة طول كل منهما 50 cm ومساحة مقطع كل منهما 2 mm² وصلا معًا على التوالي في دائرة كهربية مع عمود مقاومته الداخلية 0.5 Ω فكانت شدة التيار المار في الدائرة 2 A، وعندما وُصل نفس السلكين معًا على التوازي مع نفس العمود الكهربي كانت شدة التيار الكلي المار في الدائرة 6 A، فإن: القوة الدافعة الكهربية للعمود الكهربي المستخدم تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "3 V"
+    },
+    {
+     "k": "ب",
+     "t": "6 V"
+    },
+    {
+     "k": "ج",
+     "t": "9 V"
+    },
+    {
+     "k": "د",
+     "t": "12 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$V_B=2(2R_w+0.5)$ $V_B=6\\left(\\frac{R_w}{2}+0.5\\right)$ $R_w=2\\ \\Omega$ $V_B=2(4+0.5)=9\\ V$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 79,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0080",
+   "question": "سلكان متماثلان مصنوعان من نفس المادة طول كل منهما 50 cm ومساحة مقطع كل منهما 2 mm² وصلا معًا على التوالي في دائرة كهربية مع عمود مقاومته الداخلية 0.5 Ω فكانت شدة التيار المار في الدائرة 2 A، وعندما وُصل نفس السلكين معًا على التوازي مع نفس العمود الكهربي كانت شدة التيار الكلي المار في الدائرة 6 A، فإن: التوصيلية الكهربية لمادة السلك تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$125 \\times 10^{3}$ $\\Omega^{-1}.m^{-1}$"
+    },
+    {
+     "k": "ب",
+     "t": "$250 \\times 10^{4}$ $\\Omega^{-1}.m^{-1}$"
+    },
+    {
+     "k": "ج",
+     "t": "$396 \\times 10^{6}$ $\\Omega^{-1}.m^{-1}$"
+    },
+    {
+     "k": "د",
+     "t": "$431 \\times 10^{8}$ $\\Omega^{-1}.m^{-1}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مقاومة كل سلك من الجزء السابق $R_w=2\\ \\Omega$ $\\rho=\\frac{R_wA}{L}=\\frac{2\\times2\\times10^{-6}}{0.5}$ $\\rho=8\\times10^{-6}\\ \\Omega.m$ $\\sigma=\\frac{1}{\\rho}=125\\times10^{3}\\ \\Omega^{-1}.m^{-1}$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 80,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0081",
+   "question": "بطارية قوتها الدافعة الكهربية 12 V وُصلت بمصباحين متماثلين موصلين على التوازي معًا فأصبح فرق الجهد بين طرفي البطارية 10.8 V والقدرة المستهلكة في كل مصباح 12 W، فإن المقاومة الداخلية للبطارية تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.25 Ω"
+    },
+    {
+     "k": "ب",
+     "t": "0.54 Ω"
+    },
+    {
+     "k": "ج",
+     "t": "0.72 Ω"
+    },
+    {
+     "k": "د",
+     "t": "1 Ω"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$R_{lamp}=\\frac{V^2}{P}$ $R_{lamp}=\\frac{10.8^2}{12}=9.72\\ \\Omega$ $I=2\\times\\frac{10.8}{9.72}=2.22\\ A$ $r=\\frac{12-10.8}{2.22}=0.54\\ \\Omega$",
+   "figure": null,
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 81,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0082",
+   "question": "من الدائرة المقابلة: شدة التيار المار خلال البطارية 12 V تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{3}{5}$ A"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{1}{3}$ A"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{4}{9}$ A"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{7}{8}$ A"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المقاومتان 18Ω و 9Ω على التوازي $R_p=\\frac{18\\times9}{27}=6\\ \\Omega$ البطاريتان متعاكستان $I=\\frac{12-7}{6+6+1.5+1.5}=\\frac{1}{3}\\ A$",
+   "figure": "figs/ph/03/PH-L03-0082.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 82,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0083",
+   "question": "من الدائرة المقابلة: القدرة المستهلكة في المقاومة 9 Ω تساوي ..........",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\dfrac{5}{4}$ W"
+    },
+    {
+     "k": "ب",
+     "t": "$\\dfrac{3}{7}$ W"
+    },
+    {
+     "k": "ج",
+     "t": "$\\dfrac{6}{5}$ W"
+    },
+    {
+     "k": "د",
+     "t": "$\\dfrac{4}{9}$ W"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$I_9=\\frac{1}{3}\\times\\frac{18}{27}=\\frac{2}{9}\\ A$ $P=I^2R=\\frac{4}{81}\\times9=\\frac{4}{9}\\ W$",
+   "figure": "figs/ph/03/PH-L03-0083.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 83,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-h"
+  },
+  {
+   "id": "PH-L03-0084",
+   "question": "مقاومتان كهربيتان متماثلتان x، y عند توصيلهما كما في الدائرة الكهربية المقابلة كانت القدرة المستهلكة في كل منهما $P_w$، فما القدرة الكهربية التي تستهلكها المقاومتان x، y على الترتيب عند: غلق المفتاح $K_1$؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "x: $4 P_w$، y: $2 P_w$"
+    },
+    {
+     "k": "ب",
+     "t": "x: $16 P_w$، y: $4 P_w$"
+    },
+    {
+     "k": "ج",
+     "t": "x: $\\dfrac{P_w}{4}$، y: $\\dfrac{P_w}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "x: $\\dfrac{P_w}{16}$، y: $\\dfrac{P_w}{4}$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "",
+   "figure": "figs/ph/03/PH-L03-0084.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 84,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-h"
+  },
+  {
+   "id": "PH-L03-0085",
+   "question": "مقاومتان كهربيتان متماثلتان x، y عند توصيلهما كما في الدائرة الكهربية المقابلة كانت القدرة المستهلكة في كل منهما $P_w$، فما القدرة الكهربية التي تستهلكها المقاومتان x، y على الترتيب عند: فتح المفتاح $K_3$ وغلق المفتاح $K_2$؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "x: $\\dfrac{3}{2} P_w$، y: $2 P_w$"
+    },
+    {
+     "k": "ب",
+     "t": "x: $\\dfrac{P_w}{4}$، y: $\\dfrac{P_w}{8}$"
+    },
+    {
+     "k": "ج",
+     "t": "x: $9 P_w$، y: $9 P_w$"
+    },
+    {
+     "k": "د",
+     "t": "x: $\\dfrac{2 P_w}{3}$، y: $\\dfrac{2 P_w}{3}$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "",
+   "figure": "figs/ph/03/PH-L03-0085.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 85,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-h"
+  },
+  {
+   "id": "PH-L03-0086",
+   "question": "تحتوي الدائرة المقابلة على مصباحين متماثلين (1)، (2)، فإنه عند تحريك الزالق من الموضع a إلى الموضع b، ماذا يحدث لشدة إضاءة: المصباح (1)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "تنعدم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المصباح (1) موصول على طرفي البطارية تحريك الزالق نحو b يزيد التيار الكلي $V=V_B-Ir$ فيقل فرق جهد البطارية وتقل إضاءة المصباح",
+   "figure": "figs/ph/03/PH-L03-0086.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 86,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0087",
+   "question": "تحتوي الدائرة المقابلة على مصباحين متماثلين (1)، (2)، فإنه عند تحريك الزالق من الموضع a إلى الموضع b، ماذا يحدث لشدة إضاءة: المصباح (2)؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "لا تتغير"
+    },
+    {
+     "k": "د",
+     "t": "تنعدم"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الجزء من الريوستات الموصول على التوالي مع المصباح (2) يقل فيزداد نصيب المصباح من الجهد وتزداد إضاءته",
+   "figure": "figs/ph/03/PH-L03-0087.png",
+   "source": {
+    "category": "بنك الدرس (مصدر غير مذكور)",
+    "group": "أسئلة",
+    "parts": [
+     {
+      "category": "بنك الدرس (مصدر غير مذكور)",
+      "year": null,
+      "label": null,
+      "url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit.226f9cbc.json",
+    "group": "أسئلة",
+    "position": 87,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-g"
+  },
+  {
+   "id": "PH-L03-0088",
+   "question": "فى الأشكال التالية أربع دوائر كهربية تحتوى كل منها على جهاز أميتر، ما الترتيب الصحيح لقراءة أجهزة الأميتر $A_1$ ، $A_2$ ، $A_3$ ، $A_4$ ؟ (تجريبى / مايو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$A_3 > A_1 > A_2 > A_4$"
+    },
+    {
+     "k": "ب",
+     "t": "$A_2 > A_1 > A_3 > A_4$"
+    },
+    {
+     "k": "ج",
+     "t": "$A_1 > A_2 > A_4 > A_3$"
+    },
+    {
+     "k": "د",
+     "t": "$A_3 > A_4 > A_2 > A_1$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$A_1$ : $R + \\frac{3R \\times 6R}{9R} = 3R$ ، $A_2$ : $R + \\frac{2R}{2} = 2R$ $A_3$ : المقاومتان $4R$ مقصورتان بسلك : R ، $A_4$ : $\\frac{R}{2} + \\frac{3R}{3} = 1.5R$ أقل مقاومة أكبر تيار : $A_3 > A_4 > A_2 > A_1$",
+   "figure": "figs/ph/03/PH-L03-0088.png",
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 1,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0089",
+   "question": "عمود كهربى اتصل بمقاومة $R_1$ فكانت شدة التيار المار بالدائرة 0.5 A كما بالشكل (١)، وعند استبدال المقاومة $R_1$ بمقاومة $R_2$ أصبحت شدة التيار المار بالدائرة 0.3 A كما بالشكل (٢)، فإن القوة الدافعة الكهربية للعمود تساوى .......... (تجريبى / مايو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "1.2 V"
+    },
+    {
+     "k": "ب",
+     "t": "1.5 V"
+    },
+    {
+     "k": "ج",
+     "t": "2 V"
+    },
+    {
+     "k": "د",
+     "t": "3 V"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V_B = I_1(R_1 + r) = I_2(R_2 + r)$ $0.5(5 + r) = 0.3(9 + r)$ ، $r = 1\\ \\Omega$ $V_B = 0.5 \\times 6 = 3\\ V$",
+   "figure": "figs/ph/03/PH-L03-0089.png",
+   "source": {
+    "category": "تجريبي (مايو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (مايو)",
+      "year": 2021,
+      "label": "تجريبى / مايو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-may/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 2,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0090",
+   "question": "الشكل المقابل يمثل دائرتين كهربيتين فتكون النسبة $\\frac{I_1}{I_2}$ تساوى .......... (تجريبى / يونيو ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{6}{11}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{11}{6}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{1}{2}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{1}{1}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$I_1 = \\frac{V}{10 + 1} = \\frac{V}{11}$ ، $I_2 = \\frac{V}{5 + 1} = \\frac{V}{6}$ $\\frac{I_1}{I_2} = \\frac{6}{11}$",
+   "figure": "figs/ph/03/PH-L03-0090.png",
+   "source": {
+    "category": "تجريبي (يونيو)",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي (يونيو)",
+      "year": 2021,
+      "label": "تجريبى / يونيو 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/trial-june/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 3,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0091",
+   "question": "من الدائرة التى أمامك، النسبة بين قراءتى الفولتميترين $\\frac{V_1}{V_2}$ = .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$\\frac{V_B + Ir}{IR}$"
+    },
+    {
+     "k": "ب",
+     "t": "$\\frac{IR}{V_B + V_2}$"
+    },
+    {
+     "k": "ج",
+     "t": "$\\frac{IR - Ir}{V_2 - V_B}$"
+    },
+    {
+     "k": "د",
+     "t": "$\\frac{V_B - Ir}{IR}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V_1 = V_B - Ir$ ، $V_2 = IR$ $\\frac{V_1}{V_2} = \\frac{V_B - Ir}{IR}$",
+   "figure": "figs/ph/03/PH-L03-0091.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 4,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0092",
+   "question": "فى الدائرة الكهربية التى أمامك شدة التيار الكهربى I تساوى .......... (دور أول ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "0.76 A"
+    },
+    {
+     "k": "ب",
+     "t": "0.83 A"
+    },
+    {
+     "k": "ج",
+     "t": "3 A"
+    },
+    {
+     "k": "د",
+     "t": "4 A"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$9\\ \\Omega$ مع $(6 + 12)\\ \\Omega$ على التوازى = $6\\ \\Omega$ ، ومع $3\\ \\Omega$ على التوالى = $9\\ \\Omega$ مع $6\\ \\Omega$ و $18\\ \\Omega$ على التوازى : $\\frac{1}{R'} = \\frac{1}{6} + \\frac{1}{18} + \\frac{1}{9} = \\frac{1}{3}$ ، $R' = 3\\ \\Omega$ $I = \\frac{12}{3 + 1} = 3\\ A$",
+   "figure": "figs/ph/03/PH-L03-0092.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2021,
+      "label": "دور أول 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 5,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0093",
+   "question": "فى الدائرة الكهربية المغلقة الموضحة بالشكل، عند زيادة قيمة المقاومة المتغيرة (S) فإنه .......... (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تزداد قراءة كل من $V_1$ ، $V_2$"
+    },
+    {
+     "k": "ب",
+     "t": "تزداد قراءة $V_1$ وتقل قراءة $V_2$"
+    },
+    {
+     "k": "ج",
+     "t": "تقل قراءة $V_1$ وتزداد قراءة $V_2$"
+    },
+    {
+     "k": "د",
+     "t": "تقل قراءة كل من $V_1$ ، $V_2$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بزيادة S تقل شدة التيار. $V_2 = V_B - Ir$ تزداد ، $V_1 = V_B - I(R + r)$ تزداد",
+   "figure": "figs/ph/03/PH-L03-0093.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 6,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-b"
+  },
+  {
+   "id": "PH-L03-0094",
+   "question": "فى الدائرة الموضحة بالشكل، إذا كانت قراءة $V_3$ تساوى 0.8 V، أى الاختيارات الآتية يعبر بشكل صحيح عن قراءة كل من $V_1$ ، $V_2$ على الترتيب ؟ (دور ثانٍ ٢١)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$ = 10 V ، $V_2$ = 6 V"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$ = 8.4 V ، $V_2$ = 9.2 V"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$ = 7.6 V ، $V_2$ = 9.2 V"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$ = 4 V ، $V_2$ = 8 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$I = \\frac{V_3}{2} = 0.4\\ A$ ، والبطاريتان متعاكستان : $\\frac{10 - 8}{2 + 1 + 2} = 0.4\\ A$ البطارية 10 V تفرغ : $V_2 = 10 - 0.4 \\times 2 = 9.2\\ V$ البطارية 8 V تُشحن : $V_1 = 8 + 0.4 \\times 1 = 8.4\\ V$",
+   "figure": "figs/ph/03/PH-L03-0094.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2021,
+      "label": "دور ثانٍ 21",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2021/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 7,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0095",
+   "question": "عند زيادة قيمة المقاومة المتغيرة (S) فى الدائرة الكهربية المبينة، أى الاختيارات يعبر تعبيرًا صحيحًا عن التغير الحادث لكل من قراءة الفولتميتر $(V_1)$ والفولتميتر $(V_2)$ على الترتيب ؟ (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$ تزداد ، $V_2$ تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$ تظل ثابتة ، $V_2$ تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$ تقل ، $V_2$ تظل ثابتة"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$ تقل ، $V_2$ تقل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بزيادة S تقل شدة التيار. $V_1 = V_B - Ir$ تزداد ، $V_2 = V_B - I(R + r)$ تزداد",
+   "figure": "figs/ph/03/PH-L03-0095.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 8,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0096",
+   "question": "فى الدائرة الكهربية الموضحة، إذا كانت قراءة الفولتميتر والمفتاح (K) مفتوح هى 18 V وعند غلقه كانت قراءة الفولتميتر 15 V، فإن المقاومة الداخلية للبطارية تساوى .......... (دور أول ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$3\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$2\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$4\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$1\\ \\Omega$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المفتاح مفتوح : $V_B = 18\\ V$ مغلق : $I = \\frac{15}{5} = 3\\ A$ ، $r = \\frac{18 - 15}{3} = 1\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0096.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2022,
+      "label": "دور أول 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 9,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0097",
+   "question": "فى الدائرة الكهربية الموضحة بالشكل، كانت قراءة الفولتميتر والمفتاح K مفتوح 14 فولت، وعند غلق المفتاح K أصبحت قراءته 8 فولت، فتكون قيمة المقاومة الداخلية للبطارية تساوى .......... (دور ثانٍ ٢٢)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.25\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$0.5\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$1.5\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$0.25\\ \\Omega$"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المفتاح مفتوح : $V_B = 14\\ V$ مغلق : $R' = \\frac{6 \\times 3}{9} = 2\\ \\Omega$ ، $I = \\frac{8}{2} = 4\\ A$ $r = \\frac{14 - 8}{4} = 1.5\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0097.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2022,
+      "label": "دور ثانٍ 22",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2022/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 10,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0098",
+   "question": "فى الدائرة المبينة بالشكل، ماذا يحدث لقراءة الفولتميتر بتغيير قيمة المقاومة المأخوذة من الريوستات ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تقليل مقاومة الريوستات : قراءة الفولتميتر تقل"
+    },
+    {
+     "k": "ب",
+     "t": "تقليل مقاومة الريوستات : قراءة الفولتميتر تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "زيادة مقاومة الريوستات : قراءة الفولتميتر تقل"
+    },
+    {
+     "k": "د",
+     "t": "زيادة مقاومة الريوستات : قراءة الفولتميتر لا تتغير"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بتقليل مقاومة الريوستات تقل المقاومة الكلية فتزداد شدة التيار ويزداد الجهد الداخلى Ir فيقل فرق الجهد بين طرفى البطارية (قراءة الفولتميتر).",
+   "figure": "figs/ph/03/PH-L03-0098.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 11,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0099",
+   "question": "يوضح الشكل البيانى العلاقة بين فرق الجهد (V) بين قطبى بطارية مقاومتها الداخلية $0.5\\ \\Omega$ متصلة بدائرة كهربية مغلقة وشدة التيار الكهربى (I) المار بالدائرة، فإن القوة الدافعة الكهربية للبطارية تساوى .......... (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "8 V"
+    },
+    {
+     "k": "ب",
+     "t": "10 V"
+    },
+    {
+     "k": "ج",
+     "t": "9 V"
+    },
+    {
+     "k": "د",
+     "t": "12 V"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "$V = V_B - Ir$ ، $8 = V_B - 4 \\times 0.5$ $V_B = 10\\ V$",
+   "figure": "figs/ph/03/PH-L03-0099.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 12,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0100",
+   "question": "فى الدائرة المبينة بالشكل، أى الاختيارات يمثل اختيارًا صحيحًا لمقدار كل من $V_B$ ، $I_1$ ، $I_2$ على الترتيب ؟ (تجريبى ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_B$ = 6 V ، $I_1$ = 2 A ، $I_2$ = 1 A"
+    },
+    {
+     "k": "ب",
+     "t": "$V_B$ = 18 V ، $I_1$ = 3 A ، $I_2$ = 1 A"
+    },
+    {
+     "k": "ج",
+     "t": "$V_B$ = 18 V ، $I_1$ = 1 A ، $I_2$ = 2 A"
+    },
+    {
+     "k": "د",
+     "t": "$V_B$ = 6 V ، $I_1$ = 3 A ، $I_2$ = 2 A"
+    }
+   ],
+   "answer": "د",
+   "explanation": "",
+   "figure": "figs/ph/03/PH-L03-0100.png",
+   "source": {
+    "category": "تجريبي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "تجريبي",
+      "year": 2023,
+      "label": "تجريبى 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/trial/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 13,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0101",
+   "question": "يمثل الشكل دائرة كهربية مغلقة، عند فتح المفتاح (K) فإن .......... (دور أول ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قراءة الأميتر تقل، وقراءة الفولتميتر تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "قراءة الأميتر تزداد، وقراءة الفولتميتر تقل"
+    },
+    {
+     "k": "ج",
+     "t": "قراءة كل من الأميتر والفولتميتر تقل"
+    },
+    {
+     "k": "د",
+     "t": "قراءة كل من الأميتر والفولتميتر تزداد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المجموعة العلوية (عبر الأميتر) والمقاومة السفلى على التوازى، ومتصلتان على التوالى مع R والبطارية. بفتح K تزداد المقاومة الكلية فيقل التيار الكلى وتقل قراءة الأميتر، وتزداد قراءة الفولتميتر $V = V_B - Ir$",
+   "figure": "figs/ph/03/PH-L03-0101.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2023,
+      "label": "دور أول 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 14,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0102",
+   "question": "من الشكل الذى أمامك، نجد أن .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_2 < V_B$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1 > V_B$"
+    },
+    {
+     "k": "ج",
+     "t": "$V_2 = V_B$"
+    },
+    {
+     "k": "د",
+     "t": "$V_1 = V_2$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المفتاح K مفتوح فلا يمر تيار. $V_1 = 0$ ، $V_2 = V_B$ ، فالعبارة الصحيحة $V_2 = V_B$",
+   "figure": "figs/ph/03/PH-L03-0102.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 15,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0103",
+   "question": "الشكل المقابل يوضح توصيل بطارية معينة فى دائرتين مختلفتين، إذا كانت قراءة الأميتر فى الدائرة الأولى 1.2 A، وفى الدائرة الثانية 1 A، فتكون المقاومة الداخلية للبطارية (r) هى .......... (دور ثانٍ ٢٣)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$1.5\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "$2\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "$0.5\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "$1\\ \\Omega$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$V_B = 1.2(9 + r) = 1 \\times (11 + r)$ $r = 1\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0103.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2023,
+      "label": "دور ثانٍ 23",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2023/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 16,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0104",
+   "question": "لديك دائرة كهربية كما بالشكل، فأى الاختيارات التالية لقراءة الفولتميتر يكون صحيحًا ؟ (دور أول ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "K مفتوح : $\\frac{4}{3} V_B$ ، K مغلق : $\\frac{6}{5} V_B$"
+    },
+    {
+     "k": "ب",
+     "t": "K مفتوح : $\\frac{4}{3} V_B$ ، K مغلق : $\\frac{7}{5} V_B$"
+    },
+    {
+     "k": "ج",
+     "t": "K مفتوح : $\\frac{7}{6} V_B$ ، K مغلق : $\\frac{6}{5} V_B$"
+    },
+    {
+     "k": "د",
+     "t": "K مفتوح : $\\frac{7}{6} V_B$ ، K مغلق : $\\frac{7}{5} V_B$"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "البطاريتان متعاكستان فالمحصلة $V_B$ ، والبطارية $V_B$ تُشحن. K مفتوح : $I = \\frac{V_B}{6R}$ ، $V = V_B + I(r + R) = V_B + \\frac{2V_B}{6} = \\frac{4}{3} V_B$ K مغلق : $I = \\frac{V_B}{5R}$ ، $V = V_B + \\frac{2V_B}{5} = \\frac{7}{5} V_B$",
+   "figure": "figs/ph/03/PH-L03-0104.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2024,
+      "label": "دور أول 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 17,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0105",
+   "question": "الشكل المقابل يمثل دائرة كهربية، فإذا كانت قراءة الفولتميتر 4 V عندما يكون المفتاح K مفتوحًا، فإن فرق الجهد بين طرفى المقاومة $3\\ \\Omega$ عند غلق المفتاح K يساوى .......... فولت. (دور ثانٍ ٢٤)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "4"
+    },
+    {
+     "k": "ب",
+     "t": "8"
+    },
+    {
+     "k": "ج",
+     "t": "6"
+    },
+    {
+     "k": "د",
+     "t": "9"
+    }
+   ],
+   "answer": "د",
+   "explanation": "K مفتوح : $I = \\frac{4}{2} = 2\\ A$ ، $V_B = 2 \\times (3 + 2 + 1) = 12\\ V$ K مغلق : المقاومة $2\\ \\Omega$ مقصورة : $I = \\frac{12}{3 + 1} = 3\\ A$ $V_3 = 3 \\times 3 = 9\\ V$",
+   "figure": "figs/ph/03/PH-L03-0105.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2024,
+      "label": "دور ثانٍ 24",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2024/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 18,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0106",
+   "question": "فى الدائرة الكهربية الموضحة بالشكل إذا كانت المقاومة الداخلية للبطارية $0.5\\ \\Omega$ وقراءة الفولتميتر والمفتاح K مفتوح 21 V وقراءته عند غلق المفتاح K هى 19.5 V، فإن شدة التيار المار فى الدائرة وقيمة المقاومة R على الترتيب هما .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "I = 2 A ، R = $10\\ \\Omega$"
+    },
+    {
+     "k": "ب",
+     "t": "I = 2 A ، R = $13\\ \\Omega$"
+    },
+    {
+     "k": "ج",
+     "t": "I = 3 A ، R = $10\\ \\Omega$"
+    },
+    {
+     "k": "د",
+     "t": "I = 3 A ، R = $13\\ \\Omega$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "K مفتوح : $V_B = 21\\ V$ ، مغلق : $Ir = 21 - 19.5 = 1.5$ ، $I = 3\\ A$ المقاومة الخارجية = $\\frac{19.5}{3} = 6.5\\ \\Omega$ القنطرة متزنة : $\\frac{1}{R'} = \\frac{1}{2R} + \\frac{1}{R} + \\frac{1}{2R} = \\frac{2}{R}$ ، $\\frac{R}{2} = 6.5$ ، $R = 13\\ \\Omega$",
+   "figure": "figs/ph/03/PH-L03-0106.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 19,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-f"
+  },
+  {
+   "id": "PH-L03-0107",
+   "question": "الشكل المقابل يوضح جزء من دائرة كهربية، فإن قراءة الفولتميتر (V) تحسب من العلاقة .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V = V_B - I(R + r)$"
+    },
+    {
+     "k": "ب",
+     "t": "$V = V_B - I(R - r)$"
+    },
+    {
+     "k": "ج",
+     "t": "$V = V_B + I(R + r)$"
+    },
+    {
+     "k": "د",
+     "t": "$V = V_B + I(R - r)$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التيار يخرج من القطب الموجب فالبطارية تفرغ، ويمر فى R فى نفس الاتجاه. $V = V_B - Ir - IR = V_B - I(R + r)$",
+   "figure": "figs/ph/03/PH-L03-0107.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 20,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0108",
+   "question": "فى الدائرة الكهربية بالشكل المقابل، إذا كان فرق الجهد بين النقطتين a ، b يساوى 15.2 V، فإن قيمة كل من r وفرق الجهد بين النقطتين (c) ، (d) على الترتيب هما .......... (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "r = $1.4\\ \\Omega$ ، $V_{cd}$ = 7.7 V"
+    },
+    {
+     "k": "ب",
+     "t": "r = $1.4\\ \\Omega$ ، $V_{cd}$ = 7.8 V"
+    },
+    {
+     "k": "ج",
+     "t": "r = $0.7\\ \\Omega$ ، $V_{cd}$ = 7.7 V"
+    },
+    {
+     "k": "د",
+     "t": "r = $2.8\\ \\Omega$ ، $V_{cd}$ = 8.4 V"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "البطارية 16 V تفرغ : $15.2 = 16 - 1.6I$ ، $I = 0.5\\ A$ $16 - 7 = 0.5 \\times (1.6 + 6 + 9 + r)$ ، $r = 1.4\\ \\Omega$ البطارية 7 V تُشحن : $V_{cd} = 7 + 0.5 \\times 1.4 = 7.7\\ V$",
+   "figure": "figs/ph/03/PH-L03-0108.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 21,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0109",
+   "question": "فى الدائرة الكهربية المقابلة مجموعة من المقاومات الكهربية المختلفة متصلة معًا ببطارية لها مقاومة داخلية R، فأى العلاقات الآتية بين فروق الجهد عبر المقاومات الخارجية تكون صحيحة ؟ (استرشادى ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_{3R} = 3 V_R = 3 V_{2R} = 1.5 V_{4R}$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_{3R} = 3 V_R = 1.5 V_{2R} = 0.75 V_{4R}$"
+    },
+    {
+     "k": "ج",
+     "t": "$V_{3R} = 2 V_R = V_{2R} = V_{4R}$"
+    },
+    {
+     "k": "د",
+     "t": "$V_{3R} = 2 V_R = 3 V_{2R} = 1.5 V_{4R}$"
+    }
+   ],
+   "answer": "د",
+   "explanation": "$3R$ مع $(2R + 4R)$ على التوازى = $2R$ ، $R_t = R + R + 2R = 4R$ ، $I = \\frac{V_B}{4R}$ $V_R = \\frac{V_B}{4}$ ، $V_{3R} = \\frac{V_B}{2}$ ، $V_{2R} = \\frac{V_B}{6}$ ، $V_{4R} = \\frac{V_B}{3}$ $V_{3R} = 2V_R = 3V_{2R} = 1.5V_{4R}$",
+   "figure": "figs/ph/03/PH-L03-0109.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2025,
+      "label": "استرشادى 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 22,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-c"
+  },
+  {
+   "id": "PH-L03-0110",
+   "question": "فى الدائرة الكهربية الموضحة بالشكل، ماذا يحدث لقراءتى جهازى الفولتميتر $(V_1)$ ، $(V_2)$ عند زيادة قيمة المقاومة المتغيرة $(R_2)$ ؟ (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$ تقل ، $V_2$ تقل"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$ تقل ، $V_2$ تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$ تزداد ، $V_2$ تقل"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$ تزداد ، $V_2$ تزداد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "كل من $V_1$ ، $V_2$ يقيس فرق الجهد بين طرفى $R_2$ : $V = \\frac{V_B R_2}{R_1 + R_2 + r}$ بزيادة $R_2$ يزداد هذا الجهد، فتزداد القراءتان.",
+   "figure": "figs/ph/03/PH-L03-0110.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 23,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0111",
+   "question": "ثلاثة مصابيح متماثلة، مقاومة كل منها (R)، تتصل ببطارية قوتها الدافعة الكهربية $(V_B)$ ومقاومتها الداخلية تساوى (0.5 R) كما بالشكل، عند تلف فتيلة المصباح (Y)، ماذا يحدث لشدتى إضاءة المصباحين (X) ، (Z) ؟ (دور أول ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "X تزداد ، Z تزداد"
+    },
+    {
+     "k": "ب",
+     "t": "X تزداد ، Z تقل"
+    },
+    {
+     "k": "ج",
+     "t": "X تقل ، Z تزداد"
+    },
+    {
+     "k": "د",
+     "t": "X تقل ، Z تقل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "قبل التلف : $R_t = R + \\frac{R}{2} + 0.5R = 2R$ ، تيار X = $\\frac{V_B}{2R}$ ، تيار Z = $\\frac{V_B}{4R}$ بعد تلف Y : $R_t = 2.5R$ ، تيار X = تيار Z = $\\frac{V_B}{2.5R}$ فتقل إضاءة X وتزداد إضاءة Z",
+   "figure": "figs/ph/03/PH-L03-0111.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2025,
+      "label": "دور أول 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 24,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-g"
+  },
+  {
+   "id": "PH-L03-0112",
+   "question": "الدائرة الكهربية الموضحة بالشكل تحتوى على مقاومة R تتصل ببطارية قوتها الدافعة الكهربية $V_B$ ومقاومتها الداخلية r، ماذا يحدث لقراءة كل من جهازى الفولتميتر $V_1$ ، $V_2$ عند فتح المفتاح K ؟ (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_1$ تزداد إلى قيمة $V_B$ ، $V_2$ تزداد إلى قيمة $V_B$"
+    },
+    {
+     "k": "ب",
+     "t": "$V_1$ تزداد إلى قيمة $V_B$ ، $V_2$ تقل إلى الصفر"
+    },
+    {
+     "k": "ج",
+     "t": "$V_1$ تقل إلى الصفر ، $V_2$ تزداد إلى قيمة $V_B$"
+    },
+    {
+     "k": "د",
+     "t": "$V_1$ تقل إلى الصفر ، $V_2$ تقل إلى الصفر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بفتح K ينعدم التيار فى الدائرة. $V_1 = V_B - Ir = V_B$ ، والفولتميتر $V_2$ يتصل عبر المقاومة بطرفى البطارية فيقرأ $V_B$",
+   "figure": "figs/ph/03/PH-L03-0112.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 25,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": "1-3-g"
+  },
+  {
+   "id": "PH-L03-0113",
+   "question": "الشكل يوضح مقاومة قيمتها $20\\ \\Omega$ وُصلت عبر قطبى بطارية قوتها الدافعة الكهربية 12 V ومقاومتها الداخلية $4\\ \\Omega$، إذا تم توصيل فولتميتر مقاومته $80\\ \\Omega$ على التوازى عبر هذه المقاومة، فما قراءة الفولتميتر ؟ (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "12 V"
+    },
+    {
+     "k": "ب",
+     "t": "10 V"
+    },
+    {
+     "k": "ج",
+     "t": "9.6 V"
+    },
+    {
+     "k": "د",
+     "t": "2.4 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$R' = \\frac{20 \\times 80}{100} = 16\\ \\Omega$ ، $I = \\frac{12}{16 + 4} = 0.6\\ A$ $V = 0.6 \\times 16 = 9.6\\ V$",
+   "figure": "figs/ph/03/PH-L03-0113.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 26,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0114",
+   "question": "فى الدائرة الكهربية الموضحة بالشكل قراءة الأميتر (I) وقراءة الفولتميتر (V) والمقاومة الداخلية للبطارية (r = 0.5 R)، ماذا يحدث لقراءتى الأميتر والفولتميتر عند غلق المفتاح (K) ؟ (دور ثانٍ ٢٥)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأميتر تزداد ، الفولتميتر تقل"
+    },
+    {
+     "k": "ب",
+     "t": "الأميتر تزداد ، الفولتميتر تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "الأميتر تقل ، الفولتميتر تقل"
+    },
+    {
+     "k": "د",
+     "t": "الأميتر تقل ، الفولتميتر تزداد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الفولتميتر يقيس فرق الجهد على مجموعة التوازى. قبل الغلق : $I = \\frac{V_B}{2.5R}$ ، $V = 0.4 V_B$ بعد الغلق : $I = \\frac{V_B}{2R}$ ، $V = \\frac{V_B}{2R} \\times \\frac{R}{2} = 0.25 V_B$ فتزداد قراءة الأميتر وتقل قراءة الفولتميتر.",
+   "figure": "figs/ph/03/PH-L03-0114.png",
+   "source": {
+    "category": "دور ثاني",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور ثاني",
+      "year": 2025,
+      "label": "دور ثانٍ 25",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2025/second-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 27,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0115",
+   "question": "يوضح الشكل دائرة كهربية تتكون من بطارية قوتها الدافعة الكهربية 4 V ومقاومتها الداخلية $0.35\\ \\Omega$ متصلة بمقاومة ثابتة (R) وسلك معدنى (XY) طوله 90 cm ومساحة مقطعه $3 \\times 10^{-8}\\ m^2$، فإذا كانت قراءة الفولتميتر تساوى 3.3 V، بينما فرق الجهد بين النقطة (X) والنقطة (Y) يساوى 1.8 V، فإن .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المقاومة المكافئة الخارجية $1.65\\ \\Omega$ ، التوصيلية $33.33 \\times 10^{6}\\ \\Omega^{-1} m^{-1}$"
+    },
+    {
+     "k": "ب",
+     "t": "المقاومة المكافئة الخارجية $0.9\\ \\Omega$ ، التوصيلية $33.33 \\times 10^{6}\\ \\Omega^{-1} m^{-1}$"
+    },
+    {
+     "k": "ج",
+     "t": "المقاومة المكافئة الخارجية $1\\ \\Omega$ ، التوصيلية $3 \\times 10^{8}\\ \\Omega^{-1} m^{-1}$"
+    },
+    {
+     "k": "د",
+     "t": "المقاومة المكافئة الخارجية $0.75\\ \\Omega$ ، التوصيلية $3 \\times 10^{8}\\ \\Omega^{-1} m^{-1}$"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "$Ir = 4 - 3.3 = 0.7$ ، $I = 2\\ A$ ، المقاومة الخارجية = $\\frac{3.3}{2} = 1.65\\ \\Omega$ $R_{XY} = \\frac{1.8}{2} = 0.9\\ \\Omega$ $\\sigma = \\frac{\\ell}{RA} = \\frac{0.9}{0.9 \\times 3 \\times 10^{-8}} = 33.33 \\times 10^{6}\\ \\Omega^{-1} m^{-1}$",
+   "figure": "figs/ph/03/PH-L03-0115.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 28,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  },
+  {
+   "id": "PH-L03-0116",
+   "question": "باستخدام البيانات المدونة على الدائرة الكهربية المقابلة، عند غلق المفتاح $(K_1)$ فقط، فإن فرق الجهد بين النقطتين B ، D يساوى .......... بينما عند غلق المفتاح $(K_2)$ فقط، فإن فرق الجهد بين النقطتين D ، F يساوى .......... (استرشادى ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "$V_{BD}$ = 14 V ، $V_{DF}$ = 6 V"
+    },
+    {
+     "k": "ب",
+     "t": "$V_{BD}$ = 6 V ، $V_{DF}$ = 16 V"
+    },
+    {
+     "k": "ج",
+     "t": "$V_{BD}$ = 6 V ، $V_{DF}$ = 6 V"
+    },
+    {
+     "k": "د",
+     "t": "$V_{BD}$ = 26 V ، $V_{DF}$ = 18 V"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "$K_1$ فقط : $I = \\frac{10}{8 + 12} = 0.5\\ A$ ، $V_{BD} = 0.5 \\times 12 = 6\\ V$ $K_2$ فقط : البطاريتان متفقتان : $I = \\frac{10 + 12}{8 + 3} = 2\\ A$ $V_{DF} = 12 - 2 \\times 3 = 6\\ V$",
+   "figure": "figs/ph/03/PH-L03-0116.png",
+   "source": {
+    "category": "استرشادي",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "استرشادي",
+      "year": 2026,
+      "label": "استرشادى 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/sample-exams/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 29,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0119",
+   "question": "فى الشكل الموضح لوحظ أنه عند غلق المفتاح K فإن قراءة الفولتميتر لا تتغير، فهذا يعنى أن .......... (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "البطارية ($V_{B1}$) مهملة المقاومة الداخلية."
+    },
+    {
+     "k": "ب",
+     "t": "البطارية ($V_{B1}$) فى حالة شحن."
+    },
+    {
+     "k": "ج",
+     "t": "البطارية ($V_{B1}$) قوتها الدافعة الكهربية أكبر."
+    },
+    {
+     "k": "د",
+     "t": "البطارية ($V_{B2}$) فى حالة تفريغ."
+    }
+   ],
+   "answer": "أ",
+   "explanation": "قبل الغلق يقرأ الفولتميتر $V_{B1}$ ، وبعد الغلق يقرأ $V = V_{B1} \\pm Ir$ ، فلا تتغير القراءة إلا إذا كانت $r = 0$",
+   "figure": "figs/ph/03/PH-L03-0119.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 32,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "medium",
+   "diff_source": "auto",
+   "idea_id": null
+  },
+  {
+   "id": "PH-L03-0120",
+   "question": "فى الدائرة الكهربية الموضحة، أى الاختيارات الآتية يعبر بشكل صحيح عن تأثير نقص المقاومة المتغيرة ($R_V$) على كل من قراءة الأميتر والفولتميتر ؟ (دور أول ٢٦)",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأميتر : تقل ، الفولتميتر : تقل"
+    },
+    {
+     "k": "ب",
+     "t": "الأميتر : تقل ، الفولتميتر : تزداد"
+    },
+    {
+     "k": "ج",
+     "t": "الأميتر : تزداد ، الفولتميتر : تقل"
+    },
+    {
+     "k": "د",
+     "t": "الأميتر : تزداد ، الفولتميتر : تزداد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "نقص $R_V$ يقلل المقاومة الخارجية فيزداد التيار الكلى ويقل فرق الجهد بين قطبى البطارية $V = V_B - Ir$ ، فتقل قراءة الأميتر (فرعه متصل بقطبى البطارية مباشرة). ويقل فرق الجهد على مجموعة التوازى ($R_V$ مع 2R) فتقل قراءة الفولتميتر.",
+   "figure": "figs/ph/03/PH-L03-0120.png",
+   "source": {
+    "category": "دور أول",
+    "group": "أسئلة السنين السابقة",
+    "parts": [
+     {
+      "category": "دور أول",
+      "year": 2026,
+      "label": "دور أول 26",
+      "url": "https://thanawiya-archive.com/solve/physics/past-exams/2026/first-session/"
+     }
+    ]
+   },
+   "archive": {
+    "lesson": "قانون أوم للدائرة المغلقة",
+    "file": "./questions/physics/physics_3rd_sec_ar_ohm_law_closed_circuit_past.6c11d1b0.json",
+    "group": "أسئلة السنين السابقة",
+    "position": 33,
+    "lesson_url": "https://thanawiya-archive.com/solve/physics/electricity-electromagnetism/ohm-kirchhoff/"
+   },
+   "mapping_rule": "1:1",
+   "diff": "hard",
+   "diff_source": "auto",
+   "idea_id": "1-3-e"
+  }
+ ]
+}
