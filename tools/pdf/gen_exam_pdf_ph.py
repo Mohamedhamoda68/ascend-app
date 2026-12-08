@@ -168,7 +168,7 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
         'أسئلة اختيار من متعدد + أسئلة مقالية بمساحة إجابة' if mcq else 'أسئلة مقالية بمساحة إجابة كاملة')
     p1 = [head, '<div class="sheet">',
           '<div class="top"><div class="brand">ASCEND<small>من تطوير محمد حموده · الثانوية العامة ٢٠٢٧</small></div>',
-          f'<div class="who"><div>المادة: <b>الفيزياء</b></div><div>الباب: <b>{ar(chapter)}</b></div><div>الدرس: <b>{ar(esc(lesson))}</b></div><div>القسم: <b>{esc(secname)}</b></div></div></div>',
+          f'<div class="who"><div>المادة: <b>الفيزياء</b></div><div>الباب: <b>{ar(chapter)}</b></div><div>الدرس: <b>{ltr(ar(esc(lesson)))}</b></div><div>القسم: <b>{esc(secname)}</b></div></div></div>',
           f'<h2>امتحان: {esc(title)}</h2>',
           f'<div class="meta">عدد الأسئلة: <b>{ar(n)}</b> · {what} · الإجابات في آخر الورقة</div>',
           '<div class="hint">اكتب اسمك: .................................................... · الوقت: ....................</div>']
@@ -207,11 +207,11 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
             firstess = False
             p1.append(f'<div class="pq"><div class="qt"><span class="qn">{ar(qi)})</span>{qfmt(q.get("question"), math=bd)}</div>'
                       f'<div class="psrc">المصدر: {esc(srcline(q))}</div>{figs_html(q)}<div class="{box}"></div></div>')
-    p1.append(f'<div class="foot"><span>ASCEND · امتحانات الفيزياء</span><span>{ar(esc(lesson))} · الباب {ar(chapter)}</span></div></div>')
+    p1.append(f'<div class="foot"><span>ASCEND · امتحانات الفيزياء</span><span>{ltr(ar(esc(lesson)))} · الباب {ar(chapter)}</span></div></div>')
 
     p2 = ['<div class="sheet">',
           '<div class="top"><div class="brand">ASCEND<small>مفتاح الإجابة</small></div>',
-          f'<div class="who"><div>الدرس: <b>{ar(esc(lesson))}</b></div><div>عدد الأسئلة: <b>{ar(n)}</b></div></div></div>',
+          f'<div class="who"><div>الدرس: <b>{ltr(ar(esc(lesson)))}</b></div><div>عدد الأسئلة: <b>{ar(n)}</b></div></div></div>',
           f'<h2>الإجابات — {esc(title)}</h2>',
           '<div class="meta">الإجابة الصحيحة ثم شرح مختصر</div>']
     if mcq:
@@ -240,6 +240,11 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
 
 
 SEC_NAMES = {'past': 'أسئلة السنوات الماضية والاسترشادي', 'ext': 'أسئلة وأفكار خارجية', 'essay': 'أسئلة مقالية', 'all': 'كل الأسئلة'}
+
+
+def ltr(s):
+    """يخلي «٧-١» تظهر بالترتيب المنطقي جوه نص عربي (الأرقام الهندية + الشرطة بتتقلب في RTL)."""
+    return f'<span style="direction:ltr;unicode-bidi:bidi-override">{s}</span>'
 
 
 LAYER_BAD = ('عىل', 'إىل', 'اإل', 'األ', 'اآل')
