@@ -1,6 +1,6 @@
 /* ASCEND · قسم الوسائط في صفحة الدرس — يقرأ JSON لكل درس. */
 (function(){
-window.MEDIA_INDEX=window.MEDIA_INDEX||{'ar|6|1':'media/ar/7-2.json','ar|13|5':'media/ar/14-6.json','ar|13|2':'media/ar/14-3.json','ar|9|11':'media/ar/10-12.json','ar|2|8':'media/ar/3-9.json','ar|5|3':'media/ar/6-4.json','ar|2|13':'media/ar/3-14.json','ar|13|3':'media/ar/15-4.json','ar|13|1':'media/ar/14-2.json','ar|3|4':'media/ar/4-5.json','ar|3|5':'media/ar/4-6.json','ar|2|9':'media/ar/3-10.json',
+window.MEDIA_INDEX=window.MEDIA_INDEX||{'ph|0|0':'media/ph/1-1.json','ph|0|3':'media/ph/1-4.json','ar|6|1':'media/ar/7-2.json','ar|13|5':'media/ar/14-6.json','ar|13|2':'media/ar/14-3.json','ar|9|11':'media/ar/10-12.json','ar|2|8':'media/ar/3-9.json','ar|5|3':'media/ar/6-4.json','ar|2|13':'media/ar/3-14.json','ar|13|3':'media/ar/15-4.json','ar|13|1':'media/ar/14-2.json','ar|3|4':'media/ar/4-5.json','ar|3|5':'media/ar/4-6.json','ar|2|9':'media/ar/3-10.json',
   'ar|2|6':'media/ar/3-7.json',
   'ar|2|11':'media/ar/3-12.json',
   'ar|2|12':'media/ar/3-13.json',
@@ -96,6 +96,7 @@ function build(d){
   var w=document.createElement('section');
   w.className='med'; w.setAttribute('data-med',d.lesson);
   var items=(d.items||[]).concat(d.videos||[]).filter(function(x){return x&&x.src;});
+  if(!items.length) return null;
   var nImg=0,nVid=0; items.forEach(function(it){ if(it.type==='image') nImg++; else if(it.type==='video') nVid++; });
   var head=(nImg&&nVid)?'صور وفيديو':(nVid?'فيديو':'صور');
   var h='<div class="med-h">'+head+'</div><div class="med-g">';
@@ -129,7 +130,7 @@ function tick(){
   fetch(src,{cache:'force-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
     if(!d||key()!==k) return;
     var main=document.getElementById('main'); if(!main) return;
-    box=build(d);
+    box=build(d); if(!box) return;
     var anchor=main.querySelector('.v2files');
     if(anchor&&anchor.parentNode) anchor.parentNode.insertBefore(box,anchor.nextSibling);
     else main.appendChild(box);
