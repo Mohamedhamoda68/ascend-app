@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '26';
+  var BV = '27';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -171,9 +171,9 @@
       var rows = mine.slice().sort(function (a, b) { return String(b.lesson || b.file || '').localeCompare(String(a.lesson || a.file || '')); });
       var tot = 0; rows.forEach(function (x) { tot += countOf(d, x); });
       var html = '<div class="exsum" style="--c:' + c + '"><b>' + arN(rows.length, PL.ex) + '</b><span>' + num(tot) + ' سؤال</span></div>' +
-        '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>امتحان شامل</b>' +
+        (sec === 'past' ? '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>امتحان شامل</b>' +
         '<span class="mut">٣٠ سؤال من كل الأبواب بنسبة أسئلة كل باب · مؤقت وتصحيح فوري</span></div>' +
-        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:1,exl:\'@@ALL\'};R()">ابدأ</button></div></div>';
+        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:1,exl:\'@@ALL\'};R()">ابدأ</button></div></div>' : '') ;
       rows.forEach(function (x, i) {
         var n = countOf(d, x);
         var t = String(x.title || x.lesson || '').replace(/\s*\((أحياء|جيولوجيا|علمى|علمي|أدبى|أدبي)\)\s*/g, ' ').trim();
