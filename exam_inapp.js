@@ -195,7 +195,7 @@
       rows.forEach(function (x, i) {
         var n = countOf(d, x);
         var t = String(x.title || x.lesson || '').replace(/\s*\((أحياء|جيولوجيا|علمى|علمي|أدبى|أدبي)\)\s*/g, ' ').trim();
-        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + (i + 1) + ',sect:\'' + sec + '\',exl:\'' + ESC(x.lesson) + '\'};R()">' +
+        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + (x.chapter != null ? x.chapter : (i + 1)) + ',sect:\'' + sec + '\',exl:\'' + ESC(x.lesson) + '\'};R()">' +
           '<span class="exchn">' + num(i + 1) + '</span>' +
           '<span class="exchb"><b>' + ESC(t) + '</b>' +
           '<span class="mut">' + num(n) + ' سؤال</span></span>' +
@@ -219,7 +219,7 @@
       var body = document.getElementById('exbody'); if (!body) return;
       var sec = curSec(), cc = secColor(sec);
       var arr = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(s.id + '-') === 0 && String(x.chapter) === String(ch) && (x.section || 'past') === sec; });
-      var units = unitsOf(s.id), t = (units[ch - 1] && units[ch - 1].t) || ('الباب ' + ch);
+      var units = unitsOf(s.id), t = (arr.length === 1 && arr[0].title && String(arr[0].lesson || '').indexOf(s.id + '-') === 0) ? arr[0].title : ((units[ch - 1] && units[ch - 1].t) || ('الباب ' + ch));
       if (!arr.length) { body.innerHTML = '<div class="exempty" style="--c:' + c + '"><b>مفيش امتحانات في الباب ده لسه</b><p class="mut">هيتضاف قريب.</p></div>'; return; }
       var chN = 0; arr.forEach(function (x) { chN += countOf(d, x); });
       c = cc;
