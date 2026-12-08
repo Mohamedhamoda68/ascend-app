@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '12';
+  var BV = '13';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -68,7 +68,7 @@
     if (out.length === 1 && out[0].label === 'غير مصنف') out[0].label = 'امتحان الورقة';
     return out;
   }
-  function banksFor(sid, target, sec) {
+  function banksFor(sid, target, sec, ch) {
     sec = sec || 'past';
     function collect(bs) {
       var out = [], psg = {};
@@ -88,6 +88,7 @@
       rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0 && String(x.lesson) === String(target) && (x.section || 'past') === sec; });
     }
     if (!rows.length) return Promise.resolve([]);
+    if (!rows.length && ch) rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0 && String(x.chapter) === String(ch) && (x.section || 'past') === sec; });
     return Promise.all(rows.map(function (x) {
       return fetch('exam/bank/' + x.file + '?v=' + BV, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
     })).then(collect);
@@ -239,7 +240,7 @@
     var m = mainEl(); if (!m) return;
     if (!key) m.innerHTML = headHTML('اختر الامتحان', "st={s:'" + sid + "',pane:'exam',ch:" + (ch || 1) + "};R()") + '<div id="exbody"><div class="mut" style="padding:18px 4px">جارٍ التحميل…</div></div>';
     loadIndex().then(function () {
-      return banksFor(sid, target, curSec()).then(function (qs) {
+      return banksFor(sid, target, curSec(), ch).then(function (qs) {
         var vis = qs.filter(function (q) { return !q.off_syllabus; });
         var sets = mkSets(vis);
         SETS[target] = sets;
