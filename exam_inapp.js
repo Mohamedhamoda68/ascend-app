@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '24';
+  var BV = '25';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -289,10 +289,13 @@
     var chs = Object.keys(perCh), tot = 0;
     chs.forEach(function (k) { tot += perCh[k].length; });
     if (!tot) return [];
+    var quotas = chs.map(function (k) { return N * perCh[k].length / tot; });
+    var base = quotas.map(Math.floor), sum = base.reduce(function (a, b) { return a + b; }, 0);
+    var ord = quotas.map(function (q, i) { return { i: i, r: q - Math.floor(q) }; }).sort(function (a, b) { return b.r - a.r; });
+    for (var z = 0; sum < N && ord.length; z++, sum++) base[ord[z % ord.length].i]++;
     var out = [], seen = {};
-    chs.forEach(function (k) {
-      var want = Math.max(1, Math.round(N * perCh[k].length / tot));
-      sampleChapter(perCh[k], want).forEach(function (q) { if (!seen[q.id]) { seen[q.id] = 1; out.push(q); } });
+    chs.forEach(function (k, i) {
+      sampleChapter(perCh[k], base[i]).forEach(function (q) { if (!seen[q.id]) { seen[q.id] = 1; out.push(q); } });
     });
     if (out.length < N) {
       var rest = [];
