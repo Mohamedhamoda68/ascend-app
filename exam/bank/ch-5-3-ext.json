@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) مولات $\\ce{Cl2}$ = 71 ÷ 71 = 1 mol ، مولات $\\ce{C3H8}$ = 22 ÷ 44 = 0.5 mol أى أن مولات الكلور ضعف مولات البروبان :$\\ce{C3H8}$ + $\\ce{2Cl2}$ → $\\ce{C3H6Cl2}$ + $\\ce{2HCl}$ $\\ce{(UV)}$ الصيغة الجزيئية للناتج : $\\ce{C3H6Cl2}$\n(٢) 1- كلوروبروبان $\\ce{CH3CH2CH2Cl}$ و 2- كلوروبروبان $\\ce{CH3CHClCH3}$",
 "answer_model": "(١) مولات $\\ce{Cl2}$ = 71 ÷ 71 = 1 mol ، مولات $\\ce{C3H8}$ = 22 ÷ 44 = 0.5 mol أى أن مولات الكلور ضعف مولات البروبان :$\\ce{C3H8}$ + $\\ce{2Cl2}$ → $\\ce{C3H6Cl2}$ + $\\ce{2HCl}$ $\\ce{(UV)}$ الصيغة الجزيئية للناتج : $\\ce{C3H6Cl2}$\n(٢) 1- كلوروبروبان $\\ce{CH3CH2CH2Cl}$ و 2- كلوروبروبان $\\ce{CH3CHClCH3}$"
@@ -110,10 +110,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,7 +161,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CH3COONa(s)}$ + $\\ce{NaOH(s)}$ → $\\ce{CH4(g)}$ + $\\ce{Na2CO3(s)}$ $\\ce{(CaO}$ ، Δ$\\ce{)CH4(g)}$ + H₂O(v) → $\\ce{CO(g)}$ + $\\ce{3H2(g)}$ (725°C ، عامل حفاز)",
 "answer_model": "$\\ce{CH3COONa(s)}$ + $\\ce{NaOH(s)}$ → $\\ce{CH4(g)}$ + $\\ce{Na2CO3(s)}$ $\\ce{(CaO}$ ، Δ$\\ce{)CH4(g)}$ + H₂O(v) → $\\ce{CO(g)}$ + $\\ce{3H2(g)}$ (725°C ، عامل حفاز)"
@@ -190,10 +190,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -241,7 +241,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CH4}$ + $\\ce{Cl2}$ → $\\ce{CH3Cl}$ + $\\ce{HCl}$ $\\ce{(UV)CH3Cl}$ + $\\ce{Cl2}$ → $\\ce{CH2Cl2}$ + $\\ce{HCl}$ $\\ce{(UV)CH2Cl2}$ + $\\ce{Cl2}$ → $\\ce{CHCl3}$ + $\\ce{HCl}$ $\\ce{(UV)}$",
 "answer_model": "$\\ce{CH4}$ + $\\ce{Cl2}$ → $\\ce{CH3Cl}$ + $\\ce{HCl}$ $\\ce{(UV)CH3Cl}$ + $\\ce{Cl2}$ → $\\ce{CH2Cl2}$ + $\\ce{HCl}$ $\\ce{(UV)CH2Cl2}$ + $\\ce{Cl2}$ → $\\ce{CHCl3}$ + $\\ce{HCl}$ $\\ce{(UV)}$"
@@ -270,10 +270,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -321,7 +321,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CH4(g)}$ + H₂O(v) ⇌ $\\ce{CO(g)}$ + 3H₂(g)Kp = (P_$\\ce{CO)(P}$_$\\ce{H2)^{3}}$ ÷ (P_$\\ce{CH4)(P}$_$\\ce{H2O)}$",
 "answer_model": "$\\ce{CH4(g)}$ + H₂O(v) ⇌ $\\ce{CO(g)}$ + 3H₂(g)Kp = (P_$\\ce{CO)(P}$_$\\ce{H2)^{3}}$ ÷ (P_$\\ce{CH4)(P}$_$\\ce{H2O)}$"
@@ -353,7 +353,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -401,7 +401,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) الصيغة الجزيئية : $\\ce{C4H10}$ ، الحالة الفيزيائية : غاز.(٢) $\\ce{C3H8}$",
 "answer_model": "(١) الصيغة الجزيئية : $\\ce{C4H10}$ ، الحالة الفيزيائية : غاز.(٢) $\\ce{C3H8}$"
@@ -430,10 +430,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -481,7 +481,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "مولات $\\ce{CO2}$ = 176 ÷ 44 = 4 mol1 mol من الألكان يحتوى على 4 mol من ذرات الكربون : x = 4 الصيغة العامة Cₙ$\\ce{H2}$ₙ₊₂ : y = 10",
 "answer_model": "مولات $\\ce{CO2}$ = 176 ÷ 44 = 4 mol1 mol من الألكان يحتوى على 4 mol من ذرات الكربون : x = 4 الصيغة العامة Cₙ$\\ce{H2}$ₙ₊₂ : y = 10"
@@ -513,7 +513,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -561,7 +561,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) تكسير حرارى حفزى.(٢) $\\ce{C4H8}$",
 "answer_model": "(١) تكسير حرارى حفزى.(٢) $\\ce{C4H8}$"
@@ -590,10 +590,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -641,7 +641,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{C3H8 + 2 Cl2 -> C3H6Cl2 + 2 HCl}$ الأيزومرات : 1 ، 1- ، 1 ، 2- ، 1 ، 3- ، 2 ، 2- ثنائى كلوروبروبان. عدد الأيزومرات المحتملة : 4",
 "answer_model": "$\\ce{C3H8 + 2 Cl2 -> C3H6Cl2 + 2 HCl}$ الأيزومرات : 1 ، 1- ، 1 ، 2- ، 1 ، 3- ، 2 ، 2- ثنائى كلوروبروبان. عدد الأيزومرات المحتملة : 4"
@@ -670,10 +670,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -721,7 +721,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "1 mol من الهالوثان $\\ce{CF3CHBrCl}$ يتضمن : 3 mol من ذرات F ، 1 mol من ذرات Br ، 1 mol من ذرات Cl كل ذرة هالوچين تحل محل ذرة H باستهلاك جزىء هالوچين واحد. يلزم 5 mol من جزيئات الهالوچينات.",
 "answer_model": "1 mol من الهالوثان $\\ce{CF3CHBrCl}$ يتضمن : 3 mol من ذرات F ، 1 mol من ذرات Br ، 1 mol من ذرات Cl كل ذرة هالوچين تحل محل ذرة H باستهلاك جزىء هالوچين واحد. يلزم 5 mol من جزيئات الهالوچينات."
@@ -753,7 +753,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -801,7 +801,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -849,7 +849,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -897,7 +897,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -945,7 +945,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -993,7 +993,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1041,7 +1041,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1089,7 +1089,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1137,7 +1137,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1182,10 +1182,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1278,10 +1278,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1374,10 +1374,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1470,10 +1470,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1521,7 +1521,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1569,7 +1569,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1614,10 +1614,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1665,7 +1665,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1710,10 +1710,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1761,7 +1761,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1806,10 +1806,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1857,7 +1857,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1902,10 +1902,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1950,10 +1950,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1998,10 +1998,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2049,7 +2049,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2094,10 +2094,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2142,10 +2142,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2190,10 +2190,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2238,10 +2238,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2289,7 +2289,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2309,10 +2309,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/methane/01.png",
-"figures": [
-"figs/ch/methane/01.png"
-]
+"figure": "figs/ch/methane/01.png"
 },
 {
 "id": "CH-L19-0043",
@@ -2341,7 +2338,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2386,10 +2383,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2434,10 +2431,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2482,10 +2479,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2533,7 +2530,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2578,10 +2575,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2629,7 +2626,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2677,7 +2674,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2697,10 +2694,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/methane/02.png",
-"figures": [
-"figs/ch/methane/02.png"
-]
+"figure": "figs/ch/methane/02.png"
 }
 ]
 }

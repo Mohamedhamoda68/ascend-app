@@ -30,10 +30,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "∵ na = nb∴ Ma Va = Mb Vb∴ Ma × 0.025 = 0.1 × 0.02Ma = (0.1 × 0.02) / 0.025 = 0.08 M طريقة حل أخرى : عدد مولات الحمض = عدد مولات $\\ce{NaOH}$ = 0.02 × 0.1 = 0.002 mol تركيز الحمض = عدد المولات / حجم المحلول = 0.002 / 0.025 = 0.08 M",
 "answer_model": "∵ na = nb∴ Ma Va = Mb Vb∴ Ma × 0.025 = 0.1 × 0.02Ma = (0.1 × 0.02) / 0.025 = 0.08 M طريقة حل أخرى : عدد مولات الحمض = عدد مولات $\\ce{NaOH}$ = 0.02 × 0.1 = 0.002 mol تركيز الحمض = عدد المولات / حجم المحلول = 0.002 / 0.025 = 0.08 M"
@@ -113,7 +113,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,7 +161,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "∵ الحمض ثنائى القاعدية.∴ كل 1 mol من الحمض يتعادل مع 2 mol من NaOHMa Va / na = Mb Vb / nbMa = (0.1 × 20.2 × 1) / (2 × 20.2) = 0.05 M",
 "answer_model": "∵ الحمض ثنائى القاعدية.∴ كل 1 mol من الحمض يتعادل مع 2 mol من NaOHMa Va / na = Mb Vb / nbMa = (0.1 × 20.2 × 1) / (2 × 20.2) = 0.05 M"
@@ -241,7 +241,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "عدد مولات $\\ce{NaOH}$ = 0.025 × 0.1 = $2.5×10^{-3}$ mol∵ يتضح من معادلة التفاعل أن 1 mol من $\\ce{NaOH}$ يتفاعل مع 1 mol من الحمض∴ عدد مولات الحمض المتفاعلة = $2.5×10^{-3}$ mol0.025 L من الحمض يحتوى على $2.5×10^{-3}$ mol1 L من الحمض يحتوى على ؟ mol عدد مولات الحمض فى لتر منه = ($2.5×10^{-3}$) / 0.025 = 0.1 mol الكتلة المولية للحمض = 12.6 / 0.1 = 126 g/mol(1 × 3) + X + (16 × 3) = 126 g∴ الكتلة الذرية الجرامية للعنصر X = 75 g/mol",
 "answer_model": "عدد مولات $\\ce{NaOH}$ = 0.025 × 0.1 = $2.5×10^{-3}$ mol∵ يتضح من معادلة التفاعل أن 1 mol من $\\ce{NaOH}$ يتفاعل مع 1 mol من الحمض∴ عدد مولات الحمض المتفاعلة = $2.5×10^{-3}$ mol0.025 L من الحمض يحتوى على $2.5×10^{-3}$ mol1 L من الحمض يحتوى على ؟ mol عدد مولات الحمض فى لتر منه = ($2.5×10^{-3}$) / 0.025 = 0.1 mol الكتلة المولية للحمض = 12.6 / 0.1 = 126 g/mol(1 × 3) + X + (16 × 3) = 126 g∴ الكتلة الذرية الجرامية للعنصر X = 75 g/mol"
@@ -321,13 +321,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (5)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) المركب (1) : حمض النيتروز ؛ (2) : أكسيد النيتريك ؛ (3) : حمض النيتريك.$\\ce{2NO(g)}$ + $\\ce{O2(g)}$ → $\\ce{2NO2(g)}$\n(٢) Cu(s) + $\\ce{4HNO3(l)}$ → $\\ce{Cu(NO3)2(aq)}$ + $\\ce{2H2O(l)}$ + 2NO₂(g)(التفاعل بالتسخين مع حمض النيتريك المركز)",
 "figure": "figs/ch/quantitative_analysis/03.png",
-"figures": [
-"figs/ch/quantitative_analysis/03.png"
-],
 "answer_model": "(١) المركب (1) : حمض النيتروز ؛ (2) : أكسيد النيتريك ؛ (3) : حمض النيتريك.$\\ce{2NO(g)}$ + $\\ce{O2(g)}$ → $\\ce{2NO2(g)}$\n(٢) Cu(s) + $\\ce{4HNO3(l)}$ → $\\ce{Cu(NO3)2(aq)}$ + $\\ce{2H2O(l)}$ + 2NO₂(g)(التفاعل بالتسخين مع حمض النيتريك المركز)"
 },
 {
@@ -354,10 +351,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -405,7 +402,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{Na2B4O7.10H2O}$ → $\\ce{Na2B4O7}$ + $\\ce{10H2O201.2}$ + (10 × 18) = 381.2 g كتلة المادة المتبقية بعد التسخين = (5 × 201.2) / 381.2 = 2.64 g",
 "answer_model": "$\\ce{Na2B4O7.10H2O}$ → $\\ce{Na2B4O7}$ + $\\ce{10H2O201.2}$ + (10 × 18) = 381.2 g كتلة المادة المتبقية بعد التسخين = (5 × 201.2) / 381.2 = 2.64 g"
@@ -437,7 +434,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -485,7 +482,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{2H2O2}$ → $\\ce{O22}$ (2 + 2 × 16) = 68 g ينتج 22.4 L ؟ g ينتج 1.12 L كتلة $\\ce{H2O2}$ المنحلة = (68 × 1.12) / 22.4 = 3.4 g النسبة المئوية لنقاء فوق أكسيد الهيدروجين = 100% × 3.4 / 5 = 68%",
 "answer_model": "$\\ce{2H2O2}$ → $\\ce{O22}$ (2 + 2 × 16) = 68 g ينتج 22.4 L ؟ g ينتج 1.12 L كتلة $\\ce{H2O2}$ المنحلة = (68 × 1.12) / 22.4 = 3.4 g النسبة المئوية لنقاء فوق أكسيد الهيدروجين = 100% × 3.4 / 5 = 68%"
@@ -565,7 +562,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{3 NaOH(aq) + Al(NO3)3(aq) -> 3 NaNO3(aq) + Al(OH)3(s)}$ عدد مولات $\\ce{NaOH}$ = 0.01 × 0.25 = $2.5×10^{-3}$ mol3 mol $\\ce{NaOH}$ تعطى $\\ce{Al(OH)3}$ كتلته 27 + (3 × 16) + 3 = 78 g$2.5×10^{-3}$ mol تعطى ؟ g∴ كتلة الراسب المتكوِّن = ($2.5×10^{-3}$ × 78) / 3 = 0.065 g",
 "answer_model": "$\\ce{3 NaOH(aq) + Al(NO3)3(aq) -> 3 NaNO3(aq) + Al(OH)3(s)}$ عدد مولات $\\ce{NaOH}$ = 0.01 × 0.25 = $2.5×10^{-3}$ mol3 mol $\\ce{NaOH}$ تعطى $\\ce{Al(OH)3}$ كتلته 27 + (3 × 16) + 3 = 78 g$2.5×10^{-3}$ mol تعطى ؟ g∴ كتلة الراسب المتكوِّن = ($2.5×10^{-3}$ × 78) / 3 = 0.065 g"
@@ -594,10 +591,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -693,7 +690,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -741,7 +738,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -882,10 +879,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -930,10 +927,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -978,10 +975,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1026,10 +1023,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1074,10 +1071,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1125,7 +1122,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1173,7 +1170,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1218,10 +1215,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1269,7 +1266,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1317,7 +1314,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1337,10 +1334,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/quantitative_analysis/01.png",
-"figures": [
-"figs/ch/quantitative_analysis/01.png"
-]
+"figure": "figs/ch/quantitative_analysis/01.png"
 },
 {
 "id": "CH-L07-0024",
@@ -1414,10 +1408,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1462,10 +1456,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1510,10 +1504,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1561,7 +1555,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -1581,10 +1575,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/quantitative_analysis/02.png",
-"figures": [
-"figs/ch/quantitative_analysis/02.png"
-]
+"figure": "figs/ch/quantitative_analysis/02.png"
 },
 {
 "id": "CH-L07-0029",
@@ -1613,7 +1604,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1658,10 +1649,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1706,10 +1697,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1754,10 +1745,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1802,10 +1793,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1850,10 +1841,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1898,10 +1889,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1946,10 +1937,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1994,10 +1985,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2045,7 +2036,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (5)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (5)",
 "options": [
 {
 "k": "أ",
@@ -2090,10 +2081,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2330,10 +2321,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2378,10 +2369,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2426,10 +2417,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2474,10 +2465,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2522,10 +2513,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2570,10 +2561,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2618,10 +2609,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2762,10 +2753,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2861,7 +2852,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3050,10 +3041,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3146,10 +3137,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3242,10 +3233,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3290,10 +3281,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3338,10 +3329,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3386,10 +3377,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3434,10 +3425,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3578,10 +3569,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3674,10 +3665,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3722,10 +3713,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3770,10 +3761,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3818,10 +3809,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3914,10 +3905,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -4010,10 +4001,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -4058,10 +4049,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4106,10 +4097,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4154,10 +4145,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4298,10 +4289,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4346,10 +4337,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4394,10 +4385,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4538,10 +4529,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

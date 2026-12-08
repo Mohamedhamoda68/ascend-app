@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{Fe^{2+}(aq)}$ + $\\ce{2OH^{-}(aq)}$ → $\\ce{Fe(OH)2(s)}$ لونه أبيض مخضر.(٢) يتحول لون المركب (X) بمرور الزمن إلى اللون البني المحمر ، لتأكسده إلى $\\ce{Fe(OH)3}$",
 "answer_model": "(١) $\\ce{Fe^{2+}(aq)}$ + $\\ce{2OH^{-}(aq)}$ → $\\ce{Fe(OH)2(s)}$ لونه أبيض مخضر.(٢) يتحول لون المركب (X) بمرور الزمن إلى اللون البني المحمر ، لتأكسده إلى $\\ce{Fe(OH)3}$"
@@ -113,7 +113,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,13 +161,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) يحل الفلز (X) محل الحديد في محاليل أملاحه ، لأنه في الحماية الأنودية يتم توصيل الحديد بفلز مضحي أكثر منه نشاطًا.(٢) تقل كتلة الساق (X) بمرور الزمن لتآكلها بدلًا من ماسورة الحديد التي لا يحدث تغير في كتلتها.",
 "figure": "figs/ch/metal_corrosion/07.png",
-"figures": [
-"figs/ch/metal_corrosion/07.png"
-],
 "answer_model": "(١) يحل الفلز (X) محل الحديد في محاليل أملاحه ، لأنه في الحماية الأنودية يتم توصيل الحديد بفلز مضحي أكثر منه نشاطًا.(٢) تقل كتلة الساق (X) بمرور الزمن لتآكلها بدلًا من ماسورة الحديد التي لا يحدث تغير في كتلتها."
 },
 {
@@ -194,10 +191,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -245,13 +242,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) القطب (X) ، لأن قراءة الفولتميتر تدل على أن الشكل يُعبر عن خلية دانيال التي يعمل فيها الخارصين كأنود تنتقل منه الإلكترونات في دائرة السلك الخارجية.(٢) (أ) Zn(s) → $\\ce{Zn^{2+}(aq)}$ + 2e⁻(ب) $\\ce{Cu^{2+}(aq)}$ + 2e⁻ → Cu(s)",
 "figure": "figs/ch/metal_corrosion/08.png",
-"figures": [
-"figs/ch/metal_corrosion/08.png"
-],
 "answer_model": "(١) القطب (X) ، لأن قراءة الفولتميتر تدل على أن الشكل يُعبر عن خلية دانيال التي يعمل فيها الخارصين كأنود تنتقل منه الإلكترونات في دائرة السلك الخارجية.(٢) (أ) Zn(s) → $\\ce{Zn^{2+}(aq)}$ + 2e⁻(ب) $\\ce{Cu^{2+}(aq)}$ + 2e⁻ → Cu(s)"
 },
 {
@@ -374,10 +368,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -422,10 +416,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -493,10 +487,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/metal_corrosion/01.png",
-"figures": [
-"figs/ch/metal_corrosion/01.png"
-]
+"figure": "figs/ch/metal_corrosion/01.png"
 },
 {
 "id": "CH-L14-0009",
@@ -522,10 +513,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -570,10 +561,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -621,7 +612,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -669,7 +660,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -689,10 +680,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/metal_corrosion/02.png",
-"figures": [
-"figs/ch/metal_corrosion/02.png"
-]
+"figure": "figs/ch/metal_corrosion/02.png"
 },
 {
 "id": "CH-L14-0013",
@@ -789,10 +777,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/metal_corrosion/03.png",
-"figures": [
-"figs/ch/metal_corrosion/03.png"
-]
+"figure": "figs/ch/metal_corrosion/03.png"
 },
 {
 "id": "CH-L14-0015",
@@ -821,7 +806,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -962,10 +947,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1010,10 +995,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1058,10 +1043,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1109,7 +1094,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1157,7 +1142,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1225,10 +1210,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/metal_corrosion/04.png",
-"figures": [
-"figs/ch/metal_corrosion/04.png"
-]
+"figure": "figs/ch/metal_corrosion/04.png"
 },
 {
 "id": "CH-L14-0024",
@@ -1277,10 +1259,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/metal_corrosion/05.png",
-"figures": [
-"figs/ch/metal_corrosion/05.png"
-]
+"figure": "figs/ch/metal_corrosion/05.png"
 },
 {
 "id": "CH-L14-0025",
@@ -1329,10 +1308,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/metal_corrosion/06.png",
-"figures": [
-"figs/ch/metal_corrosion/06.png"
-]
+"figure": "figs/ch/metal_corrosion/06.png"
 }
 ]
 }

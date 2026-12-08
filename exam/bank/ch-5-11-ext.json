@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,13 +81,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) 3-إيثيل -3- ميثيل حمض الهكسانويك.(٢) 2-إيثيل حمض الهكسانويك.",
 "figure": "figs/ch/carboxylic_acids/23.png",
-"figures": [
-"figs/ch/carboxylic_acids/23.png"
-],
 "answer_model": "(١) 3-إيثيل -3- ميثيل حمض الهكسانويك.(٢) 2-إيثيل حمض الهكسانويك."
 },
 {
@@ -165,13 +162,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) 2 ، 3-ثنائى ميثيل حمض البيوتانويك.(٢) 3-نيترو حمض البنزويك (ميتا-نيترو حمض البنزويك).",
 "figure": "figs/ch/carboxylic_acids/24.png",
-"figures": [
-"figs/ch/carboxylic_acids/24.png"
-],
 "answer_model": "(١) 2 ، 3-ثنائى ميثيل حمض البيوتانويك.(٢) 3-نيترو حمض البنزويك (ميتا-نيترو حمض البنزويك)."
 },
 {
@@ -201,7 +195,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -249,7 +243,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) حلقة بنزين عليها مجموعة –$\\ce{COOH}$ وفى موضع بارا مجموعة –$\\ce{NO2}$ : p-NO₂–$\\ce{C6H4}$–$\\ce{COOH}$\n(٢) حمض الأكساليك : $\\ce{HOOC}$–$\\ce{COOH}$",
 "answer_model": "(١) حلقة بنزين عليها مجموعة –$\\ce{COOH}$ وفى موضع بارا مجموعة –$\\ce{NO2}$ : p-NO₂–$\\ce{C6H4}$–$\\ce{COOH}$\n(٢) حمض الأكساليك : $\\ce{HOOC}$–$\\ce{COOH}$"
@@ -278,10 +272,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -329,7 +323,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) الحمض هو حمض البنزويك :$\\ce{C6H5COOH}$ ⇌ $\\ce{C6H5COO^{-}}$ + H⁺Ka = $\\ce{[C6H5COO^{-}][H^{+}]}$ / $\\ce{[C6H5COOH](}$ ٢) $\\ce{C6H5COONa}$ + $\\ce{NaOH}$ → $\\ce{C6H6}$ + $\\ce{Na2CO3}$ (بالتسخين فى وجود $\\ce{CaO)}$",
 "answer_model": "(١) الحمض هو حمض البنزويك :$\\ce{C6H5COOH}$ ⇌ $\\ce{C6H5COO^{-}}$ + H⁺Ka = $\\ce{[C6H5COO^{-}][H^{+}]}$ / $\\ce{[C6H5COOH](}$ ٢) $\\ce{C6H5COONa}$ + $\\ce{NaOH}$ → $\\ce{C6H6}$ + $\\ce{Na2CO3}$ (بالتسخين فى وجود $\\ce{CaO)}$"
@@ -361,7 +355,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -409,7 +403,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "السائل (A) هو الوحيد الذى يزيل لون ماء البروم : (A) الهكسين. السائل (B) هو الوحيد الذى يتفاعل مع كربونات الصوديوم : (B) حمض الإيثانويك. السائل (C) يذوب فى الماء : (C) الإيثانول. وبالتالى السائل (D) : البنتان.",
 "answer_model": "السائل (A) هو الوحيد الذى يزيل لون ماء البروم : (A) الهكسين. السائل (B) هو الوحيد الذى يتفاعل مع كربونات الصوديوم : (B) حمض الإيثانويك. السائل (C) يذوب فى الماء : (C) الإيثانول. وبالتالى السائل (D) : البنتان."
@@ -438,10 +432,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -489,13 +483,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) سلسلة الأميدات.(٢) الملاحظة : يزول لون ماء البروم. التفسير : لاستهلاك ماء البروم فى كسر الرابطة (C=C). الصيغة البنائية للمركب الناتج : $\\ce{CH2Br}$–$\\ce{CHBr}$–$\\ce{COOH}$",
 "figure": "figs/ch/carboxylic_acids/25.png",
-"figures": [
-"figs/ch/carboxylic_acids/25.png"
-],
 "answer_model": "(١) سلسلة الأميدات.(٢) الملاحظة : يزول لون ماء البروم. التفسير : لاستهلاك ماء البروم فى كسر الرابطة (C=C). الصيغة البنائية للمركب الناتج : $\\ce{CH2Br}$–$\\ce{CHBr}$–$\\ce{COOH}$"
 },
 {
@@ -525,7 +516,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -573,7 +564,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الأكسيد هو $\\ce{V2O5}$\n(١) $\\ce{2SO2(g)}$ + $\\ce{O2(g)}$ → $\\ce{2SO3(g)}$ (فى وجود $\\ce{V2O5}$ عند 450°C)\n(٢) $\\ce{2C6H5CH3(l)}$ + $\\ce{3O2(g)}$ → $\\ce{2C6H5COOH(aq)}$ + 2H₂O(v) (فى وجود $\\ce{V2O5}$ عند 400°C)",
 "answer_model": "الأكسيد هو $\\ce{V2O5}$\n(١) $\\ce{2SO2(g)}$ + $\\ce{O2(g)}$ → $\\ce{2SO3(g)}$ (فى وجود $\\ce{V2O5}$ عند 450°C)\n(٢) $\\ce{2C6H5CH3(l)}$ + $\\ce{3O2(g)}$ → $\\ce{2C6H5COOH(aq)}$ + 2H₂O(v) (فى وجود $\\ce{V2O5}$ عند 400°C)"
@@ -605,7 +596,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -653,7 +644,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CH3COOH(aq)}$ + $\\ce{NaHCO3(s)}$ → $\\ce{CH3COONa(aq)}$ + $\\ce{H2O(l)}$ + CO₂(g)84 g من $\\ce{NaHCO3}$ تعطى 22.4 L من $\\ce{CO2}$ حجم الغاز المتصاعد = 22.4 × 17 ÷ 84 = 4.53 L",
 "answer_model": "$\\ce{CH3COOH(aq)}$ + $\\ce{NaHCO3(s)}$ → $\\ce{CH3COONa(aq)}$ + $\\ce{H2O(l)}$ + CO₂(g)84 g من $\\ce{NaHCO3}$ تعطى 22.4 L من $\\ce{CO2}$ حجم الغاز المتصاعد = 22.4 × 17 ÷ 84 = 4.53 L"
@@ -685,7 +676,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -733,7 +724,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{CH3COOH}$\n(٢) $\\ce{CH4}$",
 "answer_model": "(١) $\\ce{CH3COOH}$\n(٢) $\\ce{CH4}$"
@@ -765,7 +756,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -813,7 +804,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "الترتيب تنازليًا حسب pH : إيثوكسيد الصوديوم ثم الإيثانول ثم حمض الخليك ثم حمض الهيدروكلوريك. التفسير :$\\ce{CH3CH2ONa}$ يذوب فى الماء ويكون $\\ce{NaOH}$ قلوى قوى (pH أكبر من $\\ce{7).C2H5OH}$ محلوله متعادل (pH = $\\ce{7).CH3COOH}$ حمض ضعيف (pH أقل قليلًا من $\\ce{7).HCl}$ حمض قوى (pH تقترب من 0).",
 "answer_model": "الترتيب تنازليًا حسب pH : إيثوكسيد الصوديوم ثم الإيثانول ثم حمض الخليك ثم حمض الهيدروكلوريك. التفسير :$\\ce{CH3CH2ONa}$ يذوب فى الماء ويكون $\\ce{NaOH}$ قلوى قوى (pH أكبر من $\\ce{7).C2H5OH}$ محلوله متعادل (pH = $\\ce{7).CH3COOH}$ حمض ضعيف (pH أقل قليلًا من $\\ce{7).HCl}$ حمض قوى (pH تقترب من 0)."
@@ -845,7 +836,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -893,7 +884,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "الترتيب تنازليًا حسب قوة الحامضية : حمض البنزويك ثم حمض الأسيتيك ثم الفينول ثم الإيثانول. التفسير : الأحماض الكربوكسيلية من أكثر المواد العضوية حامضية، وحمض البنزويك حمض أروماتى له صفة حامضية أقوى من الأحماض الأليفاتية كحمض الأسيتيك، وحامضية الفينول الضعيفة أكبر من حامضية الإيثانول.",
 "answer_model": "الترتيب تنازليًا حسب قوة الحامضية : حمض البنزويك ثم حمض الأسيتيك ثم الفينول ثم الإيثانول. التفسير : الأحماض الكربوكسيلية من أكثر المواد العضوية حامضية، وحمض البنزويك حمض أروماتى له صفة حامضية أقوى من الأحماض الأليفاتية كحمض الأسيتيك، وحامضية الفينول الضعيفة أكبر من حامضية الإيثانول."
@@ -922,10 +913,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -973,7 +964,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "الترتيب تصاعديًا حسب درجة الغليان : إثير ثنائى الإيثيل ثم الإيثانول ثم حمض الإيثانويك. التفسير :$\\ce{C2H5OC2H5}$ لا يكون روابط هيدروجينية بين جزيئاته.$\\ce{C2H5OH}$ كل جزيئين منه يكونان رابطة هيدروجينية واحدة.$\\ce{CH3COOH}$ كل جزىء منه يكون رابطتين هيدروجينيتين مع الجزىء الآخر.",
 "answer_model": "الترتيب تصاعديًا حسب درجة الغليان : إثير ثنائى الإيثيل ثم الإيثانول ثم حمض الإيثانويك. التفسير :$\\ce{C2H5OC2H5}$ لا يكون روابط هيدروجينية بين جزيئاته.$\\ce{C2H5OH}$ كل جزيئين منه يكونان رابطة هيدروجينية واحدة.$\\ce{CH3COOH}$ كل جزىء منه يكون رابطتين هيدروجينيتين مع الجزىء الآخر."
@@ -1005,7 +996,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1053,7 +1044,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1101,7 +1092,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1149,7 +1140,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1197,7 +1188,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1245,7 +1236,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1293,7 +1284,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1341,7 +1332,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1389,7 +1380,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1437,7 +1428,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1485,7 +1476,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1533,7 +1524,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -1581,7 +1572,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (6)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (6)",
 "options": [
 {
 "k": "أ",
@@ -1629,7 +1620,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1677,7 +1668,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1722,10 +1713,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1773,7 +1764,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1818,10 +1809,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1866,10 +1857,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1914,10 +1905,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1965,7 +1956,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2013,7 +2004,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2109,7 +2100,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2157,7 +2148,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2202,10 +2193,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2253,7 +2244,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2321,10 +2312,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/carboxylic_acids/01.png",
-"figures": [
-"figs/ch/carboxylic_acids/01.png"
-]
+"figure": "figs/ch/carboxylic_acids/01.png"
 },
 {
 "id": "CH-L27-0041",
@@ -2353,7 +2341,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2398,10 +2386,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2446,10 +2434,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2494,10 +2482,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2517,10 +2505,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/carboxylic_acids/02.png",
-"figures": [
-"figs/ch/carboxylic_acids/02.png"
-]
+"figure": "figs/ch/carboxylic_acids/02.png"
 },
 {
 "id": "CH-L27-0045",
@@ -2546,10 +2531,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2569,10 +2554,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/carboxylic_acids/03.png",
-"figures": [
-"figs/ch/carboxylic_acids/03.png"
-]
+"figure": "figs/ch/carboxylic_acids/03.png"
 },
 {
 "id": "CH-L27-0046",
@@ -2621,10 +2603,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/carboxylic_acids/04.png",
-"figures": [
-"figs/ch/carboxylic_acids/04.png"
-]
+"figure": "figs/ch/carboxylic_acids/04.png"
 },
 {
 "id": "CH-L27-0047",
@@ -2650,10 +2629,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2721,10 +2700,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/carboxylic_acids/05.png",
-"figures": [
-"figs/ch/carboxylic_acids/05.png"
-]
+"figure": "figs/ch/carboxylic_acids/05.png"
 },
 {
 "id": "CH-L27-0049",
@@ -2753,7 +2729,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2802,7 +2778,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2850,7 +2826,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مقارنة بين حالتين",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2898,7 +2874,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2918,10 +2894,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/carboxylic_acids/07.png",
-"figures": [
-"figs/ch/carboxylic_acids/07.png"
-]
+"figure": "figs/ch/carboxylic_acids/07.png"
 },
 {
 "id": "CH-L27-0053",
@@ -2950,7 +2923,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2970,10 +2943,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/carboxylic_acids/08.png",
-"figures": [
-"figs/ch/carboxylic_acids/08.png"
-]
+"figure": "figs/ch/carboxylic_acids/08.png"
 },
 {
 "id": "CH-L27-0054",
@@ -3002,7 +2972,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3047,10 +3017,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3098,7 +3068,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3166,10 +3136,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/carboxylic_acids/09.png",
-"figures": [
-"figs/ch/carboxylic_acids/09.png"
-]
+"figure": "figs/ch/carboxylic_acids/09.png"
 },
 {
 "id": "CH-L27-0058",
@@ -3195,10 +3162,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3266,10 +3233,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/carboxylic_acids/10.png",
-"figures": [
-"figs/ch/carboxylic_acids/10.png"
-]
+"figure": "figs/ch/carboxylic_acids/10.png"
 },
 {
 "id": "CH-L27-0060",
@@ -3295,10 +3259,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3366,10 +3330,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/carboxylic_acids/11.png",
-"figures": [
-"figs/ch/carboxylic_acids/11.png"
-]
+"figure": "figs/ch/carboxylic_acids/11.png"
 },
 {
 "id": "CH-L27-0062",
@@ -3395,10 +3356,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3491,10 +3452,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3542,7 +3503,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3562,10 +3523,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/carboxylic_acids/12.png",
-"figures": [
-"figs/ch/carboxylic_acids/12.png"
-]
+"figure": "figs/ch/carboxylic_acids/12.png"
 },
 {
 "id": "CH-L27-0066",
@@ -3591,10 +3549,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3639,10 +3597,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3687,10 +3645,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3738,7 +3696,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3784,10 +3742,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3832,10 +3790,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3880,10 +3838,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3931,7 +3889,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3976,10 +3934,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4027,7 +3985,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4072,10 +4030,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4171,7 +4129,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4219,7 +4177,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4264,10 +4222,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4335,10 +4293,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/carboxylic_acids/14.png",
-"figures": [
-"figs/ch/carboxylic_acids/14.png"
-]
+"figure": "figs/ch/carboxylic_acids/14.png"
 },
 {
 "id": "CH-L27-0082",
@@ -4367,7 +4322,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4412,10 +4367,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4531,10 +4486,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/carboxylic_acids/15.png",
-"figures": [
-"figs/ch/carboxylic_acids/15.png"
-]
+"figure": "figs/ch/carboxylic_acids/15.png"
 },
 {
 "id": "CH-L27-0086",
@@ -4583,10 +4535,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/carboxylic_acids/16.png",
-"figures": [
-"figs/ch/carboxylic_acids/16.png"
-]
+"figure": "figs/ch/carboxylic_acids/16.png"
 },
 {
 "id": "CH-L27-0087",
@@ -4635,10 +4584,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/carboxylic_acids/17.png",
-"figures": [
-"figs/ch/carboxylic_acids/17.png"
-]
+"figure": "figs/ch/carboxylic_acids/17.png"
 },
 {
 "id": "CH-L27-0088",
@@ -4664,10 +4610,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4715,7 +4661,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4735,10 +4681,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/carboxylic_acids/18.png",
-"figures": [
-"figs/ch/carboxylic_acids/18.png"
-]
+"figure": "figs/ch/carboxylic_acids/18.png"
 },
 {
 "id": "CH-L27-0090",
@@ -4767,7 +4710,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4815,7 +4758,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4860,10 +4803,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4911,7 +4854,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4931,10 +4874,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/carboxylic_acids/19.png",
-"figures": [
-"figs/ch/carboxylic_acids/19.png"
-]
+"figure": "figs/ch/carboxylic_acids/19.png"
 },
 {
 "id": "CH-L27-0094",
@@ -4963,7 +4903,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4983,10 +4923,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/carboxylic_acids/20.png",
-"figures": [
-"figs/ch/carboxylic_acids/20.png"
-]
+"figure": "figs/ch/carboxylic_acids/20.png"
 },
 {
 "id": "CH-L27-0095",
@@ -5015,7 +4952,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5063,7 +5000,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5108,10 +5045,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5156,10 +5093,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5204,10 +5141,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -5252,10 +5189,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -5300,10 +5237,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5371,10 +5308,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/carboxylic_acids/21.png",
-"figures": [
-"figs/ch/carboxylic_acids/21.png"
-]
+"figure": "figs/ch/carboxylic_acids/21.png"
 },
 {
 "id": "CH-L27-0103",
@@ -5400,10 +5334,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -5448,10 +5382,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -5496,10 +5430,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5547,7 +5481,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5592,10 +5526,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -5643,7 +5577,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5691,7 +5625,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5736,10 +5670,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5787,7 +5721,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5835,7 +5769,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5883,7 +5817,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5951,10 +5885,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/carboxylic_acids/22.png",
-"figures": [
-"figs/ch/carboxylic_acids/22.png"
-]
+"figure": "figs/ch/carboxylic_acids/22.png"
 }
 ]
 }

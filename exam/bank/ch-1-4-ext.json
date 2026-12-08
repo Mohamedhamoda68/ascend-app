@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) • $\\ce{Fe2O3}$ + $\\ce{CO}$ ⟶(400 : 700°C) $\\ce{2FeO}$ + $\\ce{CO2}$• $\\ce{Fe3O4}$ + $\\ce{CO}$ ⟶(400 : 700°C) $\\ce{3FeO}$ + $\\ce{CO2}$\n(٢) • $\\ce{FeC2O4}$ ⟶(Δ، بمعزل عن الهواء) $\\ce{FeO}$ + $\\ce{CO}$ + $\\ce{CO2}$• $\\ce{FeCO3}$ ⟶(Δ) $\\ce{FeO}$ + $\\ce{CO2}$",
 "answer_model": "(١) • $\\ce{Fe2O3}$ + $\\ce{CO}$ ⟶(400 : 700°C) $\\ce{2FeO}$ + $\\ce{CO2}$• $\\ce{Fe3O4}$ + $\\ce{CO}$ ⟶(400 : 700°C) $\\ce{3FeO}$ + $\\ce{CO2}$\n(٢) • $\\ce{FeC2O4}$ ⟶(Δ، بمعزل عن الهواء) $\\ce{FeO}$ + $\\ce{CO}$ + $\\ce{CO2}$• $\\ce{FeCO3}$ ⟶(Δ) $\\ce{FeO}$ + $\\ce{CO2}$"
@@ -113,7 +113,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -133,10 +133,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/iron_properties/01.png",
-"figures": [
-"figs/ch/iron_properties/01.png"
-]
+"figure": "figs/ch/iron_properties/01.png"
 },
 {
 "id": "CH-L04-0102",
@@ -165,7 +162,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• $\\ce{2Fe(OH)3}$ ⟶(Δ > 200°C) $\\ce{Fe2O3}$ + $\\ce{3H2O}$• $\\ce{2FeSO4}$ ⟶(Δ) $\\ce{Fe2O3}$ + $\\ce{SO2}$ + $\\ce{SO3}$",
 "answer_model": "• $\\ce{2Fe(OH)3}$ ⟶(Δ > 200°C) $\\ce{Fe2O3}$ + $\\ce{3H2O}$• $\\ce{2FeSO4}$ ⟶(Δ) $\\ce{Fe2O3}$ + $\\ce{SO2}$ + $\\ce{SO3}$"
@@ -197,7 +194,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -217,10 +214,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/iron_properties/02.png",
-"figures": [
-"figs/ch/iron_properties/02.png"
-]
+"figure": "figs/ch/iron_properties/02.png"
 },
 {
 "id": "CH-L04-0103",
@@ -249,7 +243,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (12)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (12)",
 "type": "essay",
 "answer": "(١) الأكسيد (1) : $\\ce{Fe3O4}$\n(٢) المحلول (2) : $\\ce{MnSO4}$\n(٣) الأكسيد (3) : $\\ce{Mn3O4}$\n(٤) الأكسيد (4) : $\\ce{Cr2O3}$",
 "answer_model": "(١) الأكسيد (1) : $\\ce{Fe3O4}$\n(٢) المحلول (2) : $\\ce{MnSO4}$\n(٣) الأكسيد (3) : $\\ce{Mn3O4}$\n(٤) الأكسيد (4) : $\\ce{Cr2O3}$"
@@ -281,7 +275,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -329,13 +323,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "يستخدم الحديد (الفلز M) فى صناعة أدوات الجراحة.(١) يوصف هذا الأكسيد بأنه مختلط لأنه يحتوى على الحديد فى حالتى التأكسد +2 ، +3\n(٢) (أ) $\\ce{Fe3O4}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{3FeO}$ + $\\ce{H2O(}$ ب) $\\ce{2Fe3O4}$ + ½$\\ce{O2}$ ⟶(Δ) $\\ce{3Fe2O3}$",
 "figure": "figs/ch/iron_properties/21.png",
-"figures": [
-"figs/ch/iron_properties/21.png"
-],
 "answer_model": "يستخدم الحديد (الفلز M) فى صناعة أدوات الجراحة.(١) يوصف هذا الأكسيد بأنه مختلط لأنه يحتوى على الحديد فى حالتى التأكسد +2 ، +3\n(٢) (أ) $\\ce{Fe3O4}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{3FeO}$ + $\\ce{H2O(}$ ب) $\\ce{2Fe3O4}$ + ½$\\ce{O2}$ ⟶(Δ) $\\ce{3Fe2O3}$"
 },
 {
@@ -362,10 +353,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -410,10 +401,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• $\\ce{4Fe}$ + $\\ce{4S}$ ⟶(Δ) $\\ce{4FeS}$• $\\ce{4Fe}$ + $\\ce{6Cl2}$ ⟶(Δ) $\\ce{4FeCl3}$",
 "answer_model": "• $\\ce{4Fe}$ + $\\ce{4S}$ ⟶(Δ) $\\ce{4FeS}$• $\\ce{4Fe}$ + $\\ce{6Cl2}$ ⟶(Δ) $\\ce{4FeCl3}$"
@@ -442,10 +433,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -493,13 +484,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (5)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "يتفاعل الحديد Fe المسخن لدرجة الاحمرار مع الهواء مكونًا $\\ce{Fe3O4}$ (المركب 1) ويتفاعل مع الكلور مكونًا $\\ce{FeCl3}$ (المركب 2)، ويتفاعل مع حمض الهيدروكلوريك مكونًا كلوريد الحديد $\\ce{(II)}$ (المركب 3).(١) «أى نقطتين»• له خواص مغناطيسية قوية.• يتفاعل مع الأحماض المركزة الساخنة مكونًا أملاح كل من الحديد $\\ce{(II)}$ والحديد $\\ce{(III)}$ وبخار الماء.• يتأكسد عند تسخينه فى الهواء مكونًا أكسيد الحديد $\\ce{(III).(}$ ٢) (أ) $\\ce{Fe^{3+}}$ : [Ar], 3d⁵(ب) $\\ce{Fe^{2+}}$ : [Ar], 3d⁶",
 "figure": "figs/ch/iron_properties/22.png",
-"figures": [
-"figs/ch/iron_properties/22.png"
-],
 "answer_model": "يتفاعل الحديد Fe المسخن لدرجة الاحمرار مع الهواء مكونًا $\\ce{Fe3O4}$ (المركب 1) ويتفاعل مع الكلور مكونًا $\\ce{FeCl3}$ (المركب 2)، ويتفاعل مع حمض الهيدروكلوريك مكونًا كلوريد الحديد $\\ce{(II)}$ (المركب 3).(١) «أى نقطتين»• له خواص مغناطيسية قوية.• يتفاعل مع الأحماض المركزة الساخنة مكونًا أملاح كل من الحديد $\\ce{(II)}$ والحديد $\\ce{(III)}$ وبخار الماء.• يتأكسد عند تسخينه فى الهواء مكونًا أكسيد الحديد $\\ce{(III).(}$ ٢) (أ) $\\ce{Fe^{3+}}$ : [Ar], 3d⁵(ب) $\\ce{Fe^{2+}}$ : [Ar], 3d⁶"
 },
 {
@@ -529,7 +517,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -577,7 +565,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{2FeO}$ + ½$\\ce{O2}$ ⟶(Δ) $\\ce{Fe2O33Fe2O3}$ + $\\ce{CO}$ ⟶(230 : 300°C) $\\ce{2Fe3O4}$ + $\\ce{CO2}$\n(١) (أ) الأكسيد (X) : $\\ce{FeO(}$ ب) الأكسيد (Z) : $\\ce{Fe3O4}$\n(٢) لا يمكن أكسدة الأكسيد (Y)، لأن حالة تأكسد الحديد فيه +3 وهى الحالة المستقرة من حالات تأكسد الحديد فى مركباته.",
 "answer_model": "$\\ce{2FeO}$ + ½$\\ce{O2}$ ⟶(Δ) $\\ce{Fe2O33Fe2O3}$ + $\\ce{CO}$ ⟶(230 : 300°C) $\\ce{2Fe3O4}$ + $\\ce{CO2}$\n(١) (أ) الأكسيد (X) : $\\ce{FeO(}$ ب) الأكسيد (Z) : $\\ce{Fe3O4}$\n(٢) لا يمكن أكسدة الأكسيد (Y)، لأن حالة تأكسد الحديد فيه +3 وهى الحالة المستقرة من حالات تأكسد الحديد فى مركباته."
@@ -606,10 +594,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -657,7 +645,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، السؤال متعدد الأجزاء (1)",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الفلز (X) هو الحديد، وأكسيده XO هو $\\ce{FeO}$\n(١) $\\ce{3Fe}$ + $\\ce{2O2}$ ⟶(500°C) $\\ce{Fe3O4}$\n(٢) $\\ce{FeO}$ + $\\ce{2HCl}$ ⟶(dil) $\\ce{FeCl2}$ + $\\ce{H2O}$",
 "answer_model": "الفلز (X) هو الحديد، وأكسيده XO هو $\\ce{FeO}$\n(١) $\\ce{3Fe}$ + $\\ce{2O2}$ ⟶(500°C) $\\ce{Fe3O4}$\n(٢) $\\ce{FeO}$ + $\\ce{2HCl}$ ⟶(dil) $\\ce{FeCl2}$ + $\\ce{H2O}$"
@@ -737,7 +725,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (4)",
 "type": "essay",
 "answer": "المجنتيت $\\ce{Fe3O4}$ خام حديد أسود اللون (X) يتحول بالتسخين إلى الهيماتيت $\\ce{Fe2O3}$ أحمر اللون (Y)\n(١) $\\ce{2Fe3O4}$ + ½$\\ce{O2}$ ⟶(Δ) $\\ce{3Fe2O3}$ ، النسبة بين عدد مولات (Y) إلى (X) = 3 : 2\n(٢) (أ) $\\ce{3Fe2O3}$ + $\\ce{CO}$ ⟶(230 : 300°C) $\\ce{2Fe3O4}$ + $\\ce{CO2}$ (أكسيد الحديد المغناطيسى)(ب) $\\ce{Fe2O3}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{2FeO}$ + $\\ce{H2O}$ (أكسيد الحديد $\\ce{(II))}$",
 "answer_model": "المجنتيت $\\ce{Fe3O4}$ خام حديد أسود اللون (X) يتحول بالتسخين إلى الهيماتيت $\\ce{Fe2O3}$ أحمر اللون (Y)\n(١) $\\ce{2Fe3O4}$ + ½$\\ce{O2}$ ⟶(Δ) $\\ce{3Fe2O3}$ ، النسبة بين عدد مولات (Y) إلى (X) = 3 : 2\n(٢) (أ) $\\ce{3Fe2O3}$ + $\\ce{CO}$ ⟶(230 : 300°C) $\\ce{2Fe3O4}$ + $\\ce{CO2}$ (أكسيد الحديد المغناطيسى)(ب) $\\ce{Fe2O3}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{2FeO}$ + $\\ce{H2O}$ (أكسيد الحديد $\\ce{(II))}$"
@@ -769,7 +757,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -817,13 +805,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "∵ الأكسيد (2) يُختزل إلى الأكسيد (3) والذى يُختزل بدوره إلى الأكسيد (4).∴ الأكسيد (2) : $\\ce{Fe2O3}$ ، الأكسيد (3) : $\\ce{Fe3O4}$ ، الأكسيد (4) : $\\ce{FeO}$∵ الأكسيد (1) يتأكسد إلى الأكسيد (2) ويُختزل إلى الأكسيد (4).∴ الأكسيد (1) : $\\ce{Fe3O4}$\n(١) الأكسيدين : (1) ، (3).(٢) الأكسيد (2).",
 "figure": "figs/ch/iron_properties/23.png",
-"figures": [
-"figs/ch/iron_properties/23.png"
-],
 "answer_model": "∵ الأكسيد (2) يُختزل إلى الأكسيد (3) والذى يُختزل بدوره إلى الأكسيد (4).∴ الأكسيد (2) : $\\ce{Fe2O3}$ ، الأكسيد (3) : $\\ce{Fe3O4}$ ، الأكسيد (4) : $\\ce{FeO}$∵ الأكسيد (1) يتأكسد إلى الأكسيد (2) ويُختزل إلى الأكسيد (4).∴ الأكسيد (1) : $\\ce{Fe3O4}$\n(١) الأكسيدين : (1) ، (3).(٢) الأكسيد (2)."
 },
 {
@@ -853,7 +838,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -873,10 +858,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/iron_properties/03.png",
-"figures": [
-"figs/ch/iron_properties/03.png"
-]
+"figure": "figs/ch/iron_properties/03.png"
 },
 {
 "id": "CH-L04-0111",
@@ -905,13 +887,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "∵ الأكسيد (3) ينتج من اختزال الأكسيد (2) ويتأكسد بدوره إلى الأكسيد (2).∴ الأكسيد (2) : $\\ce{Fe2O3}$ ، الأكسيد (3) : $\\ce{Fe3O4}$∵ الأكسيد (2) ينتج من أكسدة الأكسيد (1).∴ الأكسيد (1) : $\\ce{FeO}$\n(١) $\\ce{Fe2O3}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{2FeO}$ + $\\ce{H2O}$\n(٢) $\\ce{4FeO}$ + $\\ce{O2}$ ⟶(Δ) $\\ce{2Fe2O3}$",
 "figure": "figs/ch/iron_properties/24.png",
-"figures": [
-"figs/ch/iron_properties/24.png"
-],
 "answer_model": "∵ الأكسيد (3) ينتج من اختزال الأكسيد (2) ويتأكسد بدوره إلى الأكسيد (2).∴ الأكسيد (2) : $\\ce{Fe2O3}$ ، الأكسيد (3) : $\\ce{Fe3O4}$∵ الأكسيد (2) ينتج من أكسدة الأكسيد (1).∴ الأكسيد (1) : $\\ce{FeO}$\n(١) $\\ce{Fe2O3}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{2FeO}$ + $\\ce{H2O}$\n(٢) $\\ce{4FeO}$ + $\\ce{O2}$ ⟶(Δ) $\\ce{2Fe2O3}$"
 },
 {
@@ -938,10 +917,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -989,13 +968,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "∵ التسخين الشديد لمركب $\\ce{FeSO4}$ يُكوِّن أكسيد الحديد $\\ce{(III)}$ ، والمركب (2) ينتج من اختزال $\\ce{Fe2O3}$ ويختزل بدوره إلى المركب (3).∴ المركب (1) : $\\ce{Fe2O3}$ ، المركب (2) : $\\ce{Fe3O4}$ ، المركب (3) : $\\ce{FeO}$\n(١) • $\\ce{2FeSO4}$ ⟶(Δ) $\\ce{Fe2O3}$ + $\\ce{SO2}$ + $\\ce{SO3}$• $\\ce{3Fe2O3}$ + $\\ce{CO}$ ⟶(230 : 300°C) $\\ce{2Fe3O4}$ + $\\ce{CO2}$\n(٢) • $\\ce{Fe3O4}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{3FeO}$ + $\\ce{H2O}$• $\\ce{FeO}$ + $\\ce{H2SO4}$ ⟶(dil) $\\ce{FeSO4}$ + $\\ce{H2O}$",
 "figure": "figs/ch/iron_properties/25.png",
-"figures": [
-"figs/ch/iron_properties/25.png"
-],
 "answer_model": "∵ التسخين الشديد لمركب $\\ce{FeSO4}$ يُكوِّن أكسيد الحديد $\\ce{(III)}$ ، والمركب (2) ينتج من اختزال $\\ce{Fe2O3}$ ويختزل بدوره إلى المركب (3).∴ المركب (1) : $\\ce{Fe2O3}$ ، المركب (2) : $\\ce{Fe3O4}$ ، المركب (3) : $\\ce{FeO}$\n(١) • $\\ce{2FeSO4}$ ⟶(Δ) $\\ce{Fe2O3}$ + $\\ce{SO2}$ + $\\ce{SO3}$• $\\ce{3Fe2O3}$ + $\\ce{CO}$ ⟶(230 : 300°C) $\\ce{2Fe3O4}$ + $\\ce{CO2}$\n(٢) • $\\ce{Fe3O4}$ + $\\ce{H2}$ ⟶(400 : 700°C) $\\ce{3FeO}$ + $\\ce{H2O}$• $\\ce{FeO}$ + $\\ce{H2SO4}$ ⟶(dil) $\\ce{FeSO4}$ + $\\ce{H2O}$"
 },
 {
@@ -1073,7 +1049,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1118,10 +1094,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1166,10 +1142,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1217,7 +1193,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1237,10 +1213,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/iron_properties/04.png",
-"figures": [
-"figs/ch/iron_properties/04.png"
-]
+"figure": "figs/ch/iron_properties/04.png"
 },
 {
 "id": "CH-L04-0018",
@@ -1269,7 +1242,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1317,7 +1290,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1339,8 +1312,7 @@
 "answer": "ب",
 "figure": "figs/ch/iron_properties/05.png",
 "figures": [
-"figs/ch/iron_properties/06.png",
-"figs/ch/iron_properties/05.png"
+"figs/ch/iron_properties/06.png"
 ]
 },
 {
@@ -1370,7 +1342,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1419,7 +1391,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1467,7 +1439,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1563,7 +1535,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1608,10 +1580,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1659,7 +1631,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1704,10 +1676,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1752,10 +1724,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1800,10 +1772,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1851,7 +1823,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1899,7 +1871,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1992,10 +1964,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2043,7 +2015,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2091,7 +2063,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2139,7 +2111,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2184,10 +2156,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2232,10 +2204,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2280,10 +2252,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2331,7 +2303,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2351,10 +2323,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/iron_properties/07.png",
-"figures": [
-"figs/ch/iron_properties/07.png"
-]
+"figure": "figs/ch/iron_properties/07.png"
 },
 {
 "id": "CH-L04-0041",
@@ -2383,7 +2352,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2429,10 +2398,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2477,10 +2446,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2548,10 +2517,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/iron_properties/09.png",
-"figures": [
-"figs/ch/iron_properties/09.png"
-]
+"figure": "figs/ch/iron_properties/09.png"
 },
 {
 "id": "CH-L04-0045",
@@ -2580,7 +2546,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2625,10 +2591,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2676,7 +2642,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2698,8 +2664,7 @@
 "answer": "ب",
 "figure": "figs/ch/iron_properties/10.png",
 "figures": [
-"figs/ch/iron_properties/18.png",
-"figs/ch/iron_properties/10.png"
+"figs/ch/iron_properties/18.png"
 ]
 },
 {
@@ -2726,10 +2691,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2774,10 +2739,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2825,7 +2790,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2845,10 +2810,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/iron_properties/11.png",
-"figures": [
-"figs/ch/iron_properties/11.png"
-]
+"figure": "figs/ch/iron_properties/11.png"
 },
 {
 "id": "CH-L04-0051",
@@ -2877,7 +2839,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2897,10 +2859,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/iron_properties/12.png",
-"figures": [
-"figs/ch/iron_properties/12.png"
-]
+"figure": "figs/ch/iron_properties/12.png"
 },
 {
 "id": "CH-L04-0052",
@@ -2926,10 +2885,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2977,7 +2936,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2997,10 +2956,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/iron_properties/13.png",
-"figures": [
-"figs/ch/iron_properties/13.png"
-]
+"figure": "figs/ch/iron_properties/13.png"
 },
 {
 "id": "CH-L04-0054",
@@ -3029,7 +2985,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3049,10 +3005,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/iron_properties/14.png",
-"figures": [
-"figs/ch/iron_properties/14.png"
-]
+"figure": "figs/ch/iron_properties/14.png"
 },
 {
 "id": "CH-L04-0055",
@@ -3078,10 +3031,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3149,10 +3102,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/iron_properties/15.png",
-"figures": [
-"figs/ch/iron_properties/15.png"
-]
+"figure": "figs/ch/iron_properties/15.png"
 },
 {
 "id": "CH-L04-0057",
@@ -3181,7 +3131,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3226,10 +3176,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3274,10 +3224,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3325,7 +3275,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3393,10 +3343,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/iron_properties/16.png",
-"figures": [
-"figs/ch/iron_properties/16.png"
-]
+"figure": "figs/ch/iron_properties/16.png"
 },
 {
 "id": "CH-L04-0062",
@@ -3422,10 +3369,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3470,10 +3417,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3518,10 +3465,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3566,10 +3513,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3614,10 +3561,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3733,10 +3680,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/iron_properties/17.png",
-"figures": [
-"figs/ch/iron_properties/17.png"
-]
+"figure": "figs/ch/iron_properties/17.png"
 },
 {
 "id": "CH-L04-0069",
@@ -3765,7 +3709,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3834,10 +3778,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/iron_properties/19.png",
-"figures": [
-"figs/ch/iron_properties/19.png"
-]
+"figure": "figs/ch/iron_properties/19.png"
 },
 {
 "id": "CH-L04-0071",
@@ -3866,7 +3807,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3886,10 +3827,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/iron_properties/20.png",
-"figures": [
-"figs/ch/iron_properties/20.png"
-]
+"figure": "figs/ch/iron_properties/20.png"
 }
 ]
 }

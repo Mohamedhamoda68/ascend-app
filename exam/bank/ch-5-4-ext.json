@@ -81,7 +81,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "بإمرار كل من الغازين فى البروم المذاب فى $\\ce{CCl4}$ : $\\ce{C4H8}$ يزيل لون البروم و $\\ce{C4H10}$ لا يغير لونه (تفاعل إضافة - هلجنة). أو بإمرارهما فى محلول $\\ce{KMnO4}$ البنفسجى فى وسط قلوى : $\\ce{C4H8}$ يزيل لونه و $\\ce{C4H10}$ لا يغيره (تفاعل أكسدة).",
 "answer_model": "بإمرار كل من الغازين فى البروم المذاب فى $\\ce{CCl4}$ : $\\ce{C4H8}$ يزيل لون البروم و $\\ce{C4H10}$ لا يغير لونه (تفاعل إضافة - هلجنة). أو بإمرارهما فى محلول $\\ce{KMnO4}$ البنفسجى فى وسط قلوى : $\\ce{C4H8}$ يزيل لونه و $\\ce{C4H10}$ لا يغيره (تفاعل أكسدة)."
@@ -113,7 +113,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -161,7 +161,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "البوليمر هو البولى إيثيلين، فالمونومر (X) هو الإيثيلين.(١) $\\ce{C2H4}$ + $\\ce{H2O}$ → $\\ce{C2H5OH}$ (فى وجود $\\ce{H2SO4}$ عند 110°C)\n(٢) $\\ce{C2H4}$ + $\\ce{H2O}$ + [O] → $\\ce{HOCH2}$–$\\ce{CH2OH}$ $\\ce{(KMnO4}$ فى وسط قلوى)",
 "answer_model": "البوليمر هو البولى إيثيلين، فالمونومر (X) هو الإيثيلين.(١) $\\ce{C2H4}$ + $\\ce{H2O}$ → $\\ce{C2H5OH}$ (فى وجود $\\ce{H2SO4}$ عند 110°C)\n(٢) $\\ce{C2H4}$ + $\\ce{H2O}$ + [O] → $\\ce{HOCH2}$–$\\ce{CH2OH}$ $\\ce{(KMnO4}$ فى وسط قلوى)"
@@ -193,7 +193,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -241,13 +241,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) 2- بنتين.(٢) هيدروكربون ← أليفاتى ← مفتوح السلسلة ← غير مشبع ← ألكين.",
 "figure": "figs/ch/alkenes/24.png",
-"figures": [
-"figs/ch/alkenes/24.png"
-],
 "answer_model": "(١) 2- بنتين.(٢) هيدروكربون ← أليفاتى ← مفتوح السلسلة ← غير مشبع ← ألكين."
 },
 {
@@ -325,7 +322,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) لأنه بوليمر قوى.(٢) لأنه غير قابل للصدأ.",
 "answer_model": "(١) لأنه بوليمر قوى.(٢) لأنه غير قابل للصدأ."
@@ -354,10 +351,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -405,7 +402,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مقارنة بين حالتين وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) البلمرة بالإضافة : نوع واحد من المونومرات غير المشبعة ، البلمرة بالتكاثف : نوعين مختلفين من المونومرات.(٢) البلمرة بالإضافة : كتلة البوليمر الناتج تساوى كتلة المونومرات ، البلمرة بالتكاثف : كتلة البوليمر الناتج أقل من كتلة المونومرات.",
 "answer_model": "(١) البلمرة بالإضافة : نوع واحد من المونومرات غير المشبعة ، البلمرة بالتكاثف : نوعين مختلفين من المونومرات.(٢) البلمرة بالإضافة : كتلة البوليمر الناتج تساوى كتلة المونومرات ، البلمرة بالتكاثف : كتلة البوليمر الناتج أقل من كتلة المونومرات."
@@ -434,10 +431,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -485,7 +482,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) 2- هكسين : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$\n(٢) 4- كلورو -1- بيوتين : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2Cl}$",
 "answer_model": "(١) 2- هكسين : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$\n(٢) 4- كلورو -1- بيوتين : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2Cl}$"
@@ -514,10 +511,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -565,7 +562,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) المركب (1) (كتلته أكبر) : $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$\n(٢) المركب (2) : 3 مجموعات ميثيل.",
 "answer_model": "(١) المركب (1) (كتلته أكبر) : $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$\n(٢) المركب (2) : 3 مجموعات ميثيل."
@@ -597,7 +594,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -646,7 +643,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) أيزومران : 1- بنتين و 2- بنتين.(٢) 3 أيزومرات : 2- ميثيل -1- بيوتين ، 3- ميثيل -1- بيوتين ، 2- ميثيل -2- بيوتين.",
 "answer_model": "(١) أيزومران : 1- بنتين و 2- بنتين.(٢) 3 أيزومرات : 2- ميثيل -1- بيوتين ، 3- ميثيل -1- بيوتين ، 2- ميثيل -2- بيوتين."
@@ -678,7 +675,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -726,7 +723,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{C2H5OH}$ → $\\ce{C2H4}$ + $\\ce{H2O}$ (حمض $\\ce{H2SO4}$ المركز عند 180°$\\ce{C)C2H4}$ + $\\ce{Br2}$ → $\\ce{BrCH2}$–$\\ce{CH2Br}$ (فى $\\ce{CCl4)}$",
 "answer_model": "$\\ce{C2H5OH}$ → $\\ce{C2H4}$ + $\\ce{H2O}$ (حمض $\\ce{H2SO4}$ المركز عند 180°$\\ce{C)C2H4}$ + $\\ce{Br2}$ → $\\ce{BrCH2}$–$\\ce{CH2Br}$ (فى $\\ce{CCl4)}$"
@@ -758,7 +755,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -806,7 +803,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{H3C}$–$\\ce{CH}$=$\\ce{C(CH3)2}$ + $\\ce{HCl}$ → $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CCl(CH3)2}$ اسمه : 2- كلورو -2- ميثيل بيوتان.",
 "answer_model": "$\\ce{H3C}$–$\\ce{CH}$=$\\ce{C(CH3)2}$ + $\\ce{HCl}$ → $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CCl(CH3)2}$ اسمه : 2- كلورو -2- ميثيل بيوتان."
@@ -838,7 +835,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -886,7 +883,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل ومقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) الهكسان العادى : ألكان ، 2- هكسين : ألكين.(٢) الهكسان العادى : Cₙ$\\ce{H2}$ₙ₊₂ ، 2- هكسين : Cₙ$\\ce{H2}$ₙ",
 "answer_model": "(١) الهكسان العادى : ألكان ، 2- هكسين : ألكين.(٢) الهكسان العادى : Cₙ$\\ce{H2}$ₙ₊₂ ، 2- هكسين : Cₙ$\\ce{H2}$ₙ"
@@ -938,10 +935,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkenes/02.png",
-"figures": [
-"figs/ch/alkenes/02.png"
-]
+"figure": "figs/ch/alkenes/02.png"
 },
 {
 "id": "CH-L20-0013",
@@ -990,10 +984,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkenes/03.png",
-"figures": [
-"figs/ch/alkenes/03.png"
-]
+"figure": "figs/ch/alkenes/03.png"
 },
 {
 "id": "CH-L20-0014",
@@ -1022,7 +1013,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1070,7 +1061,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1118,7 +1109,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1163,10 +1154,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1211,10 +1202,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1262,7 +1253,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1330,10 +1321,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkenes/04.png",
-"figures": [
-"figs/ch/alkenes/04.png"
-]
+"figure": "figs/ch/alkenes/04.png"
 },
 {
 "id": "CH-L20-0021",
@@ -1359,10 +1347,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1430,10 +1418,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/alkenes/05.png",
-"figures": [
-"figs/ch/alkenes/05.png"
-]
+"figure": "figs/ch/alkenes/05.png"
 },
 {
 "id": "CH-L20-0023",
@@ -1462,7 +1447,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1510,7 +1495,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1558,7 +1543,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1626,10 +1611,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkenes/06.png",
-"figures": [
-"figs/ch/alkenes/06.png"
-]
+"figure": "figs/ch/alkenes/06.png"
 },
 {
 "id": "CH-L20-0027",
@@ -1655,10 +1637,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1703,10 +1685,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1751,10 +1733,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1802,7 +1784,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1847,10 +1829,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1895,10 +1877,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1943,10 +1925,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2014,10 +1996,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkenes/07.png",
-"figures": [
-"figs/ch/alkenes/07.png"
-]
+"figure": "figs/ch/alkenes/07.png"
 },
 {
 "id": "CH-L20-0035",
@@ -2046,7 +2025,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2066,10 +2045,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkenes/08.png",
-"figures": [
-"figs/ch/alkenes/08.png"
-]
+"figure": "figs/ch/alkenes/08.png"
 },
 {
 "id": "CH-L20-0036",
@@ -2098,7 +2074,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2143,10 +2119,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2191,10 +2167,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2239,10 +2215,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2338,7 +2314,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2358,10 +2334,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/alkenes/09.png",
-"figures": [
-"figs/ch/alkenes/09.png"
-]
+"figure": "figs/ch/alkenes/09.png"
 },
 {
 "id": "CH-L20-0042",
@@ -2390,7 +2363,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2458,10 +2431,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkenes/10.png",
-"figures": [
-"figs/ch/alkenes/10.png"
-]
+"figure": "figs/ch/alkenes/10.png"
 },
 {
 "id": "CH-L20-0044",
@@ -2490,7 +2460,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2538,7 +2508,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2583,10 +2553,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2634,7 +2604,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2682,7 +2652,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2727,10 +2697,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2798,10 +2768,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkenes/11.png",
-"figures": [
-"figs/ch/alkenes/11.png"
-]
+"figure": "figs/ch/alkenes/11.png"
 },
 {
 "id": "CH-L20-0051",
@@ -2830,7 +2797,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2875,10 +2842,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2923,10 +2890,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2971,10 +2938,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3019,10 +2986,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3067,10 +3034,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3118,7 +3085,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3166,7 +3133,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3214,7 +3181,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3282,10 +3249,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/alkenes/12.png",
-"figures": [
-"figs/ch/alkenes/12.png"
-]
+"figure": "figs/ch/alkenes/12.png"
 },
 {
 "id": "CH-L20-0061",
@@ -3362,7 +3326,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3410,7 +3374,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3455,10 +3419,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3503,10 +3467,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3554,7 +3518,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3602,7 +3566,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3650,7 +3614,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3698,7 +3662,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3746,7 +3710,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3791,10 +3755,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3842,7 +3806,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3938,7 +3902,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3986,7 +3950,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4054,10 +4018,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkenes/13.png",
-"figures": [
-"figs/ch/alkenes/13.png"
-]
+"figure": "figs/ch/alkenes/13.png"
 },
 {
 "id": "CH-L20-0077",
@@ -4083,10 +4044,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4134,7 +4095,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -4154,10 +4115,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkenes/14.png",
-"figures": [
-"figs/ch/alkenes/14.png"
-]
+"figure": "figs/ch/alkenes/14.png"
 },
 {
 "id": "CH-L20-0079",
@@ -4183,10 +4141,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4234,7 +4192,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4282,7 +4240,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -4330,7 +4288,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4378,7 +4336,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4423,10 +4381,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4474,7 +4432,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4542,10 +4500,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkenes/15.png",
-"figures": [
-"figs/ch/alkenes/15.png"
-]
+"figure": "figs/ch/alkenes/15.png"
 },
 {
 "id": "CH-L20-0087",
@@ -4594,10 +4549,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkenes/16.png",
-"figures": [
-"figs/ch/alkenes/16.png"
-]
+"figure": "figs/ch/alkenes/16.png"
 },
 {
 "id": "CH-L20-0088",
@@ -4626,7 +4578,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4674,7 +4626,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4742,10 +4694,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/alkenes/17.png",
-"figures": [
-"figs/ch/alkenes/17.png"
-]
+"figure": "figs/ch/alkenes/17.png"
 },
 {
 "id": "CH-L20-0091",
@@ -4794,10 +4743,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkenes/18.png",
-"figures": [
-"figs/ch/alkenes/18.png"
-]
+"figure": "figs/ch/alkenes/18.png"
 },
 {
 "id": "CH-L20-0092",
@@ -4823,10 +4769,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -4846,10 +4792,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkenes/19.png",
-"figures": [
-"figs/ch/alkenes/19.png"
-]
+"figure": "figs/ch/alkenes/19.png"
 },
 {
 "id": "CH-L20-0093",
@@ -4875,10 +4818,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4923,10 +4866,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4994,10 +4937,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkenes/20.png",
-"figures": [
-"figs/ch/alkenes/20.png"
-]
+"figure": "figs/ch/alkenes/20.png"
 },
 {
 "id": "CH-L20-0096",
@@ -5046,10 +4986,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/alkenes/21.png",
-"figures": [
-"figs/ch/alkenes/21.png"
-]
+"figure": "figs/ch/alkenes/21.png"
 },
 {
 "id": "CH-L20-0097",
@@ -5098,10 +5035,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkenes/22.png",
-"figures": [
-"figs/ch/alkenes/22.png"
-]
+"figure": "figs/ch/alkenes/22.png"
 },
 {
 "id": "CH-L20-0098",
@@ -5127,10 +5061,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -5198,10 +5132,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkenes/23.png",
-"figures": [
-"figs/ch/alkenes/23.png"
-]
+"figure": "figs/ch/alkenes/23.png"
 },
 {
 "id": "CH-L20-0100",
@@ -5230,7 +5161,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",

@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) المركب (X) : $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) المركب (Y) هو البروباين، ولا يزول لون البروم الأحمر (تقل درجة اللون) لبقاء 1 mol منه بدون تفاعل بعد استهلاك 2 mol فى كسر الرابطتين باى.",
 "answer_model": "(١) المركب (X) : $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) المركب (Y) هو البروباين، ولا يزول لون البروم الأحمر (تقل درجة اللون) لبقاء 1 mol منه بدون تفاعل بعد استهلاك 2 mol فى كسر الرابطتين باى."
@@ -110,10 +110,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -161,13 +161,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) 3-برومو-1-بيوتاين.(٢) 2 ، 2-ثنائى ميثيل-3-هكساين.",
 "figure": "figs/ch/alkynes/09.png",
-"figures": [
-"figs/ch/alkynes/09.png"
-],
 "answer_model": "(١) 3-برومو-1-بيوتاين.(٢) 2 ، 2-ثنائى ميثيل-3-هكساين."
 },
 {
@@ -217,10 +214,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkynes/01.png",
-"figures": [
-"figs/ch/alkynes/01.png"
-]
+"figure": "figs/ch/alkynes/01.png"
 },
 {
 "id": "CH-L21-0082",
@@ -249,7 +243,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بنتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH2}$–$\\ce{CH3}$ (2-بنتاين) ، $\\ce{HC}$≡C–$\\ce{CH(CH3)}$–$\\ce{CH3}$ (3-ميثيل-1-بيوتاين).",
 "answer_model": "(١) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بنتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH2}$–$\\ce{CH3}$ (2-بنتاين) ، $\\ce{HC}$≡C–$\\ce{CH(CH3)}$–$\\ce{CH3}$ (3-ميثيل-1-بيوتاين)."
@@ -281,7 +275,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -329,7 +323,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) لأن ترقيم السلسلة الكربونية لم يبدأ من الطرف الأقرب للرابطة الثلاثية.(٢) 2-هكساين.",
 "answer_model": "(١) لأن ترقيم السلسلة الكربونية لم يبدأ من الطرف الأقرب للرابطة الثلاثية.(٢) 2-هكساين."
@@ -361,7 +355,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -409,13 +403,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) المنحنى (X) : الألكاينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ₋₂\n(٢) المنحنى (Y) : الألكينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ",
 "figure": "figs/ch/alkynes/10.png",
-"figures": [
-"figs/ch/alkynes/10.png"
-],
 "answer_model": "(١) المنحنى (X) : الألكاينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ₋₂\n(٢) المنحنى (Y) : الألكينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ"
 },
 {
@@ -445,7 +436,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -493,7 +484,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) القانون العام للألكاينات Cₙ$\\ce{H2}$ₙ₋₂12n + 2n − 2 = 5414n = 56 ، n = 4 الصيغة الجزيئية : $\\ce{C4H6}$\n(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$",
 "answer_model": "(١) القانون العام للألكاينات Cₙ$\\ce{H2}$ₙ₋₂12n + 2n − 2 = 5414n = 56 ، n = 4 الصيغة الجزيئية : $\\ce{C4H6}$\n(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$"
@@ -545,10 +536,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkynes/02.png",
-"figures": [
-"figs/ch/alkynes/02.png"
-]
+"figure": "figs/ch/alkynes/02.png"
 },
 {
 "id": "CH-L21-0086",
@@ -577,7 +565,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{HC}$≡$\\ce{CH}$ + $\\ce{2HCl}$ → $\\ce{CH3}$–$\\ce{CHCl2CH3}$–$\\ce{CHCl2}$ + $\\ce{4Cl2}$ → $\\ce{(UV)}$ $\\ce{CCl3}$–$\\ce{CCl3}$ + $\\ce{4HCl}$",
 "answer_model": "$\\ce{HC}$≡$\\ce{CH}$ + $\\ce{2HCl}$ → $\\ce{CH3}$–$\\ce{CHCl2CH3}$–$\\ce{CHCl2}$ + $\\ce{4Cl2}$ → $\\ce{(UV)}$ $\\ce{CCl3}$–$\\ce{CCl3}$ + $\\ce{4HCl}$"
@@ -609,7 +597,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -657,7 +645,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CaC2(s)}$ + $\\ce{2H2O(l)}$ → $\\ce{C2H2(g)}$ + Ca(OH)₂(aq)C₂H₂(g) + $\\ce{2H2(g)}$ → (Ni) $\\ce{C2H6(g)}$",
 "answer_model": "$\\ce{CaC2(s)}$ + $\\ce{2H2O(l)}$ → $\\ce{C2H2(g)}$ + Ca(OH)₂(aq)C₂H₂(g) + $\\ce{2H2(g)}$ → (Ni) $\\ce{C2H6(g)}$"
@@ -709,10 +697,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkynes/03.png",
-"figures": [
-"figs/ch/alkynes/03.png"
-]
+"figure": "figs/ch/alkynes/03.png"
 },
 {
 "id": "CH-L21-0088",
@@ -741,7 +726,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{2CH4(g)}$ → (1500°C ثم تبريد سريع) $\\ce{C2H2(g)}$ + 3H₂(g)C₂H₂(g) + $\\ce{H2O(l)}$ → $\\ce{(H2SO4}$ 40% / $\\ce{HgSO4}$ / 60°C) $\\ce{CH3CHO(l)}$",
 "answer_model": "$\\ce{2CH4(g)}$ → (1500°C ثم تبريد سريع) $\\ce{C2H2(g)}$ + 3H₂(g)C₂H₂(g) + $\\ce{H2O(l)}$ → $\\ce{(H2SO4}$ 40% / $\\ce{HgSO4}$ / 60°C) $\\ce{CH3CHO(l)}$"
@@ -773,7 +758,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -821,7 +806,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) 2 mol\n(٢) 2 ، 2-ثنائى بروموبيوتان.",
 "answer_model": "(١) 2 mol\n(٢) 2 ، 2-ثنائى بروموبيوتان."
@@ -853,7 +838,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -901,7 +886,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) 7 روابط سيجما ، 3 روابط باى.(٢) 2 mol",
 "answer_model": "(١) 7 روابط سيجما ، 3 روابط باى.(٢) 2 mol"
@@ -933,7 +918,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -981,13 +966,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) (أ) المركب (A) : $\\ce{CH3}$–$\\ce{CHI2}$ (1 ، 1-ثنائى يودوإيثان).(ب) المركب (B) : $\\ce{CH3}$–$\\ce{CHO}$ (الإيثانال).(٢) (أ) الخطوة (1) : $\\ce{H2SO4}$ (40%) / $\\ce{HgSO4}$ / 60°C(ب) الخطوة (2) : محلول برمنجنات البوتاسيوم المحمض.",
 "figure": "figs/ch/alkynes/11.png",
-"figures": [
-"figs/ch/alkynes/11.png"
-],
 "answer_model": "(١) (أ) المركب (A) : $\\ce{CH3}$–$\\ce{CHI2}$ (1 ، 1-ثنائى يودوإيثان).(ب) المركب (B) : $\\ce{CH3}$–$\\ce{CHO}$ (الإيثانال).(٢) (أ) الخطوة (1) : $\\ce{H2SO4}$ (40%) / $\\ce{HgSO4}$ / 60°C(ب) الخطوة (2) : محلول برمنجنات البوتاسيوم المحمض."
 },
 {
@@ -1017,7 +999,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1062,10 +1044,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1113,7 +1095,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1161,7 +1143,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1209,7 +1191,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1257,7 +1239,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1302,10 +1284,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1398,10 +1380,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1449,7 +1431,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1469,10 +1451,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkynes/04.png",
-"figures": [
-"figs/ch/alkynes/04.png"
-]
+"figure": "figs/ch/alkynes/04.png"
 },
 {
 "id": "CH-L21-0023",
@@ -1501,7 +1480,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1521,10 +1500,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/alkynes/05.png",
-"figures": [
-"figs/ch/alkynes/05.png"
-]
+"figure": "figs/ch/alkynes/05.png"
 },
 {
 "id": "CH-L21-0024",
@@ -1553,7 +1529,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1601,7 +1577,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1649,7 +1625,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1694,10 +1670,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1742,10 +1718,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1838,10 +1814,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1886,10 +1862,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1937,7 +1913,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2033,7 +2009,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2081,7 +2057,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2126,10 +2102,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2225,7 +2201,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -2270,10 +2246,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2318,10 +2294,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2366,10 +2342,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2414,10 +2390,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2462,10 +2438,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2510,10 +2486,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2558,10 +2534,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2606,10 +2582,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2654,10 +2630,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2702,10 +2678,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2773,10 +2749,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkynes/06.png",
-"figures": [
-"figs/ch/alkynes/06.png"
-]
+"figure": "figs/ch/alkynes/06.png"
 },
 {
 "id": "CH-L21-0050",
@@ -2805,7 +2778,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2825,10 +2798,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/alkynes/07.png",
-"figures": [
-"figs/ch/alkynes/07.png"
-]
+"figure": "figs/ch/alkynes/07.png"
 },
 {
 "id": "CH-L21-0051",
@@ -2857,7 +2827,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2877,10 +2847,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/alkynes/08.png",
-"figures": [
-"figs/ch/alkynes/08.png"
-]
+"figure": "figs/ch/alkynes/08.png"
 },
 {
 "id": "CH-L21-0052",
@@ -2909,7 +2876,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2957,7 +2924,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3005,7 +2972,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3050,10 +3017,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3101,7 +3068,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3146,10 +3113,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

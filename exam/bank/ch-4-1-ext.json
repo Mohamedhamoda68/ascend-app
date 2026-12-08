@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) لا يعتبر من تفاعلات الأكسدة والاختزال، لعدم تغير عدد تأكسد كل من Zn ، S ، O ، H في المتفاعلات والنواتج.(٢) يتحول لون المحلول من البرتقالي إلى الأخضر.",
 "answer_model": "(١) لا يعتبر من تفاعلات الأكسدة والاختزال، لعدم تغير عدد تأكسد كل من Zn ، S ، O ، H في المتفاعلات والنواتج.(٢) يتحول لون المحلول من البرتقالي إلى الأخضر."
@@ -113,7 +113,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,13 +161,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (4)",
 "type": "essay",
 "answer": "(١) تفاعل تام، لخروج غاز $\\ce{H2}$ الناتج من حيز إناء التفاعل المفتوح.(٢) • تغير لون محلول كبريتات النحاس $\\ce{(II)}$ من الأزرق إلى عديم اللون.• ترسب طبقة من النحاس على سطح لوح الخارصين.",
 "figure": "figs/ch/galvanic_cells/15.png",
-"figures": [
-"figs/ch/galvanic_cells/15.png"
-],
 "answer_model": "(١) تفاعل تام، لخروج غاز $\\ce{H2}$ الناتج من حيز إناء التفاعل المفتوح.(٢) • تغير لون محلول كبريتات النحاس $\\ce{(II)}$ من الأزرق إلى عديم اللون.• ترسب طبقة من النحاس على سطح لوح الخارصين."
 },
 {
@@ -197,7 +194,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -245,7 +242,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) Ni(s) + $\\ce{2Ag^{+}(aq)}$ → $\\ce{Ni^{2+}(aq)}$ + $\\ce{2Ag(s)}$ لأن Ni يسبق Ag في سلسلة الجهود الكهروكيميائية (جهد أكسدة Ni أكبر من جهد أكسدة Ag) فقطب Ni يمثل الأنود وقطب Ag يمثل الكاثود.(٢) emf = 0.23 – (–0.8) = 1.03 V",
 "answer_model": "(١) Ni(s) + $\\ce{2Ag^{+}(aq)}$ → $\\ce{Ni^{2+}(aq)}$ + $\\ce{2Ag(s)}$ لأن Ni يسبق Ag في سلسلة الجهود الكهروكيميائية (جهد أكسدة Ni أكبر من جهد أكسدة Ag) فقطب Ni يمثل الأنود وقطب Ag يمثل الكاثود.(٢) emf = 0.23 – (–0.8) = 1.03 V"
@@ -274,10 +271,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -325,7 +322,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) أيونات $\\ce{Cu^{2+}}$ ، لأن العامل المؤكسد تحدث له عملية اختزال.(٢) emf = 0 + 0.34 = 0.34 V",
 "answer_model": "(١) أيونات $\\ce{Cu^{2+}}$ ، لأن العامل المؤكسد تحدث له عملية اختزال.(٢) emf = 0 + 0.34 = 0.34 V"
@@ -354,10 +351,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -405,7 +402,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) emf = 0.7 – (–0.4) = 1.1 V\n(٢) 2A(s) + $\\ce{B^{2+}(aq)}$ → 2A⁺(aq) + B(s)",
 "answer_model": "(١) emf = 0.7 – (–0.4) = 1.1 V\n(٢) 2A(s) + $\\ce{B^{2+}(aq)}$ → 2A⁺(aq) + B(s)"
@@ -434,10 +431,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -485,7 +482,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "يتضح من معادلة التفاعل حدوث اختزال لأيونات A⁴⁺ وأكسدة لأيونات B²⁺.emf = 0.01 – 0.77 = –0.76 V∴ التفاعل الحادث غير تلقائي، لأن قيمة emf بإشارة سالبة.",
 "answer_model": "يتضح من معادلة التفاعل حدوث اختزال لأيونات A⁴⁺ وأكسدة لأيونات B²⁺.emf = 0.01 – 0.77 = –0.76 V∴ التفاعل الحادث غير تلقائي، لأن قيمة emf بإشارة سالبة."
@@ -514,10 +511,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -565,13 +562,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) يقوم الماغنسيوم في هذه الخلية بدور الأنود، لأن جهد أكسدة قطب الماغنسيوم أكبر من جهد أكسدة قطب الهيدروجين القياسي.(٢) • يتغير اتجاه مرور الإلكترونات في السلك الخارجي.• تتغير قراءة الفولتميتر (تقل قيمة emf).",
 "figure": "figs/ch/galvanic_cells/16.png",
-"figures": [
-"figs/ch/galvanic_cells/16.png"
-],
 "answer_model": "(١) يقوم الماغنسيوم في هذه الخلية بدور الأنود، لأن جهد أكسدة قطب الماغنسيوم أكبر من جهد أكسدة قطب الهيدروجين القياسي.(٢) • يتغير اتجاه مرور الإلكترونات في السلك الخارجي.• تتغير قراءة الفولتميتر (تقل قيمة emf)."
 },
 {
@@ -598,10 +592,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -649,13 +643,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) (أ) الاتجاه (1). (ب) الاتجاه (3). لأن جهد أكسدة الكادميوم أكبر من جهد أكسدة النحاس، فالكادميوم يعمل كأنود والنحاس ككاثود.(٢) Cd(s) + $\\ce{Cu^{2+}(aq)}$ → $\\ce{Cd^{2+}(aq)}$ + Cu(s)",
 "figure": "figs/ch/galvanic_cells/17.png",
-"figures": [
-"figs/ch/galvanic_cells/17.png"
-],
 "answer_model": "(١) (أ) الاتجاه (1). (ب) الاتجاه (3). لأن جهد أكسدة الكادميوم أكبر من جهد أكسدة النحاس، فالكادميوم يعمل كأنود والنحاس ككاثود.(٢) Cd(s) + $\\ce{Cu^{2+}(aq)}$ → $\\ce{Cd^{2+}(aq)}$ + Cu(s)"
 },
 {
@@ -685,7 +676,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -733,7 +724,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• القطب (1) : فضة. • القطب (2) : ألومنيوم. • المحلول (3) : $\\ce{AgNO3}$• قراءة الفولتميتر : E_cell = 1.67 – (–0.8) = 2.47 V",
 "figure": "figs/ch/galvanic_cells/18.png",
@@ -766,7 +757,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -811,10 +802,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "لأن الفلزات ذات جهود الأكسدة الأكبر تحل محل الفلزات الأقل منها في جهود الأكسدة في محاليل أملاحها. ترتيب الفلزات : (B) < (C) < (E) < (A) < (D)",
 "answer_model": "لأن الفلزات ذات جهود الأكسدة الأكبر تحل محل الفلزات الأقل منها في جهود الأكسدة في محاليل أملاحها. ترتيب الفلزات : (B) < (C) < (E) < (A) < (D)"
@@ -843,10 +834,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -894,13 +885,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) (أ) يتآكل الساق (X) لتأكسد ذراته.(ب) تقل درجة لون محلول أيونات $\\ce{Cu^{2+}}$ الأزرق تدريجيًا حتى يصبح عديم اللون، لإحلال أيونات الفلز (X) محل أيوناته.(٢) النحاس < الفلز (X) < الفلز (Z) < الفلز (Y)",
 "figure": "figs/ch/galvanic_cells/19.png",
-"figures": [
-"figs/ch/galvanic_cells/19.png"
-],
 "answer_model": "(١) (أ) يتآكل الساق (X) لتأكسد ذراته.(ب) تقل درجة لون محلول أيونات $\\ce{Cu^{2+}}$ الأزرق تدريجيًا حتى يصبح عديم اللون، لإحلال أيونات الفلز (X) محل أيوناته.(٢) النحاس < الفلز (X) < الفلز (Z) < الفلز (Y)"
 },
 {
@@ -927,10 +915,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -978,13 +966,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "ترتيب الفلزات حسب نشاطها الكيميائي : R > P > Q• في الخلية المكونة من فلزي (P) ، (R) يقوم الفلز (P) بدور الكاثود، لأن جهد أكسدة الفلز (P) أقل من جهد أكسدة الفلز (R).• في الخلية المكونة من فلزي (P) ، (Q) يقوم الفلز (P) بدور الأنود، لأن جهد أكسدة الفلز (P) أكبر من جهد أكسدة الفلز (Q).",
 "figure": "figs/ch/galvanic_cells/20.png",
-"figures": [
-"figs/ch/galvanic_cells/20.png"
-],
 "answer_model": "ترتيب الفلزات حسب نشاطها الكيميائي : R > P > Q• في الخلية المكونة من فلزي (P) ، (R) يقوم الفلز (P) بدور الكاثود، لأن جهد أكسدة الفلز (P) أقل من جهد أكسدة الفلز (R).• في الخلية المكونة من فلزي (P) ، (Q) يقوم الفلز (P) بدور الأنود، لأن جهد أكسدة الفلز (P) أكبر من جهد أكسدة الفلز (Q)."
 },
 {
@@ -1011,10 +996,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1062,13 +1047,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• المنحنى (3) يعبر عن فلز النحاس، لأن النحاس لا يتفاعل مع حمض الهيدروكلوريك المخفف.• المنحنى (1) يعبر عن الماغنسيوم، المنحنى (2) يعبر عن الحديد، لأن جهد أكسدة الماغنسيوم أكبر من جهد أكسدة الحديد، وبالتالي يكون معدل تفاعل الماغنسيوم مع الحمض أكبر من معدل تفاعل الحديد معه.",
 "figure": "figs/ch/galvanic_cells/21.png",
-"figures": [
-"figs/ch/galvanic_cells/21.png"
-],
 "answer_model": "• المنحنى (3) يعبر عن فلز النحاس، لأن النحاس لا يتفاعل مع حمض الهيدروكلوريك المخفف.• المنحنى (1) يعبر عن الماغنسيوم، المنحنى (2) يعبر عن الحديد، لأن جهد أكسدة الماغنسيوم أكبر من جهد أكسدة الحديد، وبالتالي يكون معدل تفاعل الماغنسيوم مع الحمض أكبر من معدل تفاعل الحديد معه."
 },
 {
@@ -1095,10 +1077,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1143,10 +1125,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1214,10 +1196,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/galvanic_cells/01.png",
-"figures": [
-"figs/ch/galvanic_cells/01.png"
-]
+"figure": "figs/ch/galvanic_cells/01.png"
 },
 {
 "id": "CH-L12-0017",
@@ -1243,10 +1222,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1291,10 +1270,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1339,10 +1318,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1387,10 +1366,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1438,7 +1417,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1506,10 +1485,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/galvanic_cells/02.png",
-"figures": [
-"figs/ch/galvanic_cells/02.png"
-]
+"figure": "figs/ch/galvanic_cells/02.png"
 },
 {
 "id": "CH-L12-0023",
@@ -1535,10 +1511,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1583,10 +1559,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1634,7 +1610,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1702,10 +1678,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/galvanic_cells/03.png",
-"figures": [
-"figs/ch/galvanic_cells/03.png"
-]
+"figure": "figs/ch/galvanic_cells/03.png"
 },
 {
 "id": "CH-L12-0027",
@@ -1734,7 +1707,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1754,10 +1727,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/galvanic_cells/04.png",
-"figures": [
-"figs/ch/galvanic_cells/04.png"
-]
+"figure": "figs/ch/galvanic_cells/04.png"
 },
 {
 "id": "CH-L12-0028",
@@ -1806,10 +1776,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/galvanic_cells/05.png",
-"figures": [
-"figs/ch/galvanic_cells/05.png"
-]
+"figure": "figs/ch/galvanic_cells/05.png"
 },
 {
 "id": "CH-L12-0029",
@@ -1858,10 +1825,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/galvanic_cells/06.png",
-"figures": [
-"figs/ch/galvanic_cells/06.png"
-]
+"figure": "figs/ch/galvanic_cells/06.png"
 },
 {
 "id": "CH-L12-0030",
@@ -1910,10 +1874,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/galvanic_cells/07.png",
-"figures": [
-"figs/ch/galvanic_cells/07.png"
-]
+"figure": "figs/ch/galvanic_cells/07.png"
 },
 {
 "id": "CH-L12-0031",
@@ -1962,10 +1923,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/galvanic_cells/08.png",
-"figures": [
-"figs/ch/galvanic_cells/08.png"
-]
+"figure": "figs/ch/galvanic_cells/08.png"
 },
 {
 "id": "CH-L12-0032",
@@ -2014,10 +1972,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/galvanic_cells/09.png",
-"figures": [
-"figs/ch/galvanic_cells/09.png"
-]
+"figure": "figs/ch/galvanic_cells/09.png"
 },
 {
 "id": "CH-L12-0033",
@@ -2043,10 +1998,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2094,7 +2049,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2139,10 +2094,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2187,10 +2142,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2235,10 +2190,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2286,7 +2241,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2334,7 +2289,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2382,7 +2337,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2427,10 +2382,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2475,10 +2430,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2523,10 +2478,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2571,10 +2526,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2642,10 +2597,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/galvanic_cells/10.png",
-"figures": [
-"figs/ch/galvanic_cells/10.png"
-]
+"figure": "figs/ch/galvanic_cells/10.png"
 },
 {
 "id": "CH-L12-0046",
@@ -2719,10 +2671,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2767,10 +2719,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2863,10 +2815,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2911,10 +2863,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2959,10 +2911,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3010,7 +2962,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -3030,10 +2982,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/galvanic_cells/11.png",
-"figures": [
-"figs/ch/galvanic_cells/11.png"
-]
+"figure": "figs/ch/galvanic_cells/11.png"
 },
 {
 "id": "CH-L12-0054",
@@ -3059,10 +3008,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3110,7 +3059,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3155,10 +3104,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3251,10 +3200,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3299,10 +3248,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3350,7 +3299,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3395,10 +3344,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3443,10 +3392,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3491,10 +3440,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3610,10 +3559,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/galvanic_cells/12.png",
-"figures": [
-"figs/ch/galvanic_cells/12.png"
-]
+"figure": "figs/ch/galvanic_cells/12.png"
 },
 {
 "id": "CH-L12-0066",
@@ -3642,7 +3588,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومقارنة بين حالتين",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3759,10 +3705,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/galvanic_cells/14.png",
-"figures": [
-"figs/ch/galvanic_cells/14.png"
-]
+"figure": "figs/ch/galvanic_cells/14.png"
 },
 {
 "id": "CH-L12-0069",
@@ -3788,10 +3731,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3836,10 +3779,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3884,10 +3827,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

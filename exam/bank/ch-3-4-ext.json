@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "pH = 7 التفسير : لأن الخليط يكون متعادلاً بسبب تساوي عدد مولات $\\ce{H^{+}}$ من حمض الكبريتيك مع عدد مولات $\\ce{OH^{-}}$ من محلولي هيدروكسيد الصوديوم وهيدروكسيد البوتاسيوم.",
 "answer_model": "pH = 7 التفسير : لأن الخليط يكون متعادلاً بسبب تساوي عدد مولات $\\ce{H^{+}}$ من حمض الكبريتيك مع عدد مولات $\\ce{OH^{-}}$ من محلولي هيدروكسيد الصوديوم وهيدروكسيد البوتاسيوم."
@@ -113,7 +113,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,7 +161,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{H3PO4(aq)}$ ⇌ $\\ce{H^{+}(aq)}$ + H₂PO₄⁻(aq)Ka = $\\ce{[H^{+}][H2PO4^{-}]}$ / $\\ce{[H3PO4](}$ ٢) قيمة Ka = $6.9×10^{-3}$ ، وذلك لأن حمض الفوسفوريك حمض ضعيف غير تام التأين ، فيكون حاصل ضرب تركيز الأيونات الناتجة أقل من تركيز جزيئات الحمض غير المتأينة.",
 "answer_model": "(١) $\\ce{H3PO4(aq)}$ ⇌ $\\ce{H^{+}(aq)}$ + H₂PO₄⁻(aq)Ka = $\\ce{[H^{+}][H2PO4^{-}]}$ / $\\ce{[H3PO4](}$ ٢) قيمة Ka = $6.9×10^{-3}$ ، وذلك لأن حمض الفوسفوريك حمض ضعيف غير تام التأين ، فيكون حاصل ضرب تركيز الأيونات الناتجة أقل من تركيز جزيئات الحمض غير المتأينة."
@@ -193,7 +193,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -241,7 +241,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{H2O(l)}$ ⇌ $\\ce{H3O^{+}(aq)}$ + OH⁻(aq)NaOH(aq) → $\\ce{Na^{+}(aq)}$ + $\\ce{OH^{-}(aq)}$\n(١) يقل تركيز أيونات $\\ce{H3O^{+}}$ لزيادة تركيز أيونات $\\ce{OH^{-}(}$ ٢) تزداد قيمة pH لزيادة تركيز أيونات $\\ce{OH^{-}}$",
 "answer_model": "$\\ce{H2O(l)}$ ⇌ $\\ce{H3O^{+}(aq)}$ + OH⁻(aq)NaOH(aq) → $\\ce{Na^{+}(aq)}$ + $\\ce{OH^{-}(aq)}$\n(١) يقل تركيز أيونات $\\ce{H3O^{+}}$ لزيادة تركيز أيونات $\\ce{OH^{-}(}$ ٢) تزداد قيمة pH لزيادة تركيز أيونات $\\ce{OH^{-}}$"
@@ -321,7 +321,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "كلما زادت قيمة Kb زادت قوة القاعدة وزادت قيمة pH لمحلولها. الترتيب تصاعديًا حسب pH : A < C < B",
 "answer_model": "كلما زادت قيمة Kb زادت قوة القاعدة وزادت قيمة pH لمحلولها. الترتيب تصاعديًا حسب pH : A < C < B"
@@ -353,7 +353,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -401,7 +401,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "نوع المحلول (X) : حامضيلأن قيمة pH للمحلول = –log ($2×10^{-3}$) = 2.69 (أقل من 7).",
 "answer_model": "نوع المحلول (X) : حامضيلأن قيمة pH للمحلول = –log ($2×10^{-3}$) = 2.69 (أقل من 7)."
@@ -433,7 +433,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -481,7 +481,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) محلول $\\ce{NaOH}$ (أو أي قاعدة قوية) ، لأن دليل أزرق بروموثيمول يعطي لونًا أخضر مع المحلول المتعادل الناتج من معايرة حمض الهيدروكلوريك القوي مع أي قاعدة قوية.(٢) pOH = 7",
 "answer_model": "(١) محلول $\\ce{NaOH}$ (أو أي قاعدة قوية) ، لأن دليل أزرق بروموثيمول يعطي لونًا أخضر مع المحلول المتعادل الناتج من معايرة حمض الهيدروكلوريك القوي مع أي قاعدة قوية.(٢) pOH = 7"
@@ -561,7 +561,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "$\\ce{HCl}$ : حمض قوي ، $\\ce{H3BO3}$ : حمض ضعيف ، $\\ce{NH4OH}$ : قاعدة ضعيفة ، $\\ce{NaOH}$ : قاعدة قوية. الترتيب تصاعديًا حسب pH : $\\ce{HCl}$ < $\\ce{H3BO3}$ < $\\ce{NH4OH}$ < $\\ce{NaOH}$",
 "answer_model": "$\\ce{HCl}$ : حمض قوي ، $\\ce{H3BO3}$ : حمض ضعيف ، $\\ce{NH4OH}$ : قاعدة ضعيفة ، $\\ce{NaOH}$ : قاعدة قوية. الترتيب تصاعديًا حسب pH : $\\ce{HCl}$ < $\\ce{H3BO3}$ < $\\ce{NH4OH}$ < $\\ce{NaOH}$"
@@ -593,7 +593,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -641,7 +641,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "تركيز الحمض. قوة الحمض. عدد مولات $\\ce{H^{+}}$ في مول من الحمض.(يُختار أي نقطتين من هذه العوامل)",
 "answer_model": "تركيز الحمض. قوة الحمض. عدد مولات $\\ce{H^{+}}$ في مول من الحمض.(يُختار أي نقطتين من هذه العوامل)"
@@ -670,10 +670,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -721,7 +721,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) الحمض (D) ، لأن قيمة pH له أكبر من 0 وتقترب من 7 بقليل ، وبالتالي يكون $\\ce{[H^{+}]}$ في محلوله المائي منخفضًا.(٢) المحلول (G) ، لأنه يعتبر حمضًا أقوى من (B) ، والمحلول (F) يمثل قاعدة ضعيفة.",
 "answer_model": "(١) الحمض (D) ، لأن قيمة pH له أكبر من 0 وتقترب من 7 بقليل ، وبالتالي يكون $\\ce{[H^{+}]}$ في محلوله المائي منخفضًا.(٢) المحلول (G) ، لأنه يعتبر حمضًا أقوى من (B) ، والمحلول (F) يمثل قاعدة ضعيفة."
@@ -750,10 +750,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -801,13 +801,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "المحور (X) يمثل قيمة pOH ، لأن الزيادة في $\\ce{[H^{+}]}$ يتبعها نقص في قيمة pH ، وبالتالي زيادة في قيمة pOH لنفس المحلول.",
 "figure": "figs/ch/ionic_equilibrium/02.png",
-"figures": [
-"figs/ch/ionic_equilibrium/02.png"
-],
 "answer_model": "المحور (X) يمثل قيمة pOH ، لأن الزيادة في $\\ce{[H^{+}]}$ يتبعها نقص في قيمة pH ، وبالتالي زيادة في قيمة pOH لنفس المحلول."
 },
 {
@@ -834,10 +831,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -885,7 +882,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{[H^{+}]}$ = $10^{-}$ᵖᴴ = $10^{-3}$ M عدد مولات $\\ce{H^{+}}$ في 100 mL من الحمض = (100 / 1000) × $10^{-3}$ = $1×10^{-4}$ mol حجم الحمض بعد إضافة الماء = 100 + 100 = 200 mL[H⁺] بعد التخفيف = $10^{-4}$ / 0.2 = $5×10^{-4}$ MpH = –log ($5×10^{-4}$) = 3.3",
 "answer_model": "$\\ce{[H^{+}]}$ = $10^{-}$ᵖᴴ = $10^{-3}$ M عدد مولات $\\ce{H^{+}}$ في 100 mL من الحمض = (100 / 1000) × $10^{-3}$ = $1×10^{-4}$ mol حجم الحمض بعد إضافة الماء = 100 + 100 = 200 mL[H⁺] بعد التخفيف = $10^{-4}$ / 0.2 = $5×10^{-4}$ MpH = –log ($5×10^{-4}$) = 3.3"
@@ -914,10 +911,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -965,7 +962,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{[H3O^{+}]}$ = √(Ca × Ka) = √(0.2 × $6.5×10^{-5}$) = 0.0036 M[H⁺][OH⁻] = 1 × $\\ce{10^{-14}[OH^{-}]}$ = ($1×10^{-14}$) / 0.0036 = $2.78×10^{-12}$ MpOH = –log ($2.78×10^{-12}$) = 11.56",
 "answer_model": "$\\ce{[H3O^{+}]}$ = √(Ca × Ka) = √(0.2 × $6.5×10^{-5}$) = 0.0036 M[H⁺][OH⁻] = 1 × $\\ce{10^{-14}[OH^{-}]}$ = ($1×10^{-14}$) / 0.0036 = $2.78×10^{-12}$ MpOH = –log ($2.78×10^{-12}$) = 11.56"
@@ -1045,7 +1042,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) المحلول (E) ، لارتفاع قيمة pH له.(٢) المحلول (C) ، لأنه محلول متعادل قيمة pH له تساوي 7",
 "answer_model": "(١) المحلول (E) ، لارتفاع قيمة pH له.(٢) المحلول (C) ، لأنه محلول متعادل قيمة pH له تساوي 7"
@@ -1074,10 +1071,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1125,7 +1122,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{CH3COOK}$\n(٢) $\\ce{CoS}$",
 "answer_model": "(١) $\\ce{CH3COOK}$\n(٢) $\\ce{CoS}$"
@@ -1157,7 +1154,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1205,7 +1202,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{AgCl(s)}$ ⇌ $\\ce{Ag^{+}(aq)}$ + Cl⁻(aq)Ksp = $\\ce{[Ag^{+}][Cl^{-}]}$ = $\\ce{[Ag^{+}]^{2}[Ag^{+}]}$ = √Ksp = √($1.8×10^{-10}$) = $1.3×10^{-5}$ MAg₂CO₃(s) ⇌ $\\ce{2Ag^{+}(aq)}$ + CO₃²⁻(aq)Ksp = $\\ce{[Ag^{+}]^{2}}$ $\\ce{[CO3^{2-}]8.5}$ × $10^{-12}$ = (2x)² (x) = 4x³x = ∛($8.5×10^{-12}$ / 4) = $1.3×10^{-4}$ M[Ag⁺] = 2 × $1.3×10^{-4}$ = $2.6×10^{-4}$ M إذًا $\\ce{[Ag^{+}]}$ في المحلول المشبع من $\\ce{Ag2CO3}$ أكبر مما في المحلول المشبع من $\\ce{AgCl}$",
 "answer_model": "$\\ce{AgCl(s)}$ ⇌ $\\ce{Ag^{+}(aq)}$ + Cl⁻(aq)Ksp = $\\ce{[Ag^{+}][Cl^{-}]}$ = $\\ce{[Ag^{+}]^{2}[Ag^{+}]}$ = √Ksp = √($1.8×10^{-10}$) = $1.3×10^{-5}$ MAg₂CO₃(s) ⇌ $\\ce{2Ag^{+}(aq)}$ + CO₃²⁻(aq)Ksp = $\\ce{[Ag^{+}]^{2}}$ $\\ce{[CO3^{2-}]8.5}$ × $10^{-12}$ = (2x)² (x) = 4x³x = ∛($8.5×10^{-12}$ / 4) = $1.3×10^{-4}$ M[Ag⁺] = 2 × $1.3×10^{-4}$ = $2.6×10^{-4}$ M إذًا $\\ce{[Ag^{+}]}$ في المحلول المشبع من $\\ce{Ag2CO3}$ أكبر مما في المحلول المشبع من $\\ce{AgCl}$"
@@ -1234,10 +1231,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1285,7 +1282,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) المحلول (C)\n(٢) المحلول (A)\n(٣) Ka = $6.7×10^{-4}$ (لأن Ka ثابت لنفس الحمض عند نفس درجة الحرارة)\n(٤) المحلول (B)",
 "figure": "figs/ch/ionic_equilibrium/03.png",
@@ -1315,10 +1312,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1366,7 +1363,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "pOH = 14 – pH = 14 – 8 = $\\ce{6[OH^{-}]}$ = $10^{-}$ᵖᴼᴴ = $1×10^{-6}$ MY(OH)₂(s) ⇌ $\\ce{Y^{2+}(aq)}$ + 2OH⁻(aq)[OH⁻] = 2x = $1×10^{-6}$ ومنه x = $5×10^{-7}$ MKsp = $\\ce{[Y^{2+}][OH^{-}]^{2}}$ = (x)(2x)² = 4x³ = 4 × ($5×10^{-7}$)³ = $5×10^{-19}$",
 "answer_model": "pOH = 14 – pH = 14 – 8 = $\\ce{6[OH^{-}]}$ = $10^{-}$ᵖᴼᴴ = $1×10^{-6}$ MY(OH)₂(s) ⇌ $\\ce{Y^{2+}(aq)}$ + 2OH⁻(aq)[OH⁻] = 2x = $1×10^{-6}$ ومنه x = $5×10^{-7}$ MKsp = $\\ce{[Y^{2+}][OH^{-}]^{2}}$ = (x)(2x)² = 4x³ = 4 × ($5×10^{-7}$)³ = $5×10^{-19}$"
@@ -1443,10 +1440,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1587,10 +1584,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1635,10 +1632,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1683,10 +1680,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1731,10 +1728,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1779,10 +1776,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1827,10 +1824,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1926,7 +1923,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1971,10 +1968,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2022,7 +2019,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2070,7 +2067,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2115,10 +2112,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2163,10 +2160,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2214,7 +2211,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2310,7 +2307,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2358,7 +2355,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2451,10 +2448,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2499,10 +2496,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2550,7 +2547,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2598,7 +2595,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومقارنة بين حالتين",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2618,10 +2615,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/ionic_equilibrium/01.png",
-"figures": [
-"figs/ch/ionic_equilibrium/01.png"
-]
+"figure": "figs/ch/ionic_equilibrium/01.png"
 },
 {
 "id": "CH-L11-0044",
@@ -2647,10 +2641,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2698,7 +2692,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2743,10 +2737,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2794,7 +2788,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2839,10 +2833,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2887,10 +2881,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2935,10 +2929,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2986,7 +2980,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3031,10 +3025,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3079,10 +3073,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3127,10 +3121,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3175,10 +3169,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3226,7 +3220,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3271,10 +3265,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3319,10 +3313,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3367,10 +3361,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3415,10 +3409,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3466,7 +3460,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3511,10 +3505,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3559,10 +3553,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

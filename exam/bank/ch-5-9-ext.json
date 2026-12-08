@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{CH3Cl}$ + $\\ce{KOH(aq)}$ → $\\ce{CH3OH}$ + $\\ce{KCl}$ (بالتسخين)\n(٢) $\\ce{CH3Cl}$ + $\\ce{3F2}$ → $\\ce{CF3Cl}$ + $\\ce{3HF}$ (فى وجود الأشعة فوق البنفسجية $\\ce{UV)}$",
 "answer_model": "(١) $\\ce{CH3Cl}$ + $\\ce{KOH(aq)}$ → $\\ce{CH3OH}$ + $\\ce{KCl}$ (بالتسخين)\n(٢) $\\ce{CH3Cl}$ + $\\ce{3F2}$ → $\\ce{CF3Cl}$ + $\\ce{3HF}$ (فى وجود الأشعة فوق البنفسجية $\\ce{UV)}$"
@@ -113,7 +113,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,7 +161,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "2-برومو-2-ميثيل بيوتان يتحلل مائيًا بالتسخين مع $\\ce{KOH(aq)}$ :$\\ce{(CH3)2CBr}$–$\\ce{C2H5}$ + $\\ce{KOH(aq)}$ → $\\ce{(CH3)2C(OH)}$–$\\ce{C2H5}$ + $\\ce{KBr}$",
 "answer_model": "2-برومو-2-ميثيل بيوتان يتحلل مائيًا بالتسخين مع $\\ce{KOH(aq)}$ :$\\ce{(CH3)2CBr}$–$\\ce{C2H5}$ + $\\ce{KOH(aq)}$ → $\\ce{(CH3)2C(OH)}$–$\\ce{C2H5}$ + $\\ce{KBr}$"
@@ -190,10 +190,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -241,7 +241,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{C6H12O6}$ → $\\ce{2C2H5OH}$ + $\\ce{2CO2}$ (بالخميرة / إنزيم الزيميز $\\ce{)C2H5OH}$ + $\\ce{HCl}$ → $\\ce{C2H5Cl}$ + $\\ce{H2O}$ (فى وجود $\\ce{ZnCl2)}$",
 "answer_model": "$\\ce{C6H12O6}$ → $\\ce{2C2H5OH}$ + $\\ce{2CO2}$ (بالخميرة / إنزيم الزيميز $\\ce{)C2H5OH}$ + $\\ce{HCl}$ → $\\ce{C2H5Cl}$ + $\\ce{H2O}$ (فى وجود $\\ce{ZnCl2)}$"
@@ -273,7 +273,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (4)",
 "options": [
 {
 "k": "أ",
@@ -321,7 +321,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{C2H5ONa}$ + $\\ce{H2O}$ → $\\ce{C2H5OH}$ + $\\ce{NaOHC2H5OH}$ → $\\ce{C2H4}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 180°C)",
 "answer_model": "$\\ce{C2H5ONa}$ + $\\ce{H2O}$ → $\\ce{C2H5OH}$ + $\\ce{NaOHC2H5OH}$ → $\\ce{C2H4}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 180°C)"
@@ -350,10 +350,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -401,7 +401,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CH3CHBrCH3}$ + $\\ce{KOH(aq)}$ → $\\ce{CH3CH(OH)CH3}$ + $\\ce{KBr}$ (بالتسخين $\\ce{)CH3CH(OH)CH3}$ + [O] → $\\ce{CH3COCH3}$ + $\\ce{H2O}$",
 "answer_model": "$\\ce{CH3CHBrCH3}$ + $\\ce{KOH(aq)}$ → $\\ce{CH3CH(OH)CH3}$ + $\\ce{KBr}$ (بالتسخين $\\ce{)CH3CH(OH)CH3}$ + [O] → $\\ce{CH3COCH3}$ + $\\ce{H2O}$"
@@ -433,7 +433,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -481,7 +481,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{C2H5Br}$ + $\\ce{KOH(aq)}$ → $\\ce{C2H5OH}$ + $\\ce{KBr}$ (بالتسخين $\\ce{)2C2H5OH}$ → $\\ce{C2H5OC2H5}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 140°C)",
 "answer_model": "$\\ce{C2H5Br}$ + $\\ce{KOH(aq)}$ → $\\ce{C2H5OH}$ + $\\ce{KBr}$ (بالتسخين $\\ce{)2C2H5OH}$ → $\\ce{C2H5OC2H5}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 140°C)"
@@ -510,10 +510,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -561,7 +561,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{CH3CH2CH2OH}$ → $\\ce{CH3CH}$=$\\ce{CH2}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 180°$\\ce{C)CH3CH}$=$\\ce{CH2}$ + $\\ce{H2O}$ → $\\ce{CH3CH(OH)CH3}$ $\\ce{(H2SO4}$ عند 110°C)",
 "answer_model": "$\\ce{CH3CH2CH2OH}$ → $\\ce{CH3CH}$=$\\ce{CH2}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 180°$\\ce{C)CH3CH}$=$\\ce{CH2}$ + $\\ce{H2O}$ → $\\ce{CH3CH(OH)CH3}$ $\\ce{(H2SO4}$ عند 110°C)"
@@ -593,7 +593,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -641,7 +641,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) إثير إيثيل ميثيل $\\ce{CH3OC2H5}$\n(٢) $\\ce{CH3}$–O–$\\ce{CH2CH2CH3}$ ، $\\ce{C2H5}$–O–$\\ce{C2H5}$ ، $\\ce{CH3}$–O–$\\ce{CH(CH3)2}$",
 "answer_model": "(١) إثير إيثيل ميثيل $\\ce{CH3OC2H5}$\n(٢) $\\ce{CH3}$–O–$\\ce{CH2CH2CH3}$ ، $\\ce{C2H5}$–O–$\\ce{C2H5}$ ، $\\ce{CH3}$–O–$\\ce{CH(CH3)2}$"
@@ -670,10 +670,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -721,13 +721,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل ومقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) المركب M هو الإيثين لا يذوب فى الماء، بينما المركب N هو الإيثانول يذوب فى الماء.(٢) المركب M يتفاعل مع HX بالإضافة، بينما المركب N يتفاعل مع HX بالاستبدال.",
 "figure": "figs/ch/ethanol/09.png",
-"figures": [
-"figs/ch/ethanol/09.png"
-],
 "answer_model": "(١) المركب M هو الإيثين لا يذوب فى الماء، بينما المركب N هو الإيثانول يذوب فى الماء.(٢) المركب M يتفاعل مع HX بالإضافة، بينما المركب N يتفاعل مع HX بالاستبدال."
 },
 {
@@ -754,10 +751,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -805,13 +802,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) 3,4-ثنائى ميثيل-3-هكسين.(٢) نوع الكحول : كحول ثالثى. الملاحظة : لا يزول لون البرمنجنات البنفسجى. التفسير : لأن الكحولات الثالثية لا تتأكسد بالعوامل المؤكسدة العادية.",
 "figure": "figs/ch/ethanol/10.png",
-"figures": [
-"figs/ch/ethanol/10.png"
-],
 "answer_model": "(١) 3,4-ثنائى ميثيل-3-هكسين.(٢) نوع الكحول : كحول ثالثى. الملاحظة : لا يزول لون البرمنجنات البنفسجى. التفسير : لأن الكحولات الثالثية لا تتأكسد بالعوامل المؤكسدة العادية."
 },
 {
@@ -861,10 +855,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/ethanol/01.png",
-"figures": [
-"figs/ch/ethanol/01.png"
-]
+"figure": "figs/ch/ethanol/01.png"
 },
 {
 "id": "CH-L25-0162",
@@ -893,7 +884,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) البروبين $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$\n(٢) 2-ميثيل بروبين $\\ce{(CH3)2C}$=$\\ce{CH2}$",
 "answer_model": "(١) البروبين $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$\n(٢) 2-ميثيل بروبين $\\ce{(CH3)2C}$=$\\ce{CH2}$"
@@ -925,7 +916,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -973,7 +964,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{2CH3(CH2)2OH}$ → $\\ce{CH3(CH2)2}$–O–$\\ce{(CH2)2CH3}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 140°C)\n(٢) $\\ce{C3H7OH}$ → $\\ce{C3H6}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 180°C)",
 "answer_model": "(١) $\\ce{2CH3(CH2)2OH}$ → $\\ce{CH3(CH2)2}$–O–$\\ce{(CH2)2CH3}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 140°C)\n(٢) $\\ce{C3H7OH}$ → $\\ce{C3H6}$ + $\\ce{H2O}$ $\\ce{(H2SO4}$ مركز عند 180°C)"
@@ -1005,7 +996,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1053,13 +1044,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (6)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) (أ) المركب (1) : البروبين $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ ، (ب) الأيزومر (3) : إثير إيثيل ميثيل $\\ce{CH3CH2}$–O–$\\ce{CH3}$\n(٢) (أ) المركب (2) : 2-بروبانول ، (ب) المركب (4) : إيثانوات البروبيل.",
 "figure": "figs/ch/ethanol/11.png",
-"figures": [
-"figs/ch/ethanol/11.png"
-],
 "answer_model": "(١) (أ) المركب (1) : البروبين $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ ، (ب) الأيزومر (3) : إثير إيثيل ميثيل $\\ce{CH3CH2}$–O–$\\ce{CH3}$\n(٢) (أ) المركب (2) : 2-بروبانول ، (ب) المركب (4) : إيثانوات البروبيل."
 },
 {
@@ -1089,7 +1077,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1137,7 +1125,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الأيزومر (1) : $\\ce{CH3CH2C(CH3)}$=$\\ce{CH2}$ (2-ميثيل-1-بيوتين)الأيزومر (2) : $\\ce{CH3CH(CH3)CH}$=$\\ce{CH2}$ (3-ميثيل-1-بيوتين)الأيزومر (3) : $\\ce{CH3C(CH3)}$=$\\ce{CHCH3}$ (2-ميثيل-2-بيوتين)ينتج الكحول الثالثى عن إماهة الأيزومرين (1) ، (3).",
 "answer_model": "الأيزومر (1) : $\\ce{CH3CH2C(CH3)}$=$\\ce{CH2}$ (2-ميثيل-1-بيوتين)الأيزومر (2) : $\\ce{CH3CH(CH3)CH}$=$\\ce{CH2}$ (3-ميثيل-1-بيوتين)الأيزومر (3) : $\\ce{CH3C(CH3)}$=$\\ce{CHCH3}$ (2-ميثيل-2-بيوتين)ينتج الكحول الثالثى عن إماهة الأيزومرين (1) ، (3)."
@@ -1169,7 +1157,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1217,13 +1205,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (7)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) (أ) $\\ce{CH3CHO}$ ، (ب) $\\ce{C2H5OC2H5}$\n(٢) (أ) $\\ce{CH3COOC2H5}$ ، (ب) $\\ce{C2H5OH}$",
 "figure": "figs/ch/ethanol/12.png",
-"figures": [
-"figs/ch/ethanol/12.png"
-],
 "answer_model": "(١) (أ) $\\ce{CH3CHO}$ ، (ب) $\\ce{C2H5OC2H5}$\n(٢) (أ) $\\ce{CH3COOC2H5}$ ، (ب) $\\ce{C2H5OH}$"
 },
 {
@@ -1301,7 +1286,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، السؤال متعدد الأجزاء (1)",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) (أ) المركب (A) : $\\ce{CH3CH2CH2CH2OH}$ ، (ب) المركب (B) : $\\ce{(CH3)3C}$–$\\ce{OH}$\n(٢) بإضافة محلول $\\ce{KMnO4}$ المحمض بحمض $\\ce{H2SO4}$ : المركب (A) يزيل لون البرمنجنات البنفسجى، والمركب (B) لا يغير لونها.",
 "answer_model": "(١) (أ) المركب (A) : $\\ce{CH3CH2CH2CH2OH}$ ، (ب) المركب (B) : $\\ce{(CH3)3C}$–$\\ce{OH}$\n(٢) بإضافة محلول $\\ce{KMnO4}$ المحمض بحمض $\\ce{H2SO4}$ : المركب (A) يزيل لون البرمنجنات البنفسجى، والمركب (B) لا يغير لونها."
@@ -1333,7 +1318,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (6)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (6)",
 "options": [
 {
 "k": "أ",
@@ -1381,7 +1366,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1429,7 +1414,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1570,10 +1555,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1621,7 +1606,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1669,7 +1654,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1717,7 +1702,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1762,10 +1747,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1813,7 +1798,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1858,10 +1843,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1906,10 +1891,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1957,7 +1942,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2025,10 +2010,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/ethanol/02.png",
-"figures": [
-"figs/ch/ethanol/02.png"
-]
+"figure": "figs/ch/ethanol/02.png"
 },
 {
 "id": "CH-L25-0032",
@@ -2057,7 +2039,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2153,7 +2135,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -2198,10 +2180,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2246,10 +2228,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2297,7 +2279,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2345,7 +2327,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2390,10 +2372,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2486,10 +2468,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2534,10 +2516,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2605,10 +2587,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/ethanol/03.png",
-"figures": [
-"figs/ch/ethanol/03.png"
-]
+"figure": "figs/ch/ethanol/03.png"
 },
 {
 "id": "CH-L25-0044",
@@ -2634,10 +2613,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2705,10 +2684,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/ethanol/04.png",
-"figures": [
-"figs/ch/ethanol/04.png"
-]
+"figure": "figs/ch/ethanol/04.png"
 },
 {
 "id": "CH-L25-0046",
@@ -2734,10 +2710,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2785,7 +2761,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2833,7 +2809,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2881,7 +2857,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2929,7 +2905,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2977,7 +2953,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3025,7 +3001,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مقارنة بين حالتين",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3070,10 +3046,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3121,7 +3097,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -3237,10 +3213,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/ethanol/05.png",
-"figures": [
-"figs/ch/ethanol/05.png"
-]
+"figure": "figs/ch/ethanol/05.png"
 },
 {
 "id": "CH-L25-0057",
@@ -3266,10 +3239,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3317,7 +3290,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3365,7 +3338,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3413,7 +3386,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3461,7 +3434,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3509,7 +3482,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3554,10 +3527,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3602,10 +3575,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3653,7 +3626,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3701,7 +3674,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3749,7 +3722,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3797,7 +3770,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -3817,10 +3790,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/ethanol/06.png",
-"figures": [
-"figs/ch/ethanol/06.png"
-]
+"figure": "figs/ch/ethanol/06.png"
 },
 {
 "id": "CH-L25-0069",
@@ -3846,10 +3816,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3894,10 +3864,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3945,7 +3915,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3993,7 +3963,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4061,10 +4031,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/ethanol/07.png",
-"figures": [
-"figs/ch/ethanol/07.png"
-]
+"figure": "figs/ch/ethanol/07.png"
 },
 {
 "id": "CH-L25-0074",
@@ -4093,7 +4060,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4161,10 +4128,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/ethanol/08.png",
-"figures": [
-"figs/ch/ethanol/08.png"
-]
+"figure": "figs/ch/ethanol/08.png"
 },
 {
 "id": "CH-L25-0076",
@@ -4238,10 +4202,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4289,7 +4253,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4337,7 +4301,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4382,10 +4346,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4430,10 +4394,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4478,10 +4442,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4529,7 +4493,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4574,10 +4538,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4625,7 +4589,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4670,10 +4634,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4721,7 +4685,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -4769,7 +4733,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4814,10 +4778,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4862,10 +4826,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4913,7 +4877,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -4961,7 +4925,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",

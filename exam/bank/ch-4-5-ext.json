@@ -30,10 +30,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,13 +81,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول واستنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "كمية الفضة المترسبة على الكاثود (سُمك طبقة الطلاء) تتناسب طرديًا مع كمية الكهرباء المارة فى الإلكتروليت (محلول نترات الفضة). فبزيادة كمية الكهرباء المارة فى الإلكتروليت (بزيادة زمن التحليل الكهربى مع ثبات شدة التيار) يزداد سُمك طبقة الطلاء ، والعكس صحيح. المعادلة الأيونية لتآكل قطب الفضة : $\\ce{Ag(s) -> Ag^{+}(aq) + e^{-}}$",
 "figure": "figs/ch/electrolysis_applications/13.png",
-"figures": [
-"figs/ch/electrolysis_applications/13.png"
-],
 "answer_model": "كمية الفضة المترسبة على الكاثود (سُمك طبقة الطلاء) تتناسب طرديًا مع كمية الكهرباء المارة فى الإلكتروليت (محلول نترات الفضة). فبزيادة كمية الكهرباء المارة فى الإلكتروليت (بزيادة زمن التحليل الكهربى مع ثبات شدة التيار) يزداد سُمك طبقة الطلاء ، والعكس صحيح. المعادلة الأيونية لتآكل قطب الفضة : $\\ce{Ag(s) -> Ag^{+}(aq) + e^{-}}$"
 },
 {
@@ -114,10 +111,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -165,7 +162,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{Cr^{3+}(aq)}$ + 3e⁻ → Cr(s)\n(٢) لاستهلاك أيونات $\\ce{Cr^{3+}}$ فى الإلكتروليت أثناء طلاء الحديد بالكروم ، لأن أنود الخارصين لا يعوضها. بينما لا يستهلك الإلكتروليت $\\ce{CuSO4}$ فى طلاء الحديد بالنحاس ، لأن النقص الحادث فى أيونات $\\ce{Cu^{2+}}$ يُعوض بأيونات $\\ce{Cu^{2+}}$ الناتجة من أكسدة أنود النحاس.",
 "answer_model": "(١) $\\ce{Cr^{3+}(aq)}$ + 3e⁻ → Cr(s)\n(٢) لاستهلاك أيونات $\\ce{Cr^{3+}}$ فى الإلكتروليت أثناء طلاء الحديد بالكروم ، لأن أنود الخارصين لا يعوضها. بينما لا يستهلك الإلكتروليت $\\ce{CuSO4}$ فى طلاء الحديد بالنحاس ، لأن النقص الحادث فى أيونات $\\ce{Cu^{2+}}$ يُعوض بأيونات $\\ce{Cu^{2+}}$ الناتجة من أكسدة أنود النحاس."
@@ -194,10 +191,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -245,13 +242,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) (Y) ، لأن كثافة مصهور الألومنيوم أكبر من كثافة مصهور الإلكتروليت (مصهور البوكسيت فى الكريوليت) فيستقر أسفل الخلية.(٢) (Z) ، لأن أقطاب جرافيت الأنود تتآكل نتيجة تفاعلها مع الأكسجين المتصاعد من عملية الأكسدة مكونة غازى أول وثانى أكسيد الكربون.",
 "figure": "figs/ch/electrolysis_applications/14.png",
-"figures": [
-"figs/ch/electrolysis_applications/14.png"
-],
 "answer_model": "(١) (Y) ، لأن كثافة مصهور الألومنيوم أكبر من كثافة مصهور الإلكتروليت (مصهور البوكسيت فى الكريوليت) فيستقر أسفل الخلية.(٢) (Z) ، لأن أقطاب جرافيت الأنود تتآكل نتيجة تفاعلها مع الأكسجين المتصاعد من عملية الأكسدة مكونة غازى أول وثانى أكسيد الكربون."
 },
 {
@@ -278,10 +272,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -329,13 +323,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) (أ) تفاعل الاختزال ① : $\\ce{Fe2O3(s)}$ + $\\ce{3CO(g)}$ → $\\ce{2Fe(s)}$ + $\\ce{3CO2(g)}$ (عند درجة حرارة أعلى من 700°C)(ب) تفاعل الاختزال ③ : $\\ce{2Al^{3+}(l)}$ + 6e⁻ → $\\ce{2Al(l)}$\n(٢) الغاز ② هو ثانى أكسيد الكربون $\\ce{CO2}$ المعادلة : $\\ce{FeCO3(s)}$ → $\\ce{FeO(s)}$ + $\\ce{CO2(g)}$ (بالتسخين)",
 "figure": "figs/ch/electrolysis_applications/15.png",
-"figures": [
-"figs/ch/electrolysis_applications/15.png"
-],
 "answer_model": "(١) (أ) تفاعل الاختزال ① : $\\ce{Fe2O3(s)}$ + $\\ce{3CO(g)}$ → $\\ce{2Fe(s)}$ + $\\ce{3CO2(g)}$ (عند درجة حرارة أعلى من 700°C)(ب) تفاعل الاختزال ③ : $\\ce{2Al^{3+}(l)}$ + 6e⁻ → $\\ce{2Al(l)}$\n(٢) الغاز ② هو ثانى أكسيد الكربون $\\ce{CO2}$ المعادلة : $\\ce{FeCO3(s)}$ → $\\ce{FeO(s)}$ + $\\ce{CO2(g)}$ (بالتسخين)"
 },
 {
@@ -362,10 +353,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -413,13 +404,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (4)",
 "type": "essay",
 "answer": "(١) قطبا الجرافيت ، لأن كتلة النحاس المترسبة على الكاثود هى كتلة أيونات $\\ce{Cu^{2+}}$ الموجودة فى الإلكتروليت فقط (0.64 g) ثم تثبت الكتلة.(٢) قطبا النحاس ، لأن كتلة النحاس المترسبة على الكاثود تزيد عن 0.64 g بمرور الزمن ، حيث يعوض أنود النحاس أيونات $\\ce{Cu^{2+}}$ المستهلكة.",
 "figure": "figs/ch/electrolysis_applications/16.png",
-"figures": [
-"figs/ch/electrolysis_applications/16.png"
-],
 "answer_model": "(١) قطبا الجرافيت ، لأن كتلة النحاس المترسبة على الكاثود هى كتلة أيونات $\\ce{Cu^{2+}}$ الموجودة فى الإلكتروليت فقط (0.64 g) ثم تثبت الكتلة.(٢) قطبا النحاس ، لأن كتلة النحاس المترسبة على الكاثود تزيد عن 0.64 g بمرور الزمن ، حيث يعوض أنود النحاس أيونات $\\ce{Cu^{2+}}$ المستهلكة."
 },
 {
@@ -469,10 +457,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/electrolysis_applications/01.png",
-"figures": [
-"figs/ch/electrolysis_applications/01.png"
-]
+"figure": "figs/ch/electrolysis_applications/01.png"
 },
 {
 "id": "CH-L16-0065",
@@ -501,7 +486,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) الكتلة المكافئة للنحاس = 63.5 ÷ 2 = 31.75 g كتلة النحاس المترسبة = (31.75 × 20000) ÷ 96500 = 6.58 g كتلة الكاثود النهائية = 15 + 6.58 = 21.58 g\n(٢) كتلة النحاس النقى فى الأنود = 6.58 g ، فتكون كتلة الشوائب = 7 − 6.58 = 0.42 g النسبة المئوية للشوائب = (0.42 ÷ 7) × 100 = 6 %",
 "answer_model": "(١) الكتلة المكافئة للنحاس = 63.5 ÷ 2 = 31.75 g كتلة النحاس المترسبة = (31.75 × 20000) ÷ 96500 = 6.58 g كتلة الكاثود النهائية = 15 + 6.58 = 21.58 g\n(٢) كتلة النحاس النقى فى الأنود = 6.58 g ، فتكون كتلة الشوائب = 7 − 6.58 = 0.42 g النسبة المئوية للشوائب = (0.42 ÷ 7) × 100 = 6 %"
@@ -530,10 +515,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -601,10 +586,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/electrolysis_applications/02.png",
-"figures": [
-"figs/ch/electrolysis_applications/02.png"
-]
+"figure": "figs/ch/electrolysis_applications/02.png"
 },
 {
 "id": "CH-L16-0009",
@@ -653,10 +635,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/electrolysis_applications/03.png",
-"figures": [
-"figs/ch/electrolysis_applications/03.png"
-]
+"figure": "figs/ch/electrolysis_applications/03.png"
 },
 {
 "id": "CH-L16-0010",
@@ -685,7 +664,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -705,10 +684,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/electrolysis_applications/04.png",
-"figures": [
-"figs/ch/electrolysis_applications/04.png"
-]
+"figure": "figs/ch/electrolysis_applications/04.png"
 },
 {
 "id": "CH-L16-0011",
@@ -734,10 +710,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -785,7 +761,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -805,10 +781,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/electrolysis_applications/05.png",
-"figures": [
-"figs/ch/electrolysis_applications/05.png"
-]
+"figure": "figs/ch/electrolysis_applications/05.png"
 },
 {
 "id": "CH-L16-0013",
@@ -834,10 +807,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -905,10 +878,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/electrolysis_applications/06.png",
-"figures": [
-"figs/ch/electrolysis_applications/06.png"
-]
+"figure": "figs/ch/electrolysis_applications/06.png"
 },
 {
 "id": "CH-L16-0015",
@@ -957,10 +927,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/electrolysis_applications/07.png",
-"figures": [
-"figs/ch/electrolysis_applications/07.png"
-]
+"figure": "figs/ch/electrolysis_applications/07.png"
 },
 {
 "id": "CH-L16-0016",
@@ -989,7 +956,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1009,10 +976,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/electrolysis_applications/08.png",
-"figures": [
-"figs/ch/electrolysis_applications/08.png"
-]
+"figure": "figs/ch/electrolysis_applications/08.png"
 },
 {
 "id": "CH-L16-0017",
@@ -1038,10 +1002,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1137,7 +1101,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1185,7 +1149,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1233,7 +1197,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1281,7 +1245,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1326,10 +1290,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1374,10 +1338,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1422,10 +1386,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1470,10 +1434,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1518,10 +1482,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1569,7 +1533,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1662,10 +1626,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1758,10 +1722,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1806,10 +1770,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1857,7 +1821,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1902,10 +1866,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1953,7 +1917,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2021,10 +1985,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/electrolysis_applications/09.png",
-"figures": [
-"figs/ch/electrolysis_applications/09.png"
-]
+"figure": "figs/ch/electrolysis_applications/09.png"
 },
 {
 "id": "CH-L16-0038",
@@ -2073,10 +2034,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/electrolysis_applications/10.png",
-"figures": [
-"figs/ch/electrolysis_applications/10.png"
-]
+"figure": "figs/ch/electrolysis_applications/10.png"
 },
 {
 "id": "CH-L16-0039",
@@ -2125,10 +2083,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/electrolysis_applications/11.png",
-"figures": [
-"figs/ch/electrolysis_applications/11.png"
-]
+"figure": "figs/ch/electrolysis_applications/11.png"
 },
 {
 "id": "CH-L16-0040",
@@ -2177,10 +2132,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/electrolysis_applications/12.png",
-"figures": [
-"figs/ch/electrolysis_applications/12.png"
-]
+"figure": "figs/ch/electrolysis_applications/12.png"
 }
 ]
 }

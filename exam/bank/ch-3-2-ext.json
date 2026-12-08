@@ -30,10 +30,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) بني محمر.(٢) أحمر دموي.",
 "answer_model": "(١) بني محمر.(٢) أحمر دموي."
@@ -161,7 +161,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) (1) : $\\ce{Fe(SCN)^{2+}(aq)}$ ، (2) : $\\ce{Fe^{3+}(aq)}$ ، (3) : $\\ce{SCN^{-}(aq)}$\n(٢) تزداد درجة اللون الأحمر.",
 "figure": "figs/ch/concentration_effect/07.png",
@@ -194,7 +194,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، مقارنة بين حالتين وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -242,13 +242,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) التفاعل في حالة اتزان لثبات تركيز كل من المتفاعلات والنواتج.(٢) (X) : $\\ce{SO3(g)}$ ، (Y) : $\\ce{SO2(g)}$ لأن زيادة $\\ce{[O2]}$ تجعل النظام ينشط في اتجاه تكوين $\\ce{SO3}$ باستهلاك المزيد من $\\ce{SO2}$",
 "figure": "figs/ch/concentration_effect/08.png",
-"figures": [
-"figs/ch/concentration_effect/08.png"
-],
 "answer_model": "(١) التفاعل في حالة اتزان لثبات تركيز كل من المتفاعلات والنواتج.(٢) (X) : $\\ce{SO3(g)}$ ، (Y) : $\\ce{SO2(g)}$ لأن زيادة $\\ce{[O2]}$ تجعل النظام ينشط في اتجاه تكوين $\\ce{SO3}$ باستهلاك المزيد من $\\ce{SO2}$"
 },
 {
@@ -278,7 +275,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -298,10 +295,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/concentration_effect/01.png",
-"figures": [
-"figs/ch/concentration_effect/01.png"
-]
+"figure": "figs/ch/concentration_effect/01.png"
 },
 {
 "id": "CH-L09-0055",
@@ -330,13 +324,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "Kc = [B]² / [A] = (0.06)² / (0.07) = 0.05",
 "figure": "figs/ch/concentration_effect/09.png",
-"figures": [
-"figs/ch/concentration_effect/09.png"
-],
 "answer_model": "Kc = [B]² / [A] = (0.06)² / (0.07) = 0.05"
 },
 {
@@ -366,7 +357,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -386,10 +377,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/concentration_effect/02.png",
-"figures": [
-"figs/ch/concentration_effect/02.png"
-]
+"figure": "figs/ch/concentration_effect/02.png"
 },
 {
 "id": "CH-L09-0056",
@@ -418,7 +406,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة وحساب كمى بالأرقام والسؤال متعدد الأجزاء (1)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) عدد مولات $\\ce{H2}$ = عدد مولات $\\ce{I2}$ ، وحجم الوعاء 1 L∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ في بداية التفاعل.∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ = 0.107 M عند الاتزان لتساوي عدد مولاتهما في المعادلة الموزونة.(٢) Kc = $\\ce{[HI]^{2}}$ / $\\ce{([H2][I2])}$∴ $\\ce{[HI]}$ = √(54.3 × 0.107 × 0.107) = 0.788 M",
 "answer_model": "(١) عدد مولات $\\ce{H2}$ = عدد مولات $\\ce{I2}$ ، وحجم الوعاء 1 L∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ في بداية التفاعل.∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ = 0.107 M عند الاتزان لتساوي عدد مولاتهما في المعادلة الموزونة.(٢) Kc = $\\ce{[HI]^{2}}$ / $\\ce{([H2][I2])}$∴ $\\ce{[HI]}$ = √(54.3 × 0.107 × 0.107) = 0.788 M"
@@ -450,7 +438,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -470,10 +458,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/concentration_effect/03.png",
-"figures": [
-"figs/ch/concentration_effect/03.png"
-]
+"figure": "figs/ch/concentration_effect/03.png"
 },
 {
 "id": "CH-L09-0057",
@@ -502,7 +487,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (7)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (7) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) Kc = $\\ce{[NOCl]^{2}}$ / $\\ce{([Cl2][NO]^{2})}$\n(٢) (أ) تفاعل الاتحاد المباشر (التفاعل الطردي) هو السائد / لأن قيمة Kc له أكبر من واحد.(ب) تفاعل الاتحاد المباشر (التفاعل العكسي) هو السائد / لأن قيمة Kc لتفاعل الانحلال أقل من واحد.",
 "answer_model": "(١) Kc = $\\ce{[NOCl]^{2}}$ / $\\ce{([Cl2][NO]^{2})}$\n(٢) (أ) تفاعل الاتحاد المباشر (التفاعل الطردي) هو السائد / لأن قيمة Kc له أكبر من واحد.(ب) تفاعل الاتحاد المباشر (التفاعل العكسي) هو السائد / لأن قيمة Kc لتفاعل الانحلال أقل من واحد."
@@ -554,10 +539,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/concentration_effect/04.png",
-"figures": [
-"figs/ch/concentration_effect/04.png"
-]
+"figure": "figs/ch/concentration_effect/04.png"
 },
 {
 "id": "CH-L09-0058",
@@ -586,13 +568,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "الشكل (١) يعبر عن معدل التفاعل : $\\ce{2 SO2 + O2 -> 2 SO3}$ ، بينما الشكل (٢) يعبر عن معدل التفاعل : $\\ce{2SO3}$ → $\\ce{2SO2}$ + $\\ce{O2}$\n(١) الشكل (١) تمثل فيه المتفاعلات بالمنحنيين (2) ، (3) لأن تركيزهما يكون أكبر ما يمكن في بداية التفاعل.∵ عدد مولات $\\ce{SO2}$ ضعف عدد مولات $\\ce{O2}$ ∴ $\\ce{[O2]}$ يعبر عنه بالمنحنيين (3) ، (6).(٢) ∵ $\\ce{SO3}$ في الشكل (١) يعبر عن المادة الناتجة وفي الشكل (٢) يعبر عن المادة المتفاعلة ∴ $\\ce{[SO3]}$ يعبر عنه بالمنحنيين (4) ، (1).",
 "figure": "figs/ch/concentration_effect/10.png",
-"figures": [
-"figs/ch/concentration_effect/10.png"
-],
 "answer_model": "الشكل (١) يعبر عن معدل التفاعل : $\\ce{2 SO2 + O2 -> 2 SO3}$ ، بينما الشكل (٢) يعبر عن معدل التفاعل : $\\ce{2SO3}$ → $\\ce{2SO2}$ + $\\ce{O2}$\n(١) الشكل (١) تمثل فيه المتفاعلات بالمنحنيين (2) ، (3) لأن تركيزهما يكون أكبر ما يمكن في بداية التفاعل.∵ عدد مولات $\\ce{SO2}$ ضعف عدد مولات $\\ce{O2}$ ∴ $\\ce{[O2]}$ يعبر عنه بالمنحنيين (3) ، (6).(٢) ∵ $\\ce{SO3}$ في الشكل (١) يعبر عن المادة الناتجة وفي الشكل (٢) يعبر عن المادة المتفاعلة ∴ $\\ce{[SO3]}$ يعبر عنه بالمنحنيين (4) ، (1)."
 },
 {
@@ -622,7 +601,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -642,10 +621,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/concentration_effect/05.png",
-"figures": [
-"figs/ch/concentration_effect/05.png"
-]
+"figure": "figs/ch/concentration_effect/05.png"
 },
 {
 "id": "CH-L09-0059",
@@ -674,7 +650,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) معدل التفاعل الحادث يقل بمرور الزمن، ∴ يقل معدل التصادمات بين جزيئات المتفاعلات بمرور الزمن.(٢) استهلاك كل حمض $\\ce{HCl}$",
 "answer_model": "(١) معدل التفاعل الحادث يقل بمرور الزمن، ∴ يقل معدل التصادمات بين جزيئات المتفاعلات بمرور الزمن.(٢) استهلاك كل حمض $\\ce{HCl}$"
@@ -703,10 +679,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -751,10 +727,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -799,10 +775,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -847,10 +823,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -943,10 +919,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -991,10 +967,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1039,10 +1015,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1231,10 +1207,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1327,10 +1303,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1378,7 +1354,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1423,10 +1399,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1474,7 +1450,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1542,10 +1518,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/concentration_effect/06.png",
-"figures": [
-"figs/ch/concentration_effect/06.png"
-]
+"figure": "figs/ch/concentration_effect/06.png"
 }
 ]
 }

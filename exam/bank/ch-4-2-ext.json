@@ -30,10 +30,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) لأن الإلكتروليت المستخدم فيها $\\ce{(KOH)}$ قلوي.(٢) لزيادة مساحة سطحه المعرض للتفاعل وبالتالي زيادة معدل التفاعل الحادث.",
 "answer_model": "(١) لأن الإلكتروليت المستخدم فيها $\\ce{(KOH)}$ قلوي.(٢) لزيادة مساحة سطحه المعرض للتفاعل وبالتالي زيادة معدل التفاعل الحادث."
@@ -113,7 +113,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,13 +161,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) عند تفريغ شحنة البطارية يقوم القطب (X) بدور الكاثود :$\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) القطب (Y) في البطارية المشحونة يمثل قطب الرصاص الذي تحدث له عملية أكسدة ، وعند إعادة شحن البطارية تنعكس عملية الأكسدة إلى عملية اختزال :$\\ce{PbSO4(s) + 2 e^{-} -> Pb(s) + SO4^{2-}(aq)}$",
 "figure": "figs/ch/galvanic_applications/07.png",
-"figures": [
-"figs/ch/galvanic_applications/07.png"
-],
 "answer_model": "(١) عند تفريغ شحنة البطارية يقوم القطب (X) بدور الكاثود :$\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) القطب (Y) في البطارية المشحونة يمثل قطب الرصاص الذي تحدث له عملية أكسدة ، وعند إعادة شحن البطارية تنعكس عملية الأكسدة إلى عملية اختزال :$\\ce{PbSO4(s) + 2 e^{-} -> Pb(s) + SO4^{2-}(aq)}$"
 },
 {
@@ -197,7 +194,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -245,13 +242,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) يتم عند الكاثود ، لأنه تفاعل اختزال يتم فيه اكتساب الإلكترونات.",
 "figure": "figs/ch/galvanic_applications/08.png",
-"figures": [
-"figs/ch/galvanic_applications/08.png"
-],
 "answer_model": "(١) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) يتم عند الكاثود ، لأنه تفاعل اختزال يتم فيه اكتساب الإلكترونات."
 },
 {
@@ -278,10 +272,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -329,7 +323,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{2NaOH}$ + $\\ce{H2SO4}$ → $\\ce{Na2SO4}$ + 2H₂O(M_b × V_b) ÷ n_b = (M_a × V_a) ÷ n_a(0.2 × 75) ÷ 2 = (M_a × 1.5) ÷ 1 تركيز الإلكتروليت M_a = (0.2 × 75) ÷ (1.5 × 2) = 5 M\n(٢) يكون تركيز الإلكتروليت أكبر في المركم المشحون ، لأن طول مدة استعمال البطارية يؤدي إلى تخفيف الإلكتروليت بالماء الناتج من تفاعلات التفريغ.",
 "answer_model": "(١) $\\ce{2NaOH}$ + $\\ce{H2SO4}$ → $\\ce{Na2SO4}$ + 2H₂O(M_b × V_b) ÷ n_b = (M_a × V_a) ÷ n_a(0.2 × 75) ÷ 2 = (M_a × 1.5) ÷ 1 تركيز الإلكتروليت M_a = (0.2 × 75) ÷ (1.5 × 2) = 5 M\n(٢) يكون تركيز الإلكتروليت أكبر في المركم المشحون ، لأن طول مدة استعمال البطارية يؤدي إلى تخفيف الإلكتروليت بالماء الناتج من تفاعلات التفريغ."
@@ -409,7 +403,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{O2(g)}$ + 2H₂O(v) + 4e⁻ → $\\ce{4OH^{-}(aq)}$ يتم إنتاج أيونات الهيدروكسيد السالبة عند الكاثود.(٢) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$ يتم استهلاك أيونات الهيدروجين الموجبة وأيونات $\\ce{SO4^{2-}}$ عند الكاثود.",
 "answer_model": "(١) $\\ce{O2(g)}$ + 2H₂O(v) + 4e⁻ → $\\ce{4OH^{-}(aq)}$ يتم إنتاج أيونات الهيدروكسيد السالبة عند الكاثود.(٢) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$ يتم استهلاك أيونات الهيدروجين الموجبة وأيونات $\\ce{SO4^{2-}}$ عند الكاثود."
@@ -461,10 +455,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/galvanic_applications/01.png",
-"figures": [
-"figs/ch/galvanic_applications/01.png"
-]
+"figure": "figs/ch/galvanic_applications/01.png"
 },
 {
 "id": "CH-L13-0074",
@@ -493,7 +484,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$\n(٢) عملية شحن ، لأن حركة $\\ce{Li^{+}}$ باتجاه المهبط الكاثود (–) تعني حدوث تفاعل أكسدة واختزال غير تلقائي.",
 "answer_model": "(١) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$\n(٢) عملية شحن ، لأن حركة $\\ce{Li^{+}}$ باتجاه المهبط الكاثود (–) تعني حدوث تفاعل أكسدة واختزال غير تلقائي."
@@ -545,10 +536,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/galvanic_applications/02.png",
-"figures": [
-"figs/ch/galvanic_applications/02.png"
-]
+"figure": "figs/ch/galvanic_applications/02.png"
 },
 {
 "id": "CH-L13-0075",
@@ -577,13 +565,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) الجهاز (X) يمثل موبايل ، لأن أيونات $\\ce{Li^{+}}$ تنتقل من قطب $\\ce{LiC6}$ باتجاه قطب $\\ce{LiCoO2}$ عند تفريغ البطارية.(٢) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$",
 "figure": "figs/ch/galvanic_applications/09.png",
-"figures": [
-"figs/ch/galvanic_applications/09.png"
-],
 "answer_model": "(١) الجهاز (X) يمثل موبايل ، لأن أيونات $\\ce{Li^{+}}$ تنتقل من قطب $\\ce{LiC6}$ باتجاه قطب $\\ce{LiCoO2}$ عند تفريغ البطارية.(٢) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$"
 },
 {
@@ -613,7 +598,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -661,7 +646,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -709,7 +694,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -754,10 +739,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -853,7 +838,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -873,10 +858,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/galvanic_applications/03.png",
-"figures": [
-"figs/ch/galvanic_applications/03.png"
-]
+"figure": "figs/ch/galvanic_applications/03.png"
 },
 {
 "id": "CH-L13-0014",
@@ -905,7 +887,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (4)",
 "options": [
 {
 "k": "أ",
@@ -925,10 +907,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/galvanic_applications/04.png",
-"figures": [
-"figs/ch/galvanic_applications/04.png"
-]
+"figure": "figs/ch/galvanic_applications/04.png"
 },
 {
 "id": "CH-L13-0015",
@@ -957,7 +936,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1005,7 +984,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1053,7 +1032,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1149,7 +1128,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1197,7 +1176,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1245,7 +1224,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1290,10 +1269,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1338,10 +1317,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1437,7 +1416,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1482,10 +1461,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1530,10 +1509,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1629,7 +1608,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1674,10 +1653,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1725,7 +1704,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1770,10 +1749,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1818,10 +1797,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1869,7 +1848,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1914,10 +1893,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1962,10 +1941,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2033,10 +2012,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/galvanic_applications/05.png",
-"figures": [
-"figs/ch/galvanic_applications/05.png"
-]
+"figure": "figs/ch/galvanic_applications/05.png"
 },
 {
 "id": "CH-L13-0038",
@@ -2085,10 +2061,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/galvanic_applications/06.png",
-"figures": [
-"figs/ch/galvanic_applications/06.png"
-]
+"figure": "figs/ch/galvanic_applications/06.png"
 }
 ]
 }

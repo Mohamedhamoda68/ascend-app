@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (6)",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (6)",
 "type": "essay",
 "answer": "(١) $\\ce{N2O4(g)}$ ⇌ 2NO₂(g)Kc = $\\ce{[NO2]^{2}}$ / $\\ce{[N2O4]}$ التجربة (١) : Kc = (0.0475)² / 0.491 = $4.6×10^{-3}$ التجربة (٢) : Kc = (0.0523)² / 0.594 = $4.6×10^{-3}$(٢) نعم، تم إجراء التجربتين في نفس درجة الحرارة، لتساوي قيمة Kc لكل منهما.",
 "answer_model": "(١) $\\ce{N2O4(g)}$ ⇌ 2NO₂(g)Kc = $\\ce{[NO2]^{2}}$ / $\\ce{[N2O4]}$ التجربة (١) : Kc = (0.0475)² / 0.491 = $4.6×10^{-3}$ التجربة (٢) : Kc = (0.0523)² / 0.594 = $4.6×10^{-3}$(٢) نعم، تم إجراء التجربتين في نفس درجة الحرارة، لتساوي قيمة Kc لكل منهما."
@@ -113,7 +113,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، استنتاج سبب من المشاهدة",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -161,13 +161,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) المادة (X) : $\\ce{CO2(g)}$ ، لأنها المادة الوحيدة من مواد التفاعل التي يمكن أن يتغير تركيزها.(٢) التفاعل ماص للحرارة، لأنه عند t₁ بخفض درجة الحرارة ينشط التفاعل في الاتجاه العكسي ويقل تركيز المادة (X)",
 "figure": "figs/ch/temperature_effect/18.png",
-"figures": [
-"figs/ch/temperature_effect/18.png"
-],
 "answer_model": "(١) المادة (X) : $\\ce{CO2(g)}$ ، لأنها المادة الوحيدة من مواد التفاعل التي يمكن أن يتغير تركيزها.(٢) التفاعل ماص للحرارة، لأنه عند t₁ بخفض درجة الحرارة ينشط التفاعل في الاتجاه العكسي ويقل تركيز المادة (X)"
 },
 {
@@ -197,7 +194,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -245,7 +242,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "رفع درجة الحرارة. زيادة تركيز أحد النواتج. نزع أحد المتفاعلات من حيز التفاعل.",
 "answer_model": "رفع درجة الحرارة. زيادة تركيز أحد النواتج. نزع أحد المتفاعلات من حيز التفاعل."
@@ -274,10 +271,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -325,7 +322,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "Kp = (P_$\\ce{CO2)}$ × (P_$\\ce{H2O)}$\nعدد مولات $\\ce{CO2}$ تساوي عدد مولات $\\ce{H2O}$ في المعادلة الموزونة.(P_$\\ce{CO2)}$ = (P_$\\ce{H2O)}$ = √($2.6×10^{3}$) = 50.99 atm",
 "answer_model": "Kp = (P_$\\ce{CO2)}$ × (P_$\\ce{H2O)}$\nعدد مولات $\\ce{CO2}$ تساوي عدد مولات $\\ce{H2O}$ في المعادلة الموزونة.(P_$\\ce{CO2)}$ = (P_$\\ce{H2O)}$ = √($2.6×10^{3}$) = 50.99 atm"
@@ -354,10 +351,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -405,7 +402,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) ينشط التفاعل في الاتجاه الطردي (اتجاه تكوين العدد الأقل من مولات الغازات).(٢) ينشط التفاعل في الاتجاه الطردي.",
 "answer_model": "(١) ينشط التفاعل في الاتجاه الطردي (اتجاه تكوين العدد الأقل من مولات الغازات).(٢) ينشط التفاعل في الاتجاه الطردي."
@@ -437,7 +434,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -457,10 +454,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/temperature_effect/01.png",
-"figures": [
-"figs/ch/temperature_effect/01.png"
-]
+"figure": "figs/ch/temperature_effect/01.png"
 },
 {
 "id": "CH-L10-0123",
@@ -489,7 +483,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{N2(g)}$ + $\\ce{3H2(g)}$ ⇌ $\\ce{2NH3(g)}$ ΔH = −92 kJ الطريقة الأولى : خفض درجة حرارة التفاعل المتزن. الطريقة الثانية : زيادة الضغط الواقع على التفاعل المتزن.",
 "answer_model": "$\\ce{N2(g)}$ + $\\ce{3H2(g)}$ ⇌ $\\ce{2NH3(g)}$ ΔH = −92 kJ الطريقة الأولى : خفض درجة حرارة التفاعل المتزن. الطريقة الثانية : زيادة الضغط الواقع على التفاعل المتزن."
@@ -518,10 +512,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -569,13 +563,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) درجة الحرارة ، الضغط.(٢) عند ثبات تركيز $\\ce{SO3}$ بمرور الزمن.",
 "figure": "figs/ch/temperature_effect/19.png",
-"figures": [
-"figs/ch/temperature_effect/19.png"
-],
 "answer_model": "(١) درجة الحرارة ، الضغط.(٢) عند ثبات تركيز $\\ce{SO3}$ بمرور الزمن."
 },
 {
@@ -602,10 +593,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -653,7 +644,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) لا يتغير تركيز $\\ce{SO3}$\n(٢) لا تتغير قيمة Kc للتفاعل.",
 "answer_model": "(١) لا يتغير تركيز $\\ce{SO3}$\n(٢) لا تتغير قيمة Kc للتفاعل."
@@ -682,10 +673,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -733,7 +724,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) يبدأ منحنى $\\ce{[H2]}$ من الصفر ويزداد تدريجيًا حتى يثبت عند الاتزان، ويكون أعلى من منحنى $\\ce{CO}$ (ثلاثة أمثال الزيادة في $\\ce{[CO]).(}$ ٢) يرتفع منحنى $\\ce{[CO]}$ بسرعة أكبر ويثبت عند نفس المستوى (نفس تركيز الاتزان) لأن العامل الحفاز لا يغير موضع الاتزان.",
 "figure": "figs/ch/temperature_effect/20.png",
@@ -763,10 +754,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -814,13 +805,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) (أ) يزداد [A] لنشاط التفاعل في الاتجاه العكسي.(ب) لا يتأثر [C] لتساوي عدد مولات المتفاعلات مع عدد مولات النواتج.(٢) (أ) تقل طاقة تنشيط التفاعل.(ب) لا تتغير قيمة ΔH للتفاعل.",
 "figure": "figs/ch/temperature_effect/21.png",
-"figures": [
-"figs/ch/temperature_effect/21.png"
-],
 "answer_model": "(١) (أ) يزداد [A] لنشاط التفاعل في الاتجاه العكسي.(ب) لا يتأثر [C] لتساوي عدد مولات المتفاعلات مع عدد مولات النواتج.(٢) (أ) تقل طاقة تنشيط التفاعل.(ب) لا تتغير قيمة ΔH للتفاعل."
 },
 {
@@ -850,7 +838,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة وحساب كمى بالأرقام والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -898,7 +886,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الضغط / لتساوي عدد مولات المتفاعلات مع عدد مولات النواتج. العامل الحفاز / لأنه يزيد معدل التفاعلين الطردي والعكسي بنفس المقدار.",
 "answer_model": "الضغط / لتساوي عدد مولات المتفاعلات مع عدد مولات النواتج. العامل الحفاز / لأنه يزيد معدل التفاعلين الطردي والعكسي بنفس المقدار."
@@ -950,10 +938,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/temperature_effect/02.png",
-"figures": [
-"figs/ch/temperature_effect/02.png"
-]
+"figure": "figs/ch/temperature_effect/02.png"
 },
 {
 "id": "CH-L10-0129",
@@ -982,13 +967,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) لأن التفاعل انتهى باستهلاك كل مسحوق الخارصين.(٢) منحنى أسرع ميلًا من المنحنى الأصلي (يصل إلى أقصى حجم في زمن أقل) ويثبت عند نفس الحجم النهائي (حوالي 55 mL).",
 "figure": "figs/ch/temperature_effect/22.png",
-"figures": [
-"figs/ch/temperature_effect/22.png"
-],
 "answer_model": "(١) لأن التفاعل انتهى باستهلاك كل مسحوق الخارصين.(٢) منحنى أسرع ميلًا من المنحنى الأصلي (يصل إلى أقصى حجم في زمن أقل) ويثبت عند نفس الحجم النهائي (حوالي 55 mL)."
 },
 {
@@ -1066,7 +1048,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، استنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) لأن قطعة البلاتين تقوم بدور العامل الحفاز الذي يقلل طاقة التنشيط وبالتالي تؤدي التصادمات بين الجزيئات إلى حدوث التفاعل في درجة حرارة أقل لوصول الجزيئات إلى طاقة التنشيط اللازمة للتفاعل.(٢) لأن طاقة حركة الجزيئات تكون أقل من طاقة التنشيط اللازمة لحدوث التفاعل عند تصادم الجزيئات فلا يحدث التفاعل الكيميائي.",
 "answer_model": "(١) لأن قطعة البلاتين تقوم بدور العامل الحفاز الذي يقلل طاقة التنشيط وبالتالي تؤدي التصادمات بين الجزيئات إلى حدوث التفاعل في درجة حرارة أقل لوصول الجزيئات إلى طاقة التنشيط اللازمة للتفاعل.(٢) لأن طاقة حركة الجزيئات تكون أقل من طاقة التنشيط اللازمة لحدوث التفاعل عند تصادم الجزيئات فلا يحدث التفاعل الكيميائي."
@@ -1118,10 +1100,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/temperature_effect/03.png",
-"figures": [
-"figs/ch/temperature_effect/03.png"
-]
+"figure": "figs/ch/temperature_effect/03.png"
 },
 {
 "id": "CH-L10-0015",
@@ -1170,10 +1149,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/temperature_effect/04.png",
-"figures": [
-"figs/ch/temperature_effect/04.png"
-]
+"figure": "figs/ch/temperature_effect/04.png"
 },
 {
 "id": "CH-L10-0016",
@@ -1202,7 +1178,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1222,10 +1198,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/temperature_effect/05.png",
-"figures": [
-"figs/ch/temperature_effect/05.png"
-]
+"figure": "figs/ch/temperature_effect/05.png"
 },
 {
 "id": "CH-L10-0017",
@@ -1254,7 +1227,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -1371,10 +1344,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/temperature_effect/07.png",
-"figures": [
-"figs/ch/temperature_effect/07.png"
-]
+"figure": "figs/ch/temperature_effect/07.png"
 },
 {
 "id": "CH-L10-0020",
@@ -1423,10 +1393,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/temperature_effect/08.png",
-"figures": [
-"figs/ch/temperature_effect/08.png"
-]
+"figure": "figs/ch/temperature_effect/08.png"
 },
 {
 "id": "CH-L10-0021",
@@ -1455,7 +1422,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1475,10 +1442,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/temperature_effect/09.png",
-"figures": [
-"figs/ch/temperature_effect/09.png"
-]
+"figure": "figs/ch/temperature_effect/09.png"
 },
 {
 "id": "CH-L10-0022",
@@ -1507,7 +1471,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1527,10 +1491,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/temperature_effect/10.png",
-"figures": [
-"figs/ch/temperature_effect/10.png"
-]
+"figure": "figs/ch/temperature_effect/10.png"
 },
 {
 "id": "CH-L10-0023",
@@ -1556,10 +1517,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1627,10 +1588,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/temperature_effect/11.png",
-"figures": [
-"figs/ch/temperature_effect/11.png"
-]
+"figure": "figs/ch/temperature_effect/11.png"
 },
 {
 "id": "CH-L10-0025",
@@ -1659,7 +1617,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1704,10 +1662,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1752,10 +1710,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1800,10 +1758,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1848,10 +1806,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1896,10 +1854,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1944,10 +1902,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2040,10 +1998,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2088,10 +2046,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2136,10 +2094,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2184,10 +2142,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2232,10 +2190,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2303,10 +2261,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/temperature_effect/12.png",
-"figures": [
-"figs/ch/temperature_effect/12.png"
-]
+"figure": "figs/ch/temperature_effect/12.png"
 },
 {
 "id": "CH-L10-0039",
@@ -2332,10 +2287,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2383,7 +2338,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2428,10 +2383,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2476,10 +2431,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2572,10 +2527,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2668,10 +2623,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2716,10 +2671,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2764,10 +2719,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2815,7 +2770,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2863,7 +2818,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2911,7 +2866,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2931,10 +2886,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/temperature_effect/13.png",
-"figures": [
-"figs/ch/temperature_effect/13.png"
-]
+"figure": "figs/ch/temperature_effect/13.png"
 },
 {
 "id": "CH-L10-0052",
@@ -2960,10 +2912,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3011,7 +2963,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3056,10 +3008,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3104,10 +3056,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3152,10 +3104,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3271,10 +3223,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/temperature_effect/14.png",
-"figures": [
-"figs/ch/temperature_effect/14.png"
-]
+"figure": "figs/ch/temperature_effect/14.png"
 },
 {
 "id": "CH-L10-0059",
@@ -3303,7 +3252,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3348,10 +3297,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3419,10 +3368,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/temperature_effect/15.png",
-"figures": [
-"figs/ch/temperature_effect/15.png"
-]
+"figure": "figs/ch/temperature_effect/15.png"
 },
 {
 "id": "CH-L10-0062",
@@ -3451,7 +3397,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3471,10 +3417,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/temperature_effect/16.png",
-"figures": [
-"figs/ch/temperature_effect/16.png"
-]
+"figure": "figs/ch/temperature_effect/16.png"
 },
 {
 "id": "CH-L10-0063",
@@ -3500,10 +3443,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3599,7 +3542,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مقارنة بين حالتين والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (4)",
 "options": [
 {
 "k": "أ",
@@ -3647,7 +3590,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3667,10 +3610,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/temperature_effect/17.png",
-"figures": [
-"figs/ch/temperature_effect/17.png"
-]
+"figure": "figs/ch/temperature_effect/17.png"
 },
 {
 "id": "CH-L10-0067",
@@ -3696,10 +3636,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

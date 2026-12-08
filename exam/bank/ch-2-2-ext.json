@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (6)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (6) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) كاتيون بروميد الرصاص $\\ce{(II)}$ يقع فى المجموعة التحليلية الأولى.(٢) الراسب (2) : بروميد الفضة.• اللون : أبيض مصفر.• الصيغة : $\\ce{AgBr}$",
 "answer_model": "(١) كاتيون بروميد الرصاص $\\ce{(II)}$ يقع فى المجموعة التحليلية الأولى.(٢) الراسب (2) : بروميد الفضة.• اللون : أبيض مصفر.• الصيغة : $\\ce{AgBr}$"
@@ -110,10 +110,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -161,7 +161,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "أيونات الكلوريد تُكوِّن مع كاتيونات الفضة راسب أبيض.∴ كاتيون هذا الملح : $\\ce{Ag^{+}}$ عند إضافة حمض الكبريتيك المركز إلى هذا الملح مع التسخين تتصاعد أبخرة بنية حمراء.∴ أنيون هذا الملح : $\\ce{NO3^{-}}$ وعليه فإن الملح (X) : نترات الفضة.",
 "answer_model": "أيونات الكلوريد تُكوِّن مع كاتيونات الفضة راسب أبيض.∴ كاتيون هذا الملح : $\\ce{Ag^{+}}$ عند إضافة حمض الكبريتيك المركز إلى هذا الملح مع التسخين تتصاعد أبخرة بنية حمراء.∴ أنيون هذا الملح : $\\ce{NO3^{-}}$ وعليه فإن الملح (X) : نترات الفضة."
@@ -193,7 +193,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -241,7 +241,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "عند إضافة حمض الهيدروكلوريك المخفف إلى هذا الملح تتصاعد أبخرة بنية حمراء عند فوهة الأنبوبة.∴ أنيون هذا الملح : $\\ce{NO2^{-}}$ عند إضافة حمض الكبريتيك المخفف إلى محلول هذا الملح يتكوَّن راسب أبيض من كاتيون ثنائى الشحنة.∴ كاتيون هذا الملح : $\\ce{Pb^{2+}}$ وعليه فإن الملح (X) : نيتريت الرصاص $\\ce{(II)}$.",
 "answer_model": "عند إضافة حمض الهيدروكلوريك المخفف إلى هذا الملح تتصاعد أبخرة بنية حمراء عند فوهة الأنبوبة.∴ أنيون هذا الملح : $\\ce{NO2^{-}}$ عند إضافة حمض الكبريتيك المخفف إلى محلول هذا الملح يتكوَّن راسب أبيض من كاتيون ثنائى الشحنة.∴ كاتيون هذا الملح : $\\ce{Pb^{2+}}$ وعليه فإن الملح (X) : نيتريت الرصاص $\\ce{(II)}$."
@@ -270,10 +270,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -321,7 +321,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (1)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) يتكوَّن راسب أبيض مخضر من هيدروكسيد الحديد $\\ce{(II).(}$ ٢) تتصاعد أبخرة اليود البنفسجية وغاز $\\ce{SO2}$ ذو الرائحة النفاذة.",
 "answer_model": "(١) يتكوَّن راسب أبيض مخضر من هيدروكسيد الحديد $\\ce{(II).(}$ ٢) تتصاعد أبخرة اليود البنفسجية وغاز $\\ce{SO2}$ ذو الرائحة النفاذة."
@@ -350,10 +350,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -401,13 +401,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (1)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "يتفاعل الألومنيوم (X) مع حمض الكبريتيك مكوِّنًا محلول كبريتات الألومنيوم (Y) وغاز الهيدروجين (Z).(١) (أ) الفلز (X) : Al(ب) المحلول (Y) : $\\ce{Al2(SO4)3}$\n(٢) $\\ce{Fe3O4(s)}$ + $\\ce{H2(g)}$ ⟶(650°C) $\\ce{3FeO(s)}$ + H₂O(v)",
 "figure": "figs/ch/cations_detection/20.png",
-"figures": [
-"figs/ch/cations_detection/20.png"
-],
 "answer_model": "يتفاعل الألومنيوم (X) مع حمض الكبريتيك مكوِّنًا محلول كبريتات الألومنيوم (Y) وغاز الهيدروجين (Z).(١) (أ) الفلز (X) : Al(ب) المحلول (Y) : $\\ce{Al2(SO4)3}$\n(٢) $\\ce{Fe3O4(s)}$ + $\\ce{H2(g)}$ ⟶(650°C) $\\ce{3FeO(s)}$ + H₂O(v)"
 },
 {
@@ -434,10 +431,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -485,7 +482,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الغاز الذى يسود ورقة مبللة بمحلول أسيتات الرصاص $\\ce{(II)}$ : $\\ce{H2S}$∴ أنيون الملح : $\\ce{S^{2-}}$ الكاتيون الذى يلون لهب بنزن باللون الأحمر الطوبى : $\\ce{Ca^{2+}}$∴ الملح (X) : كبريتيد الكالسيوم.",
 "answer_model": "الغاز الذى يسود ورقة مبللة بمحلول أسيتات الرصاص $\\ce{(II)}$ : $\\ce{H2S}$∴ أنيون الملح : $\\ce{S^{2-}}$ الكاتيون الذى يلون لهب بنزن باللون الأحمر الطوبى : $\\ce{Ca^{2+}}$∴ الملح (X) : كبريتيد الكالسيوم."
@@ -517,7 +514,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -565,7 +562,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "عند إضافة محلول أسيتات الرصاص $\\ce{(II)}$ إلى محلول هذا الملح يتكوَّن راسب أبيض.∴ أنيون هذا الملح : $\\ce{SO4^{2-}}$ عند إضافة محلول النشادر إلى محلول هذا الملح يتكوَّن راسب أبيض جيلاتينى.∴ كاتيون هذا الملح : $\\ce{Al^{3+}}$ وعليه فإن الملح (X) : كبريتات الألومنيوم.",
 "answer_model": "عند إضافة محلول أسيتات الرصاص $\\ce{(II)}$ إلى محلول هذا الملح يتكوَّن راسب أبيض.∴ أنيون هذا الملح : $\\ce{SO4^{2-}}$ عند إضافة محلول النشادر إلى محلول هذا الملح يتكوَّن راسب أبيض جيلاتينى.∴ كاتيون هذا الملح : $\\ce{Al^{3+}}$ وعليه فإن الملح (X) : كبريتات الألومنيوم."
@@ -594,10 +591,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -645,7 +642,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) كاتيونات $\\ce{Pb^{2+}(}$ ٢) كاتيونات $\\ce{Ca^{2+}}$",
 "answer_model": "(١) كاتيونات $\\ce{Pb^{2+}(}$ ٢) كاتيونات $\\ce{Ca^{2+}}$"
@@ -674,10 +671,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -725,13 +722,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(1) $\\ce{AgCl}$\n(2) أبيض.(3) $\\ce{Fe^{2+}(4)}$ $\\ce{Al^{3+}(5)}$ $\\ce{Fe(OH)2}$\n(6) $\\ce{Na^{+}}$",
 "figure": "figs/ch/cations_detection/21.png",
-"figures": [
-"figs/ch/cations_detection/21.png"
-],
 "answer_model": "(1) $\\ce{AgCl}$\n(2) أبيض.(3) $\\ce{Fe^{2+}(4)}$ $\\ce{Al^{3+}(5)}$ $\\ce{Fe(OH)2}$\n(6) $\\ce{Na^{+}}$"
 },
 {
@@ -758,10 +752,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -809,13 +803,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "• المادة (1) : الألومنيوم.• الغاز (2) : الهيدروجين.• الراسب (3) : هيدروكسيد الألومنيوم.• الراسب (4) : كبريتات الباريوم.",
 "figure": "figs/ch/cations_detection/22.png",
-"figures": [
-"figs/ch/cations_detection/22.png"
-],
 "answer_model": "• المادة (1) : الألومنيوم.• الغاز (2) : الهيدروجين.• الراسب (3) : هيدروكسيد الألومنيوم.• الراسب (4) : كبريتات الباريوم."
 },
 {
@@ -842,10 +833,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -890,10 +881,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -938,10 +929,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -989,7 +980,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1034,10 +1025,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1082,10 +1073,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1130,10 +1121,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1178,10 +1169,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1226,10 +1217,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1277,7 +1268,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1326,7 +1317,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1371,10 +1362,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1419,10 +1410,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1470,7 +1461,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1490,10 +1481,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/02.png",
-"figures": [
-"figs/ch/cations_detection/02.png"
-]
+"figure": "figs/ch/cations_detection/02.png"
 },
 {
 "id": "CH-L06-0025",
@@ -1519,10 +1507,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1567,10 +1555,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1615,10 +1603,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1666,7 +1654,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1711,10 +1699,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1810,7 +1798,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1830,10 +1818,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/cations_detection/03.png",
-"figures": [
-"figs/ch/cations_detection/03.png"
-]
+"figure": "figs/ch/cations_detection/03.png"
 },
 {
 "id": "CH-L06-0032",
@@ -1862,7 +1847,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1882,10 +1867,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/04.png",
-"figures": [
-"figs/ch/cations_detection/04.png"
-]
+"figure": "figs/ch/cations_detection/04.png"
 },
 {
 "id": "CH-L06-0033",
@@ -1911,10 +1893,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1959,10 +1941,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2007,10 +1989,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2058,7 +2040,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2078,10 +2060,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/cations_detection/05.png",
-"figures": [
-"figs/ch/cations_detection/05.png"
-]
+"figure": "figs/ch/cations_detection/05.png"
 },
 {
 "id": "CH-L06-0037",
@@ -2107,10 +2086,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2158,7 +2137,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2226,10 +2205,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/06.png",
-"figures": [
-"figs/ch/cations_detection/06.png"
-]
+"figure": "figs/ch/cations_detection/06.png"
 },
 {
 "id": "CH-L06-0040",
@@ -2255,10 +2231,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2303,10 +2279,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2351,10 +2327,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2399,10 +2375,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2447,10 +2423,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2495,10 +2471,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2546,7 +2522,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -2566,10 +2542,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/07.png",
-"figures": [
-"figs/ch/cations_detection/07.png"
-]
+"figure": "figs/ch/cations_detection/07.png"
 },
 {
 "id": "CH-L06-0047",
@@ -2598,7 +2571,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2618,10 +2591,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/cations_detection/08.png",
-"figures": [
-"figs/ch/cations_detection/08.png"
-]
+"figure": "figs/ch/cations_detection/08.png"
 },
 {
 "id": "CH-L06-0048",
@@ -2650,7 +2620,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2670,10 +2640,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/cations_detection/09.png",
-"figures": [
-"figs/ch/cations_detection/09.png"
-]
+"figure": "figs/ch/cations_detection/09.png"
 },
 {
 "id": "CH-L06-0049",
@@ -2699,10 +2666,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2747,10 +2714,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2798,7 +2765,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2818,10 +2785,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/cations_detection/10.png",
-"figures": [
-"figs/ch/cations_detection/10.png"
-]
+"figure": "figs/ch/cations_detection/10.png"
 },
 {
 "id": "CH-L06-0052",
@@ -2870,10 +2834,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/cations_detection/11.png",
-"figures": [
-"figs/ch/cations_detection/11.png"
-]
+"figure": "figs/ch/cations_detection/11.png"
 },
 {
 "id": "CH-L06-0053",
@@ -2902,7 +2863,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2922,10 +2883,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/12.png",
-"figures": [
-"figs/ch/cations_detection/12.png"
-]
+"figure": "figs/ch/cations_detection/12.png"
 },
 {
 "id": "CH-L06-0054",
@@ -2951,10 +2909,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3002,7 +2960,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3022,10 +2980,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/cations_detection/13.png",
-"figures": [
-"figs/ch/cations_detection/13.png"
-]
+"figure": "figs/ch/cations_detection/13.png"
 },
 {
 "id": "CH-L06-0056",
@@ -3054,7 +3009,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3074,10 +3029,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/14.png",
-"figures": [
-"figs/ch/cations_detection/14.png"
-]
+"figure": "figs/ch/cations_detection/14.png"
 },
 {
 "id": "CH-L06-0057",
@@ -3106,7 +3058,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3126,10 +3078,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/cations_detection/15.png",
-"figures": [
-"figs/ch/cations_detection/15.png"
-]
+"figure": "figs/ch/cations_detection/15.png"
 },
 {
 "id": "CH-L06-0058",
@@ -3158,7 +3107,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -3178,10 +3127,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cations_detection/16.png",
-"figures": [
-"figs/ch/cations_detection/16.png"
-]
+"figure": "figs/ch/cations_detection/16.png"
 },
 {
 "id": "CH-L06-0059",
@@ -3210,7 +3156,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3255,10 +3201,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3306,7 +3252,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3351,10 +3297,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3399,10 +3345,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3447,10 +3393,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3498,7 +3444,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3544,10 +3490,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3615,10 +3561,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/cations_detection/18.png",
-"figures": [
-"figs/ch/cations_detection/18.png"
-]
+"figure": "figs/ch/cations_detection/18.png"
 },
 {
 "id": "CH-L06-0068",
@@ -3647,7 +3590,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3667,10 +3610,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/cations_detection/19.png",
-"figures": [
-"figs/ch/cations_detection/19.png"
-]
+"figure": "figs/ch/cations_detection/19.png"
 },
 {
 "id": "CH-L06-0069",
@@ -3696,10 +3636,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3744,10 +3684,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

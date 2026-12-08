@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,13 +81,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) رقما العنصرين القابلين للتمغنط هما :• (4) : الحديد.• (5) : الكوبلت.(٢) • كلاهما له بريق ولمعان (كلاهما موصل جيد للكهرباء).• لهما نفس نصف القطر الذري.",
 "figure": "figs/ch/transition_properties/15.png",
-"figures": [
-"figs/ch/transition_properties/15.png"
-],
 "answer_model": "(١) رقما العنصرين القابلين للتمغنط هما :• (4) : الحديد.• (5) : الكوبلت.(٢) • كلاهما له بريق ولمعان (كلاهما موصل جيد للكهرباء).• لهما نفس نصف القطر الذري."
 },
 {
@@ -117,7 +114,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -165,7 +162,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل ومقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{Mn^{3+}}$ ، $\\ce{Cr^{2+}(}$ ٢) شحنة النواة الفعالة لفلز Mn أكبر مما لفلز Cr ، لأن شحنة النواة الفعالة تزداد بزيادة العدد الذري للعنصر.",
 "answer_model": "(١) $\\ce{Mn^{3+}}$ ، $\\ce{Cr^{2+}(}$ ٢) شحنة النواة الفعالة لفلز Mn أكبر مما لفلز Cr ، لأن شحنة النواة الفعالة تزداد بزيادة العدد الذري للعنصر."
@@ -197,7 +194,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -245,7 +242,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مقارنة بين حالتين وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "الفلز (M) الذي يضاف إلى الصلب لصناعة سبيكة زنبركات السيارات هو الفاناديوم V\n(١) الكتلة الذرية للفلز (M) (الفاناديوم) أقل مما للكوبلت.(٢) درجة انصهار الفلز (M) (الفاناديوم) أكبر مما للنيكل.",
 "answer_model": "الفلز (M) الذي يضاف إلى الصلب لصناعة سبيكة زنبركات السيارات هو الفاناديوم V\n(١) الكتلة الذرية للفلز (M) (الفاناديوم) أقل مما للكوبلت.(٢) درجة انصهار الفلز (M) (الفاناديوم) أكبر مما للنيكل."
@@ -277,7 +274,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -325,7 +322,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "• الفلز (X) : النحاس.• الفلز (Y) : الفاناديوم.• الفلز (Z) : الكروم.(١) (Y) > (X) > (Z)\n(٢) (Y)",
 "answer_model": "• الفلز (X) : النحاس.• الفلز (Y) : الفاناديوم.• الفلز (Z) : الكروم.(١) (Y) > (X) > (Z)\n(٢) (Y)"
@@ -377,10 +374,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/transition_properties/01.png",
-"figures": [
-"figs/ch/transition_properties/01.png"
-]
+"figure": "figs/ch/transition_properties/01.png"
 },
 {
 "id": "CH-L02-0103",
@@ -409,7 +403,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "العنصر غير الانتقالي : العنصر (J). السببان : • درجة انصهاره منخفضة. • كثافته منخفضة.",
 "answer_model": "العنصر غير الانتقالي : العنصر (J). السببان : • درجة انصهاره منخفضة. • كثافته منخفضة."
@@ -438,10 +432,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -489,7 +483,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الفلز (M) : الحديد. السبب :• محلول $\\ce{FeSO4}$ بارامغناطيسي، بينما محلول $\\ce{Sc2(SO4)3}$ ديامغناطيسي.• الحديد يتفاعل ببطء مع حمض الكبريتيك، بينما السكانديوم يتفاعل مع حمض الكبريتيك سريعًا «تفاعل عنيف».«سبب واحد فقط يُعد كافيًا».",
 "answer_model": "الفلز (M) : الحديد. السبب :• محلول $\\ce{FeSO4}$ بارامغناطيسي، بينما محلول $\\ce{Sc2(SO4)3}$ ديامغناطيسي.• الحديد يتفاعل ببطء مع حمض الكبريتيك، بينما السكانديوم يتفاعل مع حمض الكبريتيك سريعًا «تفاعل عنيف».«سبب واحد فقط يُعد كافيًا»."
@@ -521,7 +515,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -541,10 +535,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/transition_properties/02.png",
-"figures": [
-"figs/ch/transition_properties/02.png"
-]
+"figure": "figs/ch/transition_properties/02.png"
 },
 {
 "id": "CH-L02-0105",
@@ -573,7 +564,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{2 Cr + 3 H2SO4 -> Cr2(SO4)3 + 3 H2}$",
 "answer_model": "$\\ce{2 Cr + 3 H2SO4 -> Cr2(SO4)3 + 3 H2}$"
@@ -605,7 +596,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -653,13 +644,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (6)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) محصلة الطاقة الممتصة في التفاعل (Δ$\\ce{H).(}$ ٢) طاقة تنشيط التفاعل الطردي.",
 "figure": "figs/ch/transition_properties/16.png",
-"figures": [
-"figs/ch/transition_properties/16.png"
-],
 "answer_model": "(١) محصلة الطاقة الممتصة في التفاعل (Δ$\\ce{H).(}$ ٢) طاقة تنشيط التفاعل الطردي."
 },
 {
@@ -689,7 +677,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -709,10 +697,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/transition_properties/03.png",
-"figures": [
-"figs/ch/transition_properties/03.png"
-]
+"figure": "figs/ch/transition_properties/03.png"
 },
 {
 "id": "CH-L02-0107",
@@ -741,7 +726,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• في التفاعل (1) : يقوم $\\ce{H2O2}$ بدور العامل المختزل، لأنه يختزل محلول $\\ce{KMnO4}$ مسببًا زوال لونه.• في التفاعل (2) : يقوم $\\ce{H2O2}$ بدور العامل المؤكسد، لأنه يؤكسد أيونات $\\ce{Fe^{2+}}$ إلى $\\ce{Fe^{3+}}$",
 "answer_model": "• في التفاعل (1) : يقوم $\\ce{H2O2}$ بدور العامل المختزل، لأنه يختزل محلول $\\ce{KMnO4}$ مسببًا زوال لونه.• في التفاعل (2) : يقوم $\\ce{H2O2}$ بدور العامل المؤكسد، لأنه يؤكسد أيونات $\\ce{Fe^{2+}}$ إلى $\\ce{Fe^{3+}}$"
@@ -770,10 +755,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -821,7 +806,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "العدد الذري للفلز (M) = 26 = 3 + 5 + 18 ، إذن الفلز (M) : الحديد $\\ce{26Fe}$\n(١) نعم الفلز (M) قابل للتمغنط.(٢) نعم يتساوى نصف قطر الفلز (M) مع الفلز الذي يليه في الدورة.",
 "answer_model": "العدد الذري للفلز (M) = 26 = 3 + 5 + 18 ، إذن الفلز (M) : الحديد $\\ce{26Fe}$\n(١) نعم الفلز (M) قابل للتمغنط.(٢) نعم يتساوى نصف قطر الفلز (M) مع الفلز الذي يليه في الدورة."
@@ -853,7 +838,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -901,7 +886,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "• الفلز (A) : الكوبلت Co• الفلز (B) : الحديد Fe\n(١) صناعة المغناطيسات.(٢) كثافة الفلز (A) أعلى.",
 "answer_model": "• الفلز (A) : الكوبلت Co• الفلز (B) : الحديد Fe\n(١) صناعة المغناطيسات.(٢) كثافة الفلز (A) أعلى."
@@ -981,7 +966,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "$\\ce{23V}$ : [Ar] , 3d³ , 4s² ⟹ $\\ce{V^{2+}}$ : [Ar] , 3d³₂₄Cr : [Ar] , 3d⁵ , 4s¹ ⟹ $\\ce{Cr^{2+}}$ : [Ar] , 3d⁴₂₅Mn : [Ar] , 3d⁵ , 4s² ⟹ $\\ce{Mn^{2+}}$ : [Ar] , 3d⁵₂₂Ti : [Ar] , 3d² , 4s² ⟹ $\\ce{Ti^{2+}}$ : [Ar] , 3d²(١) $\\ce{Ti^{2+}}$ < $\\ce{V^{2+}}$ < $\\ce{Cr^{2+}}$ < $\\ce{Mn^{2+}(}$ ٢) Ti < V < Cr < Mn",
 "answer_model": "$\\ce{23V}$ : [Ar] , 3d³ , 4s² ⟹ $\\ce{V^{2+}}$ : [Ar] , 3d³₂₄Cr : [Ar] , 3d⁵ , 4s¹ ⟹ $\\ce{Cr^{2+}}$ : [Ar] , 3d⁴₂₅Mn : [Ar] , 3d⁵ , 4s² ⟹ $\\ce{Mn^{2+}}$ : [Ar] , 3d⁵₂₂Ti : [Ar] , 3d² , 4s² ⟹ $\\ce{Ti^{2+}}$ : [Ar] , 3d²(١) $\\ce{Ti^{2+}}$ < $\\ce{V^{2+}}$ < $\\ce{Cr^{2+}}$ < $\\ce{Mn^{2+}(}$ ٢) Ti < V < Cr < Mn"
@@ -1010,10 +995,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1061,7 +1046,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1109,7 +1094,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1129,10 +1114,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/transition_properties/04.png",
-"figures": [
-"figs/ch/transition_properties/04.png"
-]
+"figure": "figs/ch/transition_properties/04.png"
 },
 {
 "id": "CH-L02-0016",
@@ -1161,7 +1143,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1209,7 +1191,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مقارنة بين حالتين",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1257,7 +1239,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل ومقارنة بين حالتين",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1305,7 +1287,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1353,7 +1335,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1401,7 +1383,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1449,7 +1431,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1497,7 +1479,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1545,7 +1527,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1613,10 +1595,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/transition_properties/05.png",
-"figures": [
-"figs/ch/transition_properties/05.png"
-]
+"figure": "figs/ch/transition_properties/05.png"
 },
 {
 "id": "CH-L02-0026",
@@ -1642,10 +1621,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1690,10 +1669,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1789,7 +1768,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1837,7 +1816,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1885,7 +1864,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1933,7 +1912,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1981,7 +1960,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
 "k": "أ",
@@ -2001,10 +1980,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/transition_properties/06.png",
-"figures": [
-"figs/ch/transition_properties/06.png"
-]
+"figure": "figs/ch/transition_properties/06.png"
 },
 {
 "id": "CH-L02-0034",
@@ -2033,7 +2009,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2081,7 +2057,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2126,10 +2102,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2174,10 +2150,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2225,7 +2201,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2273,7 +2249,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2321,7 +2297,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2369,7 +2345,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2417,7 +2393,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2437,10 +2413,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/transition_properties/07.png",
-"figures": [
-"figs/ch/transition_properties/07.png"
-]
+"figure": "figs/ch/transition_properties/07.png"
 },
 {
 "id": "CH-L02-0043",
@@ -2466,10 +2439,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2514,10 +2487,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2562,10 +2535,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2610,10 +2583,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2661,7 +2634,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2681,10 +2654,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/transition_properties/08.png",
-"figures": [
-"figs/ch/transition_properties/08.png"
-]
+"figure": "figs/ch/transition_properties/08.png"
 },
 {
 "id": "CH-L02-0048",
@@ -2710,10 +2680,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2761,7 +2731,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2806,10 +2776,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -2857,7 +2827,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2905,7 +2875,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، مسار المخطط فيه أكتر من تحويل وحساب كمى بالأرقام",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
 "k": "أ",
@@ -2953,7 +2923,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -2973,10 +2943,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/transition_properties/09.png",
-"figures": [
-"figs/ch/transition_properties/09.png"
-]
+"figure": "figs/ch/transition_properties/09.png"
 },
 {
 "id": "CH-L02-0054",
@@ -3005,7 +2972,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3053,7 +3020,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3121,10 +3088,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/transition_properties/10.png",
-"figures": [
-"figs/ch/transition_properties/10.png"
-]
+"figure": "figs/ch/transition_properties/10.png"
 },
 {
 "id": "CH-L02-0057",
@@ -3153,7 +3117,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3173,10 +3137,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/transition_properties/11.png",
-"figures": [
-"figs/ch/transition_properties/11.png"
-]
+"figure": "figs/ch/transition_properties/11.png"
 },
 {
 "id": "CH-L02-0058",
@@ -3205,7 +3166,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3225,10 +3186,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/transition_properties/12.png",
-"figures": [
-"figs/ch/transition_properties/12.png"
-]
+"figure": "figs/ch/transition_properties/12.png"
 },
 {
 "id": "CH-L02-0059",
@@ -3277,10 +3235,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/transition_properties/13.png",
-"figures": [
-"figs/ch/transition_properties/13.png"
-]
+"figure": "figs/ch/transition_properties/13.png"
 },
 {
 "id": "CH-L02-0060",
@@ -3309,7 +3264,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -3329,10 +3284,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/transition_properties/14.png",
-"figures": [
-"figs/ch/transition_properties/14.png"
-]
+"figure": "figs/ch/transition_properties/14.png"
 },
 {
 "id": "CH-L02-0061",
@@ -3358,10 +3310,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3409,7 +3361,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3457,7 +3409,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3502,10 +3454,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -3553,7 +3505,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

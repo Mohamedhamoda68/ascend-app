@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,13 +81,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (4)",
 "type": "essay",
 "answer": "(١) (3).(٢) (2).(٣) (1) ، (4).(٤) (4).",
 "figure": "figs/ch/cyclic_hydrocarbons/06.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/06.png"
-],
 "answer_model": "(١) (3).(٢) (2).(٣) (1) ، (4).(٤) (4)."
 },
 {
@@ -137,10 +134,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/cyclic_hydrocarbons/01.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/01.png"
-]
+"figure": "figs/ch/cyclic_hydrocarbons/01.png"
 },
 {
 "id": "CH-L22-0030",
@@ -169,7 +163,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتين) ، $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH3}$ (2-بيوتين).(٢) البيوتان الحلقى (حلقة من 4 مجموعات $\\ce{CH2)}$ ، ميثيل بروبان حلقى.",
 "answer_model": "(١) $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتين) ، $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH3}$ (2-بيوتين).(٢) البيوتان الحلقى (حلقة من 4 مجموعات $\\ce{CH2)}$ ، ميثيل بروبان حلقى."
@@ -201,7 +195,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -249,13 +243,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ (البروبين).(٢) $\\ce{2C3H6}$ + $\\ce{9O2}$ → (Δ) $\\ce{6CO2}$ + $\\ce{6H2O}$",
 "figure": "figs/ch/cyclic_hydrocarbons/07.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/07.png"
-],
 "answer_model": "(١) $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ (البروبين).(٢) $\\ce{2C3H6}$ + $\\ce{9O2}$ → (Δ) $\\ce{6CO2}$ + $\\ce{6H2O}$"
 },
 {
@@ -285,7 +276,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -333,7 +324,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) المركب (A) : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ ، والناتج من إضافة $\\ce{HBr}$ إليه : 2-بروموبروبان.(٢) المركب (B) : البروبان الحلقى (حلقة ثلاثية من مجموعات $\\ce{CH2)}$. لأن الزاوية الداخلية فى البروبان الحلقى تساوى 60° بينما الزاوية بين روابط الكربون فى البروبان العادى 109.5° ، وكلما قلت الزاوية كان الارتباط بين ذرات الكربون ضعيفًا وزادت درجة النشاط الكيميائى.",
 "answer_model": "(١) المركب (A) : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ ، والناتج من إضافة $\\ce{HBr}$ إليه : 2-بروموبروبان.(٢) المركب (B) : البروبان الحلقى (حلقة ثلاثية من مجموعات $\\ce{CH2)}$. لأن الزاوية الداخلية فى البروبان الحلقى تساوى 60° بينما الزاوية بين روابط الكربون فى البروبان العادى 109.5° ، وكلما قلت الزاوية كان الارتباط بين ذرات الكربون ضعيفًا وزادت درجة النشاط الكيميائى."
@@ -385,10 +376,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cyclic_hydrocarbons/02.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/02.png"
-]
+"figure": "figs/ch/cyclic_hydrocarbons/02.png"
 },
 {
 "id": "CH-L22-0033",
@@ -417,7 +405,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{C6H5}$–$\\ce{CH}$=$\\ce{CH2}$ (الاستيرين).(٢) ضغط ، حرارة ، عوامل مساعدة.",
 "answer_model": "(١) $\\ce{C6H5}$–$\\ce{CH}$=$\\ce{CH2}$ (الاستيرين).(٢) ضغط ، حرارة ، عوامل مساعدة."
@@ -449,7 +437,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -497,7 +485,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(X) : البنتان الحلقى.(Y) : ميثيل بيوتان حلقى (حلقة رباعية عليها $\\ce{CH3)}$ أو إيثيل بروبان حلقى (حلقة ثلاثية عليها C₂H₅).(Z) : 1 ، 2-ثنائى ميثيل بروبان حلقى (حلقة ثلاثية بها مجموعة $\\ce{CH2}$ واحدة وعليها مجموعتا $\\ce{CH3)}$.",
 "answer_model": "(X) : البنتان الحلقى.(Y) : ميثيل بيوتان حلقى (حلقة رباعية عليها $\\ce{CH3)}$ أو إيثيل بروبان حلقى (حلقة ثلاثية عليها C₂H₅).(Z) : 1 ، 2-ثنائى ميثيل بروبان حلقى (حلقة ثلاثية بها مجموعة $\\ce{CH2}$ واحدة وعليها مجموعتا $\\ce{CH3)}$."
@@ -529,7 +517,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -574,10 +562,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -625,7 +613,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -693,10 +681,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/cyclic_hydrocarbons/03.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/03.png"
-]
+"figure": "figs/ch/cyclic_hydrocarbons/03.png"
 },
 {
 "id": "CH-L22-0011",
@@ -725,7 +710,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -773,7 +758,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -818,10 +803,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -889,10 +874,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cyclic_hydrocarbons/04.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/04.png"
-]
+"figure": "figs/ch/cyclic_hydrocarbons/04.png"
 },
 {
 "id": "CH-L22-0015",
@@ -941,10 +923,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/cyclic_hydrocarbons/05.png",
-"figures": [
-"figs/ch/cyclic_hydrocarbons/05.png"
-]
+"figure": "figs/ch/cyclic_hydrocarbons/05.png"
 },
 {
 "id": "CH-L22-0016",
@@ -970,10 +949,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1018,10 +997,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",

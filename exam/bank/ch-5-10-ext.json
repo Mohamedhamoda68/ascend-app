@@ -33,7 +33,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -81,7 +81,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "يضاف ماء البروم إلى كل منهما : الهبتين : يزول لون ماء البروم. الفينول : يتكون راسب أبيض اللون.",
 "answer_model": "يضاف ماء البروم إلى كل منهما : الهبتين : يزول لون ماء البروم. الفينول : يتكون راسب أبيض اللون."
@@ -133,10 +133,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/phenols/01.png",
-"figures": [
-"figs/ch/phenols/01.png"
-]
+"figure": "figs/ch/phenols/01.png"
 },
 {
 "id": "CH-L26-0057",
@@ -165,7 +162,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "المركب (X) : هيدروكسيد الصوديوم ، المركب (Y) : الفينول ، المركب (Z) : هيدروكسيد الحديد $\\ce{(III).(}$ ١) لا يتفاعل الفينول مع $\\ce{HCl}$ لقصر الرابطة (C – O) بين ذرة كربون حلقة البنزين وذرة أكسجين مجموعة الهيدروكسيل مما يزيد من قوتها، وبالتالى لا يمكن نزع مجموعة الهيدروكسيل من الفينول.(٢) $\\ce{FeCl3(aq)}$ + $\\ce{3NaOH(aq)}$ → $\\ce{3NaCl(aq)}$ + $\\ce{Fe(OH)3(s)}$",
 "answer_model": "المركب (X) : هيدروكسيد الصوديوم ، المركب (Y) : الفينول ، المركب (Z) : هيدروكسيد الحديد $\\ce{(III).(}$ ١) لا يتفاعل الفينول مع $\\ce{HCl}$ لقصر الرابطة (C – O) بين ذرة كربون حلقة البنزين وذرة أكسجين مجموعة الهيدروكسيل مما يزيد من قوتها، وبالتالى لا يمكن نزع مجموعة الهيدروكسيل من الفينول.(٢) $\\ce{FeCl3(aq)}$ + $\\ce{3NaOH(aq)}$ → $\\ce{3NaCl(aq)}$ + $\\ce{Fe(OH)3(s)}$"
@@ -217,10 +214,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/phenols/02.png",
-"figures": [
-"figs/ch/phenols/02.png"
-]
+"figure": "figs/ch/phenols/02.png"
 },
 {
 "id": "CH-L26-0058",
@@ -249,7 +243,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "المركب الأروماتى (X) : حمض البكريك.$\\ce{C6H5OH}$ + $\\ce{3HNO3}$ → $\\ce{C6H2(NO2)3OH}$ + $\\ce{3H2O}$ (فى وجود $\\ce{H2SO4}$ المركز)",
 "answer_model": "المركب الأروماتى (X) : حمض البكريك.$\\ce{C6H5OH}$ + $\\ce{3HNO3}$ → $\\ce{C6H2(NO2)3OH}$ + $\\ce{3H2O}$ (فى وجود $\\ce{H2SO4}$ المركز)"
@@ -278,10 +272,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -329,7 +323,7 @@
 "diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "$\\ce{C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ (فى وجود $\\ce{FeCl3)C6H5Cl}$ + $\\ce{NaOH}$ → $\\ce{C6H5OH}$ + $\\ce{NaCl}$ (عند 300°C و 300 atm)",
 "answer_model": "$\\ce{C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ (فى وجود $\\ce{FeCl3)C6H5Cl}$ + $\\ce{NaOH}$ → $\\ce{C6H5OH}$ + $\\ce{NaCl}$ (عند 300°C و 300 atm)"
@@ -361,7 +355,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -409,7 +403,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) H–$\\ce{CHO}$ (الفورمالدهيد) ، من الألدهيدات.(٢) صناعة طفايات السجائر أو الأدوات الكهربائية (الباكليت).",
 "answer_model": "(١) H–$\\ce{CHO}$ (الفورمالدهيد) ، من الألدهيدات.(٢) صناعة طفايات السجائر أو الأدوات الكهربائية (الباكليت)."
@@ -441,7 +435,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -489,13 +483,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) (1) : $\\ce{C6H6}$ ، (2) : $\\ce{C6H5Cl}$ ، (3) : $\\ce{C6H5OH}$\n(٢) بلمرة ثلاثية.",
 "figure": "figs/ch/phenols/08.png",
-"figures": [
-"figs/ch/phenols/08.png"
-],
 "answer_model": "(١) (1) : $\\ce{C6H6}$ ، (2) : $\\ce{C6H5Cl}$ ، (3) : $\\ce{C6H5OH}$\n(٢) بلمرة ثلاثية."
 },
 {
@@ -522,10 +513,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -573,7 +564,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، السؤال متعدد الأجزاء (4)",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) 2– بروبانول.(٢) 1– بروبانول أو 2– ميثيل –1– بروبانول.(٣) كاتيكول.(٤) حمض البكريك.",
 "answer_model": "(١) 2– بروبانول.(٢) 1– بروبانول أو 2– ميثيل –1– بروبانول.(٣) كاتيكول.(٤) حمض البكريك."
@@ -605,7 +596,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -625,10 +616,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/phenols/03.png",
-"figures": [
-"figs/ch/phenols/03.png"
-]
+"figure": "figs/ch/phenols/03.png"
 },
 {
 "id": "CH-L26-0063",
@@ -657,7 +645,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) المركب (X) : ميثانول ، المركب (Y) : هيدروكسى بنزين أو فينول.(٢) يتفاعل المركب (Y) (الفينول) مع المركب (Z) $\\ce{(NaOH)}$.",
 "answer_model": "(١) المركب (X) : ميثانول ، المركب (Y) : هيدروكسى بنزين أو فينول.(٢) يتفاعل المركب (Y) (الفينول) مع المركب (Z) $\\ce{(NaOH)}$."
@@ -686,10 +674,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -737,13 +725,10 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "type": "essay",
 "answer": "(١) مجموعة الهيدروكسيل (b).(٢) (أ) $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{NaOH}$ → $\\ce{NaO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{H2O(}$ ب) $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{HCl}$ → $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2Cl}$ + $\\ce{H2O}$ (فى وجود $\\ce{ZnCl2)}$",
 "figure": "figs/ch/phenols/09.png",
-"figures": [
-"figs/ch/phenols/09.png"
-],
 "answer_model": "(١) مجموعة الهيدروكسيل (b).(٢) (أ) $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{NaOH}$ → $\\ce{NaO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{H2O(}$ ب) $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{HCl}$ → $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2Cl}$ + $\\ce{H2O}$ (فى وجود $\\ce{ZnCl2)}$"
 },
 {
@@ -773,7 +758,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -818,10 +803,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "medium",
+"diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "الترتيب : تنقيط ماء ← بلمرة حلقية ← هلجنة ← تحلل مائى فى وسط قلوى.$\\ce{CaC2}$ + $\\ce{2H2O}$ → $\\ce{C2H2}$ + $\\ce{Ca(OH)23C2H2}$ → $\\ce{C6H6}$ (أنبوبة نيكل مسخنة لدرجة الاحمرار $\\ce{)C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ (فى وجود $\\ce{FeCl3)C6H5Cl}$ + $\\ce{NaOH}$ → $\\ce{C6H5OH}$ + $\\ce{NaCl}$ (عند 300°C و 300 atm)",
 "answer_model": "الترتيب : تنقيط ماء ← بلمرة حلقية ← هلجنة ← تحلل مائى فى وسط قلوى.$\\ce{CaC2}$ + $\\ce{2H2O}$ → $\\ce{C2H2}$ + $\\ce{Ca(OH)23C2H2}$ → $\\ce{C6H6}$ (أنبوبة نيكل مسخنة لدرجة الاحمرار $\\ce{)C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ (فى وجود $\\ce{FeCl3)C6H5Cl}$ + $\\ce{NaOH}$ → $\\ce{C6H5OH}$ + $\\ce{NaCl}$ (عند 300°C و 300 atm)"
@@ -850,10 +835,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -901,7 +886,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -949,7 +934,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -997,7 +982,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1065,10 +1050,7 @@
 }
 ],
 "answer": "ب",
-"figure": "figs/ch/phenols/04.png",
-"figures": [
-"figs/ch/phenols/04.png"
-]
+"figure": "figs/ch/phenols/04.png"
 },
 {
 "id": "CH-L26-0016",
@@ -1097,7 +1079,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1145,7 +1127,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1193,7 +1175,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1261,10 +1243,7 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/phenols/05.png",
-"figures": [
-"figs/ch/phenols/05.png"
-]
+"figure": "figs/ch/phenols/05.png"
 },
 {
 "id": "CH-L26-0020",
@@ -1290,10 +1269,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1341,7 +1320,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1386,10 +1365,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1434,10 +1413,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1485,7 +1464,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
 "k": "أ",
@@ -1505,10 +1484,7 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/phenols/06.png",
-"figures": [
-"figs/ch/phenols/06.png"
-]
+"figure": "figs/ch/phenols/06.png"
 },
 {
 "id": "CH-L26-0025",
@@ -1534,10 +1510,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1582,10 +1558,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1633,7 +1609,7 @@
 "diff": "hard",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (3)",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (3)",
 "options": [
 {
 "k": "أ",
@@ -1653,10 +1629,7 @@
 }
 ],
 "answer": "ج",
-"figure": "figs/ch/phenols/07.png",
-"figures": [
-"figs/ch/phenols/07.png"
-]
+"figure": "figs/ch/phenols/07.png"
 },
 {
 "id": "CH-L26-0028",
@@ -1682,10 +1655,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1730,10 +1703,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1778,10 +1751,10 @@
 "lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
 },
 "mapping_rule": "1:1",
-"diff": "easy",
+"diff": "medium",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1877,7 +1850,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
@@ -1925,7 +1898,7 @@
 "diff": "easy",
 "diff_source": "idea_review",
 "idea_id": null,
-"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
 "k": "أ",
