@@ -91,7 +91,7 @@ CSS = '''
  .pfig{max-width:100mm;max-height:70mm;display:block;margin:2mm auto;border:1px solid #EAECF0;border-radius:1.5mm}
  .popt-badge{display:flex;align-items:center;gap:2mm;margin:0.7mm 0}
  .popt-badge span{display:inline-flex;align-items:center;justify-content:center;width:7.6mm;height:7.6mm;border:1px solid #cbd5e1;border-radius:50%;font-family:"Noto Naskh Arabic";font-weight:700;font-size:17px;color:#6B2D8C;line-height:1}
- .popt{font-size:12.2px;line-height:1.8;margin:0.5mm 0;padding-inline-start:6mm;white-space:pre-line}
+ .popt{font-size:12.2px;line-height:2.5;margin:1.2mm 0;padding-inline-start:6mm;white-space:pre-line}
  .popt b{color:#6B2D8C;font-weight:900;margin-inline-end:1mm}
  .ansbox{margin:2mm 0 4mm;border:1px dashed #CBD5E1;border-radius:2mm;height:34mm;
    background:repeating-linear-gradient(#fff,#fff 7.6mm,#EEF2F6 7.6mm,#EEF2F6 7.8mm)}
