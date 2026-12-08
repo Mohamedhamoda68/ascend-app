@@ -24,10 +24,10 @@
   /* ---------- utils ---------- */
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
   function srcchip(q) {
-    var d = q.diff ? DAR[q.diff] : 'غير مصنّف';
+    var d = q.diff ? DAR[q.diff] : '';
     return '<span class="srcchip' + (q.gen ? ' gen' : '') + '" dir="rtl"><span class="c1">ثانوية عامة</span>' +
       '<span class="c2">' + esc(q.short) + '</span>' +
-      '<span class="c3">' + d + '</span></span>';
+      (d ? '<span class="c3">' + d + '</span>' : '') + '</span>';
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')

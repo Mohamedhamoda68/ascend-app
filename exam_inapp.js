@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '18';
+  var BV = '19';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -288,13 +288,13 @@
   EXI.start = function (sid, target, set, ch) {
     var m = mainEl(); if (!m) return;
     try { document.body.style.setProperty('--acc', ACC); } catch (e) { }
-    lessonNow = target; lessonTag = set.label + (set.parts > 1 ? (' · ج' + set.part) : ''); qi = 0; ans = {};
+    lessonNow = target; var _pt = ''; try { (IDX || []).forEach(function (r) { if (_pt) return;   var same = String(r.lesson) === String(target);   var sub = !sid || String(r.subject || '') === String(sid) || String(r.file || '').indexOf(String(sid) + '-') === 0;   if (same && sub && r.title) _pt = String(r.title); }); } catch (e) { } paperTitle = _pt; var _lb = String(set.label || ''); lessonTag = (_lb === '' || _lb === 'غير مصنف')   ? (_pt || _lb)   : (_lb + (set.parts > 1 ? (' · ج' + set.part) : '')); qi = 0; ans = {};
     document.body.classList.add('v2q'); document.body.classList.remove('v2les', 'v2chap', 'v2unit');
     Q = (set.qs || []).map(mapQ);
     if (!Q.length) { m.innerHTML = '<div class="warn">الامتحان ده فاضي.</div>'; return; }
     EXI.quiz();
   };
-  var lessonTag = '';
+  var lessonTag = '', paperTitle = '';
   function qtHTML(t) {
     t = String(t || '');
     var ltr = !/[\u0600-\u06FF]/.test(t);
