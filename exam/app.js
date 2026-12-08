@@ -15,7 +15,7 @@
   var LET = ['أ', 'ب', 'ج', 'د'];
   /* السؤال اللي مفتاحه فاضي (null/''/-1) مايتحسبش صح ولا غلط */
   function hasKey(q) { var a = q && q.answer; return a != null && a !== '' && a !== -1 && isFinite(Number(a)); }
-  var LET_IX = { 'أ': 0, 'ا': 0, 'ب': 1, 'ج': 2, 'د': 3 };
+  var LET_IX = { 'أ': 0, 'ا': 0, 'ب': 1, 'ج': 2, 'د': 3, 'جـ': 2, 'A': 0, 'B': 1, 'C': 2, 'D': 3, 'a': 0, 'b': 1, 'c': 2, 'd': 3 };
   var DMIN = { easy: 1, medium: 1.5, hard: 2 };
   var DAR = { easy: 'سهل', medium: 'متوسط', hard: 'صعب' };
   var app = document.getElementById('app');
