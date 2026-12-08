@@ -177,3 +177,14 @@ table.t th{color:var(--mut);font-weight:600;font-size:12.5px}
 .exbtn.on{background:#0C3A4A;border-color:#7FE0F0;color:#EAF6FF;box-shadow:0 0 0 1px #7FE0F0 inset}
 .exlab{width:100%;font-size:12px;font-weight:700;color:#7FB8CC;margin:8px 0 2px}
 .exrow{display:flex;flex-wrap:wrap;gap:8px}
+
+/* القطع (passages) - شاشة الامتحان والمراجعة */
+.pcard{border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 14px;background:rgba(255,255,255,.04)}
+.pcard>summary{cursor:pointer;font-size:14.5px;list-style:none;outline:none}
+.pcard>summary::-webkit-details-marker{display:none}
+.pcard>summary::before{content:"\25B8  ";color:var(--cy)}
+.pcard[open]>summary::before{content:"\25BE  "}
+.pcard .pmeta{color:var(--mut);font-size:12.5px}
+.pcard .ptext{margin-top:12px;font-size:15.5px;line-height:2}
+.pcard .ptext p{margin:0 0 12px}
+.pcard .ptext p:last-child{margin-bottom:0}

@@ -107,10 +107,40 @@
     return (b.questions || []).filter(function (q) { return !q.off; });
   }
   function normBank(raw) {
+    var qs = (raw.questions || []).map(normQ);
+    var ps = raw.passages || [];
+    if (ps.length) {
+      var byId = {};
+      qs.forEach(function (q) { if (q.id) byId[q.id] = q; });
+      ps.forEach(function (p) {
+        (p.question_ids || []).forEach(function (qid) { if (byId[qid]) byId[qid].passage = p; });
+      });
+    }
     return {
       lesson: raw.lesson, title: raw.title || ('الدرس ' + raw.lesson), chapter: raw.chapter,
-      questions: (raw.questions || []).map(normQ)
+      questions: qs, passages: ps
     };
+  }
+  /* ---------- القطع (passages) ---------- */
+  function paraList(t) {
+    var lines = String(t == null ? '' : t).replace(/\r/g, '').split(/\n+/)
+      .map(function (x) { return x.trim(); }).filter(function (x) { return x; });
+    var out = [], cur = '';
+    lines.forEach(function (ln) {
+      if (/^\(\d+\)/.test(ln) && cur) { out.push(cur); cur = ln; }
+      else cur = cur ? (cur + '\n' + ln) : ln;
+    });
+    if (cur) out.push(cur);
+    if (!out.length) out.push(String(t == null ? '' : t));
+    return out;
+  }
+  function passageHtml(p) {
+    if (!p || !p.text) return '';
+    var paras = paraList(p.text);
+    return '<details class="pcard"><summary><b>القطعة</b><span class="pmeta"> · ' + paras.length + ' فقرة</span></summary>' +
+      '<div class="ptext">' + paras.map(function (x) {
+        return '<p>' + esc(x).replace(/\n/g, '<br>') + '</p>';
+      }).join('') + '</div></details>';
   }
 
   /* ---------- ideas (افكار الدرس) + خريطة ملفات الشرح ---------- */
@@ -474,6 +504,7 @@
       '<div style="text-align:left"><div id="tmr" class="timer">' + fmt(Math.round((e.endsAt - Date.now()) / 1000)) + '</div>' +
       '<div class="mut" style="font-size:11.5px">الوقت المتبقي</div></div>'));
 
+    if (q.passage) app.insertAdjacentHTML('beforeend', passageHtml(q.passage));
     var card = el('div', 'card');
     card.appendChild(el('div', 'qhead', '<span>سؤال ' + q.n + '</span>' +
       srcchip(q)));
@@ -544,7 +575,7 @@
         noKey++;
         detail.push({ text: q.text, options: q.options, answer: null, chosen: (a == null ? null : a),
           explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: false, nokey: true,
-          lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen });
+          lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen, passage: q.passage || null });
         return;
       }
       per[x.lesson].n++;
@@ -552,7 +583,7 @@
       if (a == null) blank++; else if (ok) { right++; per[x.lesson].c++; } else wrong++;
       detail.push({ text: q.text, options: q.options, answer: q.answer, chosen: (a == null ? null : a),
         explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: ok,
-        lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen });
+        lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen, passage: q.passage || null });
     });
     var scored = e.qs.length - noKey;
     var res = { name: e.name, label: e.label, at: Date.now(), elapsed: elapsed, minutes: e.minutes,
@@ -610,6 +641,7 @@
       if (q.ok) shownOk++;
       var box = el('div'); box.style.cssText = 'border-top:1px solid var(--line);padding-top:12px;margin-top:12px';
       box.appendChild(el('div', 'qchip', srcchip(q)));
+      if (q.passage) box.insertAdjacentHTML('beforeend', passageHtml(q.passage));
       box.appendChild(el('div', 'qtext', '<span style="font-size:15.5px">' + (ix + 1) + '. ' + esc(q.text) + '</span>'));
       if (q.nokey) box.appendChild(el('div', 'mut', '<b style="color:#C06B22">بدون مفتاح إجابة</b>'));
       if (q.img) box.appendChild(figure(q.img));
