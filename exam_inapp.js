@@ -57,6 +57,7 @@
     else if (sm.length && big.length) { big.sort(function (a, b) { return b[2].length - a[2].length; }); big[0][2] = big[0][2].concat(sm); }
     else if (sm.length) big.push(['mixed', 'متنوع', sm]);
     big.forEach(function (g) { push(g[0], g[1], g[2]); });
+    if (out.length === 1 && out[0].label === 'متنوع') out[0].label = 'امتحان الدرس';
     return out;
   }
   function banksFor(sid, target, sec) {
@@ -196,7 +197,7 @@
 
   /* ============ 4) اختيار الامتحان (بالصعوبة) ثم تشغيله ============ */
   function srclab(q) {
-    try { var p = ((q.source || {}).parts || [])[0] || {}; return p.label || ''; } catch (e) { return ''; }
+    try { var p = ((q.source || {}).parts || [])[0] || {}; return num(p.label || ''); } catch (e) { return ''; }
   }
   function mapQ(q) {
     var img = (OPT && OPT[q.id]) || null;

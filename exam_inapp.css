@@ -40,7 +40,7 @@
 .excard.exprimary{background:linear-gradient(180deg,color-mix(in srgb,var(--c,#6B2D8C) 8%,#fff),#fff 62%);
   border-color:color-mix(in srgb,var(--c,#6B2D8C) 34%,#fff)}
 .excard.exprimary .exic{background:color-mix(in srgb,var(--c,#6B2D8C) 16%,#fff);
-  border-color:color-mix(in srgb,var(--c,#6B2D8C) 30%,#fff);color:color-mix(in srgb,var(--c,#6B2D8C) 72%,#101828)}
+  border-color:color-mix(in srgb,var(--c,#6B2D8C) 30%,#fff);color:color-mix(in srgb,var(--c,#6B2D8C) 94%,#101828)}
 .excard.exprimary b{font-size:19px}
 
 /* الواجهتين الامتحانيتين: توأم بوزن أخف */
@@ -143,8 +143,8 @@ body.v2q .v2tag{border:1px solid var(--line)}
 /* ===== الاختيارات: حرف ثابت من اليمين + دايرة ثابتة ===== */
 body.v2q .v2opt{direction:rtl;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
 body.v2q .v2opt .rd{order:0;flex:none}
-body.v2q .v2opt .exl{order:1;flex:none;width:22px;text-align:center;font-weight:900;font-size:13.5px;
-  color:color-mix(in srgb,var(--c,#6B2D8C) 72%,#101828)}
+body.v2q .v2opt .exl{order:1;flex:none;width:26px;text-align:center;font-weight:900;font-size:16px;
+  color:color-mix(in srgb,var(--c,#6B2D8C) 94%,#101828)}
 body.v2q .v2opt .ext{order:2;flex:1;min-width:0;text-align:right}
 /* سطر المصدر: مقروء */
 .exsrc{font-size:13px!important;color:#5D6575!important;margin:-4px 0 16px;font-weight:700}
