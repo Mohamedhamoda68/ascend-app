@@ -519,7 +519,7 @@
     ans[qi] = j;
     try {
       var T = NBx.tools() || {}; T.practice = T.practice || { seen: 0, correct: 0, wrong: 0 };
-      T.practice.seen++; if (j === Q[qi].a) T.practice.correct++; else T.practice.wrong++;
+      T.practice.seen++; if (Q[qi].noKey) { } else if (j === Q[qi].a) T.practice.correct++; else T.practice.wrong++;
       NBx.saveTools(T);
     } catch (e) { }
     EXI.quiz();
