@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '13';
+  var BV = '14';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -29,6 +29,12 @@
   function ready() { document.body.classList.add('v2chap'); document.body.classList.remove('v2les', 'v2q', 'v2unit'); }
   function unitsOf(id) { try { var s = (window.ALL || []).filter(function (x) { return x.id === id; })[0]; return (s && s.units) || []; } catch (e) { return []; } }
   function num(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  var PL = {
+    ch: { zero: 'مفيش أبواب', one: 'باب واحد', two: 'بابين', few: 'أبواب', many: 'باب' },
+    ex: { zero: 'مفيش امتحانات', one: 'امتحان واحد', two: 'امتحانين', few: 'امتحانات', many: 'امتحان' },
+    ls: { zero: 'مفيش دروس', one: 'درس واحد', two: 'درسين', few: 'دروس', many: 'درس' }
+  };
+  function arN(n, f) { n = +n || 0; if (n === 0) return f.zero; if (n === 1) return f.one; if (n === 2) return f.two; if (n <= 10) return num(n) + ' ' + f.few; return num(n) + ' ' + f.many; }
   var DIFF = [['easy', 'سهل'], ['medium', 'متوسط'], ['hard', 'صعب']];
   var MAXQ = 60;
   function diffOf(q) { var d = String((q && q.diff) || '').toLowerCase(); return (d === 'easy' || d === 'medium' || d === 'hard') ? d : 'other'; }
@@ -140,8 +146,8 @@
   function segHTML(sid, ch, sec) {
     var base = "st={s:'" + sid + "',pane:'exam'" + (ch ? ',ch:' + ch : '') + ",sect:'";
     return '<div class="exseg" style="--c:' + secColor(sec) + '">' +
-      '<button class="' + (sec === 'past' ? 'on' : '') + '" onclick="' + base + 'past' + "};R()\">السنوات الماضية والاسترشادي</button>" +
-      '<button class="' + (sec === 'ext' ? 'on' : '') + '" onclick="' + base + 'ext' + "};R()\">أسئلة وأفكار خارجية</button></div>";
+      '<button data-sec="past" class="' + (sec === 'past' ? 'on' : '') + '" onclick="' + base + 'past' + "};R()\">السنوات الماضية والاسترشادي</button>" +
+      '<button data-sec="ext" class="' + (sec === 'ext' ? 'on' : '') + '" onclick="' + base + 'ext' + "};R()\">أسئلة وأفكار خارجية</button></div>";
   }
   function secColor(sec) { return ACC; }
   function countOf(d, x) {
@@ -165,7 +171,7 @@
       var byCh = {}, tot = 0;
       mine.forEach(function (x) { tot += countOf(d, x); (byCh[x.chapter] = byCh[x.chapter] || []).push(x); });
       var units = unitsOf(s.id);
-      var html = '<div class="exsum" style="--c:' + c + '"><b>' + num(Object.keys(byCh).length) + ' أبواب</b><span>' + num(mine.length) + ' امتحان</span><span>' + num(tot) + ' سؤال</span></div>';
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + arN(Object.keys(byCh).length, PL.ch) + '</b><span>' + arN(mine.length, PL.ex) + '</span><span>' + num(tot) + ' سؤال</span></div>';
       Object.keys(byCh).sort(function (a, b) { return a - b; }).forEach(function (ch) {
         var arr = byCh[ch], n = 0;
         arr.forEach(function (x) { n += countOf(d, x); });
@@ -173,10 +179,14 @@
         html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\'};R()">' +
           '<span class="exchn">' + num(ch) + '</span>' +
           '<span class="exchb"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b>' +
-          '<span class="mut">' + num(arr.length) + ' دروس · ' + num(n) + ' سؤال</span></span>' +
+          '<span class="mut">' + arN(arr.length, PL.ls) · ' + num(n) + ' سؤال</span></span>' +
           '<span class="exchev"><svg width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></button>';
       });
       body.innerHTML = html;
+      var has = { past: false, ext: false };
+      (d.idx || []).forEach(function (x) { if (String(x.file || '').indexOf(s.id + '-') === 0) has[x.section || 'past'] = true; });
+      var sg = document.querySelector('.exseg');
+      if (sg) { ['past', 'ext'].forEach(function (k) { var b = sg.querySelector('[data-sec="' + k + '"]'); if (b && !has[k]) b.style.display = 'none'; }); }
     });
   };
 
@@ -192,7 +202,7 @@
       if (!arr.length) { body.innerHTML = '<div class="exempty" style="--c:' + c + '"><b>مفيش امتحانات في الباب ده لسه</b><p class="mut">هيتضاف قريب.</p></div>'; return; }
       var chN = 0; arr.forEach(function (x) { chN += countOf(d, x); });
       c = cc;
-      var html = '<div class="exsum" style="--c:' + c + '"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b><span>' + num(arr.length) + ' دروس</span><span>' + num(chN) + ' سؤال</span></div>' +
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b><span>' + arN(arr.length, PL.ls)</span><span>' + num(chN) + ' سؤال</span></div>' +
         '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>الباب كامل</b>' +
         '<span class="mut">امتحان شامل على كل دروس الباب · ' + num(chN) + ' سؤال</span></div>' +
         '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\',exl:\'ch' + ch + '\'};R()">امتحان الباب</button></div></div>';
@@ -212,6 +222,10 @@
           '</div></div>';
       }).join('');
       body.innerHTML = html;
+      var has = { past: false, ext: false };
+      (d.idx || []).forEach(function (x) { if (String(x.file || '').indexOf(s.id + '-') === 0) has[x.section || 'past'] = true; });
+      var sg = document.querySelector('.exseg');
+      if (sg) { ['past', 'ext'].forEach(function (k) { var b = sg.querySelector('[data-sec="' + k + '"]'); if (b && !has[k]) b.style.display = 'none'; }); }
     });
   };
 
@@ -257,7 +271,7 @@
     var c = subjColor(sid), body = document.getElementById('exbody'); if (!body) return;
     var isCh = String(target).indexOf('ch') === 0;
     var head = '<div class="exsum" style="--c:' + c + '"><b>' + (isCh ? ('الباب كامل · الباب ' + num(String(target).slice(2))) : ('الدرس ' + ESC(target))) + '</b>' +
-      '<span>' + num(total) + ' سؤال</span><span>' + num(sets.length) + ' امتحان</span></div>';
+      '<span>' + num(total) + ' سؤال</span><span>' + arN(sets.length, PL.ex)</span></div>';
     var rows = sets.map(function (st) {
       var lab = st.label + (st.parts > 1 ? (' · الجزء ' + num(st.part)) : '');
       var chip = '<span class="exd ' + ({ easy: 'e', medium: 'm', hard: 'h' }[st.d] || 'o') + '">' + ESC(lab) + '</span>';
