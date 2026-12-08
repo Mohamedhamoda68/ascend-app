@@ -174,6 +174,23 @@
         (sec === 'past' ? '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>امتحان شامل</b>' +
         '<span class="mut">٣٠ سؤال من كل الأبواب بنسبة أسئلة كل باب · مؤقت وتصحيح فوري</span></div>' +
         '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:1,exl:\'@@ALL\'};R()">ابدأ</button></div></div>' : '') ;
+      var isLessonTree = rows.every(function (x) { return /^[a-z]+-\d+-\d+$/.test(String(x.file || '').replace(/\.json$/, '')); });
+      if (isLessonTree) {
+        var byCh = {}, order = [];
+        rows.forEach(function (x) { var k = String(x.chapter || '1'); if (!byCh[k]) { byCh[k] = []; order.push(k); } byCh[k].push(x); });
+        order.sort(function (p1, p2) { return (+p1) - (+p2); });
+        var UN = unitsOf(s.id);
+        order.forEach(function (k) {
+          var g = byCh[k], qn = 0; g.forEach(function (x) { qn += countOf(d, x); });
+          var uu = UN[(+k) - 1], t = (uu && uu.t) || ('الباب ' + k);
+          t = String(t).replace(/^الباب\s+\S+:\s*/, '');
+          html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + k + ',sect:\'' + sec + '\'};R()">' +
+            '<span class="exchn">' + num(k) + '</span>' +
+            '<span class="exchb"><b>' + ESC(t) + '</b>' +
+            '<span class="mut">' + arN(g.length, PL.ls) + ' · ' + num(qn) + ' سؤال</span></span>' +
+            '<span class="exchev"><svg width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></button>';
+        });
+      } else {
       rows.forEach(function (x, i) {
         var n = countOf(d, x);
         var t = String(x.title || x.lesson || '').replace(/\s*\((أحياء|جيولوجيا|علمى|علمي|أدبى|أدبي)\)\s*/g, ' ').trim();
@@ -183,6 +200,7 @@
           '<span class="mut">' + num(n) + ' سؤال</span></span>' +
           '<span class="exchev"><svg width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></button>';
       });
+      }
       body.innerHTML = html;
       var has = { past: false, ext: false };
       (d.idx || []).forEach(function (x) { if (String(x.file || '').indexOf(s.id + '-') === 0) has[x.section || 'past'] = true; });
