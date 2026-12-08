@@ -173,7 +173,7 @@
     if (S.cache[lesson]) return Promise.resolve(S.cache[lesson]);
     var it = S.manifest.filter(function (x) { return x.lesson === lesson; })[0];
     if (!it) return Promise.reject(new Error('الدرس غير موجود في الفهرس: ' + lesson));
-    return fetch('bank/' + it.file, { cache: 'force-cache' }).then(function (r) { return r.json(); })
+    return fetch('bank/' + it.file, { cache: 'no-store' }).then(function (r) { return r.json(); })
       .then(function (b) { S.cache[lesson] = normBank(b); return S.cache[lesson]; });
   }
   function getChapter(ch) {
