@@ -179,7 +179,7 @@
         html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\'};R()">' +
           '<span class="exchn">' + num(ch) + '</span>' +
           '<span class="exchb"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b>' +
-          '<span class="mut">' + arN(arr.length, PL.ls) · ' + num(n) + ' سؤال</span></span>' +
+          '<span class="mut">' + arN(arr.length, PL.ls) + ' · ' + num(n) + ' سؤال</span></span>' +
           '<span class="exchev"><svg width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></button>';
       });
       body.innerHTML = html;
@@ -202,7 +202,7 @@
       if (!arr.length) { body.innerHTML = '<div class="exempty" style="--c:' + c + '"><b>مفيش امتحانات في الباب ده لسه</b><p class="mut">هيتضاف قريب.</p></div>'; return; }
       var chN = 0; arr.forEach(function (x) { chN += countOf(d, x); });
       c = cc;
-      var html = '<div class="exsum" style="--c:' + c + '"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b><span>' + arN(arr.length, PL.ls)</span><span>' + num(chN) + ' سؤال</span></div>' +
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b><span>' + arN(arr.length, PL.ls) + '</span><span>' + num(chN) + ' سؤال</span></div>' +
         '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>الباب كامل</b>' +
         '<span class="mut">امتحان شامل على كل دروس الباب · ' + num(chN) + ' سؤال</span></div>' +
         '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\',exl:\'ch' + ch + '\'};R()">امتحان الباب</button></div></div>';
@@ -271,7 +271,7 @@
     var c = subjColor(sid), body = document.getElementById('exbody'); if (!body) return;
     var isCh = String(target).indexOf('ch') === 0;
     var head = '<div class="exsum" style="--c:' + c + '"><b>' + (isCh ? ('الباب كامل · الباب ' + num(String(target).slice(2))) : ('الدرس ' + ESC(target))) + '</b>' +
-      '<span>' + num(total) + ' سؤال</span><span>' + arN(sets.length, PL.ex)</span></div>';
+      '<span>' + num(total) + ' سؤال</span><span>' + arN(sets.length, PL.ex) + '</span></div>';
     var rows = sets.map(function (st) {
       var lab = st.label + (st.parts > 1 ? (' · الجزء ' + num(st.part)) : '');
       var chip = '<span class="exd ' + ({ easy: 'e', medium: 'm', hard: 'h' }[st.d] || 'o') + '">' + ESC(lab) + '</span>';
