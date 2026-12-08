@@ -55,6 +55,7 @@ def qtext(t):
     t = str(t or '')
     if HASAR.search(t):
         return qfmt(t, math=bd)
+    t = re.sub(r'[ \t]*\n[ \t]*', ' ', t).strip()
     return '<span class="ltrq" dir="ltr">' + qfmt(t, math=bd) + '</span>'
 
 
@@ -88,15 +89,16 @@ CSS = '''
  .hint{font-size:10.5px;color:#667085;margin-bottom:5mm;padding:3mm 4mm;background:#F9FAFB;
    border:1px solid #EAECF0;border-radius:2mm}
  .psg{margin:0 0 5mm;padding:3.5mm 4mm;background:#FCFCFD;border:1px solid #EAECF0;border-radius:2mm;
-   font-size:11.6px;line-height:1.95;page-break-inside:avoid}
+   font-size:11.2px;line-height:1.9;page-break-inside:auto}
  .psg b{display:block;font-size:10.5px;color:#6B2D8C;margin-bottom:1.5mm}
  .sect{margin:5mm 0 3mm;padding:2.4mm 3mm;border-radius:2mm;font-weight:900;font-size:11.5px;
    border:1px solid #EAECF0;background:#F9FAFB;color:#475467;page-break-after:avoid}
  .sect .n{font-weight:700;opacity:.8;margin-inline-start:2mm}
- .pq{margin:0 0 3.4mm;page-break-inside:avoid}
+ .pq{margin:0 0 3.4mm;page-break-inside:avoid;break-inside:avoid;orphans:4;widows:4}
  .pq .qt{font-size:12.4px;line-height:1.9;white-space:pre-line}
  .pq .qn{font-weight:900;color:#6B2D8C;margin-inline-end:2mm}
- .ltrq{direction:ltr;unicode-bidi:isolate;text-align:left;display:block}
+ .ltrq{direction:ltr;unicode-bidi:isolate;text-align:left;display:inline-block;vertical-align:top;max-width:100%}
+ .pq .qt:has(.ltrq){white-space:normal;direction:ltr;text-align:left}
  .psrc{font-size:9px;color:#7C8798;margin:0.8mm 0 0;font-weight:600}
  .psrc::before{content:"· ";color:#D0D5DD}
  .tagt{display:inline-block;font-size:9.5px;font-weight:800;color:#4338CA;background:#EEF2FF;
