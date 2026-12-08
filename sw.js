@@ -1,5 +1,5 @@
 // ASCEND service worker: small shell cached after first visit, PDFs cached only when opened.
-const V='ascend-v3-3';
+const V='ascend-v3-4';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{
   e.waitUntil((async()=>{
@@ -24,10 +24,10 @@ self.addEventListener('fetch',e=>{
   // page navigations and html: network first, so a new build shows on the first open
   const page=r.mode==='navigate'||/\.html?$/i.test(u.pathname);
   if(pdf){
-    e.respondWith(fetch(r).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
+    e.respondWith(fetch(r,{cache:'reload'}).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
       .catch(()=>caches.open(V).then(c=>c.match(r)).then(h=>h||Response.error())));
   }else if(page){
-    e.respondWith(fetch(r).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
+    e.respondWith(fetch(r,{cache:'reload'}).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
       .catch(()=>caches.open(V).then(c=>c.match(r)).then(h=>h||Response.error())));
   }else{
     e.respondWith(caches.open(V).then(c=>c.match(r).then(h=>{
