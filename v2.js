@@ -1,6 +1,7 @@
 /* ASCEND v2 — lesson page + question page skin. Additive: wraps R(), never replaces existing screens. */
 (function(){
   var V2 = window.V2 = {};
+  function arNum(x){return String(x==null?'':x).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]});}
   var ESC=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 
   function blobs(){
@@ -241,7 +242,7 @@
     var chip=ESC(subjName())+' · '+ESC(ttl);
     var cards=files.map(function(f,i){
       var ty=TYPE[f.k]||{bg:'#F0EEF5',fg:'#5A5F70'};
-      var pg=f.pg?('<span>'+f.pg+' صفحة</span>'):'';
+      var pg=f.pg?('<span>'+arNum(f.pg)+' صفحة</span>'):'';
       var openPill = i===0?'كمّل':'ابدأ';
       return '<div class="v2fc">'+
         '<div class="v2fi" style="background:'+ty.bg+';color:'+ty.fg+'">'+ESC(f.k||'ملف')+'</div>'+
@@ -261,11 +262,11 @@
         '<div class="v2hs">'+ESC(subjName())+' · '+ESC(unitName())+' · ثالثة ثانوي</div>'+
         '<div class="v2hrow"><div class="v2bar"><i style="width:'+pct+'%"></i></div><button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
-      '<div class="v2note">'+(files.length?('الدرس فيه <b>'+files.length+' ملفات</b>'+(pages?' · '+pages+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
+      '<div class="v2note">'+(files.length?('الدرس فيه <b>'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
       '<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>'+
       '<div id="v2exbar" class="v2exbar"></div>'+
       '<div class="v2files">'+cards+'</div>'+
-      (Q.list.length?('<button class="v2drill" onclick="V2.openQuiz()">تدرّب على الدرس · '+Q.list.length+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'');
+      (Q.list.length?('<button class="v2drill" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'');
     try{ examBar(); }catch(e){}
     window.scrollTo(0,0);
   };
