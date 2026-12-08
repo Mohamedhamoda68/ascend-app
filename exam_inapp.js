@@ -174,7 +174,7 @@
         (sec === 'past' ? '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>امتحان شامل</b>' +
         '<span class="mut">٣٠ سؤال من كل الأبواب بنسبة أسئلة كل باب · مؤقت وتصحيح فوري</span></div>' +
         '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:1,exl:\'@@ALL\'};R()">ابدأ</button></div></div>' : '') ;
-      var isLessonTree = rows.every(function (x) { return /^[a-z]+-\d+-\d+$/.test(String(x.file || '').replace(/\.json$/, '')); });
+      var isLessonTree = rows.every(function (x) { return /^[a-z]+-\d+-\d+(-(past|ext))?$/.test(String(x.file || '').replace(/\.json$/, '')); });
       if (isLessonTree) {
         var byCh = {}, order = [];
         rows.forEach(function (x) { var k = String(x.chapter || '1'); if (!byCh[k]) { byCh[k] = []; order.push(k); } byCh[k].push(x); });
