@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '21';
+  var BV = '22';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -328,6 +328,7 @@
     } catch (e) { }
     return t;
   }
+  function figV(p) { p = String(p || ''); return p.indexOf('?') < 0 ? p + '?v=' + BV : p; }
   function LB(x) { x = String(x || ''); return x.indexOf('امتحان') === 0 ? x : 'امتحان ' + x; }
   function nl2br(t) { return String(t || '').split('\n').map(function (x) { return MTH2(x); }).join('<br>'); }
   var QMARK = /^(ما|أي|أى|عند|ادرس|حدد|رتب|قارن|اذكر|علل|فسر|توقع|أثبت|ماذا|اختر|أكمل|اكتب|بم|كيف|لماذا|استنتج|أوجد|احسب|بين|وضح|صنف|سمِّ|سمى)\b/;
@@ -406,7 +407,7 @@
       why = '<div class="v2why"><h3 class="' + (ok ? '' : 'bad') + '">' + (ok ? 'برافو عليك!' : 'مش المرة دي') + '</h3><p>' + MTH2(q.why || corr) + '</p></div>';
     }
     var wide = /^(bi|geo)-/.test(String(lessonNow || ''));
-    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + (wide ? ' exfigwide' : '') + '" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
+    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + (wide ? ' exfigwide' : '') + '" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(figV(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig)) + '" alt="شكل السؤال" loading="lazy">' : '';
     var hint = (q.lo && q.fig) ? '<div class="exhint">اختر اللوحة الصحيحة من الشكل</div>' : '';
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
@@ -465,7 +466,7 @@
     if (essays.length) {
       html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">أسئلة مقالية — راجعها بنفسك</div></div>' + essays.map(function (it) {
         var q = it[1];
-        var im = q.fig ? '<img class="exfig" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
+        var im = q.fig ? '<img class="exfig" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(figV(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig)) + '" alt="شكل السؤال" loading="lazy">' : '';
         return '<div class="v2rbody"><div class="v2rtitle">' + fmtQ(q.q) + '</div>' + im +
           (q.why ? '<div class="mut" style="margin-top:6px"><b>الإجابة النموذجية: </b>' + MTH2(q.why) + '</div>' : '') + '</div>';
       }).join('');
