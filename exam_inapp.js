@@ -536,7 +536,7 @@
       card = '<div class="v2rcard"><div class="v2rrate">' + num(pc) + '٪</div><div class="v2rsum">' + num(right) + ' صح من ' + num(mcqN) + ' · ' + ESC(rate) + '</div>' +
         '<div class="v2rtags"><span class="v2rtag">صح ' + num(right) + '</span><span class="v2rtag">غلط ' + num(mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + num(essays.length) + '</span>' : '') + (noKeyList.length ? '<span class="v2rtag">من غير مفتاح ' + num(noKeyList.length) + '</span>' : '') + '</div></div>';
     }
-    var _sid0 = (window.st && st.s) || ''; var _nm = ''; try { ((window.ALL_SUBJ ? ALL_SUBJ() : []) || []).forEach(function (x) { if (x && x.id === _sid0) _nm = String(x.name || ''); }); } catch (e) { }
+    var _sid0 = (window.st && st.s) || ''; var _NM = { ph: 'الفيزياء', ch: 'الكيمياء', bi: 'الأحياء', ar: 'اللغة العربية', en: 'اللغة الإنجليزية', geo: 'الجيولوجيا' }; var _nm = _NM[_sid0] || ''; try { ((window.ALL_SUBJ ? ALL_SUBJ() : []) || []).forEach(function (x) { if (x && x.id === _sid0 && x.name) _nm = String(x.name); }); } catch (e) { }
     var _ttl = (String(lessonNow) === '@@ALL') ? ('امتحان شامل' + (_nm ? (' · ' + _nm) : '')) : LB(paperTitle || lessonNow);
     var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(_ttl) + ' · ' + num(Q.length) + ' سؤال</div></div>' + card;
     function block(list, title) {
@@ -549,7 +549,7 @@
       }).join('');
     }
     if (noKeyList.length) {
-      html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">إجاباتك المسجلة (' + noKeyList.length + ')</div>' +
+      html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">إجاباتك المسجلة (' + num(noKeyList.length) + ')</div>' +
         '<div class="v2rhs">الأسئلة دي من بنك من غير مفتاح، فمفيش صح أو غلط — بس اختيارك محفوظ.</div></div>' + noKeyList.map(function (it) {
           var i = it[0], q = it[1];
           var ch = (ans[i] != null && q.o[ans[i]] != null) ? ('<b>' + ['أ', 'ب', 'ج', 'د'][ans[i]] + ') </b>' + optHTML(q.o[ans[i]])) : '<span class="mut">مفيش اختيار</span>';
