@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '20';
+  var BV = '21';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -440,7 +440,7 @@
     });
     var pc = mcqN ? Math.round(100 * right / mcqN) : 0;
     var rate = pc >= 85 ? 'ممتاز' : pc >= 70 ? 'كويس' : pc >= 50 ? 'محتاج مراجعة' : 'ابدأ من الشرح';
-    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' +
+    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(paperTitle || lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' +
       '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + mcqN + ' · ' + ESC(rate) + '</div>' +
       '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + '</div></div>';
     function block(list, title) {
