@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '15';
+  var BV = '16';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -300,7 +300,8 @@
   function qtHTML(t) {
     t = String(t || '');
     var ltr = !/[\u0600-\u06FF]/.test(t);
-    return '<div class="v2qt"' + (ltr ? ' dir="ltr" style="text-align:left;unicode-bidi:isolate"' : '') + '>' + fmtQ(t) + '</div>';
+    if (ltr) return '<div class="v2qt" dir="ltr" style="text-align:left;unicode-bidi:isolate">' + ESC(t) + '</div>';
+    return '<div class="v2qt">' + fmtQ(t) + '</div>';
   }
   function hideMissingPdf() {
     [].slice.call(document.querySelectorAll('a.expdf')).forEach(function (a) {
