@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '25';
+  var BV = '26';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -526,9 +526,17 @@
     });
     var pc = mcqN ? Math.round(100 * right / mcqN) : 0;
     var rate = pc >= 85 ? 'ممتاز' : pc >= 70 ? 'كويس' : pc >= 50 ? 'محتاج مراجعة' : 'ابدأ من الشرح';
-    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(paperTitle || lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' +
-      '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + mcqN + ' · ' + ESC(rate) + '</div>' +
-      '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + '</div></div>';
+    var answeredN = 0; Q.forEach(function (q, i) { if (ans[i] != null) answeredN++; });
+    var card;
+    if (!mcqN && noKeyList.length) {
+      card = '<div class="v2rcard"><div class="v2rrate">' + answeredN + ' / ' + Q.length + '</div>' +
+        '<div class="v2rsum">جاوبت ' + answeredN + ' من ' + Q.length + ' سؤال · البنك ده من غير مفتاح إجابة، فمفيش نسبة صح</div>' +
+        '<div class="v2rtags"><span class="v2rtag">اتجاوب ' + answeredN + '</span><span class="v2rtag">فاضي ' + (Q.length - answeredN) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + '</div></div>';
+    } else {
+      card = '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + mcqN + ' · ' + ESC(rate) + '</div>' +
+        '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + (noKeyList.length ? '<span class="v2rtag">من غير مفتاح ' + noKeyList.length + '</span>' : '') + '</div></div>';
+    }
+    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(paperTitle || lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' + card;
     function block(list, title) {
       if (!list.length) return '';
       return '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">' + title + '</div></div>' + list.map(function (it) {
@@ -557,9 +565,15 @@
       }).join('');
     }
     var ch = (lessonNow || '1-1').split('-')[0];
-    html += '<div class="row" style="gap:10px;margin:18px 0 8px;flex-wrap:wrap">' +
-      '<button class="exbtn" onclick="st={s:\'ph\',pane:\'exam\',ch:' + ch + ',exl:\'' + ESC(lessonNow) + '\'};R()">كل امتحانات الدرس</button>' +
-      '<button class="exghost" onclick="st={s:\'ph\',pane:\'exam\',ch:' + ch + '};R()">ارجع للدروس</button></div>';
+    var sidNow = (window.st && st.s) || 'ph';
+    if (String(lessonNow) === '@@ALL') {
+      html += '<div class="row" style="gap:10px;margin:18px 0 8px;flex-wrap:wrap">' +
+        '<button class="exbtn" onclick="st={s:\'' + sidNow + '\',pane:\'exam\'};R()">ارجع لامتحانات المادة</button></div>';
+    } else {
+      html += '<div class="row" style="gap:10px;margin:18px 0 8px;flex-wrap:wrap">' +
+        '<button class="exbtn" onclick="st={s:\'' + sidNow + '\',pane:\'exam\',ch:' + ch + ',exl:\'' + ESC(lessonNow) + '\'};R()">كل امتحانات الدرس</button>' +
+        '<button class="exghost" onclick="st={s:\'' + sidNow + '\',pane:\'exam\',ch:' + ch + '};R()">ارجع للدروس</button></div>';
+    }
     m.innerHTML = html;
     try {
       var T = NBx.tools() || {}; T.results = T.results || []; T.results.push({ c: right, n: Q.length, t: Date.now(), l: lessonNow });
