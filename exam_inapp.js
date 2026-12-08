@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '19';
+  var BV = '20';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -270,10 +270,11 @@
   EXI.sets = function (sid, target, ch, sets, total) {
     var c = subjColor(sid), body = document.getElementById('exbody'); if (!body) return;
     var isCh = String(target).indexOf('ch') === 0;
-    var head = '<div class="exsum" style="--c:' + c + '"><b>' + (isCh ? ('الباب كامل · الباب ' + num(String(target).slice(2))) : ('الدرس ' + ESC(target))) + '</b>' +
+    var _ptt = paperTitleOf(target, sid);
+    var head = '<div class="exsum" style="--c:' + c + '"><b>' + (isCh ? ('الباب كامل · الباب ' + num(String(target).slice(2))) : (_ptt ? ESC(_ptt) : ('الدرس ' + ESC(target)))) + '</b>' +
       '<span>' + num(total) + ' سؤال</span><span>' + arN(sets.length, PL.ex) + '</span></div>';
     var rows = sets.map(function (st) {
-      var lab = st.label + (st.parts > 1 ? (' · الجزء ' + num(st.part)) : '');
+      var lab = (((st.label === 'غير مصنف' || !st.label) && _ptt) ? _ptt : st.label) + (st.parts > 1 ? (' · الجزء ' + num(st.part)) : '');
       var chip = '<span class="exd ' + ({ easy: 'e', medium: 'm', hard: 'h' }[st.d] || 'o') + '">' + ESC(lab) + '</span>';
       return '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb">' + chip +
         '<span class="mut">' + num(st.n) + ' سؤال</span></div>' +
@@ -288,7 +289,7 @@
   EXI.start = function (sid, target, set, ch) {
     var m = mainEl(); if (!m) return;
     try { document.body.style.setProperty('--acc', ACC); } catch (e) { }
-    lessonNow = target; var _pt = ''; try { (IDX || []).forEach(function (r) { if (_pt) return;   var same = String(r.lesson) === String(target);   var sub = !sid || String(r.subject || '') === String(sid) || String(r.file || '').indexOf(String(sid) + '-') === 0;   if (same && sub && r.title) _pt = String(r.title); }); } catch (e) { } paperTitle = _pt; var _lb = String(set.label || ''); lessonTag = (_lb === '' || _lb === 'غير مصنف')   ? (_pt || _lb)   : (_lb + (set.parts > 1 ? (' · ج' + set.part) : '')); qi = 0; ans = {};
+    lessonNow = target; var _pt = paperTitleOf(target, sid); paperTitle = _pt; var _lb = String(set.label || ''); lessonTag = (_lb === '' || _lb === 'غير مصنف')   ? (_pt || _lb)   : (_lb + (set.parts > 1 ? (' · ج' + set.part) : '')); qi = 0; ans = {};
     document.body.classList.add('v2q'); document.body.classList.remove('v2les', 'v2chap', 'v2unit');
     Q = (set.qs || []).map(mapQ);
     if (!Q.length) { m.innerHTML = '<div class="warn">الامتحان ده فاضي.</div>'; return; }
@@ -308,6 +309,24 @@
         if (!r.ok) { var b = a.closest ? a.closest('.exrow') : null; if (b) b.style.display = 'none'; else a.style.display = 'none'; }
       }).catch(function () { });
     });
+  }
+  function paperTitleOf(target, sid) {
+    var t = '';
+    try {
+      (IDX || []).forEach(function (r) {
+        if (t) return;
+        var key = String(r.file || '').replace(/\.json$/, '');
+        var sub = !sid || String(r.subject || '') === String(sid) || String(r.file || '').indexOf(String(sid) + '-') === 0;
+        if (!sub) return;
+        if (key === String(target) || String(r.lesson) === String(target)) t = String(r.title || '');
+      });
+      if (!t) (IDX || []).forEach(function (r) {
+        if (t) return;
+        var sub = !sid || String(r.subject || '') === String(sid) || String(r.file || '').indexOf(String(sid) + '-') === 0;
+        if (sub && String(target).indexOf(String(r.lesson || '@@')) >= 0) t = String(r.title || '');
+      });
+    } catch (e) { }
+    return t;
   }
   function LB(x) { x = String(x || ''); return x.indexOf('امتحان') === 0 ? x : 'امتحان ' + x; }
   function nl2br(t) { return String(t || '').split('\n').map(function (x) { return MTH2(x); }).join('<br>'); }
