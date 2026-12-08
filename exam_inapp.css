@@ -159,3 +159,20 @@ body.v2q .v2opt .ext{order:2;flex:1;min-width:0;text-align:right}
 .exfig.exfigsm{min-width:180px;image-rendering:auto;max-width:100%}
 /* بلوك السؤال المقالي */
 .exessay{border:1px dashed #C7CBD6;border-radius:12px;padding:12px 14px;background:#FCFCFD;color:#475467;font-size:14px;line-height:1.9;margin:0 0 16px}
+
+/* ===== شاشة الامتحان على الديسكتوب: عمود بعرض الموبايل في النص ===== */
+body.v2q .app{max-width:560px!important;margin-inline:auto!important}
+body.v2q #main{width:100%!important}
+/* سطر الإجابة داخل ورقة النتيجة */
+.v2rans{display:inline-block;max-width:100%;margin-top:10px;background:#F3EDF9;color:#3D1A57;
+  border-radius:14px;padding:9px 13px;font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+.v2rans b{color:#14603A}
+.v2rbody .v2rans{background:#F3EDF9}
+/* ألوان الخيارات: نفس التشبع للصح والغلط */
+.v2opt.ok{background:#E4F5EB!important;border-color:#7CC79B!important;color:#12603A!important}
+.v2opt.no{background:#FBE3E1!important;border-color:#E08D80!important;color:#7E1D10!important}
+/* عنوان سبب الخطأ أوضح */
+.v2why h3{font-size:17px!important;font-weight:900!important;padding:9px 14px;border-radius:14px;display:inline-block}
+.v2why h3.bad{background:#FBE3E1!important;color:#8E1F12!important}
+.v2why h3:not(.bad){background:#E4F5EB!important;color:#12603A!important}
+.v2why p{font-size:14px!important;line-height:1.95!important;color:#25293A!important}

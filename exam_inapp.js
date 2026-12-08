@@ -318,9 +318,12 @@
     var answered = ans[qi];
     var pct = (100 * (qi + 1) / Q.length).toFixed(2);
     var tags = '<span class="v2tag" style="background:#F2F4F7;color:#475467">' + ESC(LB(lessonTag || lessonNow)) + '</span>';
-    if (q.diff === 'easy') tags += '<span class="exd e">سهل</span>';
-    else if (q.diff === 'medium') tags += '<span class="exd m">متوسط</span>';
-    else if (q.diff === 'hard') tags += '<span class="exd h">صعب</span>';
+    var _lab = String(lessonTag || lessonNow || '');
+    if (_lab.indexOf('سهل') < 0 && _lab.indexOf('متوسط') < 0 && _lab.indexOf('صعب') < 0) {
+      if (q.diff === 'easy') tags += '<span class="exd e">سهل</span>';
+      else if (q.diff === 'medium') tags += '<span class="exd m">متوسط</span>';
+      else if (q.diff === 'hard') tags += '<span class="exd h">صعب</span>';
+    }
     var isEssay = !!q.essay;
     var opts = isEssay ? '<div class="exessay">سؤال مقالي: اكتب إجابتك في ورقة خارجية. الإجابة النموذجية هتظهر في ورقة النتيجة تحت «أسئلة مقالية — راجعها بنفسك».</div>' : q.o.map(function (o, j) {
       var cls = 'v2opt', mark = '';
@@ -374,7 +377,7 @@
       return '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">' + title + '</div></div>' + list.map(function (it) {
         var i = it[0], q = it[1];
         return '<div class="v2rbody"><div class="v2rtitle">' + MTH2(q.q) + '</div>' +
-          '<div class="v2rreveal"><b>الصح: ' + optHTML(q.o[q.a] || '') + '</b>' + (ans[i] != null && ans[i] !== q.a ? ' · إجابتك: ' + optHTML(q.o[ans[i]] || '') : '') + '</div>' +
+          '<div class="v2rans"><b>الصح: ' + optHTML(q.o[q.a] || '') + '</b>' + (ans[i] != null && ans[i] !== q.a ? ' · إجابتك: ' + optHTML(q.o[ans[i]] || '') : '') + '</div>' +
           (q.why ? '<div class="mut" style="margin-top:6px">' + MTH2(q.why) + '</div>' : '') + '</div>';
       }).join('');
     }
