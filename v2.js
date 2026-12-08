@@ -39,6 +39,30 @@
     if(!note) return arr;
     return arr.map(function(x){ var o={}; for(var q in x) o[q]=x[q]; o.t=(x.t||'')+' \u00b7 '+note; return o; });
   }
+  function isBundleLesson(t){ return /أسئلة وامتحانات|ملفات الباب كاملًا|بنك أسئلة/.test(String(t||'')); }
+  function vids(c){
+    var out=[];
+    try{
+      var L=(c&&c.lesson)||{};
+      if(isBundleLesson(L.t)) return out;
+      var arr=(L.yt&&L.yt.length)?L.yt:((window.YT_LESSON||{})[c.s]||{})[L.t];
+      if(!arr||!arr.length) return out;
+      for(var i=0;i<arr.length;i++){
+        var v=arr[i]||{};
+        if(!/^[A-Za-z0-9_-]{11}$/.test(String(v.id||''))) continue;
+        out.push({id:v.id,title:v.title||'',teacher:v.teacher||''});
+      }
+    }catch(e){}
+    return out;
+  }
+  function vidBlock(){
+    var c=cur(); var V=vids(c); if(!V.length) return '';
+    return '<div class="v2vid">'+V.map(function(v){
+      return '<a class="v2vb" href="https://www.youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener">'+
+        '<span class="v2vpl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>'+
+        '<span class="v2vt"><b>شاهد الشرح</b>'+(v.teacher?'<i>'+ESC(v.teacher)+'</i>':'')+'</span></a>';
+    }).join('')+'</div>';
+  }
   function lessonFiles(){
     var c=cur(); if(!c||!c.lesson) return [];
     var f=((c.lesson.pdfs)||[]).filter(function(x){return x&&x.p});
@@ -263,6 +287,7 @@
         '<div class="v2hrow"><div class="v2bar"><i style="width:'+pct+'%"></i></div><button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
       '<div class="v2note">'+(files.length?('الدرس فيه <b>'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
+      vidBlock()+
       '<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>'+
       '<div id="v2exbar" class="v2exbar"></div>'+
       '<div class="v2files">'+cards+'</div>'+
