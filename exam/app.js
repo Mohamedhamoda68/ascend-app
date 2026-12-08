@@ -13,6 +13,8 @@
 (function () {
   'use strict';
   var LET = ['أ', 'ب', 'ج', 'د'];
+  /* السؤال اللي مفتاحه فاضي (null/''/-1) مايتحسبش صح ولا غلط */
+  function hasKey(q) { var a = q && q.answer; return a != null && a !== '' && a !== -1 && isFinite(Number(a)); }
   var LET_IX = { 'أ': 0, 'ا': 0, 'ب': 1, 'ج': 2, 'د': 3 };
   var DMIN = { easy: 1, medium: 1.5, hard: 2 };
   var DAR = { easy: 'سهل', medium: 'متوسط', hard: 'صعب' };
@@ -485,16 +487,20 @@
       opts.appendChild(d);
     });
     card.appendChild(opts);
+    if (!e.qs.some(function (z) { return hasKey(z.q); })) {
+      card.appendChild(el('div', 'mut', '<b style="color:#C06B22">الورقة دي بدون مفتاح إجابة</b> — للمراجعة بس، مفيش تصحيح ولا درجة.'));
+    }
     app.appendChild(card);
 
     var nav = el('div', 'nav');
     var prev = el('button', 'btn ghost', 'السابق'); prev.disabled = S.i === 0;
     prev.onclick = function () { S.i--; screenExam(); };
-    var next = el('button', 'btn pri', S.i === e.qs.length - 1 ? 'سلّم الامتحان' : 'التالي');
+    var keyed = e.qs.filter(function (z) { return hasKey(z.q); }).length;
+    var next = el('button', 'btn pri', S.i === e.qs.length - 1 ? (keyed ? 'سلّم الامتحان' : 'مراجعة الورقة') : 'التالي');
     next.onclick = function () {
       if (S.i === e.qs.length - 1) {
         var left = e.qs.length - Object.keys(e.answers).length;
-        if (left > 0 && !confirm('فاضل ' + left + ' سؤال من غير إجابة. تسلّم؟')) return;
+        if (keyed && left > 0 && !confirm('فاضل ' + left + ' سؤال من غير إجابة. تسلّم؟')) return;
         finish(false);
       } else { S.i++; screenExam(); }
     };
@@ -530,19 +536,28 @@
   function doFinish(auto) {
     if (S.tick) { clearInterval(S.tick); S.tick = null; }
     var e = S.exam, elapsed = Math.round((Date.now() - e.startedAt) / 1000);
-    var per = {}, right = 0, wrong = 0, blank = 0, detail = [];
+    var per = {}, right = 0, wrong = 0, blank = 0, noKey = 0, detail = [];
     e.qs.forEach(function (x, ix) {
       var a = e.answers[ix], q = x.q;
       per[x.lesson] = per[x.lesson] || { title: x.title, c: 0, n: 0, ch: x.chapter };
+      if (!hasKey(q)) {
+        noKey++;
+        detail.push({ text: q.text, options: q.options, answer: null, chosen: (a == null ? null : a),
+          explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: false, nokey: true,
+          lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen });
+        return;
+      }
       per[x.lesson].n++;
-      var ok = (a != null && a === q.answer);
+      var ok = (a != null && Number(a) === Number(q.answer));
       if (a == null) blank++; else if (ok) { right++; per[x.lesson].c++; } else wrong++;
       detail.push({ text: q.text, options: q.options, answer: q.answer, chosen: (a == null ? null : a),
         explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: ok,
         lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen });
     });
+    var scored = e.qs.length - noKey;
     var res = { name: e.name, label: e.label, at: Date.now(), elapsed: elapsed, minutes: e.minutes,
-      total: e.qs.length, right: right, wrong: wrong, blank: blank, auto: !!auto, per: per, detail: detail };
+      total: e.qs.length, scored: scored, noKey: noKey, right: right, wrong: wrong, blank: blank,
+      auto: !!auto, per: per, detail: detail };
     try {
       var all = JSON.parse(localStorage.getItem('ascend_exam_results') || '[]');
       all.push({ name: res.name, label: res.label, at: res.at, right: right, total: res.total });
@@ -552,18 +567,24 @@
   }
 
   function screenResult(res) {
-    var pct = Math.round(100 * res.right / res.total);
+    var pct = res.scored ? Math.round(100 * res.right / res.scored) : 0;
     app.innerHTML = '';
     app.appendChild(el('div', 'hd', '<div><h1>نتيجة الامتحان</h1><div class="sub">' +
       esc(res.name) + ' · ' + esc(res.label) + '</div></div>'));
 
-    app.appendChild(el('div', 'card', '<div class="score">' +
+    if (!res.scored) {
+      app.appendChild(el('div', 'card', '<div style="font-size:15.5px"><b>الورقة دي بدون مفتاح إجابة</b>' +
+        '<div class="mut" style="margin-top:6px">مفيش تصحيح ولا درجة. الورقة معروضة للمراجعة بس (' +
+        res.total + ' سؤال).</div></div>'));
+    } else app.appendChild(el('div', 'card', '<div class="score">' +
       '<div class="ring" style="--p:' + pct + '"><b>' + pct + '%</b></div>' +
-      '<div><div class="big" dir="ltr" style="text-align:right">' + res.right + ' / ' + res.total + '</div>' +
+      '<div><div class="big" dir="ltr" style="text-align:right">' + res.right + ' / ' + res.scored + '</div>' +
       '<div class="mut">صحيحة <span class="ok">' + res.right + '</span> · خطأ <span class="no">' + res.wrong +
       '</span> · بدون إجابة <span class="gold">' + res.blank + '</span></div>' +
       '<div class="mut" style="margin-top:6px">الزمن: ' + Math.floor(res.elapsed / 60) + ' د ' + (res.elapsed % 60) +
-      ' ث من أصل ' + res.minutes + ' د' + (res.auto ? ' · تسليم تلقائي' : '') + '</div></div></div>'));
+      ' ث من أصل ' + res.minutes + ' د' + (res.auto ? ' · تسليم تلقائي' : '') + '</div>' +
+      (res.noKey ? '<div class="mut" style="margin-top:6px;color:#C06B22">عدد الأسئلة اللي ملهاش مفتاح إجابة: ' +
+        res.noKey + ' — الدرجة محسوبة على ' + res.scored + ' سؤال بس</div>' : '') + '</div></div>'));
 
     var tb = el('div', 'card');
     var html = '<h3 style="margin-top:0">التفصيل حسب الدرس</h3><table class="t">' +
@@ -590,6 +611,7 @@
       var box = el('div'); box.style.cssText = 'border-top:1px solid var(--line);padding-top:12px;margin-top:12px';
       box.appendChild(el('div', 'qchip', srcchip(q)));
       box.appendChild(el('div', 'qtext', '<span style="font-size:15.5px">' + (ix + 1) + '. ' + esc(q.text) + '</span>'));
+      if (q.nokey) box.appendChild(el('div', 'mut', '<b style="color:#C06B22">بدون مفتاح إجابة</b>'));
       if (q.img) box.appendChild(figure(q.img));
       var ol = el('div', 'opts');
       q.options.forEach(function (op, j) {
@@ -620,7 +642,7 @@
 
   /* ---------- A4 ---------- */
   function buildSheet(res) {
-    var pct = Math.round(100 * res.right / res.total);
+    var pct = res.scored ? Math.round(100 * res.right / res.scored) : 0;
     var rows = '', weak = [];
     Object.keys(res.per).forEach(function (k) {
       var v = res.per[k], p = Math.round(100 * v.c / v.n), bad = p < 60;
@@ -629,7 +651,7 @@
         '</td><td>' + v.c + ' من ' + v.n + '</td><td>' + p + '%</td></tr>';
     });
     var grade = pct >= 85 ? 'ممتاز' : pct >= 75 ? 'جيد جدًا' : pct >= 65 ? 'جيد' : pct >= 50 ? 'مقبول' : 'يحتاج مراجعة';
-    var allWrong = res.detail.filter(function (q) { return !q.ok; });
+    var allWrong = res.detail.filter(function (q) { return !q.ok && !q.nokey; });
     var wrongs = allWrong.slice(0, 6);
     var wHtml = '';
     if (wrongs.length) {
@@ -639,7 +661,7 @@
           return '<div class="wcard">' +
             (q.img ? '<img class="wfig" src="' + esc(asset(q.img)) + '" alt="">' : '') +
             '<div class="wchip">' + srcchip(q) + '</div>' + '<div class="wtxt">' + esc(q.text) + '</div>' +
-            '<div class="wans">الصح: <b>' + LET[q.answer] + ') ' + esc(q.options[q.answer] || '') + '</b></div>' +
+            (q.answer == null ? '' : '<div class="wans">الصح: <b>' + LET[q.answer] + ') ' + esc(q.options[q.answer] || '') + '</b></div>') +
             (q.explain ? '<div class="wexp">' + esc(q.explain) + '</div>' : '') +
             ideaHtml(q.lesson, q.idea, 'wib') +
             '</div>';
@@ -654,8 +676,9 @@
       '<div class="meta">الطالب: <b>' + esc(res.name) + '</b> · المدة: ' + res.minutes + ' دقيقة · الزمن المستغرق: ' +
       Math.floor(res.elapsed / 60) + ' د ' + (res.elapsed % 60) + ' ث</div>' +
       '<div class="scorebox"><div class="bigscore" style="--p:' + pct + '"><span>' + pct + '%</span></div>' +
-      '<div class="kv">الدرجة: <b>' + res.right + ' من ' + res.total + '</b><br>التقدير: <b>' + grade + '</b><br>' +
-      'صحيحة: <b>' + res.right + '</b> · خطأ: <b>' + res.wrong + '</b> · بدون إجابة: <b>' + res.blank + '</b></div></div>' +
+      '<div class="kv">الدرجة: <b>' + res.right + ' من ' + res.scored + '</b><br>التقدير: <b>' + grade + '</b><br>' +
+      'صحيحة: <b>' + res.right + '</b> · خطأ: <b>' + res.wrong + '</b> · بدون إجابة: <b>' + res.blank + '</b>' +
+      (res.noKey ? '<br>أسئلة بدون مفتاح إجابة: <b>' + res.noKey + '</b> (مش محسوبة)' : '') + '</div></div>' +
       '<table><tr><th>الباب</th><th>الدرس</th><th>الدرجة</th><th>النسبة</th></tr>' + rows + '</table>' +
       (weak.length ? '<div class="stamp">دروس تحتاج مراجعة: <b>' + weak.map(esc).join(' · ') + '</b></div>' : '') +
       wHtml +
