@@ -1,0 +1,3684 @@
+{
+"lesson": "3-4",
+"title": "الاتزان الأيوني",
+"chapter": 3,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/",
+"questions": [
+{
+"id": "CH-L11-0064",
+"question": "تم تخفيف 50 mL من محلول هيدروكسيد الأمونيوم $\\ce{(NH4OH)}$ تركيزه 0.2 M بإضافة 450 mL من الماء المقطر. ما هي درجة التفكك (α) للمحلول بعد التخفيف ؟ (ثابت تأين محلول الأمونيا : Kb = $1.8×10^{-5}$) (استرشادي ٢٠٢٦)",
+"explanation": "C = 0.2 × 50 / 500 = 0.02 Mα = √(Kb / C) = √($1.8×10^{-5}$ / 0.02) = 0.03",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.03"
+},
+{
+"k": "ب",
+"t": "0.0095"
+},
+{
+"k": "ج",
+"t": "0.2"
+},
+{
+"k": "د",
+"t": "0.0009"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0065",
+"question": "أنبوبتي اختبار (A) و (B) كل منهما يحتوي على محلول مشبع من كربونات الكالسيوم : $\\ce{CaCO3(s)}$ ⇌ $\\ce{Ca^{2+}(aq)}$ + $\\ce{CO3^{2-}(aq)}$",
+"explanation": "$\\ce{HCl}$ يستهلك $\\ce{CO3^{2-}}$ فيذوب المزيد من الراسب في (A).CaCl₂ يزيد $\\ce{Ca^{2+}}$ (أيون مشترك) فيزداد الراسب في (B).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد كمية الراسب تدريجيًا في (A) ، وتقل تدريجيًا في (B)."
+},
+{
+"k": "ب",
+"t": "تقل كمية الراسب تدريجيًا في (A) ، وتزداد تدريجيًا في (B)."
+},
+{
+"k": "ج",
+"t": "تزداد كمية الراسب تدريجيًا في الأنبوبتين."
+},
+{
+"k": "د",
+"t": "تقل كمية الراسب تدريجيًا في الأنبوبتين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0066",
+"question": "أُضيفت قطرات من محلول (X) إلى كمية من الماء المقطر فلوحظ انخفاض قيمة pOH للماء. أي مما يلي يُعبر عن المحلول (X) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "انخفاض pOH يعني زيادة $\\ce{[OH^{-}]}$. فالمحلول (X) قاعدة، وقاعدة pH لها 8 تقل pOH الماء.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "قاعدة ، pOH لها 8"
+},
+{
+"k": "ب",
+"t": "حمض ، pOH له 5"
+},
+{
+"k": "ج",
+"t": "قاعدة ، pH لها 8"
+},
+{
+"k": "د",
+"t": "حمض ، pH له 5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0067",
+"question": "تم تبريد محلول مشبع من كبريتيد الخارصين $\\ce{(ZnS)}$ حجمه 5 L من درجة حرارة 60°C إلى 25°C فترسبت كتلة قدرها $1.53×10^{-5}$ g من الملح. إذا علمت أن حاصل الإذابة Ksp للملح عند 25°C يساوي $1×10^{-21}$ $\\ce{[ZnS}$ = 97 g/mol]أي مما يلي يُعبر عن قيمة حاصل الإذابة (Ksp) للملح $\\ce{ZnS}$ عند 60°C ؟ (استرشادي ٢٠٢٦)",
+"explanation": "s عند 25°C = √($10^{-21}$) = $3.16×10^{-11}$ M الراسب = $1.53×10^{-5}$ / 97 / 5 = $3.16×10^{-8}$ Ms عند 60°C ≈ $3.16×10^{-8}$ MKsp = s² = $1×10^{-15}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1×10^{-15}$"
+},
+{
+"k": "ب",
+"t": "$1×10^{-21}$"
+},
+{
+"k": "ج",
+"t": "$3.16×10^{-8}$"
+},
+{
+"k": "د",
+"t": "$3.16×10^{-11}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0068",
+"question": "محلول حمض الهيدروسيانيك في حالة اتزان تبعًا للمعادلة التالية : $\\ce{HCN + H2O(l) <=> H3O^{+}(aq) + CN^{-}(aq)}$ أي مما يلي يحدث عند إضافة بضع قطرات من حمض $\\ce{HCl}$ إلى هذا المحلول ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{HCl}$ يزيد $\\ce{[H3O^{+}]}$ فينشط الاتجاه العكسي. فتقل درجة تفكك الحمض.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد درجة تفكك الحمض."
+},
+{
+"k": "ب",
+"t": "يزداد تركيز أيون $\\ce{CN^{-}}$"
+},
+{
+"k": "ج",
+"t": "تقل درجة تفكك الحمض."
+},
+{
+"k": "د",
+"t": "لا تتأثر حالة الاتزان."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0069",
+"question": "محلول (X) تركيز أيونات الهيدروجين $\\ce{[H^{+}]}$ فيه $1.0×10^{-9}$ M عند درجة 25°C أي مما يلي يُعبر عن المحلول (X) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "pH = 9 أكبر من 7 فالمحلول لقاعدة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول لقاعدة pOH لها 9"
+},
+{
+"k": "ب",
+"t": "محلول لحمض pOH له 5"
+},
+{
+"k": "ج",
+"t": "محلول لقاعدة pH لها 9"
+},
+{
+"k": "د",
+"t": "محلول لحمض pH له 5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0070",
+"question": "من الشكل الذي أمامك وجد أن كل 50 mL من المحلول تحتوي على $2×10^{-4}$ mol من المذاب. أي مما يلي يُعبر عن قيمة Ksp لملح $\\ce{Mg(OH)2}$ ؟ (استرشادي ٢٠٢٦)",
+"explanation": "S = $2×10^{-4}$ / 0.05 = $4×10^{-3}$ MMg(OH)₂ : Ksp = 4 s³ = $2.56×10^{-7}$ ≈ $2.5×10^{-7}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "$4×10^{-6}$"
+},
+{
+"k": "ب",
+"t": "$2.5×10^{-7}$"
+},
+{
+"k": "ج",
+"t": "$1.6×10^{-8}$"
+},
+{
+"k": "د",
+"t": "$8×10^{-5}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/ionic_equilibrium/04.png",
+"figures": [
+"figs/ch/ionic_equilibrium/04.png"
+]
+},
+{
+"id": "CH-L11-0071",
+"question": "جميع المحاليل التالية درجة تفككها (α ≃ 1) ، ماعدا .............. (استرشادي ٢٠٢٦)",
+"explanation": "حمض البوريك حمض ضعيف يتأين جزئيًا فتكون درجة تفككه أقل كثيرًا من 1 ، أما $\\ce{HCl}$ و $\\ce{HNO3}$ (أحماض قوية) و $\\ce{NaOH}$ (قاعدة قوية) فتتأين تأينًا تامًا (α ≃ 1).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض الهيدروكلوريك (1 M)."
+},
+{
+"k": "ب",
+"t": "هيدروكسيد الصوديوم (1 M)."
+},
+{
+"k": "ج",
+"t": "حمض النيتريك (1 M)."
+},
+{
+"k": "د",
+"t": "حمض البوريك (1 M)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0072",
+"question": "محلول حمض خليك يتأين وفق المعادلة التالية : $\\ce{CH3COOH <=> H^{+} + CH3COO^{-}}$ أي مما يلي يحدث عند إضافة قطرات من هيدروكسيد الصوديوم لهذا المحلول ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{NaOH}$ يستهلك $\\ce{H^{+}}$ فينشط الاتجاه الطردي. يزداد تفكك الحمض ويزداد pH.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تفكك الحمض وتقل قيمة pH للمحلول."
+},
+{
+"k": "ب",
+"t": "يزداد تفكك الحمض وتزداد قيمة pH للمحلول."
+},
+{
+"k": "ج",
+"t": "يزداد معدل تكوين الحمض وتقل قيمة pH للمحلول."
+},
+{
+"k": "د",
+"t": "يزداد معدل تكوين الحمض وتزداد قيمة pH للمحلول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0073",
+"question": "محلول هيدروكسيد الأمونيوم $\\ce{(NH4OH)}$ تركيزه 0.1 M عند 25°C ، وثابت الاتزان له Kb = $1.8×10^{-5}$ أي مما يُعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "α = √(Kb / C) = √($1.8×10^{-5}$ / 0.1) = $\\ce{0.0134[OH^{-}]}$ = 0.1 × 0.0134 = $1.34×10^{-3}$ MpOH = 2.87pH = 14 – 2.87 = 11.13",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "α = 0.0134 ، pOH = 11.13 ، pH = 2.87"
+},
+{
+"k": "ب",
+"t": "α = 0.0134 ، pOH = 2.87 ، pH = 11.13"
+},
+{
+"k": "ج",
+"t": "α = 1 ، pOH = 1 ، pH = 13"
+},
+{
+"k": "د",
+"t": "α = $1.8×10^{-5}$ ، pOH = 4.74 ، pH = 9.26"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0074",
+"question": "أي الاختيارات التالية لا يعبر عن نظام متزن ؟ (استرشادي ٢٠٢٦)",
+"explanation": "تسخين المتهدرت بشدة يطرد بخار الماء من الإناء المفتوح. فلا يصل النظام إلى حالة الاتزان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ذوبان غاز النشادر في الماء."
+},
+{
+"k": "ب",
+"t": "تفاعل انعكاسي ذو تركيزات ثابتة."
+},
+{
+"k": "ج",
+"t": "التسخين الشديد لكلوريد الباريوم المتهدرت."
+},
+{
+"k": "د",
+"t": "محلول مشبع لملح شحيح الذوبان."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0075",
+"question": "محلولان (A ، B) لهما نفس الحجم والتركيز :",
+"explanation": "تخفيف الحمض الضعيف يقلل $\\ce{[H^{+}]}$ فيزداد pH. تخفيف القاعدة الضعيفة يقلل $\\ce{[OH^{-}]}$ فيقل pH.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "يقل pH في كلا المحلولين (A) و (B)."
+},
+{
+"k": "ب",
+"t": "يزداد pH للمحلول (A) ويقل pH للمحلول (B)."
+},
+{
+"k": "ج",
+"t": "يزداد pH في كلا المحلولين (A) و (B)."
+},
+{
+"k": "د",
+"t": "يقل pH للمحلول (A) ويزداد pH للمحلول (B)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0076",
+"question": "محلول هيدروكسيد الصوديوم $\\ce{NaOH}$ حجمه 500 mL ، قيمة pH له تساوي 12.0 [Na = 23 , O = 16 , H = 1]فإن كتلة هيدروكسيد الصوديوم $\\ce{(NaOH)}$ الذائبة في هذا المحلول تساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "pOH = 14 – 12 = $\\ce{2[OH^{-}]}$ = 0.01 Mmol = 0.01 × 0.5 = 0.005 mol الكتلة = 0.005 × 40 = 0.2 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2.0 g"
+},
+{
+"k": "ب",
+"t": "0.2 g"
+},
+{
+"k": "ج",
+"t": "0.4 g"
+},
+{
+"k": "د",
+"t": "4.0 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0077",
+"question": "أربعة محاليل مشبعة لأملاح شحيحة الذوبان عند 25°C :(1) $\\ce{AgCl}$ ، Ksp = $1.0×10^{-10}$ ، (2) $\\ce{PbI2}$ ، Ksp = $4.0×10^{-12}$(3) $\\ce{AgBr}$ ، Ksp = $1.0×10^{-8}$ ، (4) $\\ce{BiI3}$ ، Ksp = $2.7×10^{-15}$ أي مما يلي يُعبر عن ترتيب هذه المحاليل حسب قدرتها على التوصيل الكهربي ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{PbI2}$ : s = $10^{-4}$ ومجموع الأيونات 3 × $\\ce{10^{-4}AgBr}$ : s = $10^{-4}$ ومجموع الأيونات 2 × $\\ce{10^{-4}BiI3}$ : s = $10^{-4}$ ومجموع الأيونات 4 × $\\ce{10^{-4}AgCl}$ : s = $10^{-5}$ ومجموع الأيونات $2×10^{-5}$ التوصيل يزداد بزيادة تركيز الأيونات : 4 > 2 > 3 > 1",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "4 > 3 > 2 > 1"
+},
+{
+"k": "ب",
+"t": "4 > 2 > 3 > 1"
+},
+{
+"k": "ج",
+"t": "3 > 1 > 2 > 4"
+},
+{
+"k": "د",
+"t": "1 > 3 > 2 > 4"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0078",
+"question": "محلولان لحمضين مختلفين كلاهما ضعيف (HA) و $\\ce{(HB)}$ ، قيمة pH = 3 لكل منهما.• الحمض HA تركيزه 0.1 M• الحمض $\\ce{HB}$ تركيزه 0.01 M أي مما يُعد صحيحًا بالنسبة للحمضين HA ، $\\ce{HB}$ ؟ (استرشادي ٢٠٢٦)",
+"explanation": "HA : Ka = ($10^{-3}$)² / 0.1 = $\\ce{10^{-5}HB}$ : Ka = ($10^{-3}$)² / 0.01 = $10^{-4}$ فقيمة Ka للحمض $\\ce{HB}$ هي الأكبر.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يختلفان في تركيز أيون $\\ce{OH^{-}}$"
+},
+{
+"k": "ب",
+"t": "لهما نفس قيمة Ka"
+},
+{
+"k": "ج",
+"t": "قيمة Ka للحمض $\\ce{HB}$ هي الأكبر."
+},
+{
+"k": "د",
+"t": "قيمة Ka للحمض HA هي الأكبر."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0079",
+"question": "أربعة محاليل لها نفس التركيز : (1) محلول $\\ce{HCl}$ ، (2) محلول $\\ce{NaOH}$ ، (3) محلول $\\ce{CH3COOH}$ ، (4) محلول $\\ce{NH4OH}$ أي الاختيارات التالية يعبر عن الترتيب الصحيح لهذه المحاليل تبعًا لتركيز أيون الهيدرونيوم ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{NaOH}$ أقل $\\ce{[H3O^{+}]}$ ثم $\\ce{NH4OH}$. ثم $\\ce{CH3COOH}$ وأعلاها $\\ce{HCl}$.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "2 < 4 < 3 < 1"
+},
+{
+"k": "ب",
+"t": "1 < 3 < 4 < 2"
+},
+{
+"k": "ج",
+"t": "4 < 3 < 2 < 1"
+},
+{
+"k": "د",
+"t": "4 < 2 < 3 < 1"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0080",
+"question": "إذا علمت أن حاصل الإذابة للملح كلوريد الرصاص $\\ce{(II)}$ شحيح الذوبان في الماء (Ksp = $1.2×10^{-5}$) عند درجة حرارة 25°C $\\ce{[PbCl2}$ = 278 g/mol]أي مما يلي يُعبر عن حجم المحلول المشبع الذي يحتوي على 0.1 g من الملح عند نفس درجة الحرارة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Ksp = 4 s³ ومنه s = ∛($1.2×10^{-5}$ / 4) = 0.0144 M الذوبانية = 0.0144 × 278 = 4 g/L الحجم = 0.1 / 4 = 0.025 L = 25 mL",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "25 mL"
+},
+{
+"k": "ب",
+"t": "50 mL"
+},
+{
+"k": "ج",
+"t": "100 mL"
+},
+{
+"k": "د",
+"t": "150 mL"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0081",
+"question": "محلول مشبع من كلوريد الرصاص $\\ce{(II)}$ $\\ce{(PbCl2)}$ في حالة اتزان ، حسب المعادلة التالية : $\\ce{PbCl2(s) <=> Pb^{2+}(aq) + 2 Cl^{-}(aq)}$ أي مما يلي يُعد صحيحًا بالنسبة لذوبانية $\\ce{PbCl2}$ عند إضافة قليل من كل من الأملاح التالية كلٍ على حدة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{PbCl2 <=> Pb^{2+} + 2 Cl^{-}}$ أسيتات الرصاص $\\ce{(II)}$ تضيف $\\ce{Pb^{2+}}$ (أيون مشترك). فتقل ذوبانية $\\ce{PbCl2}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تقل الذوبانية بإضافة محلول كبريتات الصوديوم."
+},
+{
+"k": "ب",
+"t": "تزداد الذوبانية بإضافة محلول نترات الصوديوم."
+},
+{
+"k": "ج",
+"t": "تقل الذوبانية بإضافة محلول أسيتات الرصاص $\\ce{(II)}$."
+},
+{
+"k": "د",
+"t": "تزداد الذوبانية بإضافة محلول نترات البوتاسيوم."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0082",
+"question": "كل مما يلي يمكن أن يعبر عن نظام متزن ، ماعدا .............. (استرشادي ٢٠٢٦)",
+"explanation": "تحلل $\\ce{H2O2}$ تفاعل غير انعكاسي لأن غاز $\\ce{O2}$ يتصاعد. فلا يعبر عن نظام متزن.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول مشبع من ملح شحيح الذوبان في الماء."
+},
+{
+"k": "ب",
+"t": "ذوبان ثاني أكسيد الكربون في الماء في إناء مغلق."
+},
+{
+"k": "ج",
+"t": "ذوبان حمض الأسيتيك في الماء في إناء مفتوح."
+},
+{
+"k": "د",
+"t": "الحصول على غاز الأكسجين بانحلال $\\ce{H2O2}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0083",
+"question": "الجدول التالي يوضح قيمة الرقم الهيدروجيني (pH) لثلاثة محاليل لأحماض مختلفة لها نفس التركيز : المحلول A : pH = 1 ، المحلول B : pH = 6 ، المحلول C : pH = 3 فإن الترتيب الصحيح لهذه المحاليل حسب ثابت تأين الحمض Ka لها .............. (استرشادي ٢٠٢٦)",
+"explanation": "كلما قل pH زادت قوة الحمض وزاد Ka.pH : A = 1 ، C = 3 ، B = 6 فالترتيب A > C > B",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "B > A > C"
+},
+{
+"k": "ب",
+"t": "A > B > C"
+},
+{
+"k": "ج",
+"t": "C > B > A"
+},
+{
+"k": "د",
+"t": "A > C > B"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0084",
+"question": "محلول لحمض الأسيتيك (X) تركيزه 0.1 M تم تخفيفه بإضافة ماء للحصول على المحلول (Y) تركيزه 0.01 M أي مما يلي لا يُعبر عن المحلولين (X ، Y) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Ka ثابت لا يتغير بالتخفيف. لذلك لا يصح أن Ka للمحلول (X) أعلى من (Y).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "درجة التوصيل الكهربي للمحلول (Y) أعلى من (X)."
+},
+{
+"k": "ب",
+"t": "تركيز أيونات الهيدرونيوم في المحلول (X) أعلى من (Y)."
+},
+{
+"k": "ج",
+"t": "قيمة pH للمحلول (Y) أعلى من المحلول (X)."
+},
+{
+"k": "د",
+"t": "ثابت تأين الحمض في المحلول (X) أعلى من (Y)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0085",
+"question": "إذا كانت ذوبانية كربونات الماغنسيوم $\\ce{MgCO3}$ في الماء عند درجة حرارة 25°C تساوي [$4.4×10^{-5}$ mol/100 mL $\\ce{H2O]}$ فإن قيمة حاصل الإذابة (Ksp) لهذا الملح تساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "S = $4.4×10^{-5}$ mol / 0.1 L = $4.4×10^{-4}$ MKsp = s² = $1.9×10^{-7}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$4.16×10^{-11}$"
+},
+{
+"k": "ب",
+"t": "$1.9×10^{-7}$"
+},
+{
+"k": "ج",
+"t": "$19.36×10^{-10}$"
+},
+{
+"k": "د",
+"t": "$6.44×10^{-4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0086",
+"question": "محلول حمض الهيدروسيانيك $\\ce{(HCN)}$ قيمة pH له 4.7 وثابت تأين الحمض (Ka = $6.2×10^{-10}$)فإن عدد مولات الحمض المذابة في 300 mL من محلوله تساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{[H^{+}]}$ = $10^{-4}$·⁷ = $2×10^{-5}$ MC = $\\ce{[H^{+}]^{2}}$ / Ka = ($2×10^{-5}$)² / $6.2×10^{-10}$ = 0.645 Mmol = 0.645 × 0.3 = 0.19 mol",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.19"
+},
+{
+"k": "ب",
+"t": "0.47"
+},
+{
+"k": "ج",
+"t": "0.64"
+},
+{
+"k": "د",
+"t": "0.14"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0087",
+"question": "الحاصل الأيوني للماء (Kw) يزداد بزيادة درجة الحرارة. أي مما يلي يحدث عند رفع درجة حرارة الماء ؟ (استرشادي ٢٠٢٦)",
+"explanation": "بالتسخين يزداد Kw فيزداد $\\ce{[H^{+}]}$ و $\\ce{[OH^{-}]}$ بالتساوي. يقل pH و pOH ويبقى الماء متعادلًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز أيونات الهيدروجين وتزداد قيمة pH للماء ويصبح تأثيره حامضي على محلول عباد الشمس."
+},
+{
+"k": "ب",
+"t": "يزداد تركيز أيونات الهيدروكسيد وتقل قيمة pOH للماء ويصبح تأثيره قلوي على محلول عباد الشمس."
+},
+{
+"k": "ج",
+"t": "يزداد تركيز أيونات الهيدروكسيد وتقل قيمة pOH للماء ويظل تأثيره متعادل على محلول عباد الشمس."
+},
+{
+"k": "د",
+"t": "يزداد تركيز أيونات الهيدروجين وتزداد قيمة pH للماء ويظل تأثيره متعادل على محلول عباد الشمس."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0088",
+"question": "محلول مشبع لملح (A) شحيح الذوبان في الماء تركيزه $1×10^{-4}$ mol/L ، إذا علمت أن حاصل الإذابة لهذا الملح يساوي $1.08×10^{-18}$ أي مما يلي يُعبر عن الصيغة الكيميائية للملح (A) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Ksp = 108 s⁵ لملح X₂Y₃108 × ($10^{-4}$)⁵ = $1.08×10^{-18}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X₂Y₃"
+},
+{
+"k": "ب",
+"t": "XY₃"
+},
+{
+"k": "ج",
+"t": "X₂Y"
+},
+{
+"k": "د",
+"t": "XY₂"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0089",
+"question": "محلولان لحمضين مختلفين (X) ، (Y) كل منهما أحادي البروتون :",
+"explanation": "Ka للحمض (Y) أكبر فهو أقوى. يوصل التيار بدرجة أكبر ويكون pH له أقل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول الحمض (X) يوصل التيار الكهربي بدرجة أكبر وقيمة pH له أقل من محلول الحمض (Y)."
+},
+{
+"k": "ب",
+"t": "محلول الحمض (Y) يوصل التيار الكهربي بدرجة أكبر وقيمة pH له أعلى من محلول الحمض (X)."
+},
+{
+"k": "ج",
+"t": "محلول الحمض (X) يوصل التيار الكهربي بدرجة أقل وقيمة pH له أقل من محلول الحمض (Y)."
+},
+{
+"k": "د",
+"t": "محلول الحمض (Y) يوصل التيار الكهربي بدرجة أكبر وقيمة pH له أقل من محلول الحمض (X)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0090",
+"question": "إذا كانت قيمة Ksp لملح $\\ce{AgCl}$ تساوي $1.6×10^{-10}$ فإن تركيز الأيونات المذابة في محلوله المشبع يساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "s = √($1.6×10^{-10}$) = $1.26×10^{-5}$ M مجموع الأيونات = 2 × $1.26×10^{-5}$ = $2.53×10^{-5}$ M",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.26×10^{-5}$ M"
+},
+{
+"k": "ب",
+"t": "$2.53×10^{-5}$ M"
+},
+{
+"k": "ج",
+"t": "$6.32×10^{-6}$ M"
+},
+{
+"k": "د",
+"t": "$1.6×10^{-10}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0091",
+"question": "أي مما يلي يُعبر عن كتلة $\\ce{Ba(OH)2}$ المذابة في 1.5 L من الماء النقي اللازمة لتكوين محلول pH له تساوي 12.3 ؟ $\\ce{[Ba(OH)2}$ = 171 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "pOH = 14 – 12.3 = 1.7 ومنه $\\ce{[OH^{-}]}$ = 0.02 M[Ba(OH)₂] = 0.01 Mmol = 0.01 × 1.5 = 0.015 mol الكتلة = 0.015 × 171 = 2.56 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2.56 g"
+},
+{
+"k": "ب",
+"t": "5.12 g"
+},
+{
+"k": "ج",
+"t": "43.605 g"
+},
+{
+"k": "د",
+"t": "0.513 g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0092",
+"question": "أُذيب 0.2 mol من حمض الهيدروسيانيك في لتر من الماء ، فكان تركيز الحمض غير المتأين في الماء 0.167 M ، فإن ثابت تأين الحمض عند نفس درجة الحرارة يساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$4.18×10^{-3}$"
+},
+{
+"k": "ب",
+"t": "$5.45×10^{-3}$"
+},
+{
+"k": "ج",
+"t": "$3.03×10^{-3}$"
+},
+{
+"k": "د",
+"t": "$6.06×10^{-3}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0093",
+"question": "عند تخفيف محلول حمض ضعيف أحادي البروتون بإضافة ماء بحيث يزيد حجمه إلى الضعف. أي مما يلي يحدث لكل من قيمة pH ، α ؟ (استرشادي ٢٠٢٦)",
+"explanation": "α = √(Ka / C)عند مضاعفة الحجم يقل C للنصف فتصبح α = 1.414 αوتزداد pH لأن $\\ce{[H^{+}]}$ تقل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "تقل قيمتها وتصبح (α / 1.414) وتقل قيمة pH للمحلول."
+},
+{
+"k": "ب",
+"t": "تزداد قيمتها وتصبح (1.414 α) وتزداد قيمة pH للمحلول."
+},
+{
+"k": "ج",
+"t": "تزداد قيمة α للضعف وتزداد قيمة pH للمحلول."
+},
+{
+"k": "د",
+"t": "تقل قيمة α للنصف وتقل قيمة pH للمحلول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0094",
+"question": "إذا كانت قيمة Ksp لملح $\\ce{AgCl}$ تساوي $1.6×10^{-10}$ ، فإن كتلة الملح المذابة في 50 mL من الماء تساوي .............. $\\ce{[AgCl}$ = 143.5 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "s = √($1.6×10^{-10}$) = $1.26×10^{-5}$ M الكتلة = $1.26×10^{-5}$ × 143.5 × 0.05 = $0.905×10^{-4}$ g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1.6×10^{-10}$ g"
+},
+{
+"k": "ب",
+"t": "$0.905×10^{-4}$ g"
+},
+{
+"k": "ج",
+"t": "$1.26×10^{-5}$ g"
+},
+{
+"k": "د",
+"t": "$1.81×10^{-4}$ g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0095",
+"question": "حمض ضعيف درجة تأينه تساوي 0.03 % وتركيزه 0.2 M تكون قيمة pOH له تساوي .............. (دور أول ٢٠٢٥)",
+"explanation": "$\\ce{[H^{+}]}$ = C α = 0.2 × 0.0003 = $6×10^{-5}$ MpH = 4.22pOH = 14 – 4.22 = 9.78",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2.22"
+},
+{
+"k": "ب",
+"t": "11.78"
+},
+{
+"k": "ج",
+"t": "9.78"
+},
+{
+"k": "د",
+"t": "4.22"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0096",
+"question": "لتر من حمض النيتروز تركيزه 0.1 M وعدد المولات غير المتأينة منه 0.0933 mol أي مما يلي يمثل قيمة ثابت تأين الحمض ؟ (دور أول ٢٠٢٥)",
+"explanation": "المتأين = 0.1 – 0.0933 = 0.0067 molα = 0.0067 / 0.1 = 0.067Ka = C α² = 0.1 × (0.067)² = $4.5×10^{-4}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$4.5×10^{-5}$"
+},
+{
+"k": "ب",
+"t": "$4.5×10^{-4}$"
+},
+{
+"k": "ج",
+"t": "$6.7×10^{-3}$"
+},
+{
+"k": "د",
+"t": "$8.7×10^{-2}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0097",
+"question": "عند إضافة قطرات من محلول هيدروكسيد الصوديوم للتفاعل المتزن التالي : $\\ce{H2SO3(aq) + H2O(l) <=> H3O^{+}(aq) + HSO3^{-}(aq)}$ أي الاختيارات التالية يُعد صحيحًا ؟ (دور أول ٢٠٢٥)",
+"explanation": "$\\ce{NaOH}$ يستهلك $\\ce{H3O^{+}}$ فينشط الاتجاه الطردي. يزداد تفكك الحمض ويزداد pH.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تفكك الحمض ويزداد pH للمحلول."
+},
+{
+"k": "ب",
+"t": "يقل تفكك الحمض ويزداد pH للمحلول."
+},
+{
+"k": "ج",
+"t": "يزداد تفكك الحمض ويقل pH للمحلول."
+},
+{
+"k": "د",
+"t": "يقل تفكك الحمض ويقل pH للمحلول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0098",
+"question": "إذا كان (Ksp = $8.75×10^{-11}$) للملح X₂Y عند درجة حرارة 25°C [X₂Y = 248 g/mol]فأي مما يلي يمثل كتلة الملح الذائبة في 100 mL من محلوله المشبع عند نفس درجة الحرارة ؟ (دور أول ٢٠٢٥)",
+"explanation": "X₂Y : Ksp = 4 s³s = ∛($8.75×10^{-11}$ / 4) = $2.8×10^{-4}$ M الكتلة = $2.8×10^{-4}$ × 248 × 0.1 = 0.007 g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.003 g"
+},
+{
+"k": "ب",
+"t": "0.007 g"
+},
+{
+"k": "ج",
+"t": "0.005 g"
+},
+{
+"k": "د",
+"t": "0.009 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0099",
+"question": "من المعادلات التالية :(1) $\\ce{CH3COOH(aq)}$ ⇌ $\\ce{CH3COO^{-}(aq)}$ + $\\ce{H^{+}(aq)}$ (2) $\\ce{HNO3(aq)}$ → $\\ce{H^{+}(aq)}$ + $\\ce{NO3^{-}(aq)}$\n(3) $\\ce{HCl(aq)}$ → $\\ce{H^{+}(aq)}$ + $\\ce{Cl^{-}(aq)}$ (4) $\\ce{H2CO3(aq)}$ ⇌ $\\ce{2H^{+}(aq)}$ + $\\ce{CO3^{2-}(aq)}$\nأي الاختيارات التالية يُعبر عن أرقام المعادلات التي تتضمن اتزانًا أيونيًا ؟ (دور ثان ٢٠٢٤)",
+"explanation": "الاتزان الأيوني خاص بالإلكتروليتات الضعيفة.$\\ce{CH3COOH}$ و $\\ce{H2CO3}$ ضعيفان، أما $\\ce{HNO3}$ و $\\ce{HCl}$ فقويان.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) ، (4)"
+},
+{
+"k": "ب",
+"t": "(1) ، (2)"
+},
+{
+"k": "ج",
+"t": "(1) ، (2) ، (3)"
+},
+{
+"k": "د",
+"t": "(2) ، (3) ، (4)"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0100",
+"question": "أي الاختيارات التالية يُعبر عن ناتج قسمة pH لمحلول كربونات الصوديوم على pH لمحلول كلوريد البوتاسيوم ؟ (دور ثان ٢٠٢٤)",
+"explanation": "$\\ce{Na2CO3}$ ملح قاعدي فتكون pH له أكبر من $\\ce{7KCl}$ متعادل و pH له 7 فالناتج أكبر من الواحد.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكبر من الواحد."
+},
+{
+"k": "ب",
+"t": "تساوي 7"
+},
+{
+"k": "ج",
+"t": "تساوي واحد."
+},
+{
+"k": "د",
+"t": "أقل من الواحد."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0101",
+"question": "عند إضافة قطرات من حمض إلى الماء النقي. أي الاختيارات التالية صحيح ؟ (دور ثان ٢٠٢٤)",
+"explanation": "إضافة حمض يزيد $\\ce{[H^{+}]}$ فيقل pH ويزداد pOHKw ثابت لا يتغير إلا بالحرارة.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز أيون الهيدروجين الموجب وتزداد قيمة Kw"
+},
+{
+"k": "ب",
+"t": "تزداد قيمة pOH وتظل قيمة Kw ثابتة."
+},
+{
+"k": "ج",
+"t": "يقل تركيز أيون الهيدروكسيد السالب وتزداد قيمة Kw"
+},
+{
+"k": "د",
+"t": "تزداد قيمة pH وتظل قيمة Kw ثابتة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0102",
+"question": "محلول مشبع من المادة X(OH)₂ قيمة pOH له تساوي 4 ، فإن حاصل الإذابة له يساوي .............. (دور ثان ٢٠٢٤)",
+"explanation": "pOH = 4 ومنه $\\ce{[OH^{-}]}$ = $10^{-4}$ Ms = $5×10^{-5}$ MKsp = 4 s³ = $5×10^{-13}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$5×10^{-5}$"
+},
+{
+"k": "ب",
+"t": "$5×10^{-13}$"
+},
+{
+"k": "ج",
+"t": "$1×10^{-4}$"
+},
+{
+"k": "د",
+"t": "$4×10^{-12}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0103",
+"question": "عند إضافة قطرات من حمض $\\ce{HCl}$ للتفاعل المتزن الآتي : $\\ce{HCN(aq) + H2O(l) <=> H3O^{+}(aq) + CN^{-}(aq)}$ أي مما يلي يُعد صحيحًا ؟ (دور ثان ٢٠٢٤)",
+"explanation": "Ka ثابت بثبوت درجة الحرارة.$\\ce{HCl}$ يزيد $\\ce{[H3O^{+}]}$ فينشط الاتجاه العكسي ويقل $\\ce{[CN^{-}]}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد ثابت التأين لحمض $\\ce{HCN}$ ويقل تركيز أيون السيانيد في المحلول."
+},
+{
+"k": "ب",
+"t": "لا يتغير ثابت التأين لحمض $\\ce{HCN}$ ويقل تركيز أيون السيانيد في المحلول."
+},
+{
+"k": "ج",
+"t": "تزداد درجة تفكك حمض $\\ce{HCN}$ وتزداد قيمة pOH للمحلول."
+},
+{
+"k": "د",
+"t": "لا تتغير درجة تفكك حمض $\\ce{HCN}$ وتزداد قيمة pH للمحلول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0104",
+"question": "المحلول المائي من حمض الكبريتوز يحتوي على .............. (دور أول ٢٠٢٢)",
+"explanation": "حمض الكبريتوز ثنائي البروتون ضعيف. يوجد في محلوله $\\ce{H2SO3}$ و $\\ce{HSO3^{-}}$ و $\\ce{SO3^{2-}}$ و $\\ce{H3O^{+}}$ و $\\ce{OH^{-}}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{OH^{-}}$, $\\ce{HSO3^{-}}$, $\\ce{SO3^{2-}}$, $\\ce{H3O^{+}}$, $\\ce{H2SO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{OH^{-}}$, $\\ce{H3O^{+}}$, $\\ce{H2SO3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{OH^{-}}$, $\\ce{HSO3^{-}}$, $\\ce{H3O^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{OH^{-}}$, $\\ce{HSO3^{-}}$, $\\ce{SO3}$, $\\ce{H3O^{+}}$, $\\ce{H2SO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0105",
+"question": "يمكن تطبيق قانون فعل الكتلة على كل مما يلي ، ماعدا .............. (دور ثان ٢٠٢١)",
+"explanation": "$\\ce{HCl}$ حمض قوي يتأين كليًا. فلا يطبق عليه قانون فعل الكتلة.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2SO3(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HF(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{H2CO3(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0106",
+"question": "في الشكل المقابل : أنبوبة (A) بها محلول مائي لحمض ضعيف ، وأنبوبة (B) بها محلول مائي لحمض قوي. أي مما يأتي يُعبر عن التغير الحادث في قيمة درجة التأين (α) بعد إضافة كمية متساوية من الماء لكل أنبوبة ؟ (تجريبي / مايو ٢٠٢١)",
+"explanation": "تخفيف الحمض الضعيف يزيد درجة تأينه. الحمض القوي تأينه تام فلا تتأثر α.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الأنبوبة (A) : تزداد / الأنبوبة (B) : لا تتأثر"
+},
+{
+"k": "ب",
+"t": "الأنبوبة (A) : لا تتأثر / الأنبوبة (B) : تقل"
+},
+{
+"k": "ج",
+"t": "الأنبوبة (A) : تقل / الأنبوبة (B) : تزداد"
+},
+{
+"k": "د",
+"t": "الأنبوبة (A) : تزداد / الأنبوبة (B) : تقل"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/ionic_equilibrium/05.png",
+"figures": [
+"figs/ch/ionic_equilibrium/05.png"
+]
+},
+{
+"id": "CH-L11-0107",
+"question": "عند تخفيف إلكتروليت ضعيف مع ثبوت درجة الحرارة ، فإن .............. (دور أول ٢٠٢١)",
+"explanation": "تخفيف الإلكتروليت الضعيف يقلل التركيز. وتزداد درجة التأين.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "درجة التأين تقل ، وتركيز المحلول يزداد."
+},
+{
+"k": "ب",
+"t": "درجة التأين تزداد ، وتركيز المحلول يزداد."
+},
+{
+"k": "ج",
+"t": "درجة التأين تزداد ، وتركيز المحلول يقل."
+},
+{
+"k": "د",
+"t": "درجة التأين تقل ، وتركيز المحلول يقل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0108",
+"question": "الجدول التالي يوضح ثوابت التأين لبعض الأحماض :(A) : $1.7×10^{-3}$ (B) : $1.8×10^{-5}$ (C) : $4.4×10^{-7}$ (D) : $1.2×10^{-2}$ أي مما يُعد صحيحًا ؟ (دور ثان ٢٠٢٢)",
+"explanation": "Ka الأكبر يدل على حمض أقوى : D > A > B > C فالحمض (D) أقوى من (C) و (B)",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(B) أضعف من (C) ، وأقوى من (A)."
+},
+{
+"k": "ب",
+"t": "(C) أضعف من (B) ، وأقوى من (D)."
+},
+{
+"k": "ج",
+"t": "(D) أقوى من (C) ، (B)."
+},
+{
+"k": "د",
+"t": "(A) أقوى من (B) ، (D)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0109",
+"question": "أُذيب 7.258 g من $\\ce{HCN}$ في الماء فأصبح حجم المحلول 100 mL ، فإذا علمت أن [H = 1 , C = 12 , N = 14] ، (Ka = $7.2×10^{-10}$)فإن درجة تأين الحمض تساوي .......... (دور ثان ٢٠٢١)",
+"explanation": "mol = 7.258 / 27 = 0.2688 molC = 2.688 Mα = √(Ka / C) = √($7.2×10^{-10}$ / 2.688) = $1.63×10^{-5}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$2.56×10^{-4}$"
+},
+{
+"k": "ب",
+"t": "$1.63×10^{-3}$"
+},
+{
+"k": "ج",
+"t": "$2.56×10^{-6}$"
+},
+{
+"k": "د",
+"t": "$1.63×10^{-5}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0110",
+"question": "إذا علمت أن ثابت التأين (Ka) لحمض ضعيف أحادي البروتون يساوي ($5.1×10^{-4}$) وتركيزه (0.2 M) في محلول حجمه (200 mL) ، فإن عدد المولات المفككة يساوي .......... (دور أول ٢٠٢٣)",
+"explanation": "$\\ce{[H^{+}]}$ = √(Ka × C) = √($5.1×10^{-4}$ × 0.2) = 0.0101 M عدد المولات المفككة = 0.0101 × 0.2 = $2.02×10^{-3}$ mol",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$0.04×10^{-2}$ mol"
+},
+{
+"k": "ب",
+"t": "$1.01×10^{-3}$ mol"
+},
+{
+"k": "ج",
+"t": "$5.05×10^{-2}$ mol"
+},
+{
+"k": "د",
+"t": "$2.02×10^{-3}$ mol"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0111",
+"question": "في النظام المتزن الآتي : $\\ce{CH3COOH(l) + H2O(l) <=> CH3COO^{-}(aq) + H3O^{+}(aq)}$ ، (Ka = $1.8×10^{-5}$)عند إضافة قطرات من $\\ce{HCl(aq)}$ إلى التفاعل ، فإن قيمة Ka لحمض الأسيتيك تساوي .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "Ka تتغير بدرجة الحرارة فقط. إضافة $\\ce{HCl}$ لا تغيرها.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.8×10^{-5}$"
+},
+{
+"k": "ب",
+"t": "$0.9×10^{-5}$"
+},
+{
+"k": "ج",
+"t": "$3.6×10^{-6}$"
+},
+{
+"k": "د",
+"t": "$3.6×10^{-4}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0112",
+"question": "إذا علمت أن الحاصل الأيوني للماء يتغير بتغير درجة الحرارة وفي ظروف معينة من الحرارة وجد أن قيمة Kw = $0.49×10^{-13}$ فإن قيمة pOH للماء في هذه الحالة هي ............ (دور ثان ٢٠٢٣)",
+"explanation": "$\\ce{[H^{+}]}$ = $\\ce{[OH^{-}]}$ = √($0.49×10^{-13}$) = $2.2×10^{-7}$ MpOH = 6.65",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "5.65"
+},
+{
+"k": "ب",
+"t": "7"
+},
+{
+"k": "ج",
+"t": "7.13"
+},
+{
+"k": "د",
+"t": "6.65"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0113",
+"question": "محلولان (A) ، (B) قيمة pH لكل منهما هي [A = 8.2 , B = 13.6]أي العبارات الآتية صحيحة عند تخفيف كل منهما على حدة ؟ (دور أول ٢٠٢٤)",
+"explanation": "المحلول (A) قاعدي ضعيف (pH = 8.2)بالتخفيف تزداد درجة التأين ويقل $\\ce{[OH^{-}]}$ فتقل pH",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد درجة تأين المحلول (A) وتقل قيمة pH له."
+},
+{
+"k": "ب",
+"t": "تقل درجة تأين المحلول (A) ويقل تركيز $\\ce{[H^{+}]}$"
+},
+{
+"k": "ج",
+"t": "تقل درجة تأين المحلول (B) ولا تتغير قيمة pH له."
+},
+{
+"k": "د",
+"t": "تزداد درجة تأين المحلول (B) وتزداد قيمة pH له."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0114",
+"question": "أضيف محلول قيمة pOH له تساوي 11 إلى دليلين (X) ، (Y) كلٍ على حدة ، فلوحظ الآتي :",
+"explanation": "pOH = 11 ومنه pH = 3 (محلول حمضي). الفينولفثالين عديم اللون في الحمض. الميثيل البرتقالي أحمر في الحمض.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : الفينولفثالين ، (Y) : الميثيل البرتقالي."
+},
+{
+"k": "ب",
+"t": "(X) : الفينولفثالين ، (Y) : البروموثيمول."
+},
+{
+"k": "ج",
+"t": "(X) : الميثيل البرتقالي ، (Y) : عباد الشمس."
+},
+{
+"k": "د",
+"t": "(X) : عباد الشمس ، (Y) : البروموثيمول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0115",
+"question": "يتميز المحلول المائي لكلوريد البوتاسيوم عن المحلول المائي لكربونات الصوديوم المساوي له في التركيز والحجم بأن .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "كربونات الصوديوم ملح قاعدي ومحلوله pH أكبر من 7 أما $\\ce{KCl}$ فمتعادل pH له 7 فقيمة pH لمحلول $\\ce{KCl}$ أقل.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "قيمة $\\ce{[OH^{-}]}$ في محلول كلوريد البوتاسيوم أكبر."
+},
+{
+"k": "ب",
+"t": "قيمة pH لمحلول كربونات الصوديوم أقل."
+},
+{
+"k": "ج",
+"t": "قيمة pH لمحلول كلوريد البوتاسيوم أقل."
+},
+{
+"k": "د",
+"t": "قيمة $\\ce{[H3O^{+}]}$ في محلول كربونات الصوديوم أكبر."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0116",
+"question": "قيمة pH لمحلول ملح أكبر من 7 فإن أنيون وكاتيون هذا الملح هما .......... (دور أول ٢٠٢٤)",
+"explanation": "ناتج التحلل المائي قاعدي : كاتيون قاعدة قوية مع أنيون حمض ضعيف. وهذا هو $\\ce{K^{+}}$ مع $\\ce{CO3^{2-}}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأنيون : $\\ce{NO3^{-}}$ ، الكاتيون : $\\ce{Na^{+}}$"
+},
+{
+"k": "ب",
+"t": "الأنيون : $\\ce{SO4^{2-}}$ ، الكاتيون : $\\ce{Na^{+}}$"
+},
+{
+"k": "ج",
+"t": "الأنيون : $\\ce{Cl^{-}}$ ، الكاتيون : $\\ce{K^{+}}$"
+},
+{
+"k": "د",
+"t": "الأنيون : $\\ce{CO3^{2-}}$ ، الكاتيون : $\\ce{K^{+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0117",
+"question": "محلول حمض أحادي البروتون يحتوي على 0.2 mol في حجم (V) L ، إذا كان Ka = $3.5×10^{-8}$ وعدد المولات المفككة فيه 0.002 mol فإن قيمة pH للحمض تساوي .......... (دور ثان ٢٠٢٣)",
+"explanation": "α = 0.002 / 0.2 = $\\ce{0.01[H^{+}]}$ = Ka / α = $3.5×10^{-8}$ / 0.01 = $3.5×10^{-6}$ MpH = 5.455",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$3.5×10^{-6}$"
+},
+{
+"k": "ب",
+"t": "5.455"
+},
+{
+"k": "ج",
+"t": "8.544"
+},
+{
+"k": "د",
+"t": "$6.5×10^{-7}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0118",
+"question": "أُذيب 11 g من حمض $\\ce{C5H11COOH}$ في كمية من الماء حتى أصبح حجم المحلول 1 L ، فإذا علمت أن قيمة pH لهذا المحلول عند 25°C هي 2.94 [H = 1 , C = 12 , O = 16]فإن ثابت تأين هذا الحمض يساوي .......... (دور ثان ٢٠٢٢)",
+"explanation": "mol = 11 / 116 = 0.0948 molC = 0.0948 M[H⁺] = $10^{-2}$·⁹⁴ = $1.148×10^{-3}$ MKa = ($1.148×10^{-3}$)² / 0.0948 = $1.39×10^{-5}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1.39×10^{-5}$"
+},
+{
+"k": "ب",
+"t": "$1.148×10^{-3}$"
+},
+{
+"k": "ج",
+"t": "$1.318×10^{-6}$"
+},
+{
+"k": "د",
+"t": "$1.39×10^{-4}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0119",
+"question": "إذا علمت أن تركيز محلول الميثيل أمين $\\ce{CH3NH2}$ هو (0.4 M) ، وأن pH = 9 ، فإن قيمة Kb له عند 25°C تساوي .......... (دور أول ٢٠٢٣)",
+"explanation": "$\\ce{[OH^{-}]}$ = $10^{-5}$ M لأن pH = 9Kb = $\\ce{[OH^{-}]^{2}}$ / C = $10^{-10}$ / 0.4 = $2.5×10^{-10}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2.5×10^{-18}$"
+},
+{
+"k": "ب",
+"t": "$2×10^{-9}$"
+},
+{
+"k": "ج",
+"t": "$4.47×10^{-5}$"
+},
+{
+"k": "د",
+"t": "$2.5×10^{-10}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0120",
+"question": "إذا كانت قيمة pOH لحمض ضعيف تساوي 10 وثابت التأين له يساوي $5.1×10^{-4}$ ، فإن درجة التأين لهذا الحمض تساوي .......... (تجريبي / مارس ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "6.3"
+},
+{
+"k": "ب",
+"t": "4.8"
+},
+{
+"k": "ج",
+"t": "7.2"
+},
+{
+"k": "د",
+"t": "5.1"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0121",
+"question": "إذا كانت قيمة pH لمحلول مائي تساوي 3.7 فإن تركيز أيون الهيدروكسيل $\\ce{[OH^{-}]}$ لهذا المحلول هو .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "pOH = 14 – 3.7 = $\\ce{10.3[OH^{-}]}$ = $10^{-10}$·³ = $5.01×10^{-11}$ M",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.99×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "10.3 M"
+},
+{
+"k": "ج",
+"t": "$5.01×10^{-11}$ M"
+},
+{
+"k": "د",
+"t": "7.3 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0122",
+"question": "عند إضافة 300 mL من الماء إلى 200 mL من محلول $\\ce{NaOH}$ قيمة pH له = 12 ، أي مما يلي صحيح ؟ (دور أول ٢٠٢٤)",
+"explanation": "عند إضافة الماء يزداد الحجم 2.5 مرة.$\\ce{[OH^{-}]}$ = 0.01 / 2.5 = 0.004 MpOH = 2.4 و pH = 11.6",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز $\\ce{[H^{+}]}$ وتصبح pH له تساوي 11.6"
+},
+{
+"k": "ب",
+"t": "يزداد تركيز $\\ce{[H^{+}]}$ وتصبح pH له تساوي 10.6"
+},
+{
+"k": "ج",
+"t": "يقل تركيز $\\ce{[OH^{-}]}$ وتصبح pOH له تساوي 3.4"
+},
+{
+"k": "د",
+"t": "يقل تركيز $\\ce{[OH^{-}]}$ وتصبح pOH له تساوي 4.4"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0123",
+"question": "أي من الأنظمة التالية غير انعكاسي ؟ (دور ثان ٢٠٢٢)",
+"explanation": "Zn يحل محل $\\ce{H2}$ في الحمض ويتصاعد الغاز. فالتفاعل غير انعكاسي.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3COOH(aq)}$ + $\\ce{H2O(l)}$ = $\\ce{CH3COO^{-}(aq)}$ + $\\ce{H3O^{+}(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{AgCl(s)}$ = $\\ce{Ag^{+}(aq)}$ + $\\ce{Cl^{-}(aq)}$ (محلول مشبع)"
+},
+{
+"k": "ج",
+"t": "$\\ce{N2O4(g)}$ = $\\ce{2NO2(g)}$ (إناء مغلق)"
+},
+{
+"k": "د",
+"t": "Zn(s) + $\\ce{2HCl(aq)}$ = $\\ce{ZnCl2(aq)}$ + $\\ce{H2(g)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0124",
+"question": "عند إضافة $\\ce{HCl}$ إلى النظام المتزن المعبر عنه بالمعادلة : $\\ce{AgCl(s) <=> Ag^{+}(aq) + Cl^{-}(aq)}$ فإن التغير الحادث هو .......... (دور أول ٢٠٢٢)",
+"explanation": "$\\ce{HCl}$ يزيد $\\ce{[Cl^{-}]}$ (أيون مشترك). ينشط الاتجاه العكسي فيقل $\\ce{[Ag^{+}]}$ وتزداد كمية $\\ce{AgCl}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز $\\ce{Ag^{+}}$ وتقل كمية $\\ce{AgCl(s)}$"
+},
+{
+"k": "ب",
+"t": "تزداد قيمة Kc"
+},
+{
+"k": "ج",
+"t": "تقل قيمة Kc"
+},
+{
+"k": "د",
+"t": "يقل تركيز $\\ce{Ag^{+}}$ وتزداد كمية $\\ce{AgCl(s)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0125",
+"question": "في المحلول المشبع المقابل : $\\ce{AgCl(s) <=> Ag^{+}(aq) + Cl^{-}(aq)}$ كل مما يأتي يقلل من ذوبانية $\\ce{AgCl}$ عند إضافته إليه ، ماعدا .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "$\\ce{AgNO3}$ و $\\ce{NaCl}$ و $\\ce{HCl}$ تضيف أيونًا مشتركًا فتقل الذوبانية. أما $\\ce{NH4OH}$ فيكون مع $\\ce{Ag^{+}}$ أيونًا معقدًا فتزداد الذوبانية.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NH4OH(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{AgNO3(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NaCl(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{HCl(aq)}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0126",
+"question": "المعادلة المقابلة تعبر عن نظام في حالة اتزان : $\\ce{AgCl(s) <=> Ag^{+}(aq) + Cl^{-}(aq)}$ أي التغيرات الآتية تحدث عند إضافة قطرات من أسيتات الرصاص لهذا النظام ؟ (تجريبي / مايو ٢٠٢١)",
+"explanation": "أسيتات الرصاص تعطي $\\ce{Pb^{2+}}$ الذي يرسب $\\ce{Cl^{-}}$ على هيئة $\\ce{PbCl2}$ فيقل $\\ce{[Cl^{-}]}$ وتزداد سرعة التفاعل الطردي.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد سرعة التفاعل العكسي ويزداد تركيز أيون الفضة."
+},
+{
+"k": "ب",
+"t": "تقل سرعة التفاعل العكسي ويقل تركيز أيون الفضة."
+},
+{
+"k": "ج",
+"t": "تزداد سرعة التفاعل الطردي ويقل تركيز أيون الكلوريد."
+},
+{
+"k": "د",
+"t": "تقل سرعة التفاعل الطردي ويزداد تركيز أيون الكلوريد."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0127",
+"question": "في الاتزان المقابل : $\\ce{PbBr2(s) <=> Pb^{2+}(aq) + 2 Br^{-}(aq)}$ أي الاختيارات التالية يُعبر عن المركبين اللذين عند إضافتهما تقل ذوبانية $\\ce{PbBr2}$ ؟ (دور أول ٢٠٢٤)",
+"explanation": "أيونا $\\ce{PbBr2}$ هما $\\ce{Pb^{2+}}$ و $\\ce{Br^{-}Pb(NO3)2}$ يضيف $\\ce{Pb^{2+}}$ و $\\ce{NaBr}$ يضيف $\\ce{Br^{-}}$ فتقل الذوبانية.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NaBr}$, $\\ce{Pb(NO3)2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Pb(NO3)2}$, $\\ce{NaNO3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NaBr}$, $\\ce{K2SO4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Pb(NO3)2}$, $\\ce{K2SO4}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0128",
+"question": "إذا علمت أن درجة الذوبانية لكرومات الفضة $\\ce{(Ag2CrO4)}$ تساوي $6.62×10^{-5}$ M ، فإن حاصل الإذابة له يساوي .......... (دور أول ٢٠٢١)",
+"explanation": "$\\ce{Ag2CrO4}$ : Ksp = 4 s³= 4 × ($6.62×10^{-5}$)³ = $1.16×10^{-12}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$0.58×10^{-12}$"
+},
+{
+"k": "ب",
+"t": "$1.16×10^{-12}$"
+},
+{
+"k": "ج",
+"t": "$2.32×10^{-12}$"
+},
+{
+"k": "د",
+"t": "$3.48×10^{-12}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0129",
+"question": "إذا علمت أن حاصل الإذابة لهيدروكسيد الرصاص $\\ce{Pb(OH)2}$ هو $2.5×10^{-6}$ ، فإن درجة الإذابة له تساوي .......... (دور ثان ٢٠٢٢)",
+"explanation": "$\\ce{Pb(OH)2}$ : Ksp = 4 s³s = ∛($2.5×10^{-6}$ / 4) = $8.54×10^{-3}$ M",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.27 M"
+},
+{
+"k": "ب",
+"t": "0.0135 M"
+},
+{
+"k": "ج",
+"t": "$4.27×10^{-3}$ M"
+},
+{
+"k": "د",
+"t": "$8.54×10^{-3}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0130",
+"question": "إذا كان حاصل الإذابة للملح XY₂ يساوي $1.6×10^{-10}$ ، فإن تركيز $\\ce{[Y^{-}]}$ يساوي .......... (دور أول ٢٠٢٢)",
+"explanation": "XY₂ : Ksp = 4 s³s = ∛($1.6×10^{-10}$ / 4) = $3.42×10^{-4}$ M[Y⁻] = 2 s = $6.84×10^{-4}$ M",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$3.41×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "$6.84×10^{-4}$ M"
+},
+{
+"k": "ج",
+"t": "$2.36×10^{-5}$ M"
+},
+{
+"k": "د",
+"t": "$2.14×10^{-5}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0131",
+"question": "إذا علمت أن Ksp للملح XY₂ هو $1.6×10^{-10}$ فإن عدد مولات الملح اللازم إذابتها في الماء لعمل محلول مشبع حجمه 2 L عند 25°C تساوي .......... (دور ثان ٢٠٢٣)",
+"explanation": "s = $3.42×10^{-4}$ Mmol = $3.42×10^{-4}$ × 2 = $6.84×10^{-4}$ mol",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$5.2×10^{-5}$ mol"
+},
+{
+"k": "ب",
+"t": "$6.84×10^{-4}$ mol"
+},
+{
+"k": "ج",
+"t": "$2.5×10^{-5}$ mol"
+},
+{
+"k": "د",
+"t": "$3.42×10^{-4}$ mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0132",
+"question": "إذا علمت أن حاصل الإذابة لكبريتيد الخارصين Ksp = $1×10^{-21}$ والكتلة المولية له 97 g/mol عند درجة حرارة 25°C فإن كتلة كبريتيد الخارصين التي تذوب في 100 g من الماء النقي هي .......... (دور أول ٢٠٢٣)",
+"explanation": "s = √($10^{-21}$) = $3.16×10^{-11}$ M كتلة الذائب في 0.1 L = $3.16×10^{-11}$ × 0.1 × 97 = $3.07×10^{-10}$ g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$6.034×10^{-10}$ g"
+},
+{
+"k": "ب",
+"t": "$31.6×10^{-12}$ g"
+},
+{
+"k": "ج",
+"t": "$2×10^{-21}$ g"
+},
+{
+"k": "د",
+"t": "$3.067×10^{-10}$ g"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0133",
+"question": "إذا علمت أن حاصل الإذابة للملح كلوريد الفضة في محلول مشبع حجمه 0.1 L عند درجة حرارة معينة يساوي $2.56×10^{-6}$ ، فإن كتلة كلوريد الفضة الذائبة في المحلول تساوي .......... [Ag = 108 , Cl = 35.5] (دور ثان ٢٠٢١)",
+"explanation": "s = √($2.56×10^{-6}$) = $1.6×10^{-3}$ M الكتلة = $1.6×10^{-3}$ × 143.5 × 0.1 = 0.023 g",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.023 g"
+},
+{
+"k": "ب",
+"t": "0.0115 g"
+},
+{
+"k": "ج",
+"t": "$2.3×10^{-6}$ g"
+},
+{
+"k": "د",
+"t": "$1.15×10^{-6}$ g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0134",
+"question": "محلول حجمه 5 L من كبريتيد الخارصين $\\ce{ZnS}$ شحيح الذوبان في الماء ، وحاصل الإذابة له عند 60°C يساوي $1×10^{-15}$ ، وعند تبريده إلى 25°C أصبح حاصل الإذابة له يساوي $1×10^{-21}$ [علمًا بأن : $\\ce{ZnS}$ = 97 g/mol]فإن كتلة كبريتيد الخارصين المترسبة تساوي .......... (دور أول ٢٠٢٤)",
+"explanation": "s عند 60°C = √($10^{-15}$) = $3.16×10^{-8}$ Ms عند 25°C = $3.16×10^{-11}$ M (مهملة)الكتلة المترسبة = $3.16×10^{-8}$ × 5 × 97 = $1.53×10^{-5}$ g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1.53×10^{-5}$ g"
+},
+{
+"k": "ب",
+"t": "$3.16×10^{-11}$ g"
+},
+{
+"k": "ج",
+"t": "$1.53×10^{-8}$ g"
+},
+{
+"k": "د",
+"t": "$3.16×10^{-8}$ g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0135",
+"question": "محلولان (X)، (Y) لقواعد ضعيفة تركيز كل منهما 0.1 M ، فإذا كان :Kb للمحلول (X) = $1.8×10^{-5}$Kb للمحلول (Y) = $3.8×10^{-8}$ عند تخفيف كل منهما إلى 0.01 M أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "α = √(Kb / Cb) تزداد بالتخفيف، وعند نفس التركيز تكون أكبر للقاعدة ذات Kb الأكبر (X). بعد التخفيف: α(X) = √($1.8×10^{-5}$ / 0.01) = 0.042 ، α(Y) = √($3.8×10^{-8}$ / 0.01) = 0.002",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 72,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يقل تركيز أيونات الهيدروكسيد للمحلول (X) وتصبح مساوية لتركيز أيونات الهيدروكسيد للمحلول (Y)."
+},
+{
+"k": "ب",
+"t": "يقل تركيز أيونات الهيدروكسيد للمحلول (X) وتظل أقل من تركيز أيونات الهيدروكسيد للمحلول (Y)."
+},
+{
+"k": "ج",
+"t": "تزداد قيمة (α) للمحلول (X) وتظل أقل من قيمة (α) للمحلول (Y)."
+},
+{
+"k": "د",
+"t": "تزداد قيمة (α) للمحلول (X) وتظل أكبر من قيمة (α) للمحلول (Y)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0136",
+"question": "100 mL من محلول يحتوي على 0.001 mol حمض هيدروكلوريك أضيفت إلى 100 mL من الماء النقي. أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "$\\ce{[H^{+}]}$ = 0.001 ÷ 0.2 = $5×10^{-3}$ M ، pH = 2.3 ، pOH = 11.7 كان pOH للماء النقي 7 ، فيزداد بمقدار 11.7 − 7 = 4.7",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 73,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد pH للماء بمقدار 5"
+},
+{
+"k": "ب",
+"t": "يقل pH للماء بمقدار 5"
+},
+{
+"k": "ج",
+"t": "يقل pOH للماء بمقدار 4.7"
+},
+{
+"k": "د",
+"t": "يزداد pOH للماء بمقدار 4.7"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0137",
+"question": "ثلاثة حجوم متساوية من محاليل مشبعة لأملاح شحيحة الذوبان في الماء عند 25°C\n(1) $\\ce{AgCl}$ ، Ksp = $1.0×10^{-10}$(2) $\\ce{PbI2}$ ، Ksp = $4.0×10^{-12}$(3) $\\ce{Ag2SO4}$ ، Ksp = $1.0976×10^{-5}$ أيٌّ مما يلي يعبر عن ترتيب هذه المحاليل حسب قدرتها على التوصيل الكهربي؟ (دور أول ٢٦)",
+"explanation": "$\\ce{AgCl}$ : s = √($10^{-10}$) = $1×10^{-5}$ M ، $\\ce{PbI2}$ : s = ∛($4×10^{-12}$ / 4) = $1×10^{-4}$ MAg₂SO₄ : s = ∛($1.0976×10^{-5}$ / 4) = $1.4×10^{-2}$ M كلما زاد تركيز الأيونات زاد التوصيل: 3 > 2 > 1",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 74,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (3)",
+"options": [
+{
+"k": "أ",
+"t": "3 > 2 > 1"
+},
+{
+"k": "ب",
+"t": "3 > 1 > 2"
+},
+{
+"k": "ج",
+"t": "1 > 2 > 3"
+},
+{
+"k": "د",
+"t": "2 > 1 > 3"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0138",
+"question": "تمت إذابة 0.1 mol من حمض الأسيتيك في الماء لتكوين محلول تركيزه 0.045 M ودرجة تأينه 0.02 أيٌّ مما يلي يُعبر عن قيمة (α) عند زيادة حجم المحلول ليصبح 2.5 L ؟ (دور أول ٢٦)",
+"explanation": "Ka = α² C = (0.02)² × 0.045 = $1.8×10^{-5}$ التركيز الجديد = 0.1 ÷ 2.5 = 0.04 Mα = √($1.8×10^{-5}$ ÷ 0.04) = 0.021",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 75,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.042"
+},
+{
+"k": "ب",
+"t": "0.420"
+},
+{
+"k": "ج",
+"t": "0.210"
+},
+{
+"k": "د",
+"t": "0.021"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0139",
+"question": "الأشكال التالية توضح ثلاثة محاليل (A ، B ، C) لحمض الهيدروفلوريك عند درجة حرارة الغرفة : (استرشادي ٢٠٢٦)ادرس الأشكال، ثم أجب :(١) أي المحاليل له أعلى قيمة pH ؟(٢) أي المحاليل به أعلى تركيز لأيونات الفلوريد السالبة ؟(٣) ما هي قيمة Ka للمحلول (B) ؟(٤) أي المحاليل تكون نسبة تفكك الحمض فيها 4.9% ؟",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 76,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) المحلول (C) : لأنه الأقل تركيزًا فيكون تركيز أيونات $\\ce{H3O^{+}}$ فيه أقل ما يمكن : $\\ce{[H3O^{+}]}$ = √(Ka × Ca)\n(٢) المحلول (A) : لأنه الأعلى تركيزًا، وتركيز أيونات $\\ce{F^{-}}$ يساوي تركيز أيونات $\\ce{H3O^{+}(}$ ٣) Ka = $6.7×10^{-4}$ ، لأن المحاليل الثلاثة لنفس الحمض عند نفس درجة الحرارة فلها نفس ثابت التأين.(٤) المحلول (B) : α = √(Ka / Ca) = √($6.7×10^{-4}$ / 0.28) = 0.049 أي 4.9%",
+"figure": "figs/ch/ionic_equilibrium/06.png",
+"figures": [
+"figs/ch/ionic_equilibrium/06.png"
+]
+},
+{
+"id": "CH-L11-0140",
+"question": "مركب قاعدي ثنائي الهيدروكسيد شحيح الذوبان في الماء، فإذا كانت قيمة pH لهذا المركب تساوي 8 استنتج قيمة Ksp له. (تجريبي / مارس ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 77,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، استنتاج سبب من المشاهدة",
+"type": "essay",
+"answer": "pOH = 14 − 8 = 6 ، $\\ce{[OH^{-}]}$ = $10^{-6}$ MX(OH)₂ ⇌ X²⁺ + $\\ce{2OH^{-}}$ ، [X²⁺] = ½$\\ce{[OH^{-}]}$ = $5×10^{-7}$ MKsp = [X²⁺][OH⁻]² = $5×10^{-7}$ × ($10^{-6}$)² = $5×10^{-19}$"
+}
+]
+}

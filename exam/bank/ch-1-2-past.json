@@ -1,0 +1,1533 @@
+{
+"lesson": "1-2",
+"title": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"chapter": 1,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/",
+"questions": [
+{
+"id": "CH-L02-0066",
+"question": "عنصران متتاليان (X) ، (Y) من السلسلة الانتقالية الأولى، العنصر (X) له أعلى حالة تأكسد في السلسلة. أي مما يُعد صحيحًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "X له أعلى حالة تأكسد (+7) فهو Mn ، و Y هو Fe (أو Cr السابق له $\\ce{)Fe^{2+}}$ (3d⁶) فيه 4 إلكترونات مفردة، وكذلك $\\ce{Cr^{2+}}$ (3d⁴) ، فالأيون بارامغناطيسيأما $\\ce{Mn^{+3}}$ ففيه 4 مفردة وذرة Mn فيها 5 مفردة، فبقية العبارات خطأ",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "العنصر (Y) ديامغناطيسي وتحتوي ذرته على 6 إلكترونات مفردة."
+},
+{
+"k": "ب",
+"t": "العنصر (X) ديامغناطيسي وتحتوي ذرته على 6 إلكترونات مفردة."
+},
+{
+"k": "ج",
+"t": "الأيون $\\ce{Y^{2+}}$ بارامغناطيسي ويحتوي على 4 إلكترونات مفردة."
+},
+{
+"k": "د",
+"t": "الأيون X³⁺ بارامغناطيسي ويحتوي على 5 إلكترونات مفردة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0067",
+"question": "عنصران انتقاليان متتاليان (X) ، (Y) من السلسلة الانتقالية الأولى ويحتويان على نفس عدد الإلكترونات في المستوى الفرعي 3d أي مما يُعد صحيحًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "العنصران المتتاليان بنفس عدد إلكترونات 3d مثل Cr و Mn (3d⁵) أو Cu و Zn (3d¹⁰)إضافة بروتون وإلكترون 4s لا تغير نصف القطر تقريبًا (توازن شحنة النواة الفعالة مع تنافر 3d)فنصف القطر متساوٍ",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "شحنة النواة الفعالة للعنصر (X) أكبر من شحنة النواة الفعالة للعنصر (Y)."
+},
+{
+"k": "ب",
+"t": "نصف قطر العنصر (X) أصغر من نصف قطر العنصر (Y)."
+},
+{
+"k": "ج",
+"t": "نصف قطر العنصر (X) يساوي نصف قطر العنصر (Y)."
+},
+{
+"k": "د",
+"t": "التنافر بين إلكترونات 3d للعنصر (X) أقل من التنافر بين إلكترونات 3d للعنصر (Y)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0068",
+"question": "أي مما يلي يمثل الترتيب الصحيح لأيونات بعض العناصر تبعًا لقوة انجذابها للمغناطيس ؟(استرشادي ٢٠٢٦)",
+"explanation": "القوة المغناطيسية تزداد بزيادة عدد الإلكترونات المفردة $\\ce{Mn^{2+}}$ (5) > $\\ce{Fe^{2+}}$ (4) > $\\ce{Ti^{4+}}$ (صفر)",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Fe^{2+}}$ > $\\ce{Ti^{4+}}$ > $\\ce{Mn^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Mn^{2+}}$ > $\\ce{Fe^{2+}}$ > $\\ce{Ti^{4+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mn^{2+}}$ > $\\ce{Ti^{4+}}$ > $\\ce{Fe^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Ti^{4+}}$ > $\\ce{Mn^{2+}}$ > $\\ce{Fe^{2+}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L02-0069",
+"question": "الأشكال البيانية التالية تُعبر عن قيم جهود التأين لعنصران (X) ، (Y) : أي مما يعبر عن نوع العنصرين (X) ، (Y) واستخدام إحدى سبائك كل منهما ؟(استرشادي ٢٠٢٦)",
+"explanation": "(X) جهد التأين الرابع كبير جدًا فله 3 إلكترونات تكافؤ وهو الألومنيوم (غير انتقالي)(Y) جهد التأين السادس كبير جدًا فله 5 إلكترونات تكافؤ (4s² 3d³) وهو الفاناديوم (انتقالي)وسبائك Y تستخدم في قضبان السكك الحديدية",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(X) انتقالي : تستخدم في هياكل الطائرات"
+},
+{
+"k": "ب",
+"t": "(X) غير انتقالي : تستخدم في طائرات الميج"
+},
+{
+"k": "ج",
+"t": "(Y) انتقالي : تستخدم في قضبان السكك الحديدية"
+},
+{
+"k": "د",
+"t": "(Y) غير انتقالي : تستخدم في عبوات المشروبات الغازية"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/transition_properties/17.png",
+"figures": [
+"figs/ch/transition_properties/17.png"
+]
+},
+{
+"id": "CH-L02-0070",
+"question": "عنصر انتقالي (X) من السلسلة الانتقالية الأولى يشبه في خواصه العنصر الذي يسبقه والذي يليه في نفس المجموعة، أي التحولات التالية يسهل حدوثها لأيوناته ؟(استرشادي ٢٠٢٦)",
+"explanation": "العنصر الذي يشبه السابق واللاحق له في نفس المجموعة هو الكوبلت (Fe و Co و Ni في المجموعة $\\ce{VIII)Co^{3+}}$ (3d⁶) يتأكسد بسهولة إلى $\\ce{Co^{4+}}$ (3d⁵) نصف الممتلئ",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "X³⁺ ⟶ X²⁺"
+},
+{
+"k": "ب",
+"t": "X⁴⁺ ⟶ X³⁺"
+},
+{
+"k": "ج",
+"t": "X³⁺ ⟶ X⁴⁺"
+},
+{
+"k": "د",
+"t": "X²⁺ ⟶ X³⁺"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0071",
+"question": "عنصران انتقاليان (X) ، (Y) من السلسلة الانتقالية الأولى.(X) : يستخدم أحد أكاسيده كعامل حفاز في صناعة المغناطيسات فائقة التوصيل.(Y) : تحتوي ذرته على عدد من الإلكترونات المفردة ضعف الموجودة في العنصر (X). أي مما يعد صحيحًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "(X) هو الفاناديوم (3 إلكترونات مفردة) و (Y) له 6 مفردة وهو الكرومأقصى حالة تأكسد للكروم +6 وهي أعلى من +5 للفاناديوم",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "نصف القطر الذري للعنصر (Y) أقل من العنصر الذي يليه في السلسلة."
+},
+{
+"k": "ب",
+"t": "شحنة النواة الفعالة للعنصر (Y) أقل من العنصر (X)."
+},
+{
+"k": "ج",
+"t": "أقصى حالة تأكسد للعنصر (Y) أعلى من العنصر (X)."
+},
+{
+"k": "د",
+"t": "كثافة العنصر (Y) أقل من كثافة العنصر الذي يسبقه في السلسلة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0072",
+"question": "عنصران انتقاليان غير متتاليان (X) ، (Y) من السلسلة الانتقالية الأولى. العنصر (X) : يستخدم أحد مركباته كعامل حفاز في طريقة التلامس. العنصر (Y) : يحتوي على نفس العدد من الإلكترونات المفردة في العنصر (X). أي مما يعد صحيحًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "(X) هو V $\\ce{(V2O5}$ في التلامس) وله 3 إلكترونات مفردة(Y) غير متتالٍ معه وله 3 مفردة وهو Co (4s² 3d⁷)الكتلة الذرية للكوبلت (58.93) أكبر من النيكل (58.69) الذي يليه",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "نصف قطر العنصر (X) أكبر من نصف قطر العنصر الذي يسبقه مباشرةً في السلسلة."
+},
+{
+"k": "ب",
+"t": "شحنة النواة الفعالة للعنصر (Y) أقل من العنصر (X)."
+},
+{
+"k": "ج",
+"t": "كثافة العنصر (Y) أقل من كثافة العنصر (X)."
+},
+{
+"k": "د",
+"t": "الكتلة الذرية للعنصر (Y) أكبر من الكتلة الذرية للعنصر الذي يليه مباشرةً في السلسلة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0073",
+"question": "ثلاثة عناصر متتالية (A) ، (B) ، (C) من السلسلة الانتقالية الأولى، العنصر (A) له توزيع إلكتروني شاذ عن باقي عناصر السلسلة. أي مما يلي يعبر عن الترتيب الصحيح للعزم المغناطيسي لأيونات هذه العناصر ؟(استرشادي ٢٠٢٦)",
+"explanation": "(A) الكروم الشاذ، ثم (B) Mn ثم (C) $\\ce{FeCr^{3+}}$ (3d³) 3 مفردة ، $\\ce{Mn^{3+}}$ (3d⁴) 4 مفردة ، $\\ce{Fe^{3+}}$ (3d⁵) 5 مفردةفالعزم: C > B > A",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "A³⁺ > $\\ce{B^{3+}}$ > $\\ce{C^{3+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{B^{3+}}$ > $\\ce{C^{3+}}$ > A³⁺"
+},
+{
+"k": "ج",
+"t": "$\\ce{B^{3+}}$ > A³⁺ > $\\ce{C^{3+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C^{3+}}$ > $\\ce{B^{3+}}$ > A³⁺"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0074",
+"question": "عنصران انتقاليان متتاليان (X) ، (Y) من السلسلة الانتقالية الأولى ويحتويان نفس عدد الإلكترونات في المستوى الفرعي (3d)، العنصر (X) يقاوم فعل العوامل الجوية. أي مما يلي يصف خواص كل من العنصرين (X) ، (Y) ؟(استرشادي ٢٠٢٦)",
+"explanation": "(X) الكروم (يقاوم العوامل الجوية) و (Y) المنجنيز (كلاهما 3d⁵)الشحنة النواة الفعالة تزداد بزيادة العدد الذري، فهي في Mn أكبر",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "كثافة العنصر (Y) أقل من كثافة العنصر (X)."
+},
+{
+"k": "ب",
+"t": "الكتلة الذرية للعنصر (X) أكبر من الكتلة الذرية للعنصر (Y)."
+},
+{
+"k": "ج",
+"t": "نصف قطر العنصر (X) أكبر من نصف قطر العنصر (Y)."
+},
+{
+"k": "د",
+"t": "شحنة النواة الفعالة للعنصر (Y) أكبر من العنصر (X)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0075",
+"question": "العناصر (X) ، (Y) ، (Z) ، (W) عناصر انتقالية من السلسلة الانتقالية الأولى.(X) : يبدأ من بعده ازدواج الإلكترونات في المستوى الفرعي (3d)(Y) : أول عنصر في السلسلة لا يفقد جميع إلكترونات (4s) ، (3d)(Z) : المستوى الفرعي (d) له مكتمل بالإلكترونات.(W) : الأعلى عزم مغناطيسي في السلسلة. أي التحولات التالية ينتج عنها مركب أقل في الطاقة ؟(استرشادي ٢٠٢٦)",
+"explanation": "X هو Mn (بعده يبدأ الازدواج) و Y هو Fe (أول عنصر لا يفقد كل الإلكترونات) و Z هو Cu و W هو Cr الانتقال X₂O₃ إلى XO هو $\\ce{Mn^{3+}}$ (3d⁴) إلى $\\ce{Mn^{2+}}$ (3d⁵ نصف ممتلئ) أي أكثر استقرارًا وأقل طاقةأما $\\ce{Fe^{3+}}$ إلى $\\ce{Fe^{2+}}$ فيفقد الاستقرار",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{WO3 -> WO}$"
+},
+{
+"k": "ب",
+"t": "ZO ⟶ Z₂O₃"
+},
+{
+"k": "ج",
+"t": "$\\ce{Y2O3 -> YO}$"
+},
+{
+"k": "د",
+"t": "X₂O₃ ⟶ XO"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0076",
+"question": "(A) ، (B) ، (C) ثلاثة عناصر من السلسلة الانتقالية الأولى : عدد الإلكترونات المفردة في العنصر (A) يقل عندما يتحول من الحالة الذرية إلى +2 عدد الإلكترونات المفردة في العنصر (B) يزداد عندما يتحول من +2 إلى +3 عدد الإلكترونات المفردة في العنصر (C) يقل عندما يتحول من +2 إلى +3 ونصف قطره يساوي (A)\nأي مما يعبر عن التدرج الصحيح لهذه العناصر حسب كثافتها ؟(استرشادي ٢٠٢٦)",
+"explanation": "A هو Cr (عدد المفردة 6 ثم 4 في $\\ce{Cr^{2+})C}$ هو Mn (5 مفردة في $\\ce{Mn^{2+}}$ ثم 4 في $\\ce{Mn^{3+}}$ ونصف قطره قريب من الكروم)B هو عنصر يزداد عدد مفردته عند +3 مثل Fe الكثافة: Cr < Mn < Fe",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "A < B < C"
+},
+{
+"k": "ب",
+"t": "A < C < B"
+},
+{
+"k": "ج",
+"t": "B < C < A"
+},
+{
+"k": "د",
+"t": "B < A < C"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L02-0077",
+"question": "(A) ، (B) ، (C) ، (D) أربعة عناصر انتقالية متتالية من السلسلة الانتقالية الأولى، التوزيع الإلكتروني للأيون $\\ce{B^{3+}}$ ينتهي بـ 3d³أي مما يُعد صحيحًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{B^{3+}}$ تركيبه 3d³ فهو Cr ، و A هو V و C هو Mn و D هو $\\ce{FeMn^{2+}}$ (3d⁵) إلى $\\ce{Mn^{3+}}$ (3d⁴) يقل عدد المفردة فيقل العزمأما $\\ce{Fe^{2+}}$ إلى $\\ce{Fe^{3+}}$ فيزداد عدد المفردة",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "يزداد العزم المغناطيسي للعنصر (A) بفقد إلكترونين."
+},
+{
+"k": "ب",
+"t": "يزداد العزم المغناطيسي للعنصر (B) بفقد إلكترونين."
+},
+{
+"k": "ج",
+"t": "يقل العزم المغناطيسي للعنصر (C) بفقد أول إلكترون من المستوى (d)."
+},
+{
+"k": "د",
+"t": "يقل العزم المغناطيسي للعنصر (D) بفقد أول إلكترون من المستوى (d)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0078",
+"question": "عنصر (X) من السلسلة الانتقالية الأولى، يحتوي أيونه X²⁺ على (11) أوربيتال ممتلئ بالإلكترونات و(3) أوربيتالات نصف ممتلئة. أي مما يلي لا يعبر عن العنصر (X) ؟(استرشادي ٢٠٢٦)",
+"explanation": "X²⁺ به 11 أوربيتالًا ممتلئًا و 3 نصف ممتلئة: [Ar] 3d⁷ فهو Co الكتلة الذرية للكوبلت (58.93) أكبر من النيكل (58.69) الذي يليهفالعبارة (A) لا تعبر عنه",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (1)",
+"options": [
+{
+"k": "أ",
+"t": "كتلته الذرية أقل من العنصر الذي يليه."
+},
+{
+"k": "ب",
+"t": "كثافته أقل من العنصر الذي يليه."
+},
+{
+"k": "ج",
+"t": "جميع مركباته بارامغناطيسية."
+},
+{
+"k": "د",
+"t": "شحنة النواة الفعالة أكبر من العنصر الذي يسبقه."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L02-0079",
+"question": "(X) ، (Y) ، (Z) ثلاثة عناصر انتقالية تقع في نهاية السلسلة الانتقالية الأولى، ترتيبها حسب كتلتها الذرية (Y < Z < X)\nأي مما يلي يعبر عن الترتيب الصحيح لأيونات هذه العناصر حسب العزم المغناطيسي ؟(استرشادي ٢٠٢٦)",
+"explanation": "Ni (58.69) و Co (58.93) و Cu (63.5): الترتيب Y < Z < X يعني Y = Ni و Z = Co و X = Cu العزم: $\\ce{Co^{2+}}$ (3 مفردة) > $\\ce{Ni^{2+}}$ (2) > $\\ce{Cu^{2+}}$ (1)",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "Z²⁺ > $\\ce{Y^{2+}}$ > X²⁺"
+},
+{
+"k": "ب",
+"t": "X²⁺ > $\\ce{Y^{2+}}$ > Z²⁺"
+},
+{
+"k": "ج",
+"t": "Z²⁺ > X²⁺ > $\\ce{Y^{2+}}$"
+},
+{
+"k": "د",
+"t": "X²⁺ > Z²⁺ > $\\ce{Y^{2+}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L02-0080",
+"question": "عنصر انتقالي (A) العزم المغناطيسي لأيونه (A²⁺) أقل من العزم المغناطيسي لذرته. أي الاختيارات التالية يُعد صحيحًا بالنسبة لهذا العنصر ؟(دور أول ٢٠٢٥)",
+"explanation": "العزم المغناطيسي للكروم هو الأعلى في السلسلة (6 إلكترونات مفردة)وعند التحول إلى $\\ce{Cr^{2+}}$ (3d⁴) يقل إلى 4 مفردة",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هو أحد فلزات العملة."
+},
+{
+"k": "ب",
+"t": "له أعلى عزم مغناطيسي في سلسلته."
+},
+{
+"k": "ج",
+"t": "له حالة تأكسد أعلى من رقم مجموعته."
+},
+{
+"k": "د",
+"t": "جميع مركباته بارامغناطيسية."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L02-0081",
+"question": "المقطع من الجدول الدوري المقابل يحتوي أربعة عناصر A ، B ، C ، D : أي الاختيارات التالية يُعد صحيحًا ؟(دور أول ٢٠٢٥)",
+"explanation": "A هو Sc و B هو Cr و C هو Co و D هو Ni كتلة Ni (58.69) أقل من Co (58.93) ، وهذا شذوذ",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الشحنة الفعالة لنواة العنصر (C) أقل من الشحنة الفعالة لنواة العنصر (B)."
+},
+{
+"k": "ب",
+"t": "الكتلة الذرية للعنصر (D) أقل من الكتلة الذرية للعنصر (C)."
+},
+{
+"k": "ج",
+"t": "كثافة العنصر (A) أعلى من كثافة العنصر (B)."
+},
+{
+"k": "د",
+"t": "جهد التأين الأول للعنصر (B) أقل من جهد التأين الأول للعنصر (A)."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/transition_properties/18.png",
+"figures": [
+"figs/ch/transition_properties/18.png"
+]
+},
+{
+"id": "CH-L02-0082",
+"question": "إذا علمت أن جهد التأين الثالث لعنصر الحديد يساوي 2965 kJ/mol فإن جهد التأين الثالث للمنجنيز يكون ..........(استرشادي ٢٠٢٥)",
+"explanation": "$\\ce{Fe^{3+}}$ يكوّن 3d⁵ نصف ممتلئ فجهد التأين الثالث للحديد أقل $\\ce{Mn^{2+} -> Mn^{3+}}$ يكسر 3d⁵ فجهد التأين الثالث للمنجنيز أكبر من 2965 ، وهو 3250",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2025,
+"label": "استرشادي ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2389 kJ/mol"
+},
+{
+"k": "ب",
+"t": "2500 kJ/mol"
+},
+{
+"k": "ج",
+"t": "3250 kJ/mol"
+},
+{
+"k": "د",
+"t": "2830 kJ/mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0083",
+"question": "(A) ، (B) ، (C) من عناصر السلسلة الانتقالية الأولى، حيث :",
+"explanation": "A هو النحاس (أعلى كثافة) و B هو Sc (أكبر نصف قطر) و C هو $\\ce{ZnSc}$ نشط جدًا فيتفاعل بشدة مع الماء",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(B) : لا يتفاعل مع الأحماض المخففة."
+},
+{
+"k": "ب",
+"t": "(A) : إحدى سبائكه تُستخدم في ملفات التسخين."
+},
+{
+"k": "ج",
+"t": "(B) : يتفاعل بشدة مع الماء."
+},
+{
+"k": "د",
+"t": "(C) : له أكثر من حالة تأكسد."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0084",
+"question": "الجدول المقابل : يوضح التركيب الإلكتروني لكاتيونات عناصر (X) ، (Y) ، (Z) في مركباتها :X₂O₃ : $\\ce{[18Ar]}$ , 3d³ ، $\\ce{YO2}$ : $\\ce{[18Ar]}$ , 3d³ ، Z₂O₃ : $\\ce{[18Ar]}$ , 3d¹فإن الترتيب الصحيح لهذه العناصر حسب الشحنة الفعالة لأنويتها، يكون ..........(دور ثان ٢٠٢٣)",
+"explanation": "X³⁺ (3d³) هو Cr ، $\\ce{Y^{4+}}$ (3d³) هو Mn ، Z³⁺ (3d¹) هو Ti الشحنة الفعالة تزداد بزيادة العدد الذري: Ti (22) < Cr (24) < Mn (25)",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X < Y < Z"
+},
+{
+"k": "ب",
+"t": "Y < X < Z"
+},
+{
+"k": "ج",
+"t": "X < Z < Y"
+},
+{
+"k": "د",
+"t": "Z < X < Y"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0085",
+"question": "الرسم الذي أمامك : يوضح التدرج في نصف قطر العناصر الانتقالية في الدورة الرابعةفإن العنصر الذي يشذ في الكتلة الذرية هو ..........(دور ثان ٢٠٢٢)",
+"explanation": "النقاط من A إلى I هي Sc ثم Ti ثم V ثم Cr ثم Mn ثم Fe ثم Co ثم Ni ثم Cu النيكل (H) كتلته أقل من الكوبلت قبله وهذا الشذوذ",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "C"
+},
+{
+"k": "ب",
+"t": "H"
+},
+{
+"k": "ج",
+"t": "E"
+},
+{
+"k": "د",
+"t": "D"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/transition_properties/19.png",
+"figures": [
+"figs/ch/transition_properties/19.png"
+]
+},
+{
+"id": "CH-L02-0086",
+"question": "الرسم الذي أمامك : يوضح التدرج في نصف قطر العناصر الانتقالية في الدورة الرابعةفإن العنصر الذي يستخدم أحد أكاسيده في صناعة الأصباغ هو ..........(دور أول ٢٠٢٢)",
+"explanation": "أكسيد الكروم $\\ce{Cr2O3}$ يستخدم في الأصباغوالكروم هو الرابع في السلسلة (D)",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "E"
+},
+{
+"k": "ب",
+"t": "C"
+},
+{
+"k": "ج",
+"t": "D"
+},
+{
+"k": "د",
+"t": "A"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/transition_properties/20.png",
+"figures": [
+"figs/ch/transition_properties/20.png"
+]
+},
+{
+"id": "CH-L02-0087",
+"question": "أي الاختيارات التالية صحيح بالنسبة للعناصر الانتقالية التالية ؟ $\\ce{28Ni}$ , $\\ce{24Cr}$ , $\\ce{22Ti}$ , $\\ce{21Sc(}$ دور أول ٢٠٢٤)",
+"explanation": "Ni أعلى كثافة وكتلة ذرية بين العناصر المذكورةأما أقل الكثافات فلـ Sc ، وأعلى انصهار للكروم",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Cr أعلاهم درجة انصهار وأقلهم كثافة."
+},
+{
+"k": "ب",
+"t": "Sc أعلاهم كتلة ذرية ودرجة غليان."
+},
+{
+"k": "ج",
+"t": "Ti أقلهم كثافة ودرجة غليان."
+},
+{
+"k": "د",
+"t": "Ni أعلاهم كثافة وكتلة ذرية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0088",
+"question": "العبارات التالية تعبر عن خواص بعض عناصر السلسلة الانتقالية الأولى. أي منها يمثل العنصر الأعلى كثافة ؟(تجريبي / مارس ٢٠٢٣)",
+"explanation": "Ni له كتلة ذرية (58.69) أقل من Co الذي يسبقه (58.93) وهو أعلى كثافة بين الخياراتأما Cr فله أكبر عزم و Fe يصعب اختزال $\\ce{Fe^{3+}}$ إلى $\\ce{Fe^{2+}}$ و Sc أكبر حجم",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "كتلته الذرية أقل من الكتلة الذرية للعنصر الذي يسبقه."
+},
+{
+"k": "ب",
+"t": "له أكبر عزم مغناطيسي في الحالة الذرية."
+},
+{
+"k": "ج",
+"t": "يصعب اختزال أيونه 3+ إلى أيون 2+"
+},
+{
+"k": "د",
+"t": "الأكبر حجم ذري من عناصر السلسلة الانتقالية الأولى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L02-0089",
+"question": "من الشكل البياني المقابل : فأي الاختيارات الآتية صحيحة ؟(دور أول ٢٠٢٣)",
+"explanation": "الشحنة الفعالة تزداد بزيادة العدد الذري Z لها أقل شحنة فعالة فهي أصغر عددًا ذريًا من W فتكون كثافتها أقل",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "العنصر (Z) أقل كثافة من العنصر (W)."
+},
+{
+"k": "ب",
+"t": "العنصر (Y) أقل كثافة من العنصر (Z)."
+},
+{
+"k": "ج",
+"t": "العنصر (W) أعلى جهد تأين من العنصر (X)."
+},
+{
+"k": "د",
+"t": "العنصر (X) أعلى جهد تأين من العنصر (Y)."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/transition_properties/21.png",
+"figures": [
+"figs/ch/transition_properties/21.png"
+]
+},
+{
+"id": "CH-L02-0090",
+"question": "عناصر (X) ، (Y) ، (Z) عناصر انتقالية متتالية توجد في نهاية السلسلة الانتقالية الأولى أكبرها في العدد الذري العنصر (X) ، لها المركبات الآتية XA₂ ، YA₂ ، ZA₂فإن الترتيب الصحيح حسب العزم المغناطيسي لأيوناتها هو ..........(دور أول ٢٠٢١)",
+"explanation": "العناصر المتتالية Cu و Ni و Co بتركيب $\\ce{Cu^{2+}}$ (3d⁹) و $\\ce{Ni^{2+}}$ (3d⁸) و $\\ce{Co^{2+}}$ (3d⁷)\nعدد المفردة 1 و 2 و 3 على الترتيبفالعزم: Z > Y > X",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "Z²⁺ > $\\ce{Y^{2+}}$ > X²⁺"
+},
+{
+"k": "ب",
+"t": "X²⁺ > $\\ce{Y^{2+}}$ > Z²⁺"
+},
+{
+"k": "ج",
+"t": "Z²⁺ > X²⁺ > $\\ce{Y^{2+}}$"
+},
+{
+"k": "د",
+"t": "X²⁺ > Z²⁺ > $\\ce{Y^{2+}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L02-0091",
+"question": "عنصر انتقالي رئيسي من السلسلة الانتقالية الأولى، في حالة تأكسده (2+) يكون له أكبر عزم مغناطيسي. فإن التوزيع الإلكتروني لهذا العنصر في حالة التأكسد (3+) يكون ..........(دور ثان ٢٠٢٢)",
+"explanation": "أكبر عزم في +2 هو $\\ce{Mn^{2+}}$ (3d⁵)في +3 يفقد إلكترونًا آخر من 3d فيصبح [Ar] 3d⁴",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[18Ar]}$ , 4s⁰ , 3d⁵"
+},
+{
+"k": "ب",
+"t": "$\\ce{[18Ar]}$ , 4s² , 3d⁵"
+},
+{
+"k": "ج",
+"t": "$\\ce{[18Ar]}$ , 4s⁰ , 3d³"
+},
+{
+"k": "د",
+"t": "$\\ce{[18Ar]}$ , 4s⁰ , 3d⁴"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L02-0092",
+"question": "عنصر (X) ينتهي التوزيع الإلكتروني له بالمستوى الفرعي 3d⁷ ، فإن المركب XCl₃ يكون ..........(دور ثان ٢٠٢١)",
+"explanation": "العنصر 3d⁷ هو Co في $\\ce{CoCl3}$ الأيون $\\ce{Co^{3+}}$ تركيبه [Ar] 3d⁶ وفيه 4 إلكترونات مفردة",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد الإلكترونات المفردة صفر."
+},
+{
+"k": "ب",
+"t": "عدد الإلكترونات المفردة 2"
+},
+{
+"k": "ج",
+"t": "عدد الإلكترونات المفردة 4"
+},
+{
+"k": "د",
+"t": "عدد الإلكترونات المفردة 3"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L02-0093",
+"question": "العناصر (X) ، (Y) ، (Z) ، (W) من السلسلة الانتقالية الأولى :(١) كاتيون (XCl₂) له أقل عزم مغناطيسي والعنصر (X) له أعلى كتلة ذرية.(٢) كاتيون $\\ce{(YCl3)}$ بارامغناطيسي وأعلى حالة تأكسد له +5\n(٣) كاتيون (ZCl₂) ديامغناطيسي ويستخدم Z في جلفنة الفلزات.(٤) كاتيون $\\ce{(WCl3)}$ له أعلى عزم مغناطيسي والعنصر (W) متوسط النشاط الكيميائي. استنتج أسماء كل من العناصر (X) ، (Y) ، (Z) ، $\\ce{(W).(}$ دور ثان ٢٠٢٤)",
+"explanation": "",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة وحساب كمى بالأرقام والسؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "• العنصر (X) : النحاس.• العنصر (Y) : الفاناديوم.• العنصر (Z) : الخارصين.• العنصر (W) : الحديد."
+},
+{
+"id": "CH-L02-0094",
+"question": "الجدول المقابل يوضح التوزيع الإلكتروني لكاتيونات بعض العناصر، ادرسها جيدًا ثم أجب :A²⁺ : $\\ce{[18Ar]}$ , 3d⁷ ، $\\ce{B^{2+}}$ : $\\ce{[18Ar]}$ , 3d¹⁰ ، $\\ce{C^{3+}}$ : $\\ce{[18Ar]}$ ، D⁴⁺ : $\\ce{[18Ar]}$ , 3d³(١) من كاتيونات العناصر المقابلة، استنتج :(أ) العنصر الذي له أكبر عزم مغناطيسي.(ب) العنصر الذي له أقل عزم مغناطيسي.(٢) ما الكاتيون الذي يستخدم أكسيده في تقليل طاقة تنشيط تفكك $\\ce{H2O2(l)}$ ؟(دور ثان ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، استنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) (أ) العنصر D(ب) العنصر B\n(٢) D⁴⁺"
+},
+{
+"id": "CH-L02-0095",
+"question": "من خلال المركبات الآتية : $\\ce{VCl5}$ ، $\\ce{CuSO4}$ ، $\\ce{Fe2(SO4)3}$ ، $\\ce{CrCl3}$\nأي من المركبات السابقة يُعبر عن مركب :(١) ديامغناطيسي وكاتيونه يمثل أعلى حالة تأكسد.(٢) أحد مركبات كاتيونه له استخدام طبي وله أقل عزم مغناطيسي.(٣) كاتيونه له أعلى عزم مغناطيسي.(٤) بارامغناطيسي ويحتوي كاتيونه على 3 إلكترونات مفردة.(دور أول ٢٠٢٤)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، السؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) $\\ce{VCl5}$\n(٢) $\\ce{CuSO4}$\n(٣) $\\ce{Fe2(SO4)3}$\n(٤) $\\ce{CrCl3}$"
+},
+{
+"id": "CH-L02-0096",
+"question": "(X) ، (Y) عنصران من السلسلة الانتقالية الأولى :• أكسيد العنصر (X) عامل حفاز في تحضير الأكسجين.• العنصر (Y) يُكوِّن مع العنصر (X) سبيكة. استنتج الكاتيون الذي له أكبر عزم مغناطيسي في الأكاسيد التالية X₂O₃ ، $\\ce{Y2O3}$ مع التفسير.(تجريبي / مارس ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، مسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة",
+"type": "essay",
+"answer": "• العنصر (X) : المنجنيز.• العنصر (Y) : الحديد.$\\ce{25Mn}$ : [Ar] , 3d⁵ , 4s² ⟹ $\\ce{Mn^{3+}}$ : [Ar] , 3d⁴₂₆Fe : [Ar] , 3d⁶ , 4s² ⟹ $\\ce{Fe^{3+}}$ : [Ar] , 3d⁵Y³⁺ أكبر عزم مغناطيسي من X³⁺ ، لأن $\\ce{Y^{3+}}$ يحتوي على 5 إلكترونات مفردة في المستوى الفرعي 3d أكبر من X³⁺ الذي يحتوي على 4 إلكترونات مفردة في المستوى الفرعي 3d"
+},
+{
+"id": "CH-L02-0097",
+"question": "الرسم البياني المقابل يوضح العلاقة بين العزم المغناطيسي لبعض كاتيونات السلسلة الانتقالية الأولى على الترتيب، استنتج :(١) الخواص المغناطيسية لكاتيونات D⁶⁺ ، $\\ce{B^{6+}(}$ ٢) الكاتيونات التي تستخدم عناصرها في تقليل طاقة التنشيط.(دور أول ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (1)",
+"type": "essay",
+"answer": "(١) D⁶⁺ : ديامغناطيسي.$\\ce{B^{6+}}$ : بارامغناطيسي.(٢) A³⁺ أو Fe ، E³⁺ أو Ni",
+"figure": "figs/ch/transition_properties/22.png",
+"figures": [
+"figs/ch/transition_properties/22.png"
+]
+},
+{
+"id": "CH-L02-0098",
+"question": "عنصران انتقاليان (X)، (Y) من السلسلة الانتقالية الأولى :(X) : يستخدم أحد أكاسيده كعامل حفاز في صناعة المغناطيسات فائقة التوصيل.(Y) : تحتوي ذرته على عدد من الإلكترونات المفردة تساوي الموجودة في العنصر (X). أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "(X) الفاناديوم (3 إلكترونات مفردة) و (Y) الكوبلت (3d⁷ : 3 إلكترونات مفردة $\\ce{).V^{3+}}$ (3d²) به إلكترونان مفردان و $\\ce{Co^{3+}}$ (3d⁶) به 4 إلكترونات مفردة، فعزمه أكبر.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+}
+]
+},
+"archive": {
+"lesson": "الخصائص العامة لعناصر السلسلة الانتقالية الأولى",
+"file": "./questions/chem/transition_properties_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-properties/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "كثافة العنصر (Y) أقل من كثافة العنصر الذي يسبقه في السلسلة."
+},
+{
+"k": "ب",
+"t": "شحنة النواة الفعالة للعنصر (Y) أقل من العنصر (X)."
+},
+{
+"k": "ج",
+"t": "الكتلة الذرية للعنصر (Y) أقل من العنصر الذي يليه في السلسلة."
+},
+{
+"k": "د",
+"t": "العزم المغناطيسي للأيون (X³⁺) أقل من الأيون $\\ce{(Y^{3+})}$."
+}
+],
+"answer": "د"
+}
+]
+}

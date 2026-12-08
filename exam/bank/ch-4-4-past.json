@@ -1,0 +1,1845 @@
+{
+"lesson": "4-4",
+"title": "الخلايا الإلكتروليتية",
+"chapter": 4,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/",
+"questions": [
+{
+"id": "CH-L15-0078",
+"question": "عند إمرار تيار كهربى فى محلول نترات النحاس $\\ce{(II)}$ باستخدام قطب نحاس نقى متصل بالقطب الموجب للبطارية وآخر من الحديد متصل بالقطب السالب للبطارية. أى مما يلى يُعد صحيحًا عند مرور التيار الكهربى ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الأنود (النحاس) : Cu → $\\ce{Cu^{2+}}$ + 2e⁻عند الكاثود (الحديد) : $\\ce{Cu^{2+}}$ + 2e⁻ → Cu تختزل أيونات النحاس عند الكاثود ويظل المحلول متعادلًا ، ويبقى تركيز أيونات النحاس ثابتًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز أيونات النترات فى المحلول ويظل تركيز أيونات النحاس ثابت."
+},
+{
+"k": "ب",
+"t": "تختزل أيونات النحاس عند الكاثود ويظل المحلول متعادل كهربيًا."
+},
+{
+"k": "ج",
+"t": "يزداد تركيز أيونات النحاس ويقل تركيز أيونات النترات فى المحلول."
+},
+{
+"k": "د",
+"t": "يتأكسد نحاس الأنود وتصبح الشحنة الكلية للمحلول موجبة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0079",
+"question": "ثلاث خلايا تحليلية متصلة على التوالى تحتوى كل منها على أقطاب خاملة والإلكتروليتات التالية :- مصهور $\\ce{Al2O3-}$ مصهور $\\ce{Mg3N2-}$ مصهور $\\ce{NaCl}$ أى مما يلى يُعبر عن النسبة بين حجوم الغازات المتصاعدة من هذه الخلايا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الخلايا على التوالي : كمية الكهرباء واحدة (1 $\\ce{F).Al2O3}$ : $\\ce{2O^{2-}}$ → $\\ce{O2}$ + 4e⁻ فتنتج 0.25 mol غاز $\\ce{O2Mg3N2}$ : $\\ce{2N^{3-}}$ → $\\ce{N2}$ + 6e⁻ فتنتج 0.166 mol غاز $\\ce{N2NaCl}$ : $\\ce{2Cl^{-}}$ → $\\ce{Cl2}$ + 2e⁻ فتنتج 0.5 mol غاز $\\ce{Cl2}$ الأكسجين : النيتروجين : الكلور = 0.250 : 0.166 : 0.500",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "غاز الأكسجين : 2 ، غاز النيتروجين : 3 ، غاز الكلور : 1"
+},
+{
+"k": "ب",
+"t": "غاز الأكسجين : 0.166 ، غاز النيتروجين : 0.250 ، غاز الكلور : 0.330"
+},
+{
+"k": "ج",
+"t": "غاز الأكسجين : 1 ، غاز النيتروجين : 2 ، غاز الكلور : 3"
+},
+{
+"k": "د",
+"t": "غاز الأكسجين : 0.250 ، غاز النيتروجين : 0.166 ، غاز الكلور : 0.500"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L15-0080",
+"question": "أى مما يلى يحدث فى خلية التحليل الكهربى فى الشكل المقابل ؟ (استرشادي ٢٠٢٦)",
+"explanation": "القطب (B) متصل بالقطب الموجب للبطارية (الخط الطويل) فهو الأنود. عند الأنود تتأكسد أيونات البروميد : $\\ce{2 Br^{-} -> Br2 + 2 e^{-}}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "اختزال أيونات البروميد $\\ce{Br^{-}(aq)}$ عند القطب (A)."
+},
+{
+"k": "ب",
+"t": "أكسدة أيونات البروميد $\\ce{Br^{-}(aq)}$ عند القطب (B)."
+},
+{
+"k": "ج",
+"t": "اختزال أيونات الفضة $\\ce{Ag^{+}(aq)}$ وتترسب عند القطب (B)."
+},
+{
+"k": "د",
+"t": "أكسدة أيونات الفضة $\\ce{Ag^{+}(aq)}$ وتترسب عند القطب (A)."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/electrolytic_cells/11.png",
+"figures": [
+"figs/ch/electrolytic_cells/11.png"
+]
+},
+{
+"id": "CH-L15-0081",
+"question": "أُمر تيار كهربى شدته 10 أمبير لمدة 10 ساعات فى مصهور كلوريد الصوديوم. أى مما يلى يُعبر عن كتلة الصوديوم الناتجة ؟ [Na = 23] (استرشادي ٢٠٢٦)",
+"explanation": "كمية الكهرباء = 10 × (10 × 3600) = 360000 C عدد الفاراداي = 360000 ÷ 96500 = 3.73 $\\ce{FNa^{+}}$ + e⁻ → Na : الكتلة = 3.73 × 23 = 85.8 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "42.1 g"
+},
+{
+"k": "ب",
+"t": "423.2 g"
+},
+{
+"k": "ج",
+"t": "85.8 g"
+},
+{
+"k": "د",
+"t": "21.1 g"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L15-0082",
+"question": "الشكل التالى يوضح ثلاث خلايا متصلة على التوالى : عند مرور تيار كهربى فى الدائرة لمدة ربع ساعة ، أى الأقطاب تزداد كتلته بمعدل أكبر ؟ [Ni = 58.7 g/mol , Ag = 108 g/mol , Cu = 63.5 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "الخلايا على التوالي : كمية الكهرباء واحدة. يزداد وزن الكاثود في كل خلية بمقدار الكتلة المكافئة للفلز المترسب :Cu : 63.5 ÷ 2 = 31.75 ، Ag : 108 ، Ni : 58.7 ÷ 2 = 29.35 أكبر زيادة في الخلية (2) عند كاثودها (C).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "A"
+},
+{
+"k": "ب",
+"t": "C"
+},
+{
+"k": "ج",
+"t": "D"
+},
+{
+"k": "د",
+"t": "E"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/electrolytic_cells/12.png",
+"figures": [
+"figs/ch/electrolytic_cells/12.png"
+]
+},
+{
+"id": "CH-L15-0083",
+"question": "عند إمرار واحد فاراداى فى مصهور كلوريد الصوديوم. أى مما يلى يُعبر عن عدد مولات الغاز المتصاعدة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Na^{+}}$ + e⁻ → Na (فلز صلب ليس غازًا $\\ce{)2Cl^{-}}$ → $\\ce{Cl2}$ + 2e⁻ : 1 F تعطي 0.5 mol من غاز $\\ce{Cl2}$.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.5 mol"
+},
+{
+"k": "ب",
+"t": "1 mol"
+},
+{
+"k": "ج",
+"t": "1.5 mol"
+},
+{
+"k": "د",
+"t": "2 mol"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0084",
+"question": "أى مما يلى يُعبر عن نصف تفاعل الأنود أثناء التحليل الكهربى لمصهور هيدريد الصوديوم $\\ce{NaH}$ بين أقطاب من الجرافيت ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الأنود تحدث أكسدة. أيون الهيدريد يتأكسد : $\\ce{2 H^{-} -> H2(g) + 2 e^{-}}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{2 Na^{+} + 2 e^{-} -> 2 Na}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2 Na -> 2 Na^{+} + 2 e^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{H2^{-} -> 2 H^{+} + 2 e^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2 H^{-} -> H2(g) + 2 e^{-}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L15-0085",
+"question": "أى الفلزات التالية يترسب منه 18 g عند مرور 1.5 F خلال مصهور أحد أملاحه ؟ [Na = 23 , Mg = 24 , Ca = 40 , K = 39] (استرشادي ٢٠٢٦)",
+"explanation": "الكتلة المكافئة = (18 × 1) ÷ 1.5 = 12 gMg : 24 ÷ 2 = 12 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Na"
+},
+{
+"k": "ب",
+"t": "Mg"
+},
+{
+"k": "ج",
+"t": "Ca"
+},
+{
+"k": "د",
+"t": "K"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0086",
+"question": "فى خلية دانيال ، إذا كانت كتلة الخارصين المستهلكة تساوى 6.5 g ، فإن كتلة النحاس المترسبة تساوى .......... [Zn = 65 , Cu = 63.5] (استرشادي ٢٠٢٦)",
+"explanation": "عدد مولات Zn = 6.5 ÷ 65 = 0.1 mol تعطي 0.2 mol إلكترون.$\\ce{Cu^{2+}}$ + 2e⁻ → Cu : 0.1 mol = 0.1 × 63.5 = 6.35 g يترسب النحاس عند الكاثود وهو القطب الموجب في خلية دانيال.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "6.5 g وتترسب عند القطب الموجب."
+},
+{
+"k": "ب",
+"t": "6.35 g وتترسب فى نصف خلية الأنود."
+},
+{
+"k": "ج",
+"t": "6.35 g وتترسب عند القطب الموجب."
+},
+{
+"k": "د",
+"t": "3.25 g وتترسب فى نصف خلية الكاثود."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L15-0087",
+"question": "أى مما يلى يُعبر عن التفاعل الحادث عند أنود خلية التحليل الكهربى لمصهور بروميد البوتاسيوم ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند أنود خلية التحليل الكهربى تحدث أكسدة. أيونات البروميد تتأكسد : $\\ce{2 Br^{-} -> Br2 + 2 e^{-}}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{2 K^{+} + 2 e^{-} -> 2 K^{0}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2 Br^{-} -> Br2 + 2 e^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2K^{+}}$ → $\\ce{2K^{0}}$ − 2e⁻"
+},
+{
+"k": "د",
+"t": "$\\ce{Br2 + 2 e^{-} -> 2 Br^{-}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0088",
+"question": "كمية الكهربية اللازمة لترسيب 1 mol من $\\ce{Au^{3+}}$ يمكنها أن ترسب 1.5 mol من .......... (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Au^{3+}}$ : 1 mol يحتاج 3 $\\ce{F.1.5}$ mol من الأيون الآخر تحتاج 3 F أيضًا فيكون لكل 1 mol : 2 F. أي أن شحنة الأيون +2 وهو $\\ce{Mg^{2+}}$.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Na^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Mg^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cu^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Al^{3+}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0089",
+"question": "يمكن تحضير أيونات البرمنجنات $\\ce{MnO4^{-}}$ بالتحليل الكهربى لمحلول يحتوى على أيونات المنجنيز $\\ce{Mn^{2+}}$ حسب التفاعل المقابل :$\\ce{Mn^{2+} + 4 H2O -> MnO4^{-} + 8 H^{+} + 5 e^{-}}$ فإن كمية الكهرباء اللازمة لتحضير 0.2 mol من أيونات البرمنجنات تساوى .......... (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Mn^{2+}}$ + $\\ce{4H2O}$ → $\\ce{MnO4^{-}}$ + $\\ce{8H^{+}}$ + 5e⁻0.2 mol تحتاج 0.2 × 5 = 1 mol إلكترون = 1 F = 96500 C",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "48250 C"
+},
+{
+"k": "ب",
+"t": "193000 C"
+},
+{
+"k": "ج",
+"t": "19300 C"
+},
+{
+"k": "د",
+"t": "96500 C"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L15-0090",
+"question": "أى مما يلى يُعبر عن التفاعلات عند أقطاب خلية تحليل كهربى لمحلول كلوريد النحاس باستخدام أقطاب من البلاتين ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الأنود تتأكسد أيونات الكلوريد : $\\ce{2 Cl^{-} -> Cl2 + 2 e^{-}}$ عند الكاثود تختزل أيونات النحاس : $\\ce{Cu^{2+} + 2 e^{-} -> Cu}$ أقطاب البلاتين خاملة فلا تشارك في التفاعل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل عند الأنود : $\\ce{Cu -> Cu^{2+} + 2 e^{-}}$ ، التفاعل عند الكاثود : $\\ce{Cl2 + 2 e^{-} -> 2 Cl^{-}}$"
+},
+{
+"k": "ب",
+"t": "التفاعل عند الأنود : $\\ce{2 Cl^{-} -> Cl2 + 2 e^{-}}$ ، التفاعل عند الكاثود : $\\ce{Cu^{2+} + 2 e^{-} -> Cu}$"
+},
+{
+"k": "ج",
+"t": "التفاعل عند الأنود : $\\ce{Cu^{2+} + 2 e^{-} -> Cu}$ ، التفاعل عند الكاثود : $\\ce{Cl2 + 2 e^{-} -> 2 Cl^{-}}$"
+},
+{
+"k": "د",
+"t": "التفاعل عند الأنود : $\\ce{Cl2 + 2 e^{-} -> 2 Cl^{-}}$ ، التفاعل عند الكاثود : $\\ce{Cu -> Cu^{2+} + 2 e^{-}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0091",
+"question": "الشكل المقابل يوضح خليتين بهما مصاهير أملاح مختلفة ، بعد مرور التيار الكهربى فى الخليتين لمدة زمنية ، كانت كتلة المادة المتكونة عند كاثود الخلية (1) ضعف المتكونة عند كاثود الخلية (2). أى مما يلى يُعبر عن مصاهير الأملاح فى الخليتين والمادة المتكونة عند الأقطاب (X) و (Y) ؟ [Cl = 35.5 , Al = 27 , Au = 195 , Mg = 24 , Zn = 65 , Cr = 52] (استرشادي ٢٠٢٦)",
+"explanation": "الخليتان على التوالي : كمية الكهرباء واحدة. كتلة الذهب ÷ كتلة الخارصين = (195 ÷ 3) ÷ (65 ÷ 2) = 65 ÷ 32.5 = 2 يترسب الفلزان عند الكاثود (X) و (Y) ، وكتلة المادة في الخلية الأولى ضعف الثانية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "الخلية (1) : $\\ce{AuCl3}$ ، يترسب الذهب عند (X) / الخلية (2) : $\\ce{ZnCl2}$ ، يتصاعد غاز الكلور عند (Y)"
+},
+{
+"k": "ب",
+"t": "الخلية (1) : $\\ce{AuCl3}$ ، يترسب الذهب عند (X) / الخلية (2) : $\\ce{ZnCl2}$ ، يترسب الخارصين عند (Y)"
+},
+{
+"k": "ج",
+"t": "الخلية (1) : $\\ce{CrCl3}$ ، يتصاعد غاز الكلور عند (X) / الخلية (2) : $\\ce{AlCl3}$ ، يتصاعد غاز الكلور عند (Y)"
+},
+{
+"k": "د",
+"t": "الخلية (1) : $\\ce{CrCl3}$ ، يترسب الكروم عند (X) / الخلية (2) : $\\ce{MgCl2}$ ، يتصاعد غاز الكلور عند (Y)"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/electrolytic_cells/13.png",
+"figures": [
+"figs/ch/electrolytic_cells/13.png"
+]
+},
+{
+"id": "CH-L15-0092",
+"question": "عند طلاء ملعقة بطبقة من الذهب باستخدام خلية تحتوى على محلول إلكتروليتى من $\\ce{AuCl3}$ أُمر فى المحلول 0.5 mol من الإلكترونات. أى مما يلى يُعبر عن التغيرات التى تحدث أثناء التحليل الكهربى ؟ [Au = 197 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Au^{3+} + 3 e^{-} -> Au}$ عدد مولات Au = 0.5 ÷ 3 = 0.1667 mol الزيادة في وزن الملعقة = 0.1667 × 197 = 32.8 g في الطلاء بالذهب يكون الأنود من الذهب فيذوب بنفس المقدار فيظل تركيز الأيونات ثابتًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الزيادة فى وزن الملعقة : 10.94 g ، تركيز أيونات الذهب فى المحلول : تقل"
+},
+{
+"k": "ب",
+"t": "الزيادة فى وزن الملعقة : 32.8 g ، تركيز أيونات الذهب فى المحلول : تزداد"
+},
+{
+"k": "ج",
+"t": "الزيادة فى وزن الملعقة : 32.8 g ، تركيز أيونات الذهب فى المحلول : ثابتة لا تتغير"
+},
+{
+"k": "د",
+"t": "الزيادة فى وزن الملعقة : 10.94 g ، تركيز أيونات الذهب فى المحلول : ثابتة لا تتغير"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L15-0093",
+"question": "أى مما يلى يصف ما يحدث عند التحليل الكهربى لمحلول كبريتات النحاس بين أقطاب من النحاس ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الكاثود : $\\ce{Cu^{2+} + 2 e^{-} -> Cu}$ فتزداد كتلته. عند الأنود : $\\ce{Cu -> Cu^{2+} + 2 e^{-}}$ فتقل كتلته. ما يستهلك من $\\ce{Cu^{2+}}$ عند الكاثود يعوضه ما يتكون عند الأنود فيظل التركيز ثابتًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد كتلة الأنود ولا يتغير تركيز أيونات النحاس فى المحلول."
+},
+{
+"k": "ب",
+"t": "تقل كتلة الكاثود ويزداد تركيز أيونات النحاس فى المحلول."
+},
+{
+"k": "ج",
+"t": "تقل كتلة الأنود ويقل تركيز أيونات النحاس فى المحلول."
+},
+{
+"k": "د",
+"t": "تزداد كتلة الكاثود ولا يتغير تركيز أيونات النحاس فى المحلول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L15-0094",
+"question": "الشكل التالى يوضح عدة خلايا تحليل كهربى موصلة معًا على التوالى : أى من الخلايا الموضحة يزداد فيها وزن الكاثود بدرجة أكبر ؟ [Al = 27 , Pb = 208 , Ag = 108 , Cu = 63.5] (استرشادي ٢٠٢٦)",
+"explanation": "الخلايا على التوالي : كمية الكهرباء واحدة.$\\ce{Al(NO3)3}$ في الماء : يتصاعد الهيدروجين ولا يترسب الألومنيوم. الكتلة المكافئة : Pb = 208 ÷ 2 = 104 ، Ag = 108 ، Cu = 63.5 ÷ 2 = 31.75 أكبر زيادة في كتلة الكاثود في الخلية (3) (الفضة).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الخلية (1)."
+},
+{
+"k": "ب",
+"t": "الخلية (2)."
+},
+{
+"k": "ج",
+"t": "الخلية (3)."
+},
+{
+"k": "د",
+"t": "الخلية (4)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/electrolytic_cells/14.png",
+"figures": [
+"figs/ch/electrolytic_cells/14.png"
+]
+},
+{
+"id": "CH-L15-0095",
+"question": "عند إمرار 0.1 F فى مصهور كلوريد صوديوم نقى كتلته 5.85 g ، أى مما يلى ينتج عن ذلك ؟ [Na = 23 , Cl = 35.5] (استرشادي ٢٠٢٦)",
+"explanation": "عدد مولات $\\ce{NaCl}$ = 5.85 ÷ 58.5 = 0.1 mol0.1 F تكفي لتحليل 0.1 mol بالكامل $\\ce{(Na^{+}}$ + e⁻ → Na). كتلة Na المترسبة = 0.1 × 23 = 2.3 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتحلل المصهور جزئيًا ويترسب 4.6 g صوديوم."
+},
+{
+"k": "ب",
+"t": "يتحلل المصهور كليًا ويترسب 2.3 g صوديوم."
+},
+{
+"k": "ج",
+"t": "يتحلل المصهور كليًا ويتصاعد 7.1 g غاز كلور."
+},
+{
+"k": "د",
+"t": "يتحلل المصهور جزئيًا ويتصاعد 3.55 g غاز كلور."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0096",
+"question": "أيًّا مما يلى يُمثل التفاعل الحادث عند كاثود خلية تحليلية تحتوى على مصهور بروميد البوتاسيوم ؟ (دور أول ٢٠٢٥)",
+"explanation": "عند الكاثود يحدث اختزال : $\\ce{K^{+} + e^{-} -> K}$ أي : $\\ce{2 K^{+} + 2 e^{-} -> 2 K}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Br2 + 2 e^{-} -> 2 Br^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2 K -> 2 K^{+} + 2 e^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2 Br^{-} -> Br2 + 2 e^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2 K^{+} + 2 e^{-} -> 2 K}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L15-0097",
+"question": "عند إمرار تيار كهربى شدته 5 A لمدة 15 دقيقة فى مصهور كلوريد البوتاسيوم $\\ce{KCl}$ نقى كتلته (5 g) ، أيًّا مما يلى صحيح ؟ [K = 39 , Cl = 35.5] (دور أول ٢٠٢٥)",
+"explanation": "كمية الكهرباء = 5 × (15 × 60) = 4500 C = 0.0466 $\\ce{FK^{+}}$ + e⁻ → K : كتلة K = 0.0466 × 39 = 1.82 g كتلة $\\ce{KCl}$ المتحللة = 0.0466 × 74.5 = 3.47 g المتبقي من المصهور = 5 − 3.47 = 1.53 g : لم يتحلل بالكامل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل المصهور بالكامل وترسب 1.82 g من البوتاسيوم."
+},
+{
+"k": "ب",
+"t": "تحلل المصهور بالكامل وتصاعد 1.65 g من الكلور."
+},
+{
+"k": "ج",
+"t": "تحلل 3.47 g من المصهور وترسب 1.65 g من البوتاسيوم."
+},
+{
+"k": "د",
+"t": "لم يتحلل المصهور بالكامل وتبقى 1.53 g دون تحلل."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L15-0098",
+"question": "أربعة عناصر (X) ، (Y) ، (Z) ، (W) جهود أقطابهم موضحة بالرسم البيانى المقابل. أى الاختيارات التالية صحيح ؟ (دور أول ٢٠٢٤)",
+"explanation": "المحور الرأسي يوضح جهد التأكسد. الخلية (W) و (X) : emf = 2.0 − (−0.6) = 2.6 V (موجبة فهي جلفانية). العنصر (X) له أكبر جهد تأكسد فيكون الأنود.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الخلية المكونة من القطبين (W) ، (Z) تعتبر إلكتروليتية والعنصر (W) هو الكاثود."
+},
+{
+"k": "ب",
+"t": "الخلية المكونة من القطبين (Y) ، (Z) تعتبر جلفانية وتعطى (emf = 0.6 V) والعنصر (Z) هو الأنود."
+},
+{
+"k": "ج",
+"t": "الخلية المكونة من القطبين (W) ، (Y) تعتبر إلكتروليتية والعنصر (Y) هو الكاثود."
+},
+{
+"k": "د",
+"t": "الخلية المكونة من القطبين (W) ، (X) تعتبر جلفانية وتعطى (emf = 2.6 V) والعنصر (X) هو الأنود."
+}
+],
+"answer": "د",
+"figure": "figs/ch/electrolytic_cells/15.png",
+"figures": [
+"figs/ch/electrolytic_cells/15.png"
+]
+},
+{
+"id": "CH-L15-0099",
+"question": "إذا علمت أن :• X²⁺ + 2e⁻ → X ، E° = −0.23 V• Y − 2e⁻ → $\\ce{Y^{2+}}$ ، E° = −0.4 V عند إمرار تيار كهربى فى محلول يحتوى على كلوريدات X²⁺ ، $\\ce{Y^{2+}}$ بتركيزات متساوية بين أقطاب من الجرافيت ، أى الاختيارات التالية صحيح ؟ (دور أول ٢٠٢٤)",
+"explanation": "جهد اختزال X²⁺ = −0.23 V جهد اختزال $\\ce{Y^{2+}}$ = +0.4 V (عكس جهد التأكسد −0.4 $\\ce{V)Y^{2+}}$ أسهل اختزالًا فيختزل أولًا عند الكاثود ويترسب الفلز (Y) فتزداد كتلة الكاثود.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد كتلة الكاثود بسبب ترسب الفلز (Y)."
+},
+{
+"k": "ب",
+"t": "تزداد كتلة الأنود بسبب ترسب الفلز (X)."
+},
+{
+"k": "ج",
+"t": "يتصاعد غاز الكلور عند الكاثود."
+},
+{
+"k": "د",
+"t": "يترسب الفلز (X) عند الأنود."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0100",
+"question": "عند إمرار تيار كهربى فى مصهور XCl₄ تصاعد 33.6 L من غاز الكلور فى STP عند الأنود ، فإن عدد مولات العنصر (X) المترسب عند الكاثود يساوى .......... (دور أول ٢٠٢٤)",
+"explanation": "عدد مولات $\\ce{Cl2}$ = 33.6 ÷ 22.4 = 1.5 mol2Cl⁻ → $\\ce{Cl2}$ + 2e⁻ : كمية الكهرباء = 1.5 × 2 = 3 FX⁴⁺ + 4e⁻ → X : عدد مولات X = 3 ÷ 4 = 0.75 mol",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.5 mol"
+},
+{
+"k": "ب",
+"t": "0.5 mol"
+},
+{
+"k": "ج",
+"t": "0.75 mol"
+},
+{
+"k": "د",
+"t": "0.375 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L15-0101",
+"question": "إذا كانت كمية الكهربية اللازمة لترسيب الكتلة المكافئة لأحد الفلزات تساوى كمية الكهربية اللازمة لترسيب 1 mol منه ، فأى مما يلى يُعبر تعبيرًا صحيحًا عن هذه العملية ؟ (دور أول ٢٠٢١)",
+"explanation": "الكتلة المكافئة تحتاج 1 F لترسيبها. وترسيب 1 mol يحتاج 1 F أيضًا فيكون n = 1 : يكتسب 1 mol من أيون الفلز 1 mol إلكترون (M⁺ + e⁻ → M).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "يكتسب مول أيون من الفلز مول إلكترون."
+},
+{
+"k": "ب",
+"t": "يفقد مول من الفلز مول إلكترون."
+},
+{
+"k": "ج",
+"t": "يكتسب مول أيون من الفلز 2 مول إلكترون."
+},
+{
+"k": "د",
+"t": "يفقد مول من الفلز 2 مول إلكترون."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0102",
+"question": "عند ترسيب 10 g من العنصر (A) تبعًا للمعادلة : A²⁺ + 2e⁻ → A ، فإن كمية الكهرباء تساوى .......... [A = 63.5] (تجريبي / يونيو ٢٠٢١)",
+"explanation": "عدد مولات A = 10 ÷ 63.5 = 0.1575 molA²⁺ + 2e⁻ → A : كمية الكهرباء = 0.1575 × 2 = 0.315 F",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.315 F"
+},
+{
+"k": "ب",
+"t": "0.675 C"
+},
+{
+"k": "ج",
+"t": "15196 C"
+},
+{
+"k": "د",
+"t": "30393 F"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0103",
+"question": "كمية الكهرباء اللازمة لتصاعد $1.204×10^{23}$ جزىء من غاز الأكسجين عند التحليل الكهربى للماء المحمض هى .......... (دور أول ٢٠٢٢)",
+"explanation": "عدد مولات $\\ce{O2}$ = ($1.204×10^{23}$) ÷ ($6.02×10^{23}$) = 0.2 mol2O²⁻ → $\\ce{O2}$ + 4e⁻ : كمية الكهرباء = 0.2 × 4 = 0.8 F",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.8 F"
+},
+{
+"k": "ب",
+"t": "0.4 F"
+},
+{
+"k": "ج",
+"t": "9650 C"
+},
+{
+"k": "د",
+"t": "19300 C"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0104",
+"question": "كمية الكهرباء بالفاراداى اللازمة لترسيب 0.5 g من الذهب على ميدالية معدنية بالتحليل الكهربى ، تبعًا للمعادلة : $\\ce{Au^{3+} + 3 e^{-} -> Au^{0}}$ علمًا بأن [Au = 196.98] تساوى .......... (دور ثان ٢٠٢١)",
+"explanation": "عدد مولات Au = 0.5 ÷ 196.98 = 0.002538 molAu³⁺ + 3e⁻ → Au : كمية الكهرباء = 0.002538 × 3 = $7.61×10^{-3}$ F",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2.53×10^{-3}$ F"
+},
+{
+"k": "ب",
+"t": "7.61 F"
+},
+{
+"k": "ج",
+"t": "$7.61×10^{-3}$ F"
+},
+{
+"k": "د",
+"t": "2.53 F"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L15-0105",
+"question": "عند إمرار كمية من الكهرباء قدرها 5000 C فى محلول مائى من كلوريد العنصر (X) ترسب 3.4 g من العنصر (X) ، فإن الكتلة المكافئة له تساوى .......... (دور ثان ٢٠٢٢)",
+"explanation": "الكتلة المكافئة = (3.4 × 96500) ÷ 5000 = 65.6 g",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "32.8 g"
+},
+{
+"k": "ب",
+"t": "65.6 g"
+},
+{
+"k": "ج",
+"t": "98.4 g"
+},
+{
+"k": "د",
+"t": "196.9 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0106",
+"question": "عند إمرار كمية من الكهرباء فى مصهور نيتريد الماغنسيوم ترسب 48 g من الماغنسيوم عند الكاثود ، فإن حجم غاز النيتروجين المتصاعد عند الأنود (STP) هو .......... [علمًا بأن Mg = 24 , N = 14] (دور أول ٢٠٢٣)",
+"explanation": "عدد مولات Mg = 48 ÷ 24 = 2 mol تحتاج $\\ce{4 F2N^{3-} -> N2 + 6 e^{-}}$ : عدد مولات $\\ce{N2}$ = 4 ÷ 6 = 0.667 mol الحجم = 0.667 × 22.4 = 14.93 L",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "14.93 L"
+},
+{
+"k": "ب",
+"t": "22.4 L"
+},
+{
+"k": "ج",
+"t": "44.8 L"
+},
+{
+"k": "د",
+"t": "33.6 L"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0107",
+"question": "الشكل المقابل : يعبر عن خلية تحليلية لمصهور أكسيد الحديد $\\ce{(III)}$ عند مرور تيار كهربى شدته 10 A لمدة ساعتين فى مصهور أكسيد الحديد $\\ce{(III)}$ ، فإن حجم الغاز المتصاعد عند الأنود (STP) يكون .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "كمية الكهرباء = 10 × (2 × 3600) = 72000 C = 0.746 $\\ce{F2O^{2-}}$ → $\\ce{O2}$ + 4e⁻ : عدد مولات $\\ce{O2}$ = 0.746 ÷ 4 = 0.1865 mol الحجم = 0.1865 × 22.4 = 4.18 L",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "8.34 L"
+},
+{
+"k": "ب",
+"t": "16.68 L"
+},
+{
+"k": "ج",
+"t": "12.51 L"
+},
+{
+"k": "د",
+"t": "4.18 L"
+}
+],
+"answer": "د",
+"figure": "figs/ch/electrolytic_cells/16.png",
+"figures": [
+"figs/ch/electrolytic_cells/16.png"
+]
+},
+{
+"id": "CH-L15-0108",
+"question": "فى التفاعل المقابل الحادث فى خلية كهربية :$\\ce{Ni^{0}(s) + 2 Ag^{+}(aq) -> Ni^{2+}(aq) + 2 Ag^{0}(s)}$ إذا علمت أن :• Ni⁰(s) → $\\ce{Ni^{2+}(aq)}$ + 2e⁻ ، E° = +0.23 V• $\\ce{2Ag^{+}(aq)}$ + 2e⁻ → $\\ce{2Ag^{0}(s)}$ ، E° = +0.8 V فأى مما يأتى يعتبر صحيح ؟ (دور ثان ٢٠٢١)",
+"explanation": "Ni → $\\ce{Ni^{2+}}$ + 2e⁻ (E° = +0.23 V) ، $\\ce{2Ag^{+}}$ + 2e⁻ → $\\ce{2Ag}$ (E° = +0.8 V)emf = 0.23 + 0.8 = 1.03 V القيمة موجبة فالتفاعل تلقائي والخلية جلفانية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الخلية إلكتروليتية ، emf = −1.03 V"
+},
+{
+"k": "ب",
+"t": "الخلية جلفانية ، emf = 1.03 V"
+},
+{
+"k": "ج",
+"t": "الخلية جلفانية ، emf = 0.564 V"
+},
+{
+"k": "د",
+"t": "الخلية إلكتروليتية ، emf = −0.564 V"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0109",
+"question": "فى الخلية التى قطباها الحديد والقصدير ، إذا علمت أن :• Fe(s) → $\\ce{Fe^{2+}(aq)}$ + 2e⁻ ، E° = 0.409 V• $\\ce{Sn^{2+}(aq)}$ + 2e⁻ → Sn(s) ، E° = 0.150 V فأى مما يلى يُعد صحيحًا ؟ (دور ثان ٢٠٢١)",
+"explanation": "Fe → $\\ce{Fe^{2+}}$ + 2e⁻ (جهد تأكسد 0.409 V) ، $\\ce{Sn^{2+}}$ + 2e⁻ → Sn (جهد اختزال 0.150 V)emf = 0.409 + 0.150 = 0.559 V موجبة. الحديد يتأكسد فهو الأنود.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الحديد يعتبر أنود ، وقيمة emf للخلية موجبة."
+},
+{
+"k": "ب",
+"t": "الحديد يعتبر كاثود ، وقيمة emf للخلية سالبة."
+},
+{
+"k": "ج",
+"t": "القصدير يعتبر أنود ، وقيمة emf للخلية موجبة."
+},
+{
+"k": "د",
+"t": "القصدير يعتبر كاثود ، وقيمة emf للخلية سالبة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L15-0110",
+"question": "المعادلات التالية تُعبر عن تفاعلى نصفى خلية كهربية :• $\\ce{2Ni^{3+}}$ + 2e⁻ → $\\ce{2Ni^{2+}}$ ، E° = +0.898 V• $\\ce{Cd^{2+}}$ + 2e⁻ → Cd⁰ ، E° = −0.402 V فإن تفاعل الأكسدة غير التلقائى فى الخلية هو .......... (دور أول ٢٠٢٣)",
+"explanation": "جهد اختزال $\\ce{Ni^{3+}}$ (+0.898 V) أكبر من جهد اختزال $\\ce{Cd^{2+}}$ (−0.402 V). التلقائي : $\\ce{Ni^{3+}}$ يختزل و Cd يتأكسد. الأكسدة غير التلقائية هي العكسية : $\\ce{2 Ni^{2+} -> 2 Ni^{3+} + 2 e^{-}}$ ، E° = −0.898 V",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cd^{0} -> Cd^{2+} + 2 e^{-}}$ ، E° = +0.402 V"
+},
+{
+"k": "ب",
+"t": "$\\ce{2 Ni^{2+} -> 2 Ni^{3+} + 2 e^{-}}$ ، E° = −0.898 V"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cd^{2+} + 2 e^{-} -> Cd^{0}}$ ، E° = −0.402 V"
+},
+{
+"k": "د",
+"t": "$\\ce{2 Ni^{3+} + 2 e^{-} -> 2 Ni^{2+}}$ ، E° = +0.898 V"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0111",
+"question": "فى الشكل المقابل : الخلية (1) تحتوى على مصهور كلوريد الصوديوم والخلية (2) تحتوى على مصهور بروميد البوتاسيوم ، عند عمل تحليل كهربى لكل منهما ، فإن المواد المتكونة عند الأقطاب (X ، Y ، Z ، L) هى .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "الأنود : تتأكسد الأنيونات فيتكون $\\ce{Cl2}$ عند (X) و $\\ce{Br2}$ عند (Z). الكاثود : تختزل الكاتيونات فيتكون Na عند (Y) و K عند (L).",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "(X) : $\\ce{H2}$ ، (Y) : $\\ce{Cl2}$ ، (Z) : $\\ce{Br2}$ ، (L) : K"
+},
+{
+"k": "ب",
+"t": "(X) : $\\ce{Cl2}$ ، (Y) : Na ، (Z) : K ، (L) : $\\ce{Br2}$"
+},
+{
+"k": "ج",
+"t": "(X) : $\\ce{Cl2}$ ، (Y) : Na ، (Z) : $\\ce{Br2}$ ، (L) : K"
+},
+{
+"k": "د",
+"t": "(X) : $\\ce{H2}$ ، (Y) : $\\ce{Cl2}$ ، (Z) : K ، (L) : $\\ce{Br2}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/electrolytic_cells/17.png",
+"figures": [
+"figs/ch/electrolytic_cells/17.png"
+]
+},
+{
+"id": "CH-L15-0112",
+"question": "عند إمرار كمية من الكهربية فى خليتين متصلتين على التوالى تحتوى الأولى على محلول $\\ce{Pb(NO3)2}$ فترسب 8.28 g من الرصاص ، بينما فى الخلية الثانية حدث التفاعل : X⁴⁺ + 3e⁻ → X⁺احسب عدد المولات المتكونة من المادة X⁺ [Pb = 207] (تجريبي / مارس ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "$\\ce{Pb^{2+} + 2 e^{-} -> Pb}$ : يلزم 2 F لترسيب 207 g كمية الكهرباء = (2 × 8.28) ÷ 207 = 0.08 FX⁴⁺ + 3e⁻ → X⁺ : يلزم 3 F لتكوين 1 mol عدد مولات X⁺ = (1 × 0.08) ÷ 3 = 0.0267 mol"
+},
+{
+"id": "CH-L15-0113",
+"question": "أيٌّ مما يلي يصف ما يحدث عند التحليل الكهربي لمحلول كبريتات النحاس $\\ce{II}$ باستخدام أقطاب من النحاس النقي؟ (دور أول ٢٦)",
+"explanation": "عند الأنود يذوب النحاس: $\\ce{Cu -> Cu^{2+} + 2 e^{-}}$ فتقل كتلته. عند الكاثود يترسب النحاس: $\\ce{Cu^{2+} + 2 e^{-} -> Cu}$ فتزداد كتلته. ما يذوب من أيونات النحاس يساوي ما يترسب منها، فلا يتغير تركيزها في المحلول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد كتلة الأنود ولا يتغير تركيز أيونات النحاس في المحلول."
+},
+{
+"k": "ب",
+"t": "تزداد كتلة الكاثود ولا يتغير تركيز أيونات النحاس في المحلول."
+},
+{
+"k": "ج",
+"t": "تقل كتلة الأنود ويقل تركيز أيونات النحاس في المحلول."
+},
+{
+"k": "د",
+"t": "تقل كتلة الكاثود ويزداد تركيز أيونات النحاس في المحلول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L15-0114",
+"question": "خلية جلفانية (X) تتكون من القطبين (A ، B)، وتنتقل الإلكترونات في السلك الخارجي من (B) إلى (A). عند حدوث التفاعل التالي :A(s) + $\\ce{B^{2+}(aq)}$ → A²⁺(aq) + B(s)أيُّ الاختيارات التالية يعبر عن الخلية (X) عند حدوث التفاعل السابق؟ (دور أول ٢٦)",
+"explanation": "في الخلية الجلفانية (B) هو الأنود فهو الأنشط، فالتفاعل المعطى عكس التفاعل التلقائي ولا يحدث إلا في خلية إلكتروليتية و emf سالبة. فيها يختزل $\\ce{B^{2+}}$ عند (B) فيصبح كاثودًا وهو القطب السالب.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إلكتروليتية و emf سالبة، القطب (A) سالب."
+},
+{
+"k": "ب",
+"t": "جلفانية و emf موجبة، القطب (A) سالب."
+},
+{
+"k": "ج",
+"t": "إلكتروليتية و emf سالبة، القطب (B) سالب."
+},
+{
+"k": "د",
+"t": "جلفانية و emf موجبة، القطب (B) موجب."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L15-0115",
+"question": "عند إمرار كمية من الكهربية في خليتين متصلتين على التوالي : الأولى تحتوي على مصهور أكسيد الكروم $\\ce{II}$ $\\ce{(CrO)}$ ، والثانية تحتوي على مصهور أكسيد الكروم $\\ce{III}$ $\\ce{(Cr2O3)}$ فتصاعد (16 g) من غاز الأكسجين عند أنود الخلية الأولى.[O = 16]أيٌّ مما يلي يمثل عدد مولات الكروم المترسبة في كل من الخليتين؟ (دور أول ٢٦)",
+"explanation": "16 g من $\\ce{O2}$ = 0.5 mol ، و $\\ce{2 O^{2-} -> O2 + 4 e^{-}}$ فكمية الكهربية = 2 F الأولى: $\\ce{Cr^{2+} + 2 e^{-} -> Cr}$ فيترسب 1 mol ، الثانية: $\\ce{Cr^{3+} + 3 e^{-} -> Cr}$ فيترسب 2/3 mol",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الإلكتروليتية",
+"file": "./questions/chem/electrolytic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolytic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الخلية الأولى : 2/3 mol ، الخلية الثانية : 1 mol"
+},
+{
+"k": "ب",
+"t": "الخلية الأولى : 1 mol ، الخلية الثانية : 2/3 mol"
+},
+{
+"k": "ج",
+"t": "الخلية الأولى : 1 mol ، الخلية الثانية : 1 mol"
+},
+{
+"k": "د",
+"t": "الخلية الأولى : 2/3 mol ، الخلية الثانية : 2/3 mol"
+}
+],
+"answer": "ب"
+}
+]
+}

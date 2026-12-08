@@ -1,0 +1,974 @@
+{
+"lesson": "4-3",
+"title": "تآكل المعادن",
+"chapter": 4,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/",
+"questions": [
+{
+"id": "CH-L14-0026",
+"question": "الجدول المقابل يُعبر عن جهود الاختزال القياسية للفلزات (A ، B ، C) :(A) : –0.44 V ، (B) : +0.34 V ، (C) : +0.8 V عند تغطية الفلزين (A) ، (B) كلٍ على حدة بطبقة من الفلز (C) ، أى مما يلى يُعبر عن نوع الحماية الصحيحة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "(C) جهد اختزاله أعلى من (A) و (B) أي أقل نشاطًا منهما. فهو يمثل حماية كاثودية لكل منهما.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حماية أنودية لـ (A) وكاثودية لـ (B)."
+},
+{
+"k": "ب",
+"t": "حماية كاثودية لـ (A) وكاثودية لـ (B)."
+},
+{
+"k": "ج",
+"t": "حماية أنودية لـ (A) وأنودية لـ (B)."
+},
+{
+"k": "د",
+"t": "حماية كاثودية لـ (A) وأنودية لـ (B)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0027",
+"question": "الجدول المقابل يوضح أربع خلايا جلفانية من فلزات افتراضية مع قطب الحديد فى الظروف القياسية :A – Fe : جهد الخلية +1.4 V ، اتجاه سريان الإلكترونات A → $\\ce{FeB}$ – Fe : جهد الخلية +1.05 V ، اتجاه سريان الإلكترونات Fe → $\\ce{BC}$ – Fe : جهد الخلية +0.5 V ، اتجاه سريان الإلكترونات C → FeD – Fe : جهد الخلية +1.7 V ، اتجاه سريان الإلكترونات Fe → D أى الفلزات التالية يُفضل استخدامه كقطب مضحى لفلز الحديد لحمايته من الصدأ ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الفلز المضحي يكون أنودًا فتنتقل الإلكترونات منه إلى الحديد. اتجاه الإلكترونات من A و C إلى Fe ، والأفضل A لأن emf أكبر (1.4 V).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "A"
+},
+{
+"k": "ب",
+"t": "B"
+},
+{
+"k": "ج",
+"t": "C"
+},
+{
+"k": "د",
+"t": "D"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L14-0028",
+"question": "الجدول التالى يعبر عن الجهود الكهربية لأربعة فلزات (X ، Y ، Z ، W) :X²⁺ / X = 0.34 V ، Y / $\\ce{Y^{2+}}$ = –1.2 V ، Z²⁺ / Z = –2.375 V ، W / $\\ce{W^{2+}}$ = –1.42 $\\ce{V[Zn}$ → $\\ce{Zn^{2+}}$ + 2e⁻ ، E° = 0.76 V]أى هذه الفلزات يكون أسرع تآكلًا عند ملامسته لفلز الخارصين ؟ (استرشادي ٢٠٢٦)",
+"explanation": "جهد أكسدة Z = +2.375 V أكبر من جهد أكسدة Zn = 0.76 V. فيكون Z الأنود ويتآكل أسرع.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X"
+},
+{
+"k": "ب",
+"t": "Y"
+},
+{
+"k": "ج",
+"t": "Z"
+},
+{
+"k": "د",
+"t": "W"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L14-0029",
+"question": "أى الأمثلة التالية تمثل الحماية الكاثودية للمعادن من التآكل ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الحماية الكاثودية بغطاء من فلز أقل نشاطًا (جهد أكسدته أقل). الجلفنة وغطاء الفلز الأنشط حماية أنودية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "طلاء الحديد بمادة غير عضوية مثل السلاقون."
+},
+{
+"k": "ب",
+"t": "جلفنة الحديد بغمسه فى الخارصين."
+},
+{
+"k": "ج",
+"t": "طلاء الحديد بفلز له جهد اختزال أقل من الحديد."
+},
+{
+"k": "د",
+"t": "طلاء الحديد بفلز له جهد أكسدة أقل من الحديد."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L14-0030",
+"question": "الجدول المقابل يوضح جهود الأكسدة لبعض العناصر الافتراضية :W : +1.67 V ، Z : –1.420 V ، Y : –0.401 V ، X : +0.126 V أى مما يلى يُعبر عن نوع الحماية الصحيح ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الحماية الكاثودية : الفلز المغطى أنشط من الغطاء. جهد أكسدة Y (–0.401) أقل من X (+0.126). فتكون (Y) حماية كاثودية لـ (X).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) حماية أنودية لـ (W)."
+},
+{
+"k": "ب",
+"t": "(Z) حماية أنودية لـ (Y)."
+},
+{
+"k": "ج",
+"t": "(W) حماية كاثودية لـ (Y)."
+},
+{
+"k": "د",
+"t": "(Y) حماية كاثودية لـ (X)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L14-0031",
+"question": "الشكل المقابل يوضح إحدى طرق حماية أنابيب الحديد المدفونة فى الأرض من الصدأ. أى مما يلى يُعبر عن الفلز (X) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "(X) قطب مضحي أنشط من الحديد. يختزل أيونات الحديد في محلوله فتتجه الإلكترونات من (X) إلى الحديد (1).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(X) : لا يحل محل أيونات الهيدروجين فى الأحماض ليكون اتجاه الإلكترونات رقم (2)."
+},
+{
+"k": "ب",
+"t": "(X) : يختزل أيونات الحديد فى محلوله ليكون اتجاه الإلكترونات (1)."
+},
+{
+"k": "ج",
+"t": "(X) : أيوناته تختزل بواسطة ذرات الحديد ليكون اتجاه الإلكترونات (1)."
+},
+{
+"k": "د",
+"t": "(X) : جهد أكسدته أعلى من الحديد ليكون اتجاه الإلكترونات (2)."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/metal_corrosion/09.png",
+"figures": [
+"figs/ch/metal_corrosion/09.png"
+]
+},
+{
+"id": "CH-L14-0032",
+"question": "الجدول المقابل يوضح جهود الاختزال لبعض العناصر.(A) : –0.45 V ، (B) : –1.7 V ، (C) : –2.87 V ، (D) : –2.52 V أى من العناصر التالية يمكن استخدامه كقطب مضحى للعنصر (B) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "القطب المضحي أنشط من (B) أي جهد اختزاله أقل من –1.7 V. وهما (C) و (D).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) فقط."
+},
+{
+"k": "ب",
+"t": "(D) فقط."
+},
+{
+"k": "ج",
+"t": "(C) ، (A)."
+},
+{
+"k": "د",
+"t": "(C) ، (D)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L14-0033",
+"question": "الشكل الذى أمامك يوضح خزان مياه متصل بماسورة وصنبور مصنعة من ثلاثة فلزات (X ، Y ، Z) ، جهود اختزالها كما يلى : (X = –0.40 V ، Y = +0.3 V ، Z = –2.71 V)تعمل الماسورة كقطب مضحى لكل من الخزان والصنبور ، والمادة المصنوع منها الصنبور تمثل حماية كاثودية للخزان فى الظروف العادية. أى الاختيارات التالية يمثل الفلزات المصنوع منها كل منهم ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الماسورة هي القطب المضحي (Z) لأن جهد اختزاله الأقل (–2.71 V). الصنبور حماية كاثودية للخزان فهو أقل نشاطًا (Y). الخزان هو (X).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الخزان : (Y) ، الصنبور : (X) ، الماسورة : (Z)"
+},
+{
+"k": "ب",
+"t": "الخزان : (X) ، الصنبور : (Y) ، الماسورة : (Z)"
+},
+{
+"k": "ج",
+"t": "الخزان : (X) ، الصنبور : (Z) ، الماسورة : (Y)"
+},
+{
+"k": "د",
+"t": "الخزان : (Z) ، الصنبور : (Y) ، الماسورة : (X)"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0034",
+"question": "الجدول التالى يوضح جهود بعض العناصر :A → A²⁺ : E° = –1.2 $\\ce{VB}$ → $\\ce{B^{2+}}$ : E° = –2.87 $\\ce{VC^{2+}}$ → C : E° = –1.2 VD²⁺ → D : E° = –0.12 V أىُّ الاختيارات التالية يُعد صحيحًا ؟ (دور أول ٢٠٢٥)",
+"explanation": "$\\ce{C^{2+} -> C}$ جهد اختزال –1.2 V فجهد أكسدة C = +1.2 V. جهد أكسدة A = –1.2 V. فالعنصر (C) أنشط من (A) ويمثل حماية أنودية.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "العنصر (A) يمثل حماية كاثودية بالنسبة للعنصر (B)."
+},
+{
+"k": "ب",
+"t": "العنصر (B) يمثل قطبًا مضحيًا بالنسبة للعنصر (D)."
+},
+{
+"k": "ج",
+"t": "العنصر (C) يمثل حماية أنودية بالنسبة للعنصر (A)."
+},
+{
+"k": "د",
+"t": "العنصر (D) يمثل قطبًا مضحيًا بالنسبة للعنصر (C)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L14-0035",
+"question": "الإلكتروليت الذى يؤدى إلى تآكل المعادن بسرعة أكبر هو .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "$\\ce{H2SO4}$ (0.5 M) حمض قوي ثنائي القاعدية. تركيز $\\ce{H^{+}}$ = 1 M وهو الأعلى. باقي الأحماض أضعف أو أقل تركيزًا.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2SO4}$ (0.5 M)"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl}$ (0.5 M)"
+},
+{
+"k": "ج",
+"t": "$\\ce{HNO2}$ (1 M)"
+},
+{
+"k": "د",
+"t": "$\\ce{H2SO3}$ (1 M)"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L14-0036",
+"question": "الجدول التالى يوضح الجهود الكهربية لعدة فلزات : جهد الاختزال : Fe = –0.409 V ، (X) = –2.375 V ، (Y) = –1.67 V ، (Z) = –0.23 V لديك أربع قطع حديد تم طلاء جزء من الأولى بواسطة (X) وطلاء جزء من الثانية بواسطة (Y) وطلاء جزء من الثالثة بواسطة (Z) وتركت الرابعة بدون طلاء. فإن القطعة التى تصدأ أسرع هى .......... (تجريبي / مارس ٢٠٢٣)",
+"explanation": "جهد اختزال (Z) أعلى من الحديد فهو أقل نشاطًا. فيعمل الحديد كأنود ويصدأ أسرع ، وهي القطعة الثالثة.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأولى."
+},
+{
+"k": "ب",
+"t": "الثالثة."
+},
+{
+"k": "ج",
+"t": "الرابعة."
+},
+{
+"k": "د",
+"t": "الثانية."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0037",
+"question": "من المعادلة المقابلة : $\\ce{Ba(s) + Cr^{2+}(aq) -> Ba^{2+}(aq) + Cr(s)}$ أى من الاختيارات الآتية صحيح لحماية كل من الفلزين من التآكل ؟ (دور ثان ٢٠٢٣)",
+"explanation": "جهد الأكسدة : Ba أكبر من Cr لأن التفاعل تلقائي. فالباريوم أنشط ، وتغطيته بالكروم حماية كاثودية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تغطية الباريوم بالكروم ، تغطية كاثودية."
+},
+{
+"k": "ب",
+"t": "تغطية الباريوم بالكروم ، تغطية أنودية."
+},
+{
+"k": "ج",
+"t": "تغطية الكروم بالباريوم ، تغطية كاثودية."
+},
+{
+"k": "د",
+"t": "تغطية الكروم بالباريوم ، تغطية أنودية."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L14-0038",
+"question": "إذا علمت أن جهد تأكسد عنصر (X) = + 0.409 V فإن العنصر الذى يمكن استخدامه كحماية كاثودية للعنصر (X) هو .......... (دور أول ٢٠٢٢)",
+"explanation": "الحماية الكاثودية بفلز أقل نشاطًا من (X). جهد أكسدته أقل من +0.409 V. جهد اختزاله –0.136 V يعني جهد أكسدته +0.136 V.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عنصر جهد اختزاله القياسى = – 0.76 V"
+},
+{
+"k": "ب",
+"t": "عنصر جهد أكسدته القياسى = + 1.03 V"
+},
+{
+"k": "ج",
+"t": "عنصر جهد اختزاله القياسى = – 0.136 V"
+},
+{
+"k": "د",
+"t": "عنصر جهد أكسدته القياسى = + 0.74 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L14-0039",
+"question": "قطعة من عنصر (X) تم تغطيتها بطبقة من عنصر (Y) ، فإذا علمت أن جهد الاختزال القياسى للعنصر (X) = –0.409 V وجهد الاختزال القياسى للعنصر (Y) = –2.375 V فأى مما يلى يُعبر عن هذه العملية تعبيرًا صحيحًا ؟ (دور ثان ٢٠٢٢)",
+"explanation": "جهد اختزال (Y) أقل من (X) فهو أنشط. فالحماية أنودية ، ويختزل أكسجين الهواء الرطب عند الكاثود.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حماية أنودية ، ويحدث اختزال لأيونات العنصر (X)."
+},
+{
+"k": "ب",
+"t": "حماية أنودية ، ويحدث اختزال لأكسجين الهواء الرطب."
+},
+{
+"k": "ج",
+"t": "حماية كاثودية ، ويحدث اختزال لأكسجين الهواء الرطب."
+},
+{
+"k": "د",
+"t": "حماية كاثودية ، ويحدث اختزال لأيونات العنصر (X)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0040",
+"question": "الجدول التالى يوضح جهود الاختزال القياسية للعناصر (Z) ، (Y) ، (X) ، (W) :(Z) : –1.66 V ، (Y) : –0.74 V ، (X) : –0.25 V ، (W) : –2.37 V أى مما يلى يُعبر عن حماية أنودية ؟ (دور ثان ٢٠٢١)",
+"explanation": "الحماية الأنودية بفلز أنشط (جهد اختزاله أقل).(Z) أنشط من (Y).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "العنصر (Y) يُطلى بالعنصر (Z)."
+},
+{
+"k": "ب",
+"t": "العنصر (Y) يُطلى بالعنصر (X)."
+},
+{
+"k": "ج",
+"t": "العنصر (W) يُطلى بالعنصر (Z)."
+},
+{
+"k": "د",
+"t": "العنصر (W) يُطلى بالعنصر (X)."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L14-0041",
+"question": "الجدول التالى يمثل أربعة جهود اختزال لأربعة عناصر على الترتيب (A) ، (B) ، (C) ، (D) :(A) : –1.66 V ، (B) : –2.37 V ، (C) : +0.799 V ، (D) : –1.26 V أى عنصر من العناصر السابقة يمكن استخدامه كعنصر مضحى بالنسبة لعنصر آخر ؟ (تجريبي / مايو ٢٠٢١)",
+"explanation": "القطب المضحي هو الأنشط أي أقل جهد اختزال.(B) أنشط من (A).",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "C بالنسبة A"
+},
+{
+"k": "ب",
+"t": "C بالنسبة D"
+},
+{
+"k": "ج",
+"t": "B بالنسبة A"
+},
+{
+"k": "د",
+"t": "A بالنسبة B"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L14-0042",
+"question": "جهود الاختزال القياسية للعناصر (X) ، (Y) ، (Z) كما فى الجدول :(X) : –0.28 V ، (Y) : +1.2 V ، (Z) : –1.029 V أى من الطلاءات التالية الأسرع تآكلًا للفلز المطلى عند الخدش ؟ (دور أول ٢٠٢٣)",
+"explanation": "أسرع تآكل عند الخدش للفلز الأنشط المغطى بفلز أقل نشاطًا بكثير.(Z) مغطى بـ (Y).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "طلاء العنصر (X) بالعنصر (Z)."
+},
+{
+"k": "ب",
+"t": "طلاء العنصر (Z) بالعنصر (Y)."
+},
+{
+"k": "ج",
+"t": "طلاء العنصر (Y) بالعنصر (X)."
+},
+{
+"k": "د",
+"t": "طلاء العنصر (X) بالعنصر (Y)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0043",
+"question": "الجدول التالى يُعبر عن جهود أكسدة العناصر (X) ، (Y) ، (Z) :(X) : 0.3 V ، (Y) : 2.3 V ، (Z) : 0.7 V عند تغطية العنصرين (X) ، (Y) بالعنصر (Z) كلٍ على حدة ، أى من الآتى يُعبر عن الحماية الصحيحة ؟ (دور أول ٢٠٢٤)",
+"explanation": "جهد أكسدة (Z) أعلى من (X) فهو حماية أنودية لـ (X). وأقل من (Y) فهو حماية كاثودية لـ (Y).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حماية كاثودية لـ (X) وحماية أنودية لـ (Y)."
+},
+{
+"k": "ب",
+"t": "حماية أنودية لـ (X) وحماية كاثودية لـ (Y)."
+},
+{
+"k": "ج",
+"t": "حماية أنودية لـ (X) وحماية أنودية لـ (Y)."
+},
+{
+"k": "د",
+"t": "حماية كاثودية لـ (X) وحماية كاثودية لـ (Y)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0044",
+"question": "لحماية العنصر (A) بالعنصر (B) من التآكل يحدث .......... (دور أول ٢٠٢١)",
+"explanation": "العنصر المضحي (B) أنشط ويفقد الإلكترونات. تنتقل الإلكترونات من (B) إلى (A) وتمثل حماية أنودية.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "سحب للإلكترونات من (A) إلى (B) وتمثل حماية أنودية."
+},
+{
+"k": "ب",
+"t": "سحب للإلكترونات من (B) إلى (A) وتمثل حماية أنودية."
+},
+{
+"k": "ج",
+"t": "انتقال الإلكترونات إلى (A) وتمثل حماية كاثودية."
+},
+{
+"k": "د",
+"t": "انتقال للإلكترونات بين (A) ، (B) ويمثل (A) قطب مضحى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L14-0045",
+"question": "ثلاثة فلزات (A ، B ، C). الفلز (C) يعمل كحماية كاثودية للفلز (A). الفلز (B) يعمل كحماية كاثودية للفلز (A). الفلز (B) يعمل كحماية كاثودية للفلز (C). أيُّ الاختيارات التالية صحيحة؟ (دور أول ٢٦)",
+"explanation": "فلز الحماية أنشط من الفلز المحمي، فترتيب النشاط: B > C > A أكبر فرق في الجهد بين (A) و (B)، فـ emf للخلية (A ، B) أكبر من emf للخلية (A ، C).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "emf للخلية المكونة من (A ، B) تساوي emf للخلية المكونة من (A ، C)."
+},
+{
+"k": "ب",
+"t": "emf للخلية المكونة من (C ، B) أكبر من emf للخلية المكونة من (A ، B)."
+},
+{
+"k": "ج",
+"t": "emf للخلية المكونة من (A ، B) أقل من emf للخلية المكونة من (A ، C)."
+},
+{
+"k": "د",
+"t": "emf للخلية المكونة من (A ، B) أكبر من emf للخلية المكونة من (A ، C)."
+}
+],
+"answer": "د"
+}
+]
+}

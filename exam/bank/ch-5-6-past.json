@@ -1,0 +1,446 @@
+{
+"lesson": "5-6",
+"title": "الهيدروكربونات الحلقية",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/",
+"questions": [
+{
+"id": "CH-L22-0020",
+"question": "عند نزع الماء من الكحول البروبيلى ينتج مركب (X). (استرشادى ٢٠٢٦)\nأى مما يلى يعبر عن أيزومر المركب (X) ؟",
+"explanation": "نزع الماء من البروبانول يعطى البروبين (X) $\\ce{C3H6}$ أيزومره البروبان الحلقى: مشبع ونشط كيميائيًا (زوايا روابطه 60°).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مشبع به 3 مجموعات ميثيل."
+},
+{
+"k": "ب",
+"t": "غير مشبع به 3 مجموعات ميثيلين."
+},
+{
+"k": "ج",
+"t": "مشبع ونشط كيميائيًا."
+},
+{
+"k": "د",
+"t": "غير مشبع ونشط كيميائيًا."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L22-0021",
+"question": "أى المركبات التالية يحترق المول منه تمامًا لينتج 5 mol من $\\ce{(CO2)}$ و 5 mol من بخار الماء ؟ (استرشادى ٢٠٢٦)",
+"explanation": "5 mol $\\ce{CO2}$ و 5 mol $\\ce{H2O}$ تعنى الصيغة $\\ce{C5H101}$ ، 1– ثنائى ميثيل بروبان حلقى صيغته $\\ce{C5H10}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– ميثيل بيوتان."
+},
+{
+"k": "ب",
+"t": "3 ، 2– ثنائى ميثيل –2– بيوتين."
+},
+{
+"k": "ج",
+"t": "1 ، 1– ثنائى ميثيل بروبان حلقى."
+},
+{
+"k": "د",
+"t": "2–بنتاين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L22-0022",
+"question": "أى مما يلى يعبر عن هيدروكربون مشبع لا يحتوى على مجموعات ميثيل ؟ (دور أول ٢٠٢١)",
+"explanation": "الهكسان الحلقى $\\ce{C6H12}$ مشبع وكل ذراته مجموعات $\\ce{CH2}$ فلا يحتوى على ميثيل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C5H12}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H12}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C7H8}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C7H12}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L22-0023",
+"question": "كل ما يأتى يُعد صحيحًا بالنسبة للهكسان الحلقى، ماعدا .......... (دور ثان ٢٠٢٢)",
+"explanation": "الهكسان الحلقى $\\ce{C6H12}$ يحتوى الجزىء منه على 18 ذرة وليس 12",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مركب حلقى مشبع."
+},
+{
+"k": "ب",
+"t": "يمكن الحصول عليه من مركب أروماتى."
+},
+{
+"k": "ج",
+"t": "ألكان مستقر."
+},
+{
+"k": "د",
+"t": "يحتوى الجزىء منه على 12 ذرة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L22-0024",
+"question": "مونومر البوليمر المقابل يكون أيزومر لمركب هو .......... (دور أول ٢٠٢٣)",
+"explanation": "مونومر البوليمر هو البروبين $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH3}$ أيزومره البروبان الحلقى $\\ce{C3H6}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "بروبان حلقى."
+},
+{
+"k": "ب",
+"t": "بيوتان حلقى."
+},
+{
+"k": "ج",
+"t": "بروبان."
+},
+{
+"k": "د",
+"t": "بروبين."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/cyclic_hydrocarbons/08.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/08.png"
+]
+},
+{
+"id": "CH-L22-0025",
+"question": "باستخدام الجدول التالى : (تجريبى / يونيو ٢٠٢١)(A) : $\\ce{C2HBrClF3}$ ، (B) : $\\ce{CF4}$ ، (C) : $\\ce{CBr2Cl2}$ ، (D) : $\\ce{C5H10}$\nأى الاختيارات الآتية صحيحًا ؟",
+"explanation": "(D) $\\ce{C5H10}$ قد يكون البنتان الحلقى (حلقى مشبع).(A) $\\ce{C2HBrClF3}$ (الهالوثان) مشتق ألكان.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(D) : مركب حلقى مشبع ، (A) : مشتق ألكان."
+},
+{
+"k": "ب",
+"t": "(B) : مشتق ألكين ، (C) : مشتق ألكان."
+},
+{
+"k": "ج",
+"t": "(C) : مشتق ألكاين ، (D) : مشتق ألكين."
+},
+{
+"k": "د",
+"t": "(A) : مشتق ألكان ، (B) : مشتق ألكين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L22-0026",
+"question": "أى من الخواص التالية للبيوتان الحلقى صحيحة ؟ (دور ثان ٢٠٢١)",
+"explanation": "البيوتان الحلقى زوايا روابطه 90° فهو أقل استقرارًا وأنشط من البنتان الحلقى. لذلك يحترق أسرع منه.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أقل نشاطًا من البنتان الحلقى."
+},
+{
+"k": "ب",
+"t": "أكثر استقرارًا من البنتان العادى."
+},
+{
+"k": "ج",
+"t": "أسرع فى الاحتراق من البنتان الحلقى."
+},
+{
+"k": "د",
+"t": "أبطأ فى الاحتراق من البنتان العادى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L22-0027",
+"question": "الصيغة الجزيئية $\\ce{(C5H10)}$ تمثل ثلاثة مركبات هيدروكربونية أليفاتية مشبعة، بحيث : (دور أول ٢٠٢٣)(A) : لا تحتوى على مجموعات ميثيل.(B) : تحتوى على مجموعة ميثيلين واحدة.(C) : تحتوى على مجموعة ميثيل واحدة. فإن الترتيب الصحيح لهذه المركبات حسب درجة النشاط الكيميائى هو ..........",
+"explanation": "(A) البنتان الحلقى ، (B) 1 ، 2– ثنائى ميثيل بروبان حلقى ، (C) ميثيل بيوتان حلقى. كلما صغرت الحلقة زاد النشاط : B > C > A",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "B > C > A"
+},
+{
+"k": "ب",
+"t": "C > B > A"
+},
+{
+"k": "ج",
+"t": "A > C > B"
+},
+{
+"k": "د",
+"t": "B > A > C"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L22-0028",
+"question": "أى المركبات التالية يحترق مول منه فى وفرة من الأكسچين ليعطى 3 mol من بخار الماء و 3 mol من ثانى أكسيد الكربون ؟ (استرشادى ٢٠٢٦)",
+"explanation": "المركب صيغته $\\ce{C3H6}$ (3 مول $\\ce{CO2}$ و 3 مول $\\ce{H2O)}$. البروبان $\\ce{C3H8}$ يعطى 4 مول ماء، والبروبانول يحتوى على أكسجين ولكنه $\\ce{C3H8O}$ يعطى 4 مول ماء، والبروباين $\\ce{C3H4}$ يعطى 2 مول ماء. فالمركب هو السيكلوبروبان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بروبان."
+},
+{
+"k": "ب",
+"t": "سيكلوبروبان."
+},
+{
+"k": "ج",
+"t": "بروبانول."
+},
+{
+"k": "د",
+"t": "بروباين."
+}
+],
+"answer": "ب"
+}
+]
+}

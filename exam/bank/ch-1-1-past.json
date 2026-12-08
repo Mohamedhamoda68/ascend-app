@@ -1,0 +1,1938 @@
+{
+"lesson": "1-1",
+"title": "مقدمة العناصر الانتقالية",
+"chapter": 1,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/",
+"questions": [
+{
+"id": "CH-L01-0066",
+"question": "عنصر من السلسلة الانتقالية الأولى، أحد مركباته يستخدم في الأصباغ. أي الاختيارات التالية يُعبر عن التركيب الإلكتروني لأيون هذا العنصر في هذا المركب ؟(استرشادي ٢٠٢٦)",
+"explanation": "المركب المستخدم في الأصباغ هو $\\ce{Cr2O3}$ الكروم $\\ce{Cr^{3+}}$ تركيبه [Ar] 3d³ (فقد 4s¹ و 3d²)",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[18Ar]}$ , 4s¹ , 3d⁵"
+},
+{
+"k": "ب",
+"t": "$\\ce{[18Ar]}$ , 3d³"
+},
+{
+"k": "ج",
+"t": "$\\ce{[18Ar]}$ , 4s² , 3d³"
+},
+{
+"k": "د",
+"t": "$\\ce{[18Ar]}$ , 3d²"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0067",
+"question": "أي مما يلي يُعبر عن التوزيع الإلكتروني لأيون عنصر غير انتقالي ؟(استرشادي ٢٠٢٦)",
+"explanation": "Z²⁺ تركيبه [Ne] 3s² 3p⁶ أي [Ar] بدون إلكترونات d ، فالعنصر Ca غير انتقاليأما $\\ce{Y^{2+}}$ و $\\ce{W^{3+}}$ ففيهما إلكترونات d",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X³⁺ : [Ne] , 3s² , 3p⁶"
+},
+{
+"k": "ب",
+"t": "$\\ce{Y^{2+}}$ : [Ar] , 3d⁶"
+},
+{
+"k": "ج",
+"t": "Z²⁺ : [Ne] , 3s² , 3p⁶"
+},
+{
+"k": "د",
+"t": "$\\ce{W^{3+}}$ : [Kr] , 4d⁷"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0068",
+"question": "أربعة أنابيب اختبار (X) ، (Y) ، (Z) ، (W) يحتوي كل منها على محلول ملح كما بالجدول التالي : (X) : $\\ce{Mn(NO3)2}$ ، (Y) : $\\ce{Fe(NO3)3}$ ، (Z) : $\\ce{Ti(NO3)3}$ ، (W) : $\\ce{V(NO3)5}$\nأي هذه الأنابيب يجب تغطيتها حتى لا يتغير تركيب المحلول بداخلها ؟(استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Ti^{3+}}$ يتأكسد بسهولة إلى $\\ce{Ti^{4+}}$ بأكسجين الهواءلذلك يجب تغطية الأنبوبة (Z)",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X"
+},
+{
+"k": "ب",
+"t": "Y"
+},
+{
+"k": "ج",
+"t": "Z"
+},
+{
+"k": "د",
+"t": "W"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0069",
+"question": "أي مما يلي يُعبر عن التركيب الإلكتروني لأيون عنصر انتقالي، واستخدام لأحد مركبات هذا الأيون ؟(استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{V^{5+}}$ تركيبه [Ar] ومركبه $\\ce{V2O5}$ عامل حفاز في طريقة التلامس",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[18Ar]}$ , 3d³ / في بطارية السيارة الجافة."
+},
+{
+"k": "ب",
+"t": "$\\ce{[18Ar]}$ / عامل حفاز في طريقة التلامس."
+},
+{
+"k": "ج",
+"t": "$\\ce{[18Ar]}$ / في المفاصل الصناعية."
+},
+{
+"k": "د",
+"t": "$\\ce{[18Ar]}$ , 3d⁶ / في هدرجة الزيوت."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0070",
+"question": "عنصر (X) من السلسلة الانتقالية الأولى المستوى الفرعي (d) له مكتمل بالإلكترونات. أي مما يلي يُعبر عن نوع العنصر والتوزيع الإلكتروني لأيون هذا العنصر في المركب X₂O ؟(استرشادي ٢٠٢٦)",
+"explanation": "النحاس $\\ce{Cu2O}$ يحتوي $\\ce{Cu^{+}}$ تركيبه [Ar] 3d¹⁰والنحاس انتقالي لأن أيونه $\\ce{Cu^{2+}}$ تركيبه 3d⁹ غير مكتمل",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "انتقالي ، [Ar] , 3d¹⁰"
+},
+{
+"k": "ب",
+"t": "انتقالي ، [Ar] , 3d⁹"
+},
+{
+"k": "ج",
+"t": "غير انتقالي ، [Ar] , 3d¹⁰"
+},
+{
+"k": "د",
+"t": "غير انتقالي ، [Ar] , 3d⁹"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0071",
+"question": "العنصر (X) من عناصر السلسلة الانتقالية الأولى، المستوى الفرعي (d) له مكتمل بالإلكترونات، ولا يحتوي على إلكترونات مفردة في أي حالة أكسدة. أي مما يلي يُعبر عن نوع العنصر والتوزيع الإلكتروني لأيون هذا العنصر في المركب XO ؟(استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Zn^{2+}}$ تركيبه [Ar] 3d¹⁰ فلا يحتوي إلكترونات مفردةوالخارصين غير انتقالي لأن مستوى d مكتمل في ذرته وفي أيونه",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "انتقالي ، [Ar] , 3d¹⁰"
+},
+{
+"k": "ب",
+"t": "انتقالي ، [Ar] , 3d⁹"
+},
+{
+"k": "ج",
+"t": "غير انتقالي ، [Ar] , 3d¹⁰"
+},
+{
+"k": "د",
+"t": "غير انتقالي ، [Ar] , 3d⁹"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0072",
+"question": "عنصران (A) ، (B) من السلسلة الانتقالية الأولى، الأيون +2 لكل منهما يحتوي أربعة إلكترونات مفردة، العنصر (A) أقل كثافة من العنصر (B). أي مما يلي يُعبر عن استخدامًا لكل من (A) ، (B) ؟(استرشادي ٢٠٢٦)",
+"explanation": "الأيون +2 به 4 إلكترونات مفردة: $\\ce{Cr^{2+}}$ (3d⁴) أو $\\ce{Fe^{2+}}$ (3d⁶)الكروم أقل كثافة من الحديد، فـ (A) كروم و (B) حديدالكروم في دباغة الجلود والحديد في الأدوات الجراحية",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : في صناعة عبوات المياه الغازية ، (B) : في الخرسانة المسلحة."
+},
+{
+"k": "ب",
+"t": "(A) : في طلاء المعادن لحمايتها من الصدأ ، (B) : في ملفات التسخين."
+},
+{
+"k": "ج",
+"t": "(A) : في دباغة الجلود ، (B) : في صناعة الأدوات الجراحية."
+},
+{
+"k": "د",
+"t": "(A) : في عمل الأصباغ ، (B) : عامل حفاز في صناعة النشادر."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0073",
+"question": "ثلاث عناصر متتالية (A) ، (B) ، (C) من السلسلة الانتقالية الأولى، العنصر (C) به عدد من الإلكترونات المفردة ضعف عدد الإلكترونات المفردة في (B) وثلاث أضعاف تلك الموجودة في العنصر (A). أي مما يلي يُعبر عن استخدامات العناصر (A) ، (B) ، (C) ؟(استرشادي ٢٠٢٦)",
+"explanation": "نسب الإلكترونات المفردة 1 : 1.5 : 3 تناسب 2 و 3 و 6 أي Ti و V و $\\ce{CrTi}$ في المفاصل الصناعية و V في زنبركات السيارات و Cr في طلاء المعادن",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : العمود الجاف ، (B) : طلاء المعادن ، (C) : تركيب محلول فهلنج"
+},
+{
+"k": "ب",
+"t": "(A) : هدرجة الزيوت ، (B) : ملفات التسخين ، (C) : الطلائات المضيئة"
+},
+{
+"k": "ج",
+"t": "(A) : مادة مؤكسدة ومطهرة ، (B) : الجلفنة ، (C) : صناعة المغناطيسيات"
+},
+{
+"k": "د",
+"t": "(A) : المفاصل الصناعية ، (B) : صناعة زنبركات السيارات ، (C) : طلاء المعادن"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L01-0074",
+"question": "العنصر (X) هو أحد عناصر السلسلة الانتقالية الثانية وتوزيعه الإلكتروني ينتهي بـ ns⁽ⁿ⁻³⁾ , (n−1)d²ⁿأي مما يلي يُعبر عن نوع العنصر (X) واستخدامه ؟(استرشادي ٢٠٢٦)",
+"explanation": "ns⁽ⁿ⁻³⁾ بـ n = 5 يعني 5s² ، و (n−1)d²ⁿ يعني 4d¹⁰العنصر Cd غير انتقالي ويستخدم مع النيكل في بطاريات Ni–Cd",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "انتقالي ويستخدم في صناعة العملات المعدنية."
+},
+{
+"k": "ب",
+"t": "انتقالي ويستخدم مع عنصر غير انتقالي في صناعة البطاريات القابلة للشحن."
+},
+{
+"k": "ج",
+"t": "غير انتقالي ويستخدم مع عنصر انتقالي في صناعة البطاريات القابلة للشحن."
+},
+{
+"k": "د",
+"t": "غير انتقالي يستخدم أكسيده في صناعة المطاط والدهانات."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0075",
+"question": "عنصر انتقالي رئيسي (X) المستوى الفرعي (d) به إلكترونان مفردان في حالة التأكسد (+3). أي حالات التأكسد التالية ينتج عنها كسر مستوى طاقة رئيسي مكتمل بالإلكترونات لهذا العنصر ؟(استرشادي ٢٠٢٦)",
+"explanation": "d² في الحالة +3 هو الفاناديوم $\\ce{VV^{5+}}$ يصل إلى تركيب الأرجون [Ar]نزع إلكترون سادس X⁶⁺ يكسر مستوى الطاقة 3p المكتمل",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X⁷⁺"
+},
+{
+"k": "ب",
+"t": "X⁶⁺"
+},
+{
+"k": "ج",
+"t": "X⁵⁺"
+},
+{
+"k": "د",
+"t": "X⁴⁺"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0076",
+"question": "عنصر انتقالي (X) من السلسلة الانتقالية الأولى، عدد الإلكترونات المفردة في المستوى الفرعي (d) لهذا العنصر، ضعف عدد الإلكترونات المفردة في عنصر النحاس. كل مما يلي يعبر عن استخدامات العنصر (X) ، ما عدا ..........(استرشادي ٢٠٢٦)",
+"explanation": "عدد الإلكترونات المفردة ضعف النحاس (واحد) أي 2 ، وهو النيكل Ni النيكل للطلاء وهدرجة الزيوت وسبيكة مع الكرومأما سبيكة الألومنيوم لطائرات الميج فهي للتيتانيوم",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "طلاء المعادن لحمايتها من التآكل."
+},
+{
+"k": "ب",
+"t": "عامل حفاز في تحويل الزيوت النباتية إلى مسلي صناعي."
+},
+{
+"k": "ج",
+"t": "يكون مع الكروم سبيكة تقاوم التآكل."
+},
+{
+"k": "د",
+"t": "يكون مع الألومنيوم سبيكة تدخل في صناعة طائرات الميج."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L01-0077",
+"question": "أي أيونات العناصر الانتقالية في المركبات التالية الأسهل في اختزاله ؟(استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Mn^{3+}}$ تركيبه 3d⁴ ويختزل إلى $\\ce{Mn^{2+}}$ تركيبه 3d⁵ نصف الممتلئ المستقرفهو الأسهل اختزالًا",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Mn(NO3)3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe(NO3)3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ti(NO3)4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{V(NO3)5}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0078",
+"question": "الرسم البياني المقابل يوضح عدد الإلكترونات المفردة في حالة التأكسد (+3) لعناصر من السلسلة الانتقالية الأولى، أي العمليات التالية أسهل حدوثًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{W^{3+}}$ فيه 4 إلكترونات مفردة أي 3d⁴اختزاله إلى $\\ce{W^{2+}}$ يعطي 3d⁵ نصف الممتلئ المستقر، فهو الأسهل",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "M³⁺ ⟶ M⁴⁺"
+},
+{
+"k": "ب",
+"t": "X³⁺ ⟶ X²⁺"
+},
+{
+"k": "ج",
+"t": "Z³⁺ ⟶ Z²⁺"
+},
+{
+"k": "د",
+"t": "$\\ce{W^{3+} -> W^{2+}}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/transition_intro/13.png",
+"figures": [
+"figs/ch/transition_intro/13.png"
+]
+},
+{
+"id": "CH-L01-0079",
+"question": "(X) ، (Y) ، (Z) ثلاثة عناصر انتقالية تستخدم في المجال الطبي :(X) : أحد سبائكه يستخدم في الأدوات الجراحية.(Y) : يستخدم في المفاصل الصناعية.(Z) : أحد نظائره يستخدم في تشخيص وعلاج الأورام الخبيثة. أي مما يلي يعبر عن العناصر (X) ، (Y) ، (Z) ؟(استرشادي ٢٠٢٦)",
+"explanation": "الحديد في الأدوات الجراحية والتيتانيوم في المفاصل الصناعيةونظير الكوبلت المشع في تشخيص وعلاج الأورام",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : كروم ، (Y) : كوبلت ، (Z) : كادميوم"
+},
+{
+"k": "ب",
+"t": "(X) : حديد ، (Y) : تيتانيوم ، (Z) : كوبلت"
+},
+{
+"k": "ج",
+"t": "(X) : كوبلت ، (Y) : فاناديوم ، (Z) : كروم"
+},
+{
+"k": "د",
+"t": "(X) : حديد ، (Y) : تيتانيوم ، (Z) : فاناديوم"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0080",
+"question": "الجدول التالي يوضح التوزيع الإلكتروني لكاتيونات عنصرين (X) ، (Y) : X²⁺ : $\\ce{[18Ar]}$ , 3d⁴ ، $\\ce{Y^{2+}}$ : $\\ce{[18Ar]}$ , 3d²أي مما يلي يعد صحيحًا ؟(استرشادي ٢٠٢٦)",
+"explanation": "X²⁺ تركيبه 3d⁴ فهو الكروم، وأقصى حالة تأكسد له +6X⁶⁺ تركيبه [Ar] مكتمل، فيصعب أكسدته إلى X⁷⁺",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يصعب أكسدة X⁶⁺ إلى X⁷⁺"
+},
+{
+"k": "ب",
+"t": "يصعب أكسدة $\\ce{Y^{2+}}$ إلى $\\ce{Y^{4+}}$"
+},
+{
+"k": "ج",
+"t": "يسهل اختزال X⁶⁺ إلى X²⁺"
+},
+{
+"k": "د",
+"t": "يسهل اختزال $\\ce{Y^{4+}}$ إلى $\\ce{Y^{3+}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0081",
+"question": "العنصر (X) من عناصر السلسلة الانتقالية الأولى، يُستخدم في سبيكة مقاومة للأحماض. أي مما يلي يُمثل التوزيع الإلكتروني للأيون X³⁺ ؟(استرشادي ٢٠٢٦)",
+"explanation": "النيكل هو الذي يدخل في السبائك المقاومة للأحماض $\\ce{Ni^{3+}}$ تركيبه [Ar] 3d⁷",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[18Ar]}$ , 3d³"
+},
+{
+"k": "ب",
+"t": "$\\ce{[18Ar]}$ , 3d⁶"
+},
+{
+"k": "ج",
+"t": "$\\ce{[18Ar]}$ , 3d⁷"
+},
+{
+"k": "د",
+"t": "$\\ce{[18Ar]}$ , 3d⁴"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0082",
+"question": "أي العمليات التالية تمثل التغير الأصعب حدوثًا ؟(دور أول ٢٠٢٥)",
+"explanation": "$\\ce{Fe^{3+}}$ تركيبه 3d⁵ نصف ممتلئ وهو مستقرفاختزاله إلى $\\ce{Fe^{2+}}$ هو الأصعب بين التغيرات المذكورة",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "من تيتانيوم $\\ce{(III)}$ إلى تيتانيوم $\\ce{(IV)}$."
+},
+{
+"k": "ب",
+"t": "من فاناديوم $\\ce{(IV)}$ إلى فاناديوم (V)."
+},
+{
+"k": "ج",
+"t": "من حديد $\\ce{(III)}$ إلى حديد $\\ce{(II)}$."
+},
+{
+"k": "د",
+"t": "من منجنيز $\\ce{(IV)}$ إلى منجنيز $\\ce{(II)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0083",
+"question": "النسبة بين عدد الإلكترونات المفردة في العنصر (A) الذي يدخل كعامل حفاز في صناعة النشادر إلى تلك الموجودة في العنصر (B) الذي يدخل كعامل حفاز في هدرجة الزيوت تساوي ..........(استرشادي ٢٠٢٥)",
+"explanation": "الحديد (النشادر) له 4 إلكترونات مفردةالنيكل (هدرجة الزيوت) له إلكترونان مفردانالنسبة 4 : 2 = 2 : 1",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2025,
+"label": "استرشادي ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : 2 ، (B) : 1"
+},
+{
+"k": "ب",
+"t": "(A) : 1 ، (B) : 2"
+},
+{
+"k": "ج",
+"t": "(A) : 3 ، (B) : 1"
+},
+{
+"k": "د",
+"t": "(A) : 1 ، (B) : 3"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0084",
+"question": "إذا كان (أ) ، (ب) عنصران متتاليان في السلسلة الانتقالية الأولى. العنصر (ب) هو أخر عنصر يمكنه فقد جميع إلكترونات (4s ، 3d)، فإن جهد التأين للعنصر (أ) الذي يمكنه كسر مستوى طاقة مكتمل هو ..........(استرشادي ٢٠٢٥)",
+"explanation": "العنصر (ب) هو Mn لأنه يفقد 7 إلكترونات (4s² 3d⁵)فيكون (أ) هو Cr الذي يفقد 6 إلكترونات فقط ويصل إلى [Ar]فجهد التأين السابع لـ Cr يكسر مستوى مكتملًا",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2025,
+"label": "استرشادي ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "التاسع."
+},
+{
+"k": "ب",
+"t": "السابع."
+},
+{
+"k": "ج",
+"t": "الثامن."
+},
+{
+"k": "د",
+"t": "العاشر."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0085",
+"question": "(X ، Y ، Z) ثلاثة عناصر انتقالية متتالية تقع في السلسلة الانتقالية الأولى، العنصر (X) يستخدم في صناعة بطاريات قابلة لإعادة الشحن. أي مما يلي يعبر عن التركيب الإلكتروني لأيونات تلك العناصر في الأكاسيد الآتية XO₂ – $\\ce{Y2O3}$ – ZO ؟(استرشادي ٢٠٢٥)",
+"explanation": "البطاريات القابلة للشحن من النيكل، فالعناصر Ni و Co و $\\ce{FeNi^{4+}}$ في $\\ce{NiO2}$ ، و $\\ce{Co^{3+}}$ في $\\ce{Co2O3}$ ، و $\\ce{Fe^{2+}}$ في $\\ce{FeO}$ والتركيب في الثلاثة 3d⁶",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2025,
+"label": "استرشادي ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "XO₂ : 3d⁶ ، $\\ce{Y2O3}$ : 3d⁶ ، ZO : 3d⁶"
+},
+{
+"k": "ب",
+"t": "XO₂ : 3d⁸ ، $\\ce{Y2O3}$ : 3d⁶ ، ZO : 3d⁸"
+},
+{
+"k": "ج",
+"t": "XO₂ : 3d⁶ ، $\\ce{Y2O3}$ : 3d⁸ ، ZO : 3d⁶"
+},
+{
+"k": "د",
+"t": "XO₂ : 3d⁸ ، $\\ce{Y2O3}$ : 3d⁸ ، ZO : 3d⁶"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0086",
+"question": "عنصر (X) من عناصر السلسلة الانتقالية الأولى يحتوي المستوى M في ذرته على عدد من الإلكترونات ضعف المستوى L أي مما يأتي صحيح للعنصر ؟(استرشادي ٢٠٢٥)",
+"explanation": "المستوى M به 16 إلكترونًا ضعف المستوى L (8) ، فالعنصر Ni النيكل يدخل مع الكادميوم في بطارية Ni–Cd القابلة للشحن",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2025,
+"label": "استرشادي ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "تفاعله لحظيًا مع الأحماض."
+},
+{
+"k": "ب",
+"t": "يكوِّن مع الكروم سبيكة تتميز بانخفاض درجة الانصهار."
+},
+{
+"k": "ج",
+"t": "يدخل مع الكادميوم في صناعة بطاريات قابلة لإعادة الشحن."
+},
+{
+"k": "د",
+"t": "عامل حفاز في الحصول على بنزين السيارات من الغاز المائي."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0087",
+"question": "عنصران متتاليان (X) ، (Y) من السلسلة الانتقالية الأولى، حيث :",
+"explanation": "$\\ce{Fe^{2+}}$ (3d⁶) يتأكسد بسهولة إلى $\\ce{Fe^{3+}}$ (3d⁵)Co³⁺ (3d⁶) يتأكسد إلى $\\ce{Co^{4+}}$ (3d⁵)فالعنصران حديد وكوبلت",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : تيتانيوم ، (Y) : فاناديوم."
+},
+{
+"k": "ب",
+"t": "(X) : فاناديوم ، (Y) : كروم."
+},
+{
+"k": "ج",
+"t": "(X) : كوبلت ، (Y) : نيكل."
+},
+{
+"k": "د",
+"t": "(X) : حديد ، (Y) : كوبلت."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L01-0088",
+"question": "عنصران (A) ، (B) من السلسلة الانتقالية الأولى، العنصر (A) يحتوي على إلكترونين مفردين في المستوى الفرعي d ، والمستوى الفرعي d للعنصر (B) نصف ممتلئ. فإن السبيكة المكونة منهما تُستخدم في ..........(دور ثان ٢٠٢٤)",
+"explanation": "(A) فيه إلكترونان مفردان في d فهو النيكل(B) مستوى d نصف ممتلئ فهو الكرومسبيكة النيكل والكروم (نيكروم) تستخدم في ملفات التسخين",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "ملفات التسخين."
+},
+{
+"k": "ب",
+"t": "قضبان السكك الحديدية."
+},
+{
+"k": "ج",
+"t": "عبوات المشروبات الغازية."
+},
+{
+"k": "د",
+"t": "صناعة البطاريات الجافة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0089",
+"question": "عنصران (X) ، (Y) التركيب الإلكتروني لكاتيوناتهما :X⁴⁺ : $\\ce{[18Ar]}$ , 3d¹Y⁶⁺ : $\\ce{[18Ar]}$ , 3d²من مميزات السبيكة المتكونة من العنصر (X) مع أحد سبائك العنصر (Y) مع الكربون، أنها ..........(تجريبي / مارس ٢٠٢٣)",
+"explanation": "X⁴⁺ [Ar] 3d¹ هو الفاناديوم $\\ce{Y^{6+}}$ [Ar] 3d² هو الحديدسبيكة الفاناديوم مع الصلب تقاوم التآكل ولها قساوة",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "خفيفة الوزن وشديدة الصلابة."
+},
+{
+"k": "ب",
+"t": "تقاوم التآكل ولها قساوة."
+},
+{
+"k": "ج",
+"t": "تقاوم التآكل في درجات الحرارة العالية."
+},
+{
+"k": "د",
+"t": "تحافظ على متانتها في درجات الحرارة المرتفعة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0090",
+"question": "عنصر (X) انتقالي يقع في الدورة الرابعة وله أعلى حالة تأكسد ممكنة فيها ويمكنه أن يُكوِّن جميع المركبات التالية ماعدا ..........(تجريبي / يونيو ٢٠٢١)",
+"explanation": "أعلى حالة تأكسد في الدورة الرابعة +7 للمنجنيزالمنجنيز يكوّن +2 و +3 و +4 ولا يكوّن +1 فلا يتكون XCl",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "XCl"
+},
+{
+"k": "ب",
+"t": "XCl₂"
+},
+{
+"k": "ج",
+"t": "XCl₃"
+},
+{
+"k": "د",
+"t": "XCl₄"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0091",
+"question": "العنصر (X) من عناصر السلسلة الانتقالية الأولى، التركيب الإلكتروني لأحد أيوناته $\\ce{[18Ar]}$ , 3d⁵فإن العنصر هو ..........(دور ثان ٢٠٢١)",
+"explanation": "$\\ce{Fe^{3+}}$ تركيبه [Ar] 3d⁵Zn²⁺ هو 3d¹⁰ و $\\ce{Sc^{3+}}$ هو [Ar] وكذلك $\\ce{V^{5+}}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "Zn"
+},
+{
+"k": "ب",
+"t": "V"
+},
+{
+"k": "ج",
+"t": "Sc"
+},
+{
+"k": "د",
+"t": "Fe"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L01-0092",
+"question": "التركيب الإلكتروني للأيون (X³⁺) هو $\\ce{[18Ar]}$ , 3d⁶ ، فإن العنصر (X) يستخدم في ..........(دور ثان ٢٠٢٢)",
+"explanation": "X³⁺ تركيبه [Ar] 3d⁶ فعدد إلكترونات الذرة 18 + 6 + 3 = 27 ، فهو الكوبلتالكوبلت يدخل في صناعة البطاريات",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "زنبركات السيارات."
+},
+{
+"k": "ب",
+"t": "البطاريات الجافة."
+},
+{
+"k": "ج",
+"t": "مبيد للفطريات."
+},
+{
+"k": "د",
+"t": "هدرجة الزيوت."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0093",
+"question": "التركيب الإلكتروني لأيون العنصر الانتقالي (X) في المركب X₂O₃ به ثلاثة إلكترونات مفردة، فإن العنصر يقع في الجدول الدوري في المجموعة رقم ..........(دور أول ٢٠٢١)",
+"explanation": "$\\ce{Ni^{3+}}$ تركيبه 3d⁷ وبه 3 إلكترونات مفردةالنيكل يقع في المجموعة 10",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "9"
+},
+{
+"k": "ب",
+"t": "10"
+},
+{
+"k": "ج",
+"t": "11"
+},
+{
+"k": "د",
+"t": "12"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0094",
+"question": "العنصر الانتقالي الذي يستخدم في عملية هدرجة الزيوت يكون التركيب الإلكتروني لأيونه M³⁺ هو ..........(دور أول ٢٠٢١)",
+"explanation": "النيكل يستخدم في هدرجة الزيوت Ni تركيبه 4s² 3d⁸ ، و $\\ce{Ni^{3+}}$ يفقد 4s² وإلكترونًا من 3d ليصبح [Ar] 3d⁷",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[18Ar]}$ , 3d⁷"
+},
+{
+"k": "ب",
+"t": "$\\ce{[18Ar]}$ , 3d⁸"
+},
+{
+"k": "ج",
+"t": "$\\ce{[18Ar]}$ , 4s² , 3d⁷"
+},
+{
+"k": "د",
+"t": "$\\ce{[18Ar]}$ , 4s² , 3d⁸"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0095",
+"question": "العنصر (X) من فلزات العملة وهو عنصر انتقالي والمركبات التي تثبت ذلك هي ..........(تجريبي / يونيو ٢٠٢١)",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X₂O₃ ، XO"
+},
+{
+"k": "ب",
+"t": "XCl ، XO"
+},
+{
+"k": "ج",
+"t": "X₂O₃ ، X₂O"
+},
+{
+"k": "د",
+"t": "X₂O₃ ، XCl"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0096",
+"question": "عنصران (X) ، (Y) من عناصر السلسلة الانتقالية الأولى، لكل منهما مركب يستخدم كمبيد للفطريات، فإن العنصران يقعان في المجموعتين ..........(دور أول ٢٠٢٢)",
+"explanation": "النحاس (المجموعة $\\ce{1B)}$ يستخدم $\\ce{CuSO4}$ مبيدًا للفطرياتوالمنجنيز (المجموعة $\\ce{7B)}$ يستخدم أحد مركباته مطهرًا ومبيدًا",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{1B}$ ، $\\ce{7B}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{1B}$ ، $\\ce{2B}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{3B}$ ، $\\ce{2B}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2B}$ ، $\\ce{7B}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0097",
+"question": "الرسم البياني المقابل : يوضح العلاقة بين العدد الذري لثلاثة عناصر انتقالية متتالية X ، Y ، Z وبعض أعداد تأكسدها. فإن المجموعات المحتمل وجودهم فيها هي ..........(تجريبي / يونيو ٢٠٢١)",
+"explanation": "الأعداد 6 و 7 و 3 تناسب Cr (+6) و Mn (+7) و Fe (+3)وهي في المجموعات $\\ce{VIB}$ و $\\ce{VIIB}$ و $\\ce{VIII}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "X : $\\ce{VIB}$ ، Y : $\\ce{VIIB}$ ، Z : $\\ce{VIII}$"
+},
+{
+"k": "ب",
+"t": "X : $\\ce{IB}$ ، Y : $\\ce{IIB}$ ، Z : $\\ce{IIIB}$"
+},
+{
+"k": "ج",
+"t": "X : $\\ce{IVB}$ ، Y : $\\ce{VB}$ ، Z : $\\ce{BIV}$"
+},
+{
+"k": "د",
+"t": "X : $\\ce{IIIB}$ ، Y : $\\ce{VIB}$ ، Z : $\\ce{VB}$"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/transition_intro/14.png",
+"figures": [
+"figs/ch/transition_intro/14.png"
+]
+},
+{
+"id": "CH-L01-0098",
+"question": "اعتمادًا على الأعداد الذرية وحالات التأكسد المحتملة للعناصر التالية : $\\ce{(25Mn}$ ، $\\ce{17Cl}$ ، $\\ce{22Ti}$ ، $\\ce{28Ni)}$\nأي مما يأتي يعتبر صحيحًا ؟(دور أول ٢٠٢٢)",
+"explanation": "$\\ce{Mn^{3+}}$ (3d⁴) يختزل بسهولة إلى $\\ce{Mn^{2+}}$ (3d⁵)فيسهل الحصول على $\\ce{MnCl2}$ من $\\ce{MnCl3}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يصعب الحصول على $\\ce{FeCl3}$ من $\\ce{FeCl2}$"
+},
+{
+"k": "ب",
+"t": "يسهل الحصول على $\\ce{MnCl2}$ من $\\ce{MnCl3}$"
+},
+{
+"k": "ج",
+"t": "يسهل الحصول على $\\ce{NiCl7}$"
+},
+{
+"k": "د",
+"t": "يصعب الحصول على $\\ce{TiCl4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0099",
+"question": "إذا كان التوزيع الإلكتروني لكاتيونات بعض العناصر الانتقالية :A²⁺ : $\\ce{[18Ar]}$ , 3d³ ، $\\ce{B^{2+}}$ : $\\ce{[18Ar]}$ , 3d⁵أي العمليات التالية يسهل حدوثها ؟(دور أول ٢٠٢٣)",
+"explanation": "A²⁺ (3d³) هو V و $\\ce{B^{2+}}$ (3d⁵) هو $\\ce{MnV^{3+}}$ يتأكسد إلى $\\ce{V^{5+}}$ ويصل إلى [Ar] المستقر، فهذا يسهل حدوثهأكسدة $\\ce{Mn^{2+}}$ إلى $\\ce{Mn^{3+}}$ صعبة لأنها تكسر 3d⁵ نصف الممتلئواختزال $\\ce{V^{5+}}$ صعب لأنه [Ar] مستقر",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اختزال $\\ce{(B^{7+})}$ إلى $\\ce{(B^{3+})}$."
+},
+{
+"k": "ب",
+"t": "اختزال (A⁵⁺) إلى (A³⁺)."
+},
+{
+"k": "ج",
+"t": "أكسدة $\\ce{(B^{2+})}$ إلى $\\ce{(B^{3+})}$."
+},
+{
+"k": "د",
+"t": "أكسدة (A³⁺) إلى (A⁵⁺)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L01-0100",
+"question": "أي العناصر الانتقالية الآتية له أكبر جهد تأين أول ؟(تجريبي / يونيو ٢٠٢١)",
+"explanation": "Ni له أكبر جهد تأين أول بين العناصر المذكورةلأن شحنة النواة الفعالة تزداد بزيادة العدد الذري",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ni -> Ni^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{V -> V^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Sc -> Sc^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Ti -> Ti^{+}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0101",
+"question": "عنصر انتقالي رئيسي أحد حالات تأكسده X³⁺ تسبب في جعل المستوى الفرعي d يحتوي على 2 إلكترون. فإن جهد تأين العنصر يكون مرتفع جدًا في حالة التأكسد ..........(تجريبي / يونيو ٢٠٢١)",
+"explanation": "X³⁺ به d² هو الفاناديوم $\\ce{VV^{5+}}$ تركيبه [Ar] ، ونزع الإلكترون السادس يكسر مستوى مكتملًافيرتفع جهد التأين جدًا عند الحالة X⁶⁺",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X⁶⁺"
+},
+{
+"k": "ب",
+"t": "X³⁺"
+},
+{
+"k": "ج",
+"t": "X⁵⁺"
+},
+{
+"k": "د",
+"t": "X⁴⁺"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L01-0102",
+"question": "لديك المركبات الآتية : $\\ce{KMnO4}$ ، $\\ce{K2MnO4}$ ، $\\ce{MnO2}$ فإنه يسهل الحصول على ..........(دور ثان ٢٠٢٣)",
+"explanation": "$\\ce{K2MnO4}$ (+6) تركيبه $\\ce{Mn^{6+}}$ 3d¹أكسدته إلى $\\ce{KMnO4}$ (+7) تعطي 3d⁰ فهي سهلة",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{K2MnO4}$ من $\\ce{KMnO4}$ بالأكسدة."
+},
+{
+"k": "ب",
+"t": "$\\ce{KMnO4}$ من $\\ce{K2MnO4}$ بالأكسدة."
+},
+{
+"k": "ج",
+"t": "$\\ce{MnO2}$ من $\\ce{KMnO4}$ بالاختزال."
+},
+{
+"k": "د",
+"t": "$\\ce{K2MnO4}$ من $\\ce{MnO2}$ بالاختزال."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L01-0103",
+"question": "الجدول التالي يوضح التركيب الإلكتروني لأيونات بعض العناصر :X²⁺ : 5s⁰ , 4d¹⁰ ، $\\ce{Y^{3+}}$ : 3s² , 3p⁶ ، Z⁴⁺ : 4s² , 3d¹⁰ , 4p⁶ ، $\\ce{W^{2+}}$ : 5s² , 4d¹⁰ , 5p⁶أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "(W) ذرته 56 إلكترونًا [Xe] 6s² فهو غير انتقالي (الباريوم).(Z) ذرته 40 إلكترونًا [Kr] 5s² 4d² فهو انتقالي، أما (X) فـ 4d¹⁰ مكتمل في الذرة والأيون فهو غير انتقالي، و (Y) هو Sc انتقالي.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) عنصر غير انتقالي، (Y) عنصر غير انتقالي."
+},
+{
+"k": "ب",
+"t": "(X) عنصر انتقالي، (Z) عنصر غير انتقالي."
+},
+{
+"k": "ج",
+"t": "(W) عنصر غير انتقالي، (Z) عنصر انتقالي."
+},
+{
+"k": "د",
+"t": "(Y) عنصر انتقالي، (W) عنصر انتقالي."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L01-0104",
+"question": "أيُّ المركبات التالية في محاليلها يمكنها اختزال أيون المنجنيز $\\ce{(Mn^{7+})}$ في وسط حمضي بسهولة؟ (دور أول ٢٦)",
+"explanation": "$\\ce{Fe^{2+}}$ يتأكسد بسهولة إلى $\\ce{Fe^{3+}}$ (3d⁵ الأكثر استقرارًا) فيعمل كعامل مختزل. أما $\\ce{Zn^{2+}}$ و $\\ce{Ti^{4+}}$ و $\\ce{Sc^{3+}}$ فهي في أعلى حالة تأكسد لها ولا تتأكسد.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{ZnCl2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ti(NO3)4}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{ScCl3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{FeSO4}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L01-0105",
+"question": "عنصران انتقاليان من السلسلة الأولى (X ، Y) مستوى الطاقة الرئيسي الخارجي لكل منهما يحتوي على إلكترون واحد مفرد. أيٌّ مما يلي يعبر عن استخدام العنصرين في حالات التأكسد المختلفة؟ (دور أول ٢٦)",
+"explanation": "X هو الكروم $\\ce{24Cr}$ : [Ar] 4s¹ 3d⁵ ، و Y هو النحاس $\\ce{29Cu}$ : [Ar] 4s¹ 3d¹⁰ ، ولكل منهما إلكترون واحد مفرد في المستوى 4s. يستخدم الكروم في دباغة الجلود، وتستخدم مركبات النحاس $\\ce{II}$ $\\ce{(Cu^{2+})}$ في تنقية مياه الشرب.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة العناصر الانتقالية",
+"file": "./questions/chem/transition_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/transition-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "العنصر X : في صناعة الأصباغ في حالة التأكسد X³⁺ ، العنصر Y : الأسلاك الكهربائية في حالة التأكسد $\\ce{Y^{2+}}$"
+},
+{
+"k": "ب",
+"t": "العنصر X : مبيد للفطريات في حالة التأكسد X²⁺ ، العنصر Y : عامل مؤكسد في حالة التأكسد $\\ce{Y^{3+}}$"
+},
+{
+"k": "ج",
+"t": "العنصر X : طلاء المعادن في حالة التأكسد X⁰ ، العنصر Y : طلاء المعادن في حالة التأكسد $\\ce{Y^{2+}}$"
+},
+{
+"k": "د",
+"t": "العنصر X : في دباغة الجلود في حالة التأكسد X⁰ ، العنصر Y : تنقية مياه الشرب في حالة التأكسد $\\ce{Y^{2+}}$"
+}
+],
+"answer": "د"
+}
+]
+}

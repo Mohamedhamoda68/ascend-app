@@ -1,0 +1,5255 @@
+{
+"lesson": "5-4",
+"title": "الألكينات (الأوليفينات)",
+"chapter": 5,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/",
+"questions": [
+{
+"id": "CH-L20-0001",
+"question": "ما الكتلة المولية للألكين الذى يحتوى على 10 مول ذرة هيدروجين ؟[C = 12 , H = 1]",
+"explanation": "الصيغة العامة للألكينات Cₙ$\\ce{H2}$ₙ2n = 10 ، n = 5 فالألكين $\\ce{C5H10}$ الكتلة المولية = (5 × 12) + (10 × 1) = 70 g/mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "42 g/mol"
+},
+{
+"k": "ب",
+"t": "56 g/mol"
+},
+{
+"k": "ج",
+"t": "70 g/mol"
+},
+{
+"k": "د",
+"t": "84 g/mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0126",
+"question": "كيف يمكن التمييز بين المركب $\\ce{C4H8}$ و المركب $\\ce{C4H10}$ بتجربة عملية ؟ مع تحديد نوع التفاعل الحادث.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "بإمرار كل من الغازين فى البروم المذاب فى $\\ce{CCl4}$ : $\\ce{C4H8}$ يزيل لون البروم و $\\ce{C4H10}$ لا يغير لونه (تفاعل إضافة - هلجنة). أو بإمرارهما فى محلول $\\ce{KMnO4}$ البنفسجى فى وسط قلوى : $\\ce{C4H8}$ يزيل لونه و $\\ce{C4H10}$ لا يغيره (تفاعل أكسدة).",
+"answer_model": "بإمرار كل من الغازين فى البروم المذاب فى $\\ce{CCl4}$ : $\\ce{C4H8}$ يزيل لون البروم و $\\ce{C4H10}$ لا يغير لونه (تفاعل إضافة - هلجنة). أو بإمرارهما فى محلول $\\ce{KMnO4}$ البنفسجى فى وسط قلوى : $\\ce{C4H8}$ يزيل لونه و $\\ce{C4H10}$ لا يغيره (تفاعل أكسدة)."
+},
+{
+"id": "CH-L20-0002",
+"question": "ما الصيغة الجزيئية للفرد الثانى فى سلسلة الأوليفينات ؟",
+"explanation": "الفرد الأول $\\ce{C2H4}$ والفرد الثانى $\\ce{C3H6}$ (البروبين).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C3H6}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C3H4}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0127",
+"question": "يُستخدم المونومر (X) فى إنتاج بوليمر يتميز بالليونة وعدم التأثر بالمواد الكيميائية ويستخدم هذا البوليمر فى صناعة رقائق البلاستيك. اكتب المعادلة الكيميائية الموزونة المعبرة عن تفاعل الحصول من المونومر (X) على كل من :(١) كحول أحادى الهيدروكسيل.(٢) كحول ثنائى الهيدروكسيل.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "البوليمر هو البولى إيثيلين، فالمونومر (X) هو الإيثيلين.(١) $\\ce{C2H4}$ + $\\ce{H2O}$ → $\\ce{C2H5OH}$ (فى وجود $\\ce{H2SO4}$ عند 110°C)\n(٢) $\\ce{C2H4}$ + $\\ce{H2O}$ + [O] → $\\ce{HOCH2}$–$\\ce{CH2OH}$ $\\ce{(KMnO4}$ فى وسط قلوى)",
+"answer_model": "البوليمر هو البولى إيثيلين، فالمونومر (X) هو الإيثيلين.(١) $\\ce{C2H4}$ + $\\ce{H2O}$ → $\\ce{C2H5OH}$ (فى وجود $\\ce{H2SO4}$ عند 110°C)\n(٢) $\\ce{C2H4}$ + $\\ce{H2O}$ + [O] → $\\ce{HOCH2}$–$\\ce{CH2OH}$ $\\ce{(KMnO4}$ فى وسط قلوى)"
+},
+{
+"id": "CH-L20-0003",
+"question": "كل من الإيثيلين والبروبلين لهما نفس ..........",
+"explanation": "الإيثيلين $\\ce{C2H4}$ والبروبلين $\\ce{C3H6}$ ينتميان لنفس السلسلة فلهما نفس الصيغة العامة Cₙ$\\ce{H2}$ₙ",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الصيغة الجزيئية."
+},
+{
+"k": "ب",
+"t": "الصيغة البنائية."
+},
+{
+"k": "ج",
+"t": "الصيغة العامة."
+},
+{
+"k": "د",
+"t": "الكتلة المولية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0128",
+"question": "الصيغة البنائية المقابلة تمثل أحد المركبات العضوية : $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH3}$\n(١) اكتب تسمية الأيوباك لهذا المركب.(٢) صنف هذا المركب بإكمال المخطط التالى :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 2- بنتين.(٢) هيدروكربون ← أليفاتى ← مفتوح السلسلة ← غير مشبع ← ألكين.",
+"figure": "figs/ch/alkenes/24.png",
+"figures": [
+"figs/ch/alkenes/24.png"
+],
+"answer_model": "(١) 2- بنتين.(٢) هيدروكربون ← أليفاتى ← مفتوح السلسلة ← غير مشبع ← ألكين."
+},
+{
+"id": "CH-L20-0004",
+"question": "ما كتلة غاز الإيثين الذى يشغل نفس الحجم الذى يشغله 6 g من غاز الإيثان (at STP) ؟[C = 12 , H = 1]",
+"explanation": "الحجوم المتساوية من الغازات (at STP) تحتوى على نفس عدد المولات. عدد مولات الإيثان = 6 ÷ 30 = 0.2 mol كتلة الإيثين = 0.2 × 28 = 5.6 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "4.67 g"
+},
+{
+"k": "ب",
+"t": "5 g"
+},
+{
+"k": "ج",
+"t": "5.6 g"
+},
+{
+"k": "د",
+"t": "6 g"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0129",
+"question": "حدد سببين من أسباب تفضيل صناعة مواسير المياه من مادة $\\ce{PVC}$ بدلًا من الحديد.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "(١) لأنه بوليمر قوى.(٢) لأنه غير قابل للصدأ.",
+"answer_model": "(١) لأنه بوليمر قوى.(٢) لأنه غير قابل للصدأ."
+},
+{
+"id": "CH-L20-0005",
+"question": "الجدول التالى يوضح عدد ذرات الكربون فى جزيئات بعض الهيدروكربونات وكتلها المولية :(W) : 3 ذرات كربون ، 42 g/mol(X) : 4 ذرات كربون ، 56 g/mol(Y) : 5 ذرات كربون ، 72 g/mol(Z) : 6 ذرات كربون ، 84 g/mol كل هذه المركبات لها نفس الصيغة العامة، عدا ..........[C = 12 , H = 1]",
+"explanation": "(W) $\\ce{C3H6}$ ، (X) $\\ce{C4H8}$ ، (Z) $\\ce{C6H12}$ تتبع Cₙ$\\ce{H2}$ₙ(Y) كتلته 72 أى $\\ce{C5H12}$ يتبع Cₙ$\\ce{H2}$ₙ₊₂",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": ".(W)"
+},
+{
+"k": "ب",
+"t": ".(X)"
+},
+{
+"k": "ج",
+"t": ".(Y)"
+},
+{
+"k": "د",
+"t": ".(Z)"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0130",
+"question": "قارن بين عملية البلمرة بالإضافة و عملية البلمرة بالتكاثف، من حيث :(١) المونومرات المستخدمة.(٢) كتلة البوليمر الناتج مقارنةً بكتلة المونومرات المستخدمة.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مقارنة بين حالتين وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) البلمرة بالإضافة : نوع واحد من المونومرات غير المشبعة ، البلمرة بالتكاثف : نوعين مختلفين من المونومرات.(٢) البلمرة بالإضافة : كتلة البوليمر الناتج تساوى كتلة المونومرات ، البلمرة بالتكاثف : كتلة البوليمر الناتج أقل من كتلة المونومرات.",
+"answer_model": "(١) البلمرة بالإضافة : نوع واحد من المونومرات غير المشبعة ، البلمرة بالتكاثف : نوعين مختلفين من المونومرات.(٢) البلمرة بالإضافة : كتلة البوليمر الناتج تساوى كتلة المونومرات ، البلمرة بالتكاثف : كتلة البوليمر الناتج أقل من كتلة المونومرات."
+},
+{
+"id": "CH-L20-0006",
+"question": "ما عدد كل من الروابط سيجما وباى فى مول من الإيثين ؟",
+"explanation": "جزىء الإيثين $\\ce{H2C}$=$\\ce{CH2}$ به 5 روابط سيجما (4 C–H و 1 C–C) ورابطة باى واحدة.σ = 5 × $6.02×10^{23}$ = $30.1×10^{23}$π = 1 × $6.02×10^{23}$ = $6.02×10^{23}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(σ) : $24.08×10^{23}$ / (π) : $12.04×10^{23}$"
+},
+{
+"k": "ب",
+"t": "(σ) : $18.06×10^{23}$ / (π) : $6.02×10^{23}$"
+},
+{
+"k": "ج",
+"t": "(σ) : $30.1×10^{23}$ / (π) : $6.02×10^{23}$"
+},
+{
+"k": "د",
+"t": "(σ) : $30.1×10^{23}$ / (π) : $12.04×10^{23}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0131",
+"question": "ارسم الصيغة البنائية لكل مما يلى :(١) 2- هكسين.(٢) 4- كلورو -1- بيوتين.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 2- هكسين : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$\n(٢) 4- كلورو -1- بيوتين : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2Cl}$",
+"answer_model": "(١) 2- هكسين : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$\n(٢) 4- كلورو -1- بيوتين : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH2Cl}$"
+},
+{
+"id": "CH-L20-0007",
+"question": "عدد ذرات الكربون فى جزىء الألكين الذى يحتوى على 10 ذرات هيدروجين ..........",
+"explanation": "الألكين Cₙ$\\ce{H2}$ₙ ، 2n = 10 ، n = 5",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0132",
+"question": "من مركبات الهيدروكربونات :• المركب (1) : 2 ، 5 ، 7- ثلاثى ميثيل -3- أوكتين.• المركب (2) : 2 ، 3- ثنائى ميثيل -1- بنتين.(١) ارسم الصيغة البنائية للمركب الذى درجة غليانه هى الأكبر.(٢) ما عدد مجموعات الميثيل فى المركب الذى درجة غليانه هى الأقل ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، السؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) المركب (1) (كتلته أكبر) : $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$\n(٢) المركب (2) : 3 مجموعات ميثيل.",
+"answer_model": "(١) المركب (1) (كتلته أكبر) : $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$\n(٢) المركب (2) : 3 مجموعات ميثيل."
+},
+{
+"id": "CH-L20-0008",
+"question": "من المخطط التالى : كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "(W) ألكانات مشبعة و (X) غير مشبعة تنقسم إلى ألكينات وألكاينات. المركبات (Z) غير مشبعة فبها روابط باى بين ذرات الكربون، فالعبارة (د) خاطئة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "النشاط الكيميائى للمركبات (W) أقل مما للمركبات (X)."
+},
+{
+"k": "ب",
+"t": "عدد ذرات H فى 1 mol لمركب من (Z) أقل من عددها فى 1 mol لمركب من (W) المساوى له فى عدد ذرات الكربون."
+},
+{
+"k": "ج",
+"t": "المركبات (Y) تميل للتفاعل بالإضافة."
+},
+{
+"k": "د",
+"t": "كل الروابط بين ذرات C فى المركبات (Z) من النوع سيجما."
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/01.png"
+},
+{
+"id": "CH-L20-0133",
+"question": "حدد عدد أيزومرات الصيغة الجزيئية $\\ce{C5H10}$ غير المشبعة ذات :(١) السلسلة المستمرة.(٢) السلسلة المتفرعة.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) أيزومران : 1- بنتين و 2- بنتين.(٢) 3 أيزومرات : 2- ميثيل -1- بيوتين ، 3- ميثيل -1- بيوتين ، 2- ميثيل -2- بيوتين.",
+"answer_model": "(١) أيزومران : 1- بنتين و 2- بنتين.(٢) 3 أيزومرات : 2- ميثيل -1- بيوتين ، 3- ميثيل -1- بيوتين ، 2- ميثيل -2- بيوتين."
+},
+{
+"id": "CH-L20-0009",
+"question": "يُكوِّن الألكين أيزومرات مفتوحة السلسلة عندما يكون عدد ذرات الكربون فيه أكبر من أو يساوى ..........",
+"explanation": "الإيثين والبروبين ليس لهما أيزومرات مفتوحة السلسلة. البيوتين (4 ذرات كربون) له أيزومرات: 1- بيوتين و 2- بيوتين وميثيل بروبين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0134",
+"question": "وضح بالمعادلات الرمزية كيفية الحصول على مركب 1 ، 2- ثنائى بروموإيثان من الإيثانول.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{C2H5OH}$ → $\\ce{C2H4}$ + $\\ce{H2O}$ (حمض $\\ce{H2SO4}$ المركز عند 180°$\\ce{C)C2H4}$ + $\\ce{Br2}$ → $\\ce{BrCH2}$–$\\ce{CH2Br}$ (فى $\\ce{CCl4)}$",
+"answer_model": "$\\ce{C2H5OH}$ → $\\ce{C2H4}$ + $\\ce{H2O}$ (حمض $\\ce{H2SO4}$ المركز عند 180°$\\ce{C)C2H4}$ + $\\ce{Br2}$ → $\\ce{BrCH2}$–$\\ce{CH2Br}$ (فى $\\ce{CCl4)}$"
+},
+{
+"id": "CH-L20-0010",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟ $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH3}$",
+"explanation": "أطول سلسلة 5 ذرات كربون، والرابطة الثنائية تبدأ من ذرة الكربون رقم 2 : 2- بنتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بنتان."
+},
+{
+"k": "ب",
+"t": "3- بنتين."
+},
+{
+"k": "ج",
+"t": "2- بنتين."
+},
+{
+"k": "د",
+"t": "بنتيلين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0135",
+"question": "ما اسم المركب المشبع الناتج من تفاعل كلوريد الهيدروجين مع المركب $\\ce{H3C}$–$\\ce{CH}$=$\\ce{C(CH3)2}$ ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{H3C}$–$\\ce{CH}$=$\\ce{C(CH3)2}$ + $\\ce{HCl}$ → $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CCl(CH3)2}$ اسمه : 2- كلورو -2- ميثيل بيوتان.",
+"answer_model": "$\\ce{H3C}$–$\\ce{CH}$=$\\ce{C(CH3)2}$ + $\\ce{HCl}$ → $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CCl(CH3)2}$ اسمه : 2- كلورو -2- ميثيل بيوتان."
+},
+{
+"id": "CH-L20-0011",
+"question": "ما عدد كل من الروابط سيجما وباى فى الجزىء الواحد من مركب 2- ميثيل -1- بيوتين ؟",
+"explanation": "$\\ce{CH2}$=$\\ce{C(CH3)}$–$\\ce{CH2}$–$\\ce{CH3}$ صيغته $\\ce{C5H10}$ روابط σ : 4 روابط C–C + 10 روابط C–H = 14 روابط π : 1",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "σ : 14 ، π : 2"
+},
+{
+"k": "ب",
+"t": "σ : 16 ، π : 0"
+},
+{
+"k": "ج",
+"t": "σ : 14 ، π : 1"
+},
+{
+"k": "د",
+"t": "σ : 15 ، π : 1"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0136",
+"question": "الهكسان العادى و 2- هكسين من الهيدروكربونات الأليفاتية قارن بينهما، من حيث :(١) تصنيفهما كمركبات مفتوحة السلسلة.(٢) الصيغة العامة.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes_essay.json",
+"group": "أسئلة مقالية",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل ومقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) الهكسان العادى : ألكان ، 2- هكسين : ألكين.(٢) الهكسان العادى : Cₙ$\\ce{H2}$ₙ₊₂ ، 2- هكسين : Cₙ$\\ce{H2}$ₙ",
+"answer_model": "(١) الهكسان العادى : ألكان ، 2- هكسين : ألكين.(٢) الهكسان العادى : Cₙ$\\ce{H2}$ₙ₊₂ ، 2- هكسين : Cₙ$\\ce{H2}$ₙ"
+},
+{
+"id": "CH-L20-0012",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أطول سلسلة تحتوى على الرابطة الثنائية 4 ذرات كربون (تشمل $\\ce{C2H5)}$. الرابطة الثنائية عند ذرة 1 ومجموعة الميثيل عند ذرة 2 : 2- ميثيل -1- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "3- ميثيل -3- بيوتين."
+},
+{
+"k": "ب",
+"t": "2- إيثيل -1- بروبين."
+},
+{
+"k": "ج",
+"t": "2- ميثيل -1- بيوتين."
+},
+{
+"k": "د",
+"t": "1- بنتين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkenes/02.png",
+"figures": [
+"figs/ch/alkenes/02.png"
+]
+},
+{
+"id": "CH-L20-0013",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "الرابطة الثنائية عند ذرة 2 من أى طرف، وموقعا التفرع 2 و 3 فى الحالتين. تُرتب المجموعات أبجديًا (برومو قبل ميثيل) ويأخذ البرومو الرقم الأصغر : 2- برومو -3- ميثيل -2- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "2- ميثيل -3- برومو -2- بيوتين."
+},
+{
+"k": "ب",
+"t": "3- برومو -2- ميثيل -2- بيوتين."
+},
+{
+"k": "ج",
+"t": "2- برومو -3- ميثيل -2- بيوتين."
+},
+{
+"k": "د",
+"t": "3- ميثيل -2- برومو -2- بيوتين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkenes/03.png",
+"figures": [
+"figs/ch/alkenes/03.png"
+]
+},
+{
+"id": "CH-L20-0014",
+"question": "كل مما يلى تمثل تسميات صحيحة لأيزومرات للبنتين، عدا ..........",
+"explanation": "$\\ce{CH3}$–$\\ce{CH}$=$\\ce{C(CH3)}$–$\\ce{CH3}$ يُرقم من الطرف الأقرب للرابطة الثنائية وللتفرع فاسمه 2- ميثيل -2- بيوتين. فالتسمية 3- ميثيل -2- بيوتين خاطئة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2- ميثيل -1- بيوتين."
+},
+{
+"k": "ب",
+"t": "3- ميثيل -1- بيوتين."
+},
+{
+"k": "ج",
+"t": "2- ميثيل -2- بيوتين."
+},
+{
+"k": "د",
+"t": "3- ميثيل -2- بيوتين."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0015",
+"question": "ما عدد مجموعات الميثيلين فى مركب 2- بنتين ؟",
+"explanation": "2- بنتين $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH3}$ به مجموعة ميثيلين $\\ce{(CH2)}$ واحدة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "zero"
+},
+{
+"k": "ب",
+"t": "1"
+},
+{
+"k": "ج",
+"t": "2"
+},
+{
+"k": "د",
+"t": "3"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0016",
+"question": "أى مما يأتى يُعبر عن مركب ميثيل بيوتين بطريقة صحيحة ؟",
+"explanation": "ميثيل بيوتين $\\ce{C5H10}$ به 14 رابطة سيجما. الرابطة الثنائية تبدأ من ذرة الكربون رقم 1 (مثل 2- ميثيل -1- بيوتين و 3- ميثيل -1- بيوتين). فالتفرع عند ذرة 2 أو 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد الروابط سيجما : 13 ، رقم ذرة الكربون غير المشبعة : 1 ، ترقيم ذرات الكربون التى يحتمل بها التفرع : (2 أو 3)"
+},
+{
+"k": "ب",
+"t": "عدد الروابط سيجما : 14 ، رقم ذرة الكربون غير المشبعة : 2 ، ترقيم ذرات الكربون التى يحتمل بها التفرع : 4"
+},
+{
+"k": "ج",
+"t": "عدد الروابط سيجما : 14 ، رقم ذرة الكربون غير المشبعة : 1 ، ترقيم ذرات الكربون التى يحتمل بها التفرع : (2 أو 3)"
+},
+{
+"k": "د",
+"t": "عدد الروابط سيجما : 15 ، رقم ذرة الكربون غير المشبعة : 2 ، ترقيم ذرات الكربون التى يحتمل بها التفرع : 4"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0017",
+"question": "أى من الصيغ الكيميائية التالية تعطى أكبر عدد من الأيزومرات غير الحلقية ؟",
+"explanation": "$\\ce{C4H9Br}$ له 4 أيزومرات (1- و 2- بروموبيوتان، 1- و 2- برومو -2- ميثيل بروبان $\\ce{).C4H8}$ غير الحلقى له 3 ، $\\ce{C3H6}$ له 1 ، $\\ce{C2H4Cl2}$ له 2",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C4H9Br}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C4H8}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C3H6}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C2H4Cl2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0018",
+"question": "المركب 1- بيوتين والمركب 2- هبتين من الألكينات. أى مما يلى يعبر عن أوجه التشابه (✓) والاختلاف (✗) بينهما ؟",
+"explanation": "كلاهما ألكين فيتشابهان فى النشاط الكيميائى.1- بيوتين به مجموعة $\\ce{CH2}$ واحدة فى السلسلة، و 2- هبتين به 3 مجموعات، فيختلفان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "النشاط الكيميائى ✓ ، عدد مجموعات الميثيلين ✗"
+},
+{
+"k": "ب",
+"t": "النشاط الكيميائى ✗ ، عدد مجموعات الميثيلين ✓"
+},
+{
+"k": "ج",
+"t": "النشاط الكيميائى ✗ ، عدد مجموعات الميثيلين ✗"
+},
+{
+"k": "د",
+"t": "النشاط الكيميائى ✓ ، عدد مجموعات الميثيلين ✓"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0019",
+"question": "ما عدد الأيزومرات التى صيغتها الجزيئية $\\ce{C2BrClFI}$ ؟",
+"explanation": "$\\ce{C2BrClFI}$ ألكين صيغته C₂X₄ ، والذرات الأربع توزع على ذرتى الكربون اثنتين اثنتين. التوزيعات الممكنة : (Br, Cl / F, I) و (Br, F / Cl, I) و (Br, I / Cl, F) أى 3 أيزومرات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0020",
+"question": "أى مما يلى يعبر عن تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "$\\ce{CH2}$=$\\ce{CH}$–$\\ce{C(CH3)3}$ : أطول سلسلة 4 ذرات والرابطة الثنائية عند ذرة 1 ومجموعتا الميثيل على ذرة 3 : 3 ، 3- ثنائى ميثيل -1- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "3 ، 3 ، 3- ثلاثى ميثيل -1- بروبين."
+},
+{
+"k": "ب",
+"t": "1 ، 1 ، 1- ثلاثى ميثيل -2- بروبين."
+},
+{
+"k": "ج",
+"t": "3 ، 3- ثنائى ميثيل -1- بيوتين."
+},
+{
+"k": "د",
+"t": "2- ميثيل -3- بيوتين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkenes/04.png",
+"figures": [
+"figs/ch/alkenes/04.png"
+]
+},
+{
+"id": "CH-L20-0021",
+"question": "أى مما يلى يعبر عن تسمية الأيوباك للمركب المقابل ؟ $\\ce{C2H3CH(CH3)2}$",
+"explanation": "$\\ce{C2H3CH(CH3)2}$ هو $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$ : 3- ميثيل -1- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 1- ثنائى ميثيل -2- بروبين."
+},
+{
+"k": "ب",
+"t": "2- ڤاينيل بروبان."
+},
+{
+"k": "ج",
+"t": "3- ميثيل -1- بيوتين."
+},
+{
+"k": "د",
+"t": "2- ميثيل -3- بيوتين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0022",
+"question": "أى مما يلى يعبر عن تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "السلسلة الرئيسية : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH3}$ الرابطة الثنائية عند ذرة 2 والميثيل عند ذرة 4 : 4- ميثيل -2- هكسين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "4- ميثيل -2- هكسين."
+},
+{
+"k": "ب",
+"t": "4- إيثيل -2- هكسين."
+},
+{
+"k": "ج",
+"t": "2- إيثيل -3- بنتين."
+},
+{
+"k": "د",
+"t": "3- ميثيل -4- هكسين."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/alkenes/05.png",
+"figures": [
+"figs/ch/alkenes/05.png"
+]
+},
+{
+"id": "CH-L20-0023",
+"question": "ما تسمية الأيوباك للألكين الذى يحتوى الجزىء منه على 6 ذرات كربون ، ويتضمن 4 مجموعات ميثيل ؟",
+"explanation": "ألكين به 6 ذرات كربون و 4 مجموعات ميثيل هو $\\ce{(CH3)2C}$=$\\ce{C(CH3)2}$ اسمه 2 ، 3- ثنائى ميثيل -2- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 1 ، 2 ، 2- رباعى ميثيل إيثين."
+},
+{
+"k": "ب",
+"t": "2 ، 3- ثنائى ميثيل -2- بيوتين."
+},
+{
+"k": "ج",
+"t": "2 ، 2- ثنائى ميثيل -2- بيوتين."
+},
+{
+"k": "د",
+"t": "1 ، 2- ثنائى ميثيل -2- بيوتين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0024",
+"question": "ما تسمية الأيوباك للمركب $\\ce{(CH3)2CC(CH3)2}$ ؟",
+"explanation": "$\\ce{(CH3)2C}$=$\\ce{C(CH3)2}$ : أطول سلسلة 4 ذرات، الرابطة الثنائية عند ذرة 2 والميثيل عند 2 و 3 اسمه 2 ، 3- ثنائى ميثيل -2- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 1 ، 2 ، 2- رباعى ميثيل إيثين."
+},
+{
+"k": "ب",
+"t": "2 ، 3- ثنائى ميثيل -2- بيوتان."
+},
+{
+"k": "ج",
+"t": "2 ، 3- ثنائى ميثيل -2- بيوتين."
+},
+{
+"k": "د",
+"t": "1 ، 2- ثنائى ميثيل -2- بيوتين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0025",
+"question": "ما عدد الذرات الموجودة فى جزىء واحد من أحد الأوليفينات وكذلك عدد أيزومراته غير المشبعة ؟",
+"explanation": "البنتين $\\ce{C5H10}$ به 15 ذرة، وأيزومراته غير المشبعة 5 :1- بنتين ، 2- بنتين ، 2- ميثيل -1- بيوتين ، 3- ميثيل -1- بيوتين ، 2- ميثيل -2- بيوتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "12 ذرة / 4 أيزومر."
+},
+{
+"k": "ب",
+"t": "12 ذرة / 5 أيزومر."
+},
+{
+"k": "ج",
+"t": "15 ذرة / 5 أيزومر."
+},
+{
+"k": "د",
+"t": "15 ذرة / 6 أيزومر."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0026",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أطول سلسلة تحتوى على الرابطة الثنائية : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH(C3H7)}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH2Br}$ (6 ذرات). الترقيم من طرف الرابطة الثنائية : 6- برومو -3- بروبيل -1- هكسين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1- برومو -4- بروبيل -5- هكسين."
+},
+{
+"k": "ب",
+"t": "1- برومو -3- ڤاينيل هبتان."
+},
+{
+"k": "ج",
+"t": "1- برومو -4- ڤاينيل هبتان."
+},
+{
+"k": "د",
+"t": "6- برومو -3- بروبيل -1- هكسين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/06.png",
+"figures": [
+"figs/ch/alkenes/06.png"
+]
+},
+{
+"id": "CH-L20-0027",
+"question": "الصيغة الجزيئية $\\ce{C9H18}$ لها أكثر من صيغة بنائية، كل مما يلى من تسميات الأيوباك لهذه المركبات، عدا ..........",
+"explanation": "3- إيثيل -4- ميثيل -1- بنتين عدد ذرات الكربون فيه 5 + 2 + 1 = 8 فصيغته $\\ce{C8H16}$ وليس $\\ce{C9H18}$ والباقى كل منها 9 ذرات كربون.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4- إيثيل -4- ميثيل -1- هكسين."
+},
+{
+"k": "ب",
+"t": "4- إيثيل -3- ميثيل -1- هكسين."
+},
+{
+"k": "ج",
+"t": "3- إيثيل -3- هبتين."
+},
+{
+"k": "د",
+"t": "3- إيثيل -4- ميثيل -1- بنتين."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0028",
+"question": "سُمى أحد المركبات خطأ : 2- إيثيل -5- برومو -5- هبتينما التسمية الصحيحة لهذا المركب ؟",
+"explanation": "مجموعة الإيثيل عند ذرة 2 تُطيل السلسلة إلى 8 ذرات :$\\ce{CH3}$–$\\ce{CH}$=$\\ce{C(Br)}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH3}$ الاسم الصحيح : 3- برومو -6- ميثيل -2- أوكتين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3- برومو -6- إيثيل -2- هبتين."
+},
+{
+"k": "ب",
+"t": "6- برومو -3- ميثيل -6- أوكتين."
+},
+{
+"k": "ج",
+"t": "3- برومو -6- ميثيل -2- أوكتين."
+},
+{
+"k": "د",
+"t": "4- برومو -1- إيثيل -1- ميثيل -2- هكسين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0029",
+"question": "ما عدد أيزومرات الألكين ثنائى البروم كتلته المولية 185.8 g/mol ؟[C = 12 , H = 1 , Br = 79.9]",
+"explanation": "صيغة الألكين ثنائى البروم Cₙ$\\ce{H2}$ₙ₋₂Br₂12n + 2n − 2 + (2 × 79.9) = 185.8 ، n = 2 المركب $\\ce{C2H2Br2}$ وله أيزومران : $\\ce{CH2}$=$\\ce{CBr2}$ و $\\ce{CHBr}$=$\\ce{CHBr}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0030",
+"question": "العملية المستخدمة فى تحضير الإيثين من الإيثانول هى ..........",
+"explanation": "يُحضر الإيثين بنزع الماء من الإيثانول بحمض الكبريتيك المركز عند 180°C",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة."
+},
+{
+"k": "ب",
+"t": "نزع ماء."
+},
+{
+"k": "ج",
+"t": "اختزال."
+},
+{
+"k": "د",
+"t": "إضافة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0031",
+"question": "يُمرر غاز الإيثيلين عند تحضيره على محلول هيدروكسيد الصوديوم، بغرض ..........",
+"explanation": "محلول $\\ce{NaOH}$ يتفاعل مع أبخرة الحمض المصاحبة للإيثيلين (معادلة) ويمتص الماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "معادلة الحمض وخفض طاقة تنشيط التفاعل."
+},
+{
+"k": "ب",
+"t": "امتصاص الماء ونزع الشوائب."
+},
+{
+"k": "ج",
+"t": "معادلة الحمض وامتصاص الماء."
+},
+{
+"k": "د",
+"t": "تجفيف الغاز ونزع الشوائب."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0032",
+"question": "عند تفاعل أيزومر إيثير ثنائى الميثيل مع الكاشف الأساسى لأيون اليوديد عند 180°C يتكون ..........",
+"explanation": "أيزومر إيثير ثنائى الميثيل هو الإيثانول، والكاشف الأساسى لأيون اليوديد هو حمض الكبريتيك المركز. الإيثانول مع حمض الكبريتيك المركز عند 180°C يعطى الإيثين $\\ce{H2C}$=$\\ce{CH2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3CH2OH2^{+}HSO4^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3CH2OSO2OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3CH2OCH2CH3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{H2C}$=$\\ce{CH2}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0033",
+"question": "عند إضافة قطرات من المادة (X) الساخنة إلى الإيثانول فإنه يتحول إلى إيثين، ولتنقية الإيثين الناتج يمرر على المادة (Y). أى مما يأتى يُعبر عن كل من المادتين (X) ، (Y) ؟",
+"explanation": "(X) حمض الكبريتيك المركز ينزع الماء من الإيثانول فيتكون الإيثين.(Y) محلول هيدروكسيد الصوديوم يمتص أبخرة الحمض المصاحبة للإيثين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : محلول برمنجنات البوتاسيوم المحمض ، (Y) : محلول هيدروكسيد الصوديوم"
+},
+{
+"k": "ب",
+"t": "(X) : حمض الكبريتيك المركز ، (Y) : حمض الكبريتيك المخفف"
+},
+{
+"k": "ج",
+"t": "(X) : حمض الكبريتيك المركز ، (Y) : محلول هيدروكسيد الصوديوم"
+},
+{
+"k": "د",
+"t": "(X) : محلول هيدروكسيد الصوديوم ، (Y) : حمض الكبريتيك المركز"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0034",
+"question": "الشكل التالى يوضح جهاز تحضير غاز الإيثين فى المعمل : ما قيمة pH المحتملة لكل من المادتين (X) ، (Y) على الترتيب بعد انتهاء التفاعل ؟",
+"explanation": "(X) محلول $\\ce{NaOH}$ يمتص أبخرة الحمض لكنه يبقى قلويًا (pH > $\\ce{7).(Y)}$ ماء والإيثين لا يذوب فيه ولا يغير الوسط فيبقى pH = 7",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 3 ، (Y) : 7"
+},
+{
+"k": "ب",
+"t": "(X) : 12 ، (Y) : 7"
+},
+{
+"k": "ج",
+"t": "(X) : 7 ، (Y) : 5"
+},
+{
+"k": "د",
+"t": "(X) : 9 ، (Y) : 9"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkenes/07.png",
+"figures": [
+"figs/ch/alkenes/07.png"
+]
+},
+{
+"id": "CH-L20-0035",
+"question": "ماذا يحدث عند إضافة المركب المقابل إلى الماء مع الرج ؟",
+"explanation": "المركب هيدروكربون غير قطبى فلا يذوب فى الماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "يذوب فيه."
+},
+{
+"k": "ب",
+"t": "لا يذوب فيه."
+},
+{
+"k": "ج",
+"t": "يتكون الكحول المقابل."
+},
+{
+"k": "د",
+"t": "تنكسر الروابط باى."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkenes/08.png",
+"figures": [
+"figs/ch/alkenes/08.png"
+]
+},
+{
+"id": "CH-L20-0036",
+"question": "كل مما يلى من الخواص الفيزيائية لغاز الإيثين، عدا إنه ..........",
+"explanation": "إزالة لون $\\ce{KMnO4}$ خاصية كيميائية وليست فيزيائية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عديم اللون."
+},
+{
+"k": "ب",
+"t": "يزيل لون $\\ce{KMnO4}$"
+},
+{
+"k": "ج",
+"t": "شحيح الذوبان فى الماء."
+},
+{
+"k": "د",
+"t": "درجة غليانه أقل من 0°C"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0037",
+"question": "أى المواد الآتية ينتج عن احتراقها الكامل تَكوُّن 1 mol من غاز $\\ce{CO2}$ ؟",
+"explanation": "0.25 mol إيثانول تعطى 0.5 mol $\\ce{CO20.5}$ mol إيثين $\\ce{C2H4}$ تعطى 2 × 0.5 = 1 mol $\\ce{CO2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.25 mol من الإيثانول."
+},
+{
+"k": "ب",
+"t": "0.5 mol من الإيثين."
+},
+{
+"k": "ج",
+"t": "1 mol من البروبان."
+},
+{
+"k": "د",
+"t": "1.5 mol من الجرافيت."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0038",
+"question": "يحترق 1 mol من الهيدروكربون (X) فى (Y) مول من غاز الأكسجين مكونًا عددًا من مولات $\\ce{H2O}$ أكبر من عدد مولات $\\ce{CO2}$\nأى مما يلى يُعبر عن كل من (X) ، (Y) على الترتيب ؟",
+"explanation": "عدد مولات $\\ce{H2O}$ أكبر من $\\ce{CO2}$ عند احتراق الألكانات.$\\ce{C4H10 + 6.5 O2 -> 4 CO2 + 5 H2O}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "البيوتان / 6 mol $\\ce{O2}$"
+},
+{
+"k": "ب",
+"t": "البيوتين / 6.5 mol $\\ce{O2}$"
+},
+{
+"k": "ج",
+"t": "البيوتان / 6.5 mol $\\ce{O2}$"
+},
+{
+"k": "د",
+"t": "البيوتين / 6 mol $\\ce{O2}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0039",
+"question": "عند احتراق 1 mol من أكبر ألكين غازى فى وفرة من الأكسجين وإمرار نواتج الاحتراق لمدة قصيرة على وفرة من محلول هيدروكسيد الكالسيوم تتكون مادة صلبة كتلتها ..........[Ca = 40 , C = 12 , O = 16]",
+"explanation": "أكبر ألكين غازى هو البيوتين $\\ce{C4H8}$ ، فالمول منه يعطى 4 mol $\\ce{CO2CO2}$ + $\\ce{Ca(OH)2}$ → $\\ce{CaCO3}$ + $\\ce{H2O}$ كتلة $\\ce{CaCO3}$ = 4 × 100 = 400 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "100 g"
+},
+{
+"k": "ب",
+"t": "200 g"
+},
+{
+"k": "ج",
+"t": "300 g"
+},
+{
+"k": "د",
+"t": "400 g"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0040",
+"question": "يحترق هيدروكربون (X) فى الأكسجين تبعًا للمعادلة التالية :?X(g) + ?$\\ce{O2(g)}$ → ?$\\ce{CO2(g)}$ + nH₂O(l)فإذا تم إجراء تفاعل الاحتراق فى وعاء مغلق يحتوى على 60 mL من غاز الأكسجين، 10 mL من الهيدروكربون (X) وبعد تمام الاحتراق وتكاثف بخار الماء الناتج كان حجم الغازات المتبقية فى الوعاء 50 mL (at STP) وبعد إمرار هذه الغازات على محلول $\\ce{NaOH}$ تبقى 30 mL من غاز الأكسجين. ما الصيغة الكيميائية للهيدروكربون (X) ؟",
+"explanation": "$\\ce{NaOH}$ امتص 50 − 30 = 20 mL من $\\ce{CO2}$ الأكسجين المتفاعل = 60 − 30 = 30 mL10 mL X + 30 mL $\\ce{O2}$ → 20 mL $\\ce{CO2}$ ، أى X + $\\ce{3O2}$ → $\\ce{2CO2}$ + $\\ce{2H2O}$ فالهيدروكربون $\\ce{C2H4}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H6}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C3H6}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0041",
+"question": "تم حرق عينة من مركب $\\ce{C6H12}$ تمامًا فى وفرة من غاز الأكسجين الجاف وأُمرِّت المواد الناتجة فى الجهاز الموضح بالشكل المقابل. ما النسبة بين الزيادة الحادثة فى كتلة الأنبوبة (P) إلى كتلة الأنبوبة (Q) ؟[H = 1 , O = 16 , C = 12]",
+"explanation": "$\\ce{C6H12 + 9 O2 -> 6 CO2 + 6 H2O}$ الأنبوبة (P) تمتص الماء : 6 × 18 = 108 g الأنبوبة (Q) تمتص $\\ce{CO2}$ : 6 × 44 = 264 g النسبة = 108 / 264 = 9 / 22",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "9/22"
+},
+{
+"k": "ب",
+"t": "9/11"
+},
+{
+"k": "ج",
+"t": "11/9"
+},
+{
+"k": "د",
+"t": "22/9"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/alkenes/09.png",
+"figures": [
+"figs/ch/alkenes/09.png"
+]
+},
+{
+"id": "CH-L20-0042",
+"question": "ما ناتج هدرجة البيوتين ؟",
+"explanation": "الهدرجة إضافة $\\ce{H2}$ للرابطة الثنائية فيتحول البيوتين إلى بيوتان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بيوتيلين."
+},
+{
+"k": "ب",
+"t": "بيوتان."
+},
+{
+"k": "ج",
+"t": "ميثيل بروبان."
+},
+{
+"k": "د",
+"t": "بيوتاين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0043",
+"question": "ما ناتج تفاعل 1 mol من المركب المقابل مع 3 mol من غاز الهيدروجين فى ظروف مناسبة للتفاعل ؟",
+"explanation": "المركب 1 ، 3 ، 5- هكساترايين (6 ذرات كربون، 3 روابط ثنائية) وليس حلقيًا. إضافة 3 mol $\\ce{H2}$ تعطى الهكسان العادى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "بنزين عطرى."
+},
+{
+"k": "ب",
+"t": "هكسان حلقى."
+},
+{
+"k": "ج",
+"t": "هكسان عادى."
+},
+{
+"k": "د",
+"t": "هكسين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkenes/10.png",
+"figures": [
+"figs/ch/alkenes/10.png"
+]
+},
+{
+"id": "CH-L20-0044",
+"question": "ما ناتج هدرجة إيثيل بيوتين ؟",
+"explanation": "إيثيل بيوتين مثل $\\ce{CH2}$=$\\ce{C(C2H5)}$–$\\ce{CH2}$–$\\ce{CH3}$ بالهدرجة يعطى $\\ce{CH3}$–$\\ce{CH(C2H5)}$–$\\ce{CH2}$–$\\ce{CH3}$ واسمه 3- ميثيل بنتان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2- إيثيل بيوتان."
+},
+{
+"k": "ب",
+"t": "3- إيثيل بيوتان."
+},
+{
+"k": "ج",
+"t": "2- ميثيل بنتان."
+},
+{
+"k": "د",
+"t": "3- ميثيل بنتان."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0045",
+"question": "ما الترتيب الصحيح للعمليات الكيميائية اللازمة لتحويل الإيثانول إلى إيثان ؟",
+"explanation": "الإيثانول مع $\\ce{H2SO4}$ المركز يكون كبريتات الإيثيل الهيدروجينية (استبدال). بالتسخين عند 180°C تتحلل حراريًا إلى الإيثين. الإيثين + $\\ce{H2}$ → الإيثان (إضافة).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "استبدال – تحلل حرارى – إضافة."
+},
+{
+"k": "ب",
+"t": "إضافة – استبدال – تحلل حرارى."
+},
+{
+"k": "ج",
+"t": "نزع – تحلل حرارى."
+},
+{
+"k": "د",
+"t": "تحلل حرارى – نزع."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0046",
+"question": "عند تفاعل مركب هيدروكربونى مع الكلور يتكون ناتج واحد فقط. أى مما يلى يُعد صحيحًا ؟",
+"explanation": "الألكين يتفاعل مع الكلور بالإضافة ويعطى ناتجًا واحدًا. الألكان يتفاعل بالاستبدال ويعطى ناتجين (مشتق هالوجينى + $\\ce{HCl)}$.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الهيدروكربون من الألكانات."
+},
+{
+"k": "ب",
+"t": "الهيدروكربون من المركبات المشبعة."
+},
+{
+"k": "ج",
+"t": "التفاعل يتم بالإضافة."
+},
+{
+"k": "د",
+"t": "التفاعل يتم بالاستبدال."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0047",
+"question": "ما المركب الذى يزيل لون البروم المذاب فى $\\ce{CCl4}$ ؟",
+"explanation": "1- هكسين ألكين غير مشبع فيزيل لون البروم، والباقى مركبات مشبعة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الهكسان الحلقى."
+},
+{
+"k": "ب",
+"t": "البنتان."
+},
+{
+"k": "ج",
+"t": "1- هكسين."
+},
+{
+"k": "د",
+"t": "البنتان الحلقى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0048",
+"question": "يُعبر عن تفاعل الإيثين مع البروم بالمعادلة الموزونة ..........",
+"explanation": "يُضاف البروم على الرابطة الثنائية : $\\ce{C2H4 + Br2 -> C2H4Br2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H4 + Br2 -> C2H3Br + HBr}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H4 + Br2 -> C2H4Br2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H4 + 2 Br2 -> C2Br4 + 2 H2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C2H4 + 2 Br2 -> C2H4Br4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0049",
+"question": "يزول لون البروم المذاب فى رابع كلوريد الكربون عند إضافته إلى مركب ..........",
+"explanation": "$\\ce{CH3CH}$=$\\ce{CHCH2CH2CH2OH}$ به رابطة ثنائية فيزيل لون البروم.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3CH2CH2CH2CH2CO2H}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3CH2CH2CH2CH2CH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3CHCHCH2CH2CH2OH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3CH2CH2CO2CH2CH3}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0050",
+"question": "المركب المقابل : ينتج من تفاعل المركب (X) مع البروم المذاب فى رابع كلوريد الكربون. ما الصيغة البنائية للمركب (X) ؟",
+"explanation": "الناتج $\\ce{BrCH2}$–$\\ce{CHBr}$–$\\ce{CHBr}$–$\\ce{CH2Br}$ به 4 ذرات بروم على 4 ذرات كربون متتالية. فالمركب (X) هو $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH}$=$\\ce{CH2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/11.png",
+"figures": [
+"figs/ch/alkenes/11.png"
+]
+},
+{
+"id": "CH-L20-0051",
+"question": "ما الصيغة الكيميائية للهيدروكربون السائل الذى يزيل لون البروم المذاب فى رابع كلوريد الكربون ؟",
+"explanation": "$\\ce{C2H4}$ و $\\ce{C4H8}$ غازات، و $\\ce{C7H16}$ ألكان لا يزيل لون البروم.$\\ce{C10H20}$ ألكين سائل يزيل لون البروم.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C4H8}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C7H16}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C10H20}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0052",
+"question": "يتفاعل المول الواحد من الهيدروكربون (X) مع ثلاثة مولات من البروم المذاب فى رابع كلوريد الكربون بالإضافة. ما الصيغة الجزيئية للهيدروكربون (X) ؟",
+"explanation": "المول يتفاعل مع 3 mol $\\ce{Br2}$ فبه 3 روابط باى.$\\ce{C6H8}$ مثل $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH}$=$\\ce{CH2}$ به 3 روابط ثنائية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C3H6}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C4H6}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C5H8}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H8}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0053",
+"question": "مركب عضوى سائل (A) عناصره C ، H ، O يعطى عند تسخينه حتى 180°C مع حمض الكبريتيك المركز غاز عديم اللون يزيل لون البروم المذاب فى رابع كلوريد الكربون ؟ ما الصيغة الكيميائية للمركب (A) ؟",
+"explanation": "الإيثانول مع $\\ce{H2SO4}$ المركز عند 180°C يعطى الإيثين الذى يزيل لون البروم.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H5OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H5OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H5CHO}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3COCH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0054",
+"question": "هيدروكربون يتضمن الجزىء منه 6 ذرات كربون ، 3 روابط من النوع (C=C). ما الصيغة الجزيئية للمركب الناتج من تفاعله مع وفرة من البروم المذاب فى $\\ce{CCl4}$ ؟",
+"explanation": "المركب $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH}$=$\\ce{CH2}$ صيغته $\\ce{C6H8}$ يضيف 3 جزيئات $\\ce{Br2}$ فيتكون $\\ce{C6H8Br6}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H10Br3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H8Br3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C6H8Br6}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H14}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0055",
+"question": "عينة كتلتها 2.1 g من هيدروكربون غير مشبع يحتوى الجزىء منه على رابطة واحدة ثنائية ويتفاعل تمامًا مع 8 g من $\\ce{Br2}$\nما الصيغة الجزيئية لهذا الهيدروكربون ؟[C = 12 , H = 1 , Br = 80]",
+"explanation": "عدد مولات $\\ce{Br2}$ = 8 ÷ 160 = 0.05 mol = عدد مولات الهيدروكربون. الكتلة المولية = 2.1 ÷ 0.05 = 42 g/mol ، فهو $\\ce{C3H6}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C5H10}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C3H6}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C4H8}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C4H6}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0056",
+"question": "مركب عضوى غير مشبع يتفاعل 0.15 mol منه تمامًا مع 0.3 mol من اليود $\\ce{I2}$\nما عدد الروابط (C=C) فى المول الواحد من هذا المركب ؟",
+"explanation": "كل 0.15 mol تتفاعل مع 0.3 mol $\\ce{I2}$ ، أى المول يتفاعل مع 2 mol فالجزىء به رابطتان C=C",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0057",
+"question": "أى مما يلى يعبر عن أحد الهيدروكربونات مفتوحة السلسلة ؟",
+"explanation": "$\\ce{C4H8}$ ألكين مفتوح السلسلة غازى (درجة غليانه −6.5°C) ويتفاعل مع البروم.$\\ce{C8H18}$ ألكان لا يتفاعل مع البروم، و $\\ce{C8H16}$ مفتوح السلسلة يتفاعل معه.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C8H18}$ ، درجة الغليان 126°C ، التفاعل مع البروم ✓"
+},
+{
+"k": "ب",
+"t": "$\\ce{C8H16}$ ، درجة الغليان 122.5°C ، التفاعل مع البروم ✗"
+},
+{
+"k": "ج",
+"t": "$\\ce{C4H10}$ ، درجة الغليان 36°C ، التفاعل مع البروم ✗"
+},
+{
+"k": "د",
+"t": "$\\ce{C4H8}$ ، درجة الغليان −6.5°C ، التفاعل مع البروم ✓"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0058",
+"question": "ما صيغة المركب الناتج من تفاعل ألكين متماثل مع $\\ce{Cl2}$ ؟",
+"explanation": "أبسط ألكين متماثل يتفاعل مع $\\ce{Cl2}$ هو 2- بيوتين $\\ce{CH3CH}$=$\\ce{CHCH3}$ الناتج $\\ce{CH3CHClCHClCH3}$ = $\\ce{CH3(CHCl)2CH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3(CHCl)2CH3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH2ClCHClCH2CH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3CHClCH2Cl}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3CCl2CH2CH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0059",
+"question": "ما ناتج تفاعل مركب 2- ميثيل بروبين مع $\\ce{HBr}$ ؟",
+"explanation": "تبعًا لماركونيكوف يضاف الهيدروجين لذرة الكربون الأغنى بالهيدروجين.$\\ce{(CH3)2C}$=$\\ce{CH2}$ + $\\ce{HBr}$ → $\\ce{(CH3)2CBr}$–$\\ce{CH3}$ : 2- برومو -2- ميثيل بروبان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1- بروموبيوتان."
+},
+{
+"k": "ب",
+"t": "1- برومو -2- ميثيل بروبان."
+},
+{
+"k": "ج",
+"t": "2- بروموبيوتان."
+},
+{
+"k": "د",
+"t": "2- برومو -2- ميثيل بروبان."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0060",
+"question": "المعادلات الثلاثة المقابلة تمثل تفاعلات إضافة : أى من هذه التفاعلات تُعد صحيحة ؟",
+"explanation": "الهالوجين يضاف إلى ذرة الكربون الأقل فى عدد ذرات الهيدروجين.(1) صحيح ، (2) خطأ (X أضيف إلى $\\ce{CH2)}$ ، (3) صحيح.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل (1) ✓ ، التفاعل (2) ✗ ، التفاعل (3) ✓"
+},
+{
+"k": "ب",
+"t": "التفاعل (1) ✗ ، التفاعل (2) ✓ ، التفاعل (3) ✗"
+},
+{
+"k": "ج",
+"t": "التفاعل (1) ✓ ، التفاعل (2) ✗ ، التفاعل (3) ✗"
+},
+{
+"k": "د",
+"t": "التفاعل (1) ✗ ، التفاعل (2) ✗ ، التفاعل (3) ✓"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/alkenes/12.png",
+"figures": [
+"figs/ch/alkenes/12.png"
+]
+},
+{
+"id": "CH-L20-0061",
+"question": "أى مما يلى من تطبيقات قاعدة ماركونيكوف ؟ التفاعل (1) : بروبين + $\\ce{HBr}$ → 1- بروموبروبانالتفاعل (2) : كلوريد الڤاينيل + $\\ce{HI}$ → 1- كلورو -2- يودوإيثان",
+"explanation": "البروبين + $\\ce{HBr}$ يعطى 2- بروموبروبان وليس 1-كلوريد الڤاينيل + $\\ce{HI}$ يعطى 1- كلورو -1- يودوإيثان وليس 1- كلورو -2-فكلاهما خطأ.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، السؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل (1) ✓ ، التفاعل (2) ✗"
+},
+{
+"k": "ب",
+"t": "التفاعل (1) ✗ ، التفاعل (2) ✗"
+},
+{
+"k": "ج",
+"t": "التفاعل (1) ✓ ، التفاعل (2) ✓"
+},
+{
+"k": "د",
+"t": "التفاعل (1) ✗ ، التفاعل (2) ✓"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0062",
+"question": "ما ناتج إضافة مركب $\\ce{HBr}$ إلى مركب 3- ميثيل -1- بيوتين ؟",
+"explanation": "تبعًا لماركونيكوف : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH(CH3)2}$ + $\\ce{HBr}$ → $\\ce{CH3}$–$\\ce{CHBr}$–$\\ce{CH(CH3)2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3CHBrCH(CH3)2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3CH2CBr(CH3)2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3CHBrCHCH3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{BrCH2CH2CH(CH3)2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0063",
+"question": "ما الألكين الذى يتفاعل مع $\\ce{HBr}$ مكونًا مشتق ألكان يتضمن 3 مجموعات ميثيل ؟",
+"explanation": "$\\ce{(CH3)2C}$=$\\ce{CH}$–$\\ce{CH3}$ + $\\ce{HBr}$ → $\\ce{(CH3)2CBr}$–$\\ce{CH2}$–$\\ce{CH3}$ به 3 مجموعات ميثيل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2- بروبين."
+},
+{
+"k": "ب",
+"t": "2- بيوتين."
+},
+{
+"k": "ج",
+"t": "2- ميثيل -2- بيوتين."
+},
+{
+"k": "د",
+"t": "3 ، 3- ثنائى ميثيل -1- بيوتين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0064",
+"question": "أوليفين يحتوى الجزىء منه على 4 ذرات كربون. ما عدد أيزومراته التى تتفاعل مع $\\ce{HCl}$ تبعًا لقاعدة ماركونيكوف ؟",
+"explanation": "أيزومرات البيوتين : 1- بيوتين ، 2- بيوتين ، ميثيل بروبين.2- بيوتين متماثل، فالأيزومران غير المتماثلين فقط يخضعان لقاعدة ماركونيكوف.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0065",
+"question": "التفاعل المقابل : $\\ce{C3H7OH}$ → A + $\\ce{H2O}$ كل مما يأتى يُعبر عن المركب (A)، عدا أنه ..........",
+"explanation": "(A) هو البروبين $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ قاعدة ماركونيكوف تطبق عند إضافة HX وليس $\\ce{Br2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يمكن تحويله إلى مركب مشبع."
+},
+{
+"k": "ب",
+"t": "يتفاعل مع $\\ce{Br2}$ وينتج 1 ، 2- ثنائى بروموبروبان."
+},
+{
+"k": "ج",
+"t": "يتبع قاعدة ماركونيكوف عند التفاعل مع $\\ce{Br2}$"
+},
+{
+"k": "د",
+"t": "ليس له أيزومر مفتوح السلسلة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0066",
+"question": "تدخل الألكينات فى جميع التفاعلات الآتية، عدا ..........",
+"explanation": "تتفاعل الألكينات بالإضافة مثل الهلجنة والهدرجة والهيدرة الحفزية، ولا تتحلل مائيًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الهلجنة."
+},
+{
+"k": "ب",
+"t": "الهدرجة."
+},
+{
+"k": "ج",
+"t": "الهيدرة الحفزية."
+},
+{
+"k": "د",
+"t": "التحلل المائى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0067",
+"question": "كل مما يأتى من خواص الألكينات، عدا إنها ..........",
+"explanation": "الهيدرة الحفزية للألكينات تُكوِّن كحولات وليس أحماضًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزيل لون البروم المذاب فى $\\ce{CCl4}$"
+},
+{
+"k": "ب",
+"t": "تتفاعل مع الهيدروجين مكونة الألكانات المقابلة."
+},
+{
+"k": "ج",
+"t": "تحتوى على عنصرى الكربون و الهيدروجين فقط."
+},
+{
+"k": "د",
+"t": "تُكوِّن أحماض عضوية بالهيدرة الحفزية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0068",
+"question": "يمكن تحويل الألكينات إلى كحولات عن طريق ..........",
+"explanation": "عند الهيدرة الحفزية يلزم حمض الكبريتيك كعامل حفاز. وبالأكسدة بكاشف باير يتكون كحول ثنائى الهيدروكسيل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التحلل المائى بواسطة حمض $\\ce{H2SO4}$ المخفف فقط."
+},
+{
+"k": "ب",
+"t": "إضافة الماء فى وجود $\\ce{KOH(aq)}$ فقط."
+},
+{
+"k": "ج",
+"t": "التحلل المائى بواسطة حمض $\\ce{H2SO4}$ المخفف أو إضافة الماء فى وجود $\\ce{KOH(aq)}$"
+},
+{
+"k": "د",
+"t": "الأكسدة بواسطة $\\ce{KMnO4}$ فى وسط قلوى أو إضافة الماء فى وجود حمض $\\ce{H2SO4}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0069",
+"question": "أى تفاعلات الإيثين الآتية لا يعتبر عملية إضافة ؟",
+"explanation": "التفاعل مع الأكسجين احتراق وليس إضافة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل مع البروم."
+},
+{
+"k": "ب",
+"t": "التفاعل مع الهيدروجين."
+},
+{
+"k": "ج",
+"t": "التفاعل مع الأكسجين."
+},
+{
+"k": "د",
+"t": "التفاعل مع الماء."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0070",
+"question": "الهيدرة الحفزية لمركب 2- ميثيل بروبين فى وسط حامضى تعطى ..........",
+"explanation": "تبعًا لماركونيكوف يضاف $\\ce{OH}$ إلى ذرة الكربون الأقل هيدروجينًا :$\\ce{(CH3)2C}$=$\\ce{CH2}$ + $\\ce{H2O}$ → $\\ce{(CH3)3COH}$ = $\\ce{CH3COH(CH3)2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3(CH2)3OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3COH(CH3)2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH2OHCH(CH3)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3CHOHC2H5}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0071",
+"question": "الهيدرة الحفزية للهيدروكربون (X) تُكوِّن مركب صيغته الجزيئية $\\ce{C2H6O}$ ، وعند احتراق 14 g من المادة (X) فى الهواء الجوى احتراقًا تامًا تتكون مادتان. ما عدد جزيئات المادة الناتجة التى تستخدم فى تخفيف المحاليل المركزة ؟[C = 12 , H = 1]",
+"explanation": "(X) هو الإيثين، و 14 g منه = 0.5 molC₂H₄ + $\\ce{3O2}$ → $\\ce{2CO2}$ + $\\ce{2H2O}$ ، فيتكون 1 mol ماء. عدد جزيئات الماء = $6.02×10^{23}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$6.02×10^{23}$"
+},
+{
+"k": "ب",
+"t": "$12.04×10^{23}$"
+},
+{
+"k": "ج",
+"t": "$6.02×10^{22}$"
+},
+{
+"k": "د",
+"t": "$12.04×10^{22}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0072",
+"question": "أى مما يأتى يعبر عن خواص أحد الألكينات الآتية ؟",
+"explanation": "الإيثيلين يزيل لون البروم وهو ألكين متماثل ويتحول بالهيدرة الحفزية إلى الإيثانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 72,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "البروبلين : يزيل لون البروم ✓ ، ألكين متماثل ✗ ، يتحول بالهيدرة الحفزية إلى كحول ✗"
+},
+{
+"k": "ب",
+"t": "1- بيوتين : يزيل لون البروم ✗ ، ألكين متماثل ✗ ، يتحول بالهيدرة الحفزية إلى كحول ✓"
+},
+{
+"k": "ج",
+"t": "إيثيلين : يزيل لون البروم ✓ ، ألكين متماثل ✓ ، يتحول بالهيدرة الحفزية إلى كحول ✓"
+},
+{
+"k": "د",
+"t": "2- بيوتين : يزيل لون البروم ✗ ، ألكين متماثل ✓ ، يتحول بالهيدرة الحفزية إلى كحول ✗"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0073",
+"question": "ما العمليات الكيميائية اللازمة لتحويل أيزومر أبسط إثير أليفاتى إلى هيدروكربون كتلته الجزيئية أكبر من الكتلة الجزيئية للمكون الرئيسى للغاز الطبيعى بمقدار 14 g ؟[C = 12 , H = 1]",
+"explanation": "أيزومر أبسط إثير (ثنائى الميثيل) هو الإيثانول، والهيدروكربون المطلوب كتلته 16 + 14 = 30 أى الإيثان. الإيثانول + $\\ce{H2SO4}$ المركز ← كبريتات الإيثيل الهيدروجينية (إحلال). تتحلل حراريًا عند 180°C إلى الإيثين، ثم يضاف إليه $\\ce{H2}$ (إضافة).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 73,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "إحلال – تحلل مائى – إضافة."
+},
+{
+"k": "ب",
+"t": "تحلل مائى – إضافة – إحلال."
+},
+{
+"k": "ج",
+"t": "إحلال – تحلل حرارى – إضافة."
+},
+{
+"k": "د",
+"t": "تحلل حرارى – إضافة – إحلال."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0074",
+"question": "كاشف باير هو محلول برمنجنات البوتاسيوم فى وسط ..........",
+"explanation": "كاشف باير هو محلول برمنجنات البوتاسيوم فى وسط قلوى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 74,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "قلوى."
+},
+{
+"k": "ب",
+"t": "حامضى."
+},
+{
+"k": "ج",
+"t": "متعادل."
+},
+{
+"k": "د",
+"t": "كحولى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0075",
+"question": "أى مما يلى يُعبر عن أهمية كاشف باير ؟",
+"explanation": "يستخدم كاشف باير فى الكشف عن الرابطة المزدوجة فيزول لونه البنفسجى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 75,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكشف عن وجود رابطة مزدوجة."
+},
+{
+"k": "ب",
+"t": "عمليات الاختزال."
+},
+{
+"k": "ج",
+"t": "عمليات الأكسدة."
+},
+{
+"k": "د",
+"t": "الكشف عن الميثان."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0076",
+"question": "أى المركبات الآتية يزيل لون محلول برمنجنات البوتاسيوم فى وسط قلوى ؟",
+"explanation": "$\\ce{CH3CH}$=$\\ce{CHCH2CH3}$ ألكين فيزيل لون البرمنجنات، والباقى مركبات مشبعة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 76,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkenes/13.png",
+"figures": [
+"figs/ch/alkenes/13.png"
+]
+},
+{
+"id": "CH-L20-0077",
+"question": "معالجة الإيثين بواسطة برمنجنات البوتاسيوم فى محلول قلوى يعطى ..........",
+"explanation": "$\\ce{H2C}$=$\\ce{CH2}$ + $\\ce{H2O}$ + [O] → $\\ce{HOCH2}$–$\\ce{CH2OH}$ (الإيثيلين جليكول).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 77,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إيثانول."
+},
+{
+"k": "ب",
+"t": "إيثيلين جليكول."
+},
+{
+"k": "ج",
+"t": "حمض الأسيتيك."
+},
+{
+"k": "د",
+"t": "ماء وثانى أكسيد كربون."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0078",
+"question": "ما الكاشف المستخدم فى التمييز بين كل من المركبين (1) ، (2) المقابلين ؟",
+"explanation": "$\\ce{C7H16}$ ألكان مشبع والمركب (2) ألكين غير مشبع. كاشف باير يزول لونه مع المركب (2) فقط.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 78,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "غاز الكلور."
+},
+{
+"k": "ب",
+"t": "محلول فوق أكسيد الهيدروجين."
+},
+{
+"k": "ج",
+"t": "غاز الهيدروجين."
+},
+{
+"k": "د",
+"t": "تفاعل باير."
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/14.png",
+"figures": [
+"figs/ch/alkenes/14.png"
+]
+},
+{
+"id": "CH-L20-0079",
+"question": "كل مما يأتى يُعبر عن معالجة أوليفين بمحلول قلوى للمركب المستخدم كمادة مؤكسدة ومطهرة، ماعدا ..........",
+"explanation": "تفاعل الأوليفين مع $\\ce{KMnO4}$ القلوى أكسدة وإضافة تنكسر فيه الرابطة باى، وليس إحلالًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 79,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عملية أكسدة."
+},
+{
+"k": "ب",
+"t": "عملية إضافة."
+},
+{
+"k": "ج",
+"t": "كسر الرابطة باى."
+},
+{
+"k": "د",
+"t": "عملية إحلال."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0080",
+"question": "إضافة الإيثيلين جليكول إلى الماء يتسبب فى ..........",
+"explanation": "الإيثيلين جليكول يرفع درجة غليان الماء ويخفض درجة تجمده.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 80,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "رفع درجتى غليانه وتجمده."
+},
+{
+"k": "ب",
+"t": "خفض درجتى غليانه وتجمده."
+},
+{
+"k": "ج",
+"t": "رفع درجة غليانه وخفض درجة تجمده."
+},
+{
+"k": "د",
+"t": "خفض درجة غليانه ورفع درجة تجمده."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0081",
+"question": "من العبارات التالية :(1) : يمنع تكوين الشكل السداسى فى بللورات الثلج.(2) : ترتبط جزيئاته مع بعضها بروابط هيدروجينية.(3) : يتجمد عند درجة حرارة أقل من 0°C أى مما يلى يُعبر عن العبارات التى توضح الدور الذى يقوم به الإيثيلين جليكول عند ذوبانه فى الماء ؟",
+"explanation": "الإيثيلين جليكول يرتبط بروابط هيدروجينية فيمنع تكوين الشكل السداسى لبلورات الثلج. فيتجمد الماء عند درجة أقل من 0°C",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 81,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (3)",
+"options": [
+{
+"k": "أ",
+"t": "العبارة (1) ✓ ، العبارة (2) ✓ ، العبارة (3) ✓"
+},
+{
+"k": "ب",
+"t": "العبارة (1) ✗ ، العبارة (2) ✓ ، العبارة (3) ✗"
+},
+{
+"k": "ج",
+"t": "العبارة (1) ✗ ، العبارة (2) ✓ ، العبارة (3) ✓"
+},
+{
+"k": "د",
+"t": "العبارة (1) ✓ ، العبارة (2) ✗ ، العبارة (3) ✗"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L20-0082",
+"question": "أى مما يلى يُعبر عن أحد تفاعلات البروبين والمركب الناتج عنها ؟",
+"explanation": "البروبين + $\\ce{HCl}$ يعطى 2- كلوروبروبان (ماركونيكوف). مع البروم يعطى 1 ، 2- ثنائى بروموبروبان، ومع الماء يعطى 2- بروبانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 82,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المادة المضافة : البروم المذاب فى $\\ce{CCl4}$ ، المركب الناتج : 2- بروموبروبان"
+},
+{
+"k": "ب",
+"t": "المادة المضافة : محلول برمنجنات البوتاسيوم المحمض ، المركب الناتج : $\\ce{CH2OHCH2CH2OH}$"
+},
+{
+"k": "ج",
+"t": "المادة المضافة : كلوريد الهيدروجين ، المركب الناتج : 2- كلوروبروبان"
+},
+{
+"k": "د",
+"t": "المادة المضافة : بخار الماء ، المركب الناتج : $\\ce{CH3CH2CH2OH}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0083",
+"question": "ترتبط أعداد كبيرة من الجزىء (X) فى التفاعل (Y) لإنتاج سلسلة طويلة من الجزىء (Z). أى مما يلى يُعد صحيحًا ؟",
+"explanation": "المونومرات ترتبط بالإضافة لتكوين البوليمر.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 83,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : بوليمر ، (Y) : إضافة ، (Z) : مونومر."
+},
+{
+"k": "ب",
+"t": "(X) : مونومر ، (Y) : إضافة ، (Z) : بوليمر."
+},
+{
+"k": "ج",
+"t": "(X) : بوليمر ، (Y) : تكسير ، (Z) : مونومر."
+},
+{
+"k": "د",
+"t": "(X) : مونومر ، (Y) : تكسير ، (Z) : بوليمر."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0084",
+"question": "عند تسخين وفرة من غاز الإيثين عند درجة حرارة 400°C تحت ضغط مرتفع يتكون ..........",
+"explanation": "عند 400°C وضغط مرتفع يتبلمر الإيثين إلى البولى إيثيلين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 84,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كربون وهيدروجين."
+},
+{
+"k": "ب",
+"t": "بولى إيثيلين."
+},
+{
+"k": "ج",
+"t": "ميثان وهيدروجين."
+},
+{
+"k": "د",
+"t": "بيوتين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0085",
+"question": "أى مما يلى يُعد مشتركًا بين الإيثين والبولى إيثين ؟",
+"explanation": "البولى إيثين مشبع لا يحتوى على روابط π ، والمشترك هو روابط σ",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 85,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكتلة المولية."
+},
+{
+"k": "ب",
+"t": "وجود روابط من النوع π"
+},
+{
+"k": "ج",
+"t": "درجة الغليان."
+},
+{
+"k": "د",
+"t": "وجود روابط من النوع σ"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L20-0086",
+"question": "البوليمر المقابل يمكن إنتاجه من المونومر ..........",
+"explanation": "مونومر البوليمر –$\\ce{CF2}$–$\\ce{CFCl}$– هو $\\ce{CF2}$=$\\ce{CFCl}$ $\\ce{(CF2CClF)}$.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 86,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CF3CCl2F}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CF2CClF}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CF3CClHF}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CF2CF2}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkenes/15.png",
+"figures": [
+"figs/ch/alkenes/15.png"
+]
+},
+{
+"id": "CH-L20-0087",
+"question": "أى مما يلى يمثل البوليمر الناتج من بلمرة الفرد الثانى من الألكينات ؟",
+"explanation": "الفرد الثانى من الألكينات البروبين $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH3}$ بلمرته تعطى –$\\ce{[CH2}$–$\\ce{CH(CH3)]}$ₙ–",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 87,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkenes/16.png",
+"figures": [
+"figs/ch/alkenes/16.png"
+]
+},
+{
+"id": "CH-L20-0088",
+"question": "يتكون البوليمر –$\\ce{CH2CCl2CH2CCl2}$– من بلمرة المونومر ..........",
+"explanation": "وحدة البوليمر –$\\ce{CH2}$–$\\ce{CCl2}$– فالمونومر $\\ce{Cl2C}$=$\\ce{CH2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 88,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HC}$=$\\ce{CCl}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{ClHC}$=$\\ce{CClH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cl2C}$=$\\ce{CH2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{H2C}$=$\\ce{CClH}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0089",
+"question": "أى مما يأتى يُعبر عن البلمرة بالإضافة و البلمرة بالتكاثف ؟",
+"explanation": "البلمرة بالإضافة : مونومر به C=C ويتكون البوليمر فقط. البلمرة بالتكاثف : يتكون البوليمر وجزىء بسيط مثل الماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 89,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بالإضافة : جزيئات المونومر فيها تحتوى على رابطة C=C وهى تُكون البوليمر فقط ، بالتكاثف : جزيئات المونومر فيها تحتوى على رابطة C=C وهى تُكون البوليمر فقط"
+},
+{
+"k": "ب",
+"t": "بالإضافة : جزيئات المونومر فيها تحتوى على رابطة C=C وهى تُكون البوليمر فقط ، بالتكاثف : تتفاعل جزيئات المونومر فيها لتكوين بوليمر وجزىء بسيط"
+},
+{
+"k": "ج",
+"t": "بالإضافة : تتفاعل جزيئات المونومر فيها لتكوين بوليمر وجزىء بسيط ، بالتكاثف : جزيئات المونومر فيها تحتوى على رابطة C=C وهى تُكون البوليمر فقط"
+},
+{
+"k": "د",
+"t": "بالإضافة : تتفاعل جزيئات المونومر فيها لتكوين بوليمر وجزىء بسيط ، بالتكاثف : تتفاعل جزيئات المونومر فيها لتكوين بوليمر وجزىء بسيط"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0090",
+"question": "الشكل المقابل : يُعبر عن البوليمر الذى يتم تكوينه من الحمض $\\ce{CH2}$=$\\ce{CHCOOH}$ ما نوع التفاعل الذى أدى إلى تكوين هذا البوليمر ؟",
+"explanation": "البوليمر سلسلة كربونية مشبعة نتجت من فتح الرابطة الثنائية فى $\\ce{CH2}$=$\\ce{CHCOOH}$ ، فهو بلمرة بالإضافة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 90,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "بلمرة بالإضافة."
+},
+{
+"k": "ب",
+"t": "بلمرة بالتكاثف."
+},
+{
+"k": "ج",
+"t": "نزع ماء."
+},
+{
+"k": "د",
+"t": "استبدال."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/alkenes/17.png",
+"figures": [
+"figs/ch/alkenes/17.png"
+]
+},
+{
+"id": "CH-L20-0091",
+"question": "الشكل المقابل : يوضح مقطع من أحد البوليمرات. ما اسم المونومر المستخدم فى إنتاج هذا البوليمر ؟",
+"explanation": "وحدة البوليمر –$\\ce{CH2}$–$\\ce{CH(C6H5)}$– ومونومرها $\\ce{C6H5}$–$\\ce{CH}$=$\\ce{CH2}$ (ڤاينيل بنزين).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 91,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "إيثيل بنزين."
+},
+{
+"k": "ب",
+"t": "ڤاينيل إيثين."
+},
+{
+"k": "ج",
+"t": "ميثيل بنزين."
+},
+{
+"k": "د",
+"t": "ڤاينيل بنزين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/18.png",
+"figures": [
+"figs/ch/alkenes/18.png"
+]
+},
+{
+"id": "CH-L20-0092",
+"question": "البوليمر الموضح بالشكل المقابل كتلته المولية 10080 g/mol ما عدد وحدات المونومر المستخدمة فى تكوين مول واحد من هذا البوليمر ؟[C = 12 , H = 1]",
+"explanation": "المونومر الإيثين $\\ce{C2H4}$ كتلته 28 g/mol عدد الوحدات = 10080 ÷ 28 = 360",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 92,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "180"
+},
+{
+"k": "ب",
+"t": "360"
+},
+{
+"k": "ج",
+"t": "625"
+},
+{
+"k": "د",
+"t": "710"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkenes/19.png",
+"figures": [
+"figs/ch/alkenes/19.png"
+]
+},
+{
+"id": "CH-L20-0093",
+"question": "تفاعل فوق أكسيد الهيدروجين مع مونومر البوليمر المستخدم فى صناعة السجاد يعطى ..........",
+"explanation": "السجاد يصنع من البولى بروبلين ومونومره البروبين. البروبين مع $\\ce{H2O2}$ يعطى كحول ثنائى الهيدروكسيل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 93,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض عضوى."
+},
+{
+"k": "ب",
+"t": "كحول."
+},
+{
+"k": "ج",
+"t": "ألكان."
+},
+{
+"k": "د",
+"t": "إثير."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0094",
+"question": "كل مما يلى من خواص المونومر المستخدم فى صناعة عوازل الأرضيات، عدا ..........",
+"explanation": "عوازل الأرضيات من $\\ce{PVC}$ ومونومره كلوريد الڤاينيل $\\ce{CH2}$=$\\ce{CHCl}$ وهو ألكين يتأثر بمحلول $\\ce{H2O2}$ فالعبارة (ب) خاطئة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 94,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتفاعل مع $\\ce{HCl}$ حسب قاعدة ماركونيكوف."
+},
+{
+"k": "ب",
+"t": "لا يتأثر بمحلول $\\ce{H2O2}$"
+},
+{
+"k": "ج",
+"t": "يزيل لون البروم المذاب فى $\\ce{CCl4}$"
+},
+{
+"k": "د",
+"t": "يتفاعل مع الكلور مكونًا مركب 1 ، 1 ، 2- ثلاثى كلوروإيثان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L20-0095",
+"question": "الشكل المقابل : يوضح مقطع من جزىء بوليمر. ما المونومر المستخدم فى إنتاج هذا البوليمر بالإضافة ؟",
+"explanation": "الوحدة المتكررة –$\\ce{CH2}$–$\\ce{CHCl}$– ومونومرها $\\ce{CH2}$=$\\ce{CHCl}$ (كلوروإيثين).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 95,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 3- ثنائى كلورو -2- بيوتين."
+},
+{
+"k": "ب",
+"t": "كلوروإيثين."
+},
+{
+"k": "ج",
+"t": "2- كلوروإيثين."
+},
+{
+"k": "د",
+"t": "2 ، 3- ثنائى كلورو -2- بيوتين."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkenes/20.png",
+"figures": [
+"figs/ch/alkenes/20.png"
+]
+},
+{
+"id": "CH-L20-0096",
+"question": "ما المونومر المستخدم فى تحضير البوليمر الموضح بالشكل المقابل ؟",
+"explanation": "الوحدة المتكررة –$\\ce{CHCl}$–$\\ce{CH(CH3)}$– ومونومرها $\\ce{CHCl}$=$\\ce{CH}$–$\\ce{CH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 96,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CHCl}$=$\\ce{CH}$–$\\ce{CH3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH2}$=$\\ce{C(Cl)CH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{(CH3)2CHCl}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH2}$=$\\ce{CHCl}$"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/alkenes/21.png",
+"figures": [
+"figs/ch/alkenes/21.png"
+]
+},
+{
+"id": "CH-L20-0097",
+"question": "ينتج البوليمر المقابل من بلمرة المركب ..........",
+"explanation": "الوحدة المتكررة –$\\ce{CH2}$–$\\ce{CH(C3H7)}$– ومونومرها $\\ce{CH2}$=$\\ce{CH}$–$\\ce{C3H7}$ = $\\ce{C5H10}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 97,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C3H6}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C4H8}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C5H10}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/22.png",
+"figures": [
+"figs/ch/alkenes/22.png"
+]
+},
+{
+"id": "CH-L20-0098",
+"question": "المقطع المقابل : يمثل جزء من أحد البوليمرات.–$\\ce{CH2}$–$\\ce{CHCl}$–$\\ce{CH2}$–$\\ce{CHCl}$–أى مما يلى يُعبر عن اسم هذا البوليمر ؟",
+"explanation": "الوحدة –$\\ce{CH2}$–$\\ce{CHCl}$– من كلوريد الڤاينيل (كلوروإيثين)، فالبوليمر بولى (كلوروإيثين) = $\\ce{PVC}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 98,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بولى (2-كلوروبروبان) ✓ ، بولى (كلوروإيثين) ✓ ، $\\ce{PVC}$ ✓"
+},
+{
+"k": "ب",
+"t": "بولى (2-كلوروبروبان) ✗ ، بولى (كلوروإيثين) ✓ ، $\\ce{PVC}$ ✗"
+},
+{
+"k": "ج",
+"t": "بولى (2-كلوروبروبان) ✗ ، بولى (كلوروإيثين) ✓ ، $\\ce{PVC}$ ✓"
+},
+{
+"k": "د",
+"t": "بولى (2-كلوروبروبان) ✓ ، بولى (كلوروإيثين) ✗ ، $\\ce{PVC}$ ✓"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L20-0099",
+"question": "المركب الأعلى فى درجة الغليان فى خليط البوتاجاز ينتج من هدرجة أيزومرين من الألكينات. أى مما يلى يُعبر عن أحد هذين الأيزومرين ؟",
+"explanation": "البيوتان (الأعلى غليانًا فى البوتاجاز) ينتج من هدرجة 1- بيوتين أو 2- بيوتين.2- بيوتين متماثل وبلمرته تعطى –[CHR–CHR]ₙ– حيث R = $\\ce{CH3}$ و 1- بيوتين مع HX يعطى 2- هالوألكان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 99,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkenes/23.png",
+"figures": [
+"figs/ch/alkenes/23.png"
+]
+},
+{
+"id": "CH-L20-0100",
+"question": "من المخطط التالى : كحول درجة غليانه 78.4°C ← هيدروكربون (A) ← هيدروكربون مشبع (B)كلٍ مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "(A) الإيثين و (B) الإيثان. الإيثين قابل للبلمرة والإيثان غير قابل لها، فالعبارة (د) خاطئة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكينات (الأوليفينات)",
+"file": "./questions/chem/alkenes.json",
+"group": "بنك الدرس",
+"position": 100,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkenes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : يزيل لون البروم ، (B) : يحضر بالتقطير الجاف."
+},
+{
+"k": "ب",
+"t": "(A) : نشط كيميائيًا ، (B) : خامل كيميائيًا نسبيًا."
+},
+{
+"k": "ج",
+"t": "(A) : يتفاعل بالإضافة ، (B) : يتفاعل بالاستبدال."
+},
+{
+"k": "د",
+"t": "(A) : غير قابل للبلمرة ، (B) : قابل للبلمرة."
+}
+],
+"answer": "د"
+}
+]
+}

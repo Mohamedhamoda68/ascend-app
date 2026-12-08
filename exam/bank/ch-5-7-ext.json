@@ -1,0 +1,3498 @@
+{
+"lesson": "5-7",
+"title": "البنزين العطري",
+"chapter": 5,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/",
+"questions": [
+{
+"id": "CH-L23-0001",
+"question": "كل مما يأتى يعتبر صحيحًا بالنسبة للمركبات الأروماتية، عدا ..........",
+"explanation": "كل المركبات الأروماتية تحتوى على حلقة بنزين، فجميعها حلقية وليس بعضها.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لها روائح مميزة."
+},
+{
+"k": "ب",
+"t": "بعضها يتخذ شكل حلقى."
+},
+{
+"k": "ج",
+"t": "قد تكون أحادية الحلقة أو عديدة الحلقات."
+},
+{
+"k": "د",
+"t": "أبسطها هو مركب البنزين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0093",
+"question": "وضح الخطأ فى تسمية كل من المركبين التاليين، مع كتابة الاسم الصحيح لكل منهما تبعًا لنظام الأيوباك :(١) 1 ، 1-ثنائى ميثيل -2-فينيل إيثين.(٢) 1 ، 5-ثنائى هيدروكسى بنزين.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) الخطأ : نسب المركب إلى الإيثين رغم أن أطول سلسلة كربونية متصلة فيه بها 3 ذرات كربون. الاسم الصحيح : 2-ميثيل -1-فينيل -1-بروبين.(٢) الخطأ : ترقيم نقاط التفرع لا يمثل أقل مجموع ممكن لأرقام التفرعات. الاسم الصحيح : 1 ، 3-ثنائى هيدروكسى بنزين.",
+"answer_model": "(١) الخطأ : نسب المركب إلى الإيثين رغم أن أطول سلسلة كربونية متصلة فيه بها 3 ذرات كربون. الاسم الصحيح : 2-ميثيل -1-فينيل -1-بروبين.(٢) الخطأ : ترقيم نقاط التفرع لا يمثل أقل مجموع ممكن لأرقام التفرعات. الاسم الصحيح : 1 ، 3-ثنائى هيدروكسى بنزين."
+},
+{
+"id": "CH-L23-0002",
+"question": "أطوال الروابط بين ذرات الكربون تكون وسط بين الروابط الأحادية والمزدوجة، فى مركب ..........",
+"explanation": "الروابط الست بين ذرات الكربون فى البنزين متماثلة، وطولها وسط بين الأحادية والمزدوجة. أما البيوتين والبروباين فبها روابط أحادية ومزدوجة (أو ثلاثية) منفصلة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2-بيوتين."
+},
+{
+"k": "ب",
+"t": "بروباين."
+},
+{
+"k": "ج",
+"t": "1-بيوتين."
+},
+{
+"k": "د",
+"t": "بنزين عطرى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0094",
+"question": "ارسم الصيغة البنائية مع كتابة الصيغة الجزيئية لكل من :(١) 1 ، 3-ثنائى برومو بنزين.(٢) 1-إيثيل -3-ميثيل هكسان حلقى.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) حلقة بنزين بها ذرتا بروم فى الوضعين 1 ، 3 ، الصيغة الجزيئية : $\\ce{C6H4Br2}$\n(٢) حلقة هكسان مشبعة تحمل مجموعة إيثيل على الكربون 1 ومجموعة ميثيل على الكربون 3 ، الصيغة الجزيئية : $\\ce{C9H18}$",
+"answer_model": "(١) حلقة بنزين بها ذرتا بروم فى الوضعين 1 ، 3 ، الصيغة الجزيئية : $\\ce{C6H4Br2}$\n(٢) حلقة هكسان مشبعة تحمل مجموعة إيثيل على الكربون 1 ومجموعة ميثيل على الكربون 3 ، الصيغة الجزيئية : $\\ce{C9H18}$"
+},
+{
+"id": "CH-L23-0003",
+"question": "النسبة بين عدد روابط سيجما إلى عدد روابط باى فى البنزين العطرى، تساوى ..........",
+"explanation": "فى $\\ce{C6H6}$ : روابط σ = 6 (C–C) + 6 (C–H) = 12 ، روابط π = 3 النسبة = 12 : 3 = 4 : 1",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1/4"
+},
+{
+"k": "ب",
+"t": "1/2"
+},
+{
+"k": "ج",
+"t": "2/1"
+},
+{
+"k": "د",
+"t": "4/1"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0095",
+"question": "اكتب تسمية الأيوباك لكل مما يلى :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"type": "essay",
+"answer": "(١) 1-ميثيل -2-بنتيل بنتان حلقى.(٢) 1-كلورو -4-نيتروبنزين.",
+"figure": "figs/ch/benzene/21.png",
+"figures": [
+"figs/ch/benzene/22.png",
+"figs/ch/benzene/25.png",
+"figs/ch/benzene/21.png"
+],
+"answer_model": "(١) 1-ميثيل -2-بنتيل بنتان حلقى.(٢) 1-كلورو -4-نيتروبنزين."
+},
+{
+"id": "CH-L23-0004",
+"question": "يتفق النفثالين مع البنزين العطرى فى كل مما يلى، عدا ..........",
+"explanation": "النفثالين صلب والبنزين سائل، فيختلفان فى الحالة الفيزيائية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ارتفاع نسبة الكربون فيهما."
+},
+{
+"k": "ب",
+"t": "كلاهما من الهيدروكربونات."
+},
+{
+"k": "ج",
+"t": "الحالة الفيزيائية."
+},
+{
+"k": "د",
+"t": "كلاهما من المركبات العطرية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0096",
+"question": "اكتب تسمية الأيوباك لكل مما يلى :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"type": "essay",
+"answer": "(١) 2 ، 4-ثنائى برومو -1 ، 3 ، 5-ثلاثى كلوروبنزين.(٢) 1 ، 2-ثنائى فينيل إيثين.",
+"figure": "figs/ch/benzene/22.png",
+"answer_model": "(١) 2 ، 4-ثنائى برومو -1 ، 3 ، 5-ثلاثى كلوروبنزين.(٢) 1 ، 2-ثنائى فينيل إيثين."
+},
+{
+"id": "CH-L23-0005",
+"question": "ما تسمية الأيوباك للهيدروكربون المقابل ؟",
+"explanation": "أطول سلسلة 5 ذرات كربون (بنتان) ومجموعة الفينيل على ذرة الكربون رقم 2 الاسم : 2-فينيل بنتان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "2-سيكلوهكسيل بنتان."
+},
+{
+"k": "ب",
+"t": "2-فينيل بنتان."
+},
+{
+"k": "ج",
+"t": "3-سيكلوهكسيل بنتان."
+},
+{
+"k": "د",
+"t": "3-فينيل بنتان."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/benzene/01.png",
+"figures": [
+"figs/ch/benzene/01.png"
+]
+},
+{
+"id": "CH-L23-0097",
+"question": "الشكل المقابل يوضح الصيغة البنائية لمركب أروماتى :(١) اكتب تسمية الأيوباك لهذا المركب.(٢) ما عدد مولات $\\ce{H2}$ اللازمة لتحويل هذا المركب إلى ألكان حلقى ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 1 ، 2 ، 4-ثلاثى ميثيل بنزين.(٢) 3 mol",
+"figure": "figs/ch/benzene/23.png",
+"figures": [
+"figs/ch/benzene/23.png"
+],
+"answer_model": "(١) 1 ، 2 ، 4-ثلاثى ميثيل بنزين.(٢) 3 mol"
+},
+{
+"id": "CH-L23-0006",
+"question": "ما تسمية المركب المقابل طبقًا لنظام الأيوباك ؟",
+"explanation": "أطول سلسلة تمر بمجموعة الإيثيل : 5 ذرات كربون (بنتان). الترقيم من جهة الفينيل : فينيل على الكربون 2 وميثيل على الكربون 3 الاسم : 3-ميثيل -2-فينيل بنتان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "3 ، 5-ثنائى ميثيل ديكان."
+},
+{
+"k": "ب",
+"t": "2-إيثيل -3-ميثيل نونان."
+},
+{
+"k": "ج",
+"t": "2-إيثيل -3-فينيل بيوتان."
+},
+{
+"k": "د",
+"t": "3-ميثيل -2-فينيل بنتان."
+}
+],
+"answer": "د",
+"figure": "figs/ch/benzene/02.png",
+"figures": [
+"figs/ch/benzene/02.png"
+]
+},
+{
+"id": "CH-L23-0098",
+"question": "الشكل المقابل يوضح الصيغة البنائية لمركب أروماتى :(١) اكتب تسمية الأيوباك لهذا المركب.(٢) اكتب الصيغة الجزيئية لهذا المركب.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 1 ، 5-ثنائى إيثيل -2 ، 4-ثنائى ميثيل بنزين.(٢) $\\ce{C12H18}$",
+"figure": "figs/ch/benzene/24.png",
+"figures": [
+"figs/ch/benzene/24.png"
+],
+"answer_model": "(١) 1 ، 5-ثنائى إيثيل -2 ، 4-ثنائى ميثيل بنزين.(٢) $\\ce{C12H18}$"
+},
+{
+"id": "CH-L23-0007",
+"question": "ما تسمية المركب المقابل طبقًا لنظام الأيوباك ؟",
+"explanation": "السلسلة المستمرة 5 ذرات كربون تحمل مجموعتى فينيل على الكربون 1 والكربون 4 الاسم : 1 ، 4-ثنائى فينيل بنتان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 4-ثنائى فينيل بنتان."
+},
+{
+"k": "ب",
+"t": "ثنائى فينيل بنتان."
+},
+{
+"k": "ج",
+"t": "1 ، 3-ثنائى فينيل بيوتان."
+},
+{
+"k": "د",
+"t": "2 ، 3-ثنائى فينيل بيوتان."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/benzene/03.png",
+"figures": [
+"figs/ch/benzene/03.png"
+]
+},
+{
+"id": "CH-L23-0099",
+"question": "اكتب تسمية الأيوباك لكل مما يلى :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"type": "essay",
+"answer": "(١) ثنائى فينيل ميثان.(٢) 2-فينيل بيوتان.",
+"figure": "figs/ch/benzene/25.png",
+"answer_model": "(١) ثنائى فينيل ميثان.(٢) 2-فينيل بيوتان."
+},
+{
+"id": "CH-L23-0008",
+"question": "ما تسمية المركب المقابل طبقًا لنظام الأيوباك ؟",
+"explanation": "السلسلة من 3 ذرات كربون بها رابطة مزدوجة (بروبين) وتحمل مجموعتى فينيل على الطرفين. الاسم : 1 ، 3-ثنائى فينيل بروبين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 2-ثنائى فينيل بروبين."
+},
+{
+"k": "ب",
+"t": "1 ، 3-ثنائى فينيل بروبين."
+},
+{
+"k": "ج",
+"t": "1 ، 2-ثنائى فينيل بروبان."
+},
+{
+"k": "د",
+"t": "1 ، 3-ثنائى فينيل بروبان."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/benzene/04.png",
+"figures": [
+"figs/ch/benzene/04.png"
+]
+},
+{
+"id": "CH-L23-0100",
+"question": "يتفاعل الحديد مع غاز الكلور مكونًا المركب (X) ، بينما لا يستمر تفاعله مع الحمض المركز (Y) بسبب ظاهرة الخمول الكيميائى، اكتب المعادلة الرمزية الموزونة الدالة على تفاعل تحضير كل من :(١) محلول لونه أحمر دموى من المركب (X).(٢) مركب صيغته الكيميائية $\\ce{C7H5N3O6}$ باستخدام المركب (Y).",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) المركب (X) هو $\\ce{FeCl3}$ :$\\ce{FeCl3(aq)}$ + $\\ce{3NH4SCN(aq)}$ ⇌ $\\ce{Fe(SCN)3(aq)}$ + $\\ce{3NH4Cl(aq)}$\n(٢) المركب (Y) هو $\\ce{HNO3}$ :$\\ce{C6H5CH3}$ + $\\ce{3HNO3}$ → $\\ce{C6H2(CH3)(NO2)3}$ + $\\ce{3H2O}$ (conc $\\ce{H2SO4}$ ، Δ)",
+"answer_model": "(١) المركب (X) هو $\\ce{FeCl3}$ :$\\ce{FeCl3(aq)}$ + $\\ce{3NH4SCN(aq)}$ ⇌ $\\ce{Fe(SCN)3(aq)}$ + $\\ce{3NH4Cl(aq)}$\n(٢) المركب (Y) هو $\\ce{HNO3}$ :$\\ce{C6H5CH3}$ + $\\ce{3HNO3}$ → $\\ce{C6H2(CH3)(NO2)3}$ + $\\ce{3H2O}$ (conc $\\ce{H2SO4}$ ، Δ)"
+},
+{
+"id": "CH-L23-0009",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أقل مجموعة أرقام للتفرعات هى (1 ، 2 ، 4) : الكلور 1 ، البروم 2 ، النيترو 4 الاسم : 2-برومو -1-كلورو -4-نيتروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1-نيترو -3-برومو -4-كلوروبنزين."
+},
+{
+"k": "ب",
+"t": "2-برومو -1-كلورو -4-نيتروبنزين."
+},
+{
+"k": "ج",
+"t": "1-برومو -2-كلورو -5-نيتروبنزين."
+},
+{
+"k": "د",
+"t": "1-برومو -2-كلورو -4-نيتروبنزين."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/benzene/05.png",
+"figures": [
+"figs/ch/benzene/05.png"
+]
+},
+{
+"id": "CH-L23-0101",
+"question": "يمكن الحصول على المركب (X) من هدرجة البنزين العطرى :(١) لماذا يُعد المركب (X) مستقرًا ؟(٢) قارن بين المركب (X) و البنزين العطرى «من حيث : الصيغة العامة».",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) المركب (X) الهكسان الحلقى مستقر، لأن مقدار الزوايا بين الروابط فيه تقترب من 109.5° وبالتالى يكون التداخل بين الأوربيتالات الذرية قويًا مكونًا روابط سيجما (σ) القوية صعبة الكسر.(٢) الصيغة العامة : المركب (X) : Cₙ$\\ce{H2}$ₙ ، البنزين العطرى : CₙHₙ",
+"answer_model": "(١) المركب (X) الهكسان الحلقى مستقر، لأن مقدار الزوايا بين الروابط فيه تقترب من 109.5° وبالتالى يكون التداخل بين الأوربيتالات الذرية قويًا مكونًا روابط سيجما (σ) القوية صعبة الكسر.(٢) الصيغة العامة : المركب (X) : Cₙ$\\ce{H2}$ₙ ، البنزين العطرى : CₙHₙ"
+},
+{
+"id": "CH-L23-0010",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "الكلور على الكربون 1 ومجموعتا النيترو على 2 و 4 الاسم : 1-كلورو -2 ، 4-ثنائى نيتروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "4-كلورو -1 ، 3-ثنائى نيتروبنزين."
+},
+{
+"k": "ب",
+"t": "2 ، 4-ثنائى نيترو -1-كلوروبنزين."
+},
+{
+"k": "ج",
+"t": "1 ، 3-ثنائى نيترو -4-كلوروبنزين."
+},
+{
+"k": "د",
+"t": "1-كلورو -2 ، 4-ثنائى نيتروبنزين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/benzene/06.png",
+"figures": [
+"figs/ch/benzene/06.png"
+]
+},
+{
+"id": "CH-L23-0102",
+"question": "يحضر الهالوثان من الإيثان، بينما يحضر الجامكسان من البنزين العطرى :(١) وضح نوع التفاعل الحادث فى كل من الحالتين.(٢) قارن بين الهالوثان و الجامكسان «من حيث : عدد ذرات الكلور فى الجزىء الواحد».",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مقارنة بين حالتين والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) نوع تفاعل تحضير الهالوثان من الإيثان : استبدال. نوع تفاعل تحضير الجامكسان من البنزين : إضافة.(٢) عدد ذرات الكلور : الهالوثان ذرة واحدة ، الجامكسان 6 ذرات.",
+"answer_model": "(١) نوع تفاعل تحضير الهالوثان من الإيثان : استبدال. نوع تفاعل تحضير الجامكسان من البنزين : إضافة.(٢) عدد ذرات الكلور : الهالوثان ذرة واحدة ، الجامكسان 6 ذرات."
+},
+{
+"id": "CH-L23-0011",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أقل أرقام (1 ، 2 ، 4) تتحقق بترقيم النيترو 1 والميثيل 2 و 4 الاسم : 2 ، 4-ثنائى ميثيل -1-نيتروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 3-ثنائى ميثيل -4-نيتروبنزين."
+},
+{
+"k": "ب",
+"t": "1-نيترو -3 ، 4-ثنائى ميثيل بنزين."
+},
+{
+"k": "ج",
+"t": "2 ، 4-ثنائى ميثيل -1-نيتروبنزين."
+},
+{
+"k": "د",
+"t": "1-نيترو -4 ، 6-ثنائى ميثيل بنزين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/07.png",
+"figures": [
+"figs/ch/benzene/07.png"
+]
+},
+{
+"id": "CH-L23-0103",
+"question": "هلجنة البنزين العطرى بالاستبدال تُكون المركب (X) ، بينما هلجنته بالإضافة تُكون المركب $\\ce{(Y).(}$ ١) ما عدد مولات الهالوچين المستخدمة فى تكوين مول واحد من : (أ) المركب (X). (ب) المركب $\\ce{(Y).(}$ ٢) صنف كل من المركبين (X) ، (Y) بصفتهما من مشتقات الهيدروكربونات الهالوچينية.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "(١) (أ) 1 mol (ب) 3 mol\n(٢) المركب (X) : أروماتى ، المركب (Y) : أليفاتى.",
+"answer_model": "(١) (أ) 1 mol (ب) 3 mol\n(٢) المركب (X) : أروماتى ، المركب (Y) : أليفاتى."
+},
+{
+"id": "CH-L23-0012",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أقل أرقام للتفرعات (1 ، 2 ، 4) : الميثيل 1 ، الهيدروكسى 2 ، الكلور 4 الاسم : 4-كلورو -2-هيدروكسى -1-ميثيل بنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "3-كلورو -6-ميثيل فينول."
+},
+{
+"k": "ب",
+"t": "1-هيدروكسى -2-ميثيل -5-كلوروبنزين."
+},
+{
+"k": "ج",
+"t": "1-كلورو -4-ميثيل فينول."
+},
+{
+"k": "د",
+"t": "4-كلورو -2-هيدروكسى -1-ميثيل بنزين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/benzene/08.png",
+"figures": [
+"figs/ch/benzene/08.png"
+]
+},
+{
+"id": "CH-L23-0104",
+"question": "وضح بالمعادلات الرمزية كيفية استخدام البنزين العطرى فى تحضير مركبى أرثو ، بارا-نيتروكلوروبنزين.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ $\\ce{(FeCl3)2C6H5Cl}$ + $\\ce{2HNO3}$ → أرثو-نيتروكلوروبنزين + بارا-نيتروكلوروبنزين + $\\ce{2H2O}$ (conc $\\ce{H2SO4}$ ، Δ)",
+"answer_model": "$\\ce{C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ $\\ce{(FeCl3)2C6H5Cl}$ + $\\ce{2HNO3}$ → أرثو-نيتروكلوروبنزين + بارا-نيتروكلوروبنزين + $\\ce{2H2O}$ (conc $\\ce{H2SO4}$ ، Δ)"
+},
+{
+"id": "CH-L23-0013",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أقل أرقام (1 ، 2 ، 4) : الفلورو 1 ، النيترو 2 ، الإيثيل 4 ، وترتب أبجديًا. الاسم : 4-إيثيل -1-فلورو -2-نيتروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1-إيثيل -3-نيترو -4-فلوروبنزين."
+},
+{
+"k": "ب",
+"t": "1-فلورو -4-إيثيل -2-نيتروبنزين."
+},
+{
+"k": "ج",
+"t": "4-إيثيل -1-فلورو -2-نيتروبنزين."
+},
+{
+"k": "د",
+"t": "1-فلورو -2-نيترو -4-إيثيل بنزين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/09.png",
+"figures": [
+"figs/ch/benzene/09.png"
+]
+},
+{
+"id": "CH-L23-0105",
+"question": "وضح بالمعادلات الرمزية كيفية الحصول على الجامكسان من الفينول.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "(١) $\\ce{C6H5OH}$ + Zn → $\\ce{C6H6}$ + $\\ce{ZnO}$ (Δ ، اختزال)\n(٢) $\\ce{C6H6}$ + $\\ce{3Cl2}$ → $\\ce{C6H6Cl6}$ $\\ce{(UV)}$ (الجامكسان)",
+"answer_model": "(١) $\\ce{C6H5OH}$ + Zn → $\\ce{C6H6}$ + $\\ce{ZnO}$ (Δ ، اختزال)\n(٢) $\\ce{C6H6}$ + $\\ce{3Cl2}$ → $\\ce{C6H6Cl6}$ $\\ce{(UV)}$ (الجامكسان)"
+},
+{
+"id": "CH-L23-0014",
+"question": "المركب المقابل : من مشتقات البنزين ثنائية الاستبدال. أى مما يلى يُعبر عن تسمية هذا المركب ؟",
+"explanation": "مجموعتا الميثيل والنيترو فى الوضع ميتا (1 ، 3). الاسم : 3-نيتروطولوين أو 1-ميثيل -3-نيتروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "3-نيتروطولوين ، 3-ميثيل -1-نيتروطولوين."
+},
+{
+"k": "ب",
+"t": "بارا-نيتروطولوين ، 3-نيتروطولوين."
+},
+{
+"k": "ج",
+"t": "3-ميثيل نيتروطولوين ، ميتا-ميثيل نيتروبنزين."
+},
+{
+"k": "د",
+"t": "3-نيتروطولوين ، 1-ميثيل -3-نيتروبنزين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/benzene/10.png",
+"figures": [
+"figs/ch/benzene/10.png"
+]
+},
+{
+"id": "CH-L23-0106",
+"question": "وضح بالمعادلات الرمزية كيفية تحويل ألكان مستقيم السلسلة إلى ألكان حلقى.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، مسار المخطط فيه أكتر من تحويل",
+"type": "essay",
+"answer": "$\\ce{C6H14}$ → $\\ce{C6H6}$ + $\\ce{4H2}$ (Pt ، Δ$\\ce{)C6H6}$ + $\\ce{3H2}$ → $\\ce{C6H12}$ (Δ / P ، cat.)",
+"answer_model": "$\\ce{C6H14}$ → $\\ce{C6H6}$ + $\\ce{4H2}$ (Pt ، Δ$\\ce{)C6H6}$ + $\\ce{3H2}$ → $\\ce{C6H12}$ (Δ / P ، cat.)"
+},
+{
+"id": "CH-L23-0015",
+"question": "ما تسمية الأيوباك للمركب : ميتا-بروموطولوين ؟",
+"explanation": "ميتا تعنى الوضعين (1 ، 3)، والبرومو يسبق الميثيل أبجديًا فيأخذ الرقم 1 الاسم : 1-برومو -3-ميثيل بنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1-برومو -3-ميثيل بنزين."
+},
+{
+"k": "ب",
+"t": "1-ميثيل -3-بروموبنزين."
+},
+{
+"k": "ج",
+"t": "1-برومو -5-ميثيل بنزين."
+},
+{
+"k": "د",
+"t": "1-ميثيل -5-بروموبنزين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0107",
+"question": "من المواد الكيميائية الشهيرة TNT ، $\\ce{PVC}$ :(١) أى من هذين المركبين يُعد جزيئه عملاقًا ؟ مع التفسير.(٢) ارسم الصيغة البنائية لكل من : (أ) TNT (ب) $\\ce{PVC}$",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{PVC}$ ، لأنه يتكون من عدد كبير جدًا من المونومرات.(٢) (أ) TNT : حلقة بنزين بها مجموعة ميثيل وثلاث مجموعات نيترو فى المواضع 2 ، 4 ، 6(ب) $\\ce{PVC}$ : –$\\ce{[CH2}$–$\\ce{CHCl]}$ₙ–",
+"answer_model": "(١) $\\ce{PVC}$ ، لأنه يتكون من عدد كبير جدًا من المونومرات.(٢) (أ) TNT : حلقة بنزين بها مجموعة ميثيل وثلاث مجموعات نيترو فى المواضع 2 ، 4 ، 6(ب) $\\ce{PVC}$ : –$\\ce{[CH2}$–$\\ce{CHCl]}$ₙ–"
+},
+{
+"id": "CH-L23-0016",
+"question": "كل مما يلى يُعد تسميات صحيحة، عدا ..........",
+"explanation": "ثنائى الفينيل هو حلقتا بنزين مرتبطتان برابطة أحادية، أما النفثالين فحلقتان ملتحمتان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الطولوين يسمى ميثيل بنزين."
+},
+{
+"k": "ب",
+"t": "إيثيل بنزين يسمى فينيل إيثان."
+},
+{
+"k": "ج",
+"t": "النفثالين يسمى ثنائى فينيل."
+},
+{
+"k": "د",
+"t": "أرثو-كلوروطولوين يسمى 1-كلورو -2-ميثيل بنزين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0108",
+"question": "أعد ترتيب الخطوات التالية للحصول على مركب ميتا-كلورونيتروبنزين من كربيد الكالسيوم : بلمرة. ، نيترة. ، هلجنة. ، تحلل مائى.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_essay.json",
+"group": "أسئلة مقالية",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "تحلل مائى ← بلمرة ← نيترة ← هلجنة.",
+"answer_model": "تحلل مائى ← بلمرة ← نيترة ← هلجنة."
+},
+{
+"id": "CH-L23-0017",
+"question": "يمكن تحضير المركب المقابل، عن طريق ..........",
+"explanation": "المركب أرثو-كلورونيتروبنزين. الكلور يوجه إلى أرثو وبارا، فنكلور البنزين أولًا ثم ننيتر الناتج.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "كلورة البنزين ثم نيترة المركب الناتج."
+},
+{
+"k": "ب",
+"t": "نيترة البنزين ثم كلورة المركب الناتج."
+},
+{
+"k": "ج",
+"t": "تفاعل كلوروبنزين مع حمض النيتروز."
+},
+{
+"k": "د",
+"t": "تفاعل البنزين مع حمض النيتروز ثم كلورة الناتج."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/benzene/11.png",
+"figures": [
+"figs/ch/benzene/11.png"
+]
+},
+{
+"id": "CH-L23-0018",
+"question": "يتم تحويل البنزين إلى ميتا-كلورونيتروبنزين بعمليتى ..........",
+"explanation": "مجموعة النيترو توجه إلى ميتا، فننيتر البنزين أولًا ثم نهلجن الناتج.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هلجنة ثم نيترة."
+},
+{
+"k": "ب",
+"t": "استبدال ثم إضافة."
+},
+{
+"k": "ج",
+"t": "نيترة ثم هلجنة."
+},
+{
+"k": "د",
+"t": "إضافة ثم استبدال."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0019",
+"question": "عند كلورة مركب الكلوروبنزين يتكون ..........",
+"explanation": "الكلور يوجه إلى أرثو وبارا، فيتكون خليط من أرثو، بارا-ثنائى كلوروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أرثو-ثنائى كلوروبنزين."
+},
+{
+"k": "ب",
+"t": "خليط من أرثو، بارا-ثنائى كلوروبنزين."
+},
+{
+"k": "ج",
+"t": "ميتا-ثنائى كلوروبنزين."
+},
+{
+"k": "د",
+"t": "خليط من أرثو، بارا، ميتا-ثلاثى كلوروبنزين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0020",
+"question": "مركب حلقى (X) صيغته الجزيئية $\\ce{C7H8}$ ومركب حلقى مشبع (Y) صيغته الجزيئية $\\ce{C7H14}$\nما عدد الروابط سيجما فى كل من المركبين (X) ، (Y) ؟",
+"explanation": "(X) الطولوين : σ = 7 (C–C) + 8 (C–H) = $\\ce{15(Y)}$ ميثيل هكسان حلقى : σ = 7 (C–C) + 14 (C–H) = 21",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 10 روابط ، (Y) : 10 روابط."
+},
+{
+"k": "ب",
+"t": "(X) : 10 روابط ، (Y) : 11 رابطة."
+},
+{
+"k": "ج",
+"t": "(X) : 15 رابطة ، (Y) : 20 رابطة."
+},
+{
+"k": "د",
+"t": "(X) : 15 رابطة ، (Y) : 21 رابطة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0021",
+"question": "من الصيغ البنائية للمركبات التالية : ما الهيدروكربونات التى تعتبر أيزومرات ؟",
+"explanation": "(1) $\\ce{C7H8}$ ، (2) $\\ce{C6H6}$ ، (3) $\\ce{C7H8}$ ، (4) $\\ce{C7H8}$ المركبات (1) ، (3) ، (4) لها نفس الصيغة الجزيئية فهى أيزومرات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "المركبات (1) ، (2) ، (3)."
+},
+{
+"k": "ب",
+"t": "المركبات (2) ، (3) ، (4)."
+},
+{
+"k": "ج",
+"t": "المركبات (1) ، (3) ، (4)."
+},
+{
+"k": "د",
+"t": "المركبات (1) ، (2) ، (4)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/12.png",
+"figures": [
+"figs/ch/benzene/12.png"
+]
+},
+{
+"id": "CH-L23-0022",
+"question": "ما عدد الأيزومرات الأروماتية التى لها الصيغة الجزيئية $\\ce{C8H10}$ ؟",
+"explanation": "أيزومرات $\\ce{C8H10}$ الأروماتية : إيثيل بنزين وأرثو وميتا وبارا-ثنائى ميثيل بنزين، أى 4",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0023",
+"question": "ما عدد الأيزومرات الأروماتية التى لها الصيغة الجزيئية $\\ce{C6H4Br2}$ ؟",
+"explanation": "أيزومرات $\\ce{C6H4Br2}$ : أرثو وميتا وبارا، أى 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0024",
+"question": "أى مما يأتى يعتبر صحيحًا بالنسبة للبنزين العطرى ؟",
+"explanation": "الحلقة داخل الشكل السداسى تدل على أن إلكترونات الروابط π لا تتمركز عند ذرات كربون معينة. والبنزين يتفاعل بالإضافة والاستبدال، واستبدال ذرة H واحدة بالكلور يعطى مركبًا واحدًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لا يتغير فيها مواضع الرابطة π"
+},
+{
+"k": "ب",
+"t": "مركب غير مشبع يتفاعل بالإضافة فقط."
+},
+{
+"k": "ج",
+"t": "لا تتمركز إلكترونات الروابط π عند ذرات كربون معينة."
+},
+{
+"k": "د",
+"t": "عند استبدال ذرة هيدروچين فيه بذرة كلور فيمكنه تكوين 3 أيزومرات."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0025",
+"question": "قطران الفحم مصدر أساسى للمركبات ..........",
+"explanation": "المركبات الأروماتية تنتج من التقطير التجزيئى لقطران الفحم.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأروماتية."
+},
+{
+"k": "ب",
+"t": "الأليفاتية."
+},
+{
+"k": "ج",
+"t": "الحلقية المشبعة."
+},
+{
+"k": "د",
+"t": "الحلقية غير المتجانسة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0026",
+"question": "المذيب العضوى الذى درجة غليانه 80°C ويتم الحصول عليه من قطران الفحم ويستخدم فى إذابة الدهون هو ..........",
+"explanation": "البنزين العطرى مذيب درجة غليانه 80°C ويستخلص من قطران الفحم.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "البروبان."
+},
+{
+"k": "ب",
+"t": "البنزين العطرى."
+},
+{
+"k": "ج",
+"t": "الطولوين."
+},
+{
+"k": "د",
+"t": "1 ، 1 ، 1-ثلاثى كلوروإيثان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0027",
+"question": "من المخطط المقابل : فحم حجرى ← عملية (1) ← سائل أسود (A) ← عملية (2) ← سائل شفاف (B)\nأى مما يلى يُعبر عن كل من (1) ، (2) ، (A) ، (B) ؟",
+"explanation": "التقطير الإتلافى للفحم الحجرى يعطى قطران الفحم (سائل أسود). التقطير التجزيئى لقطران الفحم يعطى البنزين (أبسط هيدروكربون أروماتى).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) تقطير إتلافى ، (2) تقطير تجزيئى ، (A) قطران الفحم ، (B) فحم الكوك"
+},
+{
+"k": "ب",
+"t": "(1) تقطير تجزيئى ، (2) تقطير إتلافى ، (A) أبسط هيدروكربون أليفاتى ، (B) فحم الكوك"
+},
+{
+"k": "ج",
+"t": "(1) تقطير إتلافى ، (2) تقطير تجزيئى ، (A) قطران الفحم ، (B) أبسط هيدروكربون أروماتى"
+},
+{
+"k": "د",
+"t": "(1) تقطير تجزيئى ، (2) تقطير إتلافى ، (A) أبسط هيدروكربون أروماتى ، (B) قطران الفحم"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/13.png",
+"figures": [
+"figs/ch/benzene/13.png"
+]
+},
+{
+"id": "CH-L23-0028",
+"question": "المخطط التالى يوضح بعض التفاعلات الموزونة التى تتم فى الظروف المناسبة : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{CaO + 3 C -> CaC2 + CO}$ ، فالمركب (X) هو الكربون.$\\ce{CaC2 + 2 H2O -> C2H2 + Ca(OH)2}$ ، فالمركب (Y) هو الإيثاين.$\\ce{CH4 + H2O -> CO + 3 H2}$ ، فالمركب (Z) هو الميثان. البلمرة الثلاثية للإيثاين تعطى البنزين ذا الرائحة العطرية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) يمكن الحصول عليه من التسخين الشديد للمركب (Z) فى الهواء."
+},
+{
+"k": "ب",
+"t": "(Y) يمكن الحصول منه على مركب له رائحة عطرية."
+},
+{
+"k": "ج",
+"t": "(Z) يسخن عند 500°C مكونًا أسود الكربون."
+},
+{
+"k": "د",
+"t": "(Y) يحترق فى وفرة من غاز الأكسجين مكونًا (X)."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/benzene/14.png",
+"figures": [
+"figs/ch/benzene/14.png"
+]
+},
+{
+"id": "CH-L23-0029",
+"question": "ما الظروف المناسبة لإتمام العمليات الكيميائية المتتالية لتحويل هيدروكربون أليفاتى مشبع كتلته الجزيئية 16 g/mol إلى هيدروكربون مشبع كتلته الجزيئية 84 g/mol ؟[C = 12 , H = 1]",
+"explanation": "16 g/mol هو الميثان $\\ce{CH4}$ ، و 84 g/mol هو الهكسان الحلقى $\\ce{C6H12CH4}$ ← تسخين ثم تبريد ← $\\ce{C2H2}$ ← أنبوبة نيكل مسخنة ← $\\ce{C6H6}$ ← ضغط وحرارة وعوامل حفازة (هدرجة) ← $\\ce{C6H12}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تسخين ثم تبريد - أنبوبة نيكل مسخنة لدرجة الاحمرار - ضغط وحرارة وعوامل حفازة."
+},
+{
+"k": "ب",
+"t": "ضغط وحرارة وعوامل حفازة - تسخين ثم تبريد - أنبوبة نيكل مسخنة لدرجة الاحمرار."
+},
+{
+"k": "ج",
+"t": "أنبوبة نيكل مسخنة لدرجة الاحمرار - ضغط وحرارة وعوامل حفازة - تسخين ثم تبريد."
+},
+{
+"k": "د",
+"t": "ضغط وحرارة وعوامل حفازة - أنبوبة نيكل مسخنة لدرجة الاحمرار - تسخين ثم تبريد."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0030",
+"question": "الشكل المقابل : يمثل الهيكل الكربونى للألكان (X) وعند إعادة التشكيل المحفز لأيزومر المركب (X) مستقيم السلسلة يتكون المركب (Y). ما تسمية الأيوباك لكل من المركبين (X) ، (Y) على الترتيب ؟",
+"explanation": "أطول سلسلة فى الهيكل 6 ذرات كربون عليها مجموعتا ميثيل على الكربون 3 و 4 : (X) 3 ، 4-ثنائى ميثيل هكسان $\\ce{(C8H18)}$. أيزومره مستقيم السلسلة الأوكتان العادى، وإعادة تشكيله تعطى 1 ، 2-ثنائى ميثيل بنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 3 ، 4-ثنائى ميثيل هكسان / (Y) : 1 ، 2-ثنائى ميثيل بنزين."
+},
+{
+"k": "ب",
+"t": "(X) : 2-إيثيل -3-ميثيل بنتان / (Y) : 1 ، 2-ثنائى ميثيل بنزين."
+},
+{
+"k": "ج",
+"t": "(X) : 3 ، 4-ثنائى ميثيل هكسان / (Y) : ميثيل بنزين."
+},
+{
+"k": "د",
+"t": "(X) : 2-إيثيل -3-ميثيل بنتان / (Y) : ميثيل بنزين."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/benzene/15.png",
+"figures": [
+"figs/ch/benzene/15.png"
+]
+},
+{
+"id": "CH-L23-0031",
+"question": "ما ناتجى إعادة التشكيل المحفز لكل من الهبتان العادى والأوكتان العادى ؟",
+"explanation": "$\\ce{C7H16}$ → $\\ce{C6H5CH3}$ + $\\ce{4H2}$ (طولوين $\\ce{)C8H18}$ → $\\ce{C6H5C2H5}$ + $\\ce{4H2}$ (إيثيل بنزين)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الهبتان العادى : طولوين ، الأوكتان العادى : إيثيل بنزين"
+},
+{
+"k": "ب",
+"t": "الهبتان العادى : إيثيل بنزين ، الأوكتان العادى : طولوين"
+},
+{
+"k": "ج",
+"t": "الهبتان العادى : طولوين ، الأوكتان العادى : بنزين"
+},
+{
+"k": "د",
+"t": "الهبتان العادى : بنزين ، الأوكتان العادى : إيثيل بنزين"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0032",
+"question": "يمكن تحضير البنزين بالطرق الآتية، عدا ..........",
+"explanation": "البلمرة الثلاثية للإيثاين (وليس الإيثين) هى التى تعطى البنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الفينول : الاختزال."
+},
+{
+"k": "ب",
+"t": "حمض البنزويك : تعادل ثم تقطير جاف."
+},
+{
+"k": "ج",
+"t": "الهكسان العادى : إعادة التشكيل المحفزة."
+},
+{
+"k": "د",
+"t": "الإيثين : البلمرة الثلاثية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0033",
+"question": "عند البلمرة الثلاثية للغاز (X) يتكون المركب (Y)، الذى يعطى عند هدرجته المركب (Z). أى مما يلى يُعبر عن نوع التفاعلات الحادثة لتحويل المركب (X) إلى (Z) ؟",
+"explanation": "(X) الإيثاين ، (Y) البنزين ، (Z) الهكسان الحلقى. البلمرة الثلاثية تفاعل إضافة، والهدرجة تفاعل إضافة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحويل (X) إلى (Y) : إضافة ، تحويل (Y) إلى (Z) : استبدال"
+},
+{
+"k": "ب",
+"t": "تحويل (X) إلى (Y) : استبدال ، تحويل (Y) إلى (Z) : استبدال"
+},
+{
+"k": "ج",
+"t": "تحويل (X) إلى (Y) : استبدال ، تحويل (Y) إلى (Z) : إضافة"
+},
+{
+"k": "د",
+"t": "تحويل (X) إلى (Y) : إضافة ، تحويل (Y) إلى (Z) : إضافة"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0034",
+"question": "أى مما يلى يُعد سببًا لصعوبة تفاعل البنزين العطرى ؟",
+"explanation": "الإلكترونات الستة للروابط π فى البنزين لا تتمركز عند ذرات كربون معينة، مما يجعله ثابتًا صعب التفاعل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تركيبه الحلقى."
+},
+{
+"k": "ب",
+"t": "أن الحلقة تحتوى على 6 ذرات كربون."
+},
+{
+"k": "ج",
+"t": "عدم تمركز الإلكترونات الستة فيه عند ذرات كربون معينة."
+},
+{
+"k": "د",
+"t": "أن الحلقة تحتوى على 6 ذرات هيدروچين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0035",
+"question": "من المخطط التالى : الإيثاين ← بلمرة ثلاثية ← المركب (X) ← هدرجة حفزية ← المركب (Y)\nما وجه التشابه بين كل من المركبين (X) ، (Y) ؟",
+"explanation": "(X) البنزين و (Y) الهكسان الحلقى، وكلاهما مركب حلقى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل بالإضافة."
+},
+{
+"k": "ب",
+"t": "من المركبات الأروماتية."
+},
+{
+"k": "ج",
+"t": "الكتلة المولية."
+},
+{
+"k": "د",
+"t": "من المركبات الحلقية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0036",
+"question": "ما عدد مولات $\\ce{H2}$ اللازمة لتحويل مركب 3-فينيل بروبين إلى مركب مشبع ؟",
+"explanation": "$\\ce{C6H5}$–$\\ce{CH2}$–$\\ce{CH}$=$\\ce{CH2}$ : الحلقة تحتاج 3 mol $\\ce{H2}$ والرابطة المزدوجة 1 mol المجموع 4 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2 mol"
+},
+{
+"k": "ب",
+"t": "3 mol"
+},
+{
+"k": "ج",
+"t": "4 mol"
+},
+{
+"k": "د",
+"t": "5 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0037",
+"question": "كل مما يأتى يُعد صحيحًا بالنسبة للنفثالين، عدا ..........",
+"explanation": "النفثالين $\\ce{C10H8}$ به 5 روابط π فيحتاج 5 mol $\\ce{H2}$ ليتشبع وليس 4 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدروكربون غير مشبع."
+},
+{
+"k": "ب",
+"t": "كتلته المولية أقل من الكتلة المولية لثنائى الفينيل."
+},
+{
+"k": "ج",
+"t": "يحتوى الجزىء منه على 10 ذرات كربون."
+},
+{
+"k": "د",
+"t": "يتفاعل المول منه مع 4 mol هيدروچين لتكوين مركب مشبع."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0038",
+"question": "كل مما يلى يصف مركب ڤاينيل البنزين، عدا إنه ..........",
+"explanation": "ڤاينيل البنزين (الستايرين) يستخدم كمونومر فى البلمرة بالإضافة وليس بالتكاثف.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "من الهيدروكربونات."
+},
+{
+"k": "ب",
+"t": "يستخدم فى تفاعلات البلمرة بالتكاثف."
+},
+{
+"k": "ج",
+"t": "يمكن تحويله إلى مركب مشبع."
+},
+{
+"k": "د",
+"t": "يستخدم كمونومر فى تفاعلات البلمرة بالإضافة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0039",
+"question": "ما عدد ذرات الكلور فى الجزىء الواحد من الجامكسان ؟",
+"explanation": "الجامكسان $\\ce{C6H6Cl6}$ به 6 ذرات كلور.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0040",
+"question": "الهالوألكان الحلقى المستخدم كمبيد حشرى يُعرف باسم ..........",
+"explanation": "الجامكسان (سداسى كلوروهكسان حلقى) هالوألكان حلقى يستخدم كمبيد حشرى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 1 ، 1-ثلاثى كلوروإيثان."
+},
+{
+"k": "ب",
+"t": "الجامكسان."
+},
+{
+"k": "ج",
+"t": "كلوروهكسان حلقى."
+},
+{
+"k": "د",
+"t": "الهالوثان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0041",
+"question": "أى مما يلى يُعبر عن العملية (X) المناسبة لتحويل المركب (Y) إلى الناتج (Z) ؟",
+"explanation": "إضافة الكلور إلى البنزين فى وجود الأشعة فوق البنفسجية تعطى الجامكسان. أما التفلون فينتج بالبلمرة بالإضافة، والإيثين ينتج بنزع الماء من الإيثانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) تحلل مائى ، (Y) كبريتات إيثيل هيدروچينية ، (Z) إيثين"
+},
+{
+"k": "ب",
+"t": "(X) هيدرة ، (Y) إيثانول ، (Z) إيثين + ماء"
+},
+{
+"k": "ج",
+"t": "(X) بلمرة بالتكاثف ، (Y) رباعى فلوروإيثين ، (Z) تفلون"
+},
+{
+"k": "د",
+"t": "(X) إضافة ، (Y) بنزين عطرى ، (Z) جامكسان"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0042",
+"question": "يتفق مركبى البنزين العطرى والطولوين فى الصيغة العامة ..........",
+"explanation": "البنزين $\\ce{C6H6}$ والطولوين $\\ce{C7H8}$ كلاهما يتبع Cₙ$\\ce{H2}$ₙ₋₆",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Cₙ$\\ce{H2}$ₙ₋₆"
+},
+{
+"k": "ب",
+"t": "CₙHₙ₋₆"
+},
+{
+"k": "ج",
+"t": "Cₙ$\\ce{H2}$ₙ₋₂"
+},
+{
+"k": "د",
+"t": "Cₙ$\\ce{H2}$ₙ"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0043",
+"question": "ما عدد الروابط فى جزىء الطولوين ؟",
+"explanation": "الطولوين $\\ce{C6H5CH3}$ : σ = 7 (C–C) + 8 (C–H) = 15 ، π = 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(σ) : 6 ، (π) : 3"
+},
+{
+"k": "ب",
+"t": "(σ) : 9 ، (π) : 3"
+},
+{
+"k": "ج",
+"t": "(σ) : 9 ، (π) : 6"
+},
+{
+"k": "د",
+"t": "(σ) : 15 ، (π) : 3"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0044",
+"question": "(1) : ترتبط حلقة البنزين فيه بمجموعة ميثيل.(2) : ترتبط حلقة البنزين فيه بحلقة بنزين أخرى.(3) : يحتوى الجزىء منه على 3 روابط من النوع π فقط.(4) : يحتوى الجزىء منه على 8 ذرات هيدروچين. ما العبارة (العبارات) التى تُعبر عن وجه (أوجه) التشابه بين الطولوين و النفثالين ؟",
+"explanation": "الطولوين $\\ce{C7H8}$ والنفثالين $\\ce{C10H8}$ كلاهما به 8 ذرات هيدروچين. النفثالين حلقتان ملتحمتان وبه 5 روابط π",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) فقط."
+},
+{
+"k": "ب",
+"t": "(4) فقط."
+},
+{
+"k": "ج",
+"t": "(1) ، (2) فقط."
+},
+{
+"k": "د",
+"t": "(3) ، (4) فقط."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0045",
+"question": "يحضر مركب أمينوبنزين من البنزين على خطوتين، كما فى المخطط المقابل : ما المواد المستخدمة فى الخطوة (1) وما نوع التفاعل فى الخطوة (2) ؟",
+"explanation": "الخطوة (1) نيترة بخليط حمضى النيتريك والكبريتيك المركزين. الخطوة (2) تحويل –$\\ce{NO2}$ إلى –$\\ce{NH2}$ وهو اختزال.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "الخطوة (1) : conc $\\ce{HNO2}$ ، conc $\\ce{H2SO4}$ / الخطوة (2) : أكسدة"
+},
+{
+"k": "ب",
+"t": "الخطوة (1) : conc $\\ce{HNO2}$ ، conc $\\ce{H2SO4}$ / الخطوة (2) : اختزال"
+},
+{
+"k": "ج",
+"t": "الخطوة (1) : conc $\\ce{HNO3}$ ، conc $\\ce{H2SO4}$ / الخطوة (2) : أكسدة"
+},
+{
+"k": "د",
+"t": "الخطوة (1) : conc $\\ce{HNO3}$ ، conc $\\ce{H2SO4}$ / الخطوة (2) : اختزال"
+}
+],
+"answer": "د",
+"figure": "figs/ch/benzene/16.png",
+"figures": [
+"figs/ch/benzene/16.png"
+]
+},
+{
+"id": "CH-L23-0046",
+"question": "من المخطط المقابل : أى مما يلى يعبر عن النواتج الأساسية (X) ، (Y) ؟",
+"explanation": "البنزين لا يتفاعل مع البروم المذاب فى $\\ce{CCl4}$ ، فيبقى بنزينًا (X). وفى وجود $\\ce{FeBr3}$ يحدث استبدال ويتكون البروموبنزين (Y).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : بنزين ، (Y) : برومو بنزين"
+},
+{
+"k": "ب",
+"t": "(X) : سداسى بروموهكسان حلقى ، (Y) : بروميد الهيدروچين"
+},
+{
+"k": "ج",
+"t": "(X) : سداسى بروموهكسان حلقى ، (Y) : برومو بنزين"
+},
+{
+"k": "د",
+"t": "(X) : بنزين ، (Y) : بروميد الهيدروچين"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/benzene/17.png",
+"figures": [
+"figs/ch/benzene/17.png"
+]
+},
+{
+"id": "CH-L23-0047",
+"question": "أى المعادلات الآتية تعتبر تطبيقًا لتفاعل فريدل/كرافت ؟",
+"explanation": "تفاعل فريدل/كرافت : استبدال ذرة H فى حلقة البنزين بمجموعة ألكيل فى وجود $\\ce{AlCl3}$ اللامائى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H6}$ + $\\ce{C2H5Cl}$ → $\\ce{C6H5C2H5}$ + $\\ce{HCl}$ $\\ce{(AlCl3}$ anhydrous)"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H5OH}$ + $\\ce{HCl}$ → $\\ce{C2H5Cl}$ + $\\ce{H2O}$ $\\ce{(ZnCl2)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C6H5Cl}$ + $\\ce{CH3COCl}$ → $\\ce{C6H5COCH3}$ + $\\ce{Cl2}$ $\\ce{(AlCl3}$ anhydrous)"
+},
+{
+"k": "د",
+"t": "$\\ce{C2H5Br + KOH -> C2H5OH + KBr}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0048",
+"question": "عند تفاعل الطولوين مع X₂ فى وجود FeX₃ يتكون ..........",
+"explanation": "مجموعة الميثيل توجه إلى الموضعين أرثو وبارا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/benzene/18.png",
+"figures": [
+"figs/ch/benzene/18.png"
+]
+},
+{
+"id": "CH-L23-0049",
+"question": "يتفاعل البنزين مع ..........",
+"explanation": "البنزين يتفاعل مع حمض النيتريك (النيترة) ولا يتفاعل مع البروم المذاب فى $\\ce{CCl4}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "البروم المذاب فى $\\ce{CCl4}$"
+},
+{
+"k": "ب",
+"t": "حمض النيتريك."
+},
+{
+"k": "ج",
+"t": "الماء."
+},
+{
+"k": "د",
+"t": "الإيثانول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0050",
+"question": "ما خطوات تحضير حمض بارا-سلفونيك طولوين من الهكسان العادى ؟",
+"explanation": "الهكسان العادى ← إعادة تشكيل ← بنزين ← ألكلة ← طولوين ← سلفنة ← حمض بارا-سلفونيك طولوين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بلمرة ثلاثية ← سلفنة ← نيترة."
+},
+{
+"k": "ب",
+"t": "إعادة تشكيل ← ألكلة ← سلفنة."
+},
+{
+"k": "ج",
+"t": "بلمرة ثلاثية ← سلفنة ← ألكلة."
+},
+{
+"k": "د",
+"t": "إعادة تشكيل ← نيترة ← سلفنة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0051",
+"question": "يتفاعل الطولوين مع غاز الكلور فى وجود (X) كعامل حفاز لتكوين المركب (Y). أى مما يأتى يُعبر عن كل من (X) ، (Y) ؟",
+"explanation": "الحديد يتفاعل مع الكلور مكونًا $\\ce{FeCl3}$ الحفاز. الميثيل يوجه إلى أرثو وبارا فيتكون خليط من أرثو، بارا-كلوروطولوين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : $\\ce{FeCl2}$ ، (Y) : كلوروطولوين"
+},
+{
+"k": "ب",
+"t": "(X) : Fe ، (Y) : ميتا-كلوروطولوين"
+},
+{
+"k": "ج",
+"t": "(X) : $\\ce{FeCl3}$ ، (Y) : جامكسان"
+},
+{
+"k": "د",
+"t": "(X) : Fe ، (Y) : خليط من أرثو، بارا-كلوروطولوين"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0052",
+"question": "يتفاعل الطولوين مع حمض $\\ce{HNO3}$ المركز فى وجود حمض $\\ce{H2SO4}$ المركز مكونًا ..........",
+"explanation": "الميثيل يوجه إلى أرثو وبارا، فيتكون بارا-نيتروطولوين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بارا-نيتروطولوين."
+},
+{
+"k": "ب",
+"t": "ميتا-نيتروطولوين."
+},
+{
+"k": "ج",
+"t": "2 ، 3-ثنائى نيتروطولوين."
+},
+{
+"k": "د",
+"t": "4 ، 5-ثنائى نيتروطولوين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0053",
+"question": "يمكن تحويل البنزين إلى مركب TNT من خلال تفاعلين، هما ..........",
+"explanation": "ألكلة البنزين تعطى الطولوين، ثم نيترته تعطى TNT",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ألكلة ثم نيترة."
+},
+{
+"k": "ب",
+"t": "نيترة ثم ألكلة."
+},
+{
+"k": "ج",
+"t": "ألكلة ثم إضافة."
+},
+{
+"k": "د",
+"t": "إضافة ثم نيترة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0054",
+"question": "المركب 1-كلورو -2-ميثيل بنزين ينتج من ..........",
+"explanation": "ألكلة البنزين تعطى الطولوين، ثم هلجنته فى وجود الحديد تعطى أرثو-كلوروطولوين (1-كلورو -2-ميثيل بنزين).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اختزال الفينول ثم هلجنة الناتج."
+},
+{
+"k": "ب",
+"t": "ألكلة البنزين ثم هلجنة الناتج فى وجود الحديد."
+},
+{
+"k": "ج",
+"t": "اختزال الفينول ثم ألكلة الناتج."
+},
+{
+"k": "د",
+"t": "ألكلة الطولوين ثم هلجنة الناتج فى وجود الحديد."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0055",
+"question": "مشتق أروماتى (A) يحتوى على أكثر من رابطة (N – O). أى مما يلى يُعد غير صحيحًا بالنسبة لـ (A) ؟",
+"explanation": "(A) هو TNT ، وهو مادة صلبة وليس غازًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يمكن تحضيره من الطولوين."
+},
+{
+"k": "ب",
+"t": "يحتوى على وقوده الذاتى."
+},
+{
+"k": "ج",
+"t": "ينتج عن احتراقه غاز النيتروچين."
+},
+{
+"k": "د",
+"t": "يوجد فى الحالة الغازية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0056",
+"question": "أى مما يلى يُعبر عن كل من مركب وخليط وبوليمر ؟",
+"explanation": "TNT مركب، والغاز المائى $\\ce{(CO}$ + $\\ce{H2)}$ خليط، و $\\ce{PP}$ بوليمر.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مركب : البرونز ، خليط : غاز المستنقعات ، بوليمر : محلول فهلنج"
+},
+{
+"k": "ب",
+"t": "مركب : TNT ، خليط : الغاز المائى ، بوليمر : $\\ce{PP}$"
+},
+{
+"k": "ج",
+"t": "مركب : محلول فهلنج ، خليط : غاز المستنقعات ، بوليمر : البرونز"
+},
+{
+"k": "د",
+"t": "مركب : $\\ce{PP}$ ، خليط : الغاز المائى ، بوليمر : TNT"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0057",
+"question": "المخطط التالى يوضح خطوات تحويل البنزين إلى 2-برومو -1-ميثيل -4-نيتروبنزين : بنزين ← (1) ← (2) ← (3) ← (4) ← (5) ← (6)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) ألكلة بـ $\\ce{CH3Cl}$ / $\\ce{AlCl3}$ ← (2) طولوين ← (3) نيترة بـ $\\ce{HNO3}$ / $\\ce{H2SO4}$ ← (4) بارا-نيتروطولوين ← (5) هلجنة بـ $\\ce{Br2}$ / Fe ← (6) $\\ce{C7H6BrNO2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (6)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{CH3Cl}$ / $\\ce{AlCl3}$ ، (3) : $\\ce{HNO3}$ / $\\ce{H2SO4}$ ، (6) : $\\ce{C7H6BrNO2}$"
+},
+{
+"k": "ب",
+"t": "(2) : $\\ce{C6H5CH3}$ ، (4) : $\\ce{C7H8NO2}$ ، (5) : $\\ce{HBr}$ / Fe"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{CH3Cl}$ / $\\ce{AlCl3}$ ، (3) : $\\ce{Br2}$ / Fe ، (6) : $\\ce{C7H8BrNO3}$"
+},
+{
+"k": "د",
+"t": "(2) : $\\ce{C6H5NO2}$ ، (4) : $\\ce{CH3Cl}$ / $\\ce{AlCl3}$ ، (5) : $\\ce{C6H4BrNO2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0058",
+"question": "المخطط التالى يوضح بعض التفاعلات التى تجرى فى الظروف المناسبة : أى مما يلى يُعبر عن تسمية الأيوباك لكل من المركبين (X) ، (Y) ؟",
+"explanation": "(X) : الكلور يوجه إلى أرثو وبارا، فيتكون 1-كلورو -4-نيتروبنزين.(Y) : النيترو يوجه إلى ميتا، فيتكون 1-كلورو -3-نيتروبنزين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 1-كلورو -2-نيتروبنزين ، (Y) : 1-كلورو -4-نيتروبنزين."
+},
+{
+"k": "ب",
+"t": "(X) : ميتا-كلورونيتروبنزين ، (Y) : 1-كلورو -5-نيتروبنزين."
+},
+{
+"k": "ج",
+"t": "(X) : 1-كلورو -4-نيتروبنزين ، (Y) : 1-كلورو -3-نيتروبنزين."
+},
+{
+"k": "د",
+"t": "(X) : 4-نيترو -1-كلوروبنزين ، (Y) : بارا-كلورونيتروبنزين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/19.png",
+"figures": [
+"figs/ch/benzene/19.png"
+]
+},
+{
+"id": "CH-L23-0059",
+"question": "يستخدم حمض الكبريتيك فى الصناعات التالية، عدا ..........",
+"explanation": "حمض الكبريتيك لا يستخدم فى صناعة المواد الحافظة للأغذية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "صناعة إحدى بطاريات السيارات."
+},
+{
+"k": "ب",
+"t": "صناعة المواد الحافظة للأغذية."
+},
+{
+"k": "ج",
+"t": "صناعة المنظفات الصناعية."
+},
+{
+"k": "د",
+"t": "الكشف عن كاتيون الباريوم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0060",
+"question": "الشكل المقابل : يوضح الصيغة البنائية لأحد المركبات. كل مما يلى يعبر عن هذا المركب، عدا ..........",
+"explanation": "المنظف يحضر بسلفنة الألكيل بنزين ثم التعادل مع $\\ce{NaOH}$ ، وليس تعادل ثم سلفنة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "يذوب فى الماء."
+},
+{
+"k": "ب",
+"t": "ملح صوديومى."
+},
+{
+"k": "ج",
+"t": "به مجموعة متأينة."
+},
+{
+"k": "د",
+"t": "يتكون من عملية تعادل ثم سلفنة."
+}
+],
+"answer": "د",
+"figure": "figs/ch/benzene/20.png",
+"figures": [
+"figs/ch/benzene/20.png"
+]
+}
+]
+}

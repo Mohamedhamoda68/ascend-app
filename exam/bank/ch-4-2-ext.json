@@ -1,0 +1,2094 @@
+{
+"lesson": "4-2",
+"title": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"chapter": 4,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/",
+"questions": [
+{
+"id": "CH-L13-0001",
+"question": "خلية أولية تستخدم في سماعات الأذن. أي العبارات الآتية تُعد غير صحيحة بالنسبة للخلية ؟",
+"explanation": "خلية الزئبق : $\\ce{Zn + HgO -> ZnO + Hg}$ الزئبق (Hg) ليس عنصرًا انتقاليًا ، فالعامل المؤكسد $\\ce{HgO}$ ليس عنصرًا انتقاليًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أحد نواتج تفاعلها عنصر غير انتقالي."
+},
+{
+"k": "ب",
+"t": "العامل المؤكسد عنصر انتقالي."
+},
+{
+"k": "ج",
+"t": "يحدث فيها أكسدة واختزال تلقائي."
+},
+{
+"k": "د",
+"t": "لا يحدث تغير في تركيز الإلكتروليت."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0069",
+"question": "خلية الزئبق من الخلايا الأولية :(١) لماذا توصف خلية الزئبق بأنها خلية قلوية ؟(٢) لماذا يكون الخارصين المستخدم في أنود هذه الخلية على هيئة مسحوق ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) لأن الإلكتروليت المستخدم فيها $\\ce{(KOH)}$ قلوي.(٢) لزيادة مساحة سطحه المعرض للتفاعل وبالتالي زيادة معدل التفاعل الحادث.",
+"answer_model": "(١) لأن الإلكتروليت المستخدم فيها $\\ce{(KOH)}$ قلوي.(٢) لزيادة مساحة سطحه المعرض للتفاعل وبالتالي زيادة معدل التفاعل الحادث."
+},
+{
+"id": "CH-L13-0002",
+"question": "في خلية الزئبق كل مما يأتي يُعد صحيحًا ، ماعدا ..........",
+"explanation": "خلية الزئبق خلية أولية لا يمكن إعادة شحنها. فلا يمكنها تخزين الطاقة الكهربية في صورة طاقة كيميائية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لا يحدث اختزال لأكسجين الكاثود."
+},
+{
+"k": "ب",
+"t": "الإلكتروليت المستخدم $\\ce{KOH}$"
+},
+{
+"k": "ج",
+"t": "معادلة التفاعل : $\\ce{Zn + Hg^{2+} -> Zn^{2+} + Hg}$"
+},
+{
+"k": "د",
+"t": "يمكنها إعادة تخزين الطاقة الكهربية في صورة طاقة كيميائية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L13-0070",
+"question": "من الشكل المقابل ، اكتب التفاعل الحادث عند :(١) القطب (X) عند تفريغ شحنة البطارية.(٢) القطب (Y) عند إعادة شحن البطارية.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) عند تفريغ شحنة البطارية يقوم القطب (X) بدور الكاثود :$\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) القطب (Y) في البطارية المشحونة يمثل قطب الرصاص الذي تحدث له عملية أكسدة ، وعند إعادة شحن البطارية تنعكس عملية الأكسدة إلى عملية اختزال :$\\ce{PbSO4(s) + 2 e^{-} -> Pb(s) + SO4^{2-}(aq)}$",
+"figure": "figs/ch/galvanic_applications/07.png",
+"figures": [
+"figs/ch/galvanic_applications/07.png"
+],
+"answer_model": "(١) عند تفريغ شحنة البطارية يقوم القطب (X) بدور الكاثود :$\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) القطب (Y) في البطارية المشحونة يمثل قطب الرصاص الذي تحدث له عملية أكسدة ، وعند إعادة شحن البطارية تنعكس عملية الأكسدة إلى عملية اختزال :$\\ce{PbSO4(s) + 2 e^{-} -> Pb(s) + SO4^{2-}(aq)}$"
+},
+{
+"id": "CH-L13-0003",
+"question": "أي مما يلي يحدث في خلية الزئبق عند تشغيلها ؟",
+"explanation": "$\\ce{Zn -> Zn^{2+} + 2 e^{-}}$ فتفقد كل ذرة خارصين إلكترونين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تفقد كل ذرة خارصين إلكترونين."
+},
+{
+"k": "ب",
+"t": "يفقد كل أيون خارصين إلكترونين."
+},
+{
+"k": "ج",
+"t": "تكتسب كل ذرة زئبق إلكترون."
+},
+{
+"k": "د",
+"t": "يكتسب كل أيون زئبق إلكترون."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0071",
+"question": "الشكل التالي يُعبر عن أحد التفاعلات الحادثة في مركم الرصاص :(١) اكتب المعادلة الرمزية المعبرة عن التفاعل الحادث.(٢) هل التفاعل الحادث يتم عند الكاثود أم الأنود ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) يتم عند الكاثود ، لأنه تفاعل اختزال يتم فيه اكتساب الإلكترونات.",
+"figure": "figs/ch/galvanic_applications/08.png",
+"figures": [
+"figs/ch/galvanic_applications/08.png"
+],
+"answer_model": "(١) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) يتم عند الكاثود ، لأنه تفاعل اختزال يتم فيه اكتساب الإلكترونات."
+},
+{
+"id": "CH-L13-0004",
+"question": "يتم التفاعلين التاليين في إحدى الخلايا الجلفانية :Zn(s) + $\\ce{2OH^{-}(aq)}$ → $\\ce{ZnO(s)}$ + $\\ce{H2O(l)}$ + 2e⁻ E° = X $\\ce{VHgO(s)}$ + $\\ce{H2O(l)}$ + 2e⁻ → Hg(l) + $\\ce{2OH^{-}(aq)}$ E° = + 0.0977 V أي مما يلي يُعبر عن قيمة (X) ، وما نوع هذه الخلية الجلفانية ؟",
+"explanation": "emf لخلية الزئبق = 1.35 VX + 0.0977 = 1.35 ومنها X = 1.2523 V الخلية أولية لا يمكن إعادة شحنها.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.1323 V / خلية أولية."
+},
+{
+"k": "ب",
+"t": "1.1323 V / خلية ثانوية."
+},
+{
+"k": "ج",
+"t": "1.2523 V / خلية أولية."
+},
+{
+"k": "د",
+"t": "1.2523 V / خلية ثانوية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0072",
+"question": "استخدم 75 mL من محلول هيدروكسيد الصوديوم تركيزه 0.2 M فى معايرة عينة حجمها 1.5 mL من إلكتروليت المركم الرصاصى المشحون :(١) احسب تركيز هذا الإلكتروليت.(٢) هل يكون تركيز الإلكتروليت أكبر فى المركم المشحون أم فى المركم غير المشحون ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{2NaOH}$ + $\\ce{H2SO4}$ → $\\ce{Na2SO4}$ + 2H₂O(M_b × V_b) ÷ n_b = (M_a × V_a) ÷ n_a(0.2 × 75) ÷ 2 = (M_a × 1.5) ÷ 1 تركيز الإلكتروليت M_a = (0.2 × 75) ÷ (1.5 × 2) = 5 M\n(٢) يكون تركيز الإلكتروليت أكبر في المركم المشحون ، لأن طول مدة استعمال البطارية يؤدي إلى تخفيف الإلكتروليت بالماء الناتج من تفاعلات التفريغ.",
+"answer_model": "(١) $\\ce{2NaOH}$ + $\\ce{H2SO4}$ → $\\ce{Na2SO4}$ + 2H₂O(M_b × V_b) ÷ n_b = (M_a × V_a) ÷ n_a(0.2 × 75) ÷ 2 = (M_a × 1.5) ÷ 1 تركيز الإلكتروليت M_a = (0.2 × 75) ÷ (1.5 × 2) = 5 M\n(٢) يكون تركيز الإلكتروليت أكبر في المركم المشحون ، لأن طول مدة استعمال البطارية يؤدي إلى تخفيف الإلكتروليت بالماء الناتج من تفاعلات التفريغ."
+},
+{
+"id": "CH-L13-0005",
+"question": "من العبارات التالية :(1) : مناسبة للاستخدام في الأجهزة التي تعمل بجهد كهربي صغير.(2) : الأنود من الخارصين والكاثود من أكسيد الزئبق $\\ce{(II).(3)}$ : الإلكتروليت عبارة عن عجينة من $\\ce{KO2}$ ، $\\ce{Zn(OH)2}$\n(4) : تفاعل الأنود : $\\ce{Zn + H2O -> ZnO + 2 OH^{-} + 2 e^{-}}$ أي مما يلي يُعبر عن خلية الزئبق ؟",
+"explanation": "العبارتان (1) ، (2) صحيحتان. الإلكتروليت (3) عجينة من $\\ce{KOH}$ وليس $\\ce{KO2}$ ، وتفاعل الأنود (4) غير موزون.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) ، (2)."
+},
+{
+"k": "ب",
+"t": "(2) ، (3)."
+},
+{
+"k": "ج",
+"t": "(3) ، (4)."
+},
+{
+"k": "د",
+"t": "(2) ، (4)."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0073",
+"question": "وضح مع كتابة معادلة التفاعل الحادث نوع الأيونات التى يتم :(١) إنتاجها عند الكاثود فى خلية الوقود.(٢) استهلاكها عند الكاثود فى مركم الرصاص.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{O2(g)}$ + 2H₂O(v) + 4e⁻ → $\\ce{4OH^{-}(aq)}$ يتم إنتاج أيونات الهيدروكسيد السالبة عند الكاثود.(٢) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$ يتم استهلاك أيونات الهيدروجين الموجبة وأيونات $\\ce{SO4^{2-}}$ عند الكاثود.",
+"answer_model": "(١) $\\ce{O2(g)}$ + 2H₂O(v) + 4e⁻ → $\\ce{4OH^{-}(aq)}$ يتم إنتاج أيونات الهيدروكسيد السالبة عند الكاثود.(٢) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$ يتم استهلاك أيونات الهيدروجين الموجبة وأيونات $\\ce{SO4^{2-}}$ عند الكاثود."
+},
+{
+"id": "CH-L13-0006",
+"question": "أي الأشكال البيانية التالية يُعبر عن إحدى خواص الخلية الجافة ؟",
+"explanation": "الخلية الجافة يظل جهدها ثابتًا تقريبًا ثم ينخفض فجأة عند نفاد المواد المتفاعلة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/galvanic_applications/01.png",
+"figures": [
+"figs/ch/galvanic_applications/01.png"
+]
+},
+{
+"id": "CH-L13-0074",
+"question": "تنتقل أيونات الليثيوم عبر المحلول الإلكتروليتى لبطارية أيون الليثيوم باتجاه القطب الموجب فى الحالة (X) ، وينعكس مسارها فى الحالة (Y) :(١) اكتب المعادلة الرمزية المعبرة عن التفاعل الحادث فى الحالة (X).(٢) هل الحالة (Y) تمثل عملية شحن أم تفريغ ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$\n(٢) عملية شحن ، لأن حركة $\\ce{Li^{+}}$ باتجاه المهبط الكاثود (–) تعني حدوث تفاعل أكسدة واختزال غير تلقائي.",
+"answer_model": "(١) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$\n(٢) عملية شحن ، لأن حركة $\\ce{Li^{+}}$ باتجاه المهبط الكاثود (–) تعني حدوث تفاعل أكسدة واختزال غير تلقائي."
+},
+{
+"id": "CH-L13-0007",
+"question": "الشكل البياني التالي : يُعبر عما يحدث لجهود أربع خلايا جلفانية بمرور الوقت على تفريغها : ما المنحنى الذي يُعبر عن خلية الزئبق ؟",
+"explanation": "خلية الزئبق جهدها ثابت تقريبًا (1.35 V) ولمدة طويلة قبل أن ينخفض فجأة. هذا يمثل المنحنى (Z).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(W)."
+},
+{
+"k": "ب",
+"t": "(X)."
+},
+{
+"k": "ج",
+"t": "(Y)."
+},
+{
+"k": "د",
+"t": "(Z)."
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_applications/02.png",
+"figures": [
+"figs/ch/galvanic_applications/02.png"
+]
+},
+{
+"id": "CH-L13-0075",
+"question": "الشكل المقابل يوضح تركيب بطارية أيون الليثيوم :(١) هل الجهاز (X) يمثل جهاز موبايل أم مصدر للتيار الكهربى ؟ مع التفسير.(٢) اكتب معادلة التفاعل الحادث فى هذه الحالة.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) الجهاز (X) يمثل موبايل ، لأن أيونات $\\ce{Li^{+}}$ تنتقل من قطب $\\ce{LiC6}$ باتجاه قطب $\\ce{LiCoO2}$ عند تفريغ البطارية.(٢) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$",
+"figure": "figs/ch/galvanic_applications/09.png",
+"figures": [
+"figs/ch/galvanic_applications/09.png"
+],
+"answer_model": "(١) الجهاز (X) يمثل موبايل ، لأن أيونات $\\ce{Li^{+}}$ تنتقل من قطب $\\ce{LiC6}$ باتجاه قطب $\\ce{LiCoO2}$ عند تفريغ البطارية.(٢) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$"
+},
+{
+"id": "CH-L13-0008",
+"question": "أي العبارات التالية تُعبر عن خلية الوقود ؟",
+"explanation": "خلية الوقود تتفاعل فيها $\\ce{H2}$ و $\\ce{O2}$ وينتج طاقة كهربية وماء. وهي ليست خلية أولية ولا ثانوية لأنها لا تختزن الطاقة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "خلية أولية تختزن الطاقة الكهربية."
+},
+{
+"k": "ب",
+"t": "الإلكتروليت فيها هو حمض الكبريتيك."
+},
+{
+"k": "ج",
+"t": "ينتج عنها طاقة كهربية وماء."
+},
+{
+"k": "د",
+"t": "خلية ثانوية تزود بالوقود الخارجي."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0009",
+"question": "تتم عملية الاختزال في خلية الوقود ، لمادة ..........",
+"explanation": "عند الكاثود يختزل $\\ce{O2}$ :$\\ce{O2}$ + $\\ce{2H2O}$ + 4e⁻ → $\\ce{4OH^{-}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{H2O(l)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{OH^{-}(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{O2(g)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L13-0010",
+"question": "أي مما يلي يحدث في خلية الوقود ؟",
+"explanation": "في خلية الوقود تنتقل أيونات $\\ce{H^{+}}$ من الأنود إلى الكاثود خلال الإلكتروليت. الإلكترونات تنتقل خلال الدائرة الخارجية من الأنود إلى الكاثود.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تنتقل أيونات $\\ce{OH^{-}}$ من الأنود إلى الكاثود خلال الإلكتروليت."
+},
+{
+"k": "ب",
+"t": "تنتقل أيونات $\\ce{H^{+}}$ من الأنود إلى الكاثود خلال الإلكتروليت."
+},
+{
+"k": "ج",
+"t": "تنتقل الإلكترونات من الكاثود إلى الأنود أثناء عملية الشحن."
+},
+{
+"k": "د",
+"t": "تنتقل الإلكترونات من الكاثود إلى الأنود أثناء عملية التفريغ."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0011",
+"question": "خلية لا تختزن الطاقة وعملها يتطلب الإمداد المستمر بالوقود. أي مما يأتي يُعبر عن هذه الخلية ؟",
+"explanation": "(أ) معادلة غير موزونة $\\ce{(O2}$ + 4e⁻ → $\\ce{2O^{2-}).(}$ ب) $\\ce{KOH}$ إلكتروليت مائي وليس لامائي.(د) الهيدروجين يصلح كوقود لإطلاق الصواريخ. فتكون (ج) الصحيحة : تعمل الخلية عند درجة حرارة عالية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يحدث بها التفاعل : $\\ce{O2 + 2 e^{-} -> 2 O^{2-}}$"
+},
+{
+"k": "ب",
+"t": "الإلكتروليت المستخدم فيها $\\ce{(KOH)}$ لامائي."
+},
+{
+"k": "ج",
+"t": "تعمل عند درجة حرارة عالية."
+},
+{
+"k": "د",
+"t": "الوقود المستخدم فيها لا يصلح كوقود إطلاق الصواريخ."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0012",
+"question": "خلية وقود تستهلك 1500 L من غاز الهيدروجين (at STP). ما حجم و اسم الغاز الآخر اللازم لاستهلاك كل الهيدروجين في نفس الظروف من الضغط ودرجة الحرارة ؟",
+"explanation": "$\\ce{2H2}$ + $\\ce{O2}$ → $\\ce{2H2O2}$ × 22.4 L من $\\ce{H2}$ تتفاعل مع 22.4 L من $\\ce{O2}$ حجم الأكسجين = (22.4 × 1500) ÷ (2 × 22.4) = 750 L",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "1500 L من غاز الأكسجين."
+},
+{
+"k": "ب",
+"t": "1500 L من غاز الكلور."
+},
+{
+"k": "ج",
+"t": "750 L من غاز الأكسجين."
+},
+{
+"k": "د",
+"t": "750 L من غاز الكلور."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0013",
+"question": "في الخلية الجلفانية الأولية الموضحة بالشكل المقابل : ماذا يحدث لقيمة pH حول القطبين بمرور الوقت ؟",
+"explanation": "الأنود : $\\ce{H2 + 2 OH^{-} -> 2 H2O + 2 e^{-}}$ فتستهلك $\\ce{OH^{-}}$ وتقل pH. الكاثود : $\\ce{O2 + 2 H2O + 4 e^{-} -> 4 OH^{-}}$ فتتكون $\\ce{OH^{-}}$ وتزداد pH.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "تزداد pH حول الأنود وتقل حول الكاثود."
+},
+{
+"k": "ب",
+"t": "تزداد pH حول كل من القطبين."
+},
+{
+"k": "ج",
+"t": "تقل pH حول الأنود وتزداد حول الكاثود."
+},
+{
+"k": "د",
+"t": "تقل pH حول كل من القطبين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_applications/03.png",
+"figures": [
+"figs/ch/galvanic_applications/03.png"
+]
+},
+{
+"id": "CH-L13-0014",
+"question": "الشكل المقابل : يوضح تركيب خلية الوقود. أي مما يأتي يُعبر عما يحدث في كل من المناطق (1) ، (2) ، (3) ، (4) ؟",
+"explanation": "(1) الأنود : أكسدة $\\ce{H2.(2)}$ الإلكتروليت : تتحرك خلاله أيونات $\\ce{H^{+}.(3)}$ الكاثود : اختزال $\\ce{O2.(4)}$ يخرج الهيدروجين الزائد.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) أكسدة $\\ce{H2}$ ، (2) حركة أيونات $\\ce{H^{+}}$ ، (3) اختزال $\\ce{O2}$ ، (4) $\\ce{H2}$ زائد"
+},
+{
+"k": "ب",
+"t": "(1) أكسدة $\\ce{H2}$ ، (2) حركة الإلكترونات ، (3) اختزال $\\ce{O2}$ ، (4) H₂O(v)"
+},
+{
+"k": "ج",
+"t": "(1) أكسدة أيونات $\\ce{H^{+}}$ ، (2) حركة أيونات $\\ce{H^{+}}$ ، (3) اختزال أيونات $\\ce{O^{2-}}$ ، (4) $\\ce{H2}$ زائد"
+},
+{
+"k": "د",
+"t": "(1) أكسدة أيونات $\\ce{H^{+}}$ ، (2) حركة أيونات $\\ce{H^{+}}$ ، (3) اختزال أيونات $\\ce{O^{2-}}$ ، (4) H₂O(v)"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/galvanic_applications/04.png",
+"figures": [
+"figs/ch/galvanic_applications/04.png"
+]
+},
+{
+"id": "CH-L13-0015",
+"question": "عند التفريغ الكهربي لبطارية الرصاص الحامضية ..........",
+"explanation": "عند التفريغ : $\\ce{Pb + PbO2 + 2 H2SO4 -> 2 PbSO4 + 2 H2O}$ يستهلك حمض الكبريتيك ويتكون $\\ce{PbSO4}$ والماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتكون الرصاص."
+},
+{
+"k": "ب",
+"t": "يُستهلك $\\ce{PbSO4}$"
+},
+{
+"k": "ج",
+"t": "يُستهلك حمض الكبريتيك."
+},
+{
+"k": "د",
+"t": "يتصاعد غاز $\\ce{SO2}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0016",
+"question": "أي مما يلي يُعبر عن تفاعل الأكسدة عند تشغيل مركم الرصاص ؟",
+"explanation": "الأكسدة عند الأنود : Pb → $\\ce{Pb^{2+}}$ + 2e⁻ (يتكون $\\ce{PbSO4)}$.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Pb -> Pb^{2+} + 2 e^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Pb^{2+} + 4 e^{-} -> Pb}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Pb^{2+} + 2 e^{-} -> Pb}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Pb -> Pb^{4+} + 4 e^{-}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0017",
+"question": "طول مدة استخدام مركم الرصاص يؤدى إلى ..........",
+"explanation": "أثناء الاستخدام يتكون $\\ce{PbSO4}$ عند كل من الأنود والكاثود فيزداد ترسبه. وتقل كثافة الإلكتروليت لاستهلاك الحمض.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ترسب كبريتات الرصاص $\\ce{(II)}$ عند الكاثود وثانى أكسيد الرصاص عند الأنود."
+},
+{
+"k": "ب",
+"t": "زيادة ترسب كبريتات الرصاص $\\ce{(II)}$ عند كل من الكاثود والأنود."
+},
+{
+"k": "ج",
+"t": "زيادة كثافة المحلول الإلكتروليتى."
+},
+{
+"k": "د",
+"t": "ترسب كبريتات الرصاص $\\ce{(II)}$ عند الأنود فقط."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0018",
+"question": "ما كتلة إلكتروليت بطارية الرصاص الحامضية كاملة الشحن فى 250 cm³ منه ؟",
+"explanation": "كثافة إلكتروليت المركم كامل الشحن = 1.3 g/mL الكتلة = 1.3 × 250 = 325 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "250 g"
+},
+{
+"k": "ب",
+"t": "300 g"
+},
+{
+"k": "ج",
+"t": "325 g"
+},
+{
+"k": "د",
+"t": "340 g"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0019",
+"question": "في تفاعل شحن مركم الرصاص الحامضي تحدث عملية ..........",
+"explanation": "عند الشحن يتحول $\\ce{PbSO4}$ عند أحد القطبين إلى $\\ce{PbO2}$ (أكسدة). ويتحول $\\ce{PbSO4}$ عند القطب الآخر إلى Pb (اختزال). فيتأكسد $\\ce{PbSO4}$ ويختزل في الشحن.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة فقط لمادة كبريتات الرصاص $\\ce{(II)}$."
+},
+{
+"k": "ب",
+"t": "أكسدة واختزال لمادة كبريتات الرصاص $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "اختزال فقط لمادة أكسيد الرصاص $\\ce{(IV)}$."
+},
+{
+"k": "د",
+"t": "أكسدة واختزال لمادة أكسيد الرصاص $\\ce{(IV)}$."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0020",
+"question": "يحدث كل مما يأتي عند تفريغ شحنة مركم الرصاص ، عدا ..........",
+"explanation": "عند التفريغ يعمل المركم كخلية جلفانية وليس كخلية إلكتروليتية. وتتكون $\\ce{PbSO4}$ عند القطبين وتقل كثافة الحمض ويختزل $\\ce{PbO2}$ إلى $\\ce{Pb^{2+}}$.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تترسب كبريتات الرصاص $\\ce{(II)}$ عند كل من الأنود و الكاثود."
+},
+{
+"k": "ب",
+"t": "تقل كثافة الإلكتروليت المستخدم."
+},
+{
+"k": "ج",
+"t": "يعمل المركم كخلية إلكتروليتية."
+},
+{
+"k": "د",
+"t": "يختزل $\\ce{PbO2}$ إلى $\\ce{Pb^{2+}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0021",
+"question": "ماذا يحدث عند تفريغ بطارية الرصاص الحامضية ؟",
+"explanation": "عند التفريغ يتأكسد Pb إلى $\\ce{Pb^{2+}}$ $\\ce{(PbSO4)}$ فتزداد كمية $\\ce{Pb^{2+}}$ المتكونة بزيادة زمن التشغيل. الأنود قطب سالب ، ويستهلك $\\ce{H2SO4}$.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تتناسب كمية أيونات $\\ce{Pb^{4+}}$ المستهلكة عكسيًا مع زمن التشغيل."
+},
+{
+"k": "ب",
+"t": "تتناسب كمية أيونات $\\ce{Pb^{2+}}$ المتكونة طرديًا مع زمن التشغيل."
+},
+{
+"k": "ج",
+"t": "يعمل الأنود كقطب موجب."
+},
+{
+"k": "د",
+"t": "يزداد عدد مولات $\\ce{H2SO4}$ المتكونة في الإلكتروليت."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0022",
+"question": "كل مما يأتي من خواص ملح كبريتات الرصاص $\\ce{(II)}$ ، عدا إنه ..........",
+"explanation": "عند الشحن يتحول $\\ce{PbSO4}$ إلى Pb و $\\ce{PbO2}$ أي يستهلك ولا يتكون. أما عند التفريغ فيتكون $\\ce{PbSO4}$ عند الأنود والكاثود.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لا يذوب في الماء."
+},
+{
+"k": "ب",
+"t": "يتكون عند الأنود عند شحن المركم."
+},
+{
+"k": "ج",
+"t": "مادة صلبة بيضاء اللون."
+},
+{
+"k": "د",
+"t": "يتأكسد ويُختزل الرصاص فيه عند شحن المركم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0023",
+"question": "أي المواد التالية يحدث لها تغير في أعداد التأكسد أثناء عمليتي شحن وتفريغ مركم الرصاص ؟",
+"explanation": "Pb : 0 ↔ +2 يتغير عدد تأكسده.$\\ce{PbO2}$ : +4 ↔ +2 يتغير عدد تأكسده. حمض الكبريتيك لا تتغير أعداد تأكسد عناصره.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الرصاص الإسفنجي (✓) ، أكسيد الرصاص $\\ce{(IV)}$ (✓) ، حمض الكبريتيك (✗)"
+},
+{
+"k": "ب",
+"t": "الرصاص الإسفنجي (✓) ، أكسيد الرصاص $\\ce{(IV)}$ (✓) ، حمض الكبريتيك (✓)"
+},
+{
+"k": "ج",
+"t": "الرصاص الإسفنجي (✗) ، أكسيد الرصاص $\\ce{(IV)}$ (✗) ، حمض الكبريتيك (✗)"
+},
+{
+"k": "د",
+"t": "الرصاص الإسفنجي (✗) ، أكسيد الرصاص $\\ce{(IV)}$ (✗) ، حمض الكبريتيك (✓)"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0024",
+"question": "العبارات التالية قد تُعبر عن تفاعلات الأكسدة والاختزال في مركم الرصاص :(1) : يتأكسد Pb في تفاعل التفريغ إلى $\\ce{PbSO4}$\n(2) : يُختزل $\\ce{PbO2}$ في تفاعل الشحن إلى $\\ce{PbSO4}$\n(3) : يتأكسد $\\ce{PbSO4}$ في تفاعل الشحن إلى $\\ce{PbO2}$\n(4) : يُختزل $\\ce{PbSO4}$ في تفاعل التفريغ إلى Pb أي مما يلي يُعبر عن العبارات التي تدل على التفاعلات الحادثة في مركم الرصاص ؟",
+"explanation": "(1) صحيحة : $\\ce{Pb -> PbSO4}$ أكسدة في التفريغ.(3) صحيحة : $\\ce{PbSO4 -> PbO2}$ أكسدة في الشحن.(2) و (4) خطأ : $\\ce{PbO2}$ يختزل في التفريغ ، و $\\ce{PbSO4}$ يختزل إلى Pb في الشحن.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) ، (2)."
+},
+{
+"k": "ب",
+"t": "(2) ، (3)."
+},
+{
+"k": "ج",
+"t": "(3) ، (4)."
+},
+{
+"k": "د",
+"t": "(1) ، (3)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L13-0025",
+"question": "ماذا يحدث لقيمتي كثافة الإلكتروليت و pH له عند شحن مركم الرصاص على الترتيب ؟",
+"explanation": "عند الشحن يتكون $\\ce{H2SO4}$ فتزداد كثافة الإلكتروليت ويزداد تركيز $\\ce{H^{+}}$. فتقل قيمة pH.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد / تزداد."
+},
+{
+"k": "ب",
+"t": "تزداد / تقل."
+},
+{
+"k": "ج",
+"t": "تقل / تقل."
+},
+{
+"k": "د",
+"t": "تقل / تزداد."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0026",
+"question": "خلية رصاص حامضية جهد أكسدة الأنود 0.36 V وجهد اختزال الكاثود 1.69 V والنسبة المئوية للحمض في الإلكتروليت 38% $\\ce{[H2SO4}$ = 98 g/mol]ما كثافة الإلكتروليت ، وما تركيزه المولارى على الترتيب ؟",
+"explanation": "كثافة الإلكتروليت = 1.29 g/mL (جهد الخلية = 0.36 + 1.69 = 2.05 V ، أي خلية كاملة الشحن). كتلة $\\ce{H2SO4}$ في 1 L = 1290 × 38 ÷ 100 = 490.2 g التركيز = 490.2 ÷ 98 = 5 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.29 g/mL ، 0.49 M"
+},
+{
+"k": "ب",
+"t": "1.29 g/mL ، 5 M"
+},
+{
+"k": "ج",
+"t": "1 g/mL ، 5 M"
+},
+{
+"k": "د",
+"t": "1 g/mL ، 0.49 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0027",
+"question": "أي مما يلي يُعبر عن الفلزات الانتقالية المستخدمة (هى أو مركباتها) فى صناعة الخلايا الجلفانية القابلة لإعادة الشحن ؟",
+"explanation": "النيكل والكوبلت من عناصر السلسلة الانتقالية الأولى. الكادميوم والزئبق والخارصين من المجموعة $\\ce{2B}$ ولا تعتبر عناصر انتقالية. الرصاص ليس عنصرًا انتقاليًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "النيكل والكادميوم."
+},
+{
+"k": "ب",
+"t": "النيكل والكوبلت."
+},
+{
+"k": "ج",
+"t": "الخارصين والزئبق."
+},
+{
+"k": "د",
+"t": "الرصاص والخارصين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0028",
+"question": "أي مما يلي يُعبر عن تفاعلي الأنود والكاثود في خلية رصاص حامضية ، علمًا بأن كتلة اللتر من محلول البطارية يساوي 0.5 kg ؟",
+"explanation": "كثافة المحلول = 0.5 g/mL وهي أقل من 1.2 g/mL. فالبطارية غير مشحونة ، ولا تكون الجهود تساوي 0.36 V و 1.69 V.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "الأنود : Pb → $\\ce{Pb^{2+}}$ + 2e⁻ (E° = 0.36 V) ، الكاثود : $\\ce{Pb^{4+}}$ + 2e⁻ → $\\ce{Pb^{2+}}$ (E° = 1.69 V)"
+},
+{
+"k": "ب",
+"t": "الأنود : Pb → $\\ce{Pb^{2+}}$ + 2e⁻ (E° = 0.36 V) ، الكاثود : $\\ce{Pb^{4+}}$ + 2e⁻ → $\\ce{Pb^{2+}}$ (E° = 1.39 V)"
+},
+{
+"k": "ج",
+"t": "الأنود : Pb → $\\ce{Pb^{2+}}$ + 2e⁻ (E° = 0.26 V) ، الكاثود : $\\ce{Pb^{4+}}$ + 2e⁻ → $\\ce{Pb^{2+}}$ (E° = 1.69 V)"
+},
+{
+"k": "د",
+"t": "الأنود : Pb → $\\ce{Pb^{2+}}$ + 2e⁻ (E° = 0.26 V) ، الكاثود : $\\ce{Pb^{4+}}$ + 2e⁻ → $\\ce{Pb^{2+}}$ (E° = 1.39 V)"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L13-0029",
+"question": "كل مما يلي من خصائص بطارية أيون الليثيوم ، عدا إنها ..........",
+"explanation": "بطارية أيون الليثيوم خلية ثانوية جافة تعمل في درجة حرارة عادية ، وإلكتروليتها لامائي.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تتضمن إلكتروليت لامائي."
+},
+{
+"k": "ب",
+"t": "تختزن طاقة كبيرة بالنسبة لحجمها."
+},
+{
+"k": "ج",
+"t": "تعمل عند درجات حرارة مرتفعة."
+},
+{
+"k": "د",
+"t": "خلية ثانوية جافة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0030",
+"question": "التفاعلان التاليان يمثلا عملية تفريغ خلية (الفضة - خارصين) :Zn(s) + $\\ce{2OH^{-}(aq)}$ → $\\ce{ZnO(s)}$ + $\\ce{H2O(l)}$ + $\\ce{2e^{-}Ag2O(s)}$ + $\\ce{H2O(l)}$ + 2e⁻ → $\\ce{2Ag(s)}$ + $\\ce{2OH^{-}(aq)}$\nأي مما يلي يُعبر عن المواد المستهلكة أثناء تفريغ الخلية ومعادلة التفاعل الكلى ؟",
+"explanation": "Zn + $\\ce{2OH^{-}}$ → $\\ce{ZnO}$ + $\\ce{H2O}$ + $\\ce{2e^{-}Ag2O}$ + $\\ce{H2O}$ + 2e⁻ → $\\ce{2Ag}$ + $\\ce{2OH^{-}}$ بجمع المعادلتين وحذف المتشابه : $\\ce{Zn + Ag2O -> ZnO + 2 Ag}$ المستهلك Zn و $\\ce{Ag2O}$.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المواد المستهلكة : $\\ce{Ag2O}$ ، Zn / المعادلة : $\\ce{Zn(s) + 2 OH^{-}(aq) + Ag2O(s) -> ZnO(s) + 2 Ag(s) + 2 OH^{-}(aq)}$"
+},
+{
+"k": "ب",
+"t": "المواد المستهلكة : $\\ce{Ag2O}$ ، Zn / المعادلة : $\\ce{Zn(s) + Ag2O(s) -> 2 Ag(s) + ZnO(s)}$"
+},
+{
+"k": "ج",
+"t": "المواد المستهلكة : Zn فقط / المعادلة : $\\ce{Zn(s) + Ag2O(s) -> 2 Ag(s) + ZnO(s)}$"
+},
+{
+"k": "د",
+"t": "المواد المستهلكة : Zn فقط / المعادلة : $\\ce{Zn(s) + 2 OH^{-}(aq) + Ag2O(s) -> ZnO(s) + 2 Ag(s) + 2 OH^{-}(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0031",
+"question": "ما التغير الحادث لأيون العنصر الانتقالى أثناء عملية شحن بطارية أيون الليثيوم ؟",
+"explanation": "عند الشحن تتأكسد أيونات الكوبالت $\\ce{(Co^{3+} -> Co^{4+})}$. تفقد إلكترونًا من مستوى مزدوج فيزداد عدد الإلكترونات المفردة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة ويزداد عدد الإلكترونات المفردة."
+},
+{
+"k": "ب",
+"t": "أكسدة ويقل عدد الإلكترونات المفردة."
+},
+{
+"k": "ج",
+"t": "اختزال ويزداد عدد الإلكترونات المزدوجة."
+},
+{
+"k": "د",
+"t": "اختزال ويقل عدد الإلكترونات المزدوجة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0032",
+"question": "أي مما يلي يُعبر عن حركة أيونات الليثيوم وحركة الإلكترونات فى بطارية أيون الليثيوم ؟",
+"explanation": "عند الشحن تتحرك أيونات الليثيوم نحو قطب الجرافيت (السالب). وتتحرك الإلكترونات خلال الدائرة الخارجية في الاتجاه نفسه.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حركة أيونات الليثيوم تكون فى نفس اتجاه حركة الإلكترونات أثناء عملية الشحن."
+},
+{
+"k": "ب",
+"t": "حركة أيونات الليثيوم تكون عكس اتجاه حركة الإلكترونات أثناء عملية الشحن."
+},
+{
+"k": "ج",
+"t": "حركة أيونات الليثيوم تكون عكس اتجاه حركة الإلكترونات أثناء عملية التفريغ."
+},
+{
+"k": "د",
+"t": "حركة أيونات الليثيوم لا تكون مرتبطة بحركة الإلكترونات أثناء عملية التفريغ."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0033",
+"question": "من الافتراض وتفسيره التاليين : الافتراض : وجود عازل رقيق بين الأنود والكاثود. تفسيره : السماح بانتقال أيونات الليثيوم من القطب السالب إلى القطب الموجب أثناء عملية التفريغ. أي مما يلي يُعبر عن بطارية أيون الليثيوم ؟",
+"explanation": "وجود العازل الرقيق بين الأنود والكاثود افتراض صحيح. وتفسيره صحيح لأنه يسمح بمرور أيونات الليثيوم ويمنع التلامس بين القطبين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الافتراض (✓) ، التفسير (✓)"
+},
+{
+"k": "ب",
+"t": "الافتراض (✓) ، التفسير (✗)"
+},
+{
+"k": "ج",
+"t": "الافتراض (✗) ، التفسير (✓)"
+},
+{
+"k": "د",
+"t": "الافتراض (✗) ، التفسير (✗)"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L13-0034",
+"question": "تتشابه مادة الأنود فى كل من ..........",
+"explanation": "الأنود في خلية دانيال وخلية الزئبق هو الخارصين (Zn).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "خلية الوقود و خلية الزئبق."
+},
+{
+"k": "ب",
+"t": "بطارية أيون الليثيوم و بطارية الرصاص الحامضية."
+},
+{
+"k": "ج",
+"t": "خلية دانيال و خلية الزئبق."
+},
+{
+"k": "د",
+"t": "خلية الوقود و بطارية الرصاص الحامضية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0035",
+"question": "أي مما يلي يُعبر عن نوع التفاعلات الحادثة فى كل من خلية الوقود وخلية أيون الليثيوم ؟",
+"explanation": "خلية الوقود : تفاعلها تلقائي فقط ، وهي لا تشحن. خلية أيون الليثيوم : تلقائي عند التفريغ وغير تلقائي عند الشحن.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "خلية الوقود : تلقائية فقط ، خلية أيون الليثيوم : تلقائية فقط"
+},
+{
+"k": "ب",
+"t": "خلية الوقود : تلقائية وغير تلقائية ، خلية أيون الليثيوم : تلقائية وغير تلقائية"
+},
+{
+"k": "ج",
+"t": "خلية الوقود : تلقائية فقط ، خلية أيون الليثيوم : تلقائية وغير تلقائية"
+},
+{
+"k": "د",
+"t": "خلية الوقود : تلقائية وغير تلقائية ، خلية أيون الليثيوم : تلقائية فقط"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L13-0036",
+"question": "الخلايا الجلفانية التى تكون قيمة pH للإلكتروليت فيها أكبر من 7 هى ..........",
+"explanation": "إلكتروليت خلية الزئبق وخلية الوقود هو $\\ce{KOH}$ وهو قلوي ، فتكون pH أكبر من 7.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "خلية الزئبق وبطارية أيون الليثيوم."
+},
+{
+"k": "ب",
+"t": "خلية الزئبق وخلية الوقود."
+},
+{
+"k": "ج",
+"t": "خلية الوقود وبطارية أيون الليثيوم."
+},
+{
+"k": "د",
+"t": "بطارية أيون الليثيوم ومركم الرصاص."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L13-0037",
+"question": "الشكل المقابل : يُعبر عن بطارية أيون الليثيوم. هل الشكل يُعبر عن عملية شحن أم تفريغ ، وما الدور الذى يقوم به القطب (X) فى هذه الحالة ؟",
+"explanation": "تتحرك أيونات $\\ce{Li^{+}}$ من الجرافيت $\\ce{(C6)}$ إلى $\\ce{CoO2}$ ، وهذا يحدث عند التفريغ. القطب (X) المجاور للجرافيت يكون هو الأنود.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "البطارية في حالة شحن ، القطب (X) يعمل ككاثود"
+},
+{
+"k": "ب",
+"t": "البطارية في حالة تفريغ ، القطب (X) يعمل كأنود"
+},
+{
+"k": "ج",
+"t": "البطارية في حالة شحن ، القطب (X) يعمل كأنود"
+},
+{
+"k": "د",
+"t": "البطارية في حالة تفريغ ، القطب (X) يعمل ككاثود"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/galvanic_applications/05.png",
+"figures": [
+"figs/ch/galvanic_applications/05.png"
+]
+},
+{
+"id": "CH-L13-0038",
+"question": "الشكل المقابل : يُعبر عن خلية الوقود وبطارية أيون الليثيوم أثناء عملية التفريغ. أي مما يلي يُعد صحيحًا ؟",
+"explanation": "عند التفريغ تتجه الإلكترونات من الأنود إلى الكاثود خلال الدائرة الخارجية. في الشكل : (2) أنود و (3) كاثود.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(1) : كاثود ، (3) : أنود."
+},
+{
+"k": "ب",
+"t": "(3) : أنود ، (4) : كاثود."
+},
+{
+"k": "ج",
+"t": "(2) : أنود ، (4) : كاثود."
+},
+{
+"k": "د",
+"t": "(2) : أنود ، (3) : كاثود."
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_applications/06.png",
+"figures": [
+"figs/ch/galvanic_applications/06.png"
+]
+}
+]
+}

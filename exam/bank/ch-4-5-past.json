@@ -1,0 +1,918 @@
+{
+"lesson": "4-5",
+"title": "تطبيقات التحليل الكهربي",
+"chapter": 4,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/",
+"questions": [
+{
+"id": "CH-L16-0041",
+"question": "عند تحليل خام البوكسيت كهربيًا ، أى العبارات الآتية تُعبر عن نتيجة التفاعل ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الكاثود : $\\ce{Al^{3+} + 3 e^{-} -> Al}$ فيترسب الألومنيوم. عند الأنود : $\\ce{2 O^{2-} -> O2 + 4 e^{-}}$ فيتكون غاز الأكسجين. التحليل لمصهور فلا يتكون غاز الهيدروجين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتصاعد غاز الهيدروجين عند الكاثود وغاز الأكسجين عند الأنود."
+},
+{
+"k": "ب",
+"t": "يترسب فلز الألومنيوم عند الكاثود ويتكون غاز الأكسجين عند الأنود."
+},
+{
+"k": "ج",
+"t": "يترسب فلز الألومنيوم عند الكاثود ويتكون غاز الهيدروجين عند الأنود."
+},
+{
+"k": "د",
+"t": "يتصاعد غاز الأكسجين عند الكاثود ويتصاعد غاز الهيدروجين عند الأنود."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L16-0042",
+"question": "ثلاثة فلزات (A ، B ، C) ترتب حسب قوتها كعوامل مختزلة كالآتى : (A) > (B) > (C)عند تنقية الفلز (B) الذى يحتوى على شوائب من (A ، C) باستخدام خلية تحليلية تحتوى على محلول إلكتروليتى من أيونات $\\ce{(B^{2+})}$ فى الظروف المناسبة. أى مما يلى يُعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "(A) أنشط فلز فيتأكسد عند الأنود ويذوب فى المحلول.(C) أقل نشاطًا من (B) فلا يتأكسد ويترسب أسفل الأنود.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتأكسد الفلز (C) أثناء عملية التنقية."
+},
+{
+"k": "ب",
+"t": "يختزل الفلز (C) أثناء عملية التنقية."
+},
+{
+"k": "ج",
+"t": "يتأكسد الفلز (A) عند الأنود و يترسب (C) عند الأنود."
+},
+{
+"k": "د",
+"t": "يُختزل الفلز (A) عند الأنود ويترسب (C) عند الكاثود."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L16-0043",
+"question": "عند طلاء إبريق بطبقة من الفضة كتلتها 26.25 g بإمرار تيار كهربى شدته 25 أمبير فى إلكتروليت يحتوى أيونات الفضة ، أى مما يلى يُعبر عن الزمن اللازم لإتمام هذه العملية ؟ [Ag = 108 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "عدد مولات الفضة = 26.25 ÷ 108 = 0.243 mol كمية الكهرباء = 0.243 × 96500 = 23455 C الزمن = 23455 ÷ 25 = 938 s = 15.6 min",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "14.2 دقيقة."
+},
+{
+"k": "ب",
+"t": "15.2 دقيقة."
+},
+{
+"k": "ج",
+"t": "15.6 دقيقة."
+},
+{
+"k": "د",
+"t": "13.2 دقيقة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L16-0044",
+"question": "فى الخلية الموضحة بالشكل إذا كانت الأقطاب (X ، Y) من الجرافيت. أى مما يلى يصف ما يحدث فى هذه الخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "القطب (X) متصل بالقطب الموجب (الخط الطويل) فهو الأنود : $\\ce{2 Cl^{-} -> Cl2 + 2 e^{-}}$ القطب (Y) كاثود : $\\ce{Cu^{2+} + 2 e^{-} -> Cu}$ الجرافيت خامل فلا يُطلى (Y) بـ (X) ، ويقل تركيز $\\ce{Cu^{2+}}$ و $\\ce{Cl^{-}}$ معًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "يتم طلاء القطب (Y) بطبقة من (X)."
+},
+{
+"k": "ب",
+"t": "يظل تركيز أيونات $\\ce{Cu^{2+}}$ ثابت."
+},
+{
+"k": "ج",
+"t": "يظل تركيز أيونات $\\ce{Cl^{-}}$ ثابت."
+},
+{
+"k": "د",
+"t": "يتصاعد غاز $\\ce{Cl2}$ عند القطب (X)."
+}
+],
+"answer": "د",
+"figure": "figs/ch/electrolysis_applications/17.png",
+"figures": [
+"figs/ch/electrolysis_applications/17.png"
+]
+},
+{
+"id": "CH-L16-0045",
+"question": "من الشكل المقابل : كل مما يلى صحيح بالنسبة للخلية (1) ، (2) ، ماعدا أن .......... (استرشادي ٢٠٢٦)",
+"explanation": "الخلية (1) : الأنود من (X) غير نقى وتتجمع الشوائب (A) أسفله فهى خلية تنقية. الخلية (2) : الأنود ذهب والكاثود (X) فهى خلية طلاء بالذهب. المادة (A) لا تتأكسد وتسقط أسفل الأنود ، فجهد أكسدتها أقل من جهد أكسدة (X) وليس أعلى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "الخلية (2) تستخدم لطلاء القطب (X)."
+},
+{
+"k": "ب",
+"t": "الخلية (1) تستخدم لتنقية القطب (X)."
+},
+{
+"k": "ج",
+"t": "جهد البطارية أكبر قليلًا من الجهد القياسى للقطب (X)."
+},
+{
+"k": "د",
+"t": "جهد أكسدة المادة (A) أعلى من جهد أكسدة القطب (X)."
+}
+],
+"answer": "د",
+"figure": "figs/ch/electrolysis_applications/18.png",
+"figures": [
+"figs/ch/electrolysis_applications/18.png"
+]
+},
+{
+"id": "CH-L16-0046",
+"question": "أُجريت عملية تنقية لساق من النحاس تحتوى على شوائب من الحديد والفضة باستخدام التحليل الكهربى. أى العلاقات التالية تُعبر عن التغير فى كتل الأقطاب بعد فترة زمنية من مرور التيار الكهربى ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الأنود يتأكسد النحاس والحديد (الحديد أنشط من النحاس) فتقل كتلة الأنود. الفضة أقل نشاطًا فتسقط أسفل الأنود. عند الكاثود يترسب نحاس فقط فتزداد كتلته. فيكون النقص فى كتلة الأنود أكبر من الزيادة فى كتلة الكاثود.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "النقص فى كتلة الأنود يساوى الزيادة فى كتلة الكاثود."
+},
+{
+"k": "ب",
+"t": "النقص فى كتلة الأنود أقل من الزيادة فى كتلة الكاثود."
+},
+{
+"k": "ج",
+"t": "النقص فى كتلة الأنود أكبر من الزيادة فى كتلة الكاثود."
+},
+{
+"k": "د",
+"t": "النقص فى كتلة الأنود يساوى كتل الشوائب غير الذائبة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L16-0047",
+"question": "تم توصيل فلز بكاثود خلية إلكتروليتية لطلائه بفلز الكروم باستخدام محلول إلكتروليتى حامضى به أيونات $\\ce{Cr2O7^{2-}}$ ، إذا علمت أن غاز الأكسجين يتصاعد عند أنود هذه الخلية. أى مما يلى يُعبر عن عدد مولات الغاز المتصاعد عند زيادة كتلة الفلز المراد طلاؤه بمقدار 151 g ؟ [Cr = 52 , O = 16] (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Cr2O7^{2-}}$ : لكل ذرة كروم $\\ce{Cr^{6+} + 6 e^{-} -> Cr}$ عدد مولات الكروم = 151 ÷ 52 = 2.9 mol عدد مولات الإلكترونات = 2.9 × 6 = 17.4 mol2O²⁻ → $\\ce{O2}$ + 4e⁻ : عدد مولات $\\ce{O2}$ = 17.4 ÷ 4 = 4.36 mol",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "4.36"
+},
+{
+"k": "ب",
+"t": "0.726"
+},
+{
+"k": "ج",
+"t": "17.4"
+},
+{
+"k": "د",
+"t": "3.86"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L16-0048",
+"question": "أثناء طلاء الحديد بالنحاس كهربيًا استخدم ساق من النحاس غير النقى. أى مما يلى يُمثل التغير المحتمل فى كتل هذه الأقطاب فى نهاية عملية الطلاء ؟ (دور أول ٢٠٢٥)",
+"explanation": "فى عملية الطلاء بالنحاس غير النقى : الأنود يفقد نحاسًا وبعض الشوائب (تذوب أو تسقط) فتقل كتلته. الكاثود يترسب عليه نحاس فقط فتزداد كتلته. فيكون النقص فى الأنود أكبر من الزيادة فى الكاثود : 5 g مقابل 4 g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تقل كتلة الأنود 5 g ، وتزداد كتلة الكاثود 5 g"
+},
+{
+"k": "ب",
+"t": "تقل كتلة الأنود 5 g ، وتزداد كتلة الكاثود 4 g"
+},
+{
+"k": "ج",
+"t": "تزداد كتلة الأنود 5 g ، وتقل كتلة الكاثود 4 g"
+},
+{
+"k": "د",
+"t": "تزداد كتلة الأنود 4 g ، وتقل كتلة الكاثود 5 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L16-0049",
+"question": "فى خلية التحليل الكهربى الخاصة باستخلاص الألومنيوم من البوكسيت ، فإن كمية الكهرباء بالفاراداى اللازمة لتصاعد خليط غازى من أول أكسيد الكربون وثانى أكسيد الكربون عدد مولاته 0.5 mol تساوى ............ (دور ثان ٢٠٢٤)",
+"explanation": "عند الأنود تتأكسد أيونات الأكسيد وتتفاعل مع الكربون :C + $\\ce{O^{2-}}$ → $\\ce{CO}$ + 2e⁻ (2 F لكل 1 mol من $\\ce{CO)C}$ + $\\ce{2O^{2-}}$ → $\\ce{CO2}$ + 4e⁻ (4 F لكل 1 mol من $\\ce{CO2)}$ لو كان الخليط 0.5 mol من $\\ce{CO}$ فقط : 0.5 × 2 = 1 F لو كان الخليط 0.5 mol من $\\ce{CO2}$ فقط : 0.5 × 4 = 2 F فتقع كمية الكهرباء بين 1 F و 2 F والقيمة الوحيدة فى هذا المدى هى 1.5 F",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3 F"
+},
+{
+"k": "ب",
+"t": "0.75 F"
+},
+{
+"k": "ج",
+"t": "1.5 F"
+},
+{
+"k": "د",
+"t": "6 F"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L16-0050",
+"question": "أثناء مرور تيار كهربى فى خلية كهربية لتنقية قطب من الفضة به شوائب من كلٍ من البلاتين ، الماغنسيوم ، الكادميوم ، الذهب. أى مما يلى يتواجد ذائبًا فى المحلول ؟ (دور ثان ٢٠٢٤)",
+"explanation": "الشوائب الأنشط من الفضة (Mg ، Cd) تتأكسد وتذوب فى المحلول على صورة أيونات ، وكذلك تتأكسد الفضة. الشوائب الأقل نشاطًا (Au ، Pt) لا تتأكسد وتترسب أسفل الأنود. فى المحلول : $\\ce{Ag^{+}}$ ، $\\ce{Mg^{2+}}$ ، $\\ce{Cd^{2+}}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{Au^{3+}}$ ، $\\ce{Pt^{2+}}$"
+},
+{
+"k": "ب",
+"t": "Mg ، Cd"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{Mg^{2+}}$ ، $\\ce{Cd^{2+}}$"
+},
+{
+"k": "د",
+"t": "Au ، Pt"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L16-0051",
+"question": "عند طلاء ملعقة من النحاس بطبقة من الفضة. أى مما يلى يُعد خطأ ؟ (دور ثان ٢٠٢٤)",
+"explanation": "تركيز أيونات الفضة يظل ثابتًا ، لأن الفضة التى تذوب من الأنود تساوى الفضة التى تترسب على الكاثود. فالعبارة (ب) خطأ.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "توصل الملعقة بمصدر التيار ، لتعمل ككاثود."
+},
+{
+"k": "ب",
+"t": "تركيز أيونات الفضة يقل بالتدريج ، بسبب اختزالها."
+},
+{
+"k": "ج",
+"t": "الفضة عامل مختزل ، بينما أيونات الفضة عامل مؤكسد."
+},
+{
+"k": "د",
+"t": "النقص فى كتلة قطب الفضة مساوٍ للزيادة فى كتلة الملعقة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L16-0052",
+"question": "عند طلاء جسم معدنى باستخدام قضيب من الذهب النقى مغمورين فى محلول كلوريد الذهب $\\ce{AuCl3}$ $\\ce{(III)}$\nأى مما يأتى يُعبر عما يحدث لكتلة الأنود والتفاعل الحادث عند الكاثود ؟ (تجريبي / مايو ٢٠٢١)",
+"explanation": "الأنود قضيب الذهب فتقل كتلته : $\\ce{Au -> Au^{3+} + 3 e^{-}}$ الكاثود يختزل عنده الذهب : $\\ce{Au^{3+} + 3 e^{-} -> Au}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "كتلة الأنود : لا تتغير ، تفاعل الكاثود : $\\ce{3 Cl2 + 6 e^{-} -> 6 Cl^{-}}$"
+},
+{
+"k": "ب",
+"t": "كتلة الأنود : تزداد ، تفاعل الكاثود : $\\ce{2 Au -> 2 Au^{3+} + 6 e^{-}}$"
+},
+{
+"k": "ج",
+"t": "كتلة الأنود : تقل ، تفاعل الكاثود : $\\ce{6 Cl^{-} -> 3 Cl2 + 6 e^{-}}$"
+},
+{
+"k": "د",
+"t": "كتلة الأنود : تقل ، تفاعل الكاثود : $\\ce{2 Au^{3+} + 6 e^{-} -> 2 Au}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L16-0053",
+"question": "باستخدام جهود الأكسدة الموجودة فى الجدول التالى :(A) : +0.52 V ، (B) : +0.12 V ، (C) : −0.34 V لتنقية فلز جهد اختزاله 0.8 V يتم توصيل الخلية التحليلية بخلية جلفانية مكونة من .......... (تجريبي / مارس ٢٠٢٣)",
+"explanation": "الفلز المراد تنقيته يعمل أنودًا فى الخلية التحليلية ، فيوصل بالقطب الموجب للخلية الجلفانية.emf لخلية (A ، C) = 0.52 + 0.34 = 0.86 V وهى الأكبر من 0.8 Vemf لخلية (A ، B) = 0.40 V ، emf لخلية (B ، C) = 0.46 V فى خلية (A ، C) يكون A الأنود (السالب) و C الكاثود (الموجب). فيوصل C بالفلز المراد تنقيته.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "C ، A ويوصل A بالفلز المراد تنقيته."
+},
+{
+"k": "ب",
+"t": "C ، B ويوصل C بالفلز النقى."
+},
+{
+"k": "ج",
+"t": "B ، A ويوصل B بالفلز النقى."
+},
+{
+"k": "د",
+"t": "C ، A ويوصل C بالفلز المراد تنقيته."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L16-0054",
+"question": "فى خلية تنقية عينة من الكروم تحتوى على شوائب (X) ، (Y) لوحظ ترسيب (X) ، (Y) فى قاع الإناء بعد تمام التنقية ، وعند وضع العنصر (Y) فى محلول ملح العنصر (X) يتغير لون المحلول. فإن الترتيب الصحيح لجهود أكسدة (X) ، (Y) ، (Cr) هو .......... (دور أول ٢٠٢٣)",
+"explanation": "(X) ، (Y) ترسبا فى قاع الإناء فلم يتأكسدا ، فهما أقل نشاطًا من Cr أى أن جهد أكسدة Cr أكبر منهما.(Y) يحل محل (X) فى محلول ملحه ، فـ (Y) أنشط من (X). الترتيب : Cr > Y > X",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X > Cr > Y"
+},
+{
+"k": "ب",
+"t": "Cr > X > Y"
+},
+{
+"k": "ج",
+"t": "Y > Cr > X"
+},
+{
+"k": "د",
+"t": "Cr > Y > X"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L16-0055",
+"question": "عنصر (X) غير نقى جهد اختزاله (−0.7 V) ، الخلية الجلفانية المستخدمة فى تنقيته مكونة من عنصرين (Y) ، (Z)جهد اختزالهما هو .......... (دور ثان ٢٠٢٣)",
+"explanation": "يلزم أن يكون emf الخلية الجلفانية أكبر من 0.7 V(د) : emf = −0.23 − (−1.029) = 0.799 V(أ) : 0.431 V ، (ب) : 0.259 V ، (ج) : 0.627 V القيمة الوحيدة الأكبر من 0.7 V هى (د).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(Y) : +0.029 V ، (Z) : −0.402 V"
+},
+{
+"k": "ب",
+"t": "(Y) : −0.23 V ، (Z) : +0.029 V"
+},
+{
+"k": "ج",
+"t": "(Y) : −1.029 V ، (Z) : −0.402 V"
+},
+{
+"k": "د",
+"t": "(Y) : −0.23 V ، (Z) : −1.029 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L16-0056",
+"question": "عند إمرار كمية من الكهربية فى مصهور البوكسيت $\\ce{Al2O3}$ تصاعد 44.8 L من غاز الأكسجين (فى الظروف القياسية) ، فإن كتلة الألومنيوم المتكونة هى .......... (دور ثان ٢٠٢٣)",
+"explanation": "44.8 L ÷ 22.4 = 2 mol غاز $\\ce{O22O^{2-} -> O2 + 4 e^{-}}$ عدد مولات الإلكترونات = 2 × 4 = 8 molAl³⁺ + 3e⁻ → Al عدد مولات Al = 8 ÷ 3 mol كتلة الألومنيوم = 8/3 × 27 = 72 g",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "108 g"
+},
+{
+"k": "ب",
+"t": "54 g"
+},
+{
+"k": "ج",
+"t": "27 g"
+},
+{
+"k": "د",
+"t": "72 g"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L16-0057",
+"question": "ادرس الخلية التحليلية التالية : أى الاختيارات التالية صحيح ؟ (دور أول ٢٠٢٤)",
+"explanation": "القطب الأيسر (النحاس غير النقى) متصل بالقطب الموجب (الخط الطويل) فهو الأنود.Cu و Zn يتأكسدان (أنشط من الفضة والذهب) ، أما Ag و Au فيترسبان أسفل الأنود. عند الكاثود (الحديد) : $\\ce{Cu^{2+}}$ + 2e⁻ → Cu فتزداد كتلته. يذوب خارصين مع النحاس فيقل تركيز $\\ce{Cu^{2+}}$ فى المحلول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "تتكون أيونات $\\ce{Zn^{2+}}$ فى المحلول ويحدث اختزال لأيونات $\\ce{Ag^{+}}$ عند الكاثود."
+},
+{
+"k": "ب",
+"t": "يحدث اختزال لأيونات $\\ce{Cu^{2+}}$ عند الكاثود ويزداد تركيزها فى المحلول."
+},
+{
+"k": "ج",
+"t": "تحدث أكسدة لكل من Cu ، Zn عند الأنود واختزال لأيونات $\\ce{Zn^{2+}}$ عند الكاثود."
+},
+{
+"k": "د",
+"t": "تزداد كتلة الكاثود ويقل تركيز أيونات $\\ce{Cu^{2+}}$ فى المحلول."
+}
+],
+"answer": "د",
+"figure": "figs/ch/electrolysis_applications/19.png",
+"figures": [
+"figs/ch/electrolysis_applications/19.png"
+]
+},
+{
+"id": "CH-L16-0058",
+"question": "خلية إلكتروليتية لتنقية فلز من الشوائب، الرموز الافتراضية (W ، Y ، X) تعبر عن الفلز والشوائب بدون ترتيب وجهودها كالتالي :X(s) → X²⁺(aq) + 2e⁻ ، E° = +0.34 $\\ce{VY(s)}$ → $\\ce{Y^{2+}(aq)}$ + 2e⁻ ، E° = −0.34 $\\ce{VW(s)}$ → $\\ce{W^{2+}(aq)}$ + 2e⁻ ، E° = −1.42 V أيٌّ مما يلي يعبر عن الفلز المراد تنقيته والشوائب؟ (دور أول ٢٦)",
+"explanation": "جهد أكسدة W هو الأقل، فهو أقل الفلزات نشاطًا وأسهلها اختزالًا فيترسب وحده على الكاثود. أما X و Y فجهود أكسدتهما أعلى منه فيتأكسدان عند الأنود ويذوبان في المحلول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الفلز المراد تنقيته (Y) والشوائب التي تتساقط (X ، W)."
+},
+{
+"k": "ب",
+"t": "الفلز المراد تنقيته (W) والشوائب التي تذوب (Y ، X)."
+},
+{
+"k": "ج",
+"t": "الفلز المراد تنقيته (W) والشوائب التي تتساقط (X ، Y)."
+},
+{
+"k": "د",
+"t": "الفلز المراد تنقيته (X) والشوائب التي تذوب (Y ، W)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L16-0059",
+"question": "عند طلاء ملعقة بطبقة من فلز (X) تم توصيل الخلايا كما بالشكل التالي : أجب عن الأسئلة التالية :1 – اكتب معادلة التفاعل التي تحدث عند القطب (A).2 – اكتب معادلة التفاعل التي تحدث عند القطب $\\ce{(B).3}$ – اكتب معادلة تفاعل كاثود الخلية الإلكتروليتية.4 – ماذا يحدث لكتلة القطب (X) إذا تم توصيله بالقطب (A) وتوصيل الملعقة بالقطب (B)؟ (دور أول ٢٦)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"type": "essay",
+"answer": "الملعقة (كاثود الطلاء) متصلة بالقطب (A)، فالقطب (A) هو الأنود (القطب السالب) في الخلية الجلفانية.(١) A(s) → A²⁺(aq) + 2e⁻(٢) $\\ce{2B^{+}(aq)}$ + 2e⁻ → $\\ce{2B(s)}$\n(٣) X³⁺(aq) + 3e⁻ → X(s)\n(٤) تزداد كتلة القطب (X) لأنه يصبح كاثودًا تترسب عليه أيونات X³⁺ ، بينما تصبح الملعقة أنودًا فتذوب طبقة (X) من عليها.",
+"figure": "figs/ch/electrolysis_applications/20.png"
+}
+]
+}

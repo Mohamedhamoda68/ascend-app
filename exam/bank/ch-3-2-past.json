@@ -1,0 +1,1226 @@
+{
+"lesson": "3-2",
+"title": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"chapter": 3,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/",
+"questions": [
+{
+"id": "CH-L09-0027",
+"question": "في التفاعل المتزن التالي : $\\ce{Ca(OH)2(s)}$ ⇌ $\\ce{CaO(s)}$ + H₂O(v)\nأي التغيرات التالية يؤدي إلى زيادة كتلة أكسيد الكالسيوم ؟ (استرشادي ٢٠٢٦)",
+"explanation": "سحب بخار الماء (ناتج) يزيح التفاعل جهة اليمين. فتزداد كتلة $\\ce{CaO}$ تغيير كتل المواد الصلبة لا يؤثر على الاتزان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "تقليل كتلة أكسيد الكالسيوم إلى النصف."
+},
+{
+"k": "ب",
+"t": "سحب 10 mL من بخار الماء."
+},
+{
+"k": "ج",
+"t": "زيادة كتلة هيدروكسيد الكالسيوم إلى الضعف."
+},
+{
+"k": "د",
+"t": "إضافة 10 mL من بخار الماء."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0028",
+"question": "أي التفاعلات التالية تتساوى فيه قيمة Kc مع تركيز النواتج ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Kc = $\\ce{[CO2]}$ المواد الصلبة لا تظهر في ثابت الاتزان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C(s) + O2(g) <=> CO2(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{H2(g) + O2(g) <=> 2 H2O(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{N2(g) + 3 H2(g) <=> 2 NH3(g)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0029",
+"question": "الجدول التالي يوضح عدد مولات المواد المتفاعلة والناتجة عند درجة حرارة معينة في التفاعل المتزن التالي :$\\ce{2 NOCl(g) <=> 2 NO(g) + Cl2(g)}$ عدد المولات عند الاتزان : $\\ce{NOCl}$ = 3 ، $\\ce{NO}$ = 1.5 ، $\\ce{Cl2}$ = 3 فإذا كانت قيمة Kc للتفاعل عند نفس درجة الحرارة = 0.25 ، فإن حجم وعاء التفاعل باللتر يكون .......... (استرشادي ٢٠٢٦)",
+"explanation": "Kc = $\\ce{[NO]^{2}}$ $\\ce{[Cl2]}$ / $\\ce{[NOCl]^{2}}$ التركيز = عدد المولات ÷ $\\ce{V0.25}$ = (1.5)² × 3 / (3² × V) = 0.75 ÷ $\\ce{VV}$ = 3 L",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0030",
+"question": "تم خلط مول من كلٍ من غازي الهيدروجين واليود عند درجة حرارة معينة وكان حجم الإناء 2 L وعند الاتزان كانت الكمية المتبقية من كلٍ من الهيدروجين واليود هي 0.3 mol أي مما يلي يُعبر عن ثابت الاتزان لهذا التفاعل عند نفس درجة الحرارة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{H2}$ المتبقي = 0.3 mol فالمتفاعل 0.7 mol من كل منهما.$\\ce{HI}$ المتكون = 2 × 0.7 = 1.4 mol[HI] = 0.7 M ، $\\ce{[H2]}$ = $\\ce{[I2]}$ = 0.15 MKc = (0.7)² / (0.15)² = 21.78",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "4"
+},
+{
+"k": "ب",
+"t": "16"
+},
+{
+"k": "ج",
+"t": "0.8711"
+},
+{
+"k": "د",
+"t": "21.78"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0031",
+"question": "الشكل المقابل يُعبر عن أحد التفاعلات الانعكاسية. أي مما يلي يُعبر عن معادلة التفاعل العكسي للتفاعل الموضح وقيمة ثابت الاتزان له ؟ (استرشادي ٢٠٢٦)",
+"explanation": "من الشكل : [A] = 4 ، [C] = 3 عند الاتزان. للتفاعل A ⇌ C : Kc = 3 ÷ 4 = 0.75 للتفاعل العكسي C ⇌ A : Kc = 1 ÷ 0.75 = 1.33",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "A ⇌ C ، وقيمة Kc = 0.75"
+},
+{
+"k": "ب",
+"t": "C ⇌ A ، وقيمة Kc = 1.33"
+},
+{
+"k": "ج",
+"t": "A ⇌ C ، وقيمة Kc = 1.33"
+},
+{
+"k": "د",
+"t": "C ⇌ A ، وقيمة Kc = 0.75"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/concentration_effect/11.png",
+"figures": [
+"figs/ch/concentration_effect/11.png"
+]
+},
+{
+"id": "CH-L09-0032",
+"question": "في التفاعل المتزن : A(g) + B(g) ⇌ $\\ce{2C(g)}$ إذا علمت أن تركيزات المتفاعلات والنواتج عند 200°C في إناء حجمه 1 L هي :[A] = 0.200 M ، [B] = 3.00 M ، [C] = 0.500 M أي مما يلي يُعبر عن عدد المولات اللازم إضافتها من [A] ليصبح [C] = 0.700 M عند نفس درجة الحرارة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Kc = [C]² / ([A][B]) = (0.5)² / (0.2 × 3) = 0.4167 عند [C] = 0.7 M يتفاعل 0.1 mol من كل من A ، B فيصبح [B] = 2.9 M[A] = (0.7)² / (0.4167 × 2.9) = 0.405 M المضاف = 0.405 − 0.2 + 0.1 = 0.305 mol",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.225 mol"
+},
+{
+"k": "ب",
+"t": "0.305 mol"
+},
+{
+"k": "ج",
+"t": "0.417 mol"
+},
+{
+"k": "د",
+"t": "0.610 mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0033",
+"question": "التفاعل المتزن التالي عند درجة حرارة معينة :2A(aq) + $\\ce{3B(aq)}$ ⇌ $\\ce{2C(aq)}$ + 3D(aq)تركيزات المتفاعلات والنواتج عند الاتزان هي : [A] = 1.5 M ، [B] = 2.3 M ، [C] = 3 M ، [D] = 4.5 M وبزيادة تركيز المادة (A) ووصول التفاعل إلى حالة اتزان مرة أخرى عند نفس درجة الحرارة أصبحت التركيزات عند الاتزان كما يلي : [A] = 2.5 M ، [C] = 4 M ، [D] = 6 M أي مما يلي يُعبر عن تركيز المادة (B) عند الاتزان ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Kc ثابت عند نفس درجة الحرارة.Kc = [C]² [D]³ / ([A]² [B]³) = 3² × 4.5³ / (1.5² × 2.3³) = 29.9629.96 = 4² × 6³ / (2.5² × $\\ce{[B]^{3})[B]^{3}}$ = $\\ce{18.46[B]}$ = 2.64 M",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "29.96 M"
+},
+{
+"k": "ب",
+"t": "6.98 M"
+},
+{
+"k": "ج",
+"t": "3.83 M"
+},
+{
+"k": "د",
+"t": "2.64 M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0034",
+"question": "عند وضع 0.8 mol من المادة (A) في إناء حجمه 1 L وعند الوصول لحالة الاتزان وفقًا للمعادلة التالية : A(aq) ⇌ $\\ce{2B(aq)}$ ، وجد أن 0.4 mol من المادة (A) تحول إلى (B). أي من الأشكال التالية يُعبر عن حالة الاتزان وثابت الاتزان لهذا التفاعل ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الاتزان : [A] = 0.8 − 0.4 = 0.4 M[B] = 2 × 0.4 = 0.8 MKc = (0.8)² / 0.4 = 1.6",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/concentration_effect/12.png",
+"figures": [
+"figs/ch/concentration_effect/12.png"
+]
+},
+{
+"id": "CH-L09-0035",
+"question": "أي التفاعلات التالية يطبق عليه قانون فعل الكتلة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "قانون فعل الكتلة يطبق على التفاعلات الانعكاسية في إناء مغلق. تحلل $\\ce{CaCO3}$ في إناء مغلق يصل إلى حالة اتزان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl(aq)}$ + $\\ce{KOH(aq)}$ = $\\ce{KCl(aq)}$ + $\\ce{H2O(l)}$ (في إناء مفتوح)"
+},
+{
+"k": "ب",
+"t": "$\\ce{2NaNO3(s)}$ = $\\ce{2NaNO2(s)}$ + $\\ce{O2(g)}$ (في إناء مفتوح)"
+},
+{
+"k": "ج",
+"t": "$\\ce{CaCl2(aq)}$ + $\\ce{(NH4)2CO3(aq)}$ = $\\ce{2NH4Cl(aq)}$ + $\\ce{CaCO3(s)}$ (في إناء مغلق)"
+},
+{
+"k": "د",
+"t": "$\\ce{CaCO3(s)}$ = $\\ce{CaO(s)}$ + $\\ce{CO2(g)}$ (في إناء مغلق)"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0036",
+"question": "التفاعل التالي : $\\ce{NO}$ + ½$\\ce{O2}$ ⇌ $\\ce{NO2}$ ، يتم في إناء مغلق عند درجة 25°C وعند الوصول لحالة الاتزان تصبح قيمة Kc = 6.33 عند لحظة معينة كانت كمية المادة من $\\ce{NO}$ = 0.3 mol ، ومن $\\ce{O2}$ = 0.3 mol ومن $\\ce{NO2}$ = 0.5 mol في إناء حجمه 2 L عند 25°C أي مما يلي يُعبر عن حالة التفاعل في هذه اللحظة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Q = $\\ce{[NO2]}$ / $\\ce{([NO]}$ [O₂]^½) = 0.25 / (0.15 × 0.387) = 4.3Q أقل من Kc = 6.33 فالتفاعل ليس في اتزان ويسير في الاتجاه الطردي.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل في حالة اتزان وثابت الاتزان > 6.33"
+},
+{
+"k": "ب",
+"t": "التفاعل ليس في حالة اتزان وثابت الاتزان < 6.33"
+},
+{
+"k": "ج",
+"t": "التفاعل أسرع في الاتجاه العكسي."
+},
+{
+"k": "د",
+"t": "التفاعل أسرع في الاتجاه الطردي."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0037",
+"question": "في التفاعل المتزن التالي : $\\ce{2 NO + O2 <=> 2 NO2}$ أي مما يلي يعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{2 NO + O2 -> 2 NO2}$ معدل تكوين $\\ce{NO2}$ = 2 × معدل استهلاك $\\ce{O2}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتفاعل كلًا من $\\ce{O2}$ ، $\\ce{NO}$ بنسب كتل متساوية."
+},
+{
+"k": "ب",
+"t": "معدل تكوين $\\ce{NO2}$ يساوي ضعف استهلاك $\\ce{O2}$"
+},
+{
+"k": "ج",
+"t": "معدل استهلاك $\\ce{NO2}$ يساوي معدل تكوين $\\ce{O2}$"
+},
+{
+"k": "د",
+"t": "حجم المتفاعلات يساوي حجم النواتج."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0038",
+"question": "المعادلة التالية تعبر عن التفاعل الحادث بين أكسيد النيتريك والهيدروجين في ظروف معينة :$\\ce{2NO(g)}$ + $\\ce{2H2(g)}$ ⇌ $\\ce{N2(g)}$ + 2H₂O(v)عند خلط 0.1 mol أكسيد نيتريك مع 0.05 mol هيدروجين في إناء مغلق حجمه 1 L عند درجة حرارة معينة وعند الاتزان وجد أن عدد مولات أكسيد النيتريك في الإناء 0.062 mol أي مما يلي يُعبر عن قيمة Kc لهذا التفاعل عند نفس درجة الحرارة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{NO}$ المتفاعل = 0.1 − 0.062 = 0.038 molH₂ المتبقي = 0.05 − 0.038 = 0.012 molN₂ = 0.019 mol ، $\\ce{H2O}$ = 0.038 molKc = (0.019)(0.038)² / ((0.062)² (0.012)²) = 49.56",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "1.86"
+},
+{
+"k": "ب",
+"t": "3.13"
+},
+{
+"k": "ج",
+"t": "49.56"
+},
+{
+"k": "د",
+"t": "94.62"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0039",
+"question": "التفاعل المتزن التالي عند درجة حرارة معينة :$\\ce{CH3COOH(aq) + C2H5OH(aq) <=> CH3COOC2H5(l) + H2O(l)}$ ، Kc = $10^{-3}$ عند الاتزان كان تركيز حمض الأسيتيك 0.5 M وتركيز الكحول الإيثيلي 0.01 M فإن تركيز أسيتات الإيثيل يساوي .......... (دور ثان ٢٠٢٤)",
+"explanation": "Kc = $\\ce{[CH3COOC2H5]}$ / $\\ce{([CH3COOH][C2H5OH])[}$ الإستر] = $10^{-3}$ × 0.5 × 0.01 = $5×10^{-6}$ M",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$5×10^{-6}$ M"
+},
+{
+"k": "ب",
+"t": "$1×10^{-6}$ M"
+},
+{
+"k": "ج",
+"t": "$0.5×10^{-4}$ M"
+},
+{
+"k": "د",
+"t": "$5×10^{-3}$ M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0040",
+"question": "أربعة دوارق متساوية الحجم وضعت بها الكميات المبينة في الأشكال التالية : الترتيب الصحيح للتفاعلات حسب سرعتها (الاختيارات في الشكل) .......... (دور أول ٢٠٢٢)",
+"explanation": "المسحوق أسرع من القطعة، والتركيز الأكبر أسرع.(٢) مسحوق وتركيز 0.3 M فهو الأسرع.(٣) مسحوق وتركيز 0.2 M ثم (١) قطعة وتركيز 0.2 M\n(٤) قطعة وتركيز 0.1 M فهو الأبطأ.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/concentration_effect/13.png",
+"figures": [
+"figs/ch/concentration_effect/13.png"
+]
+},
+{
+"id": "CH-L09-0041",
+"question": "في التفاعل المتزن : $\\ce{PCl5(g) <=> PCl3(g) + Cl2(g)}$ إذا علمت أن عدد مولات $\\ce{PCl5}$ ، $\\ce{PCl3}$ ، $\\ce{Cl2}$ عند الاتزان على الترتيب هو (0.008 ، 0.0114 ، 0.0114)وحجم الإناء = 10 L فإن قيمة ثابت الاتزان Kc تكون .......... (دور أول ٢٠٢٢)",
+"explanation": "التركيز = عدد المولات ÷ 10 L[PCl₅] = 0.0008 M ، $\\ce{[PCl3]}$ = $\\ce{[Cl2]}$ = 0.00114 MKc = (0.00114)² / 0.0008 = $1.62×10^{-3}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "615.5"
+},
+{
+"k": "ب",
+"t": "$1.62×10^{-3}$"
+},
+{
+"k": "ج",
+"t": "$16.24×10^{-3}$"
+},
+{
+"k": "د",
+"t": "61.55"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0042",
+"question": "عند تحضير غاز النشادر من عناصره الأولية عند درجة حرارة معينة، وجد عند الاتزان أن : $\\ce{[N2]}$ = 0.5 M ، $\\ce{[H2]}$ = 0.7 M ، Kc = $3.7×10^{-4}$ فإن $\\ce{[NH3]}$ = .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "Kc = $\\ce{[NH3]^{2}}$ / $\\ce{([N2][H2]^{3})3.7}$ × $10^{-4}$ = $\\ce{[NH3]^{2}}$ / (0.5 × $\\ce{0.7^{3})[NH3]}$ = $7.97×10^{-3}$ M",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$7.97×10^{-3}$ M"
+},
+{
+"k": "ب",
+"t": "$63.36×10^{-6}$ M"
+},
+{
+"k": "ج",
+"t": "$3.9×10^{-2}$ M"
+},
+{
+"k": "د",
+"t": "$7.8×10^{-4}$ M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0043",
+"question": "عند خلط تركيزات متساوية من $\\ce{H2}$ ، A₂ حدث الاتزان الآتي : $\\ce{H2(g)}$ + A₂(g) ⇌ 2HA(g)فإذا كان [HA] يساوي 1.563 M عند الاتزان وثابت الاتزان يساوي 40 فإن [A₂] يساوي .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "$\\ce{[H2]}$ = [A₂] = x40 = (1.563)² / x²x = 0.247 M",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.247 M"
+},
+{
+"k": "ب",
+"t": "0.039 M"
+},
+{
+"k": "ج",
+"t": "62.52 M"
+},
+{
+"k": "د",
+"t": "42.52 M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0044",
+"question": "الشكل البياني المقابل : يمثل حالة الاتزان A + $\\ce{3B}$ ⇌ $\\ce{2C}$ فتكون قيمة Kc تساوي .......... (تجريبي / مارس ٢٠٢٣)",
+"explanation": "من الشكل : [A] = 0.1 M ، [B] = 0.3 M ، [C] = 0.2 MKc = [C]² / ([A][B]³) = (0.2)² / (0.1 × 0.3³) = 14.81",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "6.66"
+},
+{
+"k": "ب",
+"t": "14.81"
+},
+{
+"k": "ج",
+"t": "0.9"
+},
+{
+"k": "د",
+"t": "15.49"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/concentration_effect/14.png",
+"figures": [
+"figs/ch/concentration_effect/14.png"
+]
+},
+{
+"id": "CH-L09-0045",
+"question": "في التفاعل : $\\ce{I2(g) + H2(g) <=> 2 HI(g)}$ إذا كان ثابت الاتزان لهذا التفاعل يساوي 1.55 وتركيز يوديد الهيدروجين (1.035 M) ، فإن تركيز كل من الهيدروجين واليود على الترتيب يساوي .......... (دور أول ٢٠٢١)",
+"explanation": "$\\ce{[H2]}$ = $\\ce{[I2]}$ = x1.55 = (1.035)² / x²x = 0.83 M",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[H2]}$ = 0.79 M ، $\\ce{[I2]}$ = 0.83 M"
+},
+{
+"k": "ب",
+"t": "$\\ce{[H2]}$ = 0.83 M ، $\\ce{[I2]}$ = 0.79 M"
+},
+{
+"k": "ج",
+"t": "$\\ce{[H2]}$ = 0.83 M ، $\\ce{[I2]}$ = 0.83 M"
+},
+{
+"k": "د",
+"t": "$\\ce{[H2]}$ = 0.135 M ، $\\ce{[I2]}$ = 0.135 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0046",
+"question": "محلول حجمه 2 L يحتوي على 0.6 mol من HA و 0.7 mol من $\\ce{BOH}$ و 1 mol من BA و 100 mol من الماء :HA(aq) + $\\ce{BOH(aq)}$ ⇌ BA(aq) + $\\ce{H2O(l)}$ فإن قيمة ثابت اتزان التفاعل السابق هي .......... (دور ثان ٢٠٢٣)",
+"explanation": "التركيز = عدد المولات ÷ 2 L[HA] = 0.3 M ، $\\ce{[BOH]}$ = 0.35 M ، [BA] = 0.5 M الماء سائل فلا يظهر في ثابت الاتزان.Kc = 0.5 / (0.3 × 0.35) = 4.76",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "238"
+},
+{
+"k": "ب",
+"t": "476"
+},
+{
+"k": "ج",
+"t": "2.38"
+},
+{
+"k": "د",
+"t": "4.76"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0047",
+"question": "عند إضافة محلول المادة (Y) إلى محلول المادة (X) ذات اللون الأصفر الباهت تكون محلول له لون معين، وعند إضافة مزيد من محلول المادة (Y) لنفس التفاعل زاد اللون الناتج. فإن المادتين (X) ، (Y) هما .......... (دور ثان ٢٠٢١)",
+"explanation": "ثيوسيانات الأمونيوم عديمة اللون وكلوريد الحديد $\\ce{(III)}$ أصفر باهت.$\\ce{Fe^{3+} + SCN^{-} <=> Fe(SCN)^{2+}}$ يكوّن لونًا أحمر دمويًا. زيادة أحد المتفاعلين تزيد اللون الأحمر.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : $\\ce{FeCl3}$ ، (Y) : $\\ce{NH4SCN}$"
+},
+{
+"k": "ب",
+"t": "(X) : $\\ce{NH4SCN}$ ، (Y) : $\\ce{FeCl3}$"
+},
+{
+"k": "ج",
+"t": "(X) : $\\ce{NH4OH}$ ، (Y) : $\\ce{FeCl3}$"
+},
+{
+"k": "د",
+"t": "(X) : $\\ce{FeCl3}$ ، (Y) : $\\ce{NH4OH}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0048",
+"question": "في التفاعل : $\\ce{N2O4(g)}$ ⇌ 2NO₂(g)(N₂O₄ : عديم اللون) ، $\\ce{(NO2}$ : بني محمر)عند إضافة المزيد من غاز $\\ce{N2O4}$ ، فإن .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "زيادة تركيز $\\ce{N2O4}$ تزيح التفاعل جهة اليمين. فيزداد $\\ce{NO2}$ البني المحمر ويزداد اللون. قيمة Kc تتغير بدرجة الحرارة فقط.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اللون يزداد وتظل قيمة Kc ثابتة."
+},
+{
+"k": "ب",
+"t": "اللون يزداد وتزداد قيمة Kc"
+},
+{
+"k": "ج",
+"t": "اللون يقل وتظل قيمة Kc ثابتة."
+},
+{
+"k": "د",
+"t": "اللون يقل وتقل قيمة Kc"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0049",
+"question": "في التفاعل المتزن المقابل : $\\ce{4NH3(g)}$ + $\\ce{3O2(g)}$ ⇌ $\\ce{2N2(g)}$ + 6H₂O(v)عند إضافة قليل من خليط $\\ce{(O2}$ + 2N₂(g)) للتفاعل السابق، فإنه ينشط في الاتجاه .......... (دور أول ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الطردي ويزداد $\\ce{[NH3]}$."
+},
+{
+"k": "ب",
+"t": "العكسي ويقل $\\ce{[O2]}$."
+},
+{
+"k": "ج",
+"t": "العكسي ويزداد $\\ce{[NH3]}$."
+},
+{
+"k": "د",
+"t": "الطردي ويقل $\\ce{[N2]}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0050",
+"question": "في التفاعلين المتزنين المقابلين :(1) $\\ce{N2O4(g)}$ ⇌ $\\ce{2NO2(g)}$ ، Kc₁\n(2) $\\ce{2NO2(g)}$ ⇌ $\\ce{N2O4(g)}$ ، Kc₂فإن العلاقة الرياضية بين ثوابت الاتزان هي .......... (دور ثان ٢٠٢٢)",
+"explanation": "التفاعلان متعاكسان فيكون Kc₁ = 1 ÷ Kc₂Kc₁ × Kc₂ = 1",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، السؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "Kc₁ + Kc₂ = 1"
+},
+{
+"k": "ب",
+"t": "Kc₁ × Kc₂ = 1"
+},
+{
+"k": "ج",
+"t": "Kc₁ ÷ Kc₂ = 1"
+},
+{
+"k": "د",
+"t": "Kc₁ − Kc₂ = 1"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0051",
+"question": "في التفاعل المتزن التالي :A(aq) + B(aq) ⇌ C(aq) + $\\ce{H2O(l)}$– أضيف 100 mL تحتوي على 0.5 mol من المادة (A) إلى 100 mL تحتوي على 0.5 mol من المادة (B)، وعند الاتزان كان عدد مولات الماء المتكونة 0.2 mol أيٌّ مما يلي يعبر عن ثابت الاتزان للتفاعل السابق؟ (دور أول ٢٦)",
+"explanation": "الحجم الكلي 0.2 L ، عند الاتزان: C = 0.2 mol ، A = B = 0.5 − 0.2 = 0.3 mol[C] = 1 M ، [A] = [B] = 1.5 MKc = 1 ÷ (1.5 × 1.5) = 0.444",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.444"
+},
+{
+"k": "ب",
+"t": "0.456"
+},
+{
+"k": "ج",
+"t": "2.222"
+},
+{
+"k": "د",
+"t": "2.250"
+}
+],
+"answer": "أ"
+}
+]
+}

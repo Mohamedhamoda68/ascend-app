@@ -1,0 +1,606 @@
+{
+"lesson": "3-1",
+"title": "معدل التفاعل الكيميائي",
+"chapter": 3,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/",
+"questions": [
+{
+"id": "CH-L08-0034",
+"question": "من الأشكال البيانية التالية : أي العبارات التالية يُعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "(X) : تركيز النواتج عند الاتزان أكبر من تركيز المتفاعلات.Kc > 1 والاتجاه الطردي هو السائد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الشكل (X) : Kc = 1 والاتجاه العكسي هو السائد."
+},
+{
+"k": "ب",
+"t": "الشكل (Y) : Kc = 1 والاتجاه الطردي هو السائد."
+},
+{
+"k": "ج",
+"t": "الشكل (X) : Kc > 1 والاتجاه الطردي هو السائد."
+},
+{
+"k": "د",
+"t": "الشكل (Y) : Kc > 1 والاتجاه العكسي هو السائد."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/rate_of_reaction/12.png",
+"figures": [
+"figs/ch/rate_of_reaction/12.png"
+]
+},
+{
+"id": "CH-L08-0035",
+"question": "أي المعادلات التالية تعبر عن عملية يتساوى فيها معدل التفاعل الطردي مع معدل التفاعل العكسي ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند الاتزان يتساوى معدلا التفاعلين الطردي والعكسي، ويحدث في التفاعلات الانعكاسية. تأين حمض الأسيتيك الضعيف انعكاسي، بينما $\\ce{HCl}$ يتأين تأينًا تامًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{AgNO3(aq)}$ + $\\ce{NaCl(aq)}$ = $\\ce{AgCl(s)}$ + $\\ce{NaNO3(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl(aq)}$ + $\\ce{H2O(l)}$ = $\\ce{H3O^{+}(aq)}$ + $\\ce{Cl^{-}(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{N2(g)}$ + $\\ce{3H2(g)}$ = $\\ce{2NH3(g)}$ (إناء مفتوح)"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3COOH(aq)}$ + $\\ce{H2O(l)}$ = $\\ce{H3O^{+}(aq)}$ + $\\ce{CH3COO^{-}(aq)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0036",
+"question": "أي التفاعلات التالية يعبر عن حالة اتزان في إناء مفتوح ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الاتزان في إناء مفتوح يحدث لتفاعل لا يخرج منه ناتج غازي. الأيونات في المحلول (ج) تتفاعل في الاتجاهين.(أ) ، (ب) يتصاعد منهما غاز، و(د) تفاعل إحلال تام.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CaCO3(s)}$ = $\\ce{CaO(s)}$ + $\\ce{CO2(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2Cu(NO3)2(s)}$ = $\\ce{2CuO(s)}$ + $\\ce{4NO2(g)}$ + $\\ce{O2(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{FeCl3(aq)}$ + $\\ce{3NH4SCN(aq)}$ = $\\ce{Fe(SCN)3(aq)}$ + $\\ce{3NH4Cl(aq)}$"
+},
+{
+"k": "د",
+"t": "Zn(s) + $\\ce{CuSO4(aq)}$ = $\\ce{ZnSO4(aq)}$ + Cu(s)"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0037",
+"question": "أي الأشكال التالية يعبر عن العلاقة بين تركيزات النواتج والمتفاعلات عند وضع قطعة من فلز الماغنسيوم في محلول حمض كبريتيك مخفف ؟ (استرشادي ٢٠٢٦)",
+"explanation": "التفاعل بين Mg والحمض تفاعل تام. يقل تركيز الحمض حتى يصل إلى الصفر ويزداد تركيز الناتج.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/rate_of_reaction/13.png",
+"figures": [
+"figs/ch/rate_of_reaction/13.png"
+]
+},
+{
+"id": "CH-L08-0038",
+"question": "في التفاعل : $\\ce{BaCl2}$ + $\\ce{Na2SO4}$ = $\\ce{2NaCl}$ + $\\ce{BaSO4}$\nأي من الأشكال البيانية الآتية يُعبر عن العلاقة بين التركيز (C) والزمن (t) في التفاعل السابق ؟ (استرشادي ٢٠٢٥)",
+"explanation": "$\\ce{BaCl2}$ + $\\ce{Na2SO4}$ ← $\\ce{2NaCl}$ + $\\ce{BaSO4}$ يتكون راسب $\\ce{BaSO4}$ فالتفاعل تام. يقل تركيز المتفاعل حتى يصل إلى الصفر ويزداد تركيز الناتج.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2025,
+"label": "استرشادي ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول وحساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/rate_of_reaction/14.png",
+"figures": [
+"figs/ch/rate_of_reaction/14.png"
+]
+},
+{
+"id": "CH-L08-0039",
+"question": "(A) : $\\ce{AgNO3(aq)}$ + $\\ce{NaBr(aq)}$ = $\\ce{AgBr(s)}$ + NaNO₃(aq)(B) : $\\ce{2NO(g)}$ + $\\ce{O2(g)}$ = $\\ce{2NO2(g)}$ (إناء مغلق)(C) : $\\ce{CH3COOH(l)}$ + $\\ce{C2H5OH(l)}$ = $\\ce{CH3COOC2H5(aq)}$ + H₂O(l)(D) : $\\ce{N2(g)}$ + $\\ce{3H2(g)}$ = $\\ce{2NH3(g)}$ (إناء مغلق)\nأي التفاعلات السابقة يُعد تفاعل تام ؟ (تجريبي / يونيو ٢٠٢١)",
+"explanation": "التفاعل التام يتكون فيه راسب أو غاز.(A) يتكون فيه راسب $\\ce{AgBr.(B)}$ ، (D) انعكاسيان في إناء مغلق، و(C) تفاعل أسترة انعكاسي.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A)."
+},
+{
+"k": "ب",
+"t": "(B)."
+},
+{
+"k": "ج",
+"t": "(C)."
+},
+{
+"k": "د",
+"t": "(D)."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L08-0040",
+"question": "كل مما يلي تفاعلات انعكاسية، ماعدا .......... (دور ثان ٢٠٢١)",
+"explanation": "(ج) يتصاعد فيه غاز $\\ce{H2}$ فهو تفاعل تام. باقي التفاعلات انعكاسية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CO2(g)}$ + $\\ce{H2(g)}$ = $\\ce{CO(g)}$ + H₂O(v) (إناء مغلق)"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3COOH(l)}$ + $\\ce{C2H5OH(l)}$ = $\\ce{CH3COOC2H5(aq)}$ + $\\ce{H2O(l)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2Na(s)}$ + $\\ce{2HCl(aq)}$ = $\\ce{2NaCl(aq)}$ + $\\ce{H2(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2NO2(g)}$ = $\\ce{N2O4(g)}$ (إناء مغلق)"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0041",
+"question": "أي العبارات الآتية تعبر عن تفاعل كيميائي في حالة اتزان ؟ (تجريبي / مايو ٢٠٢١)",
+"explanation": "عند الاتزان تكون تركيزات المتفاعلات والنواتج ثابتة وليست متساوية. معدل التفاعل الطردي = معدل التفاعل العكسي.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "سرعة التفاعل الطردي دائمًا أكبر من سرعة التفاعل العكسي."
+},
+{
+"k": "ب",
+"t": "التفاعل ساكن دائمًا وليس متحرك."
+},
+{
+"k": "ج",
+"t": "تركيز النواتج والمتفاعلات يكون دائمًا ثابت."
+},
+{
+"k": "د",
+"t": "تركيز النواتج والمتفاعلات يكون متساوي دائمًا."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0042",
+"question": "أي مما يأتي يُعبر عن المخطط المقابل ؟ (دور أول ٢٠٢٢)",
+"explanation": "المتفاعلان A ، C يقل تركيزهما، والناتجان B ، D يزداد تركيزهما. التركيزات تثبت دون أن يختفي أي متفاعل، فالتفاعل انعكاسي. المعادلة المناسبة: A + $\\ce{3C}$ ⇌ $\\ce{2B}$ + 4D",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "2A + B ⇌ $\\ce{2C}$ + 4D"
+},
+{
+"k": "ب",
+"t": "A + $\\ce{3C}$ ⇌ $\\ce{2B}$ + 4D"
+},
+{
+"k": "ج",
+"t": "2A + B → $\\ce{2C}$ + 4D"
+},
+{
+"k": "د",
+"t": "A + $\\ce{3C}$ → $\\ce{2B}$ + 4D"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/rate_of_reaction/15.png",
+"figures": [
+"figs/ch/rate_of_reaction/15.png"
+]
+},
+{
+"id": "CH-L08-0043",
+"question": "أي العبارات الآتية تمثل المنحنيين الموضحين بالشكل البياني المقابل ؟ (تجريبي / مارس ٢٠٢٣)",
+"explanation": "يصل تركيز المتفاعل إلى الصفر فالتفاعل تام. الزمن بالدقائق فالتفاعل بطيء نسبيًا مثل تفاعل Mg مع الحمض. تفاعل الأيونات لحظي، وصدأ الحديد بطيء جدًا.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "محلول كلوريد الصوديوم + محلول نترات الفضة."
+},
+{
+"k": "ب",
+"t": "مسامير حديد مغطاة بالزيت."
+},
+{
+"k": "ج",
+"t": "مسامير حديد مغطاة بالماء."
+},
+{
+"k": "د",
+"t": "قطع ماغنسيوم + حمض هيدروكلوريك مخفف."
+}
+],
+"answer": "د",
+"figure": "figs/ch/rate_of_reaction/16.png",
+"figures": [
+"figs/ch/rate_of_reaction/16.png"
+]
+},
+{
+"id": "CH-L08-0044",
+"question": "أي التفاعلات الآتية يعتبر هو الأسرع ؟ (دور ثان ٢٠٢٢)",
+"explanation": "تفاعلات الأيونات في المحاليل لحظية.$\\ce{FeSO4}$ + $\\ce{2NaOH}$ ← $\\ce{Fe(OH)2}$ + $\\ce{Na2SO4}$ يتكون فيه راسب فهو الأسرع.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Mg(s) + $\\ce{2HCl(aq)}$ = $\\ce{MgCl2(aq)}$ + $\\ce{H2(g)}$ (قطعة)"
+},
+{
+"k": "ب",
+"t": "$\\ce{FeSO4(aq)}$ + $\\ce{2NaOH(aq)}$ = $\\ce{Fe(OH)2(s)}$ + $\\ce{Na2SO4(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3COOH(l)}$ + $\\ce{CH3OH(l)}$ = $\\ce{CH3COOCH3(aq)}$ + $\\ce{H2O(l)}$"
+},
+{
+"k": "د",
+"t": "Fe(s) + ³⁄₂ $\\ce{O2(g)}$ + $\\ce{3H2O(l)}$ = $\\ce{2Fe(OH)3(s)}$ (صدأ الحديد)"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0045",
+"question": "أيٌّ مما يلي يعبر عن نظام لا يصل إلى حالة اتزان؟ (دور أول ٢٦)",
+"explanation": "انحلال $\\ce{H2O2}$ ينتج غاز الأكسجين الذي يخرج من الإناء المفتوح فلا يحدث التفاعل العكسي. أما تأين حمض الأسيتيك في الماء فيصل إلى اتزان أيوني حتى في إناء مفتوح.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول مشبع من ملح شحيح الذوبان في إناء مغلق."
+},
+{
+"k": "ب",
+"t": "ذوبان ثاني أكسيد الكربون في الماء في إناء مغلق."
+},
+{
+"k": "ج",
+"t": "ذوبان حمض الأسيتيك في الماء في إناء مفتوح."
+},
+{
+"k": "د",
+"t": "انحلال فوق أكسيد الهيدروجين في إناء مفتوح."
+}
+],
+"answer": "د"
+}
+]
+}

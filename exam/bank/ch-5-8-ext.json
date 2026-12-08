@@ -1,0 +1,2626 @@
+{
+"lesson": "5-8",
+"title": "مشتقات الهيدروكربونات",
+"chapter": 5,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/",
+"questions": [
+{
+"id": "CH-L24-0001",
+"question": "أى مما يأتى يتضمن المركبات التى تتبع سلسلة متجانسة واحدة ؟",
+"explanation": "الميثانول والإيثانول والبروبانول كلها كحولات (Cₙ$\\ce{H2}$ₙ₊$\\ce{1OH)}$ ، يزيد كل منها عن الذى يسبقه بمجموعة $\\ce{CH2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3OH}$ ، $\\ce{CH3CH2OH}$ ، $\\ce{CH3COOH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3OH}$ ، $\\ce{CH3CH2OH}$ ، $\\ce{CH3CH2CH2OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3OH}$ ، $\\ce{CH3COOH}$ ، $\\ce{CH3CH2CH2OH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3CH2OH}$ ، $\\ce{CH3COOH}$ ، $\\ce{CH3CH2CH2OH}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0054",
+"question": "اكتب أسماء كل من المركبين التاليين تبعًا لنظام الأيوباك :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"type": "essay",
+"answer": "(١) 3– إيثيل –3– هكسانول.(٢) 4– ميثيل –3– هبتانون.",
+"figure": "figs/ch/hydrocarbon_derivatives/05.png",
+"figures": [
+"figs/ch/hydrocarbon_derivatives/05.png"
+],
+"answer_model": "(١) 3– إيثيل –3– هكسانول.(٢) 4– ميثيل –3– هبتانون."
+},
+{
+"id": "CH-L24-0002",
+"question": "يتفق المركب $\\ce{CH3CH2CH2OH}$ مع المركب $\\ce{CH3OCH2CH3}$ فى كل مما يلى، عدا ..........",
+"explanation": "كلاهما $\\ce{C3H8O}$ (أيزومران) فيتفقان فى عدد الذرات والكتلة المولية. الأول كحول $\\ce{(OH)}$ والثانى إثير (–O–)، فيختلفان فى المجموعة الفعالة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد ذرات الكربون فى المول."
+},
+{
+"k": "ب",
+"t": "عدد ذرات الهيدروجين فى المول."
+},
+{
+"k": "ج",
+"t": "المجموعة الفعالة."
+},
+{
+"k": "د",
+"t": "الكتلة المولية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0055",
+"question": "ارسم الصيغة البنائية لكل من المركبين التاليين :(١) كحول أيزوبنتيلى.(٢) 2– كلورو –2– بروبانول.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{(CH3)2CH}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$\n(٢) $\\ce{CH3}$–$\\ce{C(Cl)(OH)}$–$\\ce{CH3}$",
+"answer_model": "(١) $\\ce{(CH3)2CH}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$\n(٢) $\\ce{CH3}$–$\\ce{C(Cl)(OH)}$–$\\ce{CH3}$"
+},
+{
+"id": "CH-L24-0003",
+"question": "كحول أحادى الهيدروكسيل مشبع كتلة مجموعة الألكيل فى مول منه تساوى 43 g ما الكتلة المولية لهذا الكحول ؟[H = 1 , O = 16]",
+"explanation": "مجموعة الألكيل Cₙ$\\ce{H2}$ₙ₊₁ = 43 ، 14n + 1 = 43 ، n = 3 الكحول $\\ce{C3H7OH}$ : 43 + 16 + 1 = 60 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "44 g"
+},
+{
+"k": "ب",
+"t": "46 g"
+},
+{
+"k": "ج",
+"t": "59 g"
+},
+{
+"k": "د",
+"t": "60 g"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0056",
+"question": "ارسم الصيغة البنائية لكل من المركبين التاليين :(١) 5– إيثيل –3– ميثيل –3– هبتانول.(٢) 1 ، 1– ثنائى كلورو –2– بيوتانول.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH(C2H5)}$–$\\ce{CH2}$–$\\ce{C(CH3)(OH)}$–$\\ce{CH2}$–$\\ce{CH3}$\n(٢) $\\ce{CHCl2}$–$\\ce{CH(OH)}$–$\\ce{CH2}$–$\\ce{CH3}$",
+"answer_model": "(١) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH(C2H5)}$–$\\ce{CH2}$–$\\ce{C(CH3)(OH)}$–$\\ce{CH2}$–$\\ce{CH3}$\n(٢) $\\ce{CHCl2}$–$\\ce{CH(OH)}$–$\\ce{CH2}$–$\\ce{CH3}$"
+},
+{
+"id": "CH-L24-0004",
+"question": "ما أبسط الإثيرات التالية ؟",
+"explanation": "أبسط الإثيرات هو إثير ثنائى الميثيل $\\ce{CH3}$–O–$\\ce{CH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3}$ – O – $\\ce{CH3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H5}$ – O – $\\ce{CH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H5}$ – O – $\\ce{C2H5}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H5}$ – O – $\\ce{C2H5}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0057",
+"question": "ارسم الصيغة البنائية لكل من المركبين التاليين :(١) كحول أولى تتضمن سلسلته المستمرة 5 ذرات كربون.(٢) كحول ثنائى الهيدروكسيل كتلته المولية 62 g/mol[C = 12 , H = 1 , O = 16]",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$\n(٢) Cₙ$\\ce{H2}$ₙ$\\ce{(OH)2}$ : 12n + 2n + 34 = 6214n = 28 ، n = 2 الصيغة البنائية : $\\ce{HO}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$",
+"answer_model": "(١) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$\n(٢) Cₙ$\\ce{H2}$ₙ$\\ce{(OH)2}$ : 12n + 2n + 34 = 6214n = 28 ، n = 2 الصيغة البنائية : $\\ce{HO}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$"
+},
+{
+"id": "CH-L24-0005",
+"question": "ما تسمية المركب المقابل ؟",
+"explanation": "المركب $\\ce{C6H5}$–O–$\\ce{CH3}$ : مجموعة ميثيل ومجموعة فينيل متصلتان بذرة أكسجين. فهو إثير ميثيل فينيل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "إثير فاينيل ميثيل."
+},
+{
+"k": "ب",
+"t": "ميثيل فينول."
+},
+{
+"k": "ج",
+"t": "إثير ميثيل فينيل."
+},
+{
+"k": "د",
+"t": "ميثوكسيد الفينول."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/hydrocarbon_derivatives/01.png",
+"figures": [
+"figs/ch/hydrocarbon_derivatives/01.png"
+]
+},
+{
+"id": "CH-L24-0058",
+"question": "صنف الكحولين التاليين حسب ارتباط مجموعة الكاربينول، مع كتابة تسمية الأيوباك لكل منهما :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"type": "essay",
+"answer": "(١) كحول ثانوى أحادى الهيدروكسيل : 2– بروبانول.(٢) كحول ثالثى أحادى الهيدروكسيل : 2– ميثيل –2– بروبانول.",
+"figure": "figs/ch/hydrocarbon_derivatives/06.png",
+"figures": [
+"figs/ch/hydrocarbon_derivatives/06.png"
+],
+"answer_model": "(١) كحول ثانوى أحادى الهيدروكسيل : 2– بروبانول.(٢) كحول ثالثى أحادى الهيدروكسيل : 2– ميثيل –2– بروبانول."
+},
+{
+"id": "CH-L24-0006",
+"question": "كل مما يأتى من أيزومرات مركب إثير ثنائى الإيثيل، عدا ..........",
+"explanation": "إثير ثنائى الإيثيل $\\ce{C4H10O}$ إثير ثنائى البروبيل $\\ce{C6H14O}$ فليس أيزومرًا له.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إثير ميثيل بروبيل."
+},
+{
+"k": "ب",
+"t": "1– بيوتانول."
+},
+{
+"k": "ج",
+"t": "2– ميثيل –2– بروبانول."
+},
+{
+"k": "د",
+"t": "إثير ثنائى بروبيل."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0059",
+"question": "سُمىَّ أحد المركبات خطأ 1 ، 1– ثنائى ميثيل –1– بنتانول :(١) ما سبب خطأ هذه التسمية ؟(٢) ما تسمية الأيوباك الصحيحة لهذا المركب ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) لأن اسم المركب لم ينسب لأطول سلسلة كربونية متصلة.(٢) 2– ميثيل –2– هكسانول.",
+"answer_model": "(١) لأن اسم المركب لم ينسب لأطول سلسلة كربونية متصلة.(٢) 2– ميثيل –2– هكسانول."
+},
+{
+"id": "CH-L24-0007",
+"question": "ما عدد الأيزومرات الإثيرية التى صيغتها الجزيئية $\\ce{C4H10O}$ ؟",
+"explanation": "الإثيرات $\\ce{C4H10O}$ : إثير ثنائى الإيثيل ، إثير ميثيل بروبيل ، إثير ميثيل أيزوبروبيل. عددها 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0060",
+"question": "ارسم الصيغة البنائية للمركب : 2– ميثيل –1– بروبانول، مع تصنيفه تبعًا لنوع مجموعة الكاربينول.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{(CH3)2CH}$–$\\ce{CH2}$–$\\ce{OH}$ كحول أولى أحادى الهيدروكسيل.",
+"answer_model": "$\\ce{(CH3)2CH}$–$\\ce{CH2}$–$\\ce{OH}$ كحول أولى أحادى الهيدروكسيل."
+},
+{
+"id": "CH-L24-0008",
+"question": "المركب العضوى الذى تتصل فيه مجموعة الأريل مباشرةً بمجموعة هيدروكسيل، يُصنف من ..........",
+"explanation": "اتصال $\\ce{OH}$ مباشرة بحلقة البنزين (مجموعة أريل) يعطى الفينولات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكحولات الأروماتية."
+},
+{
+"k": "ب",
+"t": "الفينولات."
+},
+{
+"k": "ج",
+"t": "الأحماض الكربوكسيلية."
+},
+{
+"k": "د",
+"t": "الألدهيدات."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0061",
+"question": "الصيغة الجزيئية $\\ce{C4H10O}$ تُعبر عن كحول ثانوى وإثير متماثل. ارسم الصيغة البنائية لكل من :(١) الكحول الثانوى.(٢) الإثير المتماثل.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH(OH)}$–$\\ce{CH3}$\n(٢) $\\ce{CH3}$–$\\ce{CH2}$–O–$\\ce{CH2}$–$\\ce{CH3}$",
+"answer_model": "(١) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH(OH)}$–$\\ce{CH3}$\n(٢) $\\ce{CH3}$–$\\ce{CH2}$–O–$\\ce{CH2}$–$\\ce{CH3}$"
+},
+{
+"id": "CH-L24-0009",
+"question": "بفرض أن عدد أفوجادرو يرمز له بالرمز A ما عدد ذرات الهيدروجين الموجودة فى عينة من المركب $\\ce{CH3COC2H5}$ كتلتها 4.5 g ؟[C = 12 , H = 1 , O = 16]",
+"explanation": "الكتلة المولية لـ $\\ce{CH3COC2H5}$ = (4 × 12) + 16 + 8 = 72 g عدد المولات = 4.5 ÷ 72 = 1/16 mol المول به 8 mol من ذرات H ، فالعينة بها 8/16 = 1/2 mol عدد الذرات = A/2 atom",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "72 A atom"
+},
+{
+"k": "ب",
+"t": "A atom"
+},
+{
+"k": "ج",
+"t": "A/2 atom"
+},
+{
+"k": "د",
+"t": "A/16 atom"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0062",
+"question": "الصيغة الجزيئية $\\ce{C4H10O}$ تُعبر عن كحول ثالثى وإثير غير متماثل. ارسم الصيغة البنائية لكل من :(١) الكحول الثالثى.(٢) الإثير غير المتماثل.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{(CH3)3C}$–$\\ce{OH}$\n(٢) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH2}$–O–$\\ce{CH3}$ (أو أى إجابة صحيحة أخرى).",
+"answer_model": "(١) $\\ce{(CH3)3C}$–$\\ce{OH}$\n(٢) $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH2}$–O–$\\ce{CH3}$ (أو أى إجابة صحيحة أخرى)."
+},
+{
+"id": "CH-L24-0010",
+"question": "المركب المقابل : يتضمن مجموعات فعالة توجد فى ..........",
+"explanation": "المركب به مجموعتا كربوكسيل $\\ce{(COOH)}$ ومجموعة هيدروكسيل $\\ce{(OH)}$. فهو يتضمن مجموعات الأحماض العضوية والكحولات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الألكينات والكحولات."
+},
+{
+"k": "ب",
+"t": "الألكينات والأحماض العضوية."
+},
+{
+"k": "ج",
+"t": "الكحولات والأحماض العضوية."
+},
+{
+"k": "د",
+"t": "الألكينات والأحماض العضوية والكحولات."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/hydrocarbon_derivatives/02.png",
+"figures": [
+"figs/ch/hydrocarbon_derivatives/02.png"
+]
+},
+{
+"id": "CH-L24-0011",
+"question": "أربعة مركبات عضوية : إيثان ، حمض إيثانويك ، إيثانول ، إيثينأى الروابط التالية توجد فى كل المركبات السابقة ؟",
+"explanation": "الرابطة C – H توجد فى الإيثان وحمض الإيثانويك والإيثانول والإيثين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "C = C"
+},
+{
+"k": "ب",
+"t": "C – H"
+},
+{
+"k": "ج",
+"t": "C – O"
+},
+{
+"k": "د",
+"t": "O – H"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0012",
+"question": "كل مما يلى يتضمن مجموعة فورميل، عدا ..........",
+"explanation": "مجموعة الفورميل $\\ce{(CHO)}$ تحتاج رابطة C=$\\ce{OC5H12O}$ مشبع (Cₙ$\\ce{H2}$ₙ₊$\\ce{2O)}$ فهو كحول أو إثير ولا يحتوى على فورميل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C5H10O}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H12O}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C5H12O}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH2O}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0013",
+"question": "الصيغ التالية تُعبر عن كيتونات : الصيغة (1) : $\\ce{(C2H3)2CO}$ ، الصيغة (2) : $\\ce{C6H5COC6H5}$ ، الصيغة (3) : $\\ce{C2H5COC6H5}$ ، الصيغة (4) : $\\ce{C5H10O}$ أى مما سبق يُعبر عن مركب كيتون ثنائى الفاينيل ؟",
+"explanation": "مجموعة الفاينيل $\\ce{C2H3}$ $\\ce{(CH2}$=$\\ce{CH}$–)كيتون ثنائى الفاينيل : $\\ce{(C2H3)2CO}$ وهى الصيغة (1) فقط.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "الصيغة (1) فقط."
+},
+{
+"k": "ب",
+"t": "الصيغتان (1) ، (3) فقط."
+},
+{
+"k": "ج",
+"t": "الصيغة (2) فقط."
+},
+{
+"k": "د",
+"t": "الصيغتان (2) ، (4) فقط."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0014",
+"question": "يرجع اختلاف الخواص الكيميائية لكل من الأسيتالدهيد والأسيتون إلى اختلافهما فى ..........",
+"explanation": "الأسيتالدهيد (مجموعة فورميل $\\ce{CHO)}$ والأسيتون (مجموعة كربونيل $\\ce{CO)}$. الخواص الكيميائية تعتمد على المجموعة الفعالة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكتلة المولية."
+},
+{
+"k": "ب",
+"t": "الحالة الفيزيائية."
+},
+{
+"k": "ج",
+"t": "نسبة الكربون."
+},
+{
+"k": "د",
+"t": "المجموعة الفعالة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0015",
+"question": "ما الصيغة الجزيئية لأبسط مركب متفرع من الألكاينات والألدهيدات والكيتونات ؟",
+"explanation": "أبسط ألكاين متفرع : 3– ميثيل –1– بيوتاين $\\ce{C5H8}$ أبسط ألدهيد متفرع : 2– ميثيل بروبانال $\\ce{C4H8O}$ أبسط كيتون متفرع : 3– ميثيل –2– بيوتانون $\\ce{C5H10O}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ألكاين : $\\ce{C5H8}$ ، ألدهيد : $\\ce{C4H8O}$ ، كيتون : $\\ce{C6H12O}$"
+},
+{
+"k": "ب",
+"t": "ألكاين : $\\ce{C4H6}$ ، ألدهيد : $\\ce{C5H10O}$ ، كيتون : $\\ce{C5H10O}$"
+},
+{
+"k": "ج",
+"t": "ألكاين : $\\ce{C4H6}$ ، ألدهيد : $\\ce{C5H10O}$ ، كيتون : $\\ce{C6H12O}$"
+},
+{
+"k": "د",
+"t": "ألكاين : $\\ce{C5H8}$ ، ألدهيد : $\\ce{C4H8O}$ ، كيتون : $\\ce{C5H10O}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0016",
+"question": "أى المركبات الآتية يتضمن رابطة واحدة من النوع (C – O) ؟",
+"explanation": "الأسيتون والأسيتالدهيد بهما C=O وليس C–O إثير ثنائى الإيثيل به رابطتان C–O–C الإيثانول به رابطة C–$\\ce{OH}$ واحدة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أسيتون."
+},
+{
+"k": "ب",
+"t": "أسيتالدهيد."
+},
+{
+"k": "ج",
+"t": "إيثانول."
+},
+{
+"k": "د",
+"t": "إثير ثنائى الإيثيل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0017",
+"question": "ما المجموعة الوظيفية للمركب الذى صيغته الجزيئية $\\ce{C3H6O2}$ ؟",
+"explanation": "$\\ce{C3H6O2}$ يتبع Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ : حمض البروبانويك $\\ce{C2H5COOH}$ ومجموعته الكربوكسيل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكربونيل."
+},
+{
+"k": "ب",
+"t": "الفورميل."
+},
+{
+"k": "ج",
+"t": "الكربوكسيل."
+},
+{
+"k": "د",
+"t": "الهيدروكسيل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0018",
+"question": "ما المجموعة الوظيفية فى المركب المقابل ؟ $\\ce{CH3}$–$\\ce{CO}$–O–$\\ce{C2H5}$",
+"explanation": "المركب $\\ce{CH3COOC2H5}$ (أسيتات الإيثيل) مجموعته الفعالة الإستر –$\\ce{COO}$–",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكربونيل."
+},
+{
+"k": "ب",
+"t": "الإثيرية."
+},
+{
+"k": "ج",
+"t": "الإستر."
+},
+{
+"k": "د",
+"t": "الفورميل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0019",
+"question": "الصيغة الجزيئية $\\ce{(C3H6O2)}$ يمكن أن تكون لمركب من ..........",
+"explanation": "Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ صيغة عامة للأحماض الكربوكسيلية والإسترات. مثال : $\\ce{C2H5COOH}$ و $\\ce{CH3COOCH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكحولات فقط."
+},
+{
+"k": "ب",
+"t": "الإسترات فقط."
+},
+{
+"k": "ج",
+"t": "الكحولات أو الإثيرات."
+},
+{
+"k": "د",
+"t": "الإسترات أو الأحماض العضوية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0020",
+"question": "كل مما يأتى يُعد صحيحًا للمركب العضوى الذى صيغته $\\ce{C6H5NH2}$ ، عدا أنه ..........",
+"explanation": "$\\ce{C6H5NH2}$ (الأنيلين) به مجموعة أمين $\\ce{NH2}$ فهو من الأمينات وليس الأميدات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتفاعل بالاستبدال."
+},
+{
+"k": "ب",
+"t": "يتفاعل بالإضافة."
+},
+{
+"k": "ج",
+"t": "من الأمينات."
+},
+{
+"k": "د",
+"t": "من الأميدات."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0021",
+"question": "ما عدد ذرات الهيدروجين فى الجزىء الواحد من 3– نونانول ؟",
+"explanation": "3– نونانول : $\\ce{C9H19OH}$ عدد ذرات الهيدروجين = 19 + 1 = 20",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "9"
+},
+{
+"k": "ب",
+"t": "19"
+},
+{
+"k": "ج",
+"t": "20"
+},
+{
+"k": "د",
+"t": "21"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0022",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟ $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH(OH)}$–$\\ce{CH3}$",
+"explanation": "أطول سلسلة 5 ذرات، ونرقم من الطرف الأقرب لـ $\\ce{OHOH}$ على الذرة 2 والميثيل على الذرة 4 : 4– ميثيل –2– بنتانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– ميثيل –4– بنتانول."
+},
+{
+"k": "ب",
+"t": "2– ميثيل –2– بنتانول."
+},
+{
+"k": "ج",
+"t": "4– ميثيل –2– بنتانول."
+},
+{
+"k": "د",
+"t": "4– ميثيل –4– بنتانول."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0023",
+"question": "ما تسمية الأيوباك للمركب : $\\ce{C(CH3)3OH}$ ؟",
+"explanation": "$\\ce{C(CH3)3OH}$ : سلسلة من 3 ذرات، $\\ce{OH}$ وميثيل على الذرة 22– ميثيل –2– بروبانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1– بيوتانول."
+},
+{
+"k": "ب",
+"t": "1– ميثيل –1– بروبانول."
+},
+{
+"k": "ج",
+"t": "2– ميثيل –1– بروبانول."
+},
+{
+"k": "د",
+"t": "2– ميثيل –2– بروبانول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0024",
+"question": "ما تسمية الأيوباك لهذا المركب : $\\ce{(CH3)2CHCH2OH}$ ؟",
+"explanation": "$\\ce{(CH3)2CHCH2OH}$ : سلسلة 3 ذرات، $\\ce{OH}$ على الذرة 1 وميثيل على الذرة 22– ميثيل –1– بروبانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كحول أيزوبيوتيلى."
+},
+{
+"k": "ب",
+"t": "2– ميثيل –1– بروبانول."
+},
+{
+"k": "ج",
+"t": "1– ميثيل –2– بروبانول."
+},
+{
+"k": "د",
+"t": "2– بيوتانول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0025",
+"question": "ما الصيغة الكيميائية المعبرة عن الكحول الأيزوبيوتيلى ؟",
+"explanation": "الكحول الأيزوبيوتيلى هو $\\ce{(CH3)2CHCH2OH}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3CH2CH2CH2OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{(CH3)2CHCH2OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{(CH3)3COH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3CH2CHOHCH3}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0026",
+"question": "ما زوج الكحولات الذى يعتبر كل منه أيزومر للآخر ؟",
+"explanation": "2– بيوتانول و 2– ميثيل –2– بروبانول كلاهما $\\ce{C4H10O}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1– بيوتانول / 2 ، 2– ثنائى ميثيل –1– بروبانول."
+},
+{
+"k": "ب",
+"t": "2– بيوتانول / 2– ميثيل –2– بروبانول."
+},
+{
+"k": "ج",
+"t": "1– بنتانول / 2– ميثيل –2– بروبانول."
+},
+{
+"k": "د",
+"t": "2– بروبانول / 2– ميثيل –2– بروبانول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0027",
+"question": "يتضمن الجزىء من مركب الأيزوبنتان ..........",
+"explanation": "الأيزوبنتان $\\ce{(CH3)2CH}$–$\\ce{CH2}$–$\\ce{CH3}$ به 3 مجموعات $\\ce{CH3}$ ومجموعة $\\ce{CH2}$ واحدة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3 مجموعات –$\\ce{CH3}$"
+},
+{
+"k": "ب",
+"t": "3 مجموعات >$\\ce{CH2}$"
+},
+{
+"k": "ج",
+"t": "3 مجموعات –$\\ce{CH3}$ ومجموعتى –$\\ce{CH2}$–"
+},
+{
+"k": "د",
+"t": "3 مجموعات >$\\ce{CH2}$ ومجموعة >$\\ce{CH}$–"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0028",
+"question": "تُصنف ذرات الكربون فى أى مركب عضوى حسب عدد ذرات الكربون الأخرى المتصلة بها إلى : أولية (متصلة بذرة كربون واحدة) ، ثانوية (بذرتين) ، ثالثية (بثلاث ذرات) ، رباعية (بأربع ذرات). أى مما يلى يُعبر عن ذرات الكربون فى المركب : $\\ce{CH3CH(CH3)C(CH3)2CH2CH(CH3)CH2CH3}$ ؟",
+"explanation": "ذرات الكربون الأولية : 6 (مجموعات $\\ce{CH3)}$ الثانوية : 2 (مجموعتا $\\ce{CH2)}$ الثالثية : 2 (مجموعتا $\\ce{CH)}$ الرباعية : 1 (ذرة C المتصلة بأربع ذرات كربون)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أولية 6 ، ثانوية 2 ، ثالثية 2 ، رباعية 1"
+},
+{
+"k": "ب",
+"t": "أولية 2 ، ثانوية 6 ، ثالثية 3 ، رباعية 0"
+},
+{
+"k": "ج",
+"t": "أولية 2 ، ثانوية 4 ، ثالثية 3 ، رباعية 2"
+},
+{
+"k": "د",
+"t": "أولية 6 ، ثانوية 2 ، ثالثية 4 ، رباعية 1"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0029",
+"question": "أى المجموعات الآتية تعبر عن مجموعة كاربينول كحول ثانوى ؟",
+"explanation": "فى الكحول الثانوى ترتبط ذرة كربون الكاربينول بذرتى كربون وذرة هيدروجين : R₂CHOH",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/hydrocarbon_derivatives/03.png",
+"figures": [
+"figs/ch/hydrocarbon_derivatives/03.png"
+]
+},
+{
+"id": "CH-L24-0030",
+"question": "من المعادلة المقابلة : أى مما يلى يُعبر عن اسم كل من المركبين (X) ، (Y) ؟",
+"explanation": "مجموعة $\\ce{OSO2OH}$ متصلة بذرة الكربون الطرفية (أولية)، فالمركب (X) كبريتات بروبيل هيدروجينية. تحلله المائى يعطى 1– بروبانول (كحول بروبيلى أولى).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(X) : كبريتات أيزوبروبيل هيدروجينية ، (Y) : 1– بروبانول"
+},
+{
+"k": "ب",
+"t": "(X) : كبريتات بروبيل هيدروجينية ، (Y) : كحول أيزوبروبيلى"
+},
+{
+"k": "ج",
+"t": "(X) : كبريتات بروبيل هيدروجينية ، (Y) : كحول بروبيلى أولى"
+},
+{
+"k": "د",
+"t": "(X) : كبريتات أيزوبروبيل هيدروجينية ، (Y) : 2– بروبانول"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/hydrocarbon_derivatives/04.png",
+"figures": [
+"figs/ch/hydrocarbon_derivatives/04.png"
+]
+},
+{
+"id": "CH-L24-0031",
+"question": "تصنيف الكحولات التالية صحيحًا، عدا ..........",
+"explanation": "2– ميثيل –1– بروبانول : $\\ce{OH}$ على الذرة الطرفية فهو كحول أولى وليس ثالثيًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1– بيوتانول : كحول أولى"
+},
+{
+"k": "ب",
+"t": "2– بيوتانول : كحول ثانوى"
+},
+{
+"k": "ج",
+"t": "2– ميثيل –1– بروبانول : كحول ثالثى"
+},
+{
+"k": "د",
+"t": "2– ميثيل –2– بروبانول : كحول ثالثى"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0032",
+"question": "مركب 2– بيوتانول من الكحولات ..........",
+"explanation": "2– بيوتانول : ذرة الكاربينول متصلة بذرتى كربون، فهو كحول ثانوى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأولية."
+},
+{
+"k": "ب",
+"t": "الثانوية."
+},
+{
+"k": "ج",
+"t": "الثالثية."
+},
+{
+"k": "د",
+"t": "ثنائية الهيدروكسيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0033",
+"question": "أى مما يأتى يعتبر من الكحولات الأولية ؟",
+"explanation": "2– ميثيل –1– بيوتانول : $\\ce{OH}$ على الذرة 1 (طرفية) فهو كحول أولى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– بيوتانول."
+},
+{
+"k": "ب",
+"t": "2– ميثيل –1– بيوتانول."
+},
+{
+"k": "ج",
+"t": "2– بروبانول."
+},
+{
+"k": "د",
+"t": "2– ميثيل –2– بيوتانول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0034",
+"question": "يعتبر مركب 3– إيثيل –3– هكسانول من ..........",
+"explanation": "3– إيثيل –3– هكسانول : ذرة الكاربينول متصلة بثلاث ذرات كربون، فهو كحول ثالثى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الكحولات الأولية."
+},
+{
+"k": "ب",
+"t": "الكحولات الثانوية."
+},
+{
+"k": "ج",
+"t": "الكحولات الثالثية."
+},
+{
+"k": "د",
+"t": "الكحولات ثلاثية الهيدروكسيل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0035",
+"question": "كل مما يأتى يُعبر عن الصيغة البنائية : $\\ce{C(CH3)3CH(CH3)OH}$ ، عدا ..........",
+"explanation": "المركب $\\ce{(CH3)3C}$–$\\ce{CH(OH)}$–$\\ce{CH3}$ : أطول سلسلة 4 ذرات، $\\ce{OH}$ على الذرة 2 وميثيلان على الذرة 3 اسمه 3 ، 3– ثنائى ميثيل –2– بيوتانول وليس 2 ، 2– ثنائى ميثيل –1– بيوتانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يحتوى على ذرة كربون ثانوية."
+},
+{
+"k": "ب",
+"t": "يحتوى على ذرة كربون رباعية."
+},
+{
+"k": "ج",
+"t": "يسمى 3 ، 3– ثنائى ميثيل –2– بيوتانول."
+},
+{
+"k": "د",
+"t": "يسمى 2 ، 2– ثنائى ميثيل –1– بيوتانول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0036",
+"question": "أى مما يأتى يعتبر صحيحًا بالنسبة لمركب الديكانول العادى ؟",
+"explanation": "الديكانول العادى $\\ce{CH3(CH2)8CH2OH}$ : 9 ذرات كربون بالإضافة إلى مجموعة كاربينول أولية واحدة $\\ce{(CH2OH)}$. وبه 22 ذرة هيدروجين وذرة أكسجين واحدة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يحتوى على 10 ذرات كربون ، 21 ذرة هيدروجين."
+},
+{
+"k": "ب",
+"t": "يحتوى على 9 ذرات كربون ، 1 ذرة كاربينول أولية."
+},
+{
+"k": "ج",
+"t": "يحتوى على 22 ذرة هيدروجين ، 2 ذرة أكسجين."
+},
+{
+"k": "د",
+"t": "يحتوى على مجموع 33 ذرة كربون وهيدروجين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0037",
+"question": "ما عدد ذرات الجزىء الواحد من الكحول أحادى الهيدروكسيل الذى ليس له أيزومرات ؟",
+"explanation": "الكحول أحادى الهيدروكسيل الذى ليس له أيزومرات هو الميثانول $\\ce{CH3OH}$ عدد ذراته = 1 + 4 + 1 = 6",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "5"
+},
+{
+"k": "ب",
+"t": "6"
+},
+{
+"k": "ج",
+"t": "9"
+},
+{
+"k": "د",
+"t": "12"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0038",
+"question": "ما عدد الأيزومرات الكحولية التى صيغتها الجزيئية $\\ce{C4H10O}$ ؟",
+"explanation": "الكحولات $\\ce{C4H10O}$ : 1– بيوتانول ، 2– بيوتانول ، 2– ميثيل –1– بروبانول ، 2– ميثيل –2– بروبانول. عددها 4",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0039",
+"question": "ما عدد الأيزومرات الكحولية الأخرى لمركب البيوتانول العادى ؟",
+"explanation": "الأيزومرات الكحولية الأخرى للبيوتانول العادى : 2– بيوتانول ، 2– ميثيل –1– بروبانول ، 2– ميثيل –2– بروبانول. عددها 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0040",
+"question": "ما عدد الأيزومرات الكحولية الثانوية التى تتضمن ذرة كربون واحدة متفرعة وتكون صيغتها الجزيئية $\\ce{C5H12O}$ ؟",
+"explanation": "الكحولات الثانوية $\\ce{C5H12O}$ : 2– بنتانول ، 3– بنتانول (غير متفرعين) ، 3– ميثيل –2– بيوتانول (متفرع). عددها 1",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0041",
+"question": "ما عدد الأيزومرات الكحولية الثالثية التى صيغتها الجزيئية $\\ce{C6H14O}$ ؟",
+"explanation": "الكحولات الثالثية $\\ce{C6H14O}$ : 2– ميثيل –2– بنتانول ، 3– ميثيل –3– بنتانول ، 2 ، 3– ثنائى ميثيل –2– بيوتانول. عددها 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0042",
+"question": "ما عدد أيزومرات الكحولات الأولية التى تكون صيغتها الجزيئية $\\ce{C5H11OH}$ ؟",
+"explanation": "الكحولات الأولية $\\ce{C5H11OH}$ : 1– بنتانول ، 2– ميثيل –1– بيوتانول ، 3– ميثيل –1– بيوتانول ، 2 ، 2– ثنائى ميثيل –1– بروبانول. عددها 4",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4"
+},
+{
+"k": "ب",
+"t": "5"
+},
+{
+"k": "ج",
+"t": "6"
+},
+{
+"k": "د",
+"t": "8"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0043",
+"question": "إثير أليفاتى مشبع يحتوى الجزىء منه على 8 ذرات هيدروجين، أى مما يلى أيزومر له ؟",
+"explanation": "الإثير المشبع Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ به 8 ذرات H ، فهو $\\ce{C3H8O}$ (إثير ميثيل إيثيل). أيزومره الكحولى : 2– بروبانول (كحول ثانوى) أو 1– بروبانول.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ألدهيد."
+},
+{
+"k": "ب",
+"t": "كحول ثانوى."
+},
+{
+"k": "ج",
+"t": "كيتون."
+},
+{
+"k": "د",
+"t": "كحول ثالثى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0044",
+"question": "كحول أليفاتى مشبع أحادى الهيدروكسيل تحتوى كتلته المولية على 44 g من الكربون والهيدروجين. ما عدد أيزومرات صيغته الجزيئية ؟[C = 12 , H = 1 , O = 16]",
+"explanation": "كتلة الكربون والهيدروجين فى Cₙ$\\ce{H2}$ₙ₊$\\ce{1OH}$ = 14n + 2 = 44 ، n = 3 الصيغة $\\ce{C3H8O}$ : 1– بروبانول ، 2– بروبانول ، إثير ميثيل إيثيل. عدد الأيزومرات 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L24-0045",
+"question": "أى مما يأتى يُعبر عن عدد كل من مجموعات الكاربينول الأولية و الثانوية فى الجليسرول ؟",
+"explanation": "الجليسرول $\\ce{HOCH2}$–$\\ce{CHOH}$–$\\ce{CH2OH}$ به مجموعتا كاربينول أولية ومجموعة كاربينول ثانوية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أولية : 1 ، ثانوية : 2"
+},
+{
+"k": "ب",
+"t": "أولية : 2 ، ثانوية : 1"
+},
+{
+"k": "ج",
+"t": "أولية : 3 ، ثانوية : –"
+},
+{
+"k": "د",
+"t": "أولية : – ، ثانوية : 3"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0046",
+"question": "يحتوى كل زوج من أزواج المركبات التالية على مجموعتى كاربينول أولية، عدا ..........",
+"explanation": "الكحول الأيزوبيوتيلى به مجموعة كاربينول أولية واحدة. والكحول البيوتيلى الثالثى به مجموعة كاربينول ثالثية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الجليسرول والإيثيلين جليكول."
+},
+{
+"k": "ب",
+"t": "الجليسرول والسوربيتول."
+},
+{
+"k": "ج",
+"t": "الإيثيلين جليكول والسوربيتول."
+},
+{
+"k": "د",
+"t": "الكحول الأيزوبيوتيلى والكحول البيوتيلى الثالثى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0047",
+"question": "يتفاعل المركب $\\ce{(C2H4)}$ مع فوق أكسيد الهيدروجين ويتكون مركب (A). كل مما يأتى يُعد صحيحًا للمركب (A)، ماعدا ..........",
+"explanation": "$\\ce{C2H4}$ + $\\ce{H2O2}$ → $\\ce{HO}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OH}$ (الإيثيلين جليكول)اسمه 1 ، 2– ثنائى هيدروكسى إيثان وليس 1 ، 1",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يحتوى على مجموعتى هيدروكسيل."
+},
+{
+"k": "ب",
+"t": "يذوب فى الماء."
+},
+{
+"k": "ج",
+"t": "يمنع تجمع بللورات الماء فى شكل سداسى."
+},
+{
+"k": "د",
+"t": "يسمى 1 ، 1– ثنائى هيدروكسى إيثان."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0048",
+"question": "مركب أليفاتى صيغته الجزيئية $\\ce{C6H14O6}$ يحتوى على كل مما يأتى، ماعدا ..........",
+"explanation": "$\\ce{C6H14O6}$ هو السوربيتول : $\\ce{HOCH2}$–$\\ce{(CHOH)4}$–$\\ce{CH2OH}$ به 2 كاربينول أولية و 4 ثانوية و 6 هيدروكسيل، ولا يحتوى على كاربينول ثالثية.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كاربينول أولية : 2"
+},
+{
+"k": "ب",
+"t": "هيدروكسيل : 6"
+},
+{
+"k": "ج",
+"t": "كاربينول ثانوية : 4"
+},
+{
+"k": "د",
+"t": "كاربينول ثالثية : 2"
+}
+],
+"answer": "د"
+}
+]
+}

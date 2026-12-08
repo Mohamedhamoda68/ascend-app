@@ -1,0 +1,2754 @@
+{
+"lesson": "5-9",
+"title": "الإيثانول",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/",
+"questions": [
+{
+"id": "CH-L25-0094",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات الكيميائية اللازمة للحصول على مركب عضوى يستخدم كمادة مانعة لتجمد الماء من سكر القصب ؟ (استرشادى ٢٠٢٦)",
+"explanation": "سكر القصب ← (تحلل مائى) جلوكوز ← (تخمر كحولى) إيثانول. الإيثانول ← (نزع ماء عند 180°C) إيثيلين ← $\\ce{(+H2O2)}$ إيثيلين جليكول المانع للتجمد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل مائى – تخمر كحولى – نزع ماء / 140°C – إضافة فوق أكسيد الهيدروچين."
+},
+{
+"k": "ب",
+"t": "تخمر كحولى – تحلل مائى – نزع ماء / 180°C – تفاعل باير."
+},
+{
+"k": "ج",
+"t": "تحلل مائى – تخمر كحولى – نزع ماء / 180°C – إضافة فوق أكسيد الهيدروچين."
+},
+{
+"k": "د",
+"t": "تحلل مائى – تخمر كحولى – نزع ماء / 80°C – إضافة فوق أكسيد الهيدروچين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0095",
+"question": "الصيغة العامة $\\ce{C4H10O}$ تعبر عن ثلاثة أيزومرات كحولية (A) ، (B) ، (C) : (استرشادى ٢٠٢٦)(A) : يحتوى على مجموعتين ميثيل.(B) : يحتوى على ثلاث مجموعات ميثيل.(C) : يحتوى على مجموعة ميثيل واحدة. أى الاختيارات التالية يُعبر عن الاسم الأيوباك الصحيح لناتج إضافة برمنجنات البوتاسيوم المحمضة لكل من (A) ، (B) ، (C) ؟",
+"explanation": "(A) 2– ميثيل –1– بروبانول (أولى) يتأكسد إلى حمض 2– ميثيل بروبانويك.(B) 2– ميثيل –2– بروبانول (ثالثى) لا يتأكسد.(C) 1– بيوتانول (أولى) يتأكسد إلى حمض بيوتانويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : 2– بيوتانون ، (B) : 2– ميثيل بروبانويك ، (C) : لا يحدث تفاعل"
+},
+{
+"k": "ب",
+"t": "(A) : 2– ميثيل بروبانويك ، (B) : لا يحدث تفاعل ، (C) : 2– بيوتانون"
+},
+{
+"k": "ج",
+"t": "(A) : لا يحدث تفاعل ، (B) : 2– ميثيل بروبانويك ، (C) : 2– بيوتانون"
+},
+{
+"k": "د",
+"t": "(A) : 2– ميثيل بروبانويك ، (B) : لا يحدث تفاعل ، (C) : حمض بيوتانويك"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0096",
+"question": "أى الكحولات التالية يتأكسد بثانى كرومات البوتاسيوم المحمضة، وعند نزع الماء منه بحمض كبريتيك مركز عند 180°C لا يعطى 2– ميثيل –1– بيوتين ؟ (استرشادى ٢٠٢٦)",
+"explanation": "2 ، 2– ثنائى ميثيل –1– بروبانول كحول أولى فيتأكسد. ولا يعطى 2– ميثيل –1– بيوتين عند نزع الماء.(أ) ، (ج) كحولات ثالثية لا تتأكسد، و (د) يعطى 2– ميثيل –1– بيوتين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3 ، 2 – ثنائى ميثيل –2– بيوتانول."
+},
+{
+"k": "ب",
+"t": "2 ، 2 – ثنائى ميثيل –1– بروبانول."
+},
+{
+"k": "ج",
+"t": "2– ميثيل –2– بروبانول."
+},
+{
+"k": "د",
+"t": "2– ميثيل –1– بيوتانول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0097",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات اللازمة للحصول على (هيدروكربون مشبع) من كحول لا يتأكسد بالعوامل المؤكسدة العادية ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الكحول الذى لا يتأكسد هو كحول ثالثى : 2– ميثيل –2– بروبانول. نزع الماء منه يعطى 2– ميثيل بروبين، وهدرجته تعطى 2– ميثيل بروبان (مشبع).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "نزع ماء من الإيثانول عند 180°C ثم هدرجة."
+},
+{
+"k": "ب",
+"t": "نزع ماء من 1– بروبانول بحمض كبريتيك عند 180°C"
+},
+{
+"k": "ج",
+"t": "نزع ماء من 2– ميثيل –2– بروبانول ثم هدرجة."
+},
+{
+"k": "د",
+"t": "نزع ماء من 2– بروبانول بحمض كبريتيك عند 180°C"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0098",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)\nأى مما يلى يُعد صحيحًا بالنسبة للمركبات (W ، Z ، Y ، X) ؟",
+"explanation": "(X) الأسيتيلين ← (هيدرة حفزية) أسيتالدهيد (Y) ← $\\ce{(H2)}$ إيثانول (Z) كحول أولى.(W) ثنائى إيثيل إيثر لا يتفاعل مع الصوديوم، والأسيتيلين يضيف على خطوتين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "المركب (X) يتفاعل بالإضافة على خطوة واحدة."
+},
+{
+"k": "ب",
+"t": "المركب (Y) هو البروبانال."
+},
+{
+"k": "ج",
+"t": "المركب (Z) يعتبر كحول أولى."
+},
+{
+"k": "د",
+"t": "المركب (W) يتفاعل مع فلز الصوديوم."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/ethanol/13.png",
+"figures": [
+"figs/ch/ethanol/13.png"
+]
+},
+{
+"id": "CH-L25-0099",
+"question": "كحول لا يمكن تحضيره بالهيدرة الحفزية، كل مما يلى ينطبق على هذا الكحول، ماعدا .......... (استرشادى ٢٠٢٦)",
+"explanation": "الكحول هو الميثانول (لا يحضر بالهيدرة الحفزية). الميثانول ليس له أيزومرات.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يمكن تحضيره بالطريقة العامة لتحضير الكحولات."
+},
+{
+"k": "ب",
+"t": "له أيزومرات بنائية."
+},
+{
+"k": "ج",
+"t": "له آثار ضارة على صحة الإنسان."
+},
+{
+"k": "د",
+"t": "يدخل فى تحضير الإسترات."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0100",
+"question": "أى مما يلى يُعبر عن ناتج التحلل المائى فى وسط قلوى للمركب 1– برومو –2– ميثيل بروبان ؟ (استرشادى ٢٠٢٦)",
+"explanation": "$\\ce{(CH3)2CHCH2Br + KOH -> (CH3)2CHCH2OH}$ الناتج 2– ميثيل –1– بروبانول (كحول أيزوبيوتيلى).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كحول بروبيلى ثانوى."
+},
+{
+"k": "ب",
+"t": "كحول أيزوبيوتيلى."
+},
+{
+"k": "ج",
+"t": "2– ميثيل –2– بروبانول."
+},
+{
+"k": "د",
+"t": "كحول بيوتيلى ثالثى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0101",
+"question": "مركبان عضويان (X ، Y) : (استرشادى ٢٠٢٦)(X) : 1– برومو –1– بروبانول.(Y) : 2– برومو –2– بروبانول. أُجريت العمليات (تحلل مائى قلوى ثم اختزال) على كل من المركبين (X) ، (Y) كلٍ على حدى. أى مما يلى يُعبر عن ناتج هذه العمليات على كل من المركبين (X) ، (Y) ؟",
+"explanation": "(X) ← (تحلل قلوى) تتكون مجموعتا $\\ce{OH}$ على نفس الكربون فيفقد ماء ويعطى بروبانال ← (اختزال) 1– بروبانول.(Y) ← بروبانون ← (اختزال) 2– بروبانول.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : بروبانال ، (Y) : بروبانون"
+},
+{
+"k": "ب",
+"t": "(X) : بروبانال ، (Y) : 2– بروبانول"
+},
+{
+"k": "ج",
+"t": "(X) : 1– بروبانول ، (Y) : 2– بروبانول"
+},
+{
+"k": "د",
+"t": "(X) : 1– بروبانول ، (Y) : بروبانون"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0102",
+"question": "أى مما يلى يُعبر عن خصائص كل نوع من أنواع الكحولات التالية ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الكحولات الأولية والثانوية تتأكسد بالبرمنجنات المحمضة، أما الثالثية فلا تتأكسد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تتفاعل الكحولات الأولية والثانوية مع فلز الصوديوم، بينما لا تتفاعل الكحولات الثالثية."
+},
+{
+"k": "ب",
+"t": "تتأكسد الكحولات الأولية فقط لتكوين خليط من الألدهيد والكيتون فى نهاية التفاعل."
+},
+{
+"k": "ج",
+"t": "تتميز الكحولات الأولية بسلسلة كربون مستمرة، بينما الثانوية والثالثية سلاسلها الكربونية متفرعة."
+},
+{
+"k": "د",
+"t": "تتفاعل الكحولات الأولية والثانوية مع برمنجنات البوتاسيوم المحمضة، بينما لا تتفاعل الكحولات الثالثية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0103",
+"question": "(X ، Y) أيزومران للصيغة $\\ce{C4H8O}$ لهما مجموعات وظيفية مختلفة، (X) يخضر محلول ثانى كرومات البوتاسيوم المحمضة بحمض الكبريتيك، بينما (Y) لا يزيل لون برمنجنات البوتاسيوم المحمضة. (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن (X) أو (Y) ؟",
+"explanation": "(X) 2– ميثيل بروبانال (ألدهيد يتأكسد فيخضر الدايكرومات $\\ce{).(Y)}$ بيوتانون (كيتون لا يتأكسد).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 2– ميثيل –1– بروبانول."
+},
+{
+"k": "ب",
+"t": "(Y) : 2– ميثيل بروبانال."
+},
+{
+"k": "ج",
+"t": "(X) : 2– ميثيل بروبانال."
+},
+{
+"k": "د",
+"t": "(Y) : 3– ميثيل –2– بيوتانون."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0104",
+"question": "(X ، Y ، Z) ثلاثة مشتقات هيدروكربونية لها الصيغ الجزيئية التالية : (استرشادى ٢٠٢٦)(X) : $\\ce{CH2O}$ ، (Y) : $\\ce{C2H6O}$ ، (Z) : $\\ce{C2H6O2}$\nأى مما يلى يُعبر عن (X ، Y ، Z) ؟",
+"explanation": "(X) $\\ce{CH2O}$ فورمالدهيد، (Y) $\\ce{C2H6O}$ كحول إيثيلى (أولى أحادى الهيدروكسيل).(Z) $\\ce{C2H6O2}$ إيثيلين جليكول (كحول أولى ثنائى الهيدروكسيل).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : كيتون ، (Y) : إثير أليفاتى ، (Z) : كحول أولى ثنائى الهيدروكسيل"
+},
+{
+"k": "ب",
+"t": "(X) : ألدهيد ، (Y) : كحول أولى أحادى الهيدروكسيل ، (Z) : كحول أولى ثنائى الهيدروكسيل"
+},
+{
+"k": "ج",
+"t": "(X) : حمض كربوكسيلى ، (Y) : كحول ثانوى أحادى الهيدروكسيل ، (Z) : إستر أليفاتى"
+},
+{
+"k": "د",
+"t": "(X) : ألدهيد ، (Y) : إثير أليفاتى ، (Z) : حمض كربوكسيلى"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0105",
+"question": "(X ، Y ، Z) ثلاثة مركبات عضوية لها الصيغة الجزيئية $\\ce{C3H8O}$ : (استرشادى ٢٠٢٦)(X) : يزيل لون محلول برمنجنات البوتاسيوم المحمضة ويتكون مركب يتفاعل مع كربونات الصوديوم.(Y) : يزيل لون محلول برمنجنات البوتاسيوم المحمضة ويتكون مركب لا يستجيب لتفاعل الحامضية.(Z) : لا يزيل لون محلول برمنجنات البوتاسيوم المحمضة. أى مما يلى يُعبر عن عدد مجموعات الميثيل فى كل من (X ، Y ، Z) ؟",
+"explanation": "(X) 1– بروبانول يتأكسد إلى حمض : 1 مجموعة ميثيل.(Y) 2– بروبانول يتأكسد إلى كيتون : 2 مجموعة ميثيل.(Z) ميثوكسى إيثان (إثير) : 2 مجموعة ميثيل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 1 ، (Y) : 0 ، (Z) : 2"
+},
+{
+"k": "ب",
+"t": "(X) : 2 ، (Y) : 1 ، (Z) : 2"
+},
+{
+"k": "ج",
+"t": "(X) : 2 ، (Y) : 2 ، (Z) : 1"
+},
+{
+"k": "د",
+"t": "(X) : 1 ، (Y) : 2 ، (Z) : 2"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0106",
+"question": "بالتحلل المائى القلوى للمركب (X) نحصل على أبسط كحول يحتوى على مجموعة إيثيل فرعية. (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن المركب (X) ؟",
+"explanation": "أبسط كحول به مجموعة إيثيل فرعية : 2– إيثيل –1– بيوتانول. وينتج من التحلل القلوى لـ 1– كلورو –2– إيثيل بيوتان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3– كلورو –2– إيثيل بنتان."
+},
+{
+"k": "ب",
+"t": "1– كلورو –2– إيثيل بيوتان."
+},
+{
+"k": "ج",
+"t": "2– كلورو –2– إيثيل بروبان."
+},
+{
+"k": "د",
+"t": "2– كلورو –2– إيثيل بنتان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0107",
+"question": "(X ، Y) أيزومران لمشتقات هيدروكربونية لها الصيغة العامة (Cₙ$\\ce{H2}$ₙ₊$\\ce{2O)}$ ، بكل منهما مجموعة وظيفية مختلفة، (X) درجة غليانه أعلى من $\\ce{(Y).}$ (استرشادى ٢٠٢٦)\nأى العمليات التالية يمكن من خلالها الحصول على الأيزومر (Y) من الأيزومر (X) ؟",
+"explanation": "(X) كحول و (Y) إثير (درجة غليانه أقل). الإثير يحضر من الكحول بالتسخين مع $\\ce{H2SO4}$ المركز عند 140°C",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدرة حفزية."
+},
+{
+"k": "ب",
+"t": "أكسدة تامة."
+},
+{
+"k": "ج",
+"t": "تسخين مع حمض كبريتيك مركز عند 180°C"
+},
+{
+"k": "د",
+"t": "تسخين مع حمض كبريتيك مركز عند 140°C"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0108",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)A → (تحلل مائى قلوى / Δ) → B → (أكسدة) → C أى مما يلى لا يُعبر عن المركبات (A ، B ، C) ؟",
+"explanation": "1– كلوروبروبان يعطى بالتحلل القلوى 1– بروبانول وليس الكحول الأيزوبروبيلى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : 1– كلوروبروبان، (B) : كحول أيزوبروبيلى، (C) : بروبانويك."
+},
+{
+"k": "ب",
+"t": "(A) : كلوريد إيثيل، (B) : كحول إيثيلى، (C) : حمض أسيتيك."
+},
+{
+"k": "ج",
+"t": "(A) : 2– كلوروبروبان، (B) : كحول أيزوبروبيلى، (C) : أسيتون."
+},
+{
+"k": "د",
+"t": "(A) : 1– كلوروبروبان، (B) : كحول بروبيلى أولى، (C) : بروبانويك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L25-0109",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)Cₙ$\\ce{H2}$ₙ → عملية (1) → Cₙ$\\ce{H2}$ₙ₊$\\ce{2OC}$ₙ$\\ce{H2}$ₙ → عملية (2) → Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$\nأى مما يلى يُعبر عن العمليات (1) و (2) وناتج كل منها ؟",
+"explanation": "(2) أكسدة الألكين (باير) تعطى كحولًا ثنائى الهيدروكسيل Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$\n(1) الهيدرة الحفزية تعطى كحولًا أحادى الهيدروكسيل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : أكسدة ينتج عنها كحول أحادى الهيدروكسيل."
+},
+{
+"k": "ب",
+"t": "(2) : أكسدة ينتج عنها كحول ثنائى الهيدروكسيل."
+},
+{
+"k": "ج",
+"t": "(1) : هيدرة حفزية ينتج عنها كحول ثنائى الهيدروكسيل."
+},
+{
+"k": "د",
+"t": "(2) : هيدرة حفزية ينتج عنها كحول أحادى الهيدروكسيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0110",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦ $\\ce{)C3H5Cl}$ (X) → هدرجة → Y → تحلل مائى قاعدى → Z أى الاختيارات التالية يُعبر عن عدد أيزومرات كل من (X) ، (Y) ، (Z) ؟",
+"explanation": "(X) $\\ce{C3H5Cl}$ له 4 أيزومرات (3 مفتوحة السلسلة + كلوروبروبان حلقى $\\ce{).(Y)}$ $\\ce{C3H7Cl}$ له أيزومران، و (Z) البروبانول له أيزومران كحوليان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 3 ، (Y) : 3 ، (Z) : 3"
+},
+{
+"k": "ب",
+"t": "(X) : 4 ، (Y) : 2 ، (Z) : 2"
+},
+{
+"k": "ج",
+"t": "(X) : 3 ، (Y) : 2 ، (Z) : 2"
+},
+{
+"k": "د",
+"t": "(X) : 4 ، (Y) : 3 ، (Z) : 2"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0111",
+"question": "(X) : كحول أولى له أيزومر آخر كحولى واحد. (استرشادى ٢٠٢٦)(Y) : هيدروكربون ينتج من نزع الماء من المركب (X).(Z) : أيزومر للمركب (Y). أى مما يلى يُعبر عن خواص المركب (Z) ؟",
+"explanation": "(X) 1– بروبانول، (Y) البروبين، (Z) البروبان الحلقى. البروبان الحلقى زوايا الروابط فيه صغيرة فهو أقل ثباتًا وأنشط وأسرع احتراقًا من البيوتان الحلقى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكثر استقرارًا من البروبان العادى."
+},
+{
+"k": "ب",
+"t": "أسرع فى الاحتراق من البيوتان الحلقى."
+},
+{
+"k": "ج",
+"t": "أبطأ فى الاحتراق من الهكسان العادى."
+},
+{
+"k": "د",
+"t": "أقل نشاطًا من البنتان الحلقى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0112",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)عند إضافة وفرة من محلول $\\ce{KOH}$ مع التسخين لكل من (X) ، (Y). أى مما يلى يُعبر عن المركب الناتج فى الحالتين ؟",
+"explanation": "(X) 1 ، 2– ثنائى بروموإيثان مع $\\ce{KOH}$ يعطى إيثيلين جليكول (كحول أولى، مونومر لـ PEG).(Y) بروموإيثان يعطى الإيثانول.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "فى حالة (X) : ينتج كحول ثانوى يُستخدم فى الترمومترات."
+},
+{
+"k": "ب",
+"t": "فى حالة (Y) : ينتج كحول ثانوى يُستخدم كمطهر للفم والأسنان."
+},
+{
+"k": "ج",
+"t": "فى حالة (X) : ينتج كحول أولى يعتبر مونومر لـ PEG"
+},
+{
+"k": "د",
+"t": "فى حالة (Y) : ينتج كحول أولى يُستخدم فى أحبار الأقلام."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/ethanol/14.png",
+"figures": [
+"figs/ch/ethanol/14.png"
+]
+},
+{
+"id": "CH-L25-0113",
+"question": "التفاعل التالى تم فى الظروف المناسبة : (استرشادى ٢٠٢٦)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(X) البروبين، هيدرته تعطى 2– بروبانول (كاربينول ثانوى). مع $\\ce{H2O2}$ يعطى بروبيلين جليكول (Y) وبه مجموعة كاربينول ثانوية وأخرى أولية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "كل من $\\ce{C3H8O}$ ، (Y) يحتوى على مجموعة كاربينول ثانوية."
+},
+{
+"k": "ب",
+"t": "كل من $\\ce{C3H8O}$ ، (Y) يحتوى على مجموعة كاربينول أولية."
+},
+{
+"k": "ج",
+"t": "مجموعة الكاربينول فى $\\ce{C3H8O}$ أولية، بينما فى (Y) ثانوية."
+},
+{
+"k": "د",
+"t": "مجموعة الكاربينول فى $\\ce{C3H8O}$ ثانوية، بينما فى (Y) ثالثية."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/ethanol/15.png",
+"figures": [
+"figs/ch/ethanol/15.png"
+]
+},
+{
+"id": "CH-L25-0114",
+"question": "أى مما يلى يمثل عدد الأيزومرات القابلة للأكسدة للصيغة $\\ce{C4H8O}$ ؟ (دور أول ٢٠٢٥)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "2"
+},
+{
+"k": "د",
+"t": "1"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L25-0115",
+"question": "من المخطط التالى : (دور أول ٢٠٢٥)(A) → تحلل مائى قاعدى → (B) → أكسدة تامة → (C)الصيغة العامة للمركب (C) هى Cₙ$\\ce{H2}$ₙO أى مما يلى يُعبر عن المركبات A ، B ، C ؟",
+"explanation": "الأكسدة التامة للكحول الثانوى تعطى كيتونًا Cₙ$\\ce{H2}$ₙ$\\ce{O2}$– كلوروبروبان ← 2– بروبانول ← بروبانون.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كلوروإيثان ، (B) : إيثانول ، (C) : أسيتالدهيد."
+},
+{
+"k": "ب",
+"t": "(A) : 1– برومو بيوتان ، (B) : بيوتانول ، (C) : حمض بيوتانويك."
+},
+{
+"k": "ج",
+"t": "(A) : كلوريد أيزوبروبيل ، (B) : 2– بروبانول ، (C) : بروبانال."
+},
+{
+"k": "د",
+"t": "(A) : 2– كلوروبروبان ، (B) : 2– بروبانول ، (C) : بروبانون."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0116",
+"question": "أى مما يلى يمثل الناتج النهائى للعمليات التالية : (دور أول ٢٠٢٥)نزع الماء فى وجود عامل حفاز من 3– ميثيل –1– بيوتانول ثم هيدرة حفزية للناتج ؟",
+"explanation": "نزع الماء يعطى 3– ميثيل –1– بيوتين، والهيدرة الحفزية (ماركونيكوف) تعطى 3– ميثيل –2– بيوتانول. فالناتج كحول ثانوى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كيتون."
+},
+{
+"k": "ب",
+"t": "كحول ثانوى."
+},
+{
+"k": "ج",
+"t": "كحول أولى."
+},
+{
+"k": "د",
+"t": "كحول ثالثى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0117",
+"question": "الجدول التالى يُعبر عن الصيغ العامة لأربعة مركبات عضوية هى (A ، B ، C ، D) : (دور أول ٢٠٢٥)(A) : Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$ ، (B) : Cₙ$\\ce{H2}$ₙO ، (C) : Cₙ$\\ce{H2}$ₙ₊$\\ce{2O3}$ ، (D) : CₙHₙO أى الاختيارات التالية يُعد صحيحًا ؟",
+"explanation": "(C) Cₙ$\\ce{H2}$ₙ₊$\\ce{2O3}$ الجليسرول يستخدم فى صناعة النسيج.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الصيغة (A) لمركب يستخدم كوقود للسيارات."
+},
+{
+"k": "ب",
+"t": "الصيغة (C) لمركب يستخدم فى صناعة النسيج."
+},
+{
+"k": "ج",
+"t": "الصيغة (B) لمركب يستخدم فى مستحضرات التجميل."
+},
+{
+"k": "د",
+"t": "الصيغة (D) لمركب يستخدم فى حفظ الأطعمة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0118",
+"question": "أى الاختيارات التالية يُعبر عن العمليات اللازمة للحصول على مادة تضاف للمنسوجات لتكسبها نعومة وليونة من 3- بروموبروبين ؟ (دور ثان ٢٠٢٤)",
+"explanation": "المادة المضافة للمنسوجات هى الجليسرول.$\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2Br}$ بالأكسدة بواسطة $\\ce{H2O2}$ تضاف مجموعتا $\\ce{OH}$ على الرابطة المزدوجة. ثم التحلل المائى القاعدى يستبدل Br بمجموعة $\\ce{OH}$ فيتكون الجليسرول.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هدرجة ثم تحلل مائى قاعدى."
+},
+{
+"k": "ب",
+"t": "إضافة $\\ce{HBr}$ ثم تحلل مائى قاعدى."
+},
+{
+"k": "ج",
+"t": "أكسدة بواسطة $\\ce{H2O2}$ ثم تحلل مائى قاعدى."
+},
+{
+"k": "د",
+"t": "هلجنة ثم هدرجة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0119",
+"question": "الصيغ الجزيئية لثلاثة مشتقات هيدروكربونية (X) ، (Y) ، (Z) هى : (دور ثان ٢٠٢٤)(X) : $\\ce{C3H8O3}$ ، (Y) : $\\ce{C2H6O2}$ ، (Z) : $\\ce{C3H8O}$ أى الاختيارات التالية صحيح ؟",
+"explanation": "(X) جليسرول ، (Y) إيثيلين جليكول ، (Z) بروبانول.2- بروبانول يتأكسد إلى أسيتون (كيتون). درجة غليان الجليكول أقل من الجليسرول لأن عدد مجموعات $\\ce{OH}$ أقل.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المركب (X) كحول ثلاثى الهيدروكسيل ودرجة غليانه أقل من (Y) ، (Z)."
+},
+{
+"k": "ب",
+"t": "عند أكسدة المركب (Z) يعطى كيتون ودرجة غليان المركب (Y) أقل من (X)."
+},
+{
+"k": "ج",
+"t": "المركب (Y) درجة غليانه أقل من المركب (Z) وأعلى من المركب (X)."
+},
+{
+"k": "د",
+"t": "المركب (X) يتفاعل مع الأحماض الدهنية ويكوّن صابون."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0120",
+"question": "عند التحلل المائى القلوى للمركب $\\ce{C3H7Br}$ الذى لا يحتوى على مجموعة ميثيلين، فإن المركب الناتج يكون .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "المركب الذى لا يحتوى على مجموعة ميثيلين (–$\\ce{CH2}$–) هو $\\ce{CH3}$–$\\ce{CHBr}$–$\\ce{CH3}$ تحلله المائى يعطى 2- بروبانول (كحول ثانوى).",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كحول ثانوى فقط."
+},
+{
+"k": "ب",
+"t": "كحول أولى فقط."
+},
+{
+"k": "ج",
+"t": "كحول أولى أو ثانوى."
+},
+{
+"k": "د",
+"t": "كحول أولى أو ثالثى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L25-0121",
+"question": "أربعة مركبات عضوية لها الصيغ التالية : (دور أول ٢٠٢٤)\nأى الاختيارات التالية يعبر عن التسمية غير الصحيحة حسب نظام الأيوباك ؟",
+"explanation": "المركب (1) $\\ce{CH3CH(OH)CH3}$ اسمه حسب الأيوباك 2- بروبانول. أيزوبروبانول اسم شائع وليس اسم أيوباك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "المركب (4) : 2 ، 1– ثنائى هيدروكسى بروبان."
+},
+{
+"k": "ب",
+"t": "المركب (2) : 1– بروبانول."
+},
+{
+"k": "ج",
+"t": "المركب (3) : 3 ، 2 ، 1– ثلاثى هيدروكسى بروبان."
+},
+{
+"k": "د",
+"t": "المركب (1) : أيزوبروبانول."
+}
+],
+"answer": "د",
+"figure": "figs/ch/ethanol/16.png",
+"figures": [
+"figs/ch/ethanol/16.png"
+]
+},
+{
+"id": "CH-L25-0122",
+"question": "عند التحلل المائى القاعدى لـ $\\ce{C3H7Br}$ بالتسخين فإنه يمكن أن يعطى .......... (دور أول ٢٠٢١)",
+"explanation": "$\\ce{C3H7Br}$ قد يكون 1- بروموبروبان أو 2- بروموبروبان. فيعطى بالتحلل كحول أولى أو كحول ثانوى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كحول أولى فقط."
+},
+{
+"k": "ب",
+"t": "كحول ثانوى فقط."
+},
+{
+"k": "ج",
+"t": "كحول أولى أو كحول ثالثى."
+},
+{
+"k": "د",
+"t": "كحول أولى أو كحول ثانوى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0123",
+"question": "الجدول التالى يعبر عن الصيغ الجزيئية لثلاثة مركبات عضوية : (دور أول ٢٠٢٤)(X) : $\\ce{C2H6O2}$ ، (Y) : $\\ce{C3H8O3}$ ، (Z) : $\\ce{C2H6O}$ أى الاختيارات التالية صحيح ؟",
+"explanation": "(X) $\\ce{C2H6O2}$ إيثيلين جليكول : يستخدم فى مبردات السيارات فى المناطق الباردة.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(Y) : كحول يستخدم فى تعقيم الفم والأسنان."
+},
+{
+"k": "ب",
+"t": "(X) : كحول يستخدم فى مبردات السيارات فى المناطق الباردة."
+},
+{
+"k": "ج",
+"t": "(Z) : حمض يستخدم فى صناعة الحرير الصناعى."
+},
+{
+"k": "د",
+"t": "(Y) : حمض يستخدم فى حفظ الأغذية."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0124",
+"question": "ثلاثة كحولات (X) ، (Y) ، (Z) لهم الصيغ التالية : (دور أول ٢٠٢٤)(X) : $\\ce{C2H5COH(CH3)2}$ ، (Y) : $\\ce{C2H5CHOHCH3}$ ، (Z) : $\\ce{(CH3)2CHCH2OH}$ أى الاختيارات التالية صحيح ؟",
+"explanation": "(X) كحول ثالثى (2- ميثيل -2- بيوتانول) لا يتأكسد بالعوامل المؤكسدة العادية. وكتلته المولية أكبر من (Y) فدرجة غليانه أعلى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) يتأكسد ويعطى حمض كربوكسيلى ودرجة غليانه أقل من (Z)."
+},
+{
+"k": "ب",
+"t": "(Y) يذوب فى الماء ويتأكسد إلى حمض كربوكسيلى."
+},
+{
+"k": "ج",
+"t": "(X) درجة غليانه أكبر من (Y) ولا يتأكسد فى الظروف العادية."
+},
+{
+"k": "د",
+"t": "(Z) يذوب فى الماء ويتأكسد إلى كيتون."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0125",
+"question": "عند التحلل المائى فى وسط قلوى لهاليد ألكيل أولى تكون المركب (A) ولهاليد ألكيل ثانوى تكون المركب (B)، فإن المركبين (A) ، (B) يكونان .......... (دور ثان ٢٠٢١)",
+"explanation": "هاليد الألكيل الأولى يعطى كحول أولى : 2- ميثيل -1- بروبانول. هاليد الألكيل الثانوى يعطى كحول ثانوى : 2- بيوتانول.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : 2– بيوتانول ، (B) : كحول أيزوبيوتيلى."
+},
+{
+"k": "ب",
+"t": "(A) : 1– بيوتانول ، (B) : 2– ميثيل –2– بروبانول."
+},
+{
+"k": "ج",
+"t": "(A) : 2– ميثيل –2– بروبانول ، (B) : 1– بيوتانول."
+},
+{
+"k": "د",
+"t": "(A) : 2– ميثيل –1– بروبانول ، (B) : 2– بيوتانول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0126",
+"question": "التفاعلات الآتية تحدث فى الظروف المناسبة للحصول على المركبات (B) ، (C) ، (D) كما يلى : (دور ثان ٢٠٢٢)فإن المركبات (A) ، (C) ، (D) هى ..........",
+"explanation": "بيوتانوات الصوديوم بالتقطير مع الجير الصودى تعطى البروبان (B). البروبان + $\\ce{Cl2}$ → (C) 1- كلوروبروبان. التحلل المائى → (D) 1- بروبانول (كحول أولى).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(A) : بيوتانوات الصوديوم ، (C) : 1– كلوروبروبان ، (D) : كحول أولى."
+},
+{
+"k": "ب",
+"t": "(A) : بيوتانوات الصوديوم ، (C) : 1– كلوروبروبان ، (D) : كحول ثانوى."
+},
+{
+"k": "ج",
+"t": "(A) : بروبانوات الصوديوم ، (C) : 1– كلوروبروبان ، (D) : كحول أولى."
+},
+{
+"k": "د",
+"t": "(A) : بروبانوات الصوديوم ، (C) : 2– كلوروبروبان ، (D) : كحول ثانوى."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/ethanol/17.png",
+"figures": [
+"figs/ch/ethanol/17.png"
+]
+},
+{
+"id": "CH-L25-0127",
+"question": "باستخدام المخطط المقابل : (دور ثان ٢٠٢٢)فأى مما يلى يعتبر صحيحًا ؟",
+"explanation": "الإيثين + $\\ce{Br2}$ → (A) 2 ، 1- ثنائى بروموإيثان. التحلل بوفرة $\\ce{KOH(aq) -> (B)}$ إيثيلين جليكول.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : بروموإيثان ، (B) : إيثانول."
+},
+{
+"k": "ب",
+"t": "(A) : 1 ، 1– ثنائى بروموإيثان ، (B) : إيثيلين جليكول."
+},
+{
+"k": "ج",
+"t": "(A) : 2 ، 1– ثنائى بروموإيثان ، (B) : إيثيلين جليكول."
+},
+{
+"k": "د",
+"t": "(A) : بروموإيثان ، (B) : إيثانال."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/ethanol/18.png",
+"figures": [
+"figs/ch/ethanol/18.png"
+]
+},
+{
+"id": "CH-L25-0128",
+"question": "أى من نواتج التفاعلات التالية لا يزيل لون محلول برمنجنات البوتاسيوم القاعدية ؟ (تجريبى / مارس ٢٠٢٣)",
+"explanation": "إضافة $\\ce{HBr}$ إلى 2- ميثيل -2- بيوتين تعطى هاليد ألكيل مشبع لا يزيل لون البرمنجنات. باقى النواتج ألكينات غير مشبعة تزيل اللون.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ناتج إضافة 1 mol من $\\ce{H2}$ إلى 1 mol من البروباين."
+},
+{
+"k": "ب",
+"t": "ناتج إضافة 1 mol من $\\ce{HBr}$ إلى 1 mol من 2– ميثيل –2– بيوتين."
+},
+{
+"k": "ج",
+"t": "ناتج نزع الماء من 1– بيوتانول."
+},
+{
+"k": "د",
+"t": "ناتج نزع الماء من 2– ميثيل –2– بروبانول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0129",
+"question": "لديك المركبان (A) و (B) ، المركب (A) ألكان مفتوح السلسلة، كتلته الجزيئية 58 ، والمركب (B) كحول مشبع أحادى الهيدروكسيل كتلته الجزيئية 60 ، فإن المركبين (A) ، (B) هما .......... (دور أول ٢٠٢١)[C = 12 , O = 16 , H = 1]",
+"explanation": "(A) ألكان كتلته 58 : $\\ce{C4H10}$ (بيوتان) غاز.(B) كحول كتلته 60 : $\\ce{C3H7OH}$ ، الروابط الهيدروجينية تجعل درجة غليانه أعلى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) غاز ، (B) أقل فى درجة الغليان من (A)."
+},
+{
+"k": "ب",
+"t": "(A) سائل ، (B) أعلى فى درجة الغليان من (A)."
+},
+{
+"k": "ج",
+"t": "(A) غاز ، (B) أعلى فى درجة الغليان من (A)."
+},
+{
+"k": "د",
+"t": "(A) سائل ، (B) أقل فى درجة الغليان من (A)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0130",
+"question": "باستخدام المخطط المقابل : (تجريبى / يونيو ٢٠٢١)حيث المركب (B) يحتوى المول منه على 12 مول ذرة، فإن المركبات (A) ، (B) ، (C) تكون ..........",
+"explanation": "المركب (B) به 12 ذرة : C₃H₈O(A) 2- بروموبروبان → (B) كحول أيزوبروبيلى (ثانوى) → (C) أسيتون.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : 2– بروموبروبان ، (B) : كحول أيزوبروبيلى ، (C) : أسيتون."
+},
+{
+"k": "ب",
+"t": "(A) : 2– بروموبروبان ، (B) : كحول بروبيلى ، (C) : حمض بروبانويك."
+},
+{
+"k": "ج",
+"t": "(A) : كلوريد إيثيل ، (B) : كحول إيثيلى ، (C) : حمض أسيتيك."
+},
+{
+"k": "د",
+"t": "(A) : كلوريد إيثيل ، (B) : كحول إيثيلى ، (C) : أسيتالدهيد."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/ethanol/19.png",
+"figures": [
+"figs/ch/ethanol/19.png"
+]
+},
+{
+"id": "CH-L25-0131",
+"question": "باستخدام المخطط المقابل : (دور أول ٢٠٢١)حيث المركب (C) يحتوى المول منه على 5 مول ذرة، فإن المركبات (A) ، (B) ، (C) تكون ..........",
+"explanation": "المركب (C) به 5 ذرات : $\\ce{HCOOH}$ حمض فورميك.(A) كلوريد ميثيل → (B) ميثانول → (C) حمض فورميك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كلوريد ميثيل ، (B) : ميثانول ، (C) : حمض فورميك."
+},
+{
+"k": "ب",
+"t": "(A) : كلوريد إيثيل ، (B) : إيثانول ، (C) : حمض أسيتيك."
+},
+{
+"k": "ج",
+"t": "(A) : كلوريد ميثيل ، (B) : ميثانول ، (C) : فورمالدهيد."
+},
+{
+"k": "د",
+"t": "(A) : كلوريد إيثيل ، (B) : إيثانول ، (C) : أسيتالدهيد."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/ethanol/20.png",
+"figures": [
+"figs/ch/ethanol/20.png"
+]
+},
+{
+"id": "CH-L25-0132",
+"question": "مركبان (A) ، (B) من مشتقات الهيدروكربونات، المركب (A) يتكون من اختزال المركب (B) (دور ثان ٢٠٢١)فإن (A) ، (B) ..........",
+"explanation": "اختزال الأسيتون $\\ce{CH3COCH3}$ يعطى كحول أيزوبروبيلى $\\ce{(CH3)2CHOH}$ فالمركب (A) هو $\\ce{(CH3)2CHOH}$ و (B) هو $\\ce{CH3COCH3}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{CH3COCH3}$ ، (B) : $\\ce{(CH3)2CHOH}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{CH3COOH}$ ، (B) : $\\ce{CH3CHO}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{(CH3)2CHOH}$ ، (B) : $\\ce{CH3COCH3}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{CH3COOH}$ ، (B) : $\\ce{CH3CH2CHO}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0133",
+"question": "يمكن الحصول على كحول من الإيثاين فى الظروف المناسبة من خلال .......... (دور ثان ٢٠٢٢)",
+"explanation": "هيدرة الإيثاين تعطى الأسيتالدهيد. اختزال الأسيتالدهيد يعطى الإيثانول.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدرة ثم أكسدة."
+},
+{
+"k": "ب",
+"t": "بلمرة ثم نيترة."
+},
+{
+"k": "ج",
+"t": "بلمرة ثم ألكلة."
+},
+{
+"k": "د",
+"t": "هيدرة ثم اختزال."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0134",
+"question": "الاسم الصحيح حسب نظام الأيوباك للمركب الذى له الصيغة الجزيئية $\\ce{C4H10O}$ هو .......... (دور ثان ٢٠٢٣)",
+"explanation": "$\\ce{C4H10O}$ كحول، و 2- ميثيل -2- بروبانول اسم أيوباك صحيح. البيوتانون والبيوتانال صيغتهما $\\ce{C4H8O}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– ميثيل –2– بروبانول."
+},
+{
+"k": "ب",
+"t": "بيوتانون."
+},
+{
+"k": "ج",
+"t": "بيوتانال."
+},
+{
+"k": "د",
+"t": "2– ميثيل بروبانال."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L25-0135",
+"question": "ثلاثة مركبات عضوية من مشتقات الهيدروكربونات : (دور أول ٢٠٢٣)المركب (A) : لا يقبل الأكسدة. المركب (B) : لا يُكون روابط هيدروجينية بين جزيئاته. المركب (C) : لا يتفاعل بالإضافة. فتكون المركبات (A) ، (B) ، (C) هى ..........",
+"explanation": "(A) $\\ce{C(CH3)3OH}$ كحول ثالثى لا يتأكسد.(B) $\\ce{CH3OCH3}$ إثير لا يكون روابط هيدروجينية بين جزيئاته.(C) الجليسرول مشبع لا يتفاعل بالإضافة.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C(CH3)3OH}$ ، (B) : $\\ce{CH3}$–O–$\\ce{CH3}$ ، (C) : $\\ce{C3H5(OH)3}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C3H7COOH}$ ، (B) : $\\ce{C2H5OH}$ ، (C) : $\\ce{C6H5OH}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C2H5COCH3}$ ، (B) : $\\ce{CH3COOCH3}$ ، (C) : $\\ce{C6H5OH}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{CH3CHOHCH3}$ ، (B) : $\\ce{CH3}$–O–$\\ce{CH3}$ ، (C) : $\\ce{C3H5(OH)3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L25-0136",
+"question": "أى الخطوات التالية صحيحة للحصول على مركب يستخدم كموسع للشرايين من 3– كلوروبروبين ؟ (دور أول ٢٠٢٤)",
+"explanation": "المركب الموسع للشرايين هو النيتروجليسرين. هلجنة بالإضافة : $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2Cl}$ → 3 ، 2 ، 1- ثلاثى كلوروبروبان. تحلل مائى قاعدى → جليسرول، ثم النيترة → نيتروجليسرين.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل مائى قاعدى ثم إضافة $\\ce{HCl}$ ثم نيترة."
+},
+{
+"k": "ب",
+"t": "هلجنة بالاستبدال ثم تحلل مائى قاعدى ثم نيترة."
+},
+{
+"k": "ج",
+"t": "هلجنة بالإضافة ثم تحلل مائى قاعدى ثم نيترة."
+},
+{
+"k": "د",
+"t": "إضافة $\\ce{HCl}$ ثم تحلل مائى قاعدى ثم نيترة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L25-0137",
+"question": "الصيغة $\\ce{C3H8O2}$ تعبر عن عدة مركبات عضوية. (دور أول ٢٠٢٤)\nأى الاختيارات التالية يعبر عن هذه المركبات ؟",
+"explanation": "$\\ce{C3H8O2}$ كحول ثنائى الهيدروكسيل.2 ، 1- ثنائى هيدروكسى بروبان و 3 ، 1- ثنائى هيدروكسى بروبان.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كحول أيزوبروبيلى – إثير إيثيل ميثيل – بروبانول."
+},
+{
+"k": "ب",
+"t": "2 ، 1– ثنائى هيدروكسى بروبان و 3 ، 1– ثنائى هيدروكسى بروبان."
+},
+{
+"k": "ج",
+"t": "إيثانوات ميثيل – ميثانوات إيثيل – حمض بروبانويك."
+},
+{
+"k": "د",
+"t": "حمض بروبانويك – بروبانون – بروبانال."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0138",
+"question": "(A) ، (B) ، (C) ثلاثة مركبات عضوية، عند إضافة محلول ثانى كرومات البوتاسيوم المحمضة إلى كل منهم على حدة وجد أن (A) ، (C) تغير لون ثانى كرومات البوتاسيوم المحمضة، بينما (B) لا تغير لون ثانى كرومات البوتاسيوم المحمضة، فأى الاختيارات الآتية يعتبر صحيحًا ؟ (تجريبى / مارس ٢٠٢٣)",
+"explanation": "(A) ، (C) يتأكسدان (ألدهيد أو كحول أولى أو ثانوى $\\ce{).(B)}$ لا يتأكسد : كحول ثالثى أو كيتون أو حمض.(A) $\\ce{C3H7CHO}$ ألدهيد و (B) $\\ce{C(CH3)3OH}$ كحول ثالثى.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C2H5COCH3}$ ، (C) : $\\ce{C4H9OH}$"
+},
+{
+"k": "ب",
+"t": "(B) : $\\ce{C3H7CHO}$ ، (A) : $\\ce{C2H5COCH3}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C3H7COOH}$ ، (C) : $\\ce{C3H7OH}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C3H7CHO}$ ، (B) : $\\ce{C(CH3)3OH}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L25-0139",
+"question": "(A) ، (B) ، (C) ثلاثة هيدروكربونات، تتميز بما يلى : (تجريبى / مارس ٢٠٢٣)(A) : مذيب عضوى. (B) : يحضر منه غاز يستخدم فى فرن مدركس. (C) : يحضر بنزع ماء من الكحولات الثالثية. فإن المركبات (A) ، (B) ، (C) تكون ..........",
+"explanation": "(A) البنزين مذيب عضوى.(B) الميثان يحضر منه الغاز المستخدم فى فرن مدركس.(C) نزع الماء من الكحولات الثالثية يعطى ألكين متفرع.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كحول ، (B) : إيثان ، (C) : إثير ثنائى الإيثيل."
+},
+{
+"k": "ب",
+"t": "(A) : بنزين ، (B) : ميثان ، (C) : ألكين متفرع."
+},
+{
+"k": "ج",
+"t": "(A) : ألكين متفرع ، (B) : إيثان ، (C) : ألكين غير متفرع."
+},
+{
+"k": "د",
+"t": "(A) : بنزين ، (B) : ميثان ، (C) : ألكان متفرع."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0140",
+"question": "من المخطط التالى : (دور ثان ٢٠٢٣)المركبان (B) ، (C) هما ..........",
+"explanation": "الهلجنة → (A) هاليد ألكيل → التحلل المائى → (B) كحول. الكحول + $\\ce{H2SO4}$ المركز عند 140°C → (C) إثير.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(B) : حمض ، (C) : هيدروكربون غير مشبع."
+},
+{
+"k": "ب",
+"t": "(B) : ألدهيد ، (C) : هيدروكربون مشبع."
+},
+{
+"k": "ج",
+"t": "(B) : كحول ، (C) : إثير."
+},
+{
+"k": "د",
+"t": "(B) : كيتون ، (C) : إثير."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/ethanol/21.png",
+"figures": [
+"figs/ch/ethanol/21.png"
+]
+},
+{
+"id": "CH-L25-0141",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)إذا علمت أن (C ، B) أيزومران :(١) اكتب الصيغ الكيميائية لكل من (X ، $\\ce{C).(}$ ٢) اذكر اسم العملية رقم (1).(٣) اكتب اسم الأيوباك للمركب الذى يعطى ملح عضوى صوديومى فى عملية واحدة.(٤) اكتب الصيغ البنائية لأيزومر كحولى للمركب (X) ولا يتأكسد بالعوامل المؤكسدة العادية.",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) (C) : $\\ce{C6H12O6}$ ، (X) : $\\ce{C2H5}$–O–$\\ce{C2H5}$\n(٢) العملية (1) : تخمر كحولى.(٣) الإيثانول.(٤) $\\ce{(CH3)3C}$–$\\ce{OH}$ (2- ميثيل -2- بروبانول).",
+"figure": "figs/ch/ethanol/22.png"
+},
+{
+"id": "CH-L25-0142",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)\n(١) اكتب اسم الأيوباك لكل من (X ، Z).(٢) اكتب الصيغ البنائية للأيزومرات المشبعة للمركب (X).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) (X) : 2- ميثيل -1- بروبين ، (Z) : 2- كلورو -2- ميثيل بروبان.(٢) البيوتان الحلقى (حلقة من 4 مجموعات $\\ce{CH2)}$. ميثيل بروبان حلقى (حلقة من 3 ذرات كربون عليها مجموعة $\\ce{CH3)}$.",
+"figure": "figs/ch/ethanol/23.png",
+"figures": [
+"figs/ch/ethanol/23.png"
+]
+},
+{
+"id": "CH-L25-0143",
+"question": "من المخطط التالى : (دور ثان ٢٠٢٤)إذا علمت أن كلًا من (X) ، (Y) ، (Z) مركبات عضوية، استنتج كل مما يلى :(١) اسم الأيوباك للمركب الناتج عن إضافة $\\ce{HBr}$ إلى المركب (Z).(٢) الصيغة البنائية للمركب الناتج من الهيدرة الحفزية للمركب (Z).(٣) اسم العملية (W) إذا علمت أن المركب (Y) يُحدث فورانًا مع كربونات الصوديوم.(٤) الصيغة الجزيئية للمركب (Y).",
+"explanation": "",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) 2- بروموبروبان.(٢) $\\ce{CH3}$–$\\ce{CH(OH)}$–$\\ce{CH3}$\n(٣) أكسدة تامة.(٤) $\\ce{C3H6O2}$",
+"figure": "figs/ch/ethanol/24.png"
+},
+{
+"id": "CH-L25-0144",
+"question": "ادرس المخطط المقابل ثم اذكر أسماء المركبات (A) ، (B) ، (C) تبعًا لنظام الأيوباك واسم العملية (1) ؟ (دور أول ٢٠٢٥)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (1)",
+"type": "essay",
+"answer": "(A) : 1- بروباين ، (B) : بروبانون ، (C) : 2 ، 2- ثنائى كلوروبروبان. العملية (1) : تحلل مائى قلوى.",
+"figure": "figs/ch/ethanol/25.png",
+"figures": [
+"figs/ch/ethanol/25.png"
+]
+},
+{
+"id": "CH-L25-0145",
+"question": "من المخطط التالى : (دور أول ٢٠٢٤)استنتج كلًا من :(١) اسم الأيوباك للهيدروكربونات (X) ، $\\ce{(Y).(}$ ٢) أسماء العمليات (1) ، (2).",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (3)",
+"type": "essay",
+"answer": "(١) (X) : بروبين ، (Y) : بروباين.(٢) (1) : هيدرة حفزية ، (2) : اختزال.",
+"figure": "figs/ch/ethanol/26.png",
+"figures": [
+"figs/ch/ethanol/26.png"
+]
+},
+{
+"id": "CH-L25-0146",
+"question": "ادرس المخطط التالي : أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "الهيدرة الحفزية لـ 2– ميثيل –2– بيوتين تعطي 2– ميثيل –2– بيوتانول (كحول ثالثي). وإضافة $\\ce{HCl}$ للألكين (ماركونيكوف) أو تفاعل الكحول مع $\\ce{HCl}$/$\\ce{ZnCl2}$ يعطي 2– كلورو –2– ميثيل بيوتان.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(B) : 2– كلورو –2– ميثيل بروبان ، (C) : 3– ميثيل –2– بيوتانول."
+},
+{
+"k": "ب",
+"t": "(A) : 2– ميثيل بروبين ، (B) : كلوريد أيزوبيوتيل."
+},
+{
+"k": "ج",
+"t": "(A) : 2– ميثيل بروبين ، (C) : 2– ميثيل –1– بروبانول."
+},
+{
+"k": "د",
+"t": "(A) : 2– ميثيل –2– بيوتين ، (B) : 2– كلورو –2– ميثيل بيوتان."
+}
+],
+"answer": "د",
+"figure": "figs/ch/ethanol/27.png",
+"figures": [
+"figs/ch/ethanol/27.png"
+]
+},
+{
+"id": "CH-L25-0147",
+"question": "مركبان عضويان (X ، Y) لهما نفس الصيغة الجزيئية $\\ce{C4H8O}$– (X) : يزيل لون محلول برمنجنات البوتاسيوم المحمضة.– (Y) : يُختزل إلى كحول ثانوي. أيٌّ مما يلي يعبر عن (X) و (Y)؟ (دور أول ٢٦)",
+"explanation": "(X) ألدهيد يتأكسد فيزيل لون البرمنجنات: 2– ميثيل بروبانال(Y) كيتون يختزل إلى كحول ثانوي: بيوتانون يعطي 2– بيوتانول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X : 2– ميثيل بروبانال ، Y : 2– ميثيل –1– بروبانول."
+},
+{
+"k": "ب",
+"t": "X : 2– ميثيل بروبانال ، Y : بيوتانون."
+},
+{
+"k": "ج",
+"t": "X : 2– ميثيل بروبانول ، Y : 2– بيوتانول."
+},
+{
+"k": "د",
+"t": "X : بيوتانال ، Y : أثير ثنائي الإيثيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0148",
+"question": "من المخطط التالي : إذا علمت أن :– المركب (Y) يخضع للصيغة Cₙ$\\ce{H2}$ₙO– المركبان (Z) ، (W) يخضعان للصيغة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "(X) الإيثاين ، (Y) الأسيتالدهيد ، (Z) الإيثانول ، (W) ثنائي إيثيل إيثر. نزع الماء من الإيثانول عند 180°C يعطي الإيثين أبسط ألكين.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(Y) : يعطي بالأكسدة كحول ثانوي."
+},
+{
+"k": "ب",
+"t": "(Y) : ينتج بالأكسدة التامة للمركب (Z)."
+},
+{
+"k": "ج",
+"t": "(Z) : يحضر منه أبسط ألكين."
+},
+{
+"k": "د",
+"t": "(W) : أيزومر للمركب (Z)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/ethanol/28.png",
+"figures": [
+"figs/ch/ethanol/28.png"
+]
+},
+{
+"id": "CH-L25-0149",
+"question": "ادرس المخطط التالي :R–$\\ce{OH}$ →(عملية Y) B →(هدرجة) 2– ميثيل بروبانأيُّ الاختيارات التالية يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "(B) هو 2– ميثيل بروبين، وينتج بنزع الماء من 2– ميثيل –1– بروبانول $\\ce{(CH3)2CHCH2OH}$ وهو كحول أولي والمجموعة R فيه تحتوي على مجموعتي ميثيل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "المجموعة R تحتوي على 3 مجموعات ميثيل، والكحول ثانوي."
+},
+{
+"k": "ب",
+"t": "المجموعة R تحتوي على مجموعتي ميثيل، والكحول أولي."
+},
+{
+"k": "ج",
+"t": "المجموعة R تحتوي على مجموعتي ميثيل، والكحول ثالثي."
+},
+{
+"k": "د",
+"t": "المجموعة R تحتوي على مجموعة ميثيل واحدة، والكحول ثانوي."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L25-0150",
+"question": "أيُّ الاختيارات التالية يعبر عن كحول يتأكسد بالعوامل المؤكسدة العادية وعند نزع ماء منه يعطي أبسط ألكين متفرع منه مجموعة إيثيل؟ (دور أول ٢٦)",
+"explanation": "أبسط ألكين متفرع منه مجموعة إيثيل هو 2– إيثيل –1– بيوتين $\\ce{CH2}$=$\\ce{C(C2H5)2}$ وينتج بنزع الماء من 2– إيثيل –1– بيوتانول $\\ce{(C2H5)2CHCH2OH}$ وهو كحول أولي يتأكسد.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– إيثيل –1– بيوتانول."
+},
+{
+"k": "ب",
+"t": "2– ميثيل –3– بنتانول."
+},
+{
+"k": "ج",
+"t": "2– ميثيل –2– بيوتانول."
+},
+{
+"k": "د",
+"t": "3– إيثيل –2– بنتانول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L25-0151",
+"question": "ادرس المخطط التالي علمًا بأن (n = 3) : أجب عن الأسئلة التالية :1 – اكتب اسم العملية (2).2 – اكتب اسم أيزومر للمركب (D).3 – اكتب الاسم الأيوباك لناتج إضافة وفرة من $\\ce{HBr}$ إلى المركب (A).4 – فسر : درجة غليان (C) أعلى من درجة غليان (D). (دور أول ٢٦)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+}
+]
+},
+"archive": {
+"lesson": "الإيثانول",
+"file": "./questions/chem/ethanol_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/ethanol/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (1)",
+"type": "essay",
+"answer": "(A) بروباين $\\ce{C3H4}$ ، (B) أسيتون $\\ce{C3H6O}$ ، (C) 2– بروبانول $\\ce{C3H8O}$ ، (D) بروبين $\\ce{C3H6}$\n(١) اختزال (هدرجة).(٢) بروبان حلقي (سيكلوبروبان).(٣) 2 ، 2– ثنائي برومو بروبان.(٤) لأن (C) كحول تترابط جزيئاته بروابط هيدروجينية، بينما (D) ألكين جزيئاته غير قطبية لا تكون روابط هيدروجينية.",
+"figure": "figs/ch/ethanol/29.png",
+"figures": [
+"figs/ch/ethanol/29.png"
+]
+}
+]
+}

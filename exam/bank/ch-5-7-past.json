@@ -1,0 +1,1546 @@
+{
+"lesson": "5-7",
+"title": "البنزين العطري",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/",
+"questions": [
+{
+"id": "CH-L23-0061",
+"question": "إذا علمت أن المركبين (A) ، (B) من الهيدروكربونات ولهما الصيغ الآتية : (استرشادى ٢٠٢٦)(A) : $\\ce{(CH)6}$ ، (B) : $\\ce{(CH2)6}$\nأى مما يلى ينطبق على المركبين (A) ، (B) ؟",
+"explanation": "(A) هو البنزين $\\ce{C6H6}$ ، و (B) هو الهكسان الحلقى $\\ce{C6H12}$ البنزين ينتج من اختزال الفينول (حمض الكربوليك) بالخارصين، وهدرجته تعطى الهكسان الحلقى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : ينتج من إعادة التشكيل المحفزة للهبتان ، (B) : ينتج من هيدرة الهكسين."
+},
+{
+"k": "ب",
+"t": "(A) : صيغته الجزيئية Cₙ$\\ce{H2}$ₙ ، (B) : صيغته الجزيئية CₙHₙ"
+},
+{
+"k": "ج",
+"t": "(A) : ينتج من اختزال حمض الكربوليك ، (B) : ينتج من هدرجة المركب (A)."
+},
+{
+"k": "د",
+"t": "(A) : ألكان مفتوح السلسلة ، (B) : ينتج من البلمرة الحلقية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0062",
+"question": "مركبان عضويان (X) ، (Y) : (استرشادى ٢٠٢٦)(X) : هيدروكربون يتفاعل مع الكلور بشدة ويصاحب التفاعل ضوء ولهب.(Y) : مشتق هالوچينى لهيدروكربون يستخدم كمبيد حشرى. أى مما يلى يعبر عن المركب (X) أو (Y) ؟",
+"explanation": "(Y) هو الجامكسان $\\ce{C6H6Cl6}$ مبيد حشرى، وهو مشتق أليفاتى (حلقى غير أروماتى) صيغته CₙHₙClₙ",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : هيدروكربون أروماتى يخضع للصيغة Cₙ$\\ce{H2}$ₙ₋₆"
+},
+{
+"k": "ب",
+"t": "(Y) : مشتق أروماتى يخضع للصيغة CₙHₙ₋$\\ce{1Cl}$"
+},
+{
+"k": "ج",
+"t": "(X) : هيدروكربون أليفاتى يخضع للصيغة Cₙ$\\ce{H2}$ₙ"
+},
+{
+"k": "د",
+"t": "(Y) : مشتق أليفاتى يخضع للصيغة CₙHₙClₙ"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0063",
+"question": "المعادلة التالية توضح أحد عمليات التكسير الحرارى الحفزى : (استرشادى ٢٠٢٦ $\\ce{)C20H42(s)}$ → X(l) + Y(g) + Z(l) (حفاز / ضغط / Δ)(X) : ألكين يحتوى المول منه على 30 مول من الذرات.(Y) : أثقل ألكين غازى. أى مما يلى لا يعبر عن المركب (Z) ؟",
+"explanation": "(X) : ألكين Cₙ$\\ce{H2}$ₙ به 3n ذرة = 30 ، n = 10 ، $\\ce{C10H20(Y)}$ أثقل ألكين غازى C₄H₈(Z) = $\\ce{C20H42}$ − $\\ce{C10H20}$ − $\\ce{C4H8}$ = $\\ce{C6H14}$ (هكسان)الهكسان ألكان مشبع لا يتفاعل بالإضافة مع $\\ce{HBr}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ينتج من هدرجة الهكساين."
+},
+{
+"k": "ب",
+"t": "يتفاعل مع هاليدات الهيدروچين $\\ce{(HBr)}$ وفقًا لقاعدة ماركونيكوف."
+},
+{
+"k": "ج",
+"t": "إعادة التشكيل الحفزى له تعطى مركب يستخدم كمذيب عضوى."
+},
+{
+"k": "د",
+"t": "يخضع للصيغة العامة Cₙ$\\ce{H2}$ₙ₊₂"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0064",
+"question": "سائل أروماتى (X) درجة غليانه 80°C أُجريت عليه التفاعلات المقابلة : (استرشادى ٢٠٢٦)X + كلور $\\ce{(UV)}$ → YX + كلور $\\ce{(UV}$/$\\ce{FeCl3)}$ → Z أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(X) هو البنزين (يغلى عند 80°C). مع الكلور فى ضوء $\\ce{UV}$ يتفاعل بالإضافة فيتكون (Y) الجامكسان $\\ce{C6H6Cl6}$ وهو مشتق أليفاتى. ومع $\\ce{FeCl3}$ يتفاعل بالاستبدال فيتكون (Z) الكلوروبنزين وهو مشتق أروماتى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(Y) مشتق أليفاتى."
+},
+{
+"k": "ب",
+"t": "(Y) هيدروكربون أروماتى."
+},
+{
+"k": "ج",
+"t": "(Z) هيدروكربون أروماتى."
+},
+{
+"k": "د",
+"t": "(Z) مشتق أليفاتى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0065",
+"question": "هيدروكربون أليفاتى مشبع (X) الصيغة العامة له Cₙ$\\ce{H2}$ₙ ويحتوى على 6 مجموعات ميثيلين. (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن الترتيب الصحيح للعمليات اللازمة للحصول على المركب (X) من كربيد الكالسيوم ؟",
+"explanation": "(X) هو الهكسان الحلقى $\\ce{C6H12CaC2}$ + $\\ce{H2O}$ ← الإيثاين ، البلمرة الثلاثية ← البنزين ، الهدرجة ← الهكسان الحلقى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تنقيط ماء ← بلمرة ثلاثية ← هلجنة."
+},
+{
+"k": "ب",
+"t": "تنقيط ماء ← هيدرة حفزية ← أكسدة."
+},
+{
+"k": "ج",
+"t": "تنقيط ماء ← بلمرة ثلاثية ← هدرجة."
+},
+{
+"k": "د",
+"t": "انحلال حرارى ← بلمرة ← هدرجة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0066",
+"question": "أى الاختيارات التالية يُعبر عن الترتيب الصحيح للعمليات اللازمة للحصول على مبيد حشرى أليفاتى صيغته CₙHₙClₙ من مركب أليفاتى صيغته Cₙ$\\ce{H2}$ₙ₊₂ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الهكسان (Cₙ$\\ce{H2}$ₙ₊₂) بإعادة التشكيل الحفزى يعطى البنزين. هلجنة البنزين فى وجود $\\ce{UV}$ تعطى الجامكسان $\\ce{C6H6Cl6}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إعادة تشكيل حفزى – هلجنة فى وجود عامل حفاز."
+},
+{
+"k": "ب",
+"t": "بلمرة ثلاثية – هلجنة فى وجود $\\ce{UV}$"
+},
+{
+"k": "ج",
+"t": "إعادة تشكيل حفزى – هلجنة فى وجود $\\ce{UV}$"
+},
+{
+"k": "د",
+"t": "بلمرة ثلاثية – هلجنة فى وجود عامل حفاز."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0067",
+"question": "أى الاختيارات التالية يعبر عن مركب لا يزيل لون البروم المذاب فى رابع كلوريد الكربون ؟ (استرشادى ٢٠٢٦)",
+"explanation": "إعادة التشكيل الحفزى للهكسان تعطى البنزين، وهو لا يزيل لون البروم بدون عامل حفاز. باقى الاختيارات تعطى إيثاين أو بروبين فيزول اللون.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ناتج تنقيط الماء على كربيد الكالسيوم."
+},
+{
+"k": "ب",
+"t": "ناتج إعادة التشكيل الحفزى للهكسان."
+},
+{
+"k": "ج",
+"t": "ناتج إضافة حمض الكبريتيك المركز للبروبانول عند 180°C"
+},
+{
+"k": "د",
+"t": "ناتج التسخين الشديد ثم التبريد السريع لناتج التقطير الجاف لأسيتات الصوديوم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0068",
+"question": "أى مما يلى يمثل المركب الناتج من إعادة التشكيل الحفزى لـ 3– إيثيل هكسان ثم هدرجة الناتج ؟ (دور أول ٢٠٢٥)",
+"explanation": "إعادة التشكيل الحفزى لـ 3– إيثيل هكسان تعطى إيثيل بنزين. وهدرجته تعطى إيثيل هكسان حلقى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إيثيل بنزين."
+},
+{
+"k": "ب",
+"t": "ثنائى ميثيل بنزين."
+},
+{
+"k": "ج",
+"t": "ميثيل هكسان حلقى."
+},
+{
+"k": "د",
+"t": "إيثيل هكسان حلقى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0069",
+"question": "أى مما يلى يمثل العملية الأخيرة للحصول على المركب التالى من البنزين ؟ (دور أول ٢٠٢٥)",
+"explanation": "الكلور يوجه إلى أرثو وبارا، ومجموعة النيترو توجه إلى ميتا. لذلك تتم الهلجنة أولًا ثم النيترة، فالعملية الأخيرة نيترة.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "نيترة."
+},
+{
+"k": "ب",
+"t": "بلمرة."
+},
+{
+"k": "ج",
+"t": "ألكلة."
+},
+{
+"k": "د",
+"t": "هلجنة."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/benzene/26.png",
+"figures": [
+"figs/ch/benzene/26.png"
+]
+},
+{
+"id": "CH-L23-0070",
+"question": "الجدول المقابل : يوضح الصيغة الجزيئية لثلاث مركبات عضوية هى X ، Y ، Z ، فإن .......... (تجريبى / يونيو ٢٠٢١)(X) : $\\ce{C3H6}$ ، (Y) : $\\ce{C7H8}$ ، (Z) : $\\ce{C3H8}$",
+"explanation": "(X) $\\ce{C3H6}$ يتبع Cₙ$\\ce{H2}$ₙ فيمكن أن يكون ألكانًا حلقيًا (بروبان حلقى).(Z) $\\ce{C3H8}$ ألكان عادى، و (Y) $\\ce{C7H8}$ التولوين أروماتى.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : ألكان حلقى ، (Z) : ألكان عادى ، (Y) : أروماتى."
+},
+{
+"k": "ب",
+"t": "(X) : ألكان عادى ، (Z) : ألكان حلقى ، (Y) : أروماتى."
+},
+{
+"k": "ج",
+"t": "(X) : ألكاين ، (Z) : ألكان عادى ، (Y) : أروماتى."
+},
+{
+"k": "د",
+"t": "(X) : أروماتى ، (Z) : ألكين ، (Y) : ألكاين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0071",
+"question": "لديك المركبات الأربعة الآتية : (دور أول ٢٠٢٢)(A) : $\\ce{C3H8}$ ، (B) : $\\ce{C6H6}$ ، (C) : $\\ce{C8H10}$ ، (D) : $\\ce{C2H2}$\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(A) البروبان أليفاتى مشبع، و (D) الإيثاين أليفاتى غير مشبع.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المركب (A) أليفاتى غير مشبع، المركب (C) أروماتى."
+},
+{
+"k": "ب",
+"t": "المركب (A) أليفاتى مشبع، المركب (D) أليفاتى غير مشبع."
+},
+{
+"k": "ج",
+"t": "المركب (B) أروماتى، المركب (D) أليفاتى مشبع."
+},
+{
+"k": "د",
+"t": "المركب (C) أروماتى، المركب (B) أليفاتى مشبع."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0072",
+"question": "بالاستعانة بالجدول الآتى : (دور ثان ٢٠٢٢)(A) : $\\ce{C3H4}$ ، (B) : $\\ce{C10H8}$ ، (C) : $\\ce{C4H8}$ ، (D) : $\\ce{C10H22}$ فإن الاختيار الصحيح الذى يُعبر عن المواد (A) ، (B) ، (C) ، (D) هو ..........",
+"explanation": "(A) $\\ce{C3H4}$ ألكاين ، (B) $\\ce{C10H8}$ النفثالين أروماتى ، (C) $\\ce{C4H8}$ ألكين ، (D) $\\ce{C10H22}$ ألكان.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : أروماتى ، (B) : ألكاين ، (C) : ألكين ، (D) : ألكان."
+},
+{
+"k": "ب",
+"t": "(A) : ألكاين ، (B) : أروماتى ، (C) : ألكان ، (D) : ألكين."
+},
+{
+"k": "ج",
+"t": "(A) : ألكاين ، (B) : أروماتى ، (C) : ألكين ، (D) : ألكان."
+},
+{
+"k": "د",
+"t": "(A) : ألكان حلقى ، (B) : أروماتى ، (C) : ألكان ، (D) : ألكان."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0073",
+"question": "من المركبات العضوية التالية : (دور أول ٢٠٢٤)(X) : $\\ce{C7H8}$ ، (Y) : $\\ce{C3H6}$ ، (Z) : $\\ce{C6H14}$\nأى الاختيارات التالية صحيح ؟",
+"explanation": "(X) $\\ce{C7H8}$ التولوين أروماتى يستخدم فى صناعة المتفجرات (TNT).(Y) $\\ce{C3H6}$ البروبين ألكين، ومنه البولى بروبيلين للسجاد.(Z) $\\ce{C6H14}$ الهكسان ألكان، ومنه البنزين بإعادة التشكيل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) ألكاين ويستخدم فى لهب الأوكسى أسيتيلين، (Y) ألكان ويستخدم فى تحضير البنزين، (Z) ألكين ويستخدم فى تحضير الأسيتالدهيد."
+},
+{
+"k": "ب",
+"t": "(X) أروماتى ويستخدم كمذيب عضوى، (Y) ألكين ويستخدم فى صناعة أكياس البلاستيك، (Z) ألكان ويستخدم كوقود."
+},
+{
+"k": "ج",
+"t": "(X) ألكان ويستخدم كمخدر، (Y) ألكان ويستخدم كوقود، (Z) أروماتى ويستخدم كمذيب عضوى."
+},
+{
+"k": "د",
+"t": "(X) أروماتى ويستخدم فى صناعة المتفجرات، (Y) ألكين ويستخدم فى صناعة السجاد، (Z) ألكان ويستخدم فى تحضير البنزين."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0074",
+"question": "كل من الخطوات الآتية يتم إجراؤها لتحويل مركب صيغته العامة Cₙ$\\ce{H2}$ₙ₊₂ إلى مركب صيغته العامة Cₙ$\\ce{H2}$ₙ ، ماعدا .......... (دور أول ٢٠٢٣)",
+"explanation": "التسخين الشديد والتبريد السريع للميثان يعطى الإيثاين، وهيدرته تعطى الأسيتالدهيد، واختزاله يعطى الإيثانول. والإيثانول ليس صيغته Cₙ$\\ce{H2}$ₙ",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تسخين شديد وتبريد سريع – بلمرة – هدرجة."
+},
+{
+"k": "ب",
+"t": "إعادة تشكيل – ألكلة – هدرجة."
+},
+{
+"k": "ج",
+"t": "هلجنة – تحلل قاعدى – نزع ماء."
+},
+{
+"k": "د",
+"t": "تسخين شديد وتبريد سريع – هيدرة حفزية – اختزال."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0075",
+"question": "عدد مولات الهيدروچين اللازم إضافتها إلى 1 mol من ثنائى فينيل أسيتيلين لتحويله إلى مركب مشبع يساوى .......... (دور أول ٢٠٢٢)",
+"explanation": "ثنائى فينيل أسيتيلين $\\ce{C6H5}$–C≡C–$\\ce{C6H5}$ الرابطة الثلاثية تحتاج 2 mol وكل حلقة بنزين 3 mol2 + 3 + 3 = 8 mol",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4 mol"
+},
+{
+"k": "ب",
+"t": "5 mol"
+},
+{
+"k": "ج",
+"t": "6 mol"
+},
+{
+"k": "د",
+"t": "8 mol"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0076",
+"question": "للحصول على ألكان حلقى من كربيد الكالسيوم نتبع الخطوات الآتية .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "$\\ce{CaC2}$ + الماء ← الإيثاين ، البلمرة ← البنزين ، الهدرجة ← الهكسان الحلقى.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل مع الماء / بلمرة / هدرجة."
+},
+{
+"k": "ب",
+"t": "هدرجة / بلمرة / التفاعل مع الماء."
+},
+{
+"k": "ج",
+"t": "التفاعل مع الماء / هدرجة / بلمرة."
+},
+{
+"k": "د",
+"t": "هدرجة / التفاعل مع الماء / بلمرة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0077",
+"question": "هدرجة المركب الناتج من اختزال الفينول فى الظروف المناسبة يؤدى إلى تكون .......... (دور أول ٢٠٢١)",
+"explanation": "اختزال الفينول يعطى البنزين، وهدرجته تعطى الهكسان الحلقى وهو مركب أليفاتى (حلقى).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض البكريك."
+},
+{
+"k": "ب",
+"t": "مركب أليفاتى."
+},
+{
+"k": "ج",
+"t": "كلوريد الڤاينيل."
+},
+{
+"k": "د",
+"t": "مركب أروماتى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0078",
+"question": "عدد مولات غاز الهيدروچين اللازم إضافتها إلى 2 mol من مركب فينيل أسيتيلين لتشبعه تساوى .......... (تجريبى / مارس ٢٠٢٣)",
+"explanation": "فينيل أسيتيلين $\\ce{C6H5}$–C≡$\\ce{CH}$ يحتاج 2 + 3 = 5 mol لكل مول.2 mol منه تحتاج 10 mol",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "5 mol"
+},
+{
+"k": "ب",
+"t": "10 mol"
+},
+{
+"k": "ج",
+"t": "4 mol"
+},
+{
+"k": "د",
+"t": "6 mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0079",
+"question": "من المخطط التالى : (تجريبى / مارس ٢٠٢٣)CₙHₙO → (اختزال) CₙHₙ → (1) (A) Cₙ$\\ce{H2}$ₙفإن العملية (1) ، والمركب (A) هما ..........",
+"explanation": "اختزال الفينول $\\ce{C6H6O}$ يعطى البنزين $\\ce{C6H6}$ هدرجة البنزين (العملية 1) تعطى الهكسان الحلقى $\\ce{C6H12}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : بلمرة ، (A) : هكسان حلقى."
+},
+{
+"k": "ب",
+"t": "(1) : هدرجة ، (A) : هكسان حلقى."
+},
+{
+"k": "ج",
+"t": "(1) : هدرجة ، (A) : هكسين."
+},
+{
+"k": "د",
+"t": "(1) : بلمرة ، (A) : هكسين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0080",
+"question": "للحصول على مركب أليفاتى يستخدم كمبيد حشرى من كربيد الكالسيوم، تكون الخطوات على الترتيب .......... (دور ثان ٢٠٢٢)",
+"explanation": "$\\ce{CaC2}$ + الماء ← الإيثاين ، البلمرة ← البنزين ، الهلجنة بالإضافة ← الجامكسان (مبيد حشرى).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تنقيط الماء – بلمرة – هلجنة بالإضافة."
+},
+{
+"k": "ب",
+"t": "تنقيط الماء – هدرجة – أكسدة."
+},
+{
+"k": "ج",
+"t": "تنقيط الماء – هدرجة – اختزال."
+},
+{
+"k": "د",
+"t": "تنقيط الماء – بلمرة – هلجنة بالاستبدال."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0081",
+"question": "الترتيب الصحيح للعمليات الكيميائية التى تستخدم لتحويل ألكان مكون من (5) ذرات إلى مبيد حشرى يتكون من (18) ذرة هى .......... (تجريبى / مارس ٢٠٢٣)",
+"explanation": "الألكان المكون من 5 ذرات هو الميثان، والمبيد المكون من 18 ذرة هو الجامكسان $\\ce{C6H6Cl6}$ تسخين شديد وتبريد سريع ← الإيثاين ، بلمرة ← البنزين ، هلجنة ← الجامكسان.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، السؤال متعدد الأجزاء (1)",
+"options": [
+{
+"k": "أ",
+"t": "تسخين شديد مع تبريد سريع ثم هلجنة ثم بلمرة."
+},
+{
+"k": "ب",
+"t": "بلمرة ثم هلجنة ثم تسخين شديد مع تبريد سريع."
+},
+{
+"k": "ج",
+"t": "تسخين شديد مع تبريد سريع ثم بلمرة ثم هلجنة."
+},
+{
+"k": "د",
+"t": "هلجنة ثم تسخين شديد مع تبريد سريع ثم بلمرة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0082",
+"question": "يمكن تحضير مركب أروماتى صيغته الجزيئية $\\ce{C8H10}$ من .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "$\\ce{C6H6}$ + $\\ce{C2H5Cl}$ ← $\\ce{(AlCl3)}$ $\\ce{C6H5C2H5}$ + $\\ce{HCl}$ إيثيل بنزين صيغته $\\ce{C8H10}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تفاعل كلوريد إيثيل مع بنزين فى وجود كلوريد ألومنيوم لامائى."
+},
+{
+"k": "ب",
+"t": "تفاعل كلوريد ميثيل مع بنزين فى وجود كلوريد ألومنيوم لامائى."
+},
+{
+"k": "ج",
+"t": "تسخين الهبتان فى وجود البلاتين."
+},
+{
+"k": "د",
+"t": "تسخين الهكسان فى وجود البلاتين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L23-0083",
+"question": "من المخطط التالى : (دور أول ٢٠٢٣ $\\ce{)C3H6}$ → (HX) (A) → $\\ce{(C6H6}$ + $\\ce{AlCl3}$ لامائى) (B)فإن كل من (A) ، (B) هما ..........",
+"explanation": "$\\ce{C3H6}$ + $\\ce{HCl}$ حسب ماركونيكوف يعطى كلوريد بروبيل ثانوى (A). ألكلة البنزين به تعطى 2– فينيل بروبان (B).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كلوريد بروبيل ثانوى ، (B) : 1– فينيل بروبان."
+},
+{
+"k": "ب",
+"t": "(A) : بروميد بروبيل أولى ، (B) : 1– فينيل بروبان."
+},
+{
+"k": "ج",
+"t": "(A) : كلوريد بروبيل ثانوى ، (B) : 2– فينيل بروبان."
+},
+{
+"k": "د",
+"t": "(A) : بروميد بروبيل أولى ، (B) : 2– فينيل بروبان."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0084",
+"question": "عند نيترة المركب المقابل (بنزالدهيد)، فإن الناتج يكون .......... (دور أول ٢٠٢٢)",
+"explanation": "مجموعة $\\ce{CHO}$ توجه إلى موضع ميتا، فالناتج ميتا – نيتروبنزالدهيد.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أرثو – نيتروبنزالدهيد."
+},
+{
+"k": "ب",
+"t": "بارا – نيتروبنزالدهيد."
+},
+{
+"k": "ج",
+"t": "ميتا – نيتروبنزالدهيد."
+},
+{
+"k": "د",
+"t": "خليط من أرثو وبارا – نيتروبنزالدهيد."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/27.png",
+"figures": [
+"figs/ch/benzene/27.png"
+]
+},
+{
+"id": "CH-L23-0085",
+"question": "عند إجراء عملية نيترة للمركب الناتج من إعادة التشكيل المحفزة للهبتان العادى يتكون .......... (دور أول ٢٠٢١)",
+"explanation": "إعادة تشكيل الهبتان تعطى التولوين، ونيترته تعطى TNT صيغته $\\ce{C7H5N3O6}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مبيد حشرى."
+},
+{
+"k": "ب",
+"t": "منظف صناعى."
+},
+{
+"k": "ج",
+"t": "مادة متفجرة، صيغتها الجزيئية $\\ce{C6H3N3O7}$"
+},
+{
+"k": "د",
+"t": "مادة متفجرة، صيغتها الجزيئية $\\ce{C7H5N3O6}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L23-0086",
+"question": "بعد دراسة الرسم البيانى المقابل : والذى يوضح العلاقة بين عدد ذرات الكربون وعدد ذرات الهيدروچين لبعض الهيدروكربونات. (دور ثان ٢٠٢٣)فإن العمليات المستخدمة للحصول على المركب (D) من المركب (A) هى ..........",
+"explanation": "(A) $\\ce{CH4}$ ، (B) $\\ce{C2H2}$ ، (C) $\\ce{C6H6}$ ، (D) $\\ce{C7H8}$ تسخين شديد ثم تبريد سريع ← الإيثاين ، بلمرة ← البنزين ، ألكلة ← التولوين.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "تسخين شديد ثم تبريد سريع – ألكلة – بلمرة."
+},
+{
+"k": "ب",
+"t": "تسخين شديد ثم تبريد سريع – بلمرة – ألكلة."
+},
+{
+"k": "ج",
+"t": "بلمرة – ألكلة – تسخين شديد ثم تبريد سريع."
+},
+{
+"k": "د",
+"t": "بلمرة – تسخين شديد ثم تبريد سريع – ألكلة."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/benzene/28.png",
+"figures": [
+"figs/ch/benzene/28.png"
+]
+},
+{
+"id": "CH-L23-0087",
+"question": "من المخطط التالى : (دور ثان ٢٠٢٣)هبتان → (إعادة تشكيل) (X) → (هدرجة) (Y)\nأى الاختيارات الآتية صحيحة بالنسبة لكل من (X) ، (Y) ؟",
+"explanation": "(X) التولوين، و (Y) ميثيل هكسان حلقى. كلاهما يتفاعل بالاستبدال (التولوين يتفاعل أيضًا بالإضافة بصعوبة).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) ، (Y) يتفاعلا بالإضافة."
+},
+{
+"k": "ب",
+"t": "(X) ، (Y) يتفاعلا بالاستبدال."
+},
+{
+"k": "ج",
+"t": "(Y) يتفاعل بالإضافة فقط."
+},
+{
+"k": "د",
+"t": "(X) يتفاعل بالاستبدال فقط."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0088",
+"question": "من التفاعل التالى : (استرشادى ٢٠٢٦ $\\ce{)C6H5CH2Cl}$ + $\\ce{C6H6}$ → A + B (فى وجود $\\ce{AlCl3)}$\nأى مما يلى يمثل كل من المركبين (A) ، (B) ؟",
+"explanation": "تفاعل فريدل كرافت : $\\ce{C6H5CH2Cl + C6H6 -> C6H5CH2C6H5 + HCl}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C6H5CHClC6H5}$ ، (B) : $\\ce{H2}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C6H5CH2C6H4Cl}$ ، (B) : $\\ce{H2}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C6H5CH2C6H5}$ ، (B) : $\\ce{HCl}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C6H5CH2C6H5}$ ، (B) : $\\ce{Cl2}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L23-0089",
+"question": "عند إجراء العمليات الكيميائية (هلجنة - التفاعل مع البنزين - نيترة) على الترتيب على (غاز يوجد فى مناجم الفحم)، فإن المركب الناتج يكون .......... (استرشادى ٢٠٢٦)",
+"explanation": "الميثان ← (هلجنة) كلوروميثان ← (+ بنزين) طولوين ← (نيترة) TNT",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مبيد حشرى ثلاثى نيتروبنزين."
+},
+{
+"k": "ب",
+"t": "مادة متفجرة TNT"
+},
+{
+"k": "ج",
+"t": "مادة متفجرة حمض البكريك."
+},
+{
+"k": "د",
+"t": "مبيد حشرى جامكسان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L23-0090",
+"question": "الجدول التالى يوضح الصيغ الكيميائية لمركبات عضوية : (استرشادى ٢٠٢٦)\nاكتب الاسم الأيوباك لكل مما يلى :(١) المركب الناتج من تفاعل مول من أحد المركبات السابقة مع 2 mol من البروم لينتج مركب مشبع.(٢) المركب الناتج من تفاعل $\\ce{HBr}$ مع أحد المركبات السابقة وفقًا لقاعدة ماركونيكوف فى الخطوة الأولى.(٣) المركبين الناتجين من تفاعل 2 mol من أحد المركبات السابقة مع 2 mol من الكلور فى الظروف المناسبة لذلك ليعطى أيزومرين كل منهما أحادى الكلور.",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (3)",
+"type": "essay",
+"answer": "(١) 1 ، 1 ، 2 ، 2– رباعى بروموإيثان (من الإيثاين (D) مع 2 mol بروم).(٢) 2– بروموبروبان (من البروبين (C) مع $\\ce{HBr).(}$ ٣) من التولوين (F) مع الكلور فى وجود عامل حفاز :2– كلوروتولوين (1– كلورو –2– ميثيل بنزين) ، و 4– كلوروتولوين (1– كلورو –4– ميثيل بنزين).",
+"figure": "figs/ch/benzene/29.png"
+},
+{
+"id": "CH-L23-0091",
+"question": "ادرس المركب التالي : أيٌّ مما يلي صحيح؟ (دور أول ٢٦)",
+"explanation": "المجموعتان في الموضعين 1 ، 3 (ميتا)، وتُرتب أبجديًا: 1– كلورو –3– ميثيل بنزين. مجموعتا الميثيل والكلور توجهان إلى أرثو وبارا، فلا يحضر بالطريقتين (أ) ، (ب).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "يُحضَّر بألكلة البنزين ثم التفاعل مع الكلور في وجود حفاز."
+},
+{
+"k": "ب",
+"t": "يُحضَّر بتفاعل البنزين مع الكلور في وجود حفاز ثم تفاعل فريدل كرافت."
+},
+{
+"k": "ج",
+"t": "يُسمى وفقًا لنظام الأيوباك [1– كلورو –3– ميثيل بنزين]."
+},
+{
+"k": "د",
+"t": "الاسم الشائع له أرثوكلوروطولوين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/benzene/30.png",
+"figures": [
+"figs/ch/benzene/30.png"
+]
+},
+{
+"id": "CH-L23-0092",
+"question": "(A ، B) هيدروكربونات حلقية يحتوي كل منهما على نفس عدد ذرات الكربون :(A) : أليفاتي مشبع.(B) : أروماتي. أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "هدرجة الطولوين تعطي ميثيل هكسان حلقي $\\ce{C7H14}$ وإعادة التشكيل الحفزي للهبتان تعطي الطولوين $\\ce{C7H8}$ ، وكلاهما 7 ذرات كربون.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+}
+]
+},
+"archive": {
+"lesson": "البنزين العطري",
+"file": "./questions/chem/benzene_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/benzene/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : هكسان حلقي ، (B) : طولوين."
+},
+{
+"k": "ب",
+"t": "(A) : يَنتُج من هدرجة البنزين ، (B) : درجة غليانه أعلى من البنزين."
+},
+{
+"k": "ج",
+"t": "(A) : ميثيل هكسان حلقي ، (B) : بنزين."
+},
+{
+"k": "د",
+"t": "(A) : يَنتُج من هدرجة الطولوين ، (B) : يَنتُج من إعادة التشكيل الحفزي للهبتان."
+}
+],
+"answer": "د"
+}
+]
+}

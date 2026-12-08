@@ -1,0 +1,3187 @@
+{
+"lesson": "5-12",
+"title": "الإسترات",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/",
+"questions": [
+{
+"id": "CH-L28-0086",
+"question": "حمض كربوكسيلى أحادى القاعدية (يحتوى على عدد مجموعات كربوكسيل يساوى عدد ذرات الكربون) عند إضافته إلى كحول درجة تجمده −110.5°C (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن عدد أيزومرات المركب الناتج التى بها نفس المجموعة الفعالة ؟",
+"explanation": "الحمض هو حمض الفورميك $\\ce{HCOOH}$ (ذرة كربون واحدة ومجموعة كربوكسيل واحدة). الكحول هو الإيثانول، والناتج فورمات الإيثيل $\\ce{HCOOC2H5}$ له أيزومر إسترى واحد : أسيتات الميثيل $\\ce{CH3COOCH3}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0"
+},
+{
+"k": "ب",
+"t": "1"
+},
+{
+"k": "ج",
+"t": "2"
+},
+{
+"k": "د",
+"t": "3"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0087",
+"question": "ادرس المركب المقابل : (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن النتائج الصحيحة عند إجراء التجارب الآتية على هذا المركب ؟ التجربة 1 : إضافة بيكربونات الصوديوم. التجربة 2 : اختزال بالهيدروچين ثم إضافة محلول كلوريد الحديد $\\ce{(III)}$. التجربة 3 : تحلل مائى فى وسط حمضى.",
+"explanation": "المركب به مجموعة $\\ce{COOH}$ : يتفاعل مع $\\ce{NaHCO3}$ ويتصاعد $\\ce{CO2}$ الذى يعكر ماء الجير. به مجموعة $\\ce{OH}$ فينولية : يتلون بالبنفسجى مع $\\ce{FeCl3}$ به رابطة إستر مع حمض أمينو أسيتيك، فالتحلل المائى يعطى حمض الجلايسين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(1) يحدث فوران ويتصاعد غاز يعكر ماء الجير الرائق ، (2) يتلون المحلول باللون البنفسجى ، (3) يتكون حمض البنزويك."
+},
+{
+"k": "ب",
+"t": "(1) لا يحدث فوران ، (2) يتلون المحلول باللون البنفسجى ، (3) يتكون حمض الأسيتيك."
+},
+{
+"k": "ج",
+"t": "(1) لا يحدث فوران ، (2) لا يتغير اللون ، (3) يتكون حمض الجلايسين."
+},
+{
+"k": "د",
+"t": "(1) يحدث فوران ويتصاعد غاز يعكر ماء الجير الرائق ، (2) يتلون المحلول باللون البنفسجى ، (3) يتكون حمض الجلايسين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/esters/25.png",
+"figures": [
+"figs/ch/esters/25.png"
+]
+},
+{
+"id": "CH-L28-0088",
+"question": "ثلاثة مركبات عضوية (A) ، (B) ، (C) لها الصيغة الجزيئية $\\ce{C4H8O2}$ (استرشادى ٢٠٢٦)(A) : يتفاعل مع هيدروكسيد الصوديوم على البارد.(B) : لا يتفاعل مع هيدروكسيد الصوديوم على البارد.(C) : يحدث له تفاعل التصبن وينتج أبسط كحول. أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(A) يتفاعل مع $\\ce{NaOH}$ على البارد فهو حمض : حمض البيوتيريك.(B) لا يتفاعل على البارد فهو إستر : إيثانوات الإيثيل.(C) تصبنه يعطى الميثانول، فهو بروبانوات الميثيل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : حمض البيوتيريك / (B) : إيثانوات الإيثيل."
+},
+{
+"k": "ب",
+"t": "(C) : ميثانوات البروبيل / (B) : بروبانوات الميثيل."
+},
+{
+"k": "ج",
+"t": "(A) : حمض 2-ميثيل بروبانويك / (C) : إيثانوات الإيثيل."
+},
+{
+"k": "د",
+"t": "(C) : بروبانوات الميثيل / (B) : حمض البيوتانويك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0089",
+"question": "أى العمليات التالية صحيحة للحصول على مركب صيغته CₙHₙO من المركب $\\ce{C7H6O2}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "$\\ce{C7H6O2}$ هنا هو فورمات الفينيل $\\ce{HCOOC6H5}$ تحلله المائى الحمضى يعطى الفينول $\\ce{C6H6O}$ (CₙHₙO) وحمض الفورميك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل مائى قاعدى."
+},
+{
+"k": "ب",
+"t": "نزع ماء."
+},
+{
+"k": "ج",
+"t": "تحلل مائى حمضى."
+},
+{
+"k": "د",
+"t": "تعادل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0090",
+"question": "أى أزواج المركبات التالية يمكن أن يستخدم فى إنتاج بوليمر (فى ثلاث عمليات كيميائية فقط)، يستخدم فى صناعة الشرايين وصمامات القلب ؟ (استرشادى ٢٠٢٦)",
+"explanation": "البوليمر هو الداكرون (من إيثيلين جليكول وحمض التيرفثاليك). الإيثيلين ← (أكسدة) إيثيلين جليكول ، بارا–ميثيل طولوين ← (أكسدة) حمض التيرفثاليك، ثم البلمرة بالتكاثف. فهى ثلاث عمليات فقط.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إيثيلين وبارا–ميثيل طولوين."
+},
+{
+"k": "ب",
+"t": "إيثيلين جليكول وحمض التيرفثاليك."
+},
+{
+"k": "ج",
+"t": "إيثانول وبارا–ميثيل طولوين."
+},
+{
+"k": "د",
+"t": "أسيتيلين وإيثانول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0091",
+"question": "حمض كربوكسيلى له الصيغة $\\ce{C3H6O3}$ ، تم إجراء التفاعلات التالية عليه : (استرشادى ٢٠٢٦)تفاعل (1) : أضيف إليه ميثانول فتفاعل كحمض. تفاعل (2) : أضيف إليه حمض الأسيتيك فتفاعل ككحول. أى مما يلى يعبر عن ناتج كل من التفاعلين (1) ، (2) ؟",
+"explanation": "الحمض هو حمض اللاكتيك $\\ce{CH3CH(OH)COOH}$ مع الميثانول يتفاعل كحمض : $\\ce{CH3CH(OH)COOCH3}$ مع حمض الأسيتيك يتفاعل ككحول : $\\ce{CH3CH(OCOCH3)COOH}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{CH3CH(OCOCH3)COOH}$ ، (2) : $\\ce{CH3CH(OH)COOCH3}$"
+},
+{
+"k": "ب",
+"t": "(1) : $\\ce{CH3CH(OH)COOCH3}$ ، (2) : $\\ce{CH3CH(OCOCH3)COOH}$"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{CH3COOCH3}$ ، (2) : $\\ce{CH3CH(OH)COOH}$"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{CH3CH(OH)COOCH3}$ ، (2) : $\\ce{CH3COOCH3}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0092",
+"question": "عند التحلل المائى الحامضى لإستر فورمات البروبيل، ينتج مركب (X) يتفاعل مع هيدروكسيد الصوديوم. (استرشادى ٢٠٢٦)جميع ما يلى من خواص المركب (X) ، ماعدا ..........",
+"explanation": "التحلل المائى لفورمات البروبيل يعطى حمض الفورميك (X) $\\ce{HCOOH}$ حمض الفورميك لا يتفاعل مع الأحماض الهالوچينية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ليس له أيزومرات."
+},
+{
+"k": "ب",
+"t": "صيغته الجزيئية $\\ce{CH2O2}$"
+},
+{
+"k": "ج",
+"t": "يتفاعل مع الأحماض الهالوچينية."
+},
+{
+"k": "د",
+"t": "تفرزه بعض الحشرات."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0093",
+"question": "(X ، Y ، Z) ثلاثة مركبات عضوية : (استرشادى ٢٠٢٦)(X) : أبسط مركب هيدروكسيلى أليفاتى.(Y) : أبسط حمض كربوكسيلى هيدروكسيلى أروماتى.(Z) : ينتج من تفاعل (X) و (Y). أى مما يلى يُعبر عن كل من (X ، Y ، Z) ؟",
+"explanation": "(X) الكحول الميثيلى، (Y) حمض السلسليك. تفاعلهما يعطى سلسيلات الميثيل (زيت المروخ).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : كحول ميثيلى ، (Y) : حمض سلسليك ، (Z) : أسيتيل حمض السلسليك"
+},
+{
+"k": "ب",
+"t": "(X) : كحول إيثيلى ، (Y) : حمض بنزويك ، (Z) : إستر بنزوات الإيثيل"
+},
+{
+"k": "ج",
+"t": "(X) : كحول ميثيلى ، (Y) : حمض سلسليك ، (Z) : إستر سلسيلات الميثيل"
+},
+{
+"k": "د",
+"t": "(X) : فينول ، (Y) : حمض فورميك ، (Z) : إستر فورمات الفينيل"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0094",
+"question": "من المخطط الآتى : (استرشادى ٢٠٢٦ $\\ce{)C6H6}$ → ألكلة → X → أكسدة → Y → $\\ce{(+C2H5OH)}$ → Z أى مما يلى يُعبر عن المركب (Z) ؟",
+"explanation": "البنزين ← (ألكلة) طولوين ← (أكسدة) حمض بنزويك ← $\\ce{(+C2H5OH)}$ بنزوات الإيثيل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "إيثانوات البنزيل."
+},
+{
+"k": "ب",
+"t": "بنزوات الإيثيل."
+},
+{
+"k": "ج",
+"t": "إيثانوات الفينيل."
+},
+{
+"k": "د",
+"t": "بنزوات الميثيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0095",
+"question": "من الجدول الآتى : (استرشادى ٢٠٢٦)تجربة 1 : المركب X + $\\ce{CH3OH}$ ← مركب له رائحة الفاكهة. تجربة 2 : المركب Y + $\\ce{KMnO4}$ المحمضة ← يزول اللون البنفسجى. تجربة 3 : المركب Z + ماء البروم ← يتكون راسب أبيض. أى مما يلى يعبر عن المركبات (X ، Y ، Z) ؟",
+"explanation": "(X) حمض الأسيتيك : مع الميثانول يعطى إستر له رائحة الفاكهة.(Y) 2– بروبانول (كحول ثانوى) يزيل لون KMnO₄(Z) حمض الكربوليك يعطى راسبًا أبيض مع ماء البروم.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض أسيتيك ، (Y) : 2– بروبانول ، (Z) : حمض كربوليك."
+},
+{
+"k": "ب",
+"t": "(X) : حمض كربوليك ، (Y) : 2– ميثيل –2– بروبانول ، (Z) : حمض أسيتيك."
+},
+{
+"k": "ج",
+"t": "(X) : حمض ميثانويك ، (Y) : حمض بنزويك ، (Z) : حمض كربوليك."
+},
+{
+"k": "د",
+"t": "(X) : أسيتالدهيد ، (Y) : 2– بروبانول ، (Z) : حمض كربوليك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0096",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات الكيميائية اللازمة لتحضير البروبان من بروبانوات البروبيل ؟ (استرشادى ٢٠٢٦)",
+"explanation": "بروبانوات البروبيل ← (تحلل قاعدى) 1– بروبانول ← (نزع ماء) بروبين ← (هدرجة حفزية) بروبان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل مائى قاعدى ← تقطير جاف لملح الحمض ← هدرجة حفزية."
+},
+{
+"k": "ب",
+"t": "تحلل مائى قاعدى ← نزع ماء ← هدرجة حفزية."
+},
+{
+"k": "ج",
+"t": "تحلل مائى حمضى ← أكسدة ← نزع ماء."
+},
+{
+"k": "د",
+"t": "تحلل مائى حمضى ← أكسدة ← إضافة هيدروكسيد الصوديوم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0097",
+"question": "أى من المركبات الهيدروكسيلية التالية لا يمكن الحصول عليه بالتحلل النشادرى لأحد أيزومرات بنزوات الإيثيل ؟ (استرشادى ٢٠٢٦)",
+"explanation": "أيزومرات بنزوات الإيثيل $\\ce{(C9H10O2)}$ مثل : فينيل أسيتات الميثيل، أسيتات البنزيل، فورمات فينيل إيثيل. تعطى بالتحلل النشادرى $\\ce{CH3OH}$ و $\\ce{C6H5CH2OH}$ و $\\ce{C6H5CH2CH2OH}$ أما $\\ce{C2H5OH}$ فينتج من بنزوات الإيثيل نفسها وليس من أيزومر لها.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H5CH2CH2OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C6H5CH2OH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C2H5OH}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0098",
+"question": "(X ، Y ، Z) ثلاثة مشتقات هيدروكربونية : (استرشادى ٢٠٢٦)(X) : له الصيغة العامة Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ويتفاعل مع الفلزات النشطة.(Y) : له الصيغة العامة Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ولا يتفاعل مع الفلزات النشطة.(Z) : له الصيغة العامة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ ويتفاعل مع الفلزات النشطة. فإذا كانت الكتل المولية لـ (X ، Y ، Z) متساوية، أى مما يلى يُعد صحيحًا بالنسبة لدرجة الغليان ؟",
+"explanation": "(X) حمض كربوكسيلى، (Y) إستر، (Z) كحول. عند تساوى الكتل : الحمض > الكحول > الإستر فى درجة الغليان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "درجة غليان (Y) أعلى من (Z)."
+},
+{
+"k": "ب",
+"t": "درجة غليان (Z) أعلى من (X)."
+},
+{
+"k": "ج",
+"t": "درجة غليان (Y) أعلى من (X)."
+},
+{
+"k": "د",
+"t": "درجة غليان (X) أعلى من (Z)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0099",
+"question": "ثلاثة مركبات عضوية تستخدم فى صناعة البوليمرات : (استرشادى ٢٠٢٦)(تفاعل المركب الأول مع المركب الثانى) يعطى بوليمر يستخدم لعلاج أمراض القلب.(تفاعل المركب الثالث مع ألدهيد) يعطى بوليمر يستخدم فى صناعة طفايات السجائر. أى مما يلى يعبر عن كل من المركبات الثلاثة ؟",
+"explanation": "الداكرون (لعلاج أمراض القلب) من إيثيلين جليكول وحمض التيرفثاليك. الباكليت (طفايات السجائر) من حمض الكربوليك والفورمالدهيد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأول : إيثاين ، الثانى : فلوريد هيدروچين ، الثالث : التيفلون"
+},
+{
+"k": "ب",
+"t": "الأول : إيثيلين جليكول ، الثانى : حمض فثاليك ، الثالث : حمض الكربوليك"
+},
+{
+"k": "ج",
+"t": "الأول : إيثيلين جليكول ، الثانى : حمض تيرفثاليك ، الثالث : حمض الكربوليك"
+},
+{
+"k": "د",
+"t": "الأول : حمض فثاليك ، الثانى : حمض كربوليك ، الثالث : إيثيلين جليكول"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0100",
+"question": "مركب (X) له الصيغة الجزيئية : $\\ce{C7H7NO}$ (استرشادى ٢٠٢٦)\nأى الإسترات التالية يستخدم لتحضير المركب (X) ؟",
+"explanation": "المركب (X) هو البنزاميد $\\ce{C6H5CONH2}$ يحضر بالتحلل النشادرى لبنزوات الميثيل $\\ce{C6H5COOCH3}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H5}$–$\\ce{COO}$–$\\ce{CH3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H5}$–$\\ce{OOC}$–$\\ce{CH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C5H11}$–$\\ce{COO}$–$\\ce{CH3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C5H11}$–$\\ce{OOC}$–$\\ce{CH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0101",
+"question": "ثلاثة مركبات عضوية (A ، B ، C) : (استرشادى ٢٠٢٦)عند إضافة وفرة من هيدروكسيد الصوديوم إلى مول من المركبات الثلاثة :(B) : يستهلك ضعف كمية $\\ce{NaOH}$ التى يستهلكها (A).(C) : لا يتفاعل. عند تسخين (A) مع (C) يتكون مركب يستخدم فى صناعة مكسبات الطعم. أى مما يلى يُعبر عن المركبات (A ، B ، C) ؟",
+"explanation": "(A) حمض اللاكتيك $\\ce{C3H6O3}$ يستهلك 1 مول $\\ce{NaOH(B)}$ حمض السلسليك $\\ce{C7H6O3}$ يستهلك 2 مول $\\ce{NaOH(C)}$ الإيثانول لا يتفاعل، ويكون مع (A) إستر.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C7H6O3}$ ، (C) : $\\ce{C2H6O}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C7H6O3}$ ، (B) : $\\ce{C3H6O3}$ ، (C) : $\\ce{C2H6O}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C2H6O}$ ، (B) : $\\ce{C3H6O3}$ ، (C) : $\\ce{C7H6O3}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C2H6O}$ ، (C) : $\\ce{C7H6O3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0102",
+"question": "أى مما يلى يُعبر عن اسم الأيوباك لناتج التحلل المائى فى وسط حمضى للمركب $\\ce{C6H5OOCCH3}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "$\\ce{C6H5OOCCH3}$ أسيتات الفينيل. تحللها يعطى حمض الإيثانويك والفينول.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض أسيتيك وهيدروكسى بنزين."
+},
+{
+"k": "ب",
+"t": "حمض إيثانويك وفينول."
+},
+{
+"k": "ج",
+"t": "ميثانول وحمض البنزويك."
+},
+{
+"k": "د",
+"t": "كحول ميثيلى وحمض البنزويك."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0103",
+"question": "ثلاثة أحماض عضوية (A ، B ، C) : (استرشادى ٢٠٢٦)(A) : ينتج من تفاعل 3 مول من الصودا الكاوية مع مول من 1 ، 1 ، 1– ثلاثى كلوروإيثان.(B) : ينتج من تخمُّر سكر اللبن بفعل بعض أنواع البكتيريا.(C) : يتفاعل مع الميثانول مكونًا مادة تستخدم لتخفيف الآلام الروماتيزمية. أى مما يلى يُعبر عن الأحماض السابقة ؟",
+"explanation": "(A) حمض الأسيتيك $\\ce{C2H4O2}$ ، (B) حمض اللاكتيك $\\ce{C3H6O3(C)}$ حمض السلسليك $\\ce{C7H6O3}$ يكون مع الميثانول زيت المروخ.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C2H4O2}$ ، (B) : $\\ce{C3H6O3}$ ، (C) : $\\ce{C7H6O3}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C2H4O2}$ ، (C) : $\\ce{C7H6O3}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C2H4O2}$ ، (B) : $\\ce{C7H6O3}$ ، (C) : $\\ce{C3H6O3}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C7H6O3}$ ، (C) : $\\ce{C2H4O2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0104",
+"question": "حمض الجليكوليك (هيدروكسى إيثانويك) صيغته $\\ce{HO}$–$\\ce{CH2COOH}$ ، تم إجراء التجارب التالية عليه : (استرشادى ٢٠٢٦)التجربة (A) : تفاعل مع الميثانول. التجربة (B) : تفاعل مع حمض الأسيتيك. أى مما يلى يُعبر عن الصيغة الكيميائية لناتج كل من التجربتين (A) و (B) ؟",
+"explanation": "مع الميثانول يتفاعل كحمض : $\\ce{HO}$–$\\ce{CH2}$–$\\ce{COOCH3}$ مع حمض الأسيتيك يتفاعل ككحول : $\\ce{CH3COO}$–$\\ce{CH2}$–$\\ce{COOH}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{HO}$–$\\ce{CH2}$–$\\ce{COOCH3}$ ، (B) : $\\ce{CH3COO}$–$\\ce{CH2}$–$\\ce{COOH}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{CH3}$–$\\ce{COO}$–$\\ce{CH2COOH}$ ، (B) : $\\ce{HO}$–$\\ce{CH2}$–$\\ce{COOCH3}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{HO}$–$\\ce{CH2COOH}$ ، (B) : $\\ce{CH3}$–$\\ce{COO}$–$\\ce{CH2}$–$\\ce{COO}$–$\\ce{CH3}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{CH3O}$–$\\ce{CH2COOH}$ ، (B) : $\\ce{HO}$–$\\ce{CH2COO}$–$\\ce{CH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0105",
+"question": "(A ، B ، C) ثلاثة مركبات عضوية لها الصيغ الجزيئية التالية : (استرشادى ٢٠٢٦)(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C2H4O2}$ ، (C) : $\\ce{C4H8O2}$ التحلل النشادرى للمركب (C) يعطى أميد المركب (B). كل مما يلى يُعبر عن تفاعلات المركبات (A ، B ، C)، ماعدا ..........",
+"explanation": "(A) حمض اللاكتيك، (B) حمض الأسيتيك، (C) أسيتات الإيثيل. حمض اللاكتيك يحتوى على $\\ce{OH}$ كحولية فيتفاعل مع حمض الأسيتيك، فالعبارة (ب) خاطئة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) ، (B) تتفاعل مع كربونات الفلزات، بينما (C) لا يتفاعل معه."
+},
+{
+"k": "ب",
+"t": "(A) لا يتفاعل مع (B) ولكنه يتفاعل مع الكحولات."
+},
+{
+"k": "ج",
+"t": "(A) ، (B) تتفاعل مع الفلزات النشطة، (C) يتفاعل مع هيدروكسيدات الفلزات بالتسخين."
+},
+{
+"k": "د",
+"t": "(C) أحد أيزومراته يتفاعل مع الفلزات النشطة وهيدروكسيداتها وكربوناتها وبيكربوناتها."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0106",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات الكيميائية اللازمة للحصول على البروبان من مركب له الصيغة الكيميائية $\\ce{CH3CH2COOCH2CH2CH3}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "بروبانوات البروبيل ← (تحلل قاعدى) 1– بروبانول ← (نزع ماء) بروبين ← (هدرجة) بروبان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل مائى قاعدى ← تقطير جاف ← هدرجة حفزية."
+},
+{
+"k": "ب",
+"t": "تحلل مائى قاعدى ← نزع ماء ← هدرجة حفزية."
+},
+{
+"k": "ج",
+"t": "تحلل مائى حمضى ← أكسدة ← نزع ماء."
+},
+{
+"k": "د",
+"t": "تحلل مائى حمضى ← اختزال ← نزع ماء."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0107",
+"question": "(X ، Y) مركبات عضوية : (استرشادى ٢٠٢٦)(X) : صيغته الجزيئية $\\ce{C3H8O3(Y)}$ : الصيغة العامة له Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ حيث (n) لا تقل عن 4 عند تفاعل مول من (X) مع 3 mol من (Y) يتكون المركب (Z). أى مما يلى يُعبر عن استخدام المركب (Z) ؟",
+"explanation": "(X) الجليسرول يتفاعل مع 3 مول حمض دهنى فيتكون زيت أو دهن (Z). الزيوت والدهون تستخدم فى صناعة الصابون.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "شرايين القلب الصناعية."
+},
+{
+"k": "ب",
+"t": "الوقاية من جلطات الدم."
+},
+{
+"k": "ج",
+"t": "صناعة الصابون."
+},
+{
+"k": "د",
+"t": "دهان لتخفيف الآلام الروماتيزمية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0108",
+"question": "أى مما يلى يُعبر عن الصيغة البنائية للمركب الناتج من تفاعل ناتج أكسدة الكحول الإيثيلى مع ناتج اختزال حمض البنزويك ؟ (استرشادى ٢٠٢٦)",
+"explanation": "أكسدة الكحول الإيثيلى تعطى حمض الأسيتيك، واختزال حمض البنزويك يعطى الكحول البنزيلى. الإستر الناتج أسيتات البنزيل : $\\ce{C6H5CH2OCOCH3}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H5CH2OCOCH3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H5CH2COOCH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3COOC6H5}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H5OCOCH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0109",
+"question": "عند التحلل المائى فى وسط حمضى لمركب بنزوات البروبيل ينتج مركب حمضى (X) وعند تفاعل المركب (X) مع أبسط كحول أليفاتى ينتج المركب $\\ce{(Y).}$ (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن أيزومر المركب (Y) ؟",
+"explanation": "(X) حمض البنزويك، ومع الميثانول يعطى بنزوات الميثيل (Y) $\\ce{C8H8O2}$ أيزومرها أسيتات الفينيل $\\ce{CH3COOC6H5}$ $\\ce{(C8H8O2)}$.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "فورمات الفينيل."
+},
+{
+"k": "ب",
+"t": "فورمات البيوتيل."
+},
+{
+"k": "ج",
+"t": "أسيتات الفينيل."
+},
+{
+"k": "د",
+"t": "بنزوات الفينيل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0110",
+"question": "مركبان عضويان (X ، Y) إذا كانت الصيغة الجزيئية للمركب (X) هى $\\ce{C2H6O2}$ ، بينما المركب (Y) صيغته $\\ce{C2H4O2}$ (استرشادى ٢٠٢٦)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(X) إيثيلين جليكول و (Y) حمض الأسيتيك. تفاعلهما معًا يكون إستر.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كلاهما يتفاعل مع هيدروكسيد الصوديوم."
+},
+{
+"k": "ب",
+"t": "كلاهما يتفاعل مع الأحماض الهالوچينية."
+},
+{
+"k": "ج",
+"t": "كلاهما قابل للأكسدة بمحلول برمنجنات البوتاسيوم."
+},
+{
+"k": "د",
+"t": "عند تفاعلهما معًا يتكون إستر."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0111",
+"question": "أى أزواج المركبات التالية ينتج عن تفاعلها المركب $\\ce{C2H5OOCC6H5}$ ؟ (دور أول ٢٠٢٥)",
+"explanation": "$\\ce{C2H5OOCC6H5}$ بنزوات الإيثيل، تنتج من حمض البنزويك والإيثانول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "فينول وحمض إيثانويك."
+},
+{
+"k": "ب",
+"t": "فينول وحمض بروبانويك."
+},
+{
+"k": "ج",
+"t": "حمض بنزويك وميثانول."
+},
+{
+"k": "د",
+"t": "حمض بنزويك وإيثانول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0112",
+"question": "ثلاثة مركبات عضوية : (دور أول ٢٠٢٥)المركب (A) : له الصيغة Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ولا يتفاعل مع $\\ce{NaHCO3}$ المركب (B) : أبسط مركب له الصيغة Cₙ$\\ce{H2}$ₙO ولا يتأكسد بالعوامل المؤكسدة العادية. المركب (C) : له الصيغة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ ويتفاعل مع الصوديوم. أى مما يلى يُعد صحيح ؟",
+"explanation": "(A) إستر، (B) الأسيتون، (C) كحول.2– بروبانول يتأكسد إلى الأسيتون، ويتفاعل مع حمض لتحضير إستر.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "درجة غليان (A) أكبر من (C) المساوى له فى الكتلة المولية."
+},
+{
+"k": "ب",
+"t": "المركب (B) ينتج من أكسدة المركب (C) ومن اختزال المركب (A)."
+},
+{
+"k": "ج",
+"t": "المركب (C) يتأكسد ويعطى المركب (B) ويدخل فى تحضير المركب (A)."
+},
+{
+"k": "د",
+"t": "المركب (A) هو ناتج تفاعل المركب (C) مع المركب (B)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0113",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات الكيميائية التى تستخدم لتحضير ألياف الداكرون ؟ (دور أول ٢٠٢٥)",
+"explanation": "الطولوين ← (ألكلة) بارا–زيلين ← (أكسدة تامة) حمض التيرفثاليك ← (أسترة مع إيثيلين جليكول) الداكرون.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ألكلة الطولوين / أكسدة تامة / أسترة."
+},
+{
+"k": "ب",
+"t": "إعادة تشكيل محفزة لميثيل هكسان / أكسدة / أسترة."
+},
+{
+"k": "ج",
+"t": "إعادة تشكيل محفزة للهبتان / أكسدة / أسترة."
+},
+{
+"k": "د",
+"t": "هيدرة حفزية للإيثاين / أكسدة / أسترة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0114",
+"question": "أربعة مركبات عضوية : (دور أول ٢٠٢٥)المركب (A) : $\\ce{C7H6O3}$",
+"explanation": "(A) حمض السلسليك $\\ce{C7H6O3}$ و (C) الميثانول $\\ce{CH4O}$ تفاعلهما (أسترة) يعطى سلسيلات الميثيل وهو زيت المروخ.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المركب (B) يتفاعل مع المركب (C) لتكوين مركب عازل للحرارة."
+},
+{
+"k": "ب",
+"t": "المركب (A) يتفاعل مع المركب (C) لتكوين ألياف الداكرون."
+},
+{
+"k": "ج",
+"t": "التحلل الحامضى للمركب (D) يُعطى المركب (B)."
+},
+{
+"k": "د",
+"t": "يتفاعل المركب (A) مع المركب (C) ويعطى زيت المروخ."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0115",
+"question": "أى الأزواج التالية ليست أيزومرات ؟ (دور ثان ٢٠٢٤)",
+"explanation": "أسيتات الإيثيل $\\ce{C4H8O2}$ وحمض البروبانويك $\\ce{C3H6O2}$ مختلفان فى الصيغة الجزيئية. باقى الأزواج لها نفس الصيغة الجزيئية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أسيتات الإيثيل وحمض البروبانويك."
+},
+{
+"k": "ب",
+"t": "2- إيثيل -1- بيوتين و 2- هكسين."
+},
+{
+"k": "ج",
+"t": "2- بيوتانول وإثير ثنائى الإيثيل."
+},
+{
+"k": "د",
+"t": "بروبانال وأسيتون."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0116",
+"question": "الصيغة الجزيئية لكل من المركبين (X) ، (Y) هى : (دور ثان ٢٠٢٤)(X) : $\\ce{C4H8O}$ ، (Y) : $\\ce{C6H12O2}$\nأى الاختيارات التالية يُعبر عن الاسم الصحيح لكل منهما، حسب نظام الأيوباك ؟",
+"explanation": "$\\ce{C4H8O}$ : بيوتانال.$\\ce{C6H12O2}$ : بيوتانوات الإيثيل $\\ce{(C3H7COOC2H5)}$.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : بيوتانول ، (Y) : هكسانويك."
+},
+{
+"k": "ب",
+"t": "(X) : بيوتانالدهيد ، (Y) : إستر بروبانوات البروبيل."
+},
+{
+"k": "ج",
+"t": "(X) : بيوتانال ، (Y) : إستر بيوتانوات الإيثيل."
+},
+{
+"k": "د",
+"t": "(X) : بيوتانول ، (Y) : إستر أسيتات البيوتيل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0117",
+"question": "الجدول التالى يُعبر عن درجة غليان ثلاثة مركبات عضوية (X) ، (Y) ، (Z) لها نفس الكتلة المولية : (دور ثان ٢٠٢٤)(X) : 31.8°C ، (Y) : 97.8°C ، (Z) : 118°C أى الاختيارات التالية يُعبر عن هذه المركبات ؟",
+"explanation": "المركبات لها نفس الكتلة المولية. الإستر لا يكون روابط هيدروجينية فدرجة غليانه أقل. الحمض يكون روابط هيدروجينية أكثر من الكحول فدرجة غليانه أعلى.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "(X) : إستر ، (Y) : حمض ، (Z) : كحول."
+},
+{
+"k": "ب",
+"t": "(X) : حمض ، (Y) : كحول ، (Z) : إستر."
+},
+{
+"k": "ج",
+"t": "(X) : كحول ، (Y) : حمض ، (Z) : إستر."
+},
+{
+"k": "د",
+"t": "(X) : إستر ، (Y) : كحول ، (Z) : حمض."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0118",
+"question": "من المخطط الآتى : (دور ثان ٢٠٢٤)\nأى الاختيارات التالية صحيح ؟",
+"explanation": "$\\ce{C6H6}$ + $\\ce{Cl2}$ → (A) كلوروبنزين.(A) + $\\ce{CH3Cl}$ → (B) أرثو كلوروطولوين (+ بارا كلوروطولوين $\\ce{).(B)}$ + $\\ce{NaOH}$ → (C) أرثو كريزول، ثم الأكسدة → (D) حمض السلسليك.(D) + $\\ce{CH3OH}$ → (E) سلسيلات الميثيل (زيت المروخ) لتخفيف الآلام الروماتيزمية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "المركب (D) حمض فثاليك ، والمركب (E) إستر يُستخدم لتخفيف الآلام الروماتيزمية."
+},
+{
+"k": "ب",
+"t": "المركب (B) أرثو–كلوروطولوين ، والمركب (E) إستر يُستخدم لتخفيف آلام الصداع."
+},
+{
+"k": "ج",
+"t": "المركب (D) حمض سلسليك ، والمركب (E) إستر يُستخدم فى منع جلطات الدم."
+},
+{
+"k": "د",
+"t": "المركب (A) كلوروبنزين ، والمركب (E) إستر يُستخدم لتخفيف الآلام الروماتيزمية."
+}
+],
+"answer": "د",
+"figure": "figs/ch/esters/26.png",
+"figures": [
+"figs/ch/esters/26.png"
+]
+},
+{
+"id": "CH-L28-0119",
+"question": "ادرس المخطط التالى : (دور ثان ٢٠٢٤)الاختيار الذى يُعبر عن المواد (X) ، (Y) هو ..........",
+"explanation": "(X) تيرفثالات ثنائى الميثيل، يتفاعل مع $\\ce{NaOH}$ ويعطى تيرفثالات الصوديوم. تقطير الملح مع الجير الصودى يعطى البنزين.(Y) بالتحلل النشادرى : تيرفثالاميد (مركب ثنائى الأميد).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : يتحلل فى وسط حامضى ويعطى حمض أروماتى ثنائى القاعدية ، (Y) : مركب أحادى الأميد."
+},
+{
+"k": "ب",
+"t": "(X) : يتحلل فى وسط حامضى ويعطى كحول أليفاتى أحادى الهيدروكسيل ، (Y) : مركب أحادى الأميد."
+},
+{
+"k": "ج",
+"t": "(X) : يتفاعل مع $\\ce{NaOH}$ ويعطى كحول أروماتى ثنائى الهيدروكسيل ، (Y) : مركب ثنائى الأميد."
+},
+{
+"k": "د",
+"t": "(X) : يتفاعل مع $\\ce{NaOH}$ ويعطى ملحًا يمكن استخدامه فى تحضير البنزين ، (Y) : مركب ثنائى الأميد."
+}
+],
+"answer": "د",
+"figure": "figs/ch/esters/27.png",
+"figures": [
+"figs/ch/esters/27.png"
+]
+},
+{
+"id": "CH-L28-0120",
+"question": "من المخطط المقابل : (دور أول ٢٠٢٣)فأى الاختيارات التالية يُعتبر صحيح ؟",
+"explanation": "(B) لاكتات الميثيل (إستر) يحتوى على مجموعة $\\ce{OH}$ كحولية ثانوية. فيتأكسد ويزيل لون البرمنجنات المحمضة.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "المركب (A) لا يحدث فوران عند إضافة كربونات الصوديوم إليه."
+},
+{
+"k": "ب",
+"t": "المركب (B) يكون أسيتاميد عند التحلل النشادرى له."
+},
+{
+"k": "ج",
+"t": "المركب (A) يزيل لون برمنجنات البوتاسيوم البنفسجية المحمضة."
+},
+{
+"k": "د",
+"t": "المركب (B) يزيل لون برمنجنات البوتاسيوم البنفسجية المحمضة."
+}
+],
+"answer": "د",
+"figure": "figs/ch/esters/28.png",
+"figures": [
+"figs/ch/esters/28.png"
+]
+},
+{
+"id": "CH-L28-0121",
+"question": "(X) ، (Y) ، (Z) ثلاثة مشتقات هيدروكربونية. (تجريبى / مارس ٢٠٢٣)(X) : يمكن أكسدته واختزاله.(Y) : أيزومر لكحول.(Z) : ينتج من تفاعل حمض مع كحول. أى الاختيارات التالية يعتبر صحيحًا ؟",
+"explanation": "(X) يتأكسد ويختزل : ألدهيد.(Y) أيزومر للكحول : إثير.(Z) ينتج من تفاعل حمض مع كحول : إستر.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : ألدهيد ، (Y) : إثير ، (Z) : إستر."
+},
+{
+"k": "ب",
+"t": "(X) : كيتون ، (Z) : إستر."
+},
+{
+"k": "ج",
+"t": "(X) : ألدهيد ، (Z) : إثير."
+},
+{
+"k": "د",
+"t": "(X) : كحول ، (Y) : إستر."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0122",
+"question": "من المخططات الآتية : (دور أول ٢٠٢٤)إذا علمت أن : n = 2 فى المركب A ، n = 3 فى المركب B أى الاختيارات التالية صحيح ؟",
+"explanation": "(A) $\\ce{C2H6O}$ إيثانول بالأكسدة التامة → (D) حمض الأسيتيك.(B) $\\ce{C3H6O2}$ حمض البروبانويك بالاختزال → (C) بروبانول.(C) + (D) → أسيتات البروبيل $\\ce{C5H10O2}$ أيزومر لحمض البنتانويك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "عند اتحاد المركب (C) مع المركب (D) ينتج مركب أيزومر للبنتانون."
+},
+{
+"k": "ب",
+"t": "درجة غليان المركب (C) أكبر من المركب (D)."
+},
+{
+"k": "ج",
+"t": "عند اتحاد المركب (C) مع المركب (D) ينتج مركب أيزومر لحمض البنتانويك."
+},
+{
+"k": "د",
+"t": "المركب (B) أيزومر للمركب (D)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/esters/29.png",
+"figures": [
+"figs/ch/esters/29.png"
+]
+},
+{
+"id": "CH-L28-0123",
+"question": "ادرس المخطط المقابل : (دور أول ٢٠٢٤)\nأى الاختيارات التالية صحيح ؟",
+"explanation": "(X) ملح صوديوم و (Y) كحول ناتجان من التحلل القاعدى للإستر.(X) بروبانوات الصوديوم بالتقطير الجاف → (W) إيثان.(Y) إيثانول بنزع الماء → (Z) إيثين، وبالهدرجة → إيثان.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(Y) : إيثانول ، (W) : بروبان."
+},
+{
+"k": "ب",
+"t": "(X) : إيثانوات صوديوم ، (Z) : إيثين."
+},
+{
+"k": "ج",
+"t": "(Y) : بروبانول ، (W) : إيثان."
+},
+{
+"k": "د",
+"t": "(X) : بروبانوات صوديوم ، (Z) : إيثين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/esters/30.png",
+"figures": [
+"figs/ch/esters/30.png"
+]
+},
+{
+"id": "CH-L28-0124",
+"question": "ثلاثة مركبات عضوية (A) ، (B) ، (C) ، عند إضافة (A) إلى (C) ينتج أحد مكسبات الطعم، وعند إضافة هيدروكسيد الصوديوم إلى (B) أو (C) يحدث تفاعل وعند إضافة هيدروكسيد الصوديوم إلى (A) لا يحدث تفاعل، فإن المركبات الثلاثة هى .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "(A) + (C) → إستر (مكسب طعم)، فأحدهما حمض والآخر كحول.(A) لا يتفاعل مع $\\ce{NaOH}$ فهو كحول، و (C) حمض.(B) يتفاعل مع $\\ce{NaOH}$ فهو فينول.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كحول ، (B) : فينول ، (C) : حمض."
+},
+{
+"k": "ب",
+"t": "(A) : فينول ، (B) : كحول ، (C) : حمض."
+},
+{
+"k": "ج",
+"t": "(A) : حمض ، (B) : كحول ، (C) : فينول."
+},
+{
+"k": "د",
+"t": "(A) : حمض ، (B) : فينول ، (C) : كحول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0125",
+"question": "عند تفاعل 1 mol من الإيثيلين جليكول مع 2 mol من حمض الأسيتيك، فإن الناتج يكون .......... (دور أول ٢٠٢١)",
+"explanation": "المول من الجليكول به مجموعتا $\\ce{OH}$ تتفاعلان مع 2 mol من حمض الأسيتيك. الناتج : $\\ce{CH3COO}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OOCCH3}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3COO}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{OOCCH3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3OOC}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{COOCH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3COOC2H5}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3COO(CH2)2CH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0126",
+"question": "جميع التفاعلات الآتية يمكن الحصول منها على ماء، ماعدا .......... (تجريبى / مارس ٢٠٢٣)",
+"explanation": "بلمرة البروبيلين إضافة فقط ولا ينتج عنها ماء. الاحتراق والأسترة والأكسدة ينتج عنها ماء.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "احتراق مركب الإيثان."
+},
+{
+"k": "ب",
+"t": "تفاعل حمض البروبانويك مع الميثانول."
+},
+{
+"k": "ج",
+"t": "إضافة $\\ce{KMnO4(aq)}$ المحمضة لمركب 1– بروبانول."
+},
+{
+"k": "د",
+"t": "بلمرة مركب البروبيلين."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0127",
+"question": "المشابهة الجزيئية للمركب $\\ce{C6H5COOCH3}$ يسمى .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "$\\ce{C6H5COOCH3}$ صيغته $\\ce{C8H8O2}$ أسيتات الفينيل $\\ce{CH3COOC6H5}$ صيغته $\\ce{C8H8O2}$ أيضًا.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أسيتات الفينيل."
+},
+{
+"k": "ب",
+"t": "هيبتانوات الميثيل."
+},
+{
+"k": "ج",
+"t": "هكسانوات الإيثيل."
+},
+{
+"k": "د",
+"t": "فورمات الفينيل."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0128",
+"question": "أى مما يلى يعتبر أيزومر لبنتانوات الإيثيل ؟ (دور أول ٢٠٢١)",
+"explanation": "بنتانوات الإيثيل $\\ce{C7H14O2}$ بيوتانوات البروبيل $\\ce{C3H7COOC3H7}$ صيغته $\\ce{C7H14O2}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "فورمات البنتيل."
+},
+{
+"k": "ب",
+"t": "بيوتانوات البروبيل."
+},
+{
+"k": "ج",
+"t": "بنزوات الفينيل."
+},
+{
+"k": "د",
+"t": "أسيتات الفينيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L28-0129",
+"question": "يسمى المركب المقابل طبقًا لنظام الأيوباك .......... (دور ثان ٢٠٢١)",
+"explanation": "الصيغة $\\ce{CH3COO}$–$\\ce{CH2CH2CH3}$ الحمض إيثانويك والكحول بروبانول : إيثانوات البروبيل.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "بيوتانوات الميثيل."
+},
+{
+"k": "ب",
+"t": "بروبانوات الإيثيل."
+},
+{
+"k": "ج",
+"t": "أسيتات البروبيل."
+},
+{
+"k": "د",
+"t": "إيثانوات البروبيل."
+}
+],
+"answer": "د",
+"figure": "figs/ch/esters/31.png",
+"figures": [
+"figs/ch/esters/31.png"
+]
+},
+{
+"id": "CH-L28-0130",
+"question": "إذا علمت أن حمض الأوكتانويك حمض دهنى هو المكون الأساسى لزيت جوز الهند. (دور أول ٢٠٢٣)فكل مما يأتى أيزومر له، ماعدا ..........",
+"explanation": "حمض الأوكتانويك $\\ce{C8H16O2}$ بنتانوات البيوتيل $\\ce{C4H9COOC4H9}$ صيغته $\\ce{C9H18O2}$ فليس أيزومرًا.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إيثانوات الهكسيل."
+},
+{
+"k": "ب",
+"t": "بروبانوات البنتيل."
+},
+{
+"k": "ج",
+"t": "بيوترات البيوتيل."
+},
+{
+"k": "د",
+"t": "بنتانوات البيوتيل."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0131",
+"question": "الصيغة البنائية التى أمامك : تمثل التركيب الكيميائى لإستر الريحان، (دور ثان ٢٠٢٣)عند تشبع هذا المركب ثم التحلل المائى فى وسط حمضى يتكون ..........",
+"explanation": "التشبع يحول الروابط المزدوجة إلى أحادية، والتحلل الحمضى يفصل حمض الأسيتيك. الكحول الناتج : $\\ce{CH3CH2}$–$\\ce{C(CH3)(OH)}$–$\\ce{CH2CH2CH2}$–$\\ce{CH(CH3)2}$ اسمه : 7 ، 3- ثنائى ميثيل -3- أوكتانول.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "حمض الأسيتيك و 7 ، 3– ثنائى ميثيل –3– أوكتانول."
+},
+{
+"k": "ب",
+"t": "إيثانول و 7 ، 3– ثنائى ميثيل أوكتانويك."
+},
+{
+"k": "ج",
+"t": "حمض الأسيتيك و 6 ، 2– ثنائى ميثيل –6– أوكتانول."
+},
+{
+"k": "د",
+"t": "ميثانول و 7 ، 3– ثنائى ميثيل أوكتانويك."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/esters/32.png",
+"figures": [
+"figs/ch/esters/32.png"
+]
+},
+{
+"id": "CH-L28-0132",
+"question": "أى من الأزواج الآتية ليس أيزومران ؟ (دور ثان ٢٠٢٣)",
+"explanation": "أسيتات الفينيل $\\ce{C8H8O2}$ و بنزوات الإيثيل $\\ce{C9H10O2}$ صيغتاهما مختلفتان فليسا أيزومرين.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إستر أسيتات الفينيل ، إستر بنزوات الإيثيل."
+},
+{
+"k": "ب",
+"t": "إستر أسيتات الفينيل ، إستر بنزوات الميثيل."
+},
+{
+"k": "ج",
+"t": "بارا–كلوروطولوين ، كلوروفينيل ميثان."
+},
+{
+"k": "د",
+"t": "فورمات الفينيل ، حمض البنزويك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0133",
+"question": "يمكن تحضير الإستر الذى يعتبر أيزومر للمركب $\\ce{CH3COOCH3}$ من خلال .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "أيزومر $\\ce{CH3COOCH3}$ هو $\\ce{HCOOC2H5}$ (فورمات الإيثيل). يحضر من حمض الفورميك + كحول إيثيلى.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض فورميك + كحول إيثيلى."
+},
+{
+"k": "ب",
+"t": "حمض أسيتيك + كحول ميثيلى."
+},
+{
+"k": "ج",
+"t": "حمض فورميك + كحول ميثيلى."
+},
+{
+"k": "د",
+"t": "حمض أسيتيك + كحول إيثيلى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0134",
+"question": "يمكن الحصول على ميثانوات الفينيل فى الظروف المناسبة من .......... (دور أول ٢٠٢٢)",
+"explanation": "ميثانوات الفينيل $\\ce{HCOOC6H5}$ تحضر من حمض الفورميك (الميثانويك) + حمض الكربوليك (الفينول).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض البنزويك والميثانويك."
+},
+{
+"k": "ب",
+"t": "حمض الفورميك وحمض البكريك."
+},
+{
+"k": "ج",
+"t": "حمض الفورميك وحمض الكربوليك."
+},
+{
+"k": "د",
+"t": "حمض البنزويك والإيثانويك."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0135",
+"question": "الترتيب الصحيح للمركبات المذكورة حسب درجة غليانها هو .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "الحمض روابطه الهيدروجينية أقوى من الكحول، والإستر لا يكون روابط هيدروجينية. بروبانويك > بروبانول > أسيتات الميثيل.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بروبانويك > بروبانول > أسيتات الميثيل."
+},
+{
+"k": "ب",
+"t": "بروبانول > أسيتات الميثيل > بروبانويك."
+},
+{
+"k": "ج",
+"t": "أسيتات الميثيل > بروبانول > بروبانويك."
+},
+{
+"k": "د",
+"t": "أسيتات الميثيل > بروبانويك > بروبانول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0136",
+"question": "المركبات الآتية تتكون بين جزيئاتها روابط هيدروجينية، ماعدا .......... (دور أول ٢٠٢٢)",
+"explanation": "الإسترات لا توجد بين جزيئاتها روابط هيدروجينية لعدم وجود $\\ce{OH}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض الأسيتيك."
+},
+{
+"k": "ب",
+"t": "إيثانول."
+},
+{
+"k": "ج",
+"t": "ثنائى هيدروكسى إيثان."
+},
+{
+"k": "د",
+"t": "إيثانوات الإيثيل."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0137",
+"question": "الجدول التالى يوضح المجموعات الوظيفية للمركبات (A) ، (B) ، (C) : (دور ثان ٢٠٢٢)(A) : –COOR ، (B) : –$\\ce{COOH}$ ، (C) : –$\\ce{OH}$ فإن الترتيب الصحيح لهذه المركبات حسب عدد الروابط الهيدروجينية بين كل 2 جزىء لنفس المركب هو ..........",
+"explanation": "الإستر لا يكون روابط هيدروجينية، والكحول يكون رابطة واحدة بين كل جزيئين. الحمض يكون رابطتين بين كل جزيئين.A < C < B",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "B < A < C"
+},
+{
+"k": "ب",
+"t": "C < A < B"
+},
+{
+"k": "ج",
+"t": "C < B < A"
+},
+{
+"k": "د",
+"t": "A < C < B"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0138",
+"question": "عند التحلل المائى القاعدى لأيزومرات المركب $\\ce{C6H12O2}$ كلٍ على حدة، فإن الكحول الناتج الذى له درجة الغليان الأعلى هو .......... (دور ثان ٢٠٢١)",
+"explanation": "أكبر كحول يمكن أن ينتج من إسترات $\\ce{C6H12O2}$ بين الاختيارات هو $\\ce{C4H9OH}$ (من أسيتات البيوتيل). وكلما زادت الكتلة المولية للكحول زادت درجة غليانه.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H13OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H5OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3OH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C4H9OH}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0139",
+"question": "الجدول التالى يمثل طرق الحصول على المركبات (A) ، (B) ، (C) فى الظروف المناسبة لكل عملية : (دور ثان ٢٠٢٢)المركب المتفاعل : إيثين ، العملية : أكسدة ، الناتج : (A)المركب المتفاعل : إيثين ، العملية : هيدرة حفزية ، الناتج : (B)المركب المتفاعل : إستر ثلاثى الجلسريد ، العملية : تحلل مائى قاعدى ، الناتج : (C) + ملح الحمضفإن ترتيب المركبات (A) ، (B) ، (C) حسب درجة الغليان هو ..........",
+"explanation": "(A) إيثيلين جليكول (مجموعتا $\\ce{OH)}$ ، (B) إيثانول (مجموعة $\\ce{OH}$ واحدة $\\ce{).(C)}$ الجليسرول (ثلاث مجموعات $\\ce{OH)}$ له أعلى درجة غليان.B < A < C",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "A < B < C"
+},
+{
+"k": "ب",
+"t": "C < A < B"
+},
+{
+"k": "ج",
+"t": "B < A < C"
+},
+{
+"k": "د",
+"t": "A < C < B"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L28-0140",
+"question": "عند التحلل المائى فى وسط حمضى لإيثانوات البيوتيل. فأى مما يلى يُعد أحد أيزومرات الكحول الناتج ؟ (دور ثان ٢٠٢٢)",
+"explanation": "إيثانوات البيوتيل بالتحلل تعطى البيوتانول $\\ce{C4H10OC3H7OCH3}$ إثير له نفس الصيغة $\\ce{C4H10O}$ فهو أيزومر له.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C3H7CHO}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H5COCH3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C3H7COOH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C3H7OCH3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0141",
+"question": "من المخطط التالى : (دور ثان ٢٠٢٢)فإن المركبان (A) ، (B) هما ..........",
+"explanation": "التحلل المائى لبنزوات الميثيل يعطى حمض البنزويك (أروماتى) والميثانول (كحول).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : حمض أروماتى ، (B) : فينول."
+},
+{
+"k": "ب",
+"t": "(A) : حمض أروماتى ، (B) : كحول."
+},
+{
+"k": "ج",
+"t": "(A) : حمض أليفاتى ، (B) : كحول."
+},
+{
+"k": "د",
+"t": "(A) : حمض أليفاتى ، (B) : فينول."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/esters/33.png",
+"figures": [
+"figs/ch/esters/33.png"
+]
+},
+{
+"id": "CH-L28-0142",
+"question": "إستر (A) مشتق من ناتج أكسدة الطولوين، عند التحلل النشادرى لهذا الإستر نتج المركبان (C) ، $\\ce{(B).}$ (دور ثان ٢٠٢١)فإذا كان المركب (C) أروماتى وله صفة حامضية. فأى مما يلى يعتبر صحيح ؟",
+"explanation": "ناتج أكسدة الطولوين حمض البنزويك، فالإستر بنزوات.(C) أروماتى حامضى : الفينول، فالإستر بنزوات الفينيل. التحلل النشادرى يعطى (B) بنزاميد والفينول.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : بنزوات الفينيل ، (B) : بنزاميد."
+},
+{
+"k": "ب",
+"t": "(A) : بنزوات الفينيل ، (B) : كحول بنزيلى."
+},
+{
+"k": "ج",
+"t": "(A) : بنزوات الميثيل ، (B) : بنزاميد."
+},
+{
+"k": "د",
+"t": "(A) : بنزوات الميثيل ، (B) : كحول بنزيلى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0143",
+"question": "من المخطط المقابل : (تجريبى / مارس ٢٠٢٣)فإن استخدامات (A) ، (B) هى ..........",
+"explanation": "$\\ce{C2H4}$ + $\\ce{H2O2}$ → (A) إيثيلين جليكول (فى مبردات السيارات).(A) + $\\ce{C8H6O4}$ (حمض التيرفثاليك) → (B) الداكرون (يستخدم فى صناعة صمامات القلب الصناعية).",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : وقود ، (B) : مادة عازلة فى الأدوات الكهربية."
+},
+{
+"k": "ب",
+"t": "(A) : صناعة العقاقير ، (B) : فى مبردات السيارات."
+},
+{
+"k": "ج",
+"t": "(A) : فى مبردات السيارات ، (B) : صناعة صمامات القلب الصناعية."
+},
+{
+"k": "د",
+"t": "(A) : صناعة صمامات القلب الصناعية ، (B) : صناعة أنابيب لاستبدال الشرايين التالفة."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/esters/34.png",
+"figures": [
+"figs/ch/esters/34.png"
+]
+},
+{
+"id": "CH-L28-0144",
+"question": "من مخطط التفاعلات المقابل : (دور أول ٢٠٢٢)فإن المركبان (A) ، (B) هما ..........",
+"explanation": "الأكسدة التامة لمجموعة $\\ce{CH2OH}$ تعطى $\\ce{COOH}$ : (A) حمض السلسليك.(A) + $\\ce{CH3OH}$ → (B) سلسيلات الميثيل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كاتيكول ، (B) : أسبرين."
+},
+{
+"k": "ب",
+"t": "(A) : زيت مروخ ، (B) : أسبرين."
+},
+{
+"k": "ج",
+"t": "(A) : حمض سلسليك ، (B) : سلسيلات ميثيل."
+},
+{
+"k": "د",
+"t": "(A) : حمض بنزويك ، (B) : بنزوات ميثيل."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/esters/35.png",
+"figures": [
+"figs/ch/esters/35.png"
+]
+},
+{
+"id": "CH-L28-0145",
+"question": "يتفاعل مركب عضوى (A) مع مركب عضوى (B) لتنتج مادة لها دور فى علاج أمراض القلب. (دور ثان ٢٠٢١)فالمركبان (A) ، (B) هما ..........",
+"explanation": "حمض التيرفثاليك + إيثيلين جليكول → الداكرون. يستخدم الداكرون فى صناعة صمامات القلب الصناعية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : حمض تيرفثاليك ، (B) : إيثيلين جليكول."
+},
+{
+"k": "ب",
+"t": "(A) : فينول ، (B) : فورمالدهيد."
+},
+{
+"k": "ج",
+"t": "(A) : فينول ، (B) : إيثيلين جليكول."
+},
+{
+"k": "د",
+"t": "(A) : جليسرول ، (B) : حمض كبريتيك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0146",
+"question": "من المخطط المقابل : A + B → C (دور ثان ٢٠٢٢)فإذا كان (A) ، (C) يتفاعلان مع محلول الصودا الكاوية فى الظروف المناسبة لذلك و(B) لا يتفاعل مع محلول الصودا الكاوية. فأى الاختيارات الآتية صحيحة ؟",
+"explanation": "A + B → C (أسترة)، و (B) لا يتفاعل مع $\\ce{NaOH}$ فهو كحول.(A) حمض بنزويك و (C) بنزوات الميثيل يتفاعلان مع $\\ce{NaOH}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(B) : حمض ميثانويك ، (C) : إيثانوات الميثيل."
+},
+{
+"k": "ب",
+"t": "(A) : فينول ، (B) : حمض الميثانويك."
+},
+{
+"k": "ج",
+"t": "(A) : إيثانول ، (C) : حمض البروبانويك."
+},
+{
+"k": "د",
+"t": "(A) : حمض بنزويك ، (C) : بنزوات الميثيل."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L28-0147",
+"question": "ادرس المخطط التالى ثم أجب عن الأسئلة التالية : (استرشادى ٢٠٢٦)\n(١) ما الاسم الشائع للمركب (A) ؟(٢) اكتب الصيغة البنائية للمركب الناتج من تفاعل (B) مع $\\ce{C7H6O3}$\n(٣) ما اسم الأيوباك للمركب (C) ؟(٤) اكتب الصيغة البنائية للمركب (D).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) (A) : حمض الفورميك.(٢) سلسيلات الميثيل : $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{COOCH3}$ (مجموعة $\\ce{OH}$ فى الموضع أرثو).(٣) ميثانوات الميثيل.(٤) $\\ce{HCONH2}$ (H–$\\ce{CO}$–$\\ce{NH2)}$.",
+"figure": "figs/ch/esters/36.png",
+"figures": [
+"figs/ch/esters/36.png"
+]
+},
+{
+"id": "CH-L28-0148",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)إذا علمت أن المركب (E) يُستخدم كأحد العقاقير الطبية وينصح بتناوله مع الكثير من الماء للوقاية من قرحة المعدة.(١) اكتب الصيغة الكيميائية للمركب (Z) و $\\ce{(Y).(}$ ٢) اكتب الصيغة الكيميائية للحمض الناتج من التحلل المائى الحمضى للمركب $\\ce{(F).(}$ ٣) اذكر استخدامًا للمركب (F).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (1)",
+"type": "essay",
+"answer": "(١) (Y) : أرثو كلوروطولوين $\\ce{(CH3}$–$\\ce{C6H4}$–Cl).(Z) : أرثو كريزول $\\ce{(CH3}$–$\\ce{C6H4}$–$\\ce{OH).(}$ ٢) حمض السلسليك $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{COOH}$\n(٣) دهان موضعى لتخفيف الآلام الروماتيزمية.",
+"figure": "figs/ch/esters/37.png",
+"figures": [
+"figs/ch/esters/37.png"
+]
+},
+{
+"id": "CH-L28-0149",
+"question": "الصيغة البنائية المقابلة للأسبرين : (تجريبى / مارس ٢٠٢٣)\n(١) احسب عدد مولات هيدروكسيد الصوديوم اللازم إضافتها لإتمام التفاعل مع 1 mol من محلول الأسبرين، مع التسخين.(٢) احسب عدد مولات الهيدروچين اللازم إضافتها إلى محلول الأسبرين لتحويله إلى مركب أليفاتى متعادل، مع توافر الشروط المناسبة لذلك.",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول وحساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 3 mol\n(٢) 5 mol",
+"figure": "figs/ch/esters/38.png",
+"figures": [
+"figs/ch/esters/38.png"
+]
+},
+{
+"id": "CH-L28-0150",
+"question": "عند التحلل الحمضي للمركب $\\ce{C6H5CH2OOCC6H5}$ ينتج مركبان (A)، (B). أيٌّ مما يلي صحيح؟ (دور أول ٢٦)",
+"explanation": "المركب بنزوات البنزيل، وتحلله المائي يعطي حمض البنزويك $\\ce{C6H5COOH}$ والكحول البنزيلي $\\ce{C6H5CH2OH}$ وهو كحول أروماتي.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : حمض بنزويك ، (B) : كحول أروماتي."
+},
+{
+"k": "ب",
+"t": "(A) : حمض بنزويك ، (B) : كحول أليفاتي."
+},
+{
+"k": "ج",
+"t": "(A) : حمض كربوليك ، (B) : كحول أروماتي."
+},
+{
+"k": "د",
+"t": "(A) : حمض كربوليك ، (B) : كحول أليفاتي."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L28-0151",
+"question": "ادرس المخطط التالي : أيُّ الاختيارات التالية يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "(B) إستر من الميثانول به 3 ذرات كربون: إيثانوات الميثيل، فـ (E) حمض الأسيتيك و (A) أيزومره ميثانوات الإيثيل. التحلل الحمضي لـ (A) يعطي (D) حمض الفورميك (يختزل إلى ميثانول) و (C) الإيثانول (يتأكسد إلى حمض الأسيتيك).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+}
+]
+},
+"archive": {
+"lesson": "الإسترات",
+"file": "./questions/chem/esters_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/esters/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "العملية (1) : تحلل قلوي ، (A) : ميثانوات الإيثيل ، العملية (3) : أكسدة ، (E) : كحول إيثيلي."
+},
+{
+"k": "ب",
+"t": "العملية (1) : تحلل حمضي ، (C) : حمض أسيتيك ، العملية (3) : اختزال ، (B) : إيثانوات الميثيل."
+},
+{
+"k": "ج",
+"t": "العملية (1) : تحلل حمضي ، (D) : حمض الفورميك ، العملية (2) : أكسدة ، (E) : حمض أسيتيك."
+},
+{
+"k": "د",
+"t": "العملية (1) : تحلل قلوي ، (D) : كحول إيثيلي ، العملية (2) : تقطير جاف ، (C) : ميثانوات الصوديوم."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/esters/39.png",
+"figures": [
+"figs/ch/esters/39.png"
+]
+}
+]
+}

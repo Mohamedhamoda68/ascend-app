@@ -1,0 +1,3222 @@
+{
+"lesson": "5-5",
+"title": "الألكاينات (الأسيتيلينات)",
+"chapter": 5,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/",
+"questions": [
+{
+"id": "CH-L21-0001",
+"question": "المركب الذى صيغته الجزيئية $\\ce{C4H6}$ تكون صيغته العامة ..........",
+"explanation": "$\\ce{C4H6}$ تتبع Cₙ$\\ce{H2}$ₙ₋₂ (عند n = 4 : $\\ce{C4H6)}$ فهو ألكاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Cₙ$\\ce{H2}$ₙ₊₂"
+},
+{
+"k": "ب",
+"t": "Cₙ$\\ce{H2}$ₙ₋₂"
+},
+{
+"k": "ج",
+"t": "Cₙ$\\ce{H2}$ₙ"
+},
+{
+"k": "د",
+"t": "Cₙ$\\ce{H2}$ₙ₊₁"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0080",
+"question": "(X) ، (Y) مركبان :• المركب (X) : ألكاين متماثل يحتوى على 4 ذرات كربون.• المركب (Y) : ألكاين يحتوى على 3 ذرات كربون.(١) ارسم الصيغة البنائية للمركب (X).(٢) ماذا يلاحظ عند إضافة 3 mol من البروم المذاب فى $\\ce{CCl4}$ إلى 1 mol من المركب (Y) ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) المركب (X) : $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) المركب (Y) هو البروباين، ولا يزول لون البروم الأحمر (تقل درجة اللون) لبقاء 1 mol منه بدون تفاعل بعد استهلاك 2 mol فى كسر الرابطتين باى.",
+"answer_model": "(١) المركب (X) : $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) المركب (Y) هو البروباين، ولا يزول لون البروم الأحمر (تقل درجة اللون) لبقاء 1 mol منه بدون تفاعل بعد استهلاك 2 mol فى كسر الرابطتين باى."
+},
+{
+"id": "CH-L21-0002",
+"question": "السلسلة المتجانسة التى تبدأ بمركب الأسيتيلين تتضمن مركب كتلته المولية .......... [C = 12 , H = 1]",
+"explanation": "الكتل المولية للألكاينات تتبع 14n − 2 : 26 ، 40 ، 54 ، ... فالمركب الثانى (البروباين) كتلته 40 g/mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "44 g/mol"
+},
+{
+"k": "ب",
+"t": "40 g/mol"
+},
+{
+"k": "ج",
+"t": "56 g/mol"
+},
+{
+"k": "د",
+"t": "58 g/mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0081",
+"question": "اكتب تسمية الأيوباك لكل مما يلى :",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول",
+"type": "essay",
+"answer": "(١) 3-برومو-1-بيوتاين.(٢) 2 ، 2-ثنائى ميثيل-3-هكساين.",
+"figure": "figs/ch/alkynes/09.png",
+"figures": [
+"figs/ch/alkynes/09.png"
+],
+"answer_model": "(١) 3-برومو-1-بيوتاين.(٢) 2 ، 2-ثنائى ميثيل-3-هكساين."
+},
+{
+"id": "CH-L21-0003",
+"question": "الصيغ الكيميائية للمركبات التالية تتبع الصيغة العامة للألكاينات، عدا ..........",
+"explanation": "(أ) $\\ce{C5H8}$ ، (ب) $\\ce{C6H10}$ ، (د) $\\ce{C5H8}$ تتبع Cₙ$\\ce{H2}$ₙ₋₂(ج) النفثالين $\\ce{C10H8}$ لا يتبعها.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkynes/01.png",
+"figures": [
+"figs/ch/alkynes/01.png"
+]
+},
+{
+"id": "CH-L21-0082",
+"question": "ارسم الصيغ البنائية المحتملة لأيزومرات الألكاينات ذات السلسلة المفتوحة للصيغ الجزيئية التالية :(١) $\\ce{C4H6}$\n(٢) $\\ce{C5H8}$",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، مسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بنتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH2}$–$\\ce{CH3}$ (2-بنتاين) ، $\\ce{HC}$≡C–$\\ce{CH(CH3)}$–$\\ce{CH3}$ (3-ميثيل-1-بيوتاين).",
+"answer_model": "(١) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$ (2-بيوتاين).(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بنتاين) ، $\\ce{CH3}$–C≡C–$\\ce{CH2}$–$\\ce{CH3}$ (2-بنتاين) ، $\\ce{HC}$≡C–$\\ce{CH(CH3)}$–$\\ce{CH3}$ (3-ميثيل-1-بيوتاين)."
+},
+{
+"id": "CH-L21-0004",
+"question": "ما عدد الروابط سيجما فى الجزىء الواحد من ألكاين متفرع صيغته الجزيئية $\\ce{C7H12}$ ؟",
+"explanation": "$\\ce{C7H12}$ مفتوح السلسلة به 19 ذرة. عدد الروابط سيجما = عدد الذرات − 1 = 18",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "14"
+},
+{
+"k": "ب",
+"t": "16"
+},
+{
+"k": "ج",
+"t": "18"
+},
+{
+"k": "د",
+"t": "20"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0083",
+"question": "سُمىَّ أحد المركبات خطأ : 4-هكساين.(١) ما سبب خطأ هذه التسمية ؟(٢) ما تسمية الأيوباك الصحيحة لهذا المركب ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) لأن ترقيم السلسلة الكربونية لم يبدأ من الطرف الأقرب للرابطة الثلاثية.(٢) 2-هكساين.",
+"answer_model": "(١) لأن ترقيم السلسلة الكربونية لم يبدأ من الطرف الأقرب للرابطة الثلاثية.(٢) 2-هكساين."
+},
+{
+"id": "CH-L21-0005",
+"question": "ما عدد ذرات الكربون فى أبسط جزىء ألكاين متفرع ؟",
+"explanation": "أبسط ألكاين متفرع هو 3-ميثيل-1-بيوتاين $\\ce{HC}$≡C–$\\ce{CH(CH3)}$–$\\ce{CH3}$ وبه 5 ذرات كربون.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0084",
+"question": "المنحنيان (X) ، (Y) الموضحان بالشكل البيانى المقابل، يمثلان سلسلتين متجانستين من الهيدروكربونات مفتوحة السلسلة. اذكر اسم كل منهما، مع تفسير إجابتك.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"type": "essay",
+"answer": "(١) المنحنى (X) : الألكاينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ₋₂\n(٢) المنحنى (Y) : الألكينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ",
+"figure": "figs/ch/alkynes/10.png",
+"figures": [
+"figs/ch/alkynes/10.png"
+],
+"answer_model": "(١) المنحنى (X) : الألكاينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ₋₂\n(٢) المنحنى (Y) : الألكينات / لأنه ينطبق عليها القانون العام Cₙ$\\ce{H2}$ₙ"
+},
+{
+"id": "CH-L21-0006",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟ $\\ce{CH3}$–$\\ce{CH2}$–C≡C–$\\ce{CH3}$",
+"explanation": "الترقيم من الطرف الأقرب للرابطة الثلاثية: $\\ce{CH3}$–C≡C–$\\ce{CH2}$–$\\ce{CH3}$ الرابطة عند ذرة الكربون 2 : 2-بنتاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3-بنتاين."
+},
+{
+"k": "ب",
+"t": "1-ميثيل-1-بيوتاين."
+},
+{
+"k": "ج",
+"t": "2-بنتاين."
+},
+{
+"k": "د",
+"t": "1 ، 3-ثنائى ميثيل-1-بروباين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0085",
+"question": "ألكاين كتلته المولية 54 g/mol :(١) استنتج الصيغة الجزيئية له.(٢) ارسم الصيغ البنائية المحتملة له.[C = 12 , H = 1]",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، استنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) القانون العام للألكاينات Cₙ$\\ce{H2}$ₙ₋₂12n + 2n − 2 = 5414n = 56 ، n = 4 الصيغة الجزيئية : $\\ce{C4H6}$\n(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$",
+"answer_model": "(١) القانون العام للألكاينات Cₙ$\\ce{H2}$ₙ₋₂12n + 2n − 2 = 5414n = 56 ، n = 4 الصيغة الجزيئية : $\\ce{C4H6}$\n(٢) $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$ ، $\\ce{CH3}$–C≡C–$\\ce{CH3}$"
+},
+{
+"id": "CH-L21-0007",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "السلسلة 5 ذرات كربون والرابطة الثلاثية عند الكربون 2 على الكربون 4 مجموعة ميثيل وذرة بروم، وتُرتب المجموعات أبجديًا (برومو قبل ميثيل). الاسم : 4-برومو-4-ميثيل-2-بنتاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "4-ميثيل-4-برومو-2-بنتاين."
+},
+{
+"k": "ب",
+"t": "4-برومو-4-ميثيل-2-بنتاين."
+},
+{
+"k": "ج",
+"t": "2-برومو-2-ميثيل-3-بنتاين."
+},
+{
+"k": "د",
+"t": "2-ميثيل-2-برومو-3-بنتاين."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkynes/02.png",
+"figures": [
+"figs/ch/alkynes/02.png"
+]
+},
+{
+"id": "CH-L21-0086",
+"question": "اكتب المعادلات الكيميائية المعبرة عن تفاعل إضافة 2 mol من غاز $\\ce{HCl}$ إلى 1 mol من غاز الإيثاين، ثم هلجنة المركب الناتج باستخدام 4 mol من غاز $\\ce{Cl2}$",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{HC}$≡$\\ce{CH}$ + $\\ce{2HCl}$ → $\\ce{CH3}$–$\\ce{CHCl2CH3}$–$\\ce{CHCl2}$ + $\\ce{4Cl2}$ → $\\ce{(UV)}$ $\\ce{CCl3}$–$\\ce{CCl3}$ + $\\ce{4HCl}$",
+"answer_model": "$\\ce{HC}$≡$\\ce{CH}$ + $\\ce{2HCl}$ → $\\ce{CH3}$–$\\ce{CHCl2CH3}$–$\\ce{CHCl2}$ + $\\ce{4Cl2}$ → $\\ce{(UV)}$ $\\ce{CCl3}$–$\\ce{CCl3}$ + $\\ce{4HCl}$"
+},
+{
+"id": "CH-L21-0008",
+"question": "ما تسمية الأيوباك للمركب : $\\ce{CH3(CH2)2C2CH3}$ ؟",
+"explanation": "$\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH2}$–C≡C–$\\ce{CH3}$ سلسلة من 6 ذرات والرابطة الثلاثية عند الكربون 2 : 2-هكساين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2-هكسين."
+},
+{
+"k": "ب",
+"t": "4-هكساين."
+},
+{
+"k": "ج",
+"t": "2-هكساين."
+},
+{
+"k": "د",
+"t": "4-هكسين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0087",
+"question": "وضح بالمعادلات الكيميائية كيف يمكنك الحصول على الإيثان من كربيد الكالسيوم.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{CaC2(s)}$ + $\\ce{2H2O(l)}$ → $\\ce{C2H2(g)}$ + Ca(OH)₂(aq)C₂H₂(g) + $\\ce{2H2(g)}$ → (Ni) $\\ce{C2H6(g)}$",
+"answer_model": "$\\ce{CaC2(s)}$ + $\\ce{2H2O(l)}$ → $\\ce{C2H2(g)}$ + Ca(OH)₂(aq)C₂H₂(g) + $\\ce{2H2(g)}$ → (Ni) $\\ce{C2H6(g)}$"
+},
+{
+"id": "CH-L21-0009",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "أطول سلسلة تضم الرابطة الثلاثية: $\\ce{CH3}$–C≡C–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$ (7 ذرات). الرابطة عند الكربون 2 ومجموعة ميثيل عند الكربون 4 : 4-ميثيل-2-هبتاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "4-بروبيل-2-بنتاين."
+},
+{
+"k": "ب",
+"t": "4-ميثيل-5-هبتاين."
+},
+{
+"k": "ج",
+"t": "2-بروبيل-3-بنتاين."
+},
+{
+"k": "د",
+"t": "4-ميثيل-2-هبتاين."
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkynes/03.png",
+"figures": [
+"figs/ch/alkynes/03.png"
+]
+},
+{
+"id": "CH-L21-0088",
+"question": "وضح بالمعادلات الكيميائية كيف يمكنك الحصول على الإيثانال من أصغر هيدروكربون مشبع.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "$\\ce{2CH4(g)}$ → (1500°C ثم تبريد سريع) $\\ce{C2H2(g)}$ + 3H₂(g)C₂H₂(g) + $\\ce{H2O(l)}$ → $\\ce{(H2SO4}$ 40% / $\\ce{HgSO4}$ / 60°C) $\\ce{CH3CHO(l)}$",
+"answer_model": "$\\ce{2CH4(g)}$ → (1500°C ثم تبريد سريع) $\\ce{C2H2(g)}$ + 3H₂(g)C₂H₂(g) + $\\ce{H2O(l)}$ → $\\ce{(H2SO4}$ 40% / $\\ce{HgSO4}$ / 60°C) $\\ce{CH3CHO(l)}$"
+},
+{
+"id": "CH-L21-0010",
+"question": "ما تسمية الأيوباك للمركب : $\\ce{HCCC(CH3)3}$ ؟",
+"explanation": "$\\ce{HC}$≡C–$\\ce{C(CH3)3}$ : السلسلة 4 ذرات والرابطة عند الكربون 1 ومجموعتا ميثيل على الكربون 3 : 3 ، 3-ثنائى ميثيل-1-بيوتاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2 ، 2-ثنائى ميثيل-2-بيوتاين."
+},
+{
+"k": "ب",
+"t": "2 ، 2-ثنائى ميثيل-3-بنتاين."
+},
+{
+"k": "ج",
+"t": "3 ، 3-ثنائى ميثيل-1-بيوتاين."
+},
+{
+"k": "د",
+"t": "1-هكساين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0089",
+"question": "مركب (A) صيغته الكيميائية $\\ce{CH3CCCH3}$ :(١) ما عدد مولات الهيدروچين اللازمة لتحويل المركب (A) إلى مركب مشبع ؟(٢) اكتب تسمية الأيوباك للمركب (B) الناتج من إضافة 2 mol من $\\ce{HBr}$ إلى 1 mol من المركب (A).",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 2 mol\n(٢) 2 ، 2-ثنائى بروموبيوتان.",
+"answer_model": "(١) 2 mol\n(٢) 2 ، 2-ثنائى بروموبيوتان."
+},
+{
+"id": "CH-L21-0011",
+"question": "ما تسمية الأيوباك للمركب : $\\ce{CH3CH(C2H5)C2H}$ ؟",
+"explanation": "أطول سلسلة: $\\ce{HC}$≡C–$\\ce{CH(CH3)}$–$\\ce{CH2}$–$\\ce{CH3}$ (5 ذرات). الرابطة عند الكربون 1 ومجموعة ميثيل عند الكربون 3 : 3-ميثيل-1-بنتاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1-هكساين."
+},
+{
+"k": "ب",
+"t": "3-ميثيل-1-بنتاين."
+},
+{
+"k": "ج",
+"t": "2-إيثيل-2-بيوتاين."
+},
+{
+"k": "د",
+"t": "4-إيثيل-1-بيوتاين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0090",
+"question": "المركبان التاليان من الهيدروكربونات الأليفاتية غير المشبعة : المركب الأول : $\\ce{CH2}$=$\\ce{CH}$–C≡$\\ce{CH}$ المركب الثانى : $\\ce{H3C}$–$\\ce{CH2}$–C≡$\\ce{CH}$\n(١) احسب عدد الروابط سيجما والروابط باى الموجودة فى المركب الأول.(٢) ما عدد مولات الهيدروچين اللازمة لتحويل المركب الثانى إلى مركب مشبع ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) 7 روابط سيجما ، 3 روابط باى.(٢) 2 mol",
+"answer_model": "(١) 7 روابط سيجما ، 3 روابط باى.(٢) 2 mol"
+},
+{
+"id": "CH-L21-0012",
+"question": "أى مما يلى يُعد تسمية صحيحة تبعًا لنظام الأيوباك ؟",
+"explanation": "(أ) و (ب) الترقيم لم يبدأ من الطرف الأقرب للرابطة الثلاثية.(د) أطول سلسلة فيه 7 ذرات وليست 6(ج) 4-إيثيل-2-هبتاين تسمية صحيحة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2-ميثيل-4-بنتاين."
+},
+{
+"k": "ب",
+"t": "2-ميثيل-3-بيوتاين."
+},
+{
+"k": "ج",
+"t": "4-إيثيل-2-هبتاين."
+},
+{
+"k": "د",
+"t": "5-إيثيل-2-هكساين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0091",
+"question": "من المخطط التالى :(١) اكتب الصيغة البنائية لكل من : (أ) المركب (A). (ب) المركب $\\ce{(B).(}$ ٢) اذكر شرط التفاعل فى : (أ) الخطوة (1). (ب) الخطوة (2).",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes_essay.json",
+"group": "أسئلة مقالية",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"type": "essay",
+"answer": "(١) (أ) المركب (A) : $\\ce{CH3}$–$\\ce{CHI2}$ (1 ، 1-ثنائى يودوإيثان).(ب) المركب (B) : $\\ce{CH3}$–$\\ce{CHO}$ (الإيثانال).(٢) (أ) الخطوة (1) : $\\ce{H2SO4}$ (40%) / $\\ce{HgSO4}$ / 60°C(ب) الخطوة (2) : محلول برمنجنات البوتاسيوم المحمض.",
+"figure": "figs/ch/alkynes/11.png",
+"figures": [
+"figs/ch/alkynes/11.png"
+],
+"answer_model": "(١) (أ) المركب (A) : $\\ce{CH3}$–$\\ce{CHI2}$ (1 ، 1-ثنائى يودوإيثان).(ب) المركب (B) : $\\ce{CH3}$–$\\ce{CHO}$ (الإيثانال).(٢) (أ) الخطوة (1) : $\\ce{H2SO4}$ (40%) / $\\ce{HgSO4}$ / 60°C(ب) الخطوة (2) : محلول برمنجنات البوتاسيوم المحمض."
+},
+{
+"id": "CH-L21-0013",
+"question": "ما تسمية الأيوباك لمركب ثنائى ميثيل أسيتيلين ؟",
+"explanation": "ثنائى ميثيل أسيتيلين : $\\ce{CH3}$–C≡C–$\\ce{CH3}$ وهو 2-بيوتاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1-بيوتاين."
+},
+{
+"k": "ب",
+"t": "2-بيوتاين."
+},
+{
+"k": "ج",
+"t": "1-ميثيل بروباين."
+},
+{
+"k": "د",
+"t": "1 ، 2-ثنائى ميثيل إيثاين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0014",
+"question": "أى مما يأتى يُعبر عن عدد كل من ذرات الهيدروجين ومجموعات الميثيل فى جزىء من مركب : 4-ميثيل-2-بنتاين ؟",
+"explanation": "4-ميثيل-2-بنتاين : $\\ce{CH3}$–C≡C–$\\ce{CH(CH3)}$–$\\ce{CH3}$ صيغته $\\ce{C6H10}$ (10 ذرات H) وبه 3 مجموعات ميثيل.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد ذرات H : 10 ، عدد مجموعات $\\ce{(CH3}$–) : 3"
+},
+{
+"k": "ب",
+"t": "عدد ذرات H : 10 ، عدد مجموعات $\\ce{(CH3}$–) : 1"
+},
+{
+"k": "ج",
+"t": "عدد ذرات H : 9 ، عدد مجموعات $\\ce{(CH3}$–) : 3"
+},
+{
+"k": "د",
+"t": "عدد ذرات H : 9 ، عدد مجموعات $\\ce{(CH3}$–) : 1"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L21-0015",
+"question": "أى المركبات الآتية يحتوى على مجموعة ميثيلين ؟",
+"explanation": "مجموعة الميثيلين (–$\\ce{CH2}$–) توجد فى 1-بيوتاين : $\\ce{HC}$≡C–$\\ce{CH2}$–$\\ce{CH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بروباين."
+},
+{
+"k": "ب",
+"t": "1-بيوتاين."
+},
+{
+"k": "ج",
+"t": "2-بيوتاين."
+},
+{
+"k": "د",
+"t": "4 ، 4-ثنائى ميثيل-2-بنتاين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0016",
+"question": "ما عدد الأيزومرات المتفرعة لألكاين كتلته الجزيئية 82 g/mol ؟ [C = 12 , H = 1]",
+"explanation": "14n − 2 = 82 ، n = 6 : $\\ce{C6H10}$ (هكساين). الأيزومرات المتفرعة : 3-ميثيل-1-بنتاين ، 4-ميثيل-1-بنتاين ، 4-ميثيل-2-بنتاين ، 3 ، 3-ثنائى ميثيل-1-بيوتاين. عددها 4",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0017",
+"question": "ما عدد الأيزومرات مفتوحة السلسلة للصيغة الجزيئية $\\ce{C3H2ClBr}$ ؟",
+"explanation": "الأيزومرات (ألكاينات) : Cl–C≡C–$\\ce{CH2Br}$ ، Br–C≡C–$\\ce{CH2Cl}$ ، $\\ce{HC}$≡C–$\\ce{CHClBr}$ عددها 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0018",
+"question": "أى مما يلى يتضمن العدد الأكبر من ذرات الهيدروجين ؟",
+"explanation": "(أ) 0.1 × 12 = 1.2 mol H(ب) 0.2 × 8 = 1.6 mol H(ج) 0.1 × 4 = 0.4 mol H(د) 0.5 × 2 = 1 mol H فالأكبر (ب).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.1 mol من البنتان."
+},
+{
+"k": "ب",
+"t": "0.2 mol من 2-بيوتين."
+},
+{
+"k": "ج",
+"t": "0.1 mol من البروباين."
+},
+{
+"k": "د",
+"t": "0.5 mol من الهيدروچين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0019",
+"question": "أى مما يلى يُعبر عن المادة المستخدمة فى تحضير الإيثاين والبروباين بالتحلل المائى ؟",
+"explanation": "الإيثاين من التحلل المائى لكربيد الكالسيوم $\\ce{CaC2}$ البروباين من التحلل المائى لكربيد الماغنسيوم $\\ce{Mg2C3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الإيثاين : $\\ce{CaC2}$ ، البروباين : $\\ce{CaC2}$"
+},
+{
+"k": "ب",
+"t": "الإيثاين : $\\ce{Mg2C3}$ ، البروباين : $\\ce{Mg2C3}$"
+},
+{
+"k": "ج",
+"t": "الإيثاين : $\\ce{CaC2}$ ، البروباين : $\\ce{Mg2C3}$"
+},
+{
+"k": "د",
+"t": "الإيثاين : $\\ce{Mg2C3}$ ، البروباين : $\\ce{CaC2}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0020",
+"question": "ما حجم الغاز الناتج (at STP) من تفاعل 6.43 g من الماء تمامًا مع وفرة من كربيد الكالسيوم ؟ $\\ce{[H2O}$ = 18 g/mol]",
+"explanation": "$\\ce{CaC2 + 2 H2O -> Ca(OH)2 + C2H2}$ عدد مولات الماء = 6.43 ÷ 18 = 0.357 mol مولات $\\ce{C2H2}$ = 0.357 ÷ 2 = 0.179 mol الحجم = 0.179 × 22.4 = 4 L",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "4 L"
+},
+{
+"k": "ب",
+"t": "8 L"
+},
+{
+"k": "ج",
+"t": "36 L"
+},
+{
+"k": "د",
+"t": "72 L"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L21-0021",
+"question": "ما عدد مولات غاز الإيثاين الذى يمكن الحصول عليه من 9 mol من غاز الميثان ؟",
+"explanation": "$\\ce{2CH4}$ → $\\ce{C2H2}$ + $\\ce{3H2}$ (عند 1500°C ثم تبريد سريع)9 mol ميثان تعطى 4.5 mol إيثاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "18 mol"
+},
+{
+"k": "ب",
+"t": "9 mol"
+},
+{
+"k": "ج",
+"t": "4.5 mol"
+},
+{
+"k": "د",
+"t": "2.25 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0022",
+"question": "من المخطط المقابل : كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "العملية (1) : $\\ce{2CH3COONa}$ + $\\ce{2NaOH}$ → $\\ce{2CH4}$ + $\\ce{2Na2CO3}$ (A = $\\ce{CH4)}$ العملية (2) : $\\ce{2CH4}$ → $\\ce{C2H2}$ + $\\ce{3H2}$ (B = $\\ce{C2H2)}$ وتتم عند 1500°C ثم تبريد سريع. فالعبارة (د) خاطئة (1000°C بمعزل عن الهواء تعطى الكربون المجزأ).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "العملية (1) تستبدل فيها $\\ce{COONa}$ بذرة هيدروچين."
+},
+{
+"k": "ب",
+"t": "المركب (A) يُستخدم فى الحصول على الكربون المجزأ."
+},
+{
+"k": "ج",
+"t": "المركب (B) يتبع القانون العام Cₙ$\\ce{H2}$ₙ₋₂"
+},
+{
+"k": "د",
+"t": "العملية (2) تتم عند 1000°C بمعزل عن الهواء."
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkynes/04.png",
+"figures": [
+"figs/ch/alkynes/04.png"
+]
+},
+{
+"id": "CH-L21-0023",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{C2H3O2Na}$ هو خلات الصوديوم، والعملية (1) تقطير جاف مع الجير الصودى.(A) الميثان مشبع، و (B) الإيثاين غير مشبع.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(1) : تقطير تجزيئى ، (A) : غير مشبع ، (B) : مشبع."
+},
+{
+"k": "ب",
+"t": "(1) : تقطير جاف ، (A) : مشبع ، (B) : غير مشبع."
+},
+{
+"k": "ج",
+"t": "(2) : تقطير تجزيئى ، (A) : مشبع ، (B) : غير مشبع."
+},
+{
+"k": "د",
+"t": "(2) : تقطير جاف ، (A) : غير مشبع ، (B) : مشبع."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/alkynes/05.png",
+"figures": [
+"figs/ch/alkynes/05.png"
+]
+},
+{
+"id": "CH-L21-0024",
+"question": "أى الهيدروكربونات الآتية يُعد أكثرها نشاطًا كيميائيًا ؟",
+"explanation": "الإيثاين $\\ce{C2H2}$ به رابطتان باى ضعيفتان فهو الأكثر نشاطًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H6}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0025",
+"question": "كل مما يأتى من خواص غاز الإيثاين، عدا إنه ..........",
+"explanation": "الإيثاين مركب غير مشبع (به رابطة ثلاثية).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لا يذوب فى الماء."
+},
+{
+"k": "ب",
+"t": "قابل للاشتعال."
+},
+{
+"k": "ج",
+"t": "مركب مشبع."
+},
+{
+"k": "د",
+"t": "ليس له أيزومرات."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0026",
+"question": "عند احتراق الأسيتيلين فى الهواء الجوى ينتج ..........",
+"explanation": "الإيثاين يحترق فى الهواء الجوى احتراقًا غير تام بلهب مدخن. فينتج كربون و $\\ce{CO2}$ وبخار ماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CO2(g)}$ ، H₂O(v)"
+},
+{
+"k": "ب",
+"t": "$\\ce{CO(g)}$ ، H₂O(v)"
+},
+{
+"k": "ج",
+"t": "C(s) ، $\\ce{CO(g)}$ ، H₂O(v)"
+},
+{
+"k": "د",
+"t": "C(s) ، $\\ce{CO2(g)}$ ، H₂O(v)"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0027",
+"question": "عدد مولات الأكسچين اللازمة للاحتراق التام لمول من الألكاينات يعادل .......... (حيث n عدد ذرات الكربون فى جزىء الألكاين)",
+"explanation": "Cₙ$\\ce{H2}$ₙ₋₂ + $\\ce{O2}$ → nCO₂ + (n − $\\ce{1)H2O}$ ذرات الأكسچين = 2n + (n − 1) = 3n − 1 عدد مولات $\\ce{O2}$ = (3n − 1)/2",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(n − 1)"
+},
+{
+"k": "ب",
+"t": "(3n − 1)/2"
+},
+{
+"k": "ج",
+"t": "(n + 1)"
+},
+{
+"k": "د",
+"t": "(3n + 1)/2"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0028",
+"question": "عدد مولات بخار الماء الناتجة عن احتراق مول من ألكاين يساوى .......... (حيث n عدد ذرات الكربون فى جزىء الألكاين)",
+"explanation": "الألكاين Cₙ$\\ce{H2}$ₙ₋₂ به (2n − 2) ذرة H ، فيعطى (n − 1) مول ماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "n"
+},
+{
+"k": "ب",
+"t": "(n + 1)"
+},
+{
+"k": "ج",
+"t": "2n"
+},
+{
+"k": "د",
+"t": "(n − 1)"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0029",
+"question": "يحترق 400 g من غاز الإيثاين، فإذا علمت أن نصف الكمية تحترق احتراقًا تامًا ونصفها الآخر يحترق احتراقًا غير تام. ما كتلة الغازات والأبخرة الناتجة من عمليتى الاحتراق ؟ $\\ce{[C2H2}$ = 26 g/mol , $\\ce{CO2}$ = 44 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "كل نصف = 200 g = 200 ÷ 26 = 7.69 mol احتراق تام : $\\ce{2 C2H2 + 5 O2 -> 4 CO2 + 2 H2O}$ ينتج 15.38 mol $\\ce{CO2}$ (676.9 g) و 7.69 mol $\\ce{H2O}$ (138.5 g)احتراق غير تام : $\\ce{2 C2H2 + 3 O2 -> 2 C + 2 CO2 + 2 H2O}$ ينتج 7.69 mol $\\ce{CO2}$ (338.5 g) و 7.69 mol $\\ce{H2O}$ (138.5 g) (والكربون صلب)المجموع = 676.9 + 138.5 + 338.5 + 138.5 ≈ 1292 g ≈ 1.29 kg",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.93 kg"
+},
+{
+"k": "ب",
+"t": "1.29 kg"
+},
+{
+"k": "ج",
+"t": "1.55 kg"
+},
+{
+"k": "د",
+"t": "2.5 kg"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0030",
+"question": "ما عدد مولات الغازات والأبخرة الموجودة فى وعاء مغلق بعد الاحتراق التام لخليط من 1 mol من الإيثاين مع 4 mol من الأكسچين ؟",
+"explanation": "$\\ce{C2H2 + 2.5 O2 -> 2 CO2 + H2O}$ يتبقى 4 − 2.5 = 1.5 mol $\\ce{O2}$ المجموع = 1.5 + 2 + 1 = 4.5 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3 mol"
+},
+{
+"k": "ب",
+"t": "4.5 mol"
+},
+{
+"k": "ج",
+"t": "5.5 mol"
+},
+{
+"k": "د",
+"t": "6 mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0031",
+"question": "يحترق 1 mol من مركب عضوى احتراقًا تامًا باستخدام 2.5 mol من غاز $\\ce{O2}$\nما هذا المركب العضوى ؟",
+"explanation": "$\\ce{C2H2}$ + $\\ce{2.5O2}$ → $\\ce{2CO2}$ + $\\ce{H2OCH3CHO}$ + $\\ce{2.5O2}$ → $\\ce{2CO2}$ + $\\ce{2H2O}$ أما $\\ce{C2H5OH}$ فيحتاج 3 mol $\\ce{O2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H5OH}$ فقط."
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H5OH}$ أو $\\ce{C2H2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H2}$ فقط."
+},
+{
+"k": "د",
+"t": "$\\ce{C2H2}$ أو $\\ce{CH3CHO}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0032",
+"question": "تفاعل الاحتراق التام للإيثاين يستخدم فى ..........",
+"explanation": "لهب الأكسى أسيتيلين (احتراق الإيثاين التام) يستخدم فى لحام وقطع المعادن.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لحام المعادن."
+},
+{
+"k": "ب",
+"t": "الحصول على أسود الكربون."
+},
+{
+"k": "ج",
+"t": "تحضير الميثان."
+},
+{
+"k": "د",
+"t": "البلمرة بالتكاثف."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L21-0033",
+"question": "اللهب المستخدم فى قطع المعادن ينتج من تمام تفاعل عدد من مولات العامل المؤكسد الغاز (X) مع حجم من الغاز (Y). أى مما يلى يُعبر عن عدد مولات الغاز (X) وحجم الغاز (Y) (at STP) ؟",
+"explanation": "$\\ce{2 C2H2 + 5 O2 -> 4 CO2 + 2 H2O}$ النسبة بين مولات $\\ce{O2}$ و $\\ce{C2H2}$ = 5 : 2 فى (أ) : 17.92 ÷ 22.4 = 0.8 mol $\\ce{C2H2}$ ، والنسبة 2 : 0.8 = 5 : 2",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 2 mol ، (Y) : 17.92 L"
+},
+{
+"k": "ب",
+"t": "(X) : 2 mol ، (Y) : 100 L"
+},
+{
+"k": "ج",
+"t": "(X) : 5 mol ، (Y) : 60.12 L"
+},
+{
+"k": "د",
+"t": "(X) : 5 mol ، (Y) : 250 L"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L21-0034",
+"question": "ما الغازات اللازم توافرها لحدوث عمليتى صدأ و لحام الحديد ؟",
+"explanation": "صدأ الحديد يحتاج أكسچين وبخار ماء. لحام الحديد بلهب الأكسى أسيتيلين : أكسچين وإيثاين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "صدأ الحديد : أكسچين ، نيتروچين / لحام الحديد : أكسچين ، إيثاين"
+},
+{
+"k": "ب",
+"t": "صدأ الحديد : أكسچين ، نيتروچين / لحام الحديد : هواء جوى ، إيثاين"
+},
+{
+"k": "ج",
+"t": "صدأ الحديد : أكسچين ، بخار ماء / لحام الحديد : أكسچين ، إيثاين"
+},
+{
+"k": "د",
+"t": "صدأ الحديد : أكسچين ، بخار ماء / لحام الحديد : هواء جوى ، إيثاين"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0035",
+"question": "ما اسم المركب الناتج من الهدرجة التامة لمركب 2-بيوتاين ؟",
+"explanation": "$\\ce{CH3}$–C≡C–$\\ce{CH3}$ + $\\ce{2H2}$ → $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH2}$–$\\ce{CH3}$ (بيوتان)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 ، 2-ثنائى ميثيل إيثين."
+},
+{
+"k": "ب",
+"t": "1 ، 2-ثنائى ميثيل إيثان."
+},
+{
+"k": "ج",
+"t": "2-بيوتين."
+},
+{
+"k": "د",
+"t": "بيوتان."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0036",
+"question": "عند إضافة عدد من مولات الهيدروچين إلى عدد مساوى له من مولات الألكاين، يتكون ..........",
+"explanation": "إضافة 1 mol هيدروچين لكل 1 mol ألكاين تكسر رابطة باى واحدة فيتكون ألكين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ألكان."
+},
+{
+"k": "ب",
+"t": "ألكين."
+},
+{
+"k": "ج",
+"t": "ألدهيد."
+},
+{
+"k": "د",
+"t": "كحول."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0037",
+"question": "ما كتلة كربيد الكالسيوم اللازمة لتحضير 14 g من الإيثين ؟ [Ca = 40 , C = 12 , H = 1]",
+"explanation": "14 g إيثين = 14 ÷ 28 = 0.5 molCaC₂ → $\\ce{C2H2}$ ، $\\ce{C2H2 + H2 -> C2H4}$ يلزم 0.5 mol $\\ce{CaC2}$ = 0.5 × 64 = 32 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "1.6 g"
+},
+{
+"k": "ب",
+"t": "3.2 g"
+},
+{
+"k": "ج",
+"t": "34.46 g"
+},
+{
+"k": "د",
+"t": "32 g"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0038",
+"question": "التفاعلات الثلاثة الآتية توضح خطوات تحضير البولى إيثين من كربيد الكالسيوم :(1) $\\ce{CaC2}$ + $\\ce{2H2O}$ → $\\ce{Ca(OH)2}$ + $\\ce{C2H2}$\n(2) $\\ce{C2H2}$ + $\\ce{H2}$ → $\\ce{C2H4}$\n(3) nC₂H₄ → –$\\ce{[CH2}$–$\\ce{CH2]}$ₙ–ما كتلة البوليمر التى يمكن الحصول عليها من 64 kg من $\\ce{CaC2}$ ؟ [Ca = 40 , C = 12 , H = 1]",
+"explanation": "64 kg من $\\ce{CaC2}$ = 1 kmol1 kmol $\\ce{CaC2}$ → 1 kmol $\\ce{C2H2}$ → 1 kmol $\\ce{C2H4}$ كتلة البوليمر = كتلة الإيثين = 28 kg",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (3)",
+"options": [
+{
+"k": "أ",
+"t": "7 kg"
+},
+{
+"k": "ب",
+"t": "14 kg"
+},
+{
+"k": "ج",
+"t": "21 kg"
+},
+{
+"k": "د",
+"t": "28 kg"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0039",
+"question": "يتفاعل 1 mol من المركب (X) مع 2 mol من غاز الهيدروچين لتكوين 1 mol من المركب (Y). أى مما يلى يُعبر عن كل من المركبين (X) ، (Y) ؟",
+"explanation": "إضافة 2 mol $\\ce{H2}$ إلى 1 mol تعنى أن (X) ألكاين و (Y) ألكان.4-ميثيل-1-هكساين → $\\ce{CH3CH2CH(CH3)CH2CH2CH3}$ ويسمى 3-ميثيل هكسان (الترقيم من الطرف الأقرب للتفرع).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 4-ميثيل-1-هكساين ، (Y) : 4-ميثيل هكسان."
+},
+{
+"k": "ب",
+"t": "(X) : 4-كلورو-2-بنتاين ، (Y) : 2-كلوروبنتين."
+},
+{
+"k": "ج",
+"t": "(X) : 4-كلورو-2-بنتاين ، (Y) : 4-كلوروبنتان."
+},
+{
+"k": "د",
+"t": "(X) : 4-ميثيل-1-هكساين ، (Y) : 3-ميثيل هكسان."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0040",
+"question": "أى مما يلى يُعبر عن وجه (أوجه) التشابه بين كل من مركب 1-بيوتاين و مركب 2-بيوتاين ؟",
+"explanation": "المركبان : Cₙ$\\ce{H2}$ₙ₋₂ ، قابلان للاحتراق ، يتفاعلان مع $\\ce{H21-}$ بيوتاين به مجموعة ميثيلين واحدة و 2-بيوتاين لا يحتوى عليها.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "القانون العام ✗ ، قابلية الاحتراق ✗ ، التفاعل مع $\\ce{H2}$ ✓ ، عدد مجموعات الميثيلين ✓"
+},
+{
+"k": "ب",
+"t": "القانون العام ✓ ، قابلية الاحتراق ✓ ، التفاعل مع $\\ce{H2}$ ✓ ، عدد مجموعات الميثيلين ✗"
+},
+{
+"k": "ج",
+"t": "القانون العام ✓ ، قابلية الاحتراق ✗ ، التفاعل مع $\\ce{H2}$ ✗ ، عدد مجموعات الميثيلين ✗"
+},
+{
+"k": "د",
+"t": "القانون العام ✗ ، قابلية الاحتراق ✓ ، التفاعل مع $\\ce{H2}$ ✗ ، عدد مجموعات الميثيلين ✓"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0041",
+"question": "كل مما يلى قد يزيل لون البروم المذاب فى رابع كلوريد الكربون، عدا ..........",
+"explanation": "غاز المستنقعات (الميثان) مشبع فلا يزيل لون البروم. الإيثين والبروباين وكلوريد الڤاينيل غير مشبعة فتزيل لونه.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مونومر PE"
+},
+{
+"k": "ب",
+"t": "غاز المستنقعات."
+},
+{
+"k": "ج",
+"t": "البروباين."
+},
+{
+"k": "د",
+"t": "كلوريد الڤاينيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0042",
+"question": "أى زوج من المركبات غير الحلقية التالية يمكن استخدام البروم المذاب فى $\\ce{CCl4}$ فى التمييز بينهما ؟",
+"explanation": "$\\ce{C4H10}$ مشبع لا يزيل لون البروم و $\\ce{C6H10}$ غير مشبع يزيل لونه.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C3H8}$ ، $\\ce{C2H6}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C5H8}$ ، $\\ce{C4H6}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C4H8}$ ، $\\ce{C5H10}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C4H10}$ ، $\\ce{C6H10}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0043",
+"question": "عند معالجة كربيد أحد الفلزات بالماء يتكون غاز، عند إمرار هذا الغاز فى البروم المذاب فى $\\ce{CCl4}$ يزول لون البروم. ما اسم هذا الغاز ؟",
+"explanation": "كربيد الكالسيوم + الماء ← الأسيتيلين، وهو غير مشبع فيزيل لون البروم.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الميثان."
+},
+{
+"k": "ب",
+"t": "الإيثان."
+},
+{
+"k": "ج",
+"t": "الأسيتيلين."
+},
+{
+"k": "د",
+"t": "الإيثيلين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0044",
+"question": "عند تفاعل 1 mol من البروباين مع 2 mol من هالوچين يتكون مركب يحتوى الجزىء منه على كل مما يلى، عدا ..........",
+"explanation": "$\\ce{CH3}$–C≡$\\ce{CH}$ + 2X₂ → $\\ce{CH3}$–CX₂–CHX₂الناتج به 4 ذرات هالوچين ، 3 ذرات كربون ، 4 روابط C–H ومجموعة ميثيل واحدة فقط.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4 ذرات هالوچين."
+},
+{
+"k": "ب",
+"t": "2 مجموعة ميثيل."
+},
+{
+"k": "ج",
+"t": "3 ذرات كربون."
+},
+{
+"k": "د",
+"t": "4 روابط (C – H)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0045",
+"question": "ما عدد مولات البروم المذاب فى $\\ce{CCl4}$ اللازمة للتمييز بين 1 mol من غاز البروبين، 1 mol من غاز البروباين عند التفاعل مع كل منهما على حدة ؟",
+"explanation": "البروبين يستهلك 1 mol بروم والبروباين يستهلك 2 mol بإضافة 2 mol لكل منهما : يزول لون البروم مع البروباين ويبقى لونه مع البروبين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 mol"
+},
+{
+"k": "ب",
+"t": "2 mol"
+},
+{
+"k": "ج",
+"t": "3 mol"
+},
+{
+"k": "د",
+"t": "4 mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0046",
+"question": "يتفاعل $\\ce{HBr}$ مع ألكاين كتلته المولية 40 g/mol لتكوين المركب (X). أى مما يلى يُعد صحيحًا ؟ [C = 12 , H = 1]",
+"explanation": "14n − 2 = 40 ، n = 3 : البروباين.$\\ce{CH3}$–C≡$\\ce{CH}$ + $\\ce{2HBr}$ → $\\ce{CH3}$–$\\ce{CBr2}$–$\\ce{CH3}$ (2 ، 2-ثنائى بروموبروبان) طبقًا لقاعدة ماركونيكوف.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد مولات $\\ce{HBr}$ : 1 mol ، المركب (X) : 1-برومو-1-بروبين"
+},
+{
+"k": "ب",
+"t": "عدد مولات $\\ce{HBr}$ : 1 mol ، المركب (X) : 3-برومو-1-بروبين"
+},
+{
+"k": "ج",
+"t": "عدد مولات $\\ce{HBr}$ : 2 mol ، المركب (X) : 2 ، 2-ثنائى بروموبروبان"
+},
+{
+"k": "د",
+"t": "عدد مولات $\\ce{HBr}$ : 2 mol ، المركب (X) : 1 ، 2-ثنائى بروموبروبان"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0047",
+"question": "تتفاعل الألكاينات مع هاليدات الهيدروچين على خطوتين. أى مما يلى يُعبر عن كل من الألكاين ونواتج تفاعله مع بروميد الهيدروچين ؟",
+"explanation": "تبعًا لقاعدة ماركونيكوف تذهب ذرة البروم لذرة الكربون الأقل هيدروچين.$\\ce{CH}$≡C–$\\ce{C4H9}$ + $\\ce{HBr}$ → $\\ce{CH2}$=$\\ce{CBr}$–$\\ce{C4H9}$ (2-برومو-1-هكسين)ثم + $\\ce{HBr}$ → $\\ce{CH3}$–$\\ce{CBr2}$–$\\ce{C4H9}$ (2 ، 2-ثنائى بروموهكسان)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الألكاين : 3-هكساين ، ناتج الخطوة الأولى : 3-برومو-3-هكسين ، ناتج الخطوة الثانية : 4 ، 4-ثنائى بروموهكسان"
+},
+{
+"k": "ب",
+"t": "الألكاين : 1-هكساين ، ناتج الخطوة الأولى : 1-برومو-1-هكسين ، ناتج الخطوة الثانية : 1 ، 1-ثنائى بروموهكسان"
+},
+{
+"k": "ج",
+"t": "الألكاين : 3-هكساين ، ناتج الخطوة الأولى : 3-برومو-4-هكسين ، ناتج الخطوة الثانية : 3 ، 3-ثنائى بروموهكسان"
+},
+{
+"k": "د",
+"t": "الألكاين : 1-هكساين ، ناتج الخطوة الأولى : 2-برومو-1-هكسين ، ناتج الخطوة الثانية : 2 ، 2-ثنائى بروموهكسان"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0048",
+"question": "تتفاعل المادة (X) مع مركب (Y) صيغته الجزيئية $\\ce{C6H10}$ لتكوين المركب (Z) المقابل : $\\ce{CH3(CH2)2CClCHCH3}$\nأى مما يلى يُعبر عن كل من المركبات (X) ، (Y) ، (Z) ؟",
+"explanation": "(Z) : $\\ce{CH3CH2CH2}$–$\\ce{CCl}$=$\\ce{CH}$–$\\ce{CH3}$ وهو 3-كلورو-2-هكسين. ناتج من إضافة 1 mol $\\ce{HCl}$ إلى 2-هكساين $\\ce{CH3C}$≡$\\ce{CCH2CH2CH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : $\\ce{Cl2}$ ، (Y) : 2-هكساين ، (Z) : 4-كلورو-5-هكسين."
+},
+{
+"k": "ب",
+"t": "(X) : $\\ce{HCl}$ ، (Y) : 1-هكساين ، (Z) : 3-كلورو-2-هكسين."
+},
+{
+"k": "ج",
+"t": "(X) : $\\ce{Cl2}$ ، (Y) : 1-هكساين ، (Z) : 4-كلورو-5-هكسين."
+},
+{
+"k": "د",
+"t": "(X) : $\\ce{HCl}$ ، (Y) : 2-هكساين ، (Z) : 3-كلورو-2-هكسين."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0049",
+"question": "الشكل التالى يعبر عن الجهاز المستخدم فى تحضير الغاز (X) الذى يتفاعل مع كل من :• غاز $\\ce{H2}$ مكونًا الغاز $\\ce{(Y).}$• غاز $\\ce{HBr}$ مكونًا السائل (Z). أى مما يأتى يُعبر عن كل من (X) ، (Y) ، (Z) ؟",
+"explanation": "الجهاز لتحضير الإيثاين (X) من كربيد الكالسيوم والماء.$\\ce{C2H2}$ + $\\ce{2H2}$ → $\\ce{C2H6}$ $\\ce{(Y)C2H2}$ + $\\ce{2HBr}$ → $\\ce{CH3CHBr2}$ (Z) : 1 ، 1-ثنائى بروموإيثان.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(X) : إيثاين ، (Y) : إيثان ، (Z) : 1 ، 1 ، 2 ، 2-رباعى برومو إيثان"
+},
+{
+"k": "ب",
+"t": "(X) : إيثين ، (Y) : إيثاين ، (Z) : 2-برومو إيثين"
+},
+{
+"k": "ج",
+"t": "(X) : إيثاين ، (Y) : إيثان ، (Z) : 1 ، 1-ثنائى برومو إيثان"
+},
+{
+"k": "د",
+"t": "(X) : إيثين ، (Y) : إيثاين ، (Z) : 1 ، 1-ثنائى برومو إيثان"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkynes/06.png",
+"figures": [
+"figs/ch/alkynes/06.png"
+]
+},
+{
+"id": "CH-L21-0050",
+"question": "من المخطط المقابل : كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "(1) $\\ce{CaC2}$ ، (2) $\\ce{C2H2}$ ، (3) $\\ce{CH4}$ ، (4) $\\ce{CO2CH4}$ → $\\ce{C2H2}$ + $\\ce{3H2}$ ، $\\ce{CH4 + H2O -> CO + 3 H2}$ كربيد الكالسيوم (1) لا يزيل لون البروم، فالعبارة (ج) خاطئة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(1) : كربيد الكالسيوم ، (3) : أبسط هيدروكربون."
+},
+{
+"k": "ب",
+"t": "(2) : يتبع القانون (Cₙ$\\ce{H2}$ₙ₋₂) ، (4) : عامل مختزل."
+},
+{
+"k": "ج",
+"t": "(1) : يزيل لون البروم الأحمر ، (3) : نشط كيميائيًا."
+},
+{
+"k": "د",
+"t": "(2) : يتفاعل مع هاليد الهيدروچين، (4) : مركب غير عضوى."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/alkynes/07.png",
+"figures": [
+"figs/ch/alkynes/07.png"
+]
+},
+{
+"id": "CH-L21-0051",
+"question": "من المخطط المقابل : أى مما يلى يدل على كل من المركبات (1) ، (2) ، (3) ؟",
+"explanation": "(2) يتفاعل مع $\\ce{HBr}$ فهو ألكين : 1-بنتين $\\ce{H2C}$=$\\ce{CH(CH2)2CH3}$\n(1) هو 1-بنتاين $\\ce{HC}$≡$\\ce{C(CH2)2CH3}$\n(3) طبقًا لماركونيكوف : 2-بروموبنتان $\\ce{CH3CHBr(CH2)2CH3}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{HC}$≡$\\ce{C(CH2)2CH3}$ ، (2) : $\\ce{H3C(CH2)3CH3}$ ، (3) : $\\ce{CH2Br(CH2)3CH3}$"
+},
+{
+"k": "ب",
+"t": "(1) : $\\ce{HCCCH2CH2CH3}$ ، (2) : $\\ce{H2CCH(CH2)2CH3}$ ، (3) : $\\ce{CH2Br(CH2)3CH3}$"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{H2CCHCH2CH2CH3}$ ، (2) : $\\ce{H3C(CH2)3CH3}$ ، (3) : $\\ce{CH3CH2Br(CH2)2CH3}$"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{HC}$≡$\\ce{C(CH2)2CH3}$ ، (2) : $\\ce{H2CCH(CH2)2CH3}$ ، (3) : $\\ce{CH3CHBr(CH2)2CH3}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/alkynes/08.png",
+"figures": [
+"figs/ch/alkynes/08.png"
+]
+},
+{
+"id": "CH-L21-0052",
+"question": "أى التفاعلات الآتية ينتج 2 ، 2-ثنائى بروموبروبان ؟",
+"explanation": "$\\ce{CH3C}$≡$\\ce{CH}$ + $\\ce{2HBr}$ → $\\ce{CH3CBr2CH3}$ (2 ، 2-ثنائى بروموبروبان)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH2BrC}$≡$\\ce{CH}$ + $\\ce{2HBr}$ →"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3C}$≡$\\ce{CH}$ + $\\ce{2HBr}$ →"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3CH}$=$\\ce{CH2}$ + $\\ce{HBr}$ →"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3CH}$=$\\ce{CHBr}$ + $\\ce{HBr}$ →"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0053",
+"question": "أى مما يلى يستخدم عند تحضير مونومر البوليمر $\\ce{PVC}$ ؟",
+"explanation": "مونومر $\\ce{PVC}$ هو كلوريد الڤاينيل $\\ce{CH2}$=$\\ce{CHClCaC2}$ + $\\ce{2H2O}$ → $\\ce{C2H2}$ + $\\ce{Ca(OH)2}$ ، $\\ce{C2H2}$ + $\\ce{HCl}$ → $\\ce{CH2}$=$\\ce{CHCl}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إيثيلين ، $\\ce{HCl}$ ، $\\ce{H2O}$"
+},
+{
+"k": "ب",
+"t": "كربيد الكالسيوم ، $\\ce{HCl}$ ، $\\ce{H2O}$"
+},
+{
+"k": "ج",
+"t": "ميثان ، $\\ce{HCl}$ ، $\\ce{H2O}$"
+},
+{
+"k": "د",
+"t": "إيثانال ، $\\ce{HCl}$ ، $\\ce{H2O}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0054",
+"question": "أى مما يلى يلزم توافره عند إضافة الماء إلى الألكاين ؟",
+"explanation": "الهيدرة الحفزية للألكاين تحتاج $\\ce{H2SO4}$ (40%) و $\\ce{HgSO4}$ عند 60°C",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "وسط حامضى فقط."
+},
+{
+"k": "ب",
+"t": "$\\ce{HgSO4}$ + قاعدة"
+},
+{
+"k": "ج",
+"t": "وسط متعادل فقط."
+},
+{
+"k": "د",
+"t": "$\\ce{HgSO4}$ + حمض"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L21-0055",
+"question": "أربعة مركبات عضوية :• إيثين. • إيثانول. • إيثانال. • حمض إيثانويك. كم مركب منها يحتوى على عدد فردى من الروابط سيجما σ ؟",
+"explanation": "عدد الروابط سيجما : الإيثين 5 ، الإيثانول 8 ، الإيثانال 6 ، حمض الإيثانويك 7 المركبات ذات العدد الفردى : الإيثين وحمض الإيثانويك = 2",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L21-0056",
+"question": "ما العمليات الكيميائية اللازمة لتحويل الإيثانال إلى مونومر المادة المستخدمة فى صناعة الرقائق والأكياس البلاستيك ؟",
+"explanation": "مونومر البولى إيثيلين هو الإيثين. الإيثانال يختزل إلى إيثانول، ثم إحلال $\\ce{OH}$ بهالوچين، ثم انتزاع HX بالتسخين فيتكون الإيثين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هدرجة – استبدال – تحلل حرارى."
+},
+{
+"k": "ب",
+"t": "تحلل حرارى – هدرجة – استبدال."
+},
+{
+"k": "ج",
+"t": "اختزال – إحلال – تحلل حرارى."
+},
+{
+"k": "د",
+"t": "إحلال – تحلل حرارى – اختزال."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L21-0057",
+"question": "عند تفاعل محلول $\\ce{KMnO4}$ المحمض مع $\\ce{CH3(CH2)5CHO}$ يتكون ..........",
+"explanation": "الألدهيد يتأكسد بمحلول $\\ce{KMnO4}$ المحمض إلى الحمض الكربوكسيلى المقابل : $\\ce{CH3(CH2)5COOH}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3(CH2)5COOH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3(CH2)5CH2OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3(CH2)4COCH3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C4H9OC3H7}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L21-0058",
+"question": "هيدروكربون أليفاتى (A) كتلته المولية أقل من الكتلة المولية لأبسط أوليفين بمقدار (2 g). ما العمليات الكيميائية اللازمة للحصول على حمض الإيثانويك من المركب (A) ؟",
+"explanation": "أبسط أوليفين $\\ce{C2H4}$ (28 g/mol) فالمركب (A) كتلته 26 g/mol وهو الإيثاين $\\ce{C2H2}$ هيدرة حفزية : $\\ce{C2H2 + H2O -> CH3CHO}$ ثم الأكسدة بـ $\\ce{KMnO4}$ المحمضة : $\\ce{CH3CHO -> CH3COOH}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكاينات (الأسيتيلينات)",
+"file": "./questions/chem/alkynes.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkynes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "هدرجة ثم المعالجة بـ $\\ce{KMnO4(aq)}$ المحمضة."
+},
+{
+"k": "ب",
+"t": "هدرجة ثم اختزال."
+},
+{
+"k": "ج",
+"t": "هيدرة حفزية ثم المعالجة بـ $\\ce{KMnO4(aq)}$ المحمضة."
+},
+{
+"k": "د",
+"t": "هيدرة حفزية ثم اختزال."
+}
+],
+"answer": "ج"
+}
+]
+}

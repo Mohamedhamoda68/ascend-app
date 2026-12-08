@@ -1,0 +1,1142 @@
+{
+"lesson": "5-6",
+"title": "الهيدروكربونات الحلقية",
+"chapter": 5,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/",
+"questions": [
+{
+"id": "CH-L22-0001",
+"question": "ما الصيغة الجزيئية التى قد تُعبر عن أحد المركبات الحلقية المشبعة ؟",
+"explanation": "الألكانات الحلقية المشبعة تتبع Cₙ$\\ce{H2}$ₙ ، و $\\ce{C6H12}$ (الهكسان الحلقى) منها.$\\ce{C2H4}$ و $\\ce{C2H2}$ غير مشبعين و $\\ce{C6H14}$ ألكان مفتوح السلسلة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C6H14}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H12}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L22-0029",
+"question": "من الصيغ التالية : انسب كل مما يأتى إلى الصيغ السابقة :(١) مركب 2-ميثيل بروبان.(٢) مركب صيغته الجزيئية $\\ce{C5H12}$\n(٣) أيزومرين.(٤) المركب الذى يتفاعل مع $\\ce{KMnO4(aq)}$ فى وسط قلوى مكونًا كحول ثنائى الهيدروكسيل.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (4)",
+"type": "essay",
+"answer": "(١) (3).(٢) (2).(٣) (1) ، (4).(٤) (4).",
+"figure": "figs/ch/cyclic_hydrocarbons/06.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/06.png"
+],
+"answer_model": "(١) (3).(٢) (2).(٣) (1) ، (4).(٤) (4)."
+},
+{
+"id": "CH-L22-0002",
+"question": "أمامك 4 مركبات هيدروكربونية حلقية : ما الترتيب المعبر عن ثبات المركبات السابقة ؟",
+"explanation": "كلما زاد عدد ذرات الحلقة قل الإجهاد فى زوايا الروابط وزاد الثبات. البروبين الحلقى (2) به رابطة ثنائية فهو الأقل ثباتًا. الثبات : (4) > (3) > (1) > (2)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(2) < (1) < (3) < (4)"
+},
+{
+"k": "ب",
+"t": "(4) < (2) < (3) < (1)"
+},
+{
+"k": "ج",
+"t": "(4) < (1) < (3) < (2)"
+},
+{
+"k": "د",
+"t": "(2) < (3) < (1) < (4)"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/cyclic_hydrocarbons/01.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/01.png"
+]
+},
+{
+"id": "CH-L22-0030",
+"question": "الصيغة الجزيئية $\\ce{C4H8}$ لها العديد من الصيغ البنائية منها الألكينات غير المتفرعة والألكانات الحلقية. ارسم الصيغ البنائية لكل من المركبات التالية :(١) الألكينات غير المتفرعة.(٢) الألكانات الحلقية.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتين) ، $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH3}$ (2-بيوتين).(٢) البيوتان الحلقى (حلقة من 4 مجموعات $\\ce{CH2)}$ ، ميثيل بروبان حلقى.",
+"answer_model": "(١) $\\ce{CH2}$=$\\ce{CH}$–$\\ce{CH2}$–$\\ce{CH3}$ (1-بيوتين) ، $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH}$–$\\ce{CH3}$ (2-بيوتين).(٢) البيوتان الحلقى (حلقة من 4 مجموعات $\\ce{CH2)}$ ، ميثيل بروبان حلقى."
+},
+{
+"id": "CH-L22-0003",
+"question": "أى مما يأتى يعتبر صحيحًا ؟",
+"explanation": "كلما زادت الكتلة الجزيئية ارتفعت درجة الغليان، فالبيوتان الحلقى أعلى من البروبان الحلقى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الزوايا بين الروابط فى $\\ce{C3H6}$ الحلقى أكبر مما فى $\\ce{C3H8}$"
+},
+{
+"k": "ب",
+"t": "الصيغة العامة للبيوتان الحلقى تختلف عن الصيغة العامة للبيوتين."
+},
+{
+"k": "ج",
+"t": "درجة غليان البيوتان الحلقى أعلى من درجة غليان البروبان الحلقى."
+},
+{
+"k": "د",
+"t": "البروبان الحلقى أكثر ثباتًا من البيوتان الحلقى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L22-0031",
+"question": "الشكل المقابل يُعبر عن الصيغة البنائية للمركب (X) :(١) ما الصيغة البنائية للمركب (Y) غير المشبع والذى يعتبر أيزومر للمركب (X) ؟(٢) اكتب معادلة احتراق المركب (X).",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ (البروبين).(٢) $\\ce{2C3H6}$ + $\\ce{9O2}$ → (Δ) $\\ce{6CO2}$ + $\\ce{6H2O}$",
+"figure": "figs/ch/cyclic_hydrocarbons/07.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/07.png"
+],
+"answer_model": "(١) $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ (البروبين).(٢) $\\ce{2C3H6}$ + $\\ce{9O2}$ → (Δ) $\\ce{6CO2}$ + $\\ce{6H2O}$"
+},
+{
+"id": "CH-L22-0004",
+"question": "أى المركبات الآتية يستلزم كسر الروابط فيه أقل قدر من الطاقة ؟",
+"explanation": "الزاوية فى البروبان الحلقى 60° (أقل كثيرًا من 109.5°) فروابطه ضعيفة وتنكسر بأقل طاقة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "البروبان."
+},
+{
+"k": "ب",
+"t": "البروبان الحلقى."
+},
+{
+"k": "ج",
+"t": "الهكسان."
+},
+{
+"k": "د",
+"t": "الهكسان الحلقى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L22-0032",
+"question": "(A) ، (B) مركبان عضويان صيغتهما الجزيئية $\\ce{C3H6}$ :(١) ارسم الصيغة البنائية للمركب (A) ، مع كتابة تسمية الأيوباك للمركب الناتج من إضافة $\\ce{HBr}$ إليه.(٢) ارسم الصيغة البنائية للمركب (B) لماذا يكون هذا المركب أكثر نشاطًا من الألكان العادى المقابل له ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) المركب (A) : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ ، والناتج من إضافة $\\ce{HBr}$ إليه : 2-بروموبروبان.(٢) المركب (B) : البروبان الحلقى (حلقة ثلاثية من مجموعات $\\ce{CH2)}$. لأن الزاوية الداخلية فى البروبان الحلقى تساوى 60° بينما الزاوية بين روابط الكربون فى البروبان العادى 109.5° ، وكلما قلت الزاوية كان الارتباط بين ذرات الكربون ضعيفًا وزادت درجة النشاط الكيميائى.",
+"answer_model": "(١) المركب (A) : $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CH2}$ ، والناتج من إضافة $\\ce{HBr}$ إليه : 2-بروموبروبان.(٢) المركب (B) : البروبان الحلقى (حلقة ثلاثية من مجموعات $\\ce{CH2)}$. لأن الزاوية الداخلية فى البروبان الحلقى تساوى 60° بينما الزاوية بين روابط الكربون فى البروبان العادى 109.5° ، وكلما قلت الزاوية كان الارتباط بين ذرات الكربون ضعيفًا وزادت درجة النشاط الكيميائى."
+},
+{
+"id": "CH-L22-0005",
+"question": "أى المركبات الآتية يكون أكثرها استقرارًا وتكون صيغته الجزيئية $\\ce{C6H12}$ ؟",
+"explanation": "الهكسان الحلقى $\\ce{C6H12}$ زواياه قريبة من 109.5° فهو الأكثر استقرارًا.(أ) صيغته $\\ce{C6H10}$ و (ب) و (د) ألكينات أقل استقرارًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cyclic_hydrocarbons/02.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/02.png"
+]
+},
+{
+"id": "CH-L22-0033",
+"question": "يستخدم مركب الفينيل إيثين كمونومر فى عمليات البلمرة بالإضافة :(١) ارسم الصيغة البنائية لهذا المونومر.(٢) حدد 3 شروط يلزم توافرها لتحويل هذا المونومر إلى بوليمر.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{C6H5}$–$\\ce{CH}$=$\\ce{CH2}$ (الاستيرين).(٢) ضغط ، حرارة ، عوامل مساعدة.",
+"answer_model": "(١) $\\ce{C6H5}$–$\\ce{CH}$=$\\ce{CH2}$ (الاستيرين).(٢) ضغط ، حرارة ، عوامل مساعدة."
+},
+{
+"id": "CH-L22-0006",
+"question": "ما اسم المركب الذى يُزيل لون البروم المذاب فى $\\ce{CCl4}$ عند إمراره فيه ؟",
+"explanation": "البيوتين ألكين غير مشبع فيزيل لون البروم بالإضافة، والباقى مشبع.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "البيوتين."
+},
+{
+"k": "ب",
+"t": "الهكسان الحلقى."
+},
+{
+"k": "ج",
+"t": "البنتان."
+},
+{
+"k": "د",
+"t": "البنتان الحلقى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L22-0034",
+"question": "الصيغة الجزيئية $\\ce{C5H10}$ تمثل المركبات الحلقية التالية :• (X) : لا يحتوى على مجموعات ميثيل.• (Y) : يحتوى على مجموعة ميثيل واحدة.• (Z) : يحتوى على مجموعة ميثيلين واحدة. ارسم الصيغة البنائية لكل من المركبات الثلاثة، مع كتابة تسمية الأيوباك لها.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"type": "essay",
+"answer": "(X) : البنتان الحلقى.(Y) : ميثيل بيوتان حلقى (حلقة رباعية عليها $\\ce{CH3)}$ أو إيثيل بروبان حلقى (حلقة ثلاثية عليها C₂H₅).(Z) : 1 ، 2-ثنائى ميثيل بروبان حلقى (حلقة ثلاثية بها مجموعة $\\ce{CH2}$ واحدة وعليها مجموعتا $\\ce{CH3)}$.",
+"answer_model": "(X) : البنتان الحلقى.(Y) : ميثيل بيوتان حلقى (حلقة رباعية عليها $\\ce{CH3)}$ أو إيثيل بروبان حلقى (حلقة ثلاثية عليها C₂H₅).(Z) : 1 ، 2-ثنائى ميثيل بروبان حلقى (حلقة ثلاثية بها مجموعة $\\ce{CH2}$ واحدة وعليها مجموعتا $\\ce{CH3)}$."
+},
+{
+"id": "CH-L22-0007",
+"question": "ما عدد الذرات فى جزىء أبسط ألكان حلقى ؟",
+"explanation": "أبسط ألكان حلقى هو البروبان الحلقى $\\ce{C3H6}$ وبه 3 + 6 = 9 ذرات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "8"
+},
+{
+"k": "ب",
+"t": "9"
+},
+{
+"k": "ج",
+"t": "10"
+},
+{
+"k": "د",
+"t": "12"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L22-0008",
+"question": "من الجدول المقابل : البروبان الحلقى : 2091 kJ/mol البيوتان الحلقى : 2721 kJ/mol البنتان الحلقى : 3291 kJ/mol الهكسان الحلقى : 3920 kJ/mol نستنتج أن حرارة احتراق الألكانات الحلقية ..........",
+"explanation": "حرارة الاحتراق تزداد بزيادة عدد ذرات الكربون (ومجموعات الميثيلين –$\\ce{CH2}$–) فى الحلقة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد بزيادة عدد مجموعات الميثيل والميثيلين فيها."
+},
+{
+"k": "ب",
+"t": "تزداد بزيادة عدد ذرات الكربون ومجموعات الميثيلين فيها."
+},
+{
+"k": "ج",
+"t": "تقل بزيادة عدد ذرات الكربون ومجموعات الميثيل فيها."
+},
+{
+"k": "د",
+"t": "تقل بزيادة عدد ذرات الهيدروچين ومجموعات الميثيلين فيها."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L22-0009",
+"question": "أى مما يلى يُعبر عن ثلاثة مركبات حلقية مشبعة غير متفرعة ؟",
+"explanation": "الألكانات الحلقية غير المتفرعة تتكون من مجموعات ميثيلين فقط $\\ce{(CH2)}$ₙفلا توجد مجموعات ميثيل، وعدد مجموعات الميثيلين يختلف حسب حجم الحلقة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد مجموعات الميثيل فيها : لا يوجد ، عدد مجموعات الميثيلين فيها : غير متساوى"
+},
+{
+"k": "ب",
+"t": "عدد مجموعات الميثيل فيها : متساوى ، عدد مجموعات الميثيلين فيها : لا يوجد"
+},
+{
+"k": "ج",
+"t": "عدد مجموعات الميثيل فيها : غير متساوى ، عدد مجموعات الميثيلين فيها : لا يوجد"
+},
+{
+"k": "د",
+"t": "عدد مجموعات الميثيل فيها : لا يوجد ، عدد مجموعات الميثيلين فيها : متساوى"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L22-0010",
+"question": "ما تسمية الأيوباك للمركب المقابل ؟",
+"explanation": "مجموعتا الميثيل على ذرة كربون واحدة ومجموعة الإيثيل على ذرة أخرى. الترقيم يعطى أقل أرقام : 1 ، 1 ، 3 (بدلًا من 1 ، 3 ، 3)الاسم : 3-إيثيل-1 ، 1-ثنائى ميثيل هكسان حلقى.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "1-إيثيل-3 ، 3-ثنائى ميثيل هكسان حلقى."
+},
+{
+"k": "ب",
+"t": "3-إيثيل-1 ، 1-ثنائى ميثيل هكسان حلقى."
+},
+{
+"k": "ج",
+"t": "1 ، 1-ثنائى ميثيل-3-إيثيل هكسان حلقى."
+},
+{
+"k": "د",
+"t": "1-إيثيل-4 ، 4-ثنائى ميثيل هكسان حلقى."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/cyclic_hydrocarbons/03.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/03.png"
+]
+},
+{
+"id": "CH-L22-0011",
+"question": "ما عدد أيزومرات الصيغة الجزيئية $\\ce{C4H8}$ ؟",
+"explanation": "أيزومرات $\\ce{C4H8}$ : 1-بيوتين ، 2-بيوتين ، ميثيل بروبين ، البيوتان الحلقى ، ميثيل بروبان حلقى. عددها 5",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "6"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L22-0012",
+"question": "ما عدد أيزومرات الألكانات الحلقية التى صيغتها الجزيئية $\\ce{C5H10}$ ؟",
+"explanation": "البنتان الحلقى ، ميثيل بيوتان حلقى ، إيثيل بروبان حلقى ، 1 ، 1-ثنائى ميثيل بروبان حلقى ، 1 ، 2-ثنائى ميثيل بروبان حلقى. عددها 5",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "5"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "2"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L22-0013",
+"question": "عند التكسير الحرارى الحفزى للديكان نتج أبسط ألكان سائل والمركب (X). ما عدد الأيزومرات الحلقية للمركب (X) ؟",
+"explanation": "$\\ce{C10H22}$ → $\\ce{C5H12}$ (البنتان، أبسط ألكان سائل) + $\\ce{C5H10}$ (X)الأيزومرات الحلقية للصيغة $\\ce{C5H10}$ عددها 5",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L22-0014",
+"question": "البوليمر الموضح بالشكل المقابل : يُحضر من أحد المونومرات. أى مما يلى يُعتبر أيزومر لهذا المونومر ؟",
+"explanation": "مونومر البوليمر هو $\\ce{CH3}$–$\\ce{CH}$=$\\ce{CHCl}$ $\\ce{(C3H5Cl)}$. أيزومره له نفس الصيغة $\\ce{C3H5Cl}$ وهو كلورو بروبان حلقى (ج).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cyclic_hydrocarbons/04.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/04.png"
+]
+},
+{
+"id": "CH-L22-0015",
+"question": "كل مما يأتى يُعد صحيحًا لأيزومر المركب المقابل (البروبين الحلقى)، عدا ..........",
+"explanation": "المركب هو البروبين الحلقى $\\ce{C3H4}$ ، وأيزومره البروباين $\\ce{CH3}$–C≡$\\ce{CH}$ البروباين يحتاج 2 mol هيدروچين لتشبع 1 mol منه، فالعبارة (ج) خاطئة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "يحتوى على رابطة تساهمية ثلاثية."
+},
+{
+"k": "ب",
+"t": "يتفاعل مع $\\ce{HBr}$ طبقًا لقاعدة ماركونيكوف."
+},
+{
+"k": "ج",
+"t": "يحتاج (1 mol) من الهيدروچين لتشبع (1 mol) منه."
+},
+{
+"k": "د",
+"t": "هيدرته الحفزية تكون كيتون."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cyclic_hydrocarbons/05.png",
+"figures": [
+"figs/ch/cyclic_hydrocarbons/05.png"
+]
+},
+{
+"id": "CH-L22-0016",
+"question": "إذا كانت الصيغة الجزيئية لمركب الهبتاديكان $\\ce{C17H36}$\nما الصيغة الجزيئية لكل من الهكساديكان العادى والهكساديكان الحلقى على الترتيب ؟",
+"explanation": "الألكان العادى Cₙ$\\ce{H2}$ₙ₊₂ : الهكساديكان $\\ce{C16H34}$ الألكان الحلقى Cₙ$\\ce{H2}$ₙ : الهكساديكان الحلقى $\\ce{C16H32}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C16H34}$ / $\\ce{C16H30}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C18H38}$ / $\\ce{C18H36}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C16H34}$ / $\\ce{C16H32}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C18H38}$ / $\\ce{C18H34}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L22-0017",
+"question": "يحترق 1 g من أحد الهيدروكربونات احتراقًا تامًا مكونًا 3.22 g من غاز ثانى أكسيد الكربون. ما اسم هذا الهيدروكربون ؟ [C = 12 , H = 1 , O = 16]",
+"explanation": "$\\ce{C6H10}$ (هكسين حلقى) = 82 g/mol ويعطى $\\ce{6CO2}$ = 264 g كتلة $\\ce{CO2}$ من 1 g = 264 ÷ 82 = 3.22 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هكسين حلقى."
+},
+{
+"k": "ب",
+"t": "بنتان حلقى."
+},
+{
+"k": "ج",
+"t": "إيثين."
+},
+{
+"k": "د",
+"t": "بنتين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L22-0018",
+"question": "يتفاعل مركب أسيتات الصوديوم مع هيدروكسيد الصوديوم فى وجود أكسيد الكالسيوم مكونًا الغاز العضوى (1) والمركب غير العضوى (2)، ويتفاعل مركب 1 ، 3-ثنائى بروموبروبان مع الصوديوم لتكوين المركب العضوى الحلقى (3) و 2 mol من $\\ce{NaBr}$ أى مما يلى يعبر عن المركبات (1) ، (2) ، (3) ؟",
+"explanation": "(1) $\\ce{CH4}$ ، (2) $\\ce{Na2CO3}$ ، (3) البروبان الحلقى. البروبان الحلقى أنشط من الميثان لضعف روابطه (زاوية 60°$\\ce{).Na2CO3}$ يعطى فورانًا $\\ce{(CO2)}$ مع $\\ce{H2SO4}$ المركز فيمكن تمييزه عن $\\ce{NaBr}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (6)",
+"options": [
+{
+"k": "أ",
+"t": "المركب (1) أنشط من المركب (3) ✓ ، يمكن التمييز بين المركب (2) وبروميد الصوديوم بحمض الكبريتيك المركز ✓"
+},
+{
+"k": "ب",
+"t": "المركب (1) أنشط من المركب (3) ✗ ، يمكن التمييز بين المركب (2) وبروميد الصوديوم بحمض الكبريتيك المركز ✓"
+},
+{
+"k": "ج",
+"t": "المركب (1) أنشط من المركب (3) ✓ ، يمكن التمييز بين المركب (2) وبروميد الصوديوم بحمض الكبريتيك المركز ✗"
+},
+{
+"k": "د",
+"t": "المركب (1) أنشط من المركب (3) ✗ ، يمكن التمييز بين المركب (2) وبروميد الصوديوم بحمض الكبريتيك المركز ✗"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L22-0019",
+"question": "افترض أحد الطلاب ما يلى فى وصف المركب المقابل : $\\ce{CH2C(CH3)2}$\n(1) : المركب $\\ce{CH3(CH)2CH3}$ أيزومر له.(2) : يتفاعل مع الأحماض الهالوچينية تبعًا لقاعدة ماركونيكوف.(3) : يستخدم كمونومر فى عمليات البلمرة بالإضافة.(4) : البيوتان الحلقى أيزومر له. أى الافتراضات السابقة تعتبر صحيحة ؟",
+"explanation": "المركب $\\ce{CH2}$=$\\ce{C(CH3)2}$ (ميثيل بروبين) صيغته $\\ce{C4H8}$ أيزومراته : 2-بيوتين $\\ce{CH3CH}$=$\\ce{CHCH3}$ والبيوتان الحلقى. وهو ألكين يتفاعل مع HX طبقًا لماركونيكوف ويبلمر بالإضافة، فكل الافتراضات صحيحة.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+}
+]
+},
+"archive": {
+"lesson": "الهيدروكربونات الحلقية",
+"file": "./questions/chem/cyclic_hydrocarbons.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/cyclic-hydrocarbons/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) ✓ ، (2) ✓ ، (3) ✓ ، (4) ✓"
+},
+{
+"k": "ب",
+"t": "(1) ✓ ، (2) ✗ ، (3) ✓ ، (4) ✓"
+},
+{
+"k": "ج",
+"t": "(1) ✓ ، (2) ✗ ، (3) ✗ ، (4) ✓"
+},
+{
+"k": "د",
+"t": "(1) ✗ ، (2) ✓ ، (3) ✓ ، (4) ✗"
+}
+],
+"answer": "أ"
+}
+]
+}

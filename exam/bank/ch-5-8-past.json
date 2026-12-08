@@ -1,0 +1,250 @@
+{
+"lesson": "5-8",
+"title": "مشتقات الهيدروكربونات",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/",
+"questions": [
+{
+"id": "CH-L24-0049",
+"question": "الصيغ العامة التالية لمشتقات هالوچينية لبعض الهيدروكربونات واستخدامات أحد أيزومراتها. (استرشادى ٢٠٢٦)كل مما يلى يُعد صحيحًا بالنسبة لنوع المشتق الهالوچينى واستخدام أحد أيزومراته، ماعدا ..........",
+"explanation": "عند n = 2 الصيغة CₙHₙ₊$\\ce{1Cl}$ₙ₋₁ هى $\\ce{C2H3Cl}$ (كلوريد الفينيل). يستخدم فى صناعة $\\ce{PVC}$ (خراطيم المياه وعوازل الأرضيات) وليس السجاد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "CₙHₙ$\\ce{Cl2}$ₙ₊₁ : مشبع، كان يستخدم كمخدر"
+},
+{
+"k": "ب",
+"t": "CₙHₙ₊$\\ce{1Cl}$ₙ₊₁ : مشبع، يستخدم فى التنظيف الجاف"
+},
+{
+"k": "ج",
+"t": "CₙHₙ₊$\\ce{1Cl}$ₙ₋₁ : غير مشبع، يستخدم فى صناعة السجاد"
+},
+{
+"k": "د",
+"t": "CₙHₙ₋$\\ce{1Cl}$ : غير مشبع، يستخدم فى تحضير الفينول"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0050",
+"question": "الصيغة الجزيئية $\\ce{C4H8O}$ تعبر عن .......... (دور أول ٢٠٢٢)",
+"explanation": "$\\ce{C4H8O}$ يعبر عن ألدهيد أو كيتون.2- ميثيل بروبانال أو بيوتانون.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بيوتانويك أو بيوتانال."
+},
+{
+"k": "ب",
+"t": "2- ميثيل بروبانال أو بيوتانون."
+},
+{
+"k": "ج",
+"t": "بيوتانول أو بيوتانون."
+},
+{
+"k": "د",
+"t": "بيوتانويك أو 2- ميثيل بروبانال."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L24-0051",
+"question": "الصيغة الجزيئية $\\ce{C3H6O}$ قد تعبر عن .......... (دور ثان ٢٠٢١)",
+"explanation": "الصيغة Cₙ$\\ce{H2}$ₙO تعبر عن الألدهيدات والكيتونات.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كحول أولى أو إثير."
+},
+{
+"k": "ب",
+"t": "كحول ثانوى أو كيتون."
+},
+{
+"k": "ج",
+"t": "ألدهيد أو كيتون."
+},
+{
+"k": "د",
+"t": "ألدهيد أو إثير."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L24-0052",
+"question": "الصيغة الجزيئية $\\ce{C5H10O}$ تعبر عن .......... (تجريبى / مارس ٢٠٢٣)",
+"explanation": "$\\ce{C5H10O}$ يعبر عن ألدهيد أو كيتون.2- ميثيل بيوتانال ، بنتانون.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إثير إيثيل بروبيل ، بنتانال."
+},
+{
+"k": "ب",
+"t": "حمض بيوتانويك ، 3- بنتانول."
+},
+{
+"k": "ج",
+"t": "حمض بنتانويك ، 3- ميثيل بيوتانون."
+},
+{
+"k": "د",
+"t": "2- ميثيل بيوتانال ، بنتانون."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L24-0053",
+"question": "الاسم الشائع للمركب $\\ce{(CH3)3CCl}$ .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "$\\ce{(CH3)3CCl}$ : ذرة الكربون المرتبطة بالكلور متصلة بثلاث مجموعات ألكيل. الاسم الشائع : كلوريد بيوتيل ثالثى.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+}
+]
+},
+"archive": {
+"lesson": "مشتقات الهيدروكربونات",
+"file": "./questions/chem/hydrocarbon_derivatives_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/hydrocarbon-derivatives/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كلوريد بيوتيل ثالثى."
+},
+{
+"k": "ب",
+"t": "كلوريد بيوتيل ثانوى."
+},
+{
+"k": "ج",
+"t": "2- كلورو -2- ميثيل بروبان."
+},
+{
+"k": "د",
+"t": "2- ميثيل -2- كلوروبروبان."
+}
+],
+"answer": "أ"
+}
+]
+}

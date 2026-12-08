@@ -1,0 +1,302 @@
+{
+"lesson": "5-2",
+"title": "الألكانات",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/",
+"questions": [
+{
+"id": "CH-L18-0042",
+"question": "ألكان صيغته الجزيئية $\\ce{C6H14}$ ويحتوى على أربع مجموعات ميثيل ولا يحتوى على مجموعات ميثيلين. (استرشادى ٢٠٢٦)\nأى مما يلى يعبر عن تسمية الأيوباك لهذا المركب ؟",
+"explanation": "لا يحتوى على $\\ce{CH2}$ ، فكل ذرة كربون إما $\\ce{CH3}$ أو $\\ce{CH.CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$ : أربع مجموعات ميثيل. الاسم : 3 ، 2– ثنائى ميثيل بيوتان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكانات",
+"file": "./questions/chem/alkanes_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2 ، 2– ثنائى ميثيل بيوتان."
+},
+{
+"k": "ب",
+"t": "3 ، 3– ثنائى ميثيل بيوتان."
+},
+{
+"k": "ج",
+"t": "3 ، 2– ثنائى ميثيل بيوتان."
+},
+{
+"k": "د",
+"t": "4 ، 1– ثنائى ميثيل بيوتان."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L18-0043",
+"question": "من أسماء المركبات التالية : (دور ثان ٢٠٢٤)(A) : 2– إيثيل –3– ميثيل بيوتان.(B) : 3 ، 4 ، 4 ، 5– رباعى ميثيل أوكتان. أى العبارات التالية تعتبر صحيحة ؟",
+"explanation": "(A) اسمه الصحيح 3 ، 2– ثنائى ميثيل بنتان، فالتسمية خاطئة.(B) الترقيم 3 ، 4 ، 4 ، 5 أقل من 4 ، 5 ، 5 ، 6 فالتسمية صحيحة.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكانات",
+"file": "./questions/chem/alkanes_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التسمية (A) صحيحة، (B) خاطئة."
+},
+{
+"k": "ب",
+"t": "التسمية (A) خاطئة، (B) صحيحة."
+},
+{
+"k": "ج",
+"t": "التسمية (A) خاطئة، (B) خاطئة."
+},
+{
+"k": "د",
+"t": "التسمية (A) صحيحة، (B) صحيحة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L18-0044",
+"question": "فى الصيغة : (تجريبى / يونيو ٢٠٢١)بعد إعادة كتابة الصيغة البنائية الصحيحة لها بشرط عدم تغيير الصيغة الجزيئية، فإنها تعبر عن مركب ..........",
+"explanation": "الصيغة الجزيئية $\\ce{C6H14}$ (ألكان)، والصيغة الصحيحة: $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$ فهو مركب أليفاتى مفتوح السلسلة (مشبع).",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكانات",
+"file": "./questions/chem/alkanes_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أليفاتى مفتوح السلسلة."
+},
+{
+"k": "ب",
+"t": "غير مشبع."
+},
+{
+"k": "ج",
+"t": "ألكين."
+},
+{
+"k": "د",
+"t": "ألكين متفرع."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/alkanes/16.png",
+"figures": [
+"figs/ch/alkanes/16.png"
+]
+},
+{
+"id": "CH-L18-0045",
+"question": "أحد المركبات التالية له ثلاثة أيزومرات فقط .......... (تجريبى / مايو ٢٠٢١)",
+"explanation": "للبنتان $\\ce{C5H12}$ ثلاثة أيزومرات: البنتان العادى ، 2– ميثيل بيوتان ، 2 ، 2– ثنائى ميثيل بروبان.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكانات",
+"file": "./questions/chem/alkanes_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بروبان."
+},
+{
+"k": "ب",
+"t": "بنتان."
+},
+{
+"k": "ج",
+"t": "هكسان."
+},
+{
+"k": "د",
+"t": "بيوتان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L18-0046",
+"question": "المركبات التى يمكن أن تكون متشابهة فى الحالة الفيزيائية والخواص الكيميائية هى .......... (دور ثان ٢٠٢١)",
+"explanation": "$\\ce{C18H38}$ ، $\\ce{C20H42}$ ألكانان (نفس الخواص الكيميائية) وكلاهما صلب (نفس الحالة الفيزيائية $\\ce{).C8H18}$ سائل، والاختياران (ج) ، (د) من سلاسل مختلفة.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكانات",
+"file": "./questions/chem/alkanes_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C18H38}$ ، $\\ce{C8H18}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C18H38}$ ، $\\ce{C20H42}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C8H16}$ ، $\\ce{C3H4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C16H32}$ ، $\\ce{C3H6}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L18-0047",
+"question": "المركب المقابل : $\\ce{(CH3)2C(C6H5)CH2CH(CH3)2}$ (دور أول ٢٠٢٤)\nأى الاختيارات التالية يعبر عن اسم المركب السابق حسب نظام الأيوباك ؟",
+"explanation": "أطول سلسلة: $\\ce{CH3}$–$\\ce{C(CH3)(C6H5)}$–$\\ce{CH2}$–$\\ce{CH(CH3)}$–$\\ce{CH3}$ الاسم: 4 ، 2– ثنائى ميثيل –2– فينيل بنتان.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+}
+]
+},
+"archive": {
+"lesson": "الألكانات",
+"file": "./questions/chem/alkanes_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/alkanes/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4 ، 2– ثنائى ميثيل –4– فينيل بنتان."
+},
+{
+"k": "ب",
+"t": "3 ، 3 ، 1 ، 1– رباعى ميثيل –1– فينيل بروبان."
+},
+{
+"k": "ج",
+"t": "4 ، 2– ثنائى ميثيل –2– فينيل بنتان."
+},
+{
+"k": "د",
+"t": "4 ، 4 ، 2– ثلاثى ميثيل ديكان."
+}
+],
+"answer": "ج"
+}
+]
+}

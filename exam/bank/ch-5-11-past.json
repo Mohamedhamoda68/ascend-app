@@ -1,0 +1,4402 @@
+{
+"lesson": "5-11",
+"title": "الأحماض الكربوكسيلية",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/",
+"questions": [
+{
+"id": "CH-L27-0115",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)إذا علمت أن الحمض العضوى (A) يسبب تقلصًا فى العضلات عند زيادته فى الجسم. أى مما يلى يُعبر عن التسمية الصحيحة لكل من (D) و (E) واسم العملية (C) ؟",
+"explanation": "(A) حمض اللاكتيك، يتعادل مع $\\ce{NaOH}$ فيعطى لاكتات الصوديوم (B). التقطير الجاف (C) لها يعطى الإيثانول (D) Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ الأكسدة التامة للإيثانول تعطى حمض الإيثانويك (E) Cₙ$\\ce{H2}$ₙ$\\ce{O2}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(D) : بروبانول ، (E) : حمض البروبانويك ، (C) : تقطير جاف."
+},
+{
+"k": "ب",
+"t": "(D) : إيثانول ، (E) : حمض الإيثانويك ، (C) : نزع ماء."
+},
+{
+"k": "ج",
+"t": "(D) : إيثانول ، (E) : حمض الإيثانويك ، (C) : تقطير جاف."
+},
+{
+"k": "د",
+"t": "(D) : بروبانول ، (E) : حمض البروبانويك ، (C) : نزع ماء."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/carboxylic_acids/26.png",
+"figures": [
+"figs/ch/carboxylic_acids/26.png"
+]
+},
+{
+"id": "CH-L27-0116",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات الكيميائية اللازمة لتحضير مادة تستخدم فى أحبار الطباعة من المركب الناتج من الهيدرة الحفزية لأبسط ألكاين ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الإيثاين + $\\ce{H2O}$ (هيدرة حفزية) ← أسيتالدهيد ← (أكسدة) حمض أسيتيك ← (تعادل) أسيتات صوديوم. التقطير الجاف ← ميثان ← (تكسير حرارى) أسود الكربون المستخدم فى أحبار الطباعة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اختزال – أسترة – تحلل مائى فى وسط حمضى – تكسير حرارى."
+},
+{
+"k": "ب",
+"t": "أكسدة – تقطير جاف – تعادل – إمرار بخار الماء."
+},
+{
+"k": "ج",
+"t": "اختزال – نزع ماء – هدرجة – هلجنة."
+},
+{
+"k": "د",
+"t": "أكسدة – تعادل – تقطير جاف – تكسير حرارى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0117",
+"question": "أُجريت العمليات التالية على المادة العضوية (X) على الترتيب : (استرشادى ٢٠٢٦)(أكسدة تامة - تعادل - تقطير جاف - إعادة تشكيل حفزى - هدرجة تامة)، فكان المركب بالشكل المقابل هو أحد النواتج. أى من المركبات التالية يمكن أن يكون المادة (X) ؟",
+"explanation": "الكحول $\\ce{(C9)}$ ← (أكسدة) حمض ← (تعادل) ملح ← (تقطير جاف) ألكان $\\ce{C8}$ (2 ، 3– ثنائى ميثيل هكسان). إعادة التشكيل الحفزى تعطى أرثو–زيلين (مجموعتا ميثيل متجاورتان) والهدرجة تعطى 1 ، 2– ثنائى ميثيل سيكلوهكسان. فالكحول هو 3 ، 4– ثنائى ميثيل –1– هبتانول.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "4 ، 3 – ثنائى ميثيل –1– هبتانول."
+},
+{
+"k": "ب",
+"t": "3 ، 2 – ثنائى ميثيل –1– هكسانول."
+},
+{
+"k": "ج",
+"t": "4 ، 3 – ثنائى ميثيل –1– هكسانول."
+},
+{
+"k": "د",
+"t": "5 ، 3 – ثنائى ميثيل –1– هبتانول."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/carboxylic_acids/27.png",
+"figures": [
+"figs/ch/carboxylic_acids/27.png"
+]
+},
+{
+"id": "CH-L27-0118",
+"question": "أى الاختيارات التالية يُعبر عن الترتيب الصحيح للعمليات الكيميائية اللازمة للحصول على مادة عضوية تستخدم كمادة حافظة للطعام وتمنع نمو الفطريات ؟ (استرشادى ٢٠٢٦)",
+"explanation": "المادة الحافظة هى بنزوات الصوديوم. الهكسان ← (إعادة تشكيل حفزى) بنزين ← (ألكلة) طولوين ← (أكسدة) حمض بنزويك ← (تعادل) بنزوات صوديوم.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بلمرة ثلاثية للأسيتيلين – هلجنة فى وجود عامل حفاز – تحلل قلوى – اختزال."
+},
+{
+"k": "ب",
+"t": "إعادة تشكيل حفزى للهكسان – ألكلة – أكسدة – تعادل."
+},
+{
+"k": "ج",
+"t": "اختزال الفينول – ألكلة – أكسدة – اختزال."
+},
+{
+"k": "د",
+"t": "تقطير تجزيئى لقطران الفحم – هلجنة فى وجود عامل حفاز – تحلل قلوى – ألكلة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0119",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات اللازمة للحصول على أبسط حمض كربوكسيلى أروماتى من أبسط هيدروكربون أليفاتى ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الميثان ← (تسخين شديد وتبريد مفاجئ) أسيتيلين ← (بلمرة ثلاثية) بنزين. البنزين ← (ألكلة) طولوين ← (أكسدة) حمض البنزويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هلجنة – تحلل مائى قلوى – أكسدة تامة."
+},
+{
+"k": "ب",
+"t": "تسخين شديد وتبريد مفاجئ – بلمرة – ألكلة – نيترة."
+},
+{
+"k": "ج",
+"t": "تسخين شديد وتبريد مفاجئ – بلمرة – ألكلة – أكسدة."
+},
+{
+"k": "د",
+"t": "تحلل مائى قلوى – هلجنة – أكسدة تامة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0120",
+"question": "ثلاثة مركبات من المشتقات الهيدروكربونية : (استرشادى ٢٠٢٦)المركب الأول : يتفاعل مع حمض الهيدروكلوريك المخفف ولا يتفاعل مع محلول هيدروكسيد الصوديوم. المركب الثانى : يتفاعل مع كلًا من المركب الأول ومحلول هيدروكسيد الصوديوم فى الظروف المناسبة. المركب الثالث : يتفاعل مع محلول هيدروكسيد الصوديوم ولا يتفاعل مع حمض الهيدروكلوريك. كل مما يلى يُعد صحيحًا، ماعدا ..........",
+"explanation": "الأول كحول، والثانى حمض كربوكسيلى، والثالث فينول. الفينول لا يحضر بأكسدة الكحول، فالعبارة (د) خاطئة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الصيغة العامة للمركب الأول : Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$"
+},
+{
+"k": "ب",
+"t": "الصيغة العامة للمركب الثانى : Cₙ$\\ce{H2}$ₙ$\\ce{O2}$"
+},
+{
+"k": "ج",
+"t": "يستخدم كلوريد الحديد $\\ce{(III)}$ للكشف عن المركب الثالث."
+},
+{
+"k": "د",
+"t": "يحضر المركب الثالث بأكسدة المركب الأول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0121",
+"question": "(A) و (B) مركبان عضويان، الصيغة الجزيئية للكحول (A) هى $\\ce{C2H6O}$ وللمركب (B) هى $\\ce{C7H6O3}$ ، (استرشادى ٢٠٢٦)يتفق المركبان (A) ، (B) فى أن كلاهما ..........",
+"explanation": "(A) الإيثانول و (B) حمض السلسليك. كلاهما يستخدم فى المجالات الطبية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يستخدم فى المجالات الطبية."
+},
+{
+"k": "ب",
+"t": "يتفاعل مع هيدروكسيد الصوديوم."
+},
+{
+"k": "ج",
+"t": "يستخدم فى صناعة ألياف الداكرون."
+},
+{
+"k": "د",
+"t": "يتفاعل مع حمض الهيدروكلوريك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0122",
+"question": "جميع المواد التالية تُزيل لون محلول برمنجنات البوتاسيوم فى وسط حامضى، ماعدا .......... (استرشادى ٢٠٢٦)",
+"explanation": "2– برومو –2– بروبانول : ذرة الكربون المتصلة بـ $\\ce{OH}$ لا تحمل هيدروچين (مثل الكحول الثالثى) فلا يتأكسد. الباقى كحولات أولية أو ثانوية تتأكسد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدروكسى سيكلوهكسان."
+},
+{
+"k": "ب",
+"t": "كحول أيزوبيوتيلى."
+},
+{
+"k": "ج",
+"t": "2– برومو –2– بروبانول."
+},
+{
+"k": "د",
+"t": "حمض –2– هيدروكسى – بروبانويك."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0123",
+"question": "أى مما يلى يعبر عن العمليات اللازمة للحصول على أبسط هيدروكربون من أبسط ألكاين ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الأسيتيلين ← (هيدرة حفزية) أسيتالدهيد ← (أكسدة) حمض أسيتيك.← (تعادل) أسيتات صوديوم ← (تقطير جاف) ميثان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدرة حفزية – أكسدة تامة – اختزال – تقطير جاف."
+},
+{
+"k": "ب",
+"t": "هيدرة حفزية – اختزال – أكسدة تامة – تقطير جاف."
+},
+{
+"k": "ج",
+"t": "أكسدة (باير) – أكسدة تامة – تعادل – تقطير جاف."
+},
+{
+"k": "د",
+"t": "هيدرة حفزية – أكسدة تامة – تعادل – تقطير جاف."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0124",
+"question": "المخطط التالى يوضح الخطوات التى يمر بها المركب العضوى (A) للحصول على المركب العضوى (E) : (استرشادى ٢٠٢٦)\nأى مما يلى يعبر عن المواد (A) ، (C) ، (E) ؟",
+"explanation": "بنتانوات الصوديوم ← $\\ce{(NaOH}$, $\\ce{CaO)}$ بيوتان ← $\\ce{(Cl2)}$ 1– كلوروبيوتان.← $\\ce{(KOH)}$ 1– بيوتانول ← (أكسدة) حمض بيوتانويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : بيوتانوات صوديوم ، (C) : 2– كلوروبروبان ، (E) : بروبانال"
+},
+{
+"k": "ب",
+"t": "(A) : بنتانوات صوديوم ، (C) : 1– كلوروبيوتان ، (E) : حمض بيوتانويك"
+},
+{
+"k": "ج",
+"t": "(A) : بيوتانوات صوديوم ، (C) : 1– كلوروبروبان ، (E) : بروبانون"
+},
+{
+"k": "د",
+"t": "(A) : بنتانوات صوديوم ، (C) : 2– كلوروبيوتان ، (E) : حمض بيوتانويك"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/28.png",
+"figures": [
+"figs/ch/carboxylic_acids/28.png"
+]
+},
+{
+"id": "CH-L27-0125",
+"question": "من المخططات التالية : (استرشادى ٢٠٢٦)\nأى مما يلى يعبر عن العمليات الكيميائية (X) و (Y) ؟",
+"explanation": "RX ← $\\ce{(KOH)}$ كحول ميثيلى ← (أكسدة تامة) حمض الفورميك.Cₙ$\\ce{H2}$ₙ₊₂ ← (إعادة تشكيل حفزى) طولوين ← $\\ce{(V2O5)}$ حمض البنزويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "العملية (X) : تحلل مائى حامضى ، العملية (Y) : تحلل مائى قلوى."
+},
+{
+"k": "ب",
+"t": "العملية (X) : أكسدة تامة ، العملية (Y) : إعادة تشكيل حفزى."
+},
+{
+"k": "ج",
+"t": "العملية (X) : أكسدة جزئية ، العملية (Y) : تكوين إستر."
+},
+{
+"k": "د",
+"t": "العملية (X) : تحلل مائى قلوى ، العملية (Y) : تحلل مائى حامضى."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/29.png",
+"figures": [
+"figs/ch/carboxylic_acids/29.png"
+]
+},
+{
+"id": "CH-L27-0126",
+"question": "ثلاثة أحماض عضوية : (استرشادى ٢٠٢٦)(A) : يحتوى على مجموعة كحولية قابلة للأكسدة.(B) : يحتوى على مجموعة كحولية غير قابلة للأكسدة.(C) : لا يحتوى على أى مجموعات كحولية. أى مما يلى يعبر عن المركبات (A) ، (B) ، (C) ؟",
+"explanation": "(A) حمض اللاكتيك $\\ce{C3H6O3}$ (كحول ثانوى يتأكسد $\\ce{).(B)}$ حمض الستريك $\\ce{C6H8O7}$ (كحول ثالثى لا يتأكسد $\\ce{).(C)}$ الفينول $\\ce{C6H6O}$ لا يحتوى على مجموعة كحولية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C6H8O7}$ ، (C) : $\\ce{C6H6O}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C6H8O7}$ ، (B) : $\\ce{C6H6O}$ ، (C) : $\\ce{C6H3O7N3}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C6H6O}$ ، (B) : $\\ce{C6H8O7}$ ، (C) : $\\ce{C3H6O3}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C7H6O3}$ ، (C) : $\\ce{C6H6O}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0127",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)(A) → اختزال → (B) → نزع ماء → (C) → أكسدة → (D)إذا علمت أن (C) هيدروكربون أليفاتى غير مشبع، أى مما يلى يُعد صحيحًا بالنسبة للمركبات (A) ، (B) ، (C) ، (D) ؟",
+"explanation": "حمض البروبانويك ← (اختزال) بروبانول ← (نزع ماء) بروبين (هيدروكربون غير مشبع).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : حمض بروبانويك ، (B) : بروبانول ، (C) : بروبين."
+},
+{
+"k": "ب",
+"t": "(A) : كحول إيثيلى ، (B) : أسيتالدهيد ، (D) : حمض أسيتيك."
+},
+{
+"k": "ج",
+"t": "(A) : حمض بروبانويك ، (C) : بروباين ، (D) : بروبانول."
+},
+{
+"k": "د",
+"t": "(A) : كحول إيثيلى ، (B) : حمض أسيتيك ، (D) : أسيتالدهيد."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0128",
+"question": "أى مما يلى يُعبر عن طريقة لتحضير المركب 2– ميثيل بروبان ؟ (استرشادى ٢٠٢٦)",
+"explanation": "التقطير الجاف لملح الحمض يزيل ذرة كربون (مجموعة الكربوكسيل).3– ميثيل بيوتانوات الصوديوم ← 2– ميثيل بروبان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تعادل لحمض 2– ميثيل بروبانويك ثم التقطير الجاف."
+},
+{
+"k": "ب",
+"t": "نزع ماء من 1– بروبانول ثم هدرجة."
+},
+{
+"k": "ج",
+"t": "تعادل لحمض 3– ميثيل بيوتانويك ثم التقطير الجاف."
+},
+{
+"k": "د",
+"t": "نزع ماء من 1– بيوتانول ثم هدرجة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0129",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للعمليات اللازمة للحصول على البنزين العطرى من مركب صيغته $\\ce{C6H13COOH}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "$\\ce{C6H13COOH}$ ← (تعادل) ملح ← (تقطير جاف) هكسان ← (إعادة تشكيل محفزة) بنزين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اختزال – نزع ماء – أكسدة."
+},
+{
+"k": "ب",
+"t": "تعادل – تقطير جاف – هدرجة."
+},
+{
+"k": "ج",
+"t": "اختزال – نزع ماء – إعادة تشكيل محفزة."
+},
+{
+"k": "د",
+"t": "تعادل – تقطير جاف – إعادة تشكيل محفزة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0130",
+"question": "أى مما يلى يُعبر عن استخدام ناتج الأكسدة التامة للمركب المقابل ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الأكسدة التامة لمجموعة $\\ce{CH2OH}$ تعطى $\\ce{COOH}$ ، فالناتج حمض السلسليك. يستخدم فى تحضير العقاقير الطبية (الأسبرين وزيت المروخ).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "تحضير نسيج الداكرون."
+},
+{
+"k": "ب",
+"t": "تحضير العقاقير الطبية."
+},
+{
+"k": "ج",
+"t": "تحضير الباكليت."
+},
+{
+"k": "د",
+"t": "تحضير المتفجرات."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/30.png",
+"figures": [
+"figs/ch/carboxylic_acids/30.png"
+]
+},
+{
+"id": "CH-L27-0131",
+"question": "(X) ، (Y) أحماض عضوية كربوكسيلية : (استرشادى ٢٠٢٦)(X) : حمض أروماتى يتفاعل المول منه مع 2 mol من الصودا الكاوية.(Y) : حمض أليفاتى يتفاعل المول منه مع 3 mol من الصودا الكاوية ثم 1 mol من الصوديوم. أى مما يلى يُعبر عن الحمض (X) أو (Y) ؟",
+"explanation": "(Y) يتفاعل مع 3 مول $\\ce{NaOH}$ (ثلاث مجموعات $\\ce{COOH)}$ ومع 1 مول Na إضافى (مجموعة $\\ce{OH)}$ : حمض الستريك. يستخدم فى حفظ الفواكه المجمدة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(Y) : حمض لاكتيك يفرزه الجسم عند بذل مجهود."
+},
+{
+"k": "ب",
+"t": "(Y) : حمض السيتريك يستخدم فى حفظ الفواكه المجمدة."
+},
+{
+"k": "ج",
+"t": "(X) : حمض تيرفثاليك يدخل فى صناعة الحرير الصناعى."
+},
+{
+"k": "د",
+"t": "(X) : حمض سلسليك يدخل فى صناعة ألياف الداكرون."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0132",
+"question": "(A) و (B) أحماض عضوية : (استرشادى ٢٠٢٦)(A) : لا يستجيب لاختبار الحامضية.(B) : يدخل فى تحضير مركب يستخدم فى علاج الصداع. أى مما يلى يُعبر عن الحمضين (A) و (B) ؟",
+"explanation": "(A) حمض الكربوليك (الفينول) : لا يتفاعل مع الكربونات، ولا يختزل لعدم وجود مجموعة كربوكسيل.(B) حمض السلسليك يدخل فى تحضير الأسبرين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) حمض أسيتيك، بينما (B) حمض سلسليك."
+},
+{
+"k": "ب",
+"t": "(A) حمض لا يختزل بالهيدروچين وكرومات النحاس $\\ce{(II)}$ ، بينما (B) حمض سلسليك."
+},
+{
+"k": "ج",
+"t": "(A) حمض أسيتيك، بينما (B) حمض بنزويك."
+},
+{
+"k": "د",
+"t": "(A) حمض كربوليك، بينما (B) حمض يمكن تحضيره بأكسدة بارا–ميثيل طولوين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0133",
+"question": "مركبان عضويان (X) ، (Y) : (استرشادى ٢٠٢٦)(X) : مركب أليفاتى، يتأكسد إلى مركب يُستخدم فى إنتاج البولى إستر.(Y) : مركب أروماتى، يُستخدم ملحه الصوديومى لمنع نمو الفطريات. أى من العبارات التالية صحيحة ؟",
+"explanation": "(X) الإيثيلين يتأكسد إلى إيثيلين جليكول (يستخدم فى إنتاج البولى إستر $\\ce{).(Y)}$ حمض البنزويك $\\ce{C7H6O2}$ يحتوى على $\\ce{COOH}$ ولا يتبع Cₙ$\\ce{H2}$ₙ$\\ce{O2}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المركب (X) يتبع الصيغة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$ ولا يحتوى على مجموعة كربوكسيل."
+},
+{
+"k": "ب",
+"t": "المركب (Y) لا يتبع الصيغة Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ويحتوى على مجموعة كربوكسيل."
+},
+{
+"k": "ج",
+"t": "المركب (X) يتبع الصيغة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$ ويحتوى على مجموعة كربوكسيل."
+},
+{
+"k": "د",
+"t": "المركب (Y) يتبع الصيغة Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ويحتوى على مجموعة كربوكسيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0134",
+"question": "مركب عضوى له الصيغة الجزيئية $\\ce{C5H10O2}$ ، به مجموعة وظيفية مركبة من مجموعتين. (استرشادى ٢٠٢٦)\nأى مما يلى يمكن أن يكون اسم هذا المركب تبعًا لنظام الأيوباك ؟",
+"explanation": "المجموعة المركبة من مجموعتين هى الكربوكسيل (كربونيل + هيدروكسيل).2 ، 2– ثنائى ميثيل بروبانويك صيغته $\\ce{C5H10O2}$ (أ صيغته $\\ce{C6H12O2)}$.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2 ، 2– ثنائى ميثيل بيوتانويك."
+},
+{
+"k": "ب",
+"t": "بيوتانوات الميثيل."
+},
+{
+"k": "ج",
+"t": "بروبانوات الإيثيل."
+},
+{
+"k": "د",
+"t": "2 ، 2– ثنائى ميثيل بروبانويك."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0135",
+"question": "أى مما يلى يُعبر عن اسم الأيوباك للمركب الموضح أمامك ؟ (استرشادى ٢٠٢٦)",
+"explanation": "مجموعة $\\ce{COOH}$ على ذرة الكربون رقم 1 ، ومجموعتا النيترو على الذرتين 2 و 5",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "6 ، 3– ثنائى نيتروحمض بنزويك."
+},
+{
+"k": "ب",
+"t": "5 ، 2– ثنائى نيتروحمض بنزويك."
+},
+{
+"k": "ج",
+"t": "أرثو وميتا– ثنائى نيتروحمض بنزويك."
+},
+{
+"k": "د",
+"t": "5 ، 3– ثنائى نيتروحمض بنزويك."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/31.png",
+"figures": [
+"figs/ch/carboxylic_acids/31.png"
+]
+},
+{
+"id": "CH-L27-0136",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦ $\\ce{)C2H4 -> (KMnO4}$ فى وسط قلوى) → X → $\\ce{(KMnO4}$ فى وسط حمضى) → Y أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(X) إيثيلين جليكول يستخدم فى صناعة البوليمرات (الداكرون $\\ce{).(Y)}$ حمض الأكساليك $\\ce{C2H2O4}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : يستخدم فى صناعة المبيدات الحشرية ، (Y) : حمض ثنائى القاعدية."
+},
+{
+"k": "ب",
+"t": "(X) : يستخدم فى مبردات السيارات ، (Y) : يزيل لون $\\ce{KMnO4}$ المحمضة."
+},
+{
+"k": "ج",
+"t": "(X) : يستخدم فى صناعة البوليمرات ، (Y) : هو $\\ce{C2H2O4}$"
+},
+{
+"k": "د",
+"t": "(X) : يستخدم فى علاج الحروق ، (Y) : هو $\\ce{C2H2O4}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0137",
+"question": "بإجراء التفاعلات التالية على الترتيب على حمض عضوى (نفاذ الرائحة درجة تجمده 16°C) : (استرشادى ٢٠٢٦)(تعادل - تقطير جاف - تسخين ثم تبريد سريع - بلمرة ثلاثية)\nأى مما يلى يمثل الناتج النهائى لهذه العمليات ؟",
+"explanation": "الحمض هو حمض الأسيتيك ← (تعادل وتقطير جاف) ميثان ← أسيتيلين ← (بلمرة ثلاثية) بنزين. البنزين هيدروكربون أروماتى غير متفرع.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدروكربون أروماتى متفرع."
+},
+{
+"k": "ب",
+"t": "هيدروكربون أليفاتى غير مشبع."
+},
+{
+"k": "ج",
+"t": "هيدروكربون أروماتى غير متفرع."
+},
+{
+"k": "د",
+"t": "هيدروكربون أليفاتى مشبع."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0138",
+"question": "أى مما يلى يمثل الترتيب الصحيح للعمليات اللازمة للحصول على المركب له الصيغة $\\ce{C6H5COOH}$ من مركب له الصيغة $\\ce{C7H15COOH}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "$\\ce{C7H15COOH}$ ← (تعادل) ملح ← (تقطير جاف) هبتان ← (إعادة تشكيل) طولوين ← (أكسدة) حمض البنزويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إعادة تشكيل محفزة – تقطير جاف – أكسدة – تعادل."
+},
+{
+"k": "ب",
+"t": "تعادل – تقطير جاف – أكسدة – إعادة تشكيل محفزة."
+},
+{
+"k": "ج",
+"t": "تكسير حرارى حفزى – إعادة تشكيل محفزة – تعادل."
+},
+{
+"k": "د",
+"t": "تعادل – تقطير جاف – إعادة تشكيل محفزة – أكسدة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0139",
+"question": "ثلاثة مركبات عضوية : (استرشادى ٢٠٢٦)(A) : مركب عضوى أليفاتى له الصيغة العامة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2(B)}$ : حمض أروماتى يحتوى على مجموعتين وظيفيتين مختلفتين.(C) : مركب عضوى سائل يستخدم فى صناعة المسلى الصناعى وأساس فى صناعة مركب له الصيغة العامة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O3}$\nأى مما يلى يُعد صحيحًا بالنسبة للمركبات (A) ، (B) ، (C) ؟",
+"explanation": "(C) الجليسرول وهو كحول يتأكسد فيخفى لون البرمنجنات.(A) جليكول لا يتفاعل مع $\\ce{NaHCO3}$ ولا يعطى لونًا مع $\\ce{FeCl3}$ ، و (B) حمض السلسليك لا يتأكسد بالدايكرومات.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المركب (A) يُحدث فوران عند إضافة بيكربونات الصوديوم له."
+},
+{
+"k": "ب",
+"t": "المركب (B) يحول لون ثانى كرومات البوتاسيوم من البرتقالى للأخضر."
+},
+{
+"k": "ج",
+"t": "المركب (C) يخفى لون برمنجنات البوتاسيوم فى وسط قلوى."
+},
+{
+"k": "د",
+"t": "المركب (A) يعطى لون بنفسجى مع محلول كلوريد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0140",
+"question": "المركبان (A ، B) مشتقات للهيدروكربونات، حيث : (استرشادى ٢٠٢٦)(A) : ينتج من كلورة المركب الناتج من التقطير الجاف لخلات الصوديوم باستبدال ثلاث ذرات هيدروچين.(B) : ينتج من نزع الماء من 2– كلوروإيثانول عند 180°C أى مما يلى يُعبر عن (A) أو (B) ؟",
+"explanation": "(A) الكلوروفورم $\\ce{CHCl3}$ من كلورة الميثان (مشتق ألكان، كان يستخدم كمخدر $\\ce{).(B)}$ كلوريد الفينيل $\\ce{CH2}$=$\\ce{CHCl}$ (مشتق ألكين) يستخدم فى صناعة $\\ce{PVC}$ المستخدم فى خراطيم المياه.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : مشتق ألكان ويستخدم فى التنظيف الجاف."
+},
+{
+"k": "ب",
+"t": "(B) : مشتق ألكان ويستخدم كمادة أولية فى صناعة عوازل الأرضيات."
+},
+{
+"k": "ج",
+"t": "(A) : مشتق ألكين كان كمادة يستخدم كمخدر."
+},
+{
+"k": "د",
+"t": "(B) : مشتق ألكين ويستخدم كمادة أولية فى صناعة خراطيم المياه."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0141",
+"question": "ثلاثة مركبات عضوية (A ، B ، C) : (استرشادى ٢٠٢٦)(A) : $\\ce{C2H4O}$ ، (B) : $\\ce{C2H6O}$ ، (C) : $\\ce{C2H4}$\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(A) أسيتالدهيد و (B) إيثانول، وأكسدتهما تعطى حمض الأسيتيك. حمض الأسيتيك يدخل فى صناعة المبيدات الحشرية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة كل من (A) ، (C) تعطى حمض يدخل فى صناعة الصبغات."
+},
+{
+"k": "ب",
+"t": "أكسدة كل من (A) ، (B) تعطى حمض يدخل فى صناعة المبيدات الحشرية."
+},
+{
+"k": "ج",
+"t": "(B) لا يتأكسد وينتج من اختزال (A)."
+},
+{
+"k": "د",
+"t": "اختزال (A) وأكسدة (C) تعطى نفس الناتج."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0142",
+"question": "الجدول التالى يوضح الصيغ الجزيئية لثلاثة مركبات عضوية : (استرشادى ٢٠٢٦)(A) : $\\ce{C3H8O3}$ ، (B) : $\\ce{C3H8O2}$ ، (C) : $\\ce{C2H4O2}$\nأى مما يلى يعبر عن الترتيب الصحيح للمركبات (A ، B ، C) من حيث درجة الغليان ؟",
+"explanation": "(A) جليسرول، (B) بروبيلين جليكول، (C) حمض أسيتيك. كلما زاد عدد مجموعات $\\ce{OH}$ زادت الروابط الهيدروچينية وارتفعت درجة الغليان : A > B > C",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "C > B > A"
+},
+{
+"k": "ب",
+"t": "A > C > B"
+},
+{
+"k": "ج",
+"t": "B > A > C"
+},
+{
+"k": "د",
+"t": "A > B > C"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0143",
+"question": "(X ، Y) أحماض كربوكسيلية لها الصيغ الجزيئية الآتية : (استرشادى ٢٠٢٦)الحمض (X) : $\\ce{C7H6O3}$ ، الحمض (Y) : $\\ce{C3H6O3}$\nأى مما يلى يُعبر عن عدد المولات اللازمة من كل مادة مع المواد الموضحة بالجدول عند تفاعلها مع مول من (X ، Y) كلٍ على حدى ؟",
+"explanation": "(X) حمض السلسليك : $\\ce{COOH}$ و $\\ce{OH}$ فينولية، تتفاعل كلتاهما مع $\\ce{NaOH}$ و Na : 2 ، $\\ce{2(Y)}$ حمض اللاكتيك : $\\ce{COOH}$ فقط تتفاعل مع $\\ce{NaOH}$ (1)، و $\\ce{COOH}$ و $\\ce{OH}$ مع Na (2).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NaOH}$ مع (X) : 1 ، $\\ce{NaOH}$ مع (Y) : 1 ، Na مع (X) : 1 ، Na مع (Y) : 1"
+},
+{
+"k": "ب",
+"t": "$\\ce{NaOH}$ مع (X) : 2 ، $\\ce{NaOH}$ مع (Y) : 1 ، Na مع (X) : 2 ، Na مع (Y) : 2"
+},
+{
+"k": "ج",
+"t": "$\\ce{NaOH}$ مع (X) : 1 ، $\\ce{NaOH}$ مع (Y) : 2 ، Na مع (X) : 2 ، Na مع (Y) : 2"
+},
+{
+"k": "د",
+"t": "$\\ce{NaOH}$ مع (X) : 2 ، $\\ce{NaOH}$ مع (Y) : 2 ، Na مع (X) : 2 ، Na مع (Y) : 2"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0144",
+"question": "من التفاعلات التالية : (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن المركبين (X ، Z) ؟",
+"explanation": "(X) الهالوثان $\\ce{CF3CHBrCl}$ مشتق هيدروكربونى يستخدم كمخدر آمن.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(X) : هيدروكربون يستخدم كمخدر آمن."
+},
+{
+"k": "ب",
+"t": "(Z) : حمض يستخدم فى حفظ الفاكهة والخضروات."
+},
+{
+"k": "ج",
+"t": "(X) : مشتق هيدروكربون يستخدم كمخدر آمن."
+},
+{
+"k": "د",
+"t": "(Z) : كحول يستخدم فى المبيدات الحشرية."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/carboxylic_acids/32.png",
+"figures": [
+"figs/ch/carboxylic_acids/32.png"
+]
+},
+{
+"id": "CH-L27-0145",
+"question": "من المخطط المقابل : (استرشادى ٢٠٢٦)\nأى مما يلى يُعبر عن ناتج كلورة المركب (X) فى وجود $\\ce{FeCl3}$ ؟",
+"explanation": "التقطير الجاف يعطى إيثيل بنزين (مجموعة الإيثيل توجه لموضعى أرثو وبارا). الكلورة تعطى خليطًا من أرثو و بارا–كلوروإيثيل بنزين.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "ميتا–كلوروإيثيل بنزين فقط."
+},
+{
+"k": "ب",
+"t": "بارا–كلوروإيثيل بنزين فقط."
+},
+{
+"k": "ج",
+"t": "خليط من أرثو و بارا–كلوروإيثيل بنزين."
+},
+{
+"k": "د",
+"t": "خليط من أرثو و بارا–كلوروميثيل بنزين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/carboxylic_acids/33.png",
+"figures": [
+"figs/ch/carboxylic_acids/33.png"
+]
+},
+{
+"id": "CH-L27-0146",
+"question": "عند إضافة وفرة من محلول $\\ce{NaOH}$ إلى أحماض ثنائية الكربوكسيل (X ، Y) : (استرشادى ٢٠٢٦)فى حالة الحمض (X) تكون ملح صيغته $\\ce{NaOOC}$–$\\ce{COONa}$ فى حالة الحمض (Y) تكون ملح صيغته $\\ce{C6H4(COONa)2}$\nأى مما يلى يُعبر عن الحمضين (X ، Y) ؟",
+"explanation": "(X) حمض الأكساليك $\\ce{(COOH)2}$ ، (Y) حمض الفثاليك $\\ce{C6H4(COOH)2}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض أكساليك ، (Y) : حمض فثاليك."
+},
+{
+"k": "ب",
+"t": "(X) : حمض أكساليك ، (Y) : حمض بنزويك."
+},
+{
+"k": "ج",
+"t": "(X) : حمض فثاليك ، (Y) : حمض إيثانويك."
+},
+{
+"k": "د",
+"t": "(X) : حمض أكساليك ، (Y) : حمض سلسليك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0147",
+"question": "أى مما يلى يعبر عن اسم الأيوباك الصحيح للمركب بالشكل المقابل ؟ (استرشادى ٢٠٢٦)",
+"explanation": "أطول سلسلة تضم مجموعة الكربوكسيل بها 5 ذرات كربون (بنتانويك). على الذرة 2 مجموعتا إيثيل وميثيل، وتكتب أبجديًا : 2– إيثيل –2– ميثيل بنتانويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "3 ، 2– ثنائى إيثيل –2– ميثيل بروبانويك."
+},
+{
+"k": "ب",
+"t": "2– ميثيل –2– إيثيل بنتانويك."
+},
+{
+"k": "ج",
+"t": "2– ميثيل –2– بروبيل بروبانويك."
+},
+{
+"k": "د",
+"t": "2– إيثيل –2– ميثيل بنتانويك."
+}
+],
+"answer": "د",
+"figure": "figs/ch/carboxylic_acids/34.png",
+"figures": [
+"figs/ch/carboxylic_acids/34.png"
+]
+},
+{
+"id": "CH-L27-0148",
+"question": "(M) مركب عضوى يمكن الحصول عليه بالخطوات التالية على الترتيب : (استرشادى ٢٠٢٦)\n(1) : معادلة الحمض (X) بالصودا الكاوية، ثم التسخين الشديد للناتج فى وجود الجير الصودى لتحضير غاز $\\ce{(Y).(2)}$ : كلورة الغاز (Y) عند (400°C) للحصول على (Z).(3) : تفاعل (Z) مع أبسط هيدروكربون أروماتى للحصول على $\\ce{(W).(4)}$ : أكسدة (W) فى وجود $\\ce{V2O5}$ للحصول على (M). أى مما يلى يُعبر عن المركبات العضوية (X ، Y ، Z ، W ، M) ؟",
+"explanation": "حمض الأسيتيك ← ميثان (Y) ← $\\ce{(Cl2)}$ كلوروميثان (Z). مع البنزين يعطى الطولوين (W) والأكسدة تعطى حمض البنزويك (M).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(X) حمض البروبانويك ، (Y) الإيثان ، (Z) كلوروإيثان ، (W) إيثيل بنزين ، (M) حمض البنزويك"
+},
+{
+"k": "ب",
+"t": "(X) حمض الأسيتيك ، (Y) الميثان ، (Z) كلوروميثان ، (W) الطولوين ، (M) بنزالدهيد"
+},
+{
+"k": "ج",
+"t": "(X) حمض الأسيتيك ، (Y) الميثان ، (Z) كلوروميثان ، (W) الطولوين ، (M) حمض البنزويك"
+},
+{
+"k": "د",
+"t": "(X) حمض الأسيتيك ، (Y) الميثان ، (Z) ثنائى كلوروميثان ، (W) الفينول ، (M) حمض السلسليك"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0149",
+"question": "أى مما يلى يُعبر عن عدد أيزومرات الصيغة $\\ce{C4H8O2}$ التى يمكن اختزالها إلى مركبات صيغتها العامة Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الأحماض تختزل إلى كحولات Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$ أيزومرات $\\ce{C4H8O2}$ الحمضية : حمض البيوتانويك و 2– ميثيل بروبانويك = 2",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "6"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0150",
+"question": "حمض (A) : أروماتى يدخل فى صناعة الأسبرين وينتج من أكسدة المادة (X). (استرشادى ٢٠٢٦)حمض (B) : أليفاتى يستخدم فى صناعة البلاستيك وينتج من أكسدة المادة (Y). أى مما يلى يُعبر عن المادتين (X) و (Y) ؟",
+"explanation": "(X) أرثو–ميثيل فينول يتأكسد إلى حمض السلسليك.(Y) الميثانول يتأكسد إلى حمض الفورميك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : إيثانول، (Y) : طولوين."
+},
+{
+"k": "ب",
+"t": "(X) : حمض سلسليك، (Y) : حمض فورميك."
+},
+{
+"k": "ج",
+"t": "(X) : بارا–ميثيل فينول، (Y) : إيثانول."
+},
+{
+"k": "د",
+"t": "(X) : أرثو–ميثيل فينول، (Y) : ميثانول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0151",
+"question": "(A ، B ، C) ثلاثة مركبات عضوية : (استرشادى ٢٠٢٦)(A) : حمض أليفاتى هيدروكسيلى، يتأكسد إلى حمض يحتوى على مجموعة كربوكسيل ومجموعة كيتون.(B) : حمض أليفاتى هيدروكسيلى، لا يزيل لون برمنجنات البوتاسيوم المحمضة.(C) : حمض أروماتى هيدروكسيلى، يمكن الكشف عنه بواسطة محلول كلوريد الحديد $\\ce{(III)}$. أى مما يلى يُعبر عن الصيغ الجزيئية الصحيحة للمركبات الثلاثة (A ، B ، C) ؟",
+"explanation": "(A) حمض اللاكتيك $\\ce{C3H6O3}$ يتأكسد إلى حمض البيروفيك.(B) حمض الستريك $\\ce{C6H8O7}$ ، (C) حمض السلسليك $\\ce{C7H6O3}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C6H8O7}$ ، (C) : $\\ce{C7H6O3}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C2H4O2}$ ، (B) : $\\ce{C3H6O3}$ ، (C) : $\\ce{C6H6O}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C3H6O3}$ ، (B) : $\\ce{C2H2O4}$ ، (C) : $\\ce{C7H6O2}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C6H8O7}$ ، (B) : $\\ce{C3H6O3}$ ، (C) : $\\ce{C7H6O3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0152",
+"question": "(X ، Y) ملحين لأحماض عضوية لهما الصيغ الكيميائية التالية : (استرشادى ٢٠٢٦)(X) : $\\ce{(HCOO)2Ca}$ ، (Y) : $\\ce{CaC2O4}$\nأى الاختيارات التالية يعبر عن عدد المولات اللازمة من الحمض العضوى والقاعدة لتحضير مول واحد من كل من الملحين (X ، Y) ؟",
+"explanation": "$\\ce{2HCOOH}$ + $\\ce{Ca(OH)2}$ → $\\ce{(HCOO)2Ca}$ + $\\ce{2H2O(COOH)2}$ + $\\ce{Ca(OH)2}$ → $\\ce{CaC2O4}$ + $\\ce{2H2O}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "(X) : 1 مول من حمض الأكساليك و 2 مول من هيدروكسيد الكالسيوم، (Y) : 1 مول من حمض الفورميك و 1 مول من هيدروكسيد الكالسيوم."
+},
+{
+"k": "ب",
+"t": "(X) : 2 مول من حمض الفورميك و 2 مول من هيدروكسيد الكالسيوم، (Y) : 1 مول من حمض الأكساليك و 1 مول من هيدروكسيد الكالسيوم."
+},
+{
+"k": "ج",
+"t": "(X) : 2 مول من حمض الأكساليك و 2 مول من هيدروكسيد الكالسيوم، (Y) : 1 مول من حمض الفورميك و 1 مول من هيدروكسيد الكالسيوم."
+},
+{
+"k": "د",
+"t": "(X) : 2 مول من حمض الفورميك و 1 مول من هيدروكسيد الكالسيوم، (Y) : 1 مول من حمض الأكساليك و 1 مول من هيدروكسيد الكالسيوم."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0153",
+"question": "أى مما يلى يُعبر عن الترتيب الصحيح للخطوات اللازمة للحصول على مركب صيغته العامة $\\ce{C7H6O2}$ من أحد نواتج التقطير التجزيئى لقطران الفحم ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الفينول ← (اختزال بالخارصين) بنزين ← (ألكلة) طولوين ← (أكسدة) حمض بنزويك $\\ce{C7H6O2}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ألكلة ← أكسدة ← أسترة."
+},
+{
+"k": "ب",
+"t": "اختزال ← ألكلة ← أكسدة."
+},
+{
+"k": "ج",
+"t": "هلجنة ← تحلل قلوى ← تفاعل مع حمض الأسيتيك."
+},
+{
+"k": "د",
+"t": "أكسدة ← أسترة ← تحلل قلوى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0154",
+"question": "يُحضر المركبان (A) و (B) عن طريق عملية النيترة، حيث : (استرشادى ٢٠٢٦)المركب (A) : يُحضر عن طريق نيترة هيدروكربون أروماتى. المركب (B) : يُحضر عن طريق نيترة مشتق هيدروكربون أروماتى. أى مما يلى يعبر عن المركبين (A) و (B) ؟",
+"explanation": "مجموعة الميثيل توجه لأرثو وبارا : 4– نيتروطولوين. مجموعة الكربوكسيل توجه لميتا : 3– نيترو حمض البنزويك.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : ميتا–نيتروطولوين ، (B) : ميتا–نيترو حمض البنزويك."
+},
+{
+"k": "ب",
+"t": "(A) : 4– نيتروطولوين ، (B) : 3– نيترو حمض البنزويك."
+},
+{
+"k": "ج",
+"t": "(A) : أرثو–نيتروطولوين ، (B) : 2– نيترو حمض البنزويك."
+},
+{
+"k": "د",
+"t": "(A) : 2– نيتروطولوين ، (B) : بارا–نيترو حمض البنزويك."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0155",
+"question": "ثلاثة مركبات عضوية (X ، Y ، Z) الصيغ الجزيئية لها، هى : (استرشادى ٢٠٢٦)(X) : $\\ce{C2F4}$ ، (Y) : $\\ce{C2H4O2}$ ، (Z) : $\\ce{CCl2F2}$\nأى مما يلى يُعبر بشكل صحيح عن كل مركب ؟",
+"explanation": "(X) رباعى فلورو إيثيلين (مشتق ألكين) لتبطين أوانى الطهى (التيفلون $\\ce{).(Y)}$ حمض الأسيتيك يستخدم فى صناعة الحرير الصناعى، (Z) الفريون (مشتق ألكان) مادة مبردة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) مشتق ألكين : يُستخدم كمادة أولية فى تبطين أوانى الطهى ، (Y) حمض أليفاتى : يُستخدم فى صناعة الحرير الصناعى ، (Z) مشتق ألكان : يُستخدم كمادة مبردة"
+},
+{
+"k": "ب",
+"t": "(X) مشتق ألكان : يُستخدم فى الخيوط الجراحية ، (Y) حمض أروماتى : يُستخدم كمادة حافظة للأغذية ، (Z) مشتق ألكين : يُستخدم كمنظف للأجهزة"
+},
+{
+"k": "ج",
+"t": "(X) مشتق ألكان : يُستخدم كمادة أولية فى تبطين أوانى الطهى ، (Y) إستر أليفاتى : يُستخدم كمكسب للطعم والرائحة ، (Z) مشتق ألكان : يُستخدم كمادة دافعة للسوائل"
+},
+{
+"k": "د",
+"t": "(X) مشتق ألكين : يُستخدم فى صناعة البلاستيك ، (Y) حمض أليفاتى : يُستخدم فى صناعة المتفجرات ، (Z) مشتق ألكين : يُستخدم كمبيد حشرى"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0156",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(X) بارا–ميثيل فينول يختزل إلى الطولوين (Z)، وملح ميثيل بنزوات الصوديوم بالتقطير الجاف يعطى الطولوين أيضًا. هدرجة الطولوين تعطى ميثيل سيكلوهكسان (W).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(Y) : أرثو–ميثيل بنزوات صوديوم، (X) : أرثو–ميثيل فينول، (W) : هكسان حلقى."
+},
+{
+"k": "ب",
+"t": "(Y) : بارا–ميثيل بنزوات صوديوم، (Z) : ميثيل بنزين، (W) : هكسان حلقى."
+},
+{
+"k": "ج",
+"t": "(X) : بارا–ميثيل فينول، (Z) : ميثيل بنزين، (W) : ميثيل سيكلوهكسان."
+},
+{
+"k": "د",
+"t": "(X) : فينول، (Y) : أرثو–ميثيل بنزوات صوديوم، (W) : ميثيل سيكلوهكسان."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/carboxylic_acids/35.png",
+"figures": [
+"figs/ch/carboxylic_acids/35.png"
+]
+},
+{
+"id": "CH-L27-0157",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(Z) كلوروإيثان (من إضافة $\\ce{HCl}$ للإيثيلين)، فـ (Y) الإيثان.(X) بروبانوات الصوديوم، و (W) الإيثانول كحول أولى.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : إيثانوات صوديوم ، (W) : كحول ثانوى."
+},
+{
+"k": "ب",
+"t": "(X) : بروبانوات صوديوم ، (W) : كحول أولى."
+},
+{
+"k": "ج",
+"t": "(X) : إيثانوات صوديوم ، (W) : كحول أولى."
+},
+{
+"k": "د",
+"t": "(X) : بروبانوات صوديوم ، (W) : كحول ثانوى."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/36.png",
+"figures": [
+"figs/ch/carboxylic_acids/36.png"
+]
+},
+{
+"id": "CH-L27-0158",
+"question": "لديك المركبات العضوية الآتية : (استرشادى ٢٠٢٦)(X) : $\\ce{C7H8}$ ، (Y) : $\\ce{C6H6O}$ ، (Z) : $\\ce{C7H6O2}$ ، (L) : $\\ce{C6H14O6}$ فإن المركبات التى تتفاعل مع $\\ce{NaOH}$ هى ..........",
+"explanation": "(Y) الفينول و (Z) حمض البنزويك يتفاعلان مع NaOH(X) الطولوين و (L) كحول سداسى الهيدروكسيل لا يتفاعلان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) ، (Y) فقط."
+},
+{
+"k": "ب",
+"t": "(Z) ، (Y) فقط."
+},
+{
+"k": "ج",
+"t": "(L) ، (Y) فقط."
+},
+{
+"k": "د",
+"t": "(L) ، (Z) ، (Y) فقط."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0159",
+"question": "أى مما يلى يمثل المركب الناتج من التقطير الجاف للمركب العضوى $\\ce{CH3CH(OH)CH2COONa}$ فى وجود الجير الصودى ؟ (دور أول ٢٠٢٥)",
+"explanation": "التقطير الجاف يزيل مجموعة $\\ce{COONa}$ ويضع مكانها $\\ce{HCH3CH(OH)CH2COONa}$ ← $\\ce{CH3CH(OH)CH3}$ (2– بروبانول).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– بروبانول."
+},
+{
+"k": "ب",
+"t": "1– بيوتانول."
+},
+{
+"k": "ج",
+"t": "2– بيوتانول."
+},
+{
+"k": "د",
+"t": "1– بروبانول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0160",
+"question": "أى الاختيارات التالية يُعبر عن العملية اللازمة للحصول على مركب أروماتى صيغته $\\ce{C7H6O3}$ فى الظروف المناسبة ؟ (دور أول ٢٠٢٥)",
+"explanation": "أكسدة مجموعة الميثيل فى 2– ميثيل فينول تعطى حمض السلسليك $\\ce{C7H6O3}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة الطولوين."
+},
+{
+"k": "ب",
+"t": "تفاعل حمض البنزويك مع الصودا الكاوية."
+},
+{
+"k": "ج",
+"t": "أكسدة 2– ميثيل فينول."
+},
+{
+"k": "د",
+"t": "تفاعل الفينول مع حمض الفورميك."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0161",
+"question": "الصيغ الجزيئية لثلاثة مركبات عضوية (X) ، (Y) ، (Z) هى : (دور ثان ٢٠٢٤)(X) : $\\ce{C8H6O4}$ ، (Y) : $\\ce{C2H6O2}$ ، (Z) : $\\ce{C2H4O2}$\nأى الاختيارات التالية صحيح ؟",
+"explanation": "(X) $\\ce{C8H6O4}$ حمض التيرفثاليك : أروماتى ويستخدم فى صناعة البولى إستر (الداكرون $\\ce{).(Y)}$ $\\ce{C2H6O2}$ إيثيلين جليكول : كحول ثنائى الهيدروكسيل.(Z) $\\ce{C2H4O2}$ حمض الأسيتيك : حمض أليفاتى يستخدم فى صناعة المبيدات الحشرية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض أروماتى يُستخدم فى صناعة البولى إستر ، (Y) : كحول ثنائى الهيدروكسيل ، (Z) : حمض أليفاتى يُستخدم فى صناعة المبيدات الحشرية."
+},
+{
+"k": "ب",
+"t": "(X) : حمض أليفاتى يُستخدم فى صناعة الخل ، (Y) : كحول أروماتى يُستخدم فى صناعة البولى إستر ، (Z) : كحول ثنائى الهيدروكسيل."
+},
+{
+"k": "ج",
+"t": "(X) : كحول ثنائى الهيدروكسيل يُستخدم فى صناعة البولى إستر ، (Y) : حمض أليفاتى يُستخدم فى صناعة الخل ، (Z) : حمض أروماتى."
+},
+{
+"k": "د",
+"t": "(X) : إستر ، (Y) : كحول أحادى الهيدروكسيل يستخدم فى صناعة حبر الطباعة ، (Z) : حمض أليفاتى يُستخدم فى صناعة الخل."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0162",
+"question": "أى الاختيارات التالية يُعبر عن الترتيب الصحيح للعمليات اللازمة لتحويل الميثان إلى حمض عضوى، ملحه يُستخدم فى منع نمو الفطريات ؟ (دور ثان ٢٠٢٤)",
+"explanation": "الحمض المطلوب هو حمض البنزويك (ملحه بنزوات الصوديوم يمنع نمو الفطريات). الميثان بالتسخين بشدة ثم التبريد المفاجئ يعطى الأسيتيلين. بلمرة الأسيتيلين تعطى البنزين، ثم الألكلة تعطى الطولوين، ثم الأكسدة تعطى حمض البنزويك.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هلجنة – إضافة قاعدة مع التسخين – أكسدة."
+},
+{
+"k": "ب",
+"t": "تسخين بشدة ثم تبريد مفاجئ – هيدرة حفزية – اختزال."
+},
+{
+"k": "ج",
+"t": "تسخين بشدة ثم تبريد مفاجئ – بلمرة – هلجنة."
+},
+{
+"k": "د",
+"t": "تسخين بشدة ثم تبريد مفاجئ – بلمرة – ألكلة – أكسدة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0163",
+"question": "الصيغة الكيميائية لثلاثة أحماض كربوكسيلية هى : (دور ثان ٢٠٢٤)(X) : $\\ce{C7H6O2}$ ، (Y) : Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ، (Z) : $\\ce{C7H6O3}$\nأى الاختيارات التالية يُعتبر غير صحيح ؟",
+"explanation": "(X) حمض البنزويك و (Y) حمض أليفاتى. الأحماض الأروماتية أقوى من الأحماض الأليفاتية، فالعبارة (أ) غير صحيحة.(Z) حمض السلسليك يتفاعل المول منه مع 2 mol من $\\ce{KOH}$ (مجموعة $\\ce{COOH}$ ومجموعة $\\ce{OH}$ الفينولية).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الحمض (Y) أقوى من الحمض (X)."
+},
+{
+"k": "ب",
+"t": "الحمض (X) شحيح الذوبان فى الماء."
+},
+{
+"k": "ج",
+"t": "الحمض (Y) أكثر ثباتًا من حمض الكربونيك ويطرده من أملاحه."
+},
+{
+"k": "د",
+"t": "يتفاعل مول واحد من (Z) مع 2 mol من هيدروكسيد البوتاسيوم."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0164",
+"question": "أكسدة المركب $\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH(CH3)}$–$\\ce{CHO}$ تعطى .......... (دور أول ٢٠٢١)",
+"explanation": "أكسدة الألدهيد تحول $\\ce{CHO}$ إلى $\\ce{COOH}$ بدون تغيير السلسلة.$\\ce{CH3}$–$\\ce{CH(CH3)}$–$\\ce{CH(CH3)}$–$\\ce{COOH}$ : حمض 3 ، 2- ثنائى ميثيل بيوتانويك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض 3 ، 2– ثنائى ميثيل بروبانويك."
+},
+{
+"k": "ب",
+"t": "حمض 3 ، 2– ثنائى ميثيل بيوتانويك."
+},
+{
+"k": "ج",
+"t": "حمض 3 ، 2– ثنائى إيثيل بيوتانويك."
+},
+{
+"k": "د",
+"t": "حمض 4 ، 2– ثنائى إيثيل بروبانويك."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0165",
+"question": "من مخطط التفاعل المقابل (الذى يحدث فى الظروف المناسبة) : (دور أول ٢٠٢٢)فإن المركب (B) يكون ..........",
+"explanation": "Cₙ$\\ce{H2}$ₙO ألدهيد، بالأكسدة يعطى Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ حمض أليفاتى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "حمض أروماتى."
+},
+{
+"k": "ب",
+"t": "إستر."
+},
+{
+"k": "ج",
+"t": "كيتون."
+},
+{
+"k": "د",
+"t": "حمض أليفاتى."
+}
+],
+"answer": "د",
+"figure": "figs/ch/carboxylic_acids/37.png",
+"figures": [
+"figs/ch/carboxylic_acids/37.png"
+]
+},
+{
+"id": "CH-L27-0166",
+"question": "الجدول التالى يوضح المشاهدات الحادثة عند تفاعل ثلاثة مركبات عضوية (A) ، (B) ، (C) مع ثلاثة محاليل مختلفة : (دور ثان ٢٠٢٢)(A) + $\\ce{KMnO4}$ / $\\ce{H2SO4}$ : يزول اللون البنفسجى.(B) + $\\ce{Br2}$ / $\\ce{CCl4}$ : يتكون راسب أبيض.(C) + $\\ce{NaHCO3}$ : يحدث فوران وتصاعد غاز $\\ce{CO2}$\nأى الاختيارات التالية يُعد صحيحًا ؟",
+"explanation": "(A) بروبانول يتأكسد ويزيل لون البرمنجنات المحمضة.(B) حمض الكربوليك يكون راسب أبيض مع البروم.(C) حمض بروبانويك يتفاعل مع $\\ce{NaHCO3}$ ويتصاعد $\\ce{CO2}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : بروبانول ، (B) : حمض كربوليك."
+},
+{
+"k": "ب",
+"t": "(A) : حمض كربوليك ، (B) : بروبانول."
+},
+{
+"k": "ج",
+"t": "(B) : حمض كربوليك ، (C) : بروبانول."
+},
+{
+"k": "د",
+"t": "(A) : فينول ، (C) : حمض بروبانويك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0167",
+"question": "الجدول التالى يوضح ثلاثة محاليل لها نفس التركيز : (دور أول ٢٠٢٢)(A) : حمض التيرفثاليك ، (B) : حمض الهيدرويوديك ، (C) : حمض الإيثانويك. فإن الترتيب الصحيح لهذه المحاليل حسب تركيز أيونات الهيدروجين هو ..........",
+"explanation": "حمض الهيدرويوديك حمض معدنى قوى تام التأين. حمض التيرفثاليك (أروماتى) أقوى من حمض الإيثانويك (أليفاتى $\\ce{).B}$ > A > C",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "C > A > B"
+},
+{
+"k": "ب",
+"t": "B > A > C"
+},
+{
+"k": "ج",
+"t": "A > C > B"
+},
+{
+"k": "د",
+"t": "A > B > C"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0168",
+"question": "(A) ، (B) صيغتان جزيئيتان لحمضين عضويين : (تجريبى / مارس ٢٠٢٣)(A) : $\\ce{C2H4O2}$ ، (B) : $\\ce{C2H2O4}$\nأى الاختيارات الآتية يعتبر صحيحًا ؟",
+"explanation": "(A) حمض الأسيتيك و (B) حمض الأكساليك $\\ce{(COOH)2}$ حمض الأكساليك به مجموعتا كربوكسيل فروابطه الهيدروجينية أكثر ودرجة غليانه أعلى.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "درجة غليان (B) أعلى من درجة غليان (A)."
+},
+{
+"k": "ب",
+"t": "اختزال المركب (A) ينتج عنه أبسط الكحولات."
+},
+{
+"k": "ج",
+"t": "اختزال المركب (B) ينتج عنه مركب يستخدم فى الترمومترات."
+},
+{
+"k": "د",
+"t": "درجة ذوبان المركب (A) فى الماء أعلى من درجة ذوبان المركب (B)."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0169",
+"question": "عند تفاعل حمض 2– ميثيل بروبانويك مع فلز الصوديوم ثم تسخين الملح الناتج مع الجير الصودى، يكون الناتج هو .......... (تجريبى / مارس ٢٠٢٣)",
+"explanation": "التقطير الجاف لملح الحمض مع الجير الصودى ينزع مجموعة $\\ce{COO(CH3)2CH}$–$\\ce{COONa}$ → $\\ce{(CH3)2CH2}$ أى $\\ce{CH3}$–$\\ce{CH2}$–$\\ce{CH3}$ : البروبان.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "2– ميثيل بروبان."
+},
+{
+"k": "ب",
+"t": "بيوتان."
+},
+{
+"k": "ج",
+"t": "2– ميثيل بيوتان."
+},
+{
+"k": "د",
+"t": "بروبان."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0170",
+"question": "يتفاعل حمض اللاكتيك مع الصوديوم، فإن نواتج التفاعل هى .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "الصوديوم يتفاعل مع مجموعة $\\ce{COOH}$ ومجموعة $\\ce{OH}$ الكحولية معًا.$\\ce{CH3}$–$\\ce{CH(ONa)}$–$\\ce{COONa}$ ويتصاعد الهيدروجين.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3}$–$\\ce{CH(OH)}$–$\\ce{COONa}$ + ماء"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3}$–$\\ce{CH(ONa)}$–$\\ce{COONa}$ + هيدروجين"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3}$–$\\ce{CH(ONa)}$–$\\ce{COONa}$ + ماء"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3}$–$\\ce{C(Na)(OH)}$–$\\ce{COOH}$ + هيدروجين"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0171",
+"question": "الصيغة الجزيئية للأحماض الكربوكسيلية الآتية هى : (دور أول ٢٠٢٤)(X) : $\\ce{C7H6O3}$ ، (Y) : $\\ce{C3H6O3}$ ، (Z) : $\\ce{C8H6O4}$\nأى الاختيارات التالية صحيح ؟",
+"explanation": "(X) حمض السلسليك : أروماتى، المول منه يتفاعل مع 2 mol من $\\ce{KOH(Y)}$ حمض اللاكتيك : أليفاتى، مجموعة $\\ce{OH}$ الكحولية فيه تتفاعل مع HCl(Z) حمض التيرفثاليك : أروماتى لا يتفاعل مع $\\ce{HCl}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض أروماتى ويتفاعل مول منه مع 2 mol من $\\ce{KOH}$ ، (Y) : حمض أليفاتى ويتفاعل مع $\\ce{HCl}$ ، (Z) : حمض أروماتى ولا يتفاعل مع $\\ce{HCl}$"
+},
+{
+"k": "ب",
+"t": "(X) : حمض أروماتى ويتفاعل مع $\\ce{FeCl3}$ ، (Y) : حمض أروماتى ويتفاعل واحد مول منه مع 2 mol من $\\ce{NaOH}$ ، (Z) : حمض أروماتى ويتفاعل 1 mol منه مع 2 mol من $\\ce{KOH}$"
+},
+{
+"k": "ج",
+"t": "(X) : حمض أليفاتى ويتفاعل مع $\\ce{HCl}$ ، (Y) : حمض أليفاتى ولا يذوب فى الماء ، (Z) : حمض أروماتى ويتفاعل 1 mol منه مع 2 mol من $\\ce{KOH}$"
+},
+{
+"k": "د",
+"t": "(X) : حمض أروماتى ويتفاعل مول منه مع 2 mol من $\\ce{KOH}$ ، (Y) : حمض أليفاتى ويتفاعل المول منه مع مول من $\\ce{KOH}$ ، (Z) : حمض أليفاتى ويتفاعل مع $\\ce{HCl}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0172",
+"question": "ثلاثة مركبات عضوية (A) ، (B) ، (C) مرتبة حسب درجة الغليان كما يلى : (C) > (B) > (A) (دور أول ٢٠٢٤)\nأى الاختيارات التالية صحيح بالنسبة لهذه المركبات ؟",
+"explanation": "درجة غليان الجليسرول (C) أعلى من حمض الإيثانويك (B). فالترتيب C > B صحيح.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(B) : حمض إيثانويك ، (C) : جليسرول."
+},
+{
+"k": "ب",
+"t": "(B) : بروبان ، (A) : بروبانول."
+},
+{
+"k": "ج",
+"t": "(C) : إيثيلين جليكول ، (B) : جليسرول."
+},
+{
+"k": "د",
+"t": "(A) : بنتان ، (C) : بيوتين."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0173",
+"question": "عند تفاعل حمض الأكساليك مع وفرة من هيدروكسيد الصوديوم، فإن نواتج التفاعل هى .......... (دور ثان ٢٠٢١)",
+"explanation": "حمض الأكساليك ثنائى القاعدية، مع وفرة $\\ce{NaOH}$ تتعادل المجموعتان.$\\ce{(COOH)2 + 2 NaOH -> (COONa)2 + 2 H2O}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ماء + $\\ce{HOOC}$–$\\ce{COONa}$"
+},
+{
+"k": "ب",
+"t": "ماء + $\\ce{NaOOC}$–$\\ce{COONa}$"
+},
+{
+"k": "ج",
+"t": "هيدروجين + $\\ce{NaOOC}$–$\\ce{COONa}$"
+},
+{
+"k": "د",
+"t": "هيدروجين + $\\ce{NaOOC}$–$\\ce{COOH}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0174",
+"question": "باستخدام المخطط المقابل : (دور ثان ٢٠٢٢)\nأى مما يلى يعتبر صحيحًا ؟",
+"explanation": "(X) طولوين بالأكسدة → (Y) حمض البنزويك. التعادل → (Z) بنزوات الصوديوم.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(X) : طولوين ، (Z) : كلوريد ميثيل."
+},
+{
+"k": "ب",
+"t": "(X) : طولوين ، (Z) : حمض بنزويك."
+},
+{
+"k": "ج",
+"t": "(Z) : بنزوات صوديوم ، (Y) : حمض بنزويك."
+},
+{
+"k": "د",
+"t": "(X) : ميثان ، (Y) : أسيتات صوديوم."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/carboxylic_acids/38.png",
+"figures": [
+"figs/ch/carboxylic_acids/38.png"
+]
+},
+{
+"id": "CH-L27-0175",
+"question": "لديك المركبان العضويان $\\ce{C6H6O2}$ ، $\\ce{C8H6O4}$ فإن كلاهما يتفاعل مع .......... (تجريبى / مارس ٢٠٢٣)",
+"explanation": "$\\ce{C8H6O4}$ حمض التيرفثاليك و $\\ce{C6H6O2}$ الكاتيكول (فينول). كلاهما حامضى فيتفاعل مع $\\ce{NaOH}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NaOH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Na2CO3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H5OH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{HCl}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0176",
+"question": "ادرس المخطط التالى : (دور ثان ٢٠٢٢)إذا علمت أن (C) هيدروكربون أليفاتى غير مشبع، فأى الاختيارات التالية يُعد صحيحًا ؟",
+"explanation": "(C) ألكين ينتج بنزع الماء من الكحول (B).(A) حمض بروبانويك بالاختزال → (B) بروبانول → (C) بروبين.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : حمض بروبانويك ، (B) : بروبانول ، (C) : بروبين."
+},
+{
+"k": "ب",
+"t": "(A) : كحول إيثيلى ، (B) : أسيتالدهيد ، (D) : حمض أسيتيك."
+},
+{
+"k": "ج",
+"t": "(A) : حمض بروبانويك ، (C) : بروباين ، (D) : بروبانول."
+},
+{
+"k": "د",
+"t": "(A) : كحول إيثيلى ، (B) : حمض أسيتيك ، (D) : أسيتالدهيد."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/carboxylic_acids/39.png",
+"figures": [
+"figs/ch/carboxylic_acids/39.png"
+]
+},
+{
+"id": "CH-L27-0177",
+"question": "الصيغ العامة الآتية لبعض مشتقات الهيدروكربونات هى : (دور أول ٢٠٢٣)(A) : Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ ، (B) : Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ : حمض كربوكسيلى (أو إستر $\\ce{).C}$ₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$ : كحول ثنائى الهيدروكسيل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كحول ثنائى الهيدروكسيل ، (B) : حمض كربوكسيلى."
+},
+{
+"k": "ب",
+"t": "(A) : حمض كربوكسيلى ، (B) : كحول ثنائى الهيدروكسيل."
+},
+{
+"k": "ج",
+"t": "(A) : إستر ، (B) : حمض كربوكسيلى."
+},
+{
+"k": "د",
+"t": "(A) : إستر ، (B) : كحول أحادى الهيدروكسيل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0178",
+"question": "أى من العمليات الآتية يتم إجراؤها على حمض كربوكسيلى أحادى القاعدية لتحويله إلى مركب متعادل به نفس عدد ذرات الأكسجين والكربون ؟ (دور أول ٢٠٢٣)",
+"explanation": "الاختزال التام يحول الحمض إلى كحول، ونزع الماء يعطى ألكين. أكسدة الألكين (بالبرمنجنات) تعطى كحول ثنائى الهيدروكسيل متعادل. وبه نفس عدد ذرات الكربون والأكسجين (2 O) مثل الحمض.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اختزال تام – نزع ماء – أكسدة."
+},
+{
+"k": "ب",
+"t": "تعادل – تقطير جاف – هلجنة."
+},
+{
+"k": "ج",
+"t": "اختزال تام – نزع ماء – هيدرة حفزية."
+},
+{
+"k": "د",
+"t": "أسترة – تحلل قاعدى – تقطير جاف."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0179",
+"question": "(X) ، (Y) ، (Z) ثلاثة مركبات : (دور أول ٢٠٢٣)(X) : مركب عضوى به أقل عدد من ذرات الكربون ويُستخدم فى صناعة المبيدات الحشرية.(Y) : مركب غير عضوى يُستخدم كمبيد حشرى.(Z) : مركب عضوى يُستخدم كمادة أولية فى صناعة الحرير الصناعى. فأى الاختيارات الآتية يعتبر صحيحًا ؟",
+"explanation": "(X) حمض الفورميك (ذرة كربون واحدة) يستخدم فى صناعة المبيدات الحشرية.(Y) كبريتات النحاس مبيد غير عضوى.(Z) حمض الأسيتيك مادة أولية فى صناعة الحرير الصناعى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض الأسيتيك ، (Y) : كبريتات المنجنيز ، (Z) : الجامكسان."
+},
+{
+"k": "ب",
+"t": "(X) : حمض الفورميك ، (Y) : كبريتات النحاس ، (Z) : حمض الأسيتيك."
+},
+{
+"k": "ج",
+"t": "(X) : الجامكسان ، (Y) : كبريتات النحاس ، (Z) : حمض الأسيتيك."
+},
+{
+"k": "د",
+"t": "(X) : حمض الفورميك ، (Y) : كبريتات المنجنيز ، (Z) : الجامكسان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0180",
+"question": "من المخطط الآتى : (تجريبى / مارس ٢٠٢٣)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{C2H2}$ بالهيدرة → (A) أسيتالدهيد → بالأكسدة (B) حمض الأسيتيك (يستخدم فى صناعة الحرير الصناعى $\\ce{).C2H2}$ بالبلمرة → (C) بنزين → الألكلة (D) طولوين → الأكسدة (E) حمض البنزويك. ملح حمض البنزويك (بنزوات الصوديوم) مادة حافظة للأغذية.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبى / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(B) : شحيح الذوبان فى الماء ، (E) : يستخدم فى صناعة المبيدات الحشرية."
+},
+{
+"k": "ب",
+"t": "(B) : يستخدم فى صناعة الحرير ، (E) : يستخدم ملحه كمادة حافظة للأغذية."
+},
+{
+"k": "ج",
+"t": "(B) : يمنع نمو البكتيريا ، (E) : يدخل فى صناعة مستحضرات التجميل."
+},
+{
+"k": "د",
+"t": "(B) : يستخدم فى صناعة المبيدات الحشرية ، (E) : يمنع نمو الفطريات."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/40.png",
+"figures": [
+"figs/ch/carboxylic_acids/40.png"
+]
+},
+{
+"id": "CH-L27-0181",
+"question": "بالتقطير الجاف للملح الصوديومى لحمض السيتريك مع الجير الصودى ينتج .......... (دور أول ٢٠٢٣)",
+"explanation": "حمض السيتريك : $\\ce{HOOC}$–$\\ce{CH2}$–$\\ce{C(OH)(COOH)}$–$\\ce{CH2}$–$\\ce{COOH}$ التقطير الجاف ينزع المجموعات $\\ce{COO}$ الثلاث. الناتج $\\ce{CH3}$–$\\ce{CH(OH)}$–$\\ce{CH3}$ : 2- بروبانول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بروبانال."
+},
+{
+"k": "ب",
+"t": "البروبان."
+},
+{
+"k": "ج",
+"t": "1– بروبانول."
+},
+{
+"k": "د",
+"t": "2– بروبانول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0182",
+"question": "من المخطط التالى : (دور ثان ٢٠٢٣)\nأى الاختيارات الآتية صحيح ؟",
+"explanation": "الإيثانول بنزع الماء → (A) إيثين. الإيثين + $\\ce{H2O2}$ → (B) إيثيلين جليكول. الأكسدة التامة → (C) حمض الأكساليك (ثنائى القاعدية).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "المركب (B) ألكين متماثل."
+},
+{
+"k": "ب",
+"t": "المركب (C) حمض أحادى القاعدية."
+},
+{
+"k": "ج",
+"t": "المركب (A) كحول ثنائى الهيدروكسيل."
+},
+{
+"k": "د",
+"t": "المركب (C) حمض ثنائى القاعدية."
+}
+],
+"answer": "د",
+"figure": "figs/ch/carboxylic_acids/41.png",
+"figures": [
+"figs/ch/carboxylic_acids/41.png"
+]
+},
+{
+"id": "CH-L27-0183",
+"question": "(A) ، (B) ، (C) ثلاثة مشتقات هيدروكربونية، والجدول التالى يوضح نتائج إضافة بعض الكواشف : (دور ثان ٢٠٢٣ $\\ce{)Na2CO3(s)}$ : (A) لا تفاعل ، (B) يتصاعد غاز $\\ce{CO2}$ ، (C) يتصاعد غاز $\\ce{CO2K2Cr2O7(aq)}$ المحمضة : (A) يتغير اللون ، (B) لا تغير ، (C) لا تغير $\\ce{FeCl3(aq)}$ : (A) لا تغير ، (B) لا تغير ، (C) يتغير اللونأى الاختيارات الآتية صحيح ؟",
+"explanation": "(A) يغير لون ثانى الكرومات المحمضة ولا يتفاعل مع $\\ce{Na2CO3}$ : $\\ce{C2H5OH(B)}$ يتصاعد $\\ce{CO2}$ فقط : $\\ce{C2H4O2}$ (حمض الأسيتيك $\\ce{).(C)}$ يتصاعد $\\ce{CO2}$ ويتغير اللون مع $\\ce{FeCl3}$ : $\\ce{C7H6O3}$ (حمض السلسليك).",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{C7H6O3}$ ، (B) : $\\ce{C2H4O2}$ ، (C) : $\\ce{C2H5OH}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{C2H4O2}$ ، (B) : $\\ce{C2H5OH}$ ، (C) : $\\ce{C7H6O3}$"
+},
+{
+"k": "ج",
+"t": "(A) : $\\ce{C2H5OH}$ ، (B) : $\\ce{C7H6O3}$ ، (C) : $\\ce{C2H4O2}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{C2H5OH}$ ، (B) : $\\ce{C2H4O2}$ ، (C) : $\\ce{C7H6O3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0184",
+"question": "من المخطط التالى : (دور أول ٢٠٢٣)فأى الاختيارات التالية صحيحة ؟",
+"explanation": "$\\ce{C7H16}$ (هبتان) بإعادة التشكيل → (A) طولوين يستخدم فى تحضير المتفجرات (TNT). الألكلة → (B) بارا زيلين، والأكسدة التامة → (C) حمض التيرفثاليك. حمض التيرفثاليك مادة أولية فى صناعة الداكرون (صمامات القلب الصناعية).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "(A) : يستخدم فى تحضير حمض البنزويك ، (C) : مادة أولية فى تحضير الباكليت."
+},
+{
+"k": "ب",
+"t": "(A) : يستخدم فى تحضير المتفجرات ، (C) : مادة أولية فى تصنيع صمامات القلب الصناعية."
+},
+{
+"k": "ج",
+"t": "(A) : حمض أروماتى ، (C) : مادة أولية فى تحضير نسيج الداكرون."
+},
+{
+"k": "د",
+"t": "(A) : هيدروكربون أليفاتى ، (C) : حمض كربوكسيلى أروماتى."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/42.png",
+"figures": [
+"figs/ch/carboxylic_acids/42.png"
+]
+},
+{
+"id": "CH-L27-0185",
+"question": "المركبان (A) ، (B) من المركبات العضوية الأروماتية، فإذا كانت الصيغة الجزيئية للمركب (A) $\\ce{C6H6O}$ والمركب (B) $\\ce{C7H6O3}$ (تجريبى / يونيو ٢٠٢١)فإن كلًا من المركبين (A) ، (B) يتفاعل مع ..........",
+"explanation": "(A) الفينول و (B) حمض السلسليك. كلاهما حامضى فيتفاعل مع هيدروكسيد الصوديوم.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "هيدروكسيد الصوديوم."
+},
+{
+"k": "ب",
+"t": "كربونات الصوديوم."
+},
+{
+"k": "ج",
+"t": "الكحول الإيثيلى."
+},
+{
+"k": "د",
+"t": "حمض الهيدروكلوريك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0186",
+"question": "المركبان (A) ، (B) من المركبات العضوية التى تتفق فى أن كلًا منهما يتفاعل مع $\\ce{NaOH}$ (دور أول ٢٠٢١)فأى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{C6H6O}$ الفينول و $\\ce{C7H6O3}$ حمض السلسليك يتفاعلان مع $\\ce{NaOH}$ الكحولات لا تتفاعل مع $\\ce{NaOH}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 72,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المركب (A) صيغته الجزيئية $\\ce{C6H6O}$ ، المركب (B) صيغته الجزيئية $\\ce{C2H6O}$"
+},
+{
+"k": "ب",
+"t": "المركب (A) كحول ميثيلى ، المركب (B) حمض أسيتيك."
+},
+{
+"k": "ج",
+"t": "المركب (A) كحول أيزوبروبيلى ، المركب (B) فينول."
+},
+{
+"k": "د",
+"t": "المركب (A) صيغته الجزيئية $\\ce{C6H6O}$ ، المركب (B) صيغته الجزيئية $\\ce{C7H6O3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0187",
+"question": "الترتيب الصحيح لخطوات الحصول على ألكان من ألكاين هو .......... (تجريبى / مايو ٢٠٢١)",
+"explanation": "هيدرة الألكاين → ألدهيد، ثم الأكسدة → حمض. التعادل مع $\\ce{NaOH}$ → ملح، ثم التقطير الجاف → ألكان.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 73,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة – تقطير جاف – تعادل مع $\\ce{NaOH}$ – هيدرة حفزية."
+},
+{
+"k": "ب",
+"t": "تقطير جاف – تعادل مع $\\ce{NaOH}$ – هيدرة حفزية – أكسدة."
+},
+{
+"k": "ج",
+"t": "هيدرة حفزية – أكسدة – تعادل مع $\\ce{NaOH}$ – تقطير جاف."
+},
+{
+"k": "د",
+"t": "تعادل مع $\\ce{NaOH}$ – تقطير جاف – هيدرة حفزية – أكسدة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0188",
+"question": "العمليات التى تؤدى إلى الحصول على حمض أسيتيك من أسيتات الصوديوم فى الظروف المناسبة هى .......... (دور أول ٢٠٢٢)",
+"explanation": "التقطير الجاف لأسيتات الصوديوم → ميثان. التسخين الشديد ثم التبريد السريع → أسيتيلين. الهيدرة الحفزية → أسيتالدهيد، والأكسدة → حمض الأسيتيك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 74,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تسخين شديد ثم تبريد سريع – احتراق – هيدرة حفزية – اختزال."
+},
+{
+"k": "ب",
+"t": "تقطير جاف – تسخين شديد ثم تبريد سريع – هيدرة حفزية – أكسدة."
+},
+{
+"k": "ج",
+"t": "تقطير جاف – هيدرة حفزية – اختزال."
+},
+{
+"k": "د",
+"t": "تسخين شديد – هيدرة حفزية – أكسدة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0189",
+"question": "الترتيب الصحيح للعمليات اللازمة للحصول على حمض الإيثانويك من أبسط مركب أليفاتى .......... (دور ثان ٢٠٢٢)",
+"explanation": "أبسط مركب أليفاتى الميثان، بالتسخين ثم التبريد السريع → أسيتيلين. الهيدرة الحفزية → أسيتالدهيد، ثم الأكسدة → حمض الإيثانويك.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 75,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تسخين ثم تبريد سريع – هيدرة حفزية – اختزال."
+},
+{
+"k": "ب",
+"t": "هلجنة – تحلل مائى – أكسدة."
+},
+{
+"k": "ج",
+"t": "تسخين ثم تبريد سريع – هيدرة حفزية – أكسدة."
+},
+{
+"k": "د",
+"t": "هلجنة – تحلل مائى – احتراق."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0190",
+"question": "يمكن الحصول على حمض البنزويك مبتدءً بمركب أليفاتى مشبع من خلال .......... (تجريبى / يونيو ٢٠٢١)",
+"explanation": "إعادة تشكيل الهبتان تعطى الطولوين. أكسدة الطولوين تعطى حمض البنزويك.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبى / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 76,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إعادة التشكيل ثم أكسدة."
+},
+{
+"k": "ب",
+"t": "بلمرة ثم أكسدة."
+},
+{
+"k": "ج",
+"t": "بلمرة ثم هدرجة."
+},
+{
+"k": "د",
+"t": "أكسدة ثم هلجنة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0191",
+"question": "من المخطط المقابل : (دور أول ٢٠٢١)فإن المركب (C) هو ..........",
+"explanation": "بلمرة $\\ce{C2H2}$ → (A) بنزين، الألكلة → (B) طولوين. الأكسدة → (C) حمض البنزويك $\\ce{C7H6O2}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 77,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H6O2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C7H6O2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C7H6O3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H8O3}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/carboxylic_acids/43.png",
+"figures": [
+"figs/ch/carboxylic_acids/43.png"
+]
+},
+{
+"id": "CH-L27-0192",
+"question": "يمكن الحصول على مركب ميتا-كلورو حمض البنزويك من الإيثاين بالعمليات الآتية .......... (دور ثان ٢٠٢١)",
+"explanation": "بلمرة الإيثاين → بنزين، ثم الألكلة → طولوين. الأكسدة → حمض البنزويك، ومجموعة $\\ce{COOH}$ توجه للموضع ميتا. ثم الهلجنة → ميتا كلورو حمض البنزويك.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 78,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بلمرة ثم أكسدة ثم هلجنة ثم ألكلة."
+},
+{
+"k": "ب",
+"t": "بلمرة ثم ألكلة ثم أكسدة ثم هلجنة."
+},
+{
+"k": "ج",
+"t": "ألكلة ثم بلمرة ثم هلجنة ثم أكسدة."
+},
+{
+"k": "د",
+"t": "أكسدة ثم بلمرة ثم هلجنة ثم ألكلة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L27-0193",
+"question": "للحصول على أبسط مركب أروماتى من المركب الأروماتى الذى صيغته $\\ce{C7H8}$ (دور أول ٢٠٢١)فإن الترتيب الصحيح للعمليات اللازمة يكون ..........",
+"explanation": "أكسدة الطولوين → حمض البنزويك. التعادل → بنزوات الصوديوم، ثم التقطير الجاف → البنزين.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 79,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تعادل، أكسدة، تقطير جاف."
+},
+{
+"k": "ب",
+"t": "أكسدة، تقطير جاف، تعادل."
+},
+{
+"k": "ج",
+"t": "تعادل، تقطير جاف، أكسدة."
+},
+{
+"k": "د",
+"t": "أكسدة، تعادل، تقطير جاف."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0194",
+"question": "للحصول على حمض عضوى أروماتى أحادى القاعدية من مركب أروماتى. (دور ثان ٢٠٢١)فإن الخطوات اللازمة لذلك على الترتيب هى ..........",
+"explanation": "اختزال الفينول (بتراب الخارصين) → بنزين. الألكلة → طولوين، ثم الأكسدة → حمض البنزويك.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 80,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "اختزال ثم ألكلة ثم أكسدة."
+},
+{
+"k": "ب",
+"t": "نيترة ثم ألكلة ثم اختزال."
+},
+{
+"k": "ج",
+"t": "اختزال ثم هلجنة ثم تحلل مائى."
+},
+{
+"k": "د",
+"t": "نيترة ثم هلجنة ثم أكسدة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0195",
+"question": "أى المركبات التالية تُكوِّن 2 ، 2– ثنائى ميثيل بروبان بالتقطير الجاف له ؟ (دور ثان ٢٠٢٣)",
+"explanation": "التقطير الجاف ينزع مجموعة $\\ce{COO}$ من ملح الحمض.$\\ce{(CH3)3C}$–$\\ce{CH2}$–$\\ce{COONa}$ → $\\ce{(CH3)3C}$–$\\ce{CH3}$ : 2 ، 2- ثنائى ميثيل بروبان.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 81,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بنتانوات الصوديوم."
+},
+{
+"k": "ب",
+"t": "هكسانوات الصوديوم."
+},
+{
+"k": "ج",
+"t": "3 ، 3– ثنائى ميثيل بيوتانوات الصوديوم."
+},
+{
+"k": "د",
+"t": "2 ، 2– ثنائى ميثيل بروبانوات الصوديوم."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L27-0196",
+"question": "المركبات (A) ، (B) ، (C) هى : (دور ثان ٢٠٢٣)(A) : $\\ce{C2H4O2}$ ، (B) : $\\ce{C3H5(OH)3}$ ، (C) : $\\ce{C2H2O4}$ فيكون ترتيب المركبات حسب عدد الروابط الهيدروچينية بين كل جزيئين منه هو ..........",
+"explanation": "حمض الأسيتيك (A) به مجموعة $\\ce{COOH}$ واحدة. الجليسرول (B) به 3 مجموعات $\\ce{OH}$ ، وحمض الأكساليك (C) به مجموعتا COOHA < B < C",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 82,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "A < C < B"
+},
+{
+"k": "ب",
+"t": "C < B < A"
+},
+{
+"k": "ج",
+"t": "B < A < C"
+},
+{
+"k": "د",
+"t": "A < B < C"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0197",
+"question": "(A) ، (B) مركبان عضويان، الصيغة العامة لهما : (دور ثان ٢٠٢٣)(A) : Cₙ$\\ce{H2}$ₙ ، (B) : Cₙ$\\ce{H2}$ₙ₋₂عند حدوث هيدرة حفزية ثم أكسدة تامة لكل منهما على حدة نحصل على مركب صيغته العامة ..........",
+"explanation": "هيدرة الألكين تعطى كحول، وأكسدته التامة تعطى حمض Cₙ$\\ce{H2}$ₙ$\\ce{O2}$ هيدرة الألكاين تعطى ألدهيد (أو كيتون)، وأكسدته تعطى حمض Cₙ$\\ce{H2}$ₙ$\\ce{O2}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 83,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Cₙ$\\ce{H2}$ₙ$\\ce{O2}$"
+},
+{
+"k": "ب",
+"t": "Cₙ$\\ce{H2}$ₙO"
+},
+{
+"k": "ج",
+"t": "Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2}$"
+},
+{
+"k": "د",
+"t": "Cₙ$\\ce{H2}$ₙ₊$\\ce{2O}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0198",
+"question": "ادرس المخطط التالى : (استرشادى ٢٠٢٦)إذا علمت أن (F) حمض كربوكسيلى ثنائى القاعدية :(١) اكتب اسم كل من المركبات العضوية (A) و (D).(٢) اذكر اسم العمليات (C) و (E).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 84,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) (A) : الجلوكوز ، (D) : إيثين (إيثيلين).(٢) (C) : نزع ماء ، (E) : أكسدة.",
+"figure": "figs/ch/carboxylic_acids/44.png",
+"figures": [
+"figs/ch/carboxylic_acids/44.png"
+]
+},
+{
+"id": "CH-L27-0199",
+"question": "ادرس المخطط التالى ثم أجب عن الأسئلة التالية : (استرشادى ٢٠٢٦)\n(١) اكتب الصيغة البنائية للمركبات (A) ، (B) ، $\\ce{(C).(}$ ٢) اكتب استخدام واحد للمركب (A).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 85,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (1)",
+"type": "essay",
+"answer": "(١) (A) : حمض التيرفثاليك $\\ce{HOOC}$–$\\ce{C6H4}$–$\\ce{COOH}$ (بارا $\\ce{).(B)}$ : تيرفثالات الصوديوم $\\ce{NaOOC}$–$\\ce{C6H4}$–$\\ce{COONa(C)}$ : البنزين $\\ce{C6H6}$\n(٢) صناعة نسيج الداكرون.",
+"figure": "figs/ch/carboxylic_acids/45.png",
+"figures": [
+"figs/ch/carboxylic_acids/45.png"
+]
+},
+{
+"id": "CH-L27-0200",
+"question": "من المخطط التالى : (استرشادى ٢٠٢٦)إذا علمت أن المركب العضوى (A) يُستخدم كمادة حافظة للفواكه المجمدة، والمركب العضوى (F) ينتج من الهيدرة الحفزية للبروباين :(١) اكتب الصيغ البنائية لكل من المركب (B) و (D).(٢) اكتب اسم كل من العمليات الكيميائية (C) و (E).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 86,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) (B) : سترات الصوديوم : $\\ce{HO}$–C(COONa)(CH₂COONa)₂(D) : $\\ce{CH3}$–$\\ce{CH(OH)}$–$\\ce{CH3}$ (2- بروبانول).(٢) (C) : تقطير جاف ، (E) : اختزال.",
+"figure": "figs/ch/carboxylic_acids/46.png",
+"figures": [
+"figs/ch/carboxylic_acids/46.png"
+]
+},
+{
+"id": "CH-L27-0201",
+"question": "المخطط التالى يُعبر عن بعض التفاعلات فى المركبات العضوية : (استرشادى ٢٠٢٦)\n(١) اذكر اسم الأيوباك لأيزومر المركب الناتج من إضافة وفرة من $\\ce{HBr}$ إلى المركب (Z).(٢) اذكر اسم الأيوباك لناتج اختزال المركب (X).(٣) اكتب الصيغ البنائية لكل من المركبات (Y) و (L).",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 87,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (3)",
+"type": "essay",
+"answer": "(١) 2 ، 1- ثنائى بروموإيثان.(٢) 2 ، 1- ثنائى هيدروكسى بروبان.(٣) (Y) : $\\ce{CH3}$–$\\ce{CH(OH)}$–$\\ce{COONa}$ ، (L) : $\\ce{CH3}$–$\\ce{CHO}$",
+"figure": "figs/ch/carboxylic_acids/47.png",
+"figures": [
+"figs/ch/carboxylic_acids/47.png"
+]
+},
+{
+"id": "CH-L27-0202",
+"question": "من التفاعلات التالية :$\\ce{CH2Br}$–$\\ce{CF3}$ + Cl–Cl →(400°C) X + $\\ce{HClC2H2}$ + $\\ce{H2O}$ →$\\ce{(HgSO4}$ / $\\ce{H2SO4}$ 40% , 60°C) Y (مركب ثابت) →(أكسدة) Z أيٌّ مما يلي يعبر عن المركبات (X ، Z)؟ (دور أول ٢٦)",
+"explanation": "(X) هو الهالوثان $\\ce{CF3CHBrCl}$ : مشتق هالوجيني لهيدروكربون يستخدم كمخدر آمن.(Y) أسيتالدهيد وأكسدته تعطي (Z) حمض الأسيتيك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 88,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(Z) : حمض يستخدم في حفظ الفاكهة والخضراوات."
+},
+{
+"k": "ب",
+"t": "(X) : هيدروكربون يستخدم كمخدر آمن."
+},
+{
+"k": "ج",
+"t": "(Z) : حمض يستخدم في تحضير زيت المروخ."
+},
+{
+"k": "د",
+"t": "(X) : مشتق هيدروكربون يستخدم كمخدر آمن."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0203",
+"question": "(A)، (B) أحماض كربوكسيلية :(A) : أبسط حمض كربوكسيلي يتفاعل بالاستبدال مع بعض الأحماض الأكسجينية المعدنية القوية.(B) : حمض كربوكسيلي يستخدم ملحه الصوديومي في تحضير أبسط المركبات العضوية. أيُّ الاختيارات التالية يعبر عن كلٍّ من الحمضين؟ (دور أول ٢٦)",
+"explanation": "(A) حمض البنزويك: شحيح الذوبان وينتج من أكسدة الكحول البنزيلي $\\ce{C6H5CH2OH(B)}$ حمض الأسيتيك (أسيتات الصوديوم تعطي الميثان): يذوب في الماء ويختزل إلى الإيثانول $\\ce{CH3CH2OH}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 89,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : أقوى من (B) ويختزل إلى طولوين ، (B) : أكثر تطايرًا من (A) ويختزل إلى إيثانول."
+},
+{
+"k": "ب",
+"t": "(A) : أضعف من (B) ويستخدم في تحضير البنزين ، (B) : أقل تطايرًا من (A) ويستخدم في تحضير غاز الميثان."
+},
+{
+"k": "ج",
+"t": "(A) : شحيح الذوبان في الماء وينتج من أكسدة الطولوين ، (B) : يذوب في الماء ويختزل إلى ميثانول."
+},
+{
+"k": "د",
+"t": "(A) : شحيح الذوبان في الماء وينتج من أكسدة (Ar–$\\ce{CH2OH)}$ ، (B) : يذوب في الماء ويختزل إلى R–$\\ce{CH2OH}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L27-0204",
+"question": "(A ، B ، C) ثلاثة مركبات عضوية :(A) : حمض عضوي يحتوي الجزيء منه على ذرة أكسجين واحدة.(B) : مشتق هيدروكربوني متعادل التأثير على صبغة عباد الشمس وله خاصية حمضية ضعيفة.(C) : حمض كربوكسيلي أروماتي ويحتوي على نفس المجموعة الوظيفية الموجودة في (A). أيُّ الاختيارات التالية يُعبر عن المركبات التي تتفاعل مع كل من المواد الموجودة بالجدول؟ (دور أول ٢٦)",
+"explanation": "(A) الفينول ، (B) كحول مثل الإيثانول ، (C) حمض السلسليك. الكحول فقط يتفاعل مع $\\ce{HCl}$ ، والفينول وحمض السلسليك يتفاعلان مع $\\ce{NaOH}$ ويعطيان لونًا بنفسجيًا مع $\\ce{FeCl3}$ وحمض السلسليك فقط (مجموعة كربوكسيل) يحدث فورانًا مع $\\ce{Na2CO3}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 90,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl}$ مركز : B ، $\\ce{NaOH(aq)}$ : A و C ، تحدث فورانًا مع $\\ce{Na2CO3}$ : C ، يعطي لونًا بنفسجيًا مع $\\ce{FeCl3}$ : A و C"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl}$ مركز : B و C ، $\\ce{NaOH(aq)}$ : A ، تحدث فورانًا مع $\\ce{Na2CO3}$ : C ، يعطي لونًا بنفسجيًا مع $\\ce{FeCl3}$ : B"
+},
+{
+"k": "ج",
+"t": "$\\ce{HCl}$ مركز : C ، $\\ce{NaOH(aq)}$ : A و C ، تحدث فورانًا مع $\\ce{Na2CO3}$ : A و B ، يعطي لونًا بنفسجيًا مع $\\ce{FeCl3}$ : B"
+},
+{
+"k": "د",
+"t": "$\\ce{HCl}$ مركز : B ، $\\ce{NaOH(aq)}$ : B ، تحدث فورانًا مع $\\ce{Na2CO3}$ : C ، يعطي لونًا بنفسجيًا مع $\\ce{FeCl3}$ : A"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L27-0205",
+"question": "أُجريت العمليات التالية على المركب (A) لتحويله إلى المركب (B) في الظروف المناسبة لكل عملية :(تحلل قلوي – اختزال – تفاعل فريدل كرافت – أكسدة). أيُّ الاختيارات التالية يعبر عن المركبين (A ، B)؟ (دور أول ٢٦)",
+"explanation": "الكلوروبنزين بالتحلل القلوي يعطي الفينول، واختزاله يعطي البنزين، وتفاعل فريدل كرافت يعطي الطولوين، وأكسدته تعطي حمض البنزويك.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+}
+]
+},
+"archive": {
+"lesson": "الأحماض الكربوكسيلية",
+"file": "./questions/chem/carboxylic_acids_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 91,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/carboxylic-acids/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/carboxylic_acids/48.png",
+"figures": [
+"figs/ch/carboxylic_acids/48.png"
+]
+}
+]
+}

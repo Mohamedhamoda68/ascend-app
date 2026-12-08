@@ -1,0 +1,3156 @@
+{
+"lesson": "4-1",
+"title": "الخلايا الجلفانية",
+"chapter": 4,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/",
+"questions": [
+{
+"id": "CH-L12-0073",
+"question": "تم إضافة قطرات قليلة من محلول $\\ce{Na2S}$ إلى نصف خلية الكاثود في خلية دانيال، أي مما يلي صحيح ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{Na2S}$ يرسب $\\ce{Cu^{2+}}$ على صورة $\\ce{CuS}$. يقل $\\ce{[Cu^{2+}]}$ عند الكاثود فتقل emf ويقل زمن استهلاك الخلية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد القوة الدافعة الكهربية."
+},
+{
+"k": "ب",
+"t": "يقل زمن استهلاك الخلية."
+},
+{
+"k": "ج",
+"t": "يزداد تركيز كاتيونات $\\ce{Cu^{2+}}$"
+},
+{
+"k": "د",
+"t": "ينعكس التيار وتقل قيمة emf"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0074",
+"question": "في التفاعل التالي :$\\ce{5Cl^{-}}$ + $\\ce{8H^{+}}$ + $\\ce{MnO4^{-}}$ → (5) / (2) $\\ce{Cl2}$ + $\\ce{4H2O}$ + $\\ce{Mn^{2+}(Cl2}$ / $\\ce{2Cl^{-}}$ = +1.36 V ، $\\ce{Mn^{2+}}$ / $\\ce{Mn^{7+}}$ = –1.52 V)\nأي مما يلي يُعبر عن نوع وقيمة جهد التفاعل على الترتيب ؟ (استرشادي ٢٠٢٦)",
+"explanation": "emf = جهد اختزال $\\ce{MnO4^{-}}$ + جهد أكسدة $\\ce{Cl^{-}}$ = 1.52 - 1.36 = +0.16 Vemf موجبة فالتفاعل تلقائي.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، السؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "تلقائي وقيمة الجهد = +0.16 V"
+},
+{
+"k": "ب",
+"t": "غير تلقائي وقيمة الجهد = –2.88 V"
+},
+{
+"k": "ج",
+"t": "تلقائي وقيمة الجهد = –0.16 V"
+},
+{
+"k": "د",
+"t": "غير تلقائي وقيمة الجهد = +2.88 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0075",
+"question": "يوضح الجدول المقابل مكونات خليتين جلفانيتين وقيمة الجهد القياسي لكل منهما : الخلية 1 : الأنود (X) ، الكاثود Ag ، emf = 0.80 V الخلية 2 : الأنود (Y) ، الكاثود Ag ، emf = 1.56 V إذا تم تكوين خلية جلفانية قطباها (X ، Y) فإن emf للخلية تساوي ........... (استرشادي ٢٠٢٦)",
+"explanation": "جهد أكسدة X = 0.80 - 0.8 = 0 V جهد أكسدة Y = 1.56 - 0.8 = 0.76 V الخلية (X ، Y) : Y هو الأنود وقيمة emf = 0.76 - 0 = +0.76 V",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "+2.36 V"
+},
+{
+"k": "ب",
+"t": "–2.36 V"
+},
+{
+"k": "ج",
+"t": "+0.76 V"
+},
+{
+"k": "د",
+"t": "–0.76 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0076",
+"question": "الشكل التالي يوضح خليتين جلفانيتين : أي مما يلي صحيح بالنسبة للأقطاب (A ، B ، C) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أقوى عامل مختزل (A)."
+},
+{
+"k": "ب",
+"t": "الأصغر في جهد الأكسدة (C)."
+},
+{
+"k": "ج",
+"t": "أقل الأقطاب نشاطًا (B)."
+},
+{
+"k": "د",
+"t": "تزداد كتلة القطب (C)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/22.png",
+"figures": [
+"figs/ch/galvanic_cells/22.png"
+]
+},
+{
+"id": "CH-L12-0077",
+"question": "خلية جلفانية من القطبين (X) ، (Y) لوحظ سريان الإلكترونات نحو القطب (Y) أثناء عمل الخلية. أي مما يلي يُعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الإلكترونات تتجه إلى القطب الذي يحدث عنده اختزال.(Y) كاثود فجهد اختزال (X) أصغر من جهد اختزال (Y).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "جهد اختزال (X) أصغر من جهد اختزال (Y)."
+},
+{
+"k": "ب",
+"t": "جهد أكسدة (X) أصغر من جهد أكسدة (Y)."
+},
+{
+"k": "ج",
+"t": "القطب (X) يمثل القطب الموجب للخلية."
+},
+{
+"k": "د",
+"t": "تسري الأنيونات عبر القنطرة في اتجاه القطب (Y)."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0078",
+"question": "الجهود القياسية للأقطاب (X) ، (Y) كما يلي :X(s) + $\\ce{2H^{+}(1}$ M) → X²⁺(aq) + $\\ce{H2(g)}$ E° = +0.76 $\\ce{VY(s)}$ + $\\ce{3H^{+}(1}$ M) → $\\ce{Y^{3+}(aq)}$ + (3) / (2) $\\ce{H2(g)}$ E° = +1.66 V أي مما يلي يعد صحيحًا عند عمل خلية كهروكيميائية من القطبين (X) ، (Y) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "جهد الأكسدة الأكبر للقطب Y فهو الأنود.emf = 1.66 - 0.76 = +0.9 V",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، السؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "الأنود هو (X) وقيمة emf تساوي +0.9 V"
+},
+{
+"k": "ب",
+"t": "الأنود هو (Y) وقيمة emf تساوي +0.9 V"
+},
+{
+"k": "ج",
+"t": "الأنود هو (X) وقيمة emf تساوي +2.42 V"
+},
+{
+"k": "د",
+"t": "الأنود هو (Y) وقيمة emf تساوي +2.42 V"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0079",
+"question": "من الخلايا الكهربية الموضحة أمامك : أي مما يُعبر عن الخلية المكونة من القطبين (B) أنودًا و (A) كاثودًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "من الخليتين : A أكبر جهد أكسدة ثم C ثم B. عند B أنودًا و A كاثودًا : emf = جهد أكسدة B - جهد أكسدة Aemf = –2 V فالتفاعل غير تلقائي.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "emf = +2 V ، يحدث بها تفاعل تلقائي"
+},
+{
+"k": "ب",
+"t": "emf = –1.2 V ، يحدث بها تفاعل غير تلقائي"
+},
+{
+"k": "ج",
+"t": "emf = –2 V ، يحدث بها تفاعل غير تلقائي"
+},
+{
+"k": "د",
+"t": "emf = +1.2 V ، يحدث بها تفاعل تلقائي"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/23.png",
+"figures": [
+"figs/ch/galvanic_cells/23.png"
+]
+},
+{
+"id": "CH-L12-0080",
+"question": "في التفاعل التلقائي التالي :$\\ce{Ni(s) + CuCl2(aq) -> Cu(s) + NiCl2(aq)}$ أي مما يلي يُعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Cu لا يتفاعل مع أيونات $\\ce{Ni^{2+}}$ لأنه أقل نشاطًا من Ni. يمكن حفظ محلول أملاح النيكل في وعاء من النحاس.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يعتبر أيون النحاس عامل مختزل قوي."
+},
+{
+"k": "ب",
+"t": "يمكن حفظ محاليل أملاح النحاس في أوعية من النيكل."
+},
+{
+"k": "ج",
+"t": "يمكن حفظ محاليل أملاح النيكل في وعاء من النحاس."
+},
+{
+"k": "د",
+"t": "يعتبر أيون الكلوريد عامل مؤكسد قوي."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0081",
+"question": "أي التفاعلات الآتية يمكن أن يُعبر عن تفاعل تلقائي داخل خلية كهربية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "التفاعل التلقائي يكون فيه الفلز الأنشط هو المختزل.Mg أنشط من Zn فيحل محله.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cu(s) + Zn^{2+}(aq) -> Cu^{2+}(aq) + Zn(s)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Mg(s) + Zn^{2+}(aq) -> Mg^{2+}(aq) + Zn(s)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2 Ag(s) + Cu^{2+}(aq) -> 2 Ag^{+}(aq) + Cu(s)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{3 Cu(s) + 2 Al^{3+}(aq) -> 3 Cu^{2+}(aq) + 2 Al(s)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0082",
+"question": "عند تكوين خلية جلفانية من القطبين (X) ، (Y) لوحظ زيادة تركيز أيونات $\\ce{Y^{2+}}$ ، أي العبارات التالية تُعد صحيحة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "زيادة $\\ce{[Y^{2+}]}$ معناها أن الفلز (Y) يتأكسد فهو الأنود. القطب (X) كاثود و X²⁺ يختزل فهو عامل مؤكسد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "جهد أكسدة (X) أكبر من جهد أكسدة (Y)."
+},
+{
+"k": "ب",
+"t": "$\\ce{Y^{2+}}$ عامل مختزل أثناء تشغيل الخلية."
+},
+{
+"k": "ج",
+"t": "تسري الإلكترونات في السلك من (X) إلى (Y)."
+},
+{
+"k": "د",
+"t": "X²⁺ عامل مؤكسد أثناء تشغيل الخلية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0083",
+"question": "بالاستعانة بالجدول المقابل :$\\ce{Cd + Zn^{2+} -> Cd^{2+} + Zn}$ غير تلقائي $\\ce{Cd + Cu^{2+} -> Cd^{2+} + Cu}$ تلقائيأي مما يلي يُعبر عن الترتيب الصحيح لأيونات الفلزات المقابلة حسب قوتها كعوامل مؤكسدة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Cd لا يحل محل $\\ce{Zn^{2+}}$ : $\\ce{Cd^{2+}}$ أقوى من $\\ce{Zn^{2+}}$ كعامل مؤكسد.Cd يحل محل $\\ce{Cu^{2+}}$ : $\\ce{Cu^{2+}}$ أقوى من $\\ce{Cd^{2+}.Cu^{2+}}$ > $\\ce{Cd^{2+}}$ > $\\ce{Zn^{2+}}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cd^{2+}}$ > $\\ce{Cu^{2+}}$ > $\\ce{Zn^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Zn^{2+}}$ > $\\ce{Cu^{2+}}$ > $\\ce{Cd^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cd^{2+}}$ > $\\ce{Zn^{2+}}$ > $\\ce{Cu^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cu^{2+}}$ > $\\ce{Cd^{2+}}$ > $\\ce{Zn^{2+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0084",
+"question": "من الأشكال التالية : أي مما يُعبر عن الأقطاب التي تكون خلية جلفانية لها أكبر قوة دافعة كهربية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "(X) لا يذوب في $\\ce{HCl}$ فهو أقل نشاطًا من الهيدروجين.(Z) يذوب في $\\ce{HCl}$ و (Y) يحل محل (Z) في محلول ملحه فهو أنشط منه.Y > Z > H > X أكبر emf من أكبر فرق في النشاط : (X) ، (Y)",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "(Z) ، (X)."
+},
+{
+"k": "ب",
+"t": "(Y) ، $\\ce{H2}$."
+},
+{
+"k": "ج",
+"t": "(Y) ، (X)."
+},
+{
+"k": "د",
+"t": "(Z) ، (Y)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/24.png",
+"figures": [
+"figs/ch/galvanic_cells/24.png"
+]
+},
+{
+"id": "CH-L12-0085",
+"question": "التفاعل التالي يحدث داخل خلية كهروكيميائية :$\\ce{3 Cu^{2+} + 2 Cr -> 3 Cu + 2 Cr^{3+}}$ إذا علمت أن : $\\ce{(Cu^{2+}}$ + 2e⁻ → Cu ، E° = +0.340 V ، $\\ce{Cr -> Cr^{3+} + 3 e^{-}}$ ، E° = +0.740 V)\nأي مما يلي يُعبر عن نوع الخلية وقيمة emf لها ؟ (استرشادي ٢٠٢٦)",
+"explanation": "جهد أكسدة Cr = +0.74 V وجهد اختزال $\\ce{Cu^{2+}}$ = +0.340 Vemf = 0.74 + 0.34 = +1.08 Vemf موجبة فالخلية جلفانية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "جلفانية ، emf = +1.08 V"
+},
+{
+"k": "ب",
+"t": "إلكتروليتية ، emf = –1.08 V"
+},
+{
+"k": "ج",
+"t": "جلفانية ، emf = +0.4 V"
+},
+{
+"k": "د",
+"t": "إلكتروليتية ، emf = –0.4 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0086",
+"question": "من الأشكال التالية : أي مما يعد صحيحًا ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Zn أنشط من Cu فالزنك هو الأنود (القطب 1) والنحاس هو الكاثود (القطب 4). الإلكترونات تنتقل تلقائيًا من (1) إلى (4).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "عند توصيل (1) مع (4) بقنطرة ملحية وسلك توصيل خارجي يصبح (4) أنود و (1) كاثود."
+},
+{
+"k": "ب",
+"t": "يحدث تفاعل تلقائي في (2) ويزداد تركيز أيونات النحاس."
+},
+{
+"k": "ج",
+"t": "عند توصيل (1) مع (4) بقنطرة ملحية وسلك توصيل تنتقل الإلكترونات تلقائيًا من (1) إلى (4)."
+},
+{
+"k": "د",
+"t": "يحدث تفاعل تلقائي في الإناء (3) ويقل تركيز أيونات الخارصين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/25.png"
+},
+{
+"id": "CH-L12-0087",
+"question": "خلية جلفانية تتكون من :• قطب (X) مغمور في محلول XSO₄• قطب (Y) مغمور في محلول $\\ce{YSO4}$ إذا كان الفلز (X) عامل مختزل أقوى من (Y). أي مما يلي يُعبر عما يحدث في هذه الخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "(X) عامل مختزل أقوى فهو الأنود. الأنيونات السالبة تنتقل من القنطرة إلى نصف خلية الأنود (X).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تنتقل الإلكترونات من (Y) إلى (X) عبر السلك الخارجي."
+},
+{
+"k": "ب",
+"t": "تزداد كتلة القطب (X) بمرور الزمن."
+},
+{
+"k": "ج",
+"t": "تنتقل الأيونات السالبة من القنطرة إلى نصف الخلية (X)."
+},
+{
+"k": "د",
+"t": "يحدث اختزال لأيونات (X²⁺) عند الأنود."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0088",
+"question": "خلية كهربية يحدث فيها التفاعل التالي : $\\ce{2Y(s)}$ + 3X²⁺(aq) → $\\ce{2Y^{3+}(aq)}$ + 3X(s) ، emf = +1.6 V أي مما يُعد صحيحًا بالنسبة لكل من نوع القطب (Y) ونوع هذه الخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Y يتأكسد من 0 إلى +3 فهو الأنود.emf موجبة فالخلية جلفانية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "القطب (Y) : كاثود / نوع الخلية : جلفانية"
+},
+{
+"k": "ب",
+"t": "القطب (Y) : أنود / نوع الخلية : إلكتروليتية"
+},
+{
+"k": "ج",
+"t": "القطب (Y) : أنود / نوع الخلية : جلفانية"
+},
+{
+"k": "د",
+"t": "القطب (Y) : كاثود / نوع الخلية : إلكتروليتية"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0089",
+"question": "أربعة أقطاب كهربائية (X) ، (Y) ، (Z) ، (L) ، حيث :X²⁺/X : –0.44 V ، $\\ce{Y^{2+}}$/Y : +1.5 V ، Z/Z²⁺ : –0.34 V ، L/L²⁺ : +1.18 V أي التفاعلات التالية يعبر عن خلية تُنتج أكبر قوة دافعة كهربية (emf) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "أكبر emf من تفاعل أقوى عامل مختزل مع أقوى عامل مؤكسد.L (جهد أكسدة +1.18) مع $\\ce{Y^{2+}}$ (جهد اختزال +1.5)emf = 1.18 + 1.5 = 2.68 V",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Y + L²⁺ → $\\ce{Y^{2+}}$ + L"
+},
+{
+"k": "ب",
+"t": "X + L²⁺ → X²⁺ + L"
+},
+{
+"k": "ج",
+"t": "L + $\\ce{Y^{2+}}$ → L²⁺ + Y"
+},
+{
+"k": "د",
+"t": "X + $\\ce{Y^{2+}}$ → X²⁺ + Y"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0090",
+"question": "الشكل المقابل يوضح خلية جلفانية تتكون من القطبين (X ، Y). أي مما يلي يُعبر عن التفاعل الكلي للخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الأنيونات $\\ce{SO4^{2-}}$ تتجه إلى الأنود (X).3X + $\\ce{2Y^{3+}}$ → 3X²⁺ + $\\ce{2Y}$ لوزن عدد الإلكترونات (6).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "X(s) + $\\ce{Y^{3+}(aq)}$ → X²⁺(aq) + Y(s)"
+},
+{
+"k": "ب",
+"t": "Y(s) + X²⁺(aq) → $\\ce{Y^{3+}(aq)}$ + X(s)"
+},
+{
+"k": "ج",
+"t": "2X(s) + $\\ce{3Y^{3+}(aq)}$ → 2X²⁺(aq) + $\\ce{3Y(s)}$"
+},
+{
+"k": "د",
+"t": "3X(s) + $\\ce{2Y^{3+}(aq)}$ → 3X²⁺(aq) + $\\ce{2Y(s)}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_cells/26.png",
+"figures": [
+"figs/ch/galvanic_cells/26.png"
+]
+},
+{
+"id": "CH-L12-0091",
+"question": "أي التفاعلات التالية يُعبر عن تفاعل غير تلقائي يحدث عند أنود خلية إلكتروليتية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "عند أنود الخلية الإلكتروليتية تحدث أكسدة غير تلقائية.$\\ce{4 OH^{-} -> O2 + 2 H2O + 4 e^{-}}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Br2 + 2 e^{-} -> 2 Br^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cu^{2+}(aq) -> Cu(s) + 2 e^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{4 OH^{-}(aq) -> O2(g) + 2 H2O(l) + 4 e^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2 H2O(l) + 2 e^{-} -> H2(g) + 4 OH^{-}(aq)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0092",
+"question": "خلية جلفانية (X) تتكون من القطبين (A ، B) ، وتنتقل الإلكترونات في السلك الخارجي من (B) إلى (A) ، وخلية كهربية (Y) تتكون من نفس الأقطاب يحدث فيها التفاعل التالي : A(s) + $\\ce{B^{2+}(aq)}$ → A²⁺(aq) + B(s)\nأي الاختيارات التالية يُعبر عن الخلية (Y) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الخلية (X) : الإلكترونات من (B) إلى (A) فيكون (B) أنود. التفاعل في الخلية (Y) عكس التلقائي : إلكتروليتية و emf سالبة.(B) كاثود في الخلية الإلكتروليتية فهو القطب السالب.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "جلفانية و emf موجبة، القطب (A) سالب."
+},
+{
+"k": "ب",
+"t": "جلفانية و emf موجبة، القطب (B) موجب."
+},
+{
+"k": "ج",
+"t": "إلكتروليتية و emf سالبة، القطب (A) سالب."
+},
+{
+"k": "د",
+"t": "إلكتروليتية و emf سالبة، القطب (B) سالب."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0093",
+"question": "خليتين جلفانيتين :",
+"explanation": "الخلية 1 : X أنود فجهد أكسدته +0.23 V الخلية 2 : Y كاثود فجهد اختزاله +0.8 Vemf = 0.23 + 0.8 = 1.03 V و X أنود و Y كاثود.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) أنود و (Y) كاثود ، emf = 1.03 V"
+},
+{
+"k": "ب",
+"t": "(X) أنود و (Y) كاثود ، emf = 0.57 V"
+},
+{
+"k": "ج",
+"t": "(Y) أنود و (X) كاثود ، emf = 1.03 V"
+},
+{
+"k": "د",
+"t": "(Y) أنود و (X) كاثود ، emf = 0.57 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0094",
+"question": "خلية جلفانية مكونة من قطبي الحديد والقصدير :Fe(s) → $\\ce{Fe^{2+}(aq)}$ + 2e⁻ E° = +0.409 $\\ce{VSn^{2+}(aq)}$ + 2e⁻ → Sn(s) E° = +0.150 V أي مما يُعبر عن الأنود أو الكاثود، وقيمة emf للخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Fe أنود (جهد أكسدته 0.409 V) و Sn كاثود (جهد اختزاله 0.150 V).emf = 0.409 + 0.150 = +0.559 V",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "قطب الحديد أنود و emf للخلية +0.559 V"
+},
+{
+"k": "ب",
+"t": "قطب الحديد كاثود و emf للخلية –0.559 V"
+},
+{
+"k": "ج",
+"t": "قطب القصدير أنود و emf للخلية +0.259 V"
+},
+{
+"k": "د",
+"t": "قطب القصدير كاثود و emf للخلية –0.259 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0095",
+"question": "التفاعل التالي يعبر عن خلية كهروكيميائية :X(s) + $\\ce{2Y^{+}(aq)}$ → X²⁺(aq) + $\\ce{2Y(s)}$ إذا علمت أن :X(s) → X²⁺(aq) + 2e⁻ E° = 0.23 $\\ce{VY^{+}}$ + e⁻ → Y(s) E° = 0.8 V أي مما يُعبر عن نوع الخلية وقيمة emf ؟ (استرشادي ٢٠٢٦)",
+"explanation": "emf = 0.23 + 0.8 = +1.03 Vemf موجبة فالخلية جلفانية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "إلكتروليتية و emf = –1.03 V"
+},
+{
+"k": "ب",
+"t": "جلفانية و emf = –0.564 V"
+},
+{
+"k": "ج",
+"t": "إلكتروليتية و emf = +0.564 V"
+},
+{
+"k": "د",
+"t": "جلفانية و emf = +1.03 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0096",
+"question": "التفاعل التالي يعبر عن خلية جلفانية : $\\ce{Fe(s) + Pb^{2+}(aq) -> Fe^{2+}(aq) + Pb(s)}$ أي مما يلي يمكن أن يستخدم كمحلول إلكتروليتي في القنطرة الملحية لهذه الخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "القنطرة تحتاج ملحًا لا يتفاعل مع أيونات الخلية.$\\ce{NaCl}$ يرسب $\\ce{Pb^{2+}}$ على صورة $\\ce{PbCl2}$ و $\\ce{Na2CO3}$ يرسبها على صورة $\\ce{PbCO3}$. نترات الصوديوم لا تتفاعل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كلوريد الصوديوم."
+},
+{
+"k": "ب",
+"t": "كربونات الصوديوم."
+},
+{
+"k": "ج",
+"t": "نترات الصوديوم."
+},
+{
+"k": "د",
+"t": "الكحول الإيثيلي."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0097",
+"question": "المعادلة التالية تُعبر عن التفاعل الحادث في خلية كهربية :2X + $\\ce{3CuSO4}$ → X₂(SO₄)₃ + $\\ce{3Cu}$ ، E_cell = +1.8 V أي مما يُعبر عن قيمة جهد اختزال (X) ؟ $\\ce{(Cu -> Cu^{2+} + 2 e^{-}}$ ، E° = –0.34 V) (استرشادي ٢٠٢٦)",
+"explanation": "emf = جهد أكسدة X + جهد اختزال $\\ce{Cu^{2+}1.8}$ = جهد أكسدة X + 0.34 جهد أكسدة X = 1.46 V جهد اختزال X = -1.46 V",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "–2.14 V"
+},
+{
+"k": "ب",
+"t": "+1.46 V"
+},
+{
+"k": "ج",
+"t": "+2.14 V"
+},
+{
+"k": "د",
+"t": "–1.46 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0098",
+"question": "الجدول المقابل يوضح جهود أكسدة بعض الأقطاب :X : 0.76 ، Y : –0.34 ، Z : 1.67 ، W : 2.37 ، E : –0.8 تكونت خلية كهربية من القطبين (X ، Y) ، أي التغيرات التالية على هذه الخلية يؤدي إلى زيادة القوة الدافعة الكهربية وتغيير اتجاه التيار ؟ (استرشادي ٢٠٢٦)",
+"explanation": "الأنود (X) جهد أكسدته 0.76 V والكاثود (Y) جهد أكسدته -0.34 $\\ce{V.W}$ جهد أكسدته 2.37 V أكبر من X. عند استبدال الكاثود بالقطب W يصبح W أنودًا و X كاثودًا فينعكس التيار وتزداد emf.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "استبدال الأنود بالقطب W"
+},
+{
+"k": "ب",
+"t": "استبدال الأنود بالقطب Z"
+},
+{
+"k": "ج",
+"t": "استبدال الكاثود بالقطب W"
+},
+{
+"k": "د",
+"t": "استبدال الكاثود بالقطب E"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0099",
+"question": "الجدول التالي يوضح الجهود الكهربية القياسية لأربعة عناصر :A²⁺ + 2e⁻ → A E° = –2.71 $\\ce{VB}$ → $\\ce{B^{2+}}$ + 2e⁻ E° = +0.40 $\\ce{VC^{2+}}$ + 2e⁻ → C E° = +0.80 VD → D²⁺ + 2e⁻ E° = –1.20 V أي مما يُعبر عن عدد الخلايا الجلفانية التي يمكن تكوينها من هذه العناصر، وأعلى قيمة emf يمكن الحصول عليها ؟ (استرشادي ٢٠٢٦)",
+"explanation": "أي عنصرين يكونان خلية : عدد الخلايا = 4×3÷2 = 6 خلايا. أعلى emf بين أكبر جهد أكسدة (A = +2.71 V) وأقل جهد أكسدة (D = -1.20 V).emf = 2.71 + 1.20 = 3.91 V",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "4 خلايا ، emf = 3.91 V"
+},
+{
+"k": "ب",
+"t": "6 خلايا ، emf = 3.91 V"
+},
+{
+"k": "ج",
+"t": "6 خلايا ، emf = 3.11 V"
+},
+{
+"k": "د",
+"t": "12 خلية ، emf = 3.51 V"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0100",
+"question": "التفاعل الآتي يحدث في خلية كهربية :2M(s) + $\\ce{3Zn^{2+}(aq)}$ → 2M³⁺(aq) + $\\ce{3Zn(s)}$ ، E°_cell = +1 V إذا علمت أن : $\\ce{Zn^{2+}(aq)}$ → Zn(s) E° = –0.76 V أي مما يُعبر عن نوع القطب (M) وجهد تأكسده وكذلك نوع الخلية ؟ (استرشادي ٢٠٢٦)",
+"explanation": "emf = جهد أكسدة M + جهد اختزال $\\ce{Zn^{2+}1}$ = جهد أكسدة M + (-0.76)جهد أكسدة M = +1.76 VM أنود والخلية جلفانية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "القطب (M) أنود وجهد تأكسده = +1.76 والخلية جلفانية."
+},
+{
+"k": "ب",
+"t": "القطب (M) أنود وجهد تأكسده = +0.24 والخلية إلكتروليتية."
+},
+{
+"k": "ج",
+"t": "القطب (M) كاثود وجهد تأكسده = –0.24 والخلية إلكتروليتية."
+},
+{
+"k": "د",
+"t": "القطب (M) كاثود وجهد تأكسده = –1.76 والخلية جلفانية."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0101",
+"question": "من جهود الأقطاب المقابلة :X²⁺ + 2e⁻ → X E° = –0.41 $\\ce{VY}$ → $\\ce{Y^{2+}}$ + 2e⁻ E° = –0.23 V أي الاختيارات التالية يمثل التفاعل : X + $\\ce{Y^{2+}}$ → X²⁺ + Y ؟ (دور أول ٢٠٢٥)",
+"explanation": "جهد أكسدة X = +0.41 V و جهد اختزال $\\ce{Y^{2+}}$ = +0.23 Vemf = 0.41 + 0.23 = +0.64 V تلقائي.X يتأكسد فتقل كتلة القطب (X).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "غير تلقائي، وكتلة القطب (X) تقل."
+},
+{
+"k": "ب",
+"t": "غير تلقائي، وكتلة القطب (Y) تقل."
+},
+{
+"k": "ج",
+"t": "تلقائي، وكتلة القطب (X) تقل."
+},
+{
+"k": "د",
+"t": "تلقائي، وكتلة القطب (Y) تقل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0102",
+"question": "الجدول التالي يوضح جهود بعض العناصر :X → X²⁺ E° = $\\ce{0.76W}$ → $\\ce{W^{2+}}$ E° = 2.37Z²⁺ → Z E° = 0.23 عند استخدام قطبين مما سبق لتكوين خلية قيمة emf لها 1.61 V ، أي الاختيارات التالية يُعبر عن التغير الحادث عند استبدال كاثود هذه الخلية بالقطب الثالث ؟ (دور أول ٢٠٢٥)",
+"explanation": "emf = جهد أكسدة W - جهد أكسدة X = 2.37 - 0.76 = 1.61 V عند استبدال الكاثود X بالقطب Z (جهد اختزاله +0.23 V) :emf = 2.37 + 0.23 = 2.6 V تزداد ولا يتغير اتجاه التيار.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد قيمة emf ويظل اتجاه التيار كما هو."
+},
+{
+"k": "ب",
+"t": "تقل قيمة emf ويظل اتجاه التيار كما هو."
+},
+{
+"k": "ج",
+"t": "تزداد قيمة emf وينعكس اتجاه التيار."
+},
+{
+"k": "د",
+"t": "تقل قيمة emf وينعكس اتجاه التيار."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0103",
+"question": "التفاعل التالي يُمثل خلية كهروكيميائية : X²⁺(aq) + $\\ce{2Y(s)}$ → X(s) + $\\ce{2Y^{+}(aq)}$ إذا كان :X²⁺(aq) → X(s) E° = –0.56 $\\ce{VY^{+}(aq)}$ → Y(s) E° = +0.23 V فأي مما يلي يمثل نوع الخلية وقيمة القوة الدافعة الكهربية (emf) لها ؟ (دور أول ٢٠٢٥)",
+"explanation": "emf = جهد اختزال X²⁺ - جهد اختزال $\\ce{Y^{+}}$ = -0.56 - 0.23 = -0.79 Vemf سالبة فالخلية إلكتروليتية (تحليلية).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "جلفانية ، emf = +0.23 V"
+},
+{
+"k": "ب",
+"t": "جلفانية ، emf = +0.79 V"
+},
+{
+"k": "ج",
+"t": "تحليلية ، emf = –0.23 V"
+},
+{
+"k": "د",
+"t": "تحليلية ، emf = –0.79 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0104",
+"question": "من الجهود القياسية المقابلة :X²⁺ + 2e⁻ → X E° = –0.402 $\\ce{VY}$ → $\\ce{Y^{2+}}$ + 2e⁻ E° = –0.23 V أي الاختيارات التالية يمثل التفاعل التالي ؟ Y + X²⁺ → $\\ce{Y^{2+}}$ + X (دور ثان ٢٠٢٤)",
+"explanation": "emf = -0.23 - 0.402 = -0.632 Vemf سالبة فالتفاعل غير تلقائي.Y يتأكسد فهو الأنود.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "غير تلقائي، وكتلة (X) تقل."
+},
+{
+"k": "ب",
+"t": "غير تلقائي، والقطب (Y) هو الأنود."
+},
+{
+"k": "ج",
+"t": "تلقائي، والقطب (Y) هو الأنود."
+},
+{
+"k": "د",
+"t": "تلقائي، وكتلة (X) تقل."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0105",
+"question": "الجدول التالي يوضح جهود بعض الفلزات :Al : –1.67 V ، Ag : 0.8 V ، Zn : –0.76 V ، Cu : 0.34 V ، Fe : –0.409 V عند وضع كتل متساوية من قطع الحديد في عدة محاليل متساوية التركيز من كل من كبريتات النحاس وكبريتات الألومنيوم وكبريتات الخارصين ونترات الفضة، أي الاختيارات التالية صحيح بالنسبة لتآكل قطع الحديد في هذه المحاليل ؟ (دور ثان ٢٠٢٤)",
+"explanation": "أيونات $\\ce{Ag^{+}}$ جهد اختزالها 0.8 V أكبر من $\\ce{Cu^{2+}}$ 0.34 $\\ce{V.Fe}$ يتأكل في نترات الفضة أسرع من كبريتات النحاس. أيونات $\\ce{Zn^{2+}}$ و $\\ce{Al^{3+}}$ لا تتأكل الحديد.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "في كبريتات الخارصين أبطأ من كبريتات الألومنيوم."
+},
+{
+"k": "ب",
+"t": "في كبريتات النحاس أسرع من نترات الفضة."
+},
+{
+"k": "ج",
+"t": "في نترات الفضة أسرع من كبريتات النحاس."
+},
+{
+"k": "د",
+"t": "في كبريتات الألومنيوم أبطأ من كبريتات الخارصين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0106",
+"question": "عند وضع شريط من الماغنسيوم في محلول نترات الفضة يحدث التفاعل الآتي :$\\ce{Mg(s) + 2 AgNO3(aq) -> Mg(NO3)2(aq) + 2 Ag(s)}$ أي الاختيارات الآتية يُعبر تعبيرًا صحيحًا عما حدث ؟ (تجريبي / يونيو ٢٠٢١)",
+"explanation": "Mg أنشط من Ag فيتأكسد Mg وتختزل أيونات $\\ce{Ag^{+}}$.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكسدة الماغنسيوم واختزال أيونات الفضة."
+},
+{
+"k": "ب",
+"t": "أكسدة الماغنسيوم وأكسدة الفضة."
+},
+{
+"k": "ج",
+"t": "اختزال الماغنسيوم وأكسدة الفضة."
+},
+{
+"k": "د",
+"t": "اختزال الماغنسيوم واختزال أيونات الفضة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0107",
+"question": "عند إضافة محلول ثاني كرومات البوتاسيوم المحمض بحمض الكبريتيك إلى محلول كبريتات الحديد $\\ce{(II)}$ ، فإن المعادلة الصحيحة المعبرة عن تفاعل الأكسدة والاختزال الحادث هي .......... (دور ثان ٢٠٢٢)",
+"explanation": "$\\ce{Cr2O7^{2-}}$ تحمل شحنة 2- و $\\ce{Fe^{2+}}$ يفقد إلكترونًا واحدًا بينما $\\ce{Cr2O7^{2-}}$ يكتسب 6 إلكترونات.$\\ce{6 Fe^{2+} + Cr2O7^{2-} + 14 H^{+} -> 6 Fe^{3+} + 2 Cr^{3+} + 7 H2O}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Fe^{2+}(aq) + Cr2O7^{2-}(aq) + 14 H^{+}(aq) -> Fe^{3+}(aq) + 2 Cr^{3+}(aq) + 7 H2O(l)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{6 Fe^{2+}(aq) + Cr2O7^{-}(aq) + 14 H^{+}(aq) -> 6 Fe^{3+}(aq) + 2 Cr^{3+}(aq) + 7 H2O(l)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe^{2+}(aq) + Cr2O7^{-}(aq) + 14 H^{+}(aq) -> Fe^{3+}(aq) + 2 Cr^{3+}(aq) + 7 H2O(l)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{6 Fe^{2+}(aq) + Cr2O7^{2-}(aq) + 14 H^{+}(aq) -> 6 Fe^{3+}(aq) + 2 Cr^{3+}(aq) + 7 H2O(l)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0108",
+"question": "من الخلية التي أمامك، أي مما يلي يُعد صحيحًا ؟ (دور أول ٢٠٢١)",
+"explanation": "الإلكترونات تغادر القطب (A) فهو الأنود وتتأكسد ذراته. الخلية جلفانية ويزداد تركيز محلول (A).",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الخلية جلفانية ويزداد تركيز محلول (A)."
+},
+{
+"k": "ب",
+"t": "الخلية جلفانية ويزداد تركيز محلول (B)."
+},
+{
+"k": "ج",
+"t": "الخلية إلكتروليتية ويقل تركيز محلول (A)."
+},
+{
+"k": "د",
+"t": "الخلية إلكتروليتية ويقل تركيز محلول (B)."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/galvanic_cells/27.png",
+"figures": [
+"figs/ch/galvanic_cells/27.png"
+]
+},
+{
+"id": "CH-L12-0109",
+"question": "التفاعل المقابل يحدث في خلية كهروكيميائية : $\\ce{Sn(s) + 2 Ag^{+}(aq) -> Sn^{2+}(aq) + 2 Ag(s)}$ فإن التفاعل يمثل .......... (دور ثان ٢٠٢٢)",
+"explanation": "Sn تفقد إلكترونات وتنتقل إلى $\\ce{Ag^{+}}$ تلقائيًا. الخلية جلفانية.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "خلية جلفانية، تنتقل الإلكترونات من Ag إلى Sn"
+},
+{
+"k": "ب",
+"t": "خلية إلكتروليتية، تنتقل الإلكترونات من $\\ce{Sn^{2+}}$ إلى Ag"
+},
+{
+"k": "ج",
+"t": "خلية إلكتروليتية، تنتقل الإلكترونات من $\\ce{Ag^{+}}$ إلى Sn"
+},
+{
+"k": "د",
+"t": "خلية جلفانية، تنتقل الإلكترونات من Sn إلى $\\ce{Ag^{+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0110",
+"question": "أي التغيرات الآتية يُزيد من زمن استمرار عمل الخلية الجلفانية المكونة من نصفي خليتي الفضة والنيكل ؟ (تجريبي / مارس ٢٠٢٣)",
+"explanation": "الخلية تتوقف باستهلاك أيونات $\\ce{Ag^{+}}$ في الكاثود. زيادة تركيزها تزيد من زمن استمرار عمل الخلية.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "زيادة تركيز أيونات الفضة في نصف خلية الكاثود."
+},
+{
+"k": "ب",
+"t": "نقص تركيز أيونات النيكل في نصف خلية الأنود."
+},
+{
+"k": "ج",
+"t": "نقص كتلة الأنود."
+},
+{
+"k": "د",
+"t": "زيادة كتلة الكاثود."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0111",
+"question": "في الخلية الجلفانية المعبرة عن التفاعل الحادث فيها بالمعادلة الأيونية : $\\ce{Zn(s) + Pb^{2+}(aq) -> Zn^{2+}(aq) + Pb(s)}$ عند إضافة قطرات من $\\ce{HCl(aq)}$ إلى كل من نصفي الخلية، فأي مما يلي يُعد صحيحًا ؟ (دور أول ٢٠٢٣)",
+"explanation": "$\\ce{HCl}$ يضيف أيونات $\\ce{Cl^{-}}$ التي ترسب $\\ce{Pb^{2+}}$ على صورة $\\ce{PbCl2}$. يقل $\\ce{[Pb^{2+}]}$ فتقل emf ويقل زمن استهلاك البطارية.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز أيونات $\\ce{Pb^{2+}(aq)}$"
+},
+{
+"k": "ب",
+"t": "تزداد قيمة emf للخلية."
+},
+{
+"k": "ج",
+"t": "يقل زمن استهلاك البطارية."
+},
+{
+"k": "د",
+"t": "يقل تركيز أيونات $\\ce{Zn^{2+}(aq)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0112",
+"question": "عند وضع فلز (X) في محلول الملح $\\ce{YCl2}$ تغير تركيز الكاتيونات $\\ce{Y^{2+}}$ من 0.1 M إلى 0.01 M ، فأي مما يلي يوجد في المحلول ؟ (دور أول ٢٠٢٢)",
+"explanation": "(X) يحل محل $\\ce{Y^{2+}}$ فيقل $\\ce{[Y^{2+}]}$ من 0.1 إلى 0.01 M دون أن تنعدم. المحلول يحتوي على $\\ce{Cl^{-}}$ و $\\ce{Y^{2+}}$ و X²⁺.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أيونات $\\ce{Cl^{-}}$ ، $\\ce{Y^{2+}}$ ، X²⁺"
+},
+{
+"k": "ب",
+"t": "أيونات $\\ce{Cl^{-}}$ ، X²⁺ فقط."
+},
+{
+"k": "ج",
+"t": "أيونات $\\ce{Cl^{-}}$ ، $\\ce{Y^{2+}}$ ويترسب (X) في قاع الإناء."
+},
+{
+"k": "د",
+"t": "أيونات $\\ce{Cl^{-}}$ ويترسب (X) ، (Y) في قاع الإناء."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0113",
+"question": "ثلاثة أعمدة لعناصر مختلفة (A ، B ، C) وضعت في حمض $\\ce{HCl}$ مخفف، فتفاعل (A ، B) ولم يتفاعل العنصر (C) وعند وضع العنصر (A) في محلول يحتوي على أيونات العنصر (B) حدث له تآكل، فإن ترتيب هذه العناصر من حيث جهود أكسدتها هي .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "A يتفاعل مع $\\ce{HCl}$ و B يتفاعل مع $\\ce{HCl}$ ، C لا يتفاعل : C أقلها نشاطًا.A يتآكل في أيونات B : A أنشط من B.A > B > C",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "A > B > C"
+},
+{
+"k": "ب",
+"t": "B > A > C"
+},
+{
+"k": "ج",
+"t": "C > B > A"
+},
+{
+"k": "د",
+"t": "A > C > B"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0114",
+"question": "عند وضع ساق من عنصر (A) في محلول لأيونات العنصر (B)، فإذا علمت أن تكافؤ العنصر (A) ثنائي وتكافؤ العنصر (B) أحادي، فأي مما يلي صحيح ؟ (دور أول ٢٠٢١)",
+"explanation": "A²⁺ + $\\ce{2B^{+}}$ : A + $\\ce{2B^{+}}$ → A²⁺ + $\\ce{2B}$ كل مول A يعطي 2 مول B. مولات A الذائبة نصف مولات B المترسبة.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد مولات (A) الذائبة ضعف عدد مولات (B) المترسبة."
+},
+{
+"k": "ب",
+"t": "عدد مولات (A) الذائبة نصف عدد مولات (B) المترسبة."
+},
+{
+"k": "ج",
+"t": "عدد مولات (A) الذائبة تساوي عدد مولات (B) المترسبة."
+},
+{
+"k": "د",
+"t": "عدد مولات (A) الذائبة ثلاثة أمثال عدد مولات (B) المترسبة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0115",
+"question": "أضيفت قطعة من الخارصين إلى حمض الكبريتيك المخفف ثم أُمرّ الغاز الناتج في أربعة محاليل مختلفة مع توافر الشروط اللازمة. أي العمليات الآتية يمكن حدوثها ؟ (تجريبي / مارس ٢٠٢٣)",
+"explanation": "غاز الهيدروجين عامل مختزل : يزيد عدد التأكسد. التفاعل الوحيد الذي فيه اختزال : X₂(SO₄)₃ → XSO₄",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{YSO4 -> Y2(SO4)3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{WCl -> WCl2}$"
+},
+{
+"k": "ج",
+"t": "X₂(SO₄)₃ → XSO₄"
+},
+{
+"k": "د",
+"t": "ZCl₂ → ZCl₃"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0116",
+"question": "في التفاعل المقابل : $\\ce{MnO2(s) + 4 HCl(aq) -> MnCl2(aq) + 2 H2O(l) + Cl2(g)}$ فإن التغيرات الحادثة هي .......... (دور ثان ٢٠٢١)",
+"explanation": "Mn يتغير من +4 إلى +2 (اختزال $\\ce{).Cl^{-}}$ يتأكسد إلى $\\ce{Cl2}$.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Mn^{4+} -> Mn^{2+}}$ ، $\\ce{Cl2 -> 2 Cl^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Mn^{4+} -> Mn^{2+}}$ ، $\\ce{2 Cl^{-} -> Cl2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mn^{2+} -> Mn^{4+}}$ ، $\\ce{2 Cl^{-} -> Cl2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Mn^{2+} -> Mn^{4+}}$ ، $\\ce{Cl2 -> 2 Cl^{-}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0117",
+"question": "إذا علمت أن العنصر (X) ثنائي التكافؤ يسبق العنصر (Y) أحادي التكافؤ في متسلسلة الجهود الكهربية، فإن التفاعل الكلي الحادث في الخلية الجلفانية المكونة منهما هو .......... (دور أول ٢٠٢٢)",
+"explanation": "X يسبق Y في السلسلة فهو الأنود ويتأكسد إلى X²⁺.X + $\\ce{2Y^{+}}$ → X²⁺ + $\\ce{2Y}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "X²⁺ + $\\ce{2Y^{+}}$ → X + $\\ce{2Y}$"
+},
+{
+"k": "ب",
+"t": "X + $\\ce{2Y^{+}}$ → X²⁺ + $\\ce{2Y}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2Y}$ + X²⁺ → $\\ce{2Y^{+}}$ + X"
+},
+{
+"k": "د",
+"t": "$\\ce{2Y}$ + X → $\\ce{2Y^{+}}$ + X²⁺"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0118",
+"question": "خلية جلفانية مكونة من قطبي الكروم والبلاتين، فإذا كان جهد الاختزال القياسي لكل منهما :$\\ce{Cr^{3+}(aq)}$ + 3e⁻ → Cr(s) E° = –0.727 $\\ce{VPt^{2+}(aq)}$ + 2e⁻ → Pt(s) E° = +1.2 V فإن التفاعل الكلي الحادث في الخلية هو .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "جهد اختزال $\\ce{Cr^{3+}}$ أقل من $\\ce{Pt^{2+}}$ فالكروم هو الأنود.$\\ce{2 Cr + 3 Pt^{2+} -> 2 Cr^{3+} + 3 Pt}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{3 Pt^{2+}(aq) + 2 Cr^{3+}(aq) -> 3 Pt(s) + 2 Cr(s)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Pt^{2+}(aq) + 2 Cr(s) -> Pt(s) + 2 Cr^{3+}(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cr(s) + Pt^{2+}(aq) -> Cr^{3+}(aq) + Pt(s)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2 Cr(s) + 3 Pt^{2+}(aq) -> 2 Cr^{3+}(aq) + 3 Pt(s)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0119",
+"question": "إذا علمت أن جهود العناصر :$\\ce{K^{+}}$ → K E° = –2.92 $\\ce{VCu^{2+}}$ → Cu E° = 0.34 V فإن التفاعل الكلي للخلية الجلفانية المكونة من القطبين هو .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "K أنشط كثيرًا من Cu فيتأكسد K ويختزل $\\ce{Cu^{2+}.2K + Cu^{2+} -> 2 K^{+} + Cu}$",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{2 K(s) + Cu^{2+}(aq) -> 2 K^{+}(aq) + Cu(s)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cu(s) + 2 K(s) -> Cu^{2+}(aq) + 2 K^{+}(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cu^{2+}(aq) + 2 K^{+}(aq) -> Cu(s) + 2 K(s)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{K^{+}(aq) + Cu(s) -> K(s) + Cu^{2+}(aq)}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0120",
+"question": "من الجهود القياسية لنصفي الخلية المقابلتين :Al → $\\ce{Al^{3+}}$ + 3e⁻ E° = 1.67 $\\ce{VCu^{2+}}$ + 2e⁻ → Cu E° = 0.34 V ما التفاعل الحادث في الخلية الجلفانية المكونة منهما ؟ (دور ثان ٢٠٢١)",
+"explanation": "Al جهد أكسدته +1.67 V فهو الأنود.$\\ce{2 Al + 3 Cu^{2+} -> 2 Al^{3+} + 3 Cu}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Al + Cu^{2+} -> Al^{3+} + Cu}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{3 Cu + 2 Al^{3+} -> 3 Cu^{2+} + 2 Al}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2 Al + 3 Cu^{2+} -> 2 Al^{3+} + 3 Cu}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cu^{2+} + Al^{3+} -> Cu + Al}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0121",
+"question": "الشكلان التاليان يمثلان خليتين جلفانيتين : إذا علمت أن كلًا من (A) ، (B) ثنائي التكافؤ ، (C) ثلاثي التكافؤ، فإن التفاعل الكلي للخلية الجلفانية المكونة من العنصرين (A) ، (C) هو .......... (دور أول ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{2C(s)}$ + 3A²⁺(aq) → $\\ce{2C^{3+}(aq)}$ + 3A(s)"
+},
+{
+"k": "ب",
+"t": "3A(s) + $\\ce{2C^{3+}(aq)}$ → 3A²⁺(aq) + $\\ce{2C(s)}$"
+},
+{
+"k": "ج",
+"t": "2A(s) + $\\ce{3C^{2+}(aq)}$ → 2A³⁺(aq) + $\\ce{3C(s)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{3C(s)}$ + 2A³⁺(aq) → $\\ce{3C^{2+}(aq)}$ + 2A(s)"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/galvanic_cells/28.png",
+"figures": [
+"figs/ch/galvanic_cells/28.png"
+]
+},
+{
+"id": "CH-L12-0122",
+"question": "• جهد خلية مكونة من عنصر (X) وقطب الهيدروجين القياسي = 0.280 V• جهد خلية مكونة من عنصر (X) وعنصر (Y) = 2.095 V عند وضع عنصر (Y) في محلول العنصر (X) لا يحدث تفاعل. فإن جهد الخلية المكونة من عنصر (Y) وقطب الهيدروجين القياسي يساوي .......... (دور أول ٢٠٢٣)",
+"explanation": "X يحل محل هيدروجين الحمض : جهد أكسدة X = +0.280 $\\ce{VY}$ لا يحل محل X فجهد أكسدة Y = 0.28 - 2.095 = -1.815 Vemf (Y ، $\\ce{H2)}$ = 0 - (-1.815) = 1.815 V",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "–2.375 V"
+},
+{
+"k": "ب",
+"t": "2.375 V"
+},
+{
+"k": "ج",
+"t": "1.815 V"
+},
+{
+"k": "د",
+"t": "–1.815 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0123",
+"question": "أي مما يلي يُعبر عن تفاعل الخلية الجلفانية المكونة من قطبي الفضة والمنجنيز والعامل المختزل فيها ؟ (دور ثان ٢٠٢٣)",
+"explanation": "Mn أنشط من Ag فهو الأنود.$\\ce{Mn + 2 Ag^{+} -> Mn^{2+} + 2 Ag}$ العامل المختزل هو Mn.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Mn(s) + 2 Ag^{+}(aq) -> Mn^{2+}(aq) + 2 Ag(s)}$ ، العامل المختزل هو Mn"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ag(s) + Mn^{2+}(aq) -> Ag^{+}(aq) + Mn(s)}$ ، العامل المختزل هو Ag"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mn^{2+}(aq) + Ag^{+}(aq) -> Mn(s) + Ag(s)}$ ، العامل المختزل هو Mn"
+},
+{
+"k": "د",
+"t": "$\\ce{2 Ag^{+}(aq) + Mn(s) -> 2 Ag(s) + Mn^{2+}(aq)}$ ، العامل المختزل هو Ag"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0124",
+"question": "الجهود القياسية لنصفي الخلية المقابلين :Fe(s) → $\\ce{Fe^{2+}(aq)}$ + 2e⁻ E° = +0.409 $\\ce{VNi^{2+}(aq)}$ + 2e⁻ → Ni(s) E° = –0.23 V ما قيمة emf للخلية الجلفانية المكونة منهما ؟ (دور أول ٢٠٢١)",
+"explanation": "emf = 0.409 + (-0.23) = 0.179 V",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.639 V"
+},
+{
+"k": "ب",
+"t": "0.936 V"
+},
+{
+"k": "ج",
+"t": "0.396 V"
+},
+{
+"k": "د",
+"t": "0.179 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0125",
+"question": "في الخلية الجلفانية التي قطباها النيكل والكادميوم، إذا علمت أن :Cd(s) → $\\ce{Cd^{2+}(aq)}$ + 2e⁻ E° = +0.402 $\\ce{VNi^{2+}(aq)}$ + 2e⁻ → Ni(s) E° = –0.23 V فإن قيمة emf للخلية تكون .......... (تجريبي / يونيو ٢٠٢١)",
+"explanation": "emf = 0.402 + (-0.23) = 0.172 V",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / يونيو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.172 V"
+},
+{
+"k": "ب",
+"t": "–0.632 V"
+},
+{
+"k": "ج",
+"t": "0.632 V"
+},
+{
+"k": "د",
+"t": "–0.172 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0126",
+"question": "خلية مكونة من العنصرين (X) ، (Y) لها emf تساوي 0.94 V ، إذا علمت أن جهد التأكسد القياسي للعنصر (X) هو 0.136 V والإلكترونات تنتقل من (X) إلى (Y) عبر السلك، فإن جهد التأكسد للعنصر (Y) يساوي .......... (دور أول ٢٠٢٢)",
+"explanation": "الإلكترونات تنتقل من X إلى Y : X أنود.emf = جهد أكسدة X - جهد أكسدة $\\ce{Y0.94}$ = 0.136 - جهد أكسدة Y جهد أكسدة Y = -0.8 V",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "+0.8 V"
+},
+{
+"k": "ب",
+"t": "+1.076 V"
+},
+{
+"k": "ج",
+"t": "–0.8 V"
+},
+{
+"k": "د",
+"t": "–1.076 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0127",
+"question": "خلية جلفانية أقطابها من القصدير والفضة، إذا علمت أن جهد الاختزال القياسي للقصدير = –0.136 V وللفضة = +0.8 V ، فأي مما يلي يُعبر عن تفاعل الاختزال التلقائي في الخلية ؟ (دور أول ٢٠٢٢)",
+"explanation": "جهد اختزال الفضة +0.8 V أكبر من القصدير (-0.136 V). الفضة هي الكاثود فيحدث اختزال $\\ce{Ag^{+}}$ بجهد +0.8 V.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{2Ag^{+}(aq)}$ + 2e⁻ → $\\ce{2Ag(s)}$ E° = +0.8 V"
+},
+{
+"k": "ب",
+"t": "$\\ce{2Ag(s)}$ → $\\ce{2Ag^{+}(aq)}$ + 2e⁻ E° = –1.6 V"
+},
+{
+"k": "ج",
+"t": "$\\ce{2Ag^{+}(aq)}$ + 2e⁻ → $\\ce{2Ag(s)}$ E° = –0.8 V"
+},
+{
+"k": "د",
+"t": "$\\ce{2Ag(s)}$ → $\\ce{2Ag^{+}(aq)}$ + 2e⁻ E° = +1.6 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0128",
+"question": "إذا علمت أن :A → A²⁺ + 2e⁻ E° = 0.409 $\\ce{VB}$ → $\\ce{B^{+}}$ + e⁻ E° = –0.800 V فإذا تكونت خلية جلفانية من العنصرين (A) ، (B). فأي مما يلي يُعد صحيحًا ؟ (دور أول ٢٠٢١)",
+"explanation": "A : جهد أكسدة 0.409 V و B : جهد أكسدة -0.8 V فالأنود A.emf = 0.409 + 0.8 = 1.209 V",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تفاعل الأنود : A → A²⁺ ، تفاعل الكاثود : $\\ce{2 B^{+} -> 2 B}$ ، E_cell = 1.209 V"
+},
+{
+"k": "ب",
+"t": "تفاعل الأنود : $\\ce{2 B^{+} -> 2 B}$ ، تفاعل الكاثود : A → A²⁺ ، E_cell = 1.4 V"
+},
+{
+"k": "ج",
+"t": "تفاعل الأنود : $\\ce{B^{+} -> B}$ ، تفاعل الكاثود : 2A → 2A²⁺ ، E_cell = 0.896 V"
+},
+{
+"k": "د",
+"t": "تفاعل الأنود : 2A → 2A²⁺ ، تفاعل الكاثود : $\\ce{B^{+} -> B}$ ، E_cell = 0.879 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0129",
+"question": "جهد التأكسد القياسي (فولت) لأربعة عناصر : (A) : +2.711 ، (B) : +0.28 ، (C) : –1.2 ، (D) : –2.87 الجدول السابق يمثل جهد التأكسد القياسي لأربعة عناصر (A) ، (B) ، (C) ، (D) ، فإنه يمكن الحصول على أعلى ق. د. ك لخلية جلفانية من .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "أعلى ق. د. ك من أكبر جهد أكسدة (A = +2.711 V) أنودًا. وأقل جهد أكسدة (D = -2.87 V) كاثودًا.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(B) أنود ، (D) كاثود."
+},
+{
+"k": "ب",
+"t": "(A) أنود ، (D) كاثود."
+},
+{
+"k": "ج",
+"t": "(D) أنود ، (C) كاثود."
+},
+{
+"k": "د",
+"t": "(A) كاثود ، (D) أنود."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0130",
+"question": "أي مما يلي يُعبر عن خلية جلفانية قطبيها من الكروم (Cr) ، الذهب (Au) ، إذا كان جهد أكسدة الكروم (+0.74 V) ، وجهد اختزال الذهب (+1.42 V) ؟ (دور ثان ٢٠٢٢)",
+"explanation": "Cr أنود (جهد أكسدته +0.74 V) و Au كاثود (جهد اختزاله +1.42 V).emf = 0.74 + 1.42 = 2.16 V",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأنود : $\\ce{Cr(s) -> Cr^{3+}(aq) + 3 e^{-}}$ ، الكاثود : $\\ce{Au^{3+}(aq) + 3 e^{-} -> Au(s)}$ ، E_cell = 2.16 V"
+},
+{
+"k": "ب",
+"t": "الأنود : $\\ce{Au^{3+}(aq) + 3 e^{-} -> Au(s)}$ ، الكاثود : $\\ce{Cr(s) -> Cr^{3+}(aq) + 3 e^{-}}$ ، E_cell = 0.68 V"
+},
+{
+"k": "ج",
+"t": "الأنود : $\\ce{Cr^{3+}(aq) + 3 e^{-} -> Cr(s)}$ ، الكاثود : $\\ce{Au(s) -> Au^{3+}(aq) + 3 e^{-}}$ ، E_cell = 2.16 V"
+},
+{
+"k": "د",
+"t": "الأنود : $\\ce{Au(s) -> Au^{3+}(aq) + 3 e^{-}}$ ، الكاثود : $\\ce{Cr^{3+}(aq) + 3 e^{-} -> Cr(s)}$ ، E_cell = 0.68 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0131",
+"question": "$\\ce{PbO2(s) + SO4^{2-}(aq) + 4 H^{+}(aq) + 2 Hg(l) + 2 Cl^{-}(aq) -> Hg2Cl2(s) + PbSO4(s) + 2 H2O(l)}$ علمًا بأن : $\\ce{(Pb^{2+}}$ / $\\ce{Pb^{4+}}$ = –1.69 V ، Hg / $\\ce{Hg^{+}}$ = –0.59 V)يعتبر التفاعل السابق .......... (تجريبي / مارس ٢٠٢٣)",
+"explanation": "جهد اختزال $\\ce{PbO2}$ يساوي +1.69 V وجهد أكسدة Hg = -0.59 V.emf = 1.69 + (-0.59) = +1.1 V تلقائي.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "غير تلقائي ، emf = –1.1 V"
+},
+{
+"k": "ب",
+"t": "تلقائي ، emf = 1.1 V"
+},
+{
+"k": "ج",
+"t": "غير تلقائي ، emf = –2.28 V"
+},
+{
+"k": "د",
+"t": "تلقائي ، emf = 2.28 V"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0132",
+"question": "من الجهود القياسية المقابلة :X²⁺ + 2e⁻ → X E° = 1.5 $\\ce{VY}$ → $\\ce{Y^{+}}$ + e⁻ E° = 0.75 VZ → Z²⁺ + 2e⁻ E° = 2.32 $\\ce{VW^{3+}}$ + 3e⁻ → W E° = 1.4 V أي الاختيارات التالية صحيح ؟ (دور أول ٢٠٢٤)",
+"explanation": "Z + X²⁺ → Z²⁺ + Xemf = 2.32 + 1.5 = +3.82 V الخلية جلفانية.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل : (X²⁺ + $\\ce{2Y}$ → X + $\\ce{2Y^{+})}$ يعبر عن خلية جلفانية و emf = (+0.75 V)."
+},
+{
+"k": "ب",
+"t": "التفاعل : (3Z + $\\ce{2W^{3+}}$ → 3Z²⁺ + $\\ce{2W)}$ يعبر عن خلية تحليلية و emf = (–3.44 V)."
+},
+{
+"k": "ج",
+"t": "التفاعل : (Z + X²⁺ → Z²⁺ + X) يعبر عن خلية جلفانية و emf = (+3.82 V)."
+},
+{
+"k": "د",
+"t": "التفاعل : $\\ce{(3Y}$ + $\\ce{W^{3+}}$ → $\\ce{3Y^{+}}$ + W) يعبر عن خلية تحليلية و emf = (–2.15 V)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0133",
+"question": "التفاعل الآتي يحدث في إحدى الخلايا الكهروكيميائية : $\\ce{Ni(s) + Fe^{2+}(aq) -> Ni^{2+}(aq) + Fe(s)}$ إذا علمت أن (جهد أكسدة Ni = +0.23 V ، جهد أكسدة Fe = +0.4 V) ، أي مما يلي صحيح ؟ (دور ثان ٢٠٢٣)",
+"explanation": "emf = جهد أكسدة Ni + جهد اختزال $\\ce{Fe^{2+}}$ جهد اختزال $\\ce{Fe^{2+}}$ = -0.4 Vemf = 0.23 - 0.4 = -0.17 V التفاعل غير تلقائي.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "التفاعل تلقائي ، emf = –0.17 V"
+},
+{
+"k": "ب",
+"t": "التفاعل تلقائي ، emf = +0.17 V"
+},
+{
+"k": "ج",
+"t": "التفاعل غير تلقائي ، emf = –0.17 V"
+},
+{
+"k": "د",
+"t": "التفاعل غير تلقائي ، emf = +0.17 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0134",
+"question": "التفاعلات التالية تحدث في خلايا جلفانية في الظروف القياسية :X + $\\ce{Y^{2+}}$ → X²⁺ + Y emf = 0.351 $\\ce{VY}$ + Z²⁺ → $\\ce{Y^{2+}}$ + Z emf = 0.749 V من التفاعلات السابقة تكون قيمة emf للخلية Z + X²⁺ → Z²⁺ + X هي .......... (تجريبي / مارس ٢٠٢٣)",
+"explanation": "emf (X ، Z) تتحدد بجمع التفاعلين السابقين وعكس النتيجة.X + Z²⁺ → X²⁺ + Z : 0.351 + 0.749 = 1.1 V عكس التفاعل : -1.1 V",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "–1.1 V"
+},
+{
+"k": "ب",
+"t": "1.1 V"
+},
+{
+"k": "ج",
+"t": "0.398 V"
+},
+{
+"k": "د",
+"t": "–0.398 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0135",
+"question": "في خلية دانيال عند استبدال نصف خلية الخارصين بنصف خلية الفضة، أي مما يلي يُعتبر صحيحًا ؟ علمًا بأن جهود تأكسد كل من Ag ، Zn : [E°(Ag) = –0.8 V ، E°(Zn) = 0.76 V] (دور ثان ٢٠٢٢)",
+"explanation": "في خلية دانيال Zn أنود.Ag (جهد أكسدة -0.8 V) أقل من Cu (جهد أكسدة -0.34 V) فيصبح Cu أنودًا. ينعكس اتجاه التيار وتقل emf إلى 0.46 V.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تقل emf ولا يتغير اتجاه التيار."
+},
+{
+"k": "ب",
+"t": "تزداد emf ويتغير اتجاه التيار."
+},
+{
+"k": "ج",
+"t": "تقل emf ويتغير اتجاه التيار."
+},
+{
+"k": "د",
+"t": "تزداد emf ولا يتغير اتجاه التيار."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0136",
+"question": "بمعلومية الجهود القياسية المقابلة :X²⁺(aq) + 2e⁻ → X(s) E° = +0.34 $\\ce{VY^{2+}(aq)}$ + 2e⁻ → Y(s) E° = –0.76 VZ²⁺(aq) + 2e⁻ → Z(s) E° = –2.375 V إذا كان لديك خلية جلفانية أولية مكونة من قطبين (X) ، (Y) وتم استبدال نصف الخلية (X) بنصف الخلية (Z) في الظروف المناسبة، فأي الاختيارات الآتية صحيح ؟ (دور ثان ٢٠٢٣)",
+"explanation": "X : +0.34 V و Y : -0.76 V في الخلية الأصلية.Z أنشط من Y فيصبح Z أنودًا فينعكس اتجاه التيار.emf = 2.375 - 0.76 = 1.615 V أكبر من 1.1 V",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتغير اتجاه التيار الكهربي وتقل قيمة emf"
+},
+{
+"k": "ب",
+"t": "لا يتغير اتجاه التيار الكهربي وتقل قيمة emf"
+},
+{
+"k": "ج",
+"t": "يتغير اتجاه التيار الكهربي وتزداد قيمة emf"
+},
+{
+"k": "د",
+"t": "لا يتغير اتجاه التيار الكهربي وتزداد قيمة emf"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0137",
+"question": "من الشكل التالي إذا علمت أن (A) يختزل $\\ce{(B^{+})}$ : أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "(A) يتأكسد فهو الأنود: A → A³⁺ + 3e⁻ فتقل كتلته، وتنتقل الإلكترونات منه إلى الكاثود (B). المول من A يختزل 3 mol من $\\ce{B^{+}}$ ، فالمولات المختزلة ثلاثة أمثال المتأكسدة.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "عدد المولات المتأكسدة يساوي عدد المولات المختزلة."
+},
+{
+"k": "ب",
+"t": "تقل كتلة القطب (A)، تنتقل الإلكترونات إلى القطب (B)."
+},
+{
+"k": "ج",
+"t": "عدد المولات المتأكسدة يساوي ثلاثة أمثال عدد المولات المختزلة."
+},
+{
+"k": "د",
+"t": "تقل كتلة القطب (B)، تنتقل الإلكترونات إلى القطب (A)."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/galvanic_cells/29.png"
+}
+]
+}

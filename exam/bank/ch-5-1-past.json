@@ -1,0 +1,58 @@
+{
+"lesson": "5-1",
+"title": "مقدمة الكيمياء العضوية",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/",
+"questions": [
+{
+"id": "CH-L17-0038",
+"question": "أى مما يلى يُعبر عن عدد الأيزومرات الأليفاتية مفتوحة السلسلة ولا تتفاعل مع فلز الصوديوم للصيغة $\\ce{C4H10O}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الأيزومرات التى لا تتفاعل مع الصوديوم هى الإثيرات :$\\ce{CH3}$–O–$\\ce{CH2CH2CH3}$ ، $\\ce{CH3}$–O–$\\ce{CH(CH3)2}$ ، $\\ce{C2H5}$–O–$\\ce{C2H5}$ عددها 3",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، مسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "3"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "7"
+}
+],
+"answer": "أ"
+}
+]
+}

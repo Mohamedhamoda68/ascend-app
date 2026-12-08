@@ -32,6 +32,8 @@
   var MAXQ = 60;
   function diffOf(q) { var d = String((q && q.diff) || '').toLowerCase(); return (d === 'easy' || d === 'medium' || d === 'hard') ? d : 'other'; }
   function mkSets(qs) {
+    var ess = (qs || []).filter(function (q) { return q && q.type === 'essay'; });
+    qs = (qs || []).filter(function (q) { return !(q && q.type === 'essay'); });
     var by = {}; (qs || []).forEach(function (q) { var d = diffOf(q); (by[d] = by[d] || []).push(q); });
     var out = [];
     function chunk(arr) {
@@ -51,12 +53,16 @@
     DIFF.forEach(function (p) { var a = by[p[0]] || []; if (a.length >= 20) big.push([p[0], p[1], a]); else if (a.length) sm = sm.concat(a); });
     var oth = by.other || [];
     if (oth.length >= 20) big.push(['other', 'غير مصنف', oth]); else sm = sm.concat(oth);
-    var total = (qs || []).length;
-    if (total < 20) { push('all', 'امتحان الدرس', qs || []); return out; }
+    var total = (qs || []).length + ess.length;
+    if (total < 20) { push('all', 'امتحان الدرس', (qs || []).concat(ess)); return out; }
     if (sm.length >= 20) big.push(['mixed', 'متنوع', sm]);
     else if (sm.length && big.length) { big.sort(function (a, b) { return b[2].length - a[2].length; }); big[0][2] = big[0][2].concat(sm); }
     else if (sm.length) big.push(['mixed', 'متنوع', sm]);
     big.forEach(function (g) { push(g[0], g[1], g[2]); });
+    if (ess.length) {
+      if (!out.length) { push('all', 'امتحان الدرس', ess); }
+      else ess.forEach(function (q) { var t = out[0]; out.forEach(function (s) { if (s.qs.length < t.qs.length) t = s; }); t.qs.push(q); t.n = t.qs.length; });
+    }
     if (out.length === 1 && out[0].label === 'متنوع') out[0].label = 'امتحان الدرس';
     return out;
   }
@@ -200,6 +206,7 @@
     try { var p = ((q.source || {}).parts || [])[0] || {}; return num(p.label || ''); } catch (e) { return ''; }
   }
   function mapQ(q) {
+    if (q && q.type === 'essay') return { id: q.id, q: q.question || '', o: [], a: -1, why: q.answer_model || q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), essay: true };
     var img = (OPT && OPT[q.id]) || null;
     var opts = (q.options || []).map(function (o) { return (o && (o.t != null ? o.t : o)) || ''; });
     var a = (typeof q.answer === 'string' && LET[q.answer] != null) ? LET[q.answer] : (typeof q.answer === 'number' ? q.answer : -1);
@@ -260,6 +267,50 @@
   };
   var lessonTag = '';
   function LB(x) { x = String(x || ''); return x.indexOf('امتحان') === 0 ? x : 'امتحان ' + x; }
+  function nl2br(t) { return String(t || '').split('\n').map(function (x) { return MTH2(x); }).join('<br>'); }
+  var QMARK = /^(ما|أي|أى|عند|ادرس|حدد|رتب|قارن|اذكر|علل|فسر|توقع|أثبت|ماذا|اختر|أكمل|اكتب|بم|كيف|لماذا|استنتج|أوجد|احسب|بين|وضح|صنف|سمِّ|سمى)\b/;
+  function splitTail(txt) {
+    var m = txt.match(/^([\s\S]*?[.؟])\s+([\s\S]+)$/);
+    if (m && QMARK.test(m[2].trim()) && m[2].trim().length > 15) return [m[1].trim(), m[2].trim()];
+    return [txt, ''];
+  }
+  function tabHTML(rows) {
+    var h = '<table class="exqtab"><tbody>';
+    rows.forEach(function (r) {
+      if (r.length >= 2) h += '<tr><th>' + MTH2(r[0]) + '</th><td>' + MTH2(r[1]) + '</td></tr>';
+      else h += '<tr><td colspan="2">' + MTH2(r[0] || '') + '</td></tr>';
+    });
+    return h + '</tbody></table>';
+  }
+  function fmtQ(t) {
+    t = String(t || '');
+    if ((t.match(/•/g) || []).length >= 2) {
+      var parts = t.split(/\s*•\s*/), head = parts.shift();
+      var segs = parts.filter(function (x) { return x.trim(); });
+      if (segs.length >= 2) {
+        var rows = [], tail = '';
+        segs.forEach(function (r) { var i = r.indexOf(':'); rows.push(i > 0 ? [r.slice(0, i).trim(), r.slice(i + 1).trim()] : [r.trim()]); });
+        var last = rows[rows.length - 1];
+        if (last.length >= 2) { var sp = splitTail(last[1]); last[1] = sp[0]; tail = sp[1]; }
+        else if (last.length === 1) { var sp2 = splitTail(last[0]); last[0] = sp2[0]; tail = sp2[1]; }
+        return nl2br(head) + tabHTML(rows) + (tail ? '<div class="exqtail">' + MTH2(tail) + '</div>' : '');
+      }
+    }
+    var re = /([^:،•\n]{2,70}?)\s*:\s*((?:[\d\u0660-\u0669][^،•:\n]*?)(?:\s*،\s*[\d\u0660-\u0669][^،•:\n]*?)+)/g, ms = [], m;
+    while ((m = re.exec(t)) !== null) ms.push({ i: m.index, e: re.lastIndex, l: m[1].trim(), v: m[2].split(/\s*،\s*/).map(function (x) { return x.trim(); }) });
+    if (ms.length >= 2) {
+      var n = Math.min.apply(null, ms.map(function (x) { return x.v.length; }));
+      if (n >= 3) {
+        var rows2 = [ms.map(function (x) { return x.l; })];
+        for (var j = 0; j < n; j++) rows2.push(ms.map(function (x) { return x.v[j]; }));
+        var rest = t;
+        for (var k = ms.length - 1; k >= 0; k--) rest = rest.slice(0, ms[k].i) + rest.slice(ms[k].e);
+        rest = rest.replace(/\s{2,}/g, ' ').replace(/^[\s:،]+|[\s:،]+$/g, '');
+        return nl2br(rest) + tabHTML(rows2);
+      }
+    }
+    return nl2br(t);
+  }
 
   EXI.quiz = function () {
     var m = mainEl(); if (!m) return;
@@ -270,7 +321,8 @@
     if (q.diff === 'easy') tags += '<span class="exd e">سهل</span>';
     else if (q.diff === 'medium') tags += '<span class="exd m">متوسط</span>';
     else if (q.diff === 'hard') tags += '<span class="exd h">صعب</span>';
-    var opts = q.o.map(function (o, j) {
+    var isEssay = !!q.essay;
+    var opts = isEssay ? '<div class="exessay">سؤال مقالي: اكتب إجابتك في ورقة خارجية. الإجابة النموذجية هتظهر في ورقة النتيجة تحت «أسئلة مقالية — راجعها بنفسك».</div>' : q.o.map(function (o, j) {
       var cls = 'v2opt', mark = '';
       if (answered != null) {
         if (j === q.a) { cls += ' ok'; mark = '<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>'; }
@@ -280,17 +332,17 @@
       return '<button class="' + cls + '" ' + (answered != null ? 'disabled' : '') + ' onclick="EXI.answer(' + j + ')"><span class="rd">' + mark + '</span><span class="exl">' + L + '</span><span class="ext">' + optHTML(o) + '</span></button>';
     }).join('');
     var why = '';
-    if (answered != null) {
+    if (answered != null && !isEssay) {
       var ok = answered === q.a, corr = q.a >= 0 ? ('الإجابة الصحيحة: ' + q.o[q.a]) : '';
       why = '<div class="v2why"><h3 class="' + (ok ? '' : 'bad') + '">' + (ok ? 'برافو عليك!' : 'مش المرة دي') + '</h3><p>' + MTH2(q.why || corr) + '</p></div>';
     }
-    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + '" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
+    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + '" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
     var hint = (q.lo && q.fig) ? '<div class="exhint">اختر اللوحة الصحيحة من الشكل</div>' : '';
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
       '<div class="v2tags">' + tags + '</div>' +
-      '<div class="v2qt">' + MTH2(q.q) + '</div>' + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
-      '<button class="v2next" ' + (answered == null ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
+      '<div class="v2qt">' + fmtQ(q.q) + '</div>' + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
+      '<button class="v2next" ' + ((answered == null && !isEssay) ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
     window.scrollTo(0, 0);
   };
 
@@ -310,13 +362,13 @@
 
   EXI.result = function () {
     var m = mainEl(); if (!m) return;
-    var right = 0, wrongList = [], rightList = [];
-    Q.forEach(function (q, i) { if (ans[i] === q.a) { right++; rightList.push([i, q]); } else wrongList.push([i, q]); });
-    var pc = Q.length ? Math.round(100 * right / Q.length) : 0;
+    var right = 0, wrongList = [], rightList = [], essays = [], mcqN = 0;
+    Q.forEach(function (q, i) { if (q.essay) { essays.push([i, q]); return; } mcqN++; if (ans[i] === q.a) { right++; rightList.push([i, q]); } else wrongList.push([i, q]); });
+    var pc = mcqN ? Math.round(100 * right / mcqN) : 0;
     var rate = pc >= 85 ? 'ممتاز' : pc >= 70 ? 'كويس' : pc >= 50 ? 'محتاج مراجعة' : 'ابدأ من الشرح';
     var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' +
-      '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + Q.length + ' · ' + ESC(rate) + '</div>' +
-      '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (Q.length - right) + '</span></div></div>';
+      '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + mcqN + ' · ' + ESC(rate) + '</div>' +
+      '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + '</div></div>';
     function block(list, title) {
       if (!list.length) return '';
       return '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">' + title + '</div></div>' + list.map(function (it) {
@@ -328,6 +380,14 @@
     }
     html += block(wrongList, 'اللي غلط (' + wrongList.length + ')');
     html += block(rightList.slice(0, 10), 'اللي صح (' + rightList.length + ')' + (rightList.length > 10 ? ' · أول ١٠' : ''));
+    if (essays.length) {
+      html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">أسئلة مقالية — راجعها بنفسك</div></div>' + essays.map(function (it) {
+        var q = it[1];
+        var im = q.fig ? '<img class="exfig" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
+        return '<div class="v2rbody"><div class="v2rtitle">' + fmtQ(q.q) + '</div>' + im +
+          (q.why ? '<div class="mut" style="margin-top:6px"><b>الإجابة النموذجية: </b>' + MTH2(q.why) + '</div>' : '') + '</div>';
+      }).join('');
+    }
     var ch = (lessonNow || '1-1').split('-')[0];
     html += '<div class="row" style="gap:10px;margin:18px 0 8px;flex-wrap:wrap">' +
       '<button class="exbtn" onclick="st={s:\'ph\',pane:\'exam\',ch:' + ch + ',exl:\'' + ESC(lessonNow) + '\'};R()">كل امتحانات الدرس</button>' +

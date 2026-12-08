@@ -1,0 +1,1004 @@
+{
+"lesson": "5-10",
+"title": "الفينولات",
+"chapter": 5,
+"section": "past",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/",
+"questions": [
+{
+"id": "CH-L26-0035",
+"question": "(A) ، (B) ، (C) ثلاثة أحماض عضوية لا تحتوى على مجموعة كربوكسيل : (استرشادى ٢٠٢٦)(A) : حمض ضعيف صلب له رائحة مميزة فى درجة حرارة الغرفة.(B) : يمكن تحضيره بتفاعل البنزين مع أحد الأحماض المعدنية بالاستبدال.(C) : يستخدم كمادة مطهرة فى علاج الحروق. أى مما يلى يُعبر عن الأحماض السابقة ؟",
+"explanation": "(A) الفينول، (B) حمض البنزين سلفونيك، (C) حمض البكريك. الفينول بالتسخين مع الخارصين يعطى البنزين، والبنزين مع $\\ce{H2SO4}$ المركز يعطى حمض البنزين سلفونيك (B).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يمكن تحضير الحمض (A) من الحمض (B) بالأكسدة التامة فى وجود مادة نازعة للماء."
+},
+{
+"k": "ب",
+"t": "يمكن تحضير الحمض (B) من الحمض (A) بإضافة حمض النيتريك المركز فى وجود حمض كبريتيك."
+},
+{
+"k": "ج",
+"t": "يمكن تحضير الحمض (C) من الحمض (B) بإضافة حمض النيتريك وحمض الكبريتيك المركزين."
+},
+{
+"k": "د",
+"t": "يمكن تحضير الحمض (B) من الحمض (A) بإضافة الخارصين والتسخين ثم حمض كبريتيك مركز."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L26-0036",
+"question": "أى مما يلى يُعد صحيحًا بالنسبة لترتيب العمليات اللازمة للحصول على 1 ، 2– ثنائى ميثيل سيكلوهكسان من مركب صيغته الجزيئية $\\ce{C6H6O}$ ؟ (استرشادى ٢٠٢٦)",
+"explanation": "الفينول $\\ce{C6H6O}$ بالتسخين مع الخارصين يعطى البنزين. الألكلة (فريدل كرافت) مرتين تعطى أرثو–زيلين، والهدرجة تعطى 1 ، 2– ثنائى ميثيل سيكلوهكسان.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تعادل – تقطير تجزيئى – إعادة تشكيل حفزى – اختزال."
+},
+{
+"k": "ب",
+"t": "تسخين مع الخارصين – ألكلة – تفاعل فريدل كرافت – أكسدة."
+},
+{
+"k": "ج",
+"t": "تعادل – ألكلة – نزع ماء – تفاعل فريدل كرافت."
+},
+{
+"k": "د",
+"t": "تسخين مع الخارصين – ألكلة – تفاعل فريدل كرافت – هدرجة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L26-0037",
+"question": "إذا علمت أن : (استرشادى ٢٠٢٦)المركب (A) : حمض عضوى يتفاعل مع الأحماض المعدنية الأكسچينية ولا يتفاعل مع الأحماض الهالوچينية. المركب (B) : يخضع للصيغة Cₙ$\\ce{H2}$ₙO و يتأكسد إلى حمض يستخدم فى صناعة المبيدات الحشرية والعطور. أى مما يلى يُعبر عن استخدام المركب الناتج من تفاعل (A) و (B) فى وسط حمضى أو قاعدى ؟",
+"explanation": "(A) الفينول (يتفاعل مع $\\ce{HNO3}$ و $\\ce{H2SO4}$ ولا يتفاعل مع HX).(B) الفورمالدهيد $\\ce{HCHO}$ تفاعلهما يعطى الباكليت المستخدم فى الأدوات الكهربية.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "صناعة المتفجرات."
+},
+{
+"k": "ب",
+"t": "الأدوات الكهربية."
+},
+{
+"k": "ج",
+"t": "صناعة المطهرات."
+},
+{
+"k": "د",
+"t": "صناعة صمامات القلب."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L26-0038",
+"question": "كل ما يلى يمكن استخدامه للتمييز بين الكحول الإيثيلى والفينول، ماعدا .......... (استرشادى ٢٠٢٦)",
+"explanation": "كل من الكحول الإيثيلى والفينول يتفاعل مع الصوديوم ويتصاعد الهيدروچين. فلا يمكن التمييز بينهما بالصوديوم.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "ماء البروم."
+},
+{
+"k": "ب",
+"t": "الصوديوم."
+},
+{
+"k": "ج",
+"t": "محلول $\\ce{FeCl3}$"
+},
+{
+"k": "د",
+"t": "برمنجنات البوتاسيوم المحمضة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L26-0039",
+"question": "الجدول المقابل يوضح المشاهدات الحادثة أو دور كلوريد الحديد $\\ce{(III)}$ عند إضافته إلى المركبات العضوية (X) ، $\\ce{(Y).}$ (استرشادى ٢٠٢٦)(X) : يعطى لون بنفسجى.(Y) : عامل حفاز فى تحضيرها. أى مما يلى يُعد صحيحًا بالنسبة لهذه المركبات ؟",
+"explanation": "(X) الفينول (حمض الكربوليك) يعطى لونًا بنفسجيًا مع $\\ce{FeCl3(Y)}$ الهالوبنزين يحضر بهلجنة البنزين فى وجود $\\ce{FeCl3}$ كعامل حفاز.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض سلسليك ، (Y) : حمض كربوليك."
+},
+{
+"k": "ب",
+"t": "(X) : حمض كربوليك ، (Y) : هالوبنزين."
+},
+{
+"k": "ج",
+"t": "(X) : زيت مروخ ، (Y) : حمض سلسليك."
+},
+{
+"k": "د",
+"t": "(X) : هالوبنزين ، (Y) : زيت المروخ."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L26-0040",
+"question": "المخطط التالى يعبر عن طريقة تحضير أحد المركبات العضوية : (استرشادى ٢٠٢٦)\nأى مما يلى يعبر عن المركب الناتج (D) ؟",
+"explanation": "حمض الكربوليك + $\\ce{HNO3}$ المركز (B) فى وجود $\\ce{H2SO4}$ المركز ← 2 ، 4 ، 6– ثلاثى نيتروفينول (حمض البكريك).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "ثلاثى نيتروطولوين."
+},
+{
+"k": "ب",
+"t": "ثلاثى نيتروجليسرول."
+},
+{
+"k": "ج",
+"t": "حمض البكريك."
+},
+{
+"k": "د",
+"t": "ألياف الداكرون."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/phenols/10.png",
+"figures": [
+"figs/ch/phenols/10.png"
+]
+},
+{
+"id": "CH-L26-0041",
+"question": "أى مما يلى يُعبر عن العمليات اللازمة للحصول على بوليمر يستخدم فى الأدوات الكهربائية ؟ (استرشادى ٢٠٢٦)",
+"explanation": "البوليمر هو الباكليت (فينول + فورمالدهيد).1– كلوروهكسان ← (إعادة تشكيل حفزى) كلوروبنزين ← (تحلل قلوى) فينول ← بلمرة مع الفورمالدهيد.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحلل مائى قلوى للمركب 1– كلوروهبتان – بلمرة مع الفورمالدهيد."
+},
+{
+"k": "ب",
+"t": "أكسدة للمركب أرثو–هيدروكسى طولوين – بلمرة مع إيثيلين جليكول."
+},
+{
+"k": "ج",
+"t": "تحلل مائى قلوى للمركب 1– كلوروهبتان – أكسدة – بلمرة مع إيثيلين جليكول."
+},
+{
+"k": "د",
+"t": "إعادة تشكيل حفزى للمركب 1– كلوروهكسان – تحلل قلوى – بلمرة مع الفورمالدهيد."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L26-0042",
+"question": "مركب (A) ينتج من التقطير التجزيئى لقطران الفحم، أجريت عليه العمليات التالية على الترتيب وفق الظروف المناسبة لكل منها : (استرشادى ٢٠٢٦)(تفاعل استبدال مع الكلور - تفاعل مع هيدروكسيد الصوديوم - نيترة)\nأى مما يلى يُعبر عن استخدامًا للمركب الناتج عن هذه العمليات ؟",
+"explanation": "البنزين ← (كلورة) كلوروبنزين ← $\\ce{(NaOH)}$ فينول ← (نيترة) حمض البكريك. حمض البكريك مادة متفجرة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مبيد حشرى."
+},
+{
+"k": "ب",
+"t": "مُوسّع للشرايين."
+},
+{
+"k": "ج",
+"t": "مادة مُتفجرة."
+},
+{
+"k": "د",
+"t": "بوليمر باكليت."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L26-0043",
+"question": "(A ، B) مركبات عضوية هيدروكسيلية ، الرابطة O–H فى المركب (A) أطول وأضعف من تلك الموجودة فى المركب $\\ce{(B).}$ (استرشادى ٢٠٢٦)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "(A) فينول، (B) كحول. الفينول يتفاعل مع $\\ce{NaOH}$ ، والكحول لا يتفاعل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادى ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كل من (A) ، (B) يتفاعل مع $\\ce{NaOH}$"
+},
+{
+"k": "ب",
+"t": "كل من (A) ، (B) يتفاعل مع حمض $\\ce{HCl}$"
+},
+{
+"k": "ج",
+"t": "(A) يتفاعل مع هيدروكسيد الصوديوم، بينما (B) لا يتفاعل."
+},
+{
+"k": "د",
+"t": "يمكن الكشف عن كل من المركبين (A) ، (B) بمحلول $\\ce{FeCl3}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L26-0044",
+"question": "المركبات الآتية من مشتقات الهيدروكربونات : (دور ثان ٢٠٢٤)(X) : مركب حمضى ويتفاعل مع ماء البروم.(Y) : مركب قابل للأكسدة ويذوب فى الماء.(Z) : مركب له نفس عدد ذرات الكربون للمركب (Y) ودرجة غليانه أعلى من (Y). فإن المركبات السابقة هى ..........",
+"explanation": "(X) حمضى ويتفاعل مع ماء البروم : فينول.(Y) يتأكسد ويذوب فى الماء : كحول أحادى الهيدروكسيل.(Z) نفس عدد ذرات الكربون ودرجة غليان أعلى : كحول ثنائى الهيدروكسيل.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : حمض كربوكسيلى ، (Y) : فينول ، (Z) : كحول أولى."
+},
+{
+"k": "ب",
+"t": "(X) : كحول ، (Y) : حمض كربوكسيلى ، (Z) : فينول."
+},
+{
+"k": "ج",
+"t": "(X) : فينول ، (Y) : كحول أحادى الهيدروكسيل ، (Z) : كحول ثنائى الهيدروكسيل."
+},
+{
+"k": "د",
+"t": "(X) : فينول ، (Y) : كحول ثالثى ، (Z) : كحول ثنائى الهيدروكسيل."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L26-0045",
+"question": "من الجدول الآتى : الذوبان فى الماء عند 25°C (دور أول ٢٠٢٣)(A) : يذوب ، (B) : لا يذوب ، (C) : شحيح الذوبان. فتكون المركبات (A) ، (B) ، (C) هى ..........",
+"explanation": "كحول أيزوبروبيلى يذوب فى الماء. الإيثين هيدروكربون لا يذوب فى الماء. حمض الكربوليك (الفينول) شحيح الذوبان.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : إيثين ، (B) : بنزين ، (C) : حمض الكربوليك."
+},
+{
+"k": "ب",
+"t": "(A) : إيثين ، (B) : حمض الكربوليك ، (C) : هكسان حلقى."
+},
+{
+"k": "ج",
+"t": "(A) : كحول أيزوبروبيلى ، (B) : إيثين ، (C) : حمض الكربوليك."
+},
+{
+"k": "د",
+"t": "(A) : كحول إيثيلى ، (B) : حمض الأسيتيك ، (C) : هكسان حلقى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L26-0046",
+"question": "عند التحلل المائى لهاليد البنزين فى وسط قاعدى ثم نيترة الناتج يتكون كل مما يلى، ماعدا .......... (دور أول ٢٠٢٢)",
+"explanation": "التحلل المائى لهاليد البنزين يعطى الفينول. نيترة الفينول تعطى حمض البكريك : حامضى عديد النيترو ومادة متفجرة ومطهرة. ولا يتكون النيتروبنزين.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "نيتروبنزين."
+},
+{
+"k": "ب",
+"t": "مركب حامضى عديد النيترو."
+},
+{
+"k": "ج",
+"t": "مادة متفجرة."
+},
+{
+"k": "د",
+"t": "مادة مطهرة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L26-0047",
+"question": "(A) ، (B) من مشتقات الهيدروكربونات يشتركان فى بعض الخواص الكيميائية بحيث : (دور أول ٢٠٢١)(A) : يمكن استخدامه كوقود. (B) : يدخل فى تحضير أحد أنواع البلاستيك. فإن (A) ، (B) هما ..........",
+"explanation": "(A) كحول يستخدم كوقود ، (B) فينول يدخل فى تحضير الباكليت. ويشتركان فى وجود مجموعة الهيدروكسيل.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(A) : كحول ، (B) : هاليد ألكيل."
+},
+{
+"k": "ب",
+"t": "(A) : فينول ، (B) : حمض."
+},
+{
+"k": "ج",
+"t": "(A) : إستر ، (B) : ألدهيد."
+},
+{
+"k": "د",
+"t": "(A) : كحول ، (B) : فينول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L26-0048",
+"question": "عند إضافة وفرة من الصودا الكاوية إلى خليط من (1 mol) من الإيثيلين جليكول و (1 mol) من الكاتيكول. (دور أول ٢٠٢٣)فإن المركبات الموجودة فى المحلول هى ..........",
+"explanation": "الكاتيكول (فينول) يتفاعل مع الصودا الكاوية وتتحول مجموعتا $\\ce{OH}$ إلى $\\ce{ONa}$ الإيثيلين جليكول (كحول) لا يتفاعل مع $\\ce{NaOH}$ ويبقى وفرة $\\ce{NaOH}$ فى المحلول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/phenols/11.png",
+"figures": [
+"figs/ch/phenols/11.png"
+]
+},
+{
+"id": "CH-L26-0049",
+"question": "(A) مركب عضوى، (B) مركب غير عضوى، وعند إضافة المركب (C) إلى المركب (A) يتكون لون بنفسجى، وعند إضافة المركب (C) إلى المركب (B) يتكون راسب بنى محمر. (دور أول ٢٠٢١)\nأى الاختيارات الآتية يعتبر صحيحًا ؟",
+"explanation": "(C) كلوريد الحديد $\\ce{III}$ ، يعطى لونًا بنفسجيًا مع الفينول (A) وهو مركب حامضى. ويعطى راسب بنى محمر $\\ce{Fe(OH)3}$ مع القلويات، فالمركب (B) قلوى.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(B) : يوديد الصوديوم ، (A) : ملح حامضى."
+},
+{
+"k": "ب",
+"t": "(C) : ملح حامضى ، (A) : مركب قاعدى."
+},
+{
+"k": "ج",
+"t": "(B) : مركب قلوى ، (A) : مركب حامضى."
+},
+{
+"k": "د",
+"t": "(B) : محلول غاز فى ماء ، (A) : مادة سائلة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L26-0050",
+"question": "تم إضافة كلوريد الحديد $\\ce{(III)}$ إلى المركبات العضوية الهيدروكسيلية (A) ، (B) كلٍ على حدة. (دور ثان ٢٠٢١)نتج لون بنفسجى مع المركب (A) ولم يتأثر المركب (B). فأى مما يلى يُعد صحيحًا بالنسبة لطاقة الروابط ؟",
+"explanation": "(A) فينول و (B) كحول. الفينول أكثر حامضية من الكحول، فرابطة O–H فيه أضعف.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(O–H) للمركب (A) أكبر من (O–H) للمركب (B)."
+},
+{
+"k": "ب",
+"t": "(O–H) للمركب (A) أقل من (O–H) للمركب (B)."
+},
+{
+"k": "ج",
+"t": "(C–O) للمركب (B) أكبر من (C–O) للمركب (A)."
+},
+{
+"k": "د",
+"t": "(C–O) للمركب (B) تساوى (C–O) للمركب (A)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L26-0051",
+"question": "المركب (X) أليفاتى وصيغته (CₙHₙ$\\ce{O2)}$ والمركب (Y) أروماتى وصيغته (Cₙ$\\ce{H2}$ₙ₊$\\ce{2O2)}$ ، وضع كل منهما فى أنبوبة اختبار، أضيف هيدروكسيد الصوديوم إلى المركب (X) ، وأضيف حمض الهيدروكلوريك إلى المركب $\\ce{(Y).}$ (دور أول ٢٠٢٤)\nأى الاختيارات التالية صحيح ؟",
+"explanation": "المركب الأليفاتى ثنائى الهيدروكسيل (كحول) لا يتفاعل مع $\\ce{NaOH}$ المركب الأروماتى ثنائى الهيدروكسيل (فينول) لا يتفاعل مع $\\ce{HCl}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "لا يحدث تفاعل فى حالة المركب (X) ويتكون مركب ثنائى كلورو فى حالة المركب (Y)."
+},
+{
+"k": "ب",
+"t": "يتكون ملح ثنائى الصوديوم فى حالة المركب (X) ومركب ثنائى كلورو فى حالة المركب (Y)."
+},
+{
+"k": "ج",
+"t": "لا يحدث تفاعل فى حالة المركب (X) ولا يحدث تفاعل فى حالة المركب (Y)."
+},
+{
+"k": "د",
+"t": "يتكون ملح ثنائى الصوديوم فى حالة المركب (X) ولا يحدث تفاعل فى حالة المركب (Y)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L26-0052",
+"question": "عند إضافة قطعة من الصوديوم إلى محلول مائى لخليط من الكاتيكول والميثانول، (دور ثان ٢٠٢٣)فإن المركبات الموجودة فى المحلول ..........",
+"explanation": "الصوديوم يتفاعل مع الماء فيتكون $\\ce{NaOH}$ ويتفاعل مع الميثانول فيتكون $\\ce{CH3ONa}$ والكاتيكول يتفاعل وتتحول مجموعتا $\\ce{OH}$ إلى $\\ce{ONa}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/phenols/12.png",
+"figures": [
+"figs/ch/phenols/12.png"
+]
+},
+{
+"id": "CH-L26-0053",
+"question": "من المخططات التالية : (دور أول ٢٠٢٣)استنتج :(١) ناتج اختزال كل من (B) ، (D).(٢) أثر إضافة حمض الهيدروكلوريك إلى كل من (B) ، (D) على حدة.",
+"explanation": "",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة والسؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) ناتج اختزال (B) : غير قابل للاختزال (ميثانول). ناتج اختزال (D) : بنزين $\\ce{C6H6}$ (الفينول بالاختزال).(٢) (B) : يتكون كلوريد ميثيل CH₃Cl(D) : لا يحدث تفاعل.",
+"figure": "figs/ch/phenols/13.png",
+"figures": [
+"figs/ch/phenols/13.png"
+]
+},
+{
+"id": "CH-L26-0054",
+"question": "من مخططات التفاعلات الآتية التى تحدث فى الظروف المناسبة : (دور ثان ٢٠٢٣)إذا علمت أن :• (D) يستخدم فى علاج الحروق.• (F) يستخدم فى محاليل تعقيم الفم والأسنان. استنتج أسماء كل من المركبات (A) ، (B) ، (C) ، (E).",
+"explanation": "",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل واستنتاج سبب من المشاهدة",
+"type": "essay",
+"answer": "(A) : كلوروبنزين ، (B) : إيثاين.(C) : فينول ، (E) : إيثانال.",
+"figure": "figs/ch/phenols/14.png",
+"figures": [
+"figs/ch/phenols/14.png"
+]
+},
+{
+"id": "CH-L26-0055",
+"question": "أيٌّ مما يلي يعبر عن الترتيب الصحيح للعمليات الكيميائية اللازمة للحصول على مركب يُستخدم كمادة أولية في تحضير المطهرات؟ (دور أول ٢٦)",
+"explanation": "المركب هو الفينول: بلمرة الإيثاين تعطي البنزين، وهلجنته تعطي الكلوروبنزين، والتحلل القلوي للكلوروبنزين يعطي الفينول.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "بلمرة الإيثاين – ألكلة – أكسدة."
+},
+{
+"k": "ب",
+"t": "اختزال حمض الإيثانويك – نزع ماء – التفاعل مع $\\ce{H2O2}$"
+},
+{
+"k": "ج",
+"t": "بلمرة الإيثاين – هلجنة – تحلل قلوي."
+},
+{
+"k": "د",
+"t": "كلورة البنزين – تحلل قلوي – بلمرة."
+}
+],
+"answer": "ج"
+}
+]
+}

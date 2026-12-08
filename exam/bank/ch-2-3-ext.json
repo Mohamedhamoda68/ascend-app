@@ -1,0 +1,4566 @@
+{
+"lesson": "2-3",
+"title": "التحليل الكيميائي الكمي",
+"chapter": 2,
+"section": "ext",
+"subject": "chem",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/",
+"questions": [
+{
+"id": "CH-L07-0001",
+"question": "ما عدد مولات 26.5 g من كربونات الصوديوم ؟[Na = 23 , C = 12 , O = 16]",
+"explanation": "الكتلة المولية $\\ce{Na2CO3}$ = 2×23 + 12 + 3×16 = 106 g/mol عدد المولات = 26.5 ÷ 106 = 0.25 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.1 mol"
+},
+{
+"k": "ب",
+"t": "0.5 mol"
+},
+{
+"k": "ج",
+"t": "0.25 mol"
+},
+{
+"k": "د",
+"t": "0.125 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0140",
+"question": "يتفاعل المول من محلول هيدروكسيد الصوديوم تمامًا مع مول من الحمض (X) ، ويلزم 25 mL من الحمض (X) للتفاعل تمامًا مع 20 mL من محلول هيدروكسيد الصوديوم تركيزه 0.1 M احسب تركيز الحمض (X) المستخدم.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "∵ na = nb∴ Ma Va = Mb Vb∴ Ma × 0.025 = 0.1 × 0.02Ma = (0.1 × 0.02) / 0.025 = 0.08 M طريقة حل أخرى : عدد مولات الحمض = عدد مولات $\\ce{NaOH}$ = 0.02 × 0.1 = 0.002 mol تركيز الحمض = عدد المولات / حجم المحلول = 0.002 / 0.025 = 0.08 M",
+"answer_model": "∵ na = nb∴ Ma Va = Mb Vb∴ Ma × 0.025 = 0.1 × 0.02Ma = (0.1 × 0.02) / 0.025 = 0.08 M طريقة حل أخرى : عدد مولات الحمض = عدد مولات $\\ce{NaOH}$ = 0.02 × 0.1 = 0.002 mol تركيز الحمض = عدد المولات / حجم المحلول = 0.002 / 0.025 = 0.08 M"
+},
+{
+"id": "CH-L07-0002",
+"question": "ما عدد ذرات 1 mol من غاز الهيدروجين ؟",
+"explanation": "جزيء الهيدروجين $\\ce{H2}$ يحتوي على ذرتينعدد الذرات = 2 × $6.02×10^{23}$ = $12.04×10^{23}$ atom",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 atom"
+},
+{
+"k": "ب",
+"t": "$6.02×10^{23}$ atom"
+},
+{
+"k": "ج",
+"t": "2 atom"
+},
+{
+"k": "د",
+"t": "$12.04×10^{23}$ atom"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0141",
+"question": "يتفاعل 20.2 mL من محلول $\\ce{NaOH}$ تركيزه 0.1 M تمامًا مع 20.2 mL من حمض ثنائى القاعدية. احسب تركيز الحمض المستخدم.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "∵ الحمض ثنائى القاعدية.∴ كل 1 mol من الحمض يتعادل مع 2 mol من NaOHMa Va / na = Mb Vb / nbMa = (0.1 × 20.2 × 1) / (2 × 20.2) = 0.05 M",
+"answer_model": "∵ الحمض ثنائى القاعدية.∴ كل 1 mol من الحمض يتعادل مع 2 mol من NaOHMa Va / na = Mb Vb / nbMa = (0.1 × 20.2 × 1) / (2 × 20.2) = 0.05 M"
+},
+{
+"id": "CH-L07-0003",
+"question": "ما حجم 16 g من غاز الأكسجين (at STP) ؟[O = 16]",
+"explanation": "عدد مولات $\\ce{O2}$ = 16 ÷ 32 = 0.5 mol الحجم = 0.5 × 22.4 = 11.2 L",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "22.4 L"
+},
+{
+"k": "ب",
+"t": "44.8 L"
+},
+{
+"k": "ج",
+"t": "11.2 L"
+},
+{
+"k": "د",
+"t": "5.6 L"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0142",
+"question": "محلول يحتوى اللتر منه على 12.6 g من الحمض H₃XO₃ ويتفاعل 25 mL من هذا الحمض مع 25 mL من محلول $\\ce{NaOH}$ تركيزه 0.1 M تبعًا للمعادلة :H₃XO₃ + $\\ce{NaOH}$ → NaH₂XO₃ + $\\ce{H2O[H}$ = 1 , O = 16]احسب الكتلة الذرية الجرامية للعنصر (X).",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "عدد مولات $\\ce{NaOH}$ = 0.025 × 0.1 = $2.5×10^{-3}$ mol∵ يتضح من معادلة التفاعل أن 1 mol من $\\ce{NaOH}$ يتفاعل مع 1 mol من الحمض∴ عدد مولات الحمض المتفاعلة = $2.5×10^{-3}$ mol0.025 L من الحمض يحتوى على $2.5×10^{-3}$ mol1 L من الحمض يحتوى على ؟ mol عدد مولات الحمض فى لتر منه = ($2.5×10^{-3}$) / 0.025 = 0.1 mol الكتلة المولية للحمض = 12.6 / 0.1 = 126 g/mol(1 × 3) + X + (16 × 3) = 126 g∴ الكتلة الذرية الجرامية للعنصر X = 75 g/mol",
+"answer_model": "عدد مولات $\\ce{NaOH}$ = 0.025 × 0.1 = $2.5×10^{-3}$ mol∵ يتضح من معادلة التفاعل أن 1 mol من $\\ce{NaOH}$ يتفاعل مع 1 mol من الحمض∴ عدد مولات الحمض المتفاعلة = $2.5×10^{-3}$ mol0.025 L من الحمض يحتوى على $2.5×10^{-3}$ mol1 L من الحمض يحتوى على ؟ mol عدد مولات الحمض فى لتر منه = ($2.5×10^{-3}$) / 0.025 = 0.1 mol الكتلة المولية للحمض = 12.6 / 0.1 = 126 g/mol(1 × 3) + X + (16 × 3) = 126 g∴ الكتلة الذرية الجرامية للعنصر X = 75 g/mol"
+},
+{
+"id": "CH-L07-0004",
+"question": "ما الكتلة الذرية لغاز نشط كثافته 3.1696 g/L (at STP) ؟",
+"explanation": "الكتلة المولية للغاز = الكثافة × 22.4 = 3.1696 × 22.4 ≈ 71 g/mol الغاز النشط هو الكلور $\\ce{Cl2}$ (جزيء ثنائي الذرة)، فالكتلة الذرية = 71 ÷ 2 = 35.5 g/mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "71 g/mol"
+},
+{
+"k": "ب",
+"t": "35.5 g/mol"
+},
+{
+"k": "ج",
+"t": "106.5 g/mol"
+},
+{
+"k": "د",
+"t": "170 g/mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0143",
+"question": "المخطط التالى يوضح نتائج تفكك المركب (1) غير الثابت : اكتب المعادلة الرمزية الموزونة الدالة على تفاعل كل من :(١) الغاز (2) مع الأكسجين.(٢) السائل (3) المركز الساخن مع النحاس.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل والسؤال متعدد الأجزاء (5)",
+"type": "essay",
+"answer": "(١) المركب (1) : حمض النيتروز ؛ (2) : أكسيد النيتريك ؛ (3) : حمض النيتريك.$\\ce{2NO(g)}$ + $\\ce{O2(g)}$ → $\\ce{2NO2(g)}$\n(٢) Cu(s) + $\\ce{4HNO3(l)}$ → $\\ce{Cu(NO3)2(aq)}$ + $\\ce{2H2O(l)}$ + 2NO₂(g)(التفاعل بالتسخين مع حمض النيتريك المركز)",
+"figure": "figs/ch/quantitative_analysis/03.png",
+"figures": [
+"figs/ch/quantitative_analysis/03.png"
+],
+"answer_model": "(١) المركب (1) : حمض النيتروز ؛ (2) : أكسيد النيتريك ؛ (3) : حمض النيتريك.$\\ce{2NO(g)}$ + $\\ce{O2(g)}$ → $\\ce{2NO2(g)}$\n(٢) Cu(s) + $\\ce{4HNO3(l)}$ → $\\ce{Cu(NO3)2(aq)}$ + $\\ce{2H2O(l)}$ + 2NO₂(g)(التفاعل بالتسخين مع حمض النيتريك المركز)"
+},
+{
+"id": "CH-L07-0005",
+"question": "أضيف حمض كبريتيك مركز ساخن إلى 0.05 mol من ملح كلوريد (X) فتصاعد $6.02×10^{22}$ جزىء من غاز كلوريد الهيدروجين، أى مما يلى يُعبر عن الملح (X) ؟",
+"explanation": "عدد مولات $\\ce{HCl}$ = $6.02×10^{22}$ ÷ $6.02×10^{23}$ = 0.1 mol0.05 mol من الملح أعطت 0.1 mol من $\\ce{HCl}$ ، أي أن الصيغة تحتوي على ذرتي كلورالملح هو $\\ce{BaCl2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NaCl}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{BaCl2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{AlCl3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{TiCl4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0144",
+"question": "احسب كتلة المادة الصلبة المتبقية بعد التسخين الشديد لعينة كتلتها 5 g من المركب $\\ce{Na2B4O7.10H2O}$ بعد تبخر كل ماء التهدرت.$\\ce{[Na2B4O7}$ = 201.2 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "$\\ce{Na2B4O7.10H2O}$ → $\\ce{Na2B4O7}$ + $\\ce{10H2O201.2}$ + (10 × 18) = 381.2 g كتلة المادة المتبقية بعد التسخين = (5 × 201.2) / 381.2 = 2.64 g",
+"answer_model": "$\\ce{Na2B4O7.10H2O}$ → $\\ce{Na2B4O7}$ + $\\ce{10H2O201.2}$ + (10 × 18) = 381.2 g كتلة المادة المتبقية بعد التسخين = (5 × 201.2) / 381.2 = 2.64 g"
+},
+{
+"id": "CH-L07-0006",
+"question": "ما عدد جزيئات الماء الناتجة عن تفاعل 0.1 mol من حمض الهيدروكلوريك مع وفرة من هيدروكسيد الصوديوم ؟",
+"explanation": "$\\ce{HCl + NaOH -> NaCl + H2O}$ كل 1 mol من $\\ce{HCl}$ ينتج 1 mol من الماء، فتكون 0.1 mol عدد الجزيئات = 0.1 × $6.02×10^{23}$ = $6.02×10^{22}$ molecule",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.1 molecule"
+},
+{
+"k": "ب",
+"t": "$6.02×10^{22}$ molecule"
+},
+{
+"k": "ج",
+"t": "$6.02×10^{23}$ molecule"
+},
+{
+"k": "د",
+"t": "$6.02×10^{24}$ molecule"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0145",
+"question": "تنحل عينة غير نقية من فوق أكسيد الهيدروجين كتلتها 5 g فى وجود $\\ce{MnO2}$ مكوِّنًا 1.12 L من غاز الأكسجين (at STP) ، تبعًا للمعادلة :$\\ce{2H2O2(aq)}$ → $\\ce{2H2O(l)}$ + O₂(g)[H = 1 , O = 16]احسب النسبة المئوية لنقاء فوق أكسيد الهيدروجين فى العينة.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "$\\ce{2H2O2}$ → $\\ce{O22}$ (2 + 2 × 16) = 68 g ينتج 22.4 L ؟ g ينتج 1.12 L كتلة $\\ce{H2O2}$ المنحلة = (68 × 1.12) / 22.4 = 3.4 g النسبة المئوية لنقاء فوق أكسيد الهيدروجين = 100% × 3.4 / 5 = 68%",
+"answer_model": "$\\ce{2H2O2}$ → $\\ce{O22}$ (2 + 2 × 16) = 68 g ينتج 22.4 L ؟ g ينتج 1.12 L كتلة $\\ce{H2O2}$ المنحلة = (68 × 1.12) / 22.4 = 3.4 g النسبة المئوية لنقاء فوق أكسيد الهيدروجين = 100% × 3.4 / 5 = 68%"
+},
+{
+"id": "CH-L07-0007",
+"question": "عند خلط 0.02 L من غاز $\\ce{NO}$ مع 0.01 L من غاز $\\ce{O2}$\nما حجم الغاز الناتج (at STP) بعد انتهاء التفاعل ؟",
+"explanation": "$\\ce{2NO}$ + $\\ce{O2}$ → $\\ce{2NO20.01}$ L من $\\ce{O2}$ تتفاعل مع 0.02 L من $\\ce{NO}$ تمامًا، فلا يتبقى من الغازين شيءالحجم الناتج من $\\ce{NO2}$ = 0.02 L",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.05 L"
+},
+{
+"k": "ب",
+"t": "0.03 L"
+},
+{
+"k": "ج",
+"t": "0.02 L"
+},
+{
+"k": "د",
+"t": "0.01 L"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0146",
+"question": "احسب كتلة الراسب المتكوِّن من إضافة 10 mL من محلول هيدروكسيد الصوديوم تركيزه 0.25 mol/L إلى وفرة من محلول نترات الألومنيوم.[Al = 27 , O = 16 , H = 1]",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام",
+"type": "essay",
+"answer": "$\\ce{3 NaOH(aq) + Al(NO3)3(aq) -> 3 NaNO3(aq) + Al(OH)3(s)}$ عدد مولات $\\ce{NaOH}$ = 0.01 × 0.25 = $2.5×10^{-3}$ mol3 mol $\\ce{NaOH}$ تعطى $\\ce{Al(OH)3}$ كتلته 27 + (3 × 16) + 3 = 78 g$2.5×10^{-3}$ mol تعطى ؟ g∴ كتلة الراسب المتكوِّن = ($2.5×10^{-3}$ × 78) / 3 = 0.065 g",
+"answer_model": "$\\ce{3 NaOH(aq) + Al(NO3)3(aq) -> 3 NaNO3(aq) + Al(OH)3(s)}$ عدد مولات $\\ce{NaOH}$ = 0.01 × 0.25 = $2.5×10^{-3}$ mol3 mol $\\ce{NaOH}$ تعطى $\\ce{Al(OH)3}$ كتلته 27 + (3 × 16) + 3 = 78 g$2.5×10^{-3}$ mol تعطى ؟ g∴ كتلة الراسب المتكوِّن = ($2.5×10^{-3}$ × 78) / 3 = 0.065 g"
+},
+{
+"id": "CH-L07-0008",
+"question": "من التفاعل المقابل : $\\ce{3Mg(s)}$ + $\\ce{N2(g)}$ → $\\ce{Mg3N2(s)}$ (بالتسخين)\nما عدد مولات غاز النيتروجين اللازمة للتفاعل مع 18 g من الماغنسيوم ؟[Mg = 24]",
+"explanation": "عدد مولات Mg = 18 ÷ 24 = 0.75 mol كل 3 mol من Mg تحتاج 1 mol من $\\ce{N2}$\nعدد مولات $\\ce{N2}$ = 0.75 ÷ 3 = 0.25 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.25 mol"
+},
+{
+"k": "ب",
+"t": "0.5 mol"
+},
+{
+"k": "ج",
+"t": "1 mol"
+},
+{
+"k": "د",
+"t": "2 mol"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0009",
+"question": "محلول مائى حجمه 500 mL يحتوى على 0.5 mol من $\\ce{CuSO4}$ ، فإن تركيز هذا المحلول يساوى ..........",
+"explanation": "التركيز = عدد المولات ÷ الحجم باللتر = 0.5 ÷ 0.5 = 1 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.25 M"
+},
+{
+"k": "ب",
+"t": "1 M"
+},
+{
+"k": "ج",
+"t": "0.5 M"
+},
+{
+"k": "د",
+"t": "2 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0010",
+"question": "ما تركيز المحلول المتكوِّن من إضافة 9 L من الماء إلى 1 L من محلول $\\ce{H2SO4}$ تركيزه 5 M ؟",
+"explanation": "عدد المولات ثابت = 5 × 1 = 5 mol الحجم الكلي = 9 + 1 = 10 L التركيز = 5 ÷ 10 = 0.5 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.1 M"
+},
+{
+"k": "ب",
+"t": "0.5 M"
+},
+{
+"k": "ج",
+"t": "1 M"
+},
+{
+"k": "د",
+"t": "5 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0011",
+"question": "ما تركيز حمض النيتريك الناتج من إضافة 200 mL من الماء إلى 40 mL من حمض النيتريك 0.2 M ؟",
+"explanation": "عدد المولات = 0.2 × 40 = 8 mmol الحجم الكلي = 40 + 200 = 240 mL التركيز = 8 ÷ 240 ≈ 0.033 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.033 M"
+},
+{
+"k": "ب",
+"t": "0.08 M"
+},
+{
+"k": "ج",
+"t": "0.1 M"
+},
+{
+"k": "د",
+"t": "0.15 M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0012",
+"question": "محلول من الصودا الكاوية 0.5 M وحجمه 200 mL تم تخفيفه بالماء فأصبح 0.25 M ما الحجم الكلى للمحلول الناتج ؟",
+"explanation": "التخفيف لا يغير عدد المولات: M₁V₁ = M₂V₂0.5 × 200 = 0.25 × $\\ce{V2}$ ، فالحجم الكلي = 400 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "400 mL"
+},
+{
+"k": "ب",
+"t": "300 mL"
+},
+{
+"k": "ج",
+"t": "350 mL"
+},
+{
+"k": "د",
+"t": "250 mL"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0013",
+"question": "ما حجم الماء اللازم إضافته إلى 20 mL من محلول حمض الهيدروكلوريك 3 M ليصبح تركيزه 0.5 M ؟",
+"explanation": "M₁V₁ = M₂V₂ ، فيكون 3 × 20 = 0.5 × $\\ce{V2}$ ، أي $\\ce{V2}$ = 120 mL حجم الماء المضاف = 120 − 20 = 100 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "50 mL"
+},
+{
+"k": "ب",
+"t": "100 mL"
+},
+{
+"k": "ج",
+"t": "120 mL"
+},
+{
+"k": "د",
+"t": "290 mL"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0014",
+"question": "أُضيف 250 mL من حمض الهيدروكلوريك تركيزه 3 M إلى 350 mL من حمض الهيدروكلوريك تركيزه 2 M ما تركيز المحلول الناتج ؟",
+"explanation": "عدد المولات الكلي = 3 × 0.25 + 2 × 0.35 = 0.75 + 0.7 = 1.45 mol الحجم الكلي = 0.6 L التركيز = 1.45 ÷ 0.6 ≈ 2.42 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.45 M"
+},
+{
+"k": "ب",
+"t": "2.42 M"
+},
+{
+"k": "ج",
+"t": "2.5 M"
+},
+{
+"k": "د",
+"t": "2.9 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0015",
+"question": "أُضيف 200 mL من الماء المقطر إلى 300 mL من محلول نترات الماغنسيوم 0.23 M ما تركيز أنيون النترات فى المحلول بعد تخفيفه بالماء ؟",
+"explanation": "$\\ce{Mg(NO3)2}$ يعطي أيوني نترات لكل وحدة صيغةعدد مولات النترات = 2 × 0.23 × 300 = 138 mmol الحجم بعد التخفيف = 500 mL التركيز = 138 ÷ 500 = 0.276 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.138 M"
+},
+{
+"k": "ب",
+"t": "0.276 M"
+},
+{
+"k": "ج",
+"t": "0.184 M"
+},
+{
+"k": "د",
+"t": "0.46 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0016",
+"question": "عدد أيونات البوتاسيوم الموجودة فى 300 mL من كبريتات البوتاسيوم تركيزه 0.2 M تساوى ..........",
+"explanation": "عدد مولات $\\ce{K2SO4}$ = 0.2 × 0.3 = 0.06 mol كل وحدة صيغة تعطي أيوني بوتاسيوم، فعدد مولات $\\ce{K^{+}}$ = 0.12 mol عدد الأيونات = 0.12 × $6.02×10^{23}$ ≈ $7.2×10^{22}$ ion",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$7.2×10^{22}$ ion"
+},
+{
+"k": "ب",
+"t": "$3.6×10^{22}$ ion"
+},
+{
+"k": "ج",
+"t": "$2.7×10^{22}$ ion"
+},
+{
+"k": "د",
+"t": "$6.3×10^{22}$ ion"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0017",
+"question": "ما النسبة المئوية للحديد فى مول من أكسيد الحديد الأحمر ؟[Fe = 55.86 , O = 16]",
+"explanation": "الصيغة $\\ce{Fe2O3}$ وكتلتها المولية = 2 × 55.86 + 3 × 16 = 159.72 g/mol النسبة المئوية للحديد = (111.72 ÷ 159.72) × 100 ≈ 69.9%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "72%"
+},
+{
+"k": "ب",
+"t": "50%"
+},
+{
+"k": "ج",
+"t": "42%"
+},
+{
+"k": "د",
+"t": "69.9%"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0018",
+"question": "عينة غير نقية من خام المجنتيت كتلتها 20 g أضيف إليها وفرة من $\\ce{H2SO4}$ المركز الساخن، استهلك 15 g من العينة. ما النسبة المئوية للشوائب فى العينة ؟",
+"explanation": "المجنتيت $\\ce{Fe3O4}$ هو الذي يتفاعل مع الحمض، والشوائب لا تتفاعلنسبة النقاء = (15 ÷ 20) × 100 = 75% نسبة الشوائب = 100 − 75 = 25%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "75%"
+},
+{
+"k": "ب",
+"t": "25%"
+},
+{
+"k": "ج",
+"t": "30%"
+},
+{
+"k": "د",
+"t": "7.5%"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0019",
+"question": "ما المادة التى تُستهلك تمامًا فى عملية المعايرة ؟",
+"explanation": "عند نقطة نهاية المعايرة يُستهلك المحلول مجهول التركيز تمامًا بالمحلول القياسي",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "المحلول القياسى."
+},
+{
+"k": "ب",
+"t": "الحمض."
+},
+{
+"k": "ج",
+"t": "المحلول مجهول التركيز."
+},
+{
+"k": "د",
+"t": "القاعدة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0020",
+"question": "كل مما يأتى من تفاعلات الأكسدة والاختزال، عدا ..........",
+"explanation": "معايرة محلول حمضي بمحلول قياسي تفاعل تعادل وليس أكسدة واختزالباقي الاختيارات تفاعلات تتغير فيها أعداد التأكسد (الأكسدة والاختزال)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تحضير كلوريد الحديد $\\ce{(III)}$ من عنصريه."
+},
+{
+"k": "ب",
+"t": "معايرة محلول حامضى بمحلول قياسى."
+},
+{
+"k": "ج",
+"t": "الانحلال الحرارى لكبريتات الحديد $\\ce{(II)}$."
+},
+{
+"k": "د",
+"t": "معايرة نيتريت الصوديوم بـ $\\ce{KMnO4}$ المحمض."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0021",
+"question": "أى مما يلى يُمكن استخدامه كمحلول قياسى تركيزه 0.1 M فى عملية تعيين تركيز أيونات الكلوريد فى محلول مائى من أحد أملاحه ؟",
+"explanation": "لتعيين الكلوريد نستخدم كاشفًا يرسّبه، وهو $\\ce{AgNO3}$ ويكوّن راسب $\\ce{AgCl}$ الأبيض",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HNO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Na2SO4}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NaOH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{AgNO3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0022",
+"question": "ما المحلول القياسى المستخدم لتعيين تركيز محلول كربونات الصوديوم ؟",
+"explanation": "كربونات الصوديوم قاعدة، فنعايرها بمحلول حمض قياسي هو $\\ce{HCl}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{KOH(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NaCl(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{KHCO3(aq)}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0023",
+"question": "من المخطط التالى : ما الصفة التى تطلق على محاليل $\\ce{NaOH}$ ، $\\ce{Na2SO4}$ ، $\\ce{NaCl}$ تركيزها 1 M وما نوع التفاعلات التى أدت إلى تكوين مركبات $\\ce{AgCl}$ ، $\\ce{BaSO4}$ ، $\\ce{Fe(OH)3}$ ؟",
+"explanation": "محاليل $\\ce{NaOH}$ و $\\ce{Na2SO4}$ و $\\ce{NaCl}$ معلومة التركيز (1 M)، فهي محاليل قياسيةتكوّن الرواسب $\\ce{AgCl}$ و $\\ce{BaSO4}$ و $\\ce{Fe(OH)3}$ يدل على تفاعلات ترسيب",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ومسار المخطط فيه أكتر من تحويل",
+"options": [
+{
+"k": "أ",
+"t": "محاليل قياسية ، تفاعلات أكسدة واختزال."
+},
+{
+"k": "ب",
+"t": "محاليل حامضية ، تفاعلات تعادل."
+},
+{
+"k": "ج",
+"t": "محاليل قاعدية ، تفاعلات ترسيب."
+},
+{
+"k": "د",
+"t": "محاليل قياسية ، تفاعلات ترسيب."
+}
+],
+"answer": "د",
+"figure": "figs/ch/quantitative_analysis/01.png",
+"figures": [
+"figs/ch/quantitative_analysis/01.png"
+]
+},
+{
+"id": "CH-L07-0024",
+"question": "المعادلات التالية تعبر عن ثلاثة تفاعلات كيميائية :(1) $\\ce{2Fe(s)}$ + $\\ce{3Br2(l)}$ → $\\ce{2FeBr3(s)}$\n(2) $\\ce{AgNO3(aq)}$ + $\\ce{NaCl(aq)}$ → $\\ce{NaNO3(aq)}$ + $\\ce{AgCl(s)}$\n(3) $\\ce{Sr(OH)2(aq)}$ + $\\ce{2HCl(aq)}$ → $\\ce{SrCl2(aq)}$ + $\\ce{2H2O(l)}$\nأى مما يلى يُعبر عن نوع كل من التفاعلات (1) ، (2) ، (3) ؟",
+"explanation": "(1) الحديد يتأكسد بالبروم، وهي أكسدة واختزال(2) تكوّن راسب $\\ce{AgCl}$ ، وهو ترسيب(3) حمض مع قاعدة ينتجان ملحًا وماء، وهو تعادل",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (6)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : أكسدة واختزال ، (2) : ترسيب ، (3) : تعادل."
+},
+{
+"k": "ب",
+"t": "(1) : أكسدة واختزال ، (2) : ترسيب ، (3) : أكسدة واختزال."
+},
+{
+"k": "ج",
+"t": "(1) : ترسيب ، (2) : تعادل ، (3) : تعادل."
+},
+{
+"k": "د",
+"t": "(1) : تعادل ، (2) : تعادل ، (3) : أكسدة واختزال."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0025",
+"question": "أى مما يلى يستخدم للتمييز بين الماء النقى وحمض $\\ce{HCl}$ تركيزه 0.01 M ؟",
+"explanation": "أزرق بروموثيمول أخضر في الماء النقي وأصفر في الحمض، فيميز بينهماالفينولفثالين عديم اللون في الماء وفي الحمض، فلا يميز",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "قطعة من النحاس."
+},
+{
+"k": "ب",
+"t": "قطعة من السكانديوم."
+},
+{
+"k": "ج",
+"t": "دليل الفينولفثالين."
+},
+{
+"k": "د",
+"t": "دليل أزرق بروموثيمول."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0026",
+"question": "أُضيف الدليل (W) إلى المحلول (X) فتلون باللون الأصفر، وأُضيف الدليل (Y) إلى المحلول (Z) فتلون أيضًا باللون الأصفر. أى مما يلى يُعد صحيحًا ؟",
+"explanation": "أزرق بروموثيمول يكون أصفر في الحمض $\\ce{(CH3COOH)}$ الميثيل البرتقالي يكون أصفر في القاعدة (محلول النشادر)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الدليل (W) : أزرق بروموثيمول ؛ المحلول (X) : $\\ce{CH3COOH}$ ؛ الدليل (Y) : الميثيل البرتقالى ؛ المحلول (Z) : محلول النشادر"
+},
+{
+"k": "ب",
+"t": "الدليل (W) : الميثيل البرتقالى ؛ المحلول (X) : $\\ce{NaOH}$ ؛ الدليل (Y) : أزرق بروموثيمول ؛ المحلول (Z) : محلول النشادر"
+},
+{
+"k": "ج",
+"t": "الدليل (W) : الفينولفثالين ؛ المحلول (X) : $\\ce{NaOH}$ ؛ الدليل (Y) : عباد الشمس ؛ المحلول (Z) : $\\ce{H2CO3}$"
+},
+{
+"k": "د",
+"t": "الدليل (W) : عباد الشمس ؛ المحلول (X) : $\\ce{CH3COOH}$ ؛ الدليل (Y) : الفينولفثالين ؛ المحلول (Z) : $\\ce{H2CO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0027",
+"question": "يُستخدم المحلول (X) فى التمييز بين محلولى $\\ce{Fe^{2+}(aq)}$ ، $\\ce{Fe^{3+}(aq)}$\nما أثر إضافة قطرات من الدليلين (Y) ، (Z) - كلًا على حدى - إلى المحلول (X) ؟",
+"explanation": "المحلول (X) هو المحلول القلوي $\\ce{(NaOH}$ أو النشادر) الذي يميز بين $\\ce{Fe^{2+}}$ و $\\ce{Fe^{3+}}$ في القاعدة يكون عباد الشمس وأزرق بروموثيمول أزرقين، ويكون الميثيل البرتقالي أصفر",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أثر إضافة (Y) إلى (X) : يتلون المحلول باللون الأصفر ؛ أثر إضافة (Z) إلى (X) : يتلون المحلول باللون الأخضر الفاتح"
+},
+{
+"k": "ب",
+"t": "أثر إضافة (Y) إلى (X) : يتلون المحلول باللون الأزرق ؛ أثر إضافة (Z) إلى (X) : يتلون المحلول باللون الأصفر"
+},
+{
+"k": "ج",
+"t": "أثر إضافة (Y) إلى (X) : يتلون المحلول باللون الأحمر الوردى ؛ أثر إضافة (Z) إلى (X) : يتلون المحلول باللون البرتقالى"
+},
+{
+"k": "د",
+"t": "أثر إضافة (Y) إلى (X) : يتلون المحلول باللون الأزرق ؛ أثر إضافة (Z) إلى (X) : يتلون المحلول باللون الأخضر الفاتح"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0028",
+"question": "أى مما يلى يُعبر عن كل من الدليلين (1) ، (2) فى شكل فن المقابل ؟",
+"explanation": "(1) أحمر في $\\ce{HCl}$ وأزرق في $\\ce{Na2CO3}$ ، فهو عباد الشمس(2) أصفر في $\\ce{HNO3}$ وأزرق في $\\ce{Na2CO3}$ ، فهو أزرق بروموثيمول",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول والسؤال متعدد الأجزاء (2)",
+"options": [
+{
+"k": "أ",
+"t": "(1) : الميثيل البرتقالى ، (2) : عباد الشمس."
+},
+{
+"k": "ب",
+"t": "(1) : عباد الشمس ، (2) : الميثيل البرتقالى."
+},
+{
+"k": "ج",
+"t": "(1) : الفينولفثالين ، (2) : أزرق بروموثيمول."
+},
+{
+"k": "د",
+"t": "(1) : عباد الشمس ، (2) : أزرق بروموثيمول."
+}
+],
+"answer": "د",
+"figure": "figs/ch/quantitative_analysis/02.png",
+"figures": [
+"figs/ch/quantitative_analysis/02.png"
+]
+},
+{
+"id": "CH-L07-0029",
+"question": "يُستخدم محلول الفينولفثالين فى التمييز بين كل من ..........",
+"explanation": "الفينولفثالين عديم اللون في الحمض $\\ce{(HCl)}$ ووردي في القاعدة $\\ce{(NaOH)}$ ، فيميز بينهما",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl(aq)}$ , $\\ce{NaOH(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{H2O(l)}$ , $\\ce{HCl(aq)}$"
+},
+{
+"k": "ج",
+"t": "كاشف $\\ce{NO3^{-}}$ الأساسى ، $\\ce{H2O(l)}$"
+},
+{
+"k": "د",
+"t": "كاشف $\\ce{Fe^{2+}(aq)}$ الأساسى و $\\ce{Fe^{3+}(aq)}$ التأكيدى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0030",
+"question": "يُستخدم محلول هيدروكسيد البوتاسيوم فى التمييز بين كل مما يأتى، ماعدا ..........",
+"explanation": "$\\ce{KOH}$ قاعدة تعطي أزرق مع كل من أزرق بروموثيمول وعباد الشمسلذلك لا يميز بينهما، بخلاف باقي الأزواج",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الميثيل البرتقالى وأزرق بروموثيمول."
+},
+{
+"k": "ب",
+"t": "الفينولفثالين وعباد الشمس."
+},
+{
+"k": "ج",
+"t": "أزرق بروموثيمول وعباد الشمس."
+},
+{
+"k": "د",
+"t": "الفينولفثالين والميثيل البرتقالى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0031",
+"question": "لا يُمكن التمييز بين دليل عباد الشمس ودليل أزرق بروموثيمول، بعد إضافة ..........",
+"explanation": "بعد إضافة كاشف $\\ce{Al^{3+}}$ (محلول قلوي) يكون كلاهما أزرقمع الأحماض يكون عباد الشمس أحمر وأزرق بروموثيمول أصفر، وفي الماء بنفسجي وأخضر",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "كاشف كاتيون $\\ce{Hg^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{H2SO4(aq)}$"
+},
+{
+"k": "ج",
+"t": "كاشف كاتيون $\\ce{Al^{3+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{H2O(l)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0032",
+"question": "أى الغازات الآتية يلون دليلى الميثيل البرتقالى وعباد الشمس بلون مختلف عند إمراره فى كل منهما ؟",
+"explanation": "النشادر $\\ce{NH3}$ قاعدة: يتلون الميثيل البرتقالي بالأصفر وعباد الشمس بالأزرقالغازات الحمضية $\\ce{HCl}$ و $\\ce{SO2}$ تعطي الأحمر مع كليهما",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NH3(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CO2(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{SO2(g)}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0033",
+"question": "وعاء يحتوى على 10 mL من حمض هيدروكلوريك تركيزه 1 M مع قطرات من دليل الميثيل البرتقالى، أُضيف إليه 5 mL من محلول هيدروكسيد الصوديوم تركيزه 1 M ما التغير الحادث فى هذا الخليط ؟",
+"explanation": "$\\ce{HCl}$: 10 mmol ، و $\\ce{NaOH}$: 5 mmol ، فيتبقى 5 mmol من $\\ce{HCl}$ وتبقى الوسط حمضيًايظل الميثيل البرتقالي أحمر، وتقل حدة اللون لنقص تركيز $\\ce{H^{+}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتغير لون الميثيل البرتقالى من الأحمر إلى الأصفر."
+},
+{
+"k": "ب",
+"t": "يزداد تركيز أيونات $\\ce{H^{+}}$"
+},
+{
+"k": "ج",
+"t": "يتغير لون الميثيل البرتقالى من الأصفر إلى الأحمر."
+},
+{
+"k": "د",
+"t": "تقل حدة اللون."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0034",
+"question": "أُضيف الدليل (X) إلى محلول مائى يحتوى على 0.25 mol من هيدروكسيد الصوديوم، 0.2 mol من حمض الهيدروكلوريك. ما الدليل (X) المستخدم، وما لونه فى هذا المحلول المائى ؟",
+"explanation": "$\\ce{NaOH}$: 0.25 mol أكبر من $\\ce{HCl}$: 0.2 mol ، فيتبقى 0.05 mol من $\\ce{NaOH}$ والمحلول قاعديأزرق بروموثيمول يكون أزرق في القاعدة",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : عباد الشمس، أحمر."
+},
+{
+"k": "ب",
+"t": "(X) : أزرق بروموثيمول، أزرق."
+},
+{
+"k": "ج",
+"t": "(X) : ميثيل برتقالى، أحمر."
+},
+{
+"k": "د",
+"t": "(X) : فينولفثالين، عديم اللون."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0035",
+"question": "يُستخدم المحلول (X) ككاشف أساسى عن أنيون الثيوكبريتات ويُستخدم المحلول (Y) ككاشف تأكيدى لكاتيونات المجموعة التحليلية الثالثة. ما اللون المتكون عند إضافة قطرات من دليل الميثيل البرتقالى إلى كل من المحلولين (X) ، (Y) ؟",
+"explanation": "(X) كاشف الثيوكبريتات $\\ce{HCl}$ المخفف وهو حمضي، فيصبح الميثيل البرتقالي أحمر(Y) كاشف المجموعة الثالثة $\\ce{NH4OH}$ قلوي، فيصبح الميثيل البرتقالي أصفر",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : برتقالى ، (Y) : أحمر."
+},
+{
+"k": "ب",
+"t": "(X) : أحمر ، (Y) : أصفر."
+},
+{
+"k": "ج",
+"t": "(X) : أحمر ، (Y) : برتقالى."
+},
+{
+"k": "د",
+"t": "(X) : أصفر ، (Y) : أحمر."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0036",
+"question": "ثلاث عينات متماثلة تحتوى كل منها على خليط من 40 mL من حمض الكبريتيك تركيزه 0.5 M مع 50 mL من محلول هيدروكسيد الصوديوم تركيزه 0.4 M ما لون كل منها مع الأدلة التالية ؟",
+"explanation": "عدد مولات $\\ce{H^{+}}$ = 2 × (0.5 × 40) = 40 mmol عدد مولات $\\ce{OH^{-}}$ = 0.4 × 50 = 20 mmol الحمض زائد، فالمحلول حمضي: الميثيل البرتقالي أحمر وعباد الشمس أحمر وأزرق بروموثيمول أصفر",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "دليل الميثيل البرتقالى : أصفر ؛ دليل عباد الشمس : أزرق ؛ دليل أزرق بروموثيمول : أزرق"
+},
+{
+"k": "ب",
+"t": "دليل الميثيل البرتقالى : برتقالى ؛ دليل عباد الشمس : أرجوانى ؛ دليل أزرق بروموثيمول : أخضر فاتح"
+},
+{
+"k": "ج",
+"t": "دليل الميثيل البرتقالى : أحمر ؛ دليل عباد الشمس : أحمر ؛ دليل أزرق بروموثيمول : أزرق"
+},
+{
+"k": "د",
+"t": "دليل الميثيل البرتقالى : أحمر ؛ دليل عباد الشمس : أحمر ؛ دليل أزرق بروموثيمول : أصفر"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0037",
+"question": "يتلون دليل أزرق بروموثيمول باللون الأخضر فى الخليط المكون من ..........",
+"explanation": "يكون أزرق بروموثيمول أخضر في المحلول المتعادل (مولات $\\ce{H^{+}}$ = مولات $\\ce{OH^{-})KOH}$: 2.5 mmol من $\\ce{OH^{-}}$ ، و $\\ce{HCl}$: 2.5 mmol من $\\ce{H^{+}}$ فيتعادلان تمامًا",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "25 mL من محلول $\\ce{Ba(OH)2}$ تركيزه 0.1 M + 25 mL من حمض $\\ce{HNO3}$ تركيزه 0.1 M"
+},
+{
+"k": "ب",
+"t": "25 mL من محلول $\\ce{NaOH}$ تركيزه 0.1 M + 25 mL من حمض $\\ce{H2SO4}$ تركيزه 0.1 M"
+},
+{
+"k": "ج",
+"t": "25 mL من محلول $\\ce{KOH}$ تركيزه 0.1 M + 25 mL من حمض $\\ce{HCl}$ تركيزه 0.1 M"
+},
+{
+"k": "د",
+"t": "25 mL من محلول $\\ce{Ca(OH)2}$ تركيزه 0.1 M + 25 mL من حمض $\\ce{H3PO4}$ تركيزه 0.1 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0038",
+"question": "العبارات التالية تصف خطوات عملية معايرة «بدون ترتيب» :(١) : يتم تنقيط الحمض من السحاحة فى الدورق المخروطى حتى يتغير لون الدليل.(٢) : أضف دليل كيميائى مناسب.(٣) : انقل حجم معلوم من القلوى فى دورق مخروطى باستخدام الماصة.(٤) : سجل قراءة السحاحة الابتدائية للحمض.(٥) : سجل قراءة السحاحة النهائية للحمض. ما الترتيب الصحيح لخطوات عملية المعايرة ؟",
+"explanation": "الترتيب: نقل القلوي بالماصة (٣)، ثم إضافة الدليل (٢)، ثم قراءة السحاحة الابتدائية (٤)، ثم التنقيط (١)، ثم القراءة النهائية (٥)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "سلسلة، حساب كمى بالأرقام والسؤال متعدد الأجزاء (5)",
+"options": [
+{
+"k": "أ",
+"t": "(٢) ← (٤) ← (١) ← (٥) ← (٣)"
+},
+{
+"k": "ب",
+"t": "(٣) ← (٢) ← (٤) ← (١) ← (٥)"
+},
+{
+"k": "ج",
+"t": "(٣) ← (٤) ← (١) ← (٥) ← (٢)"
+},
+{
+"k": "د",
+"t": "(٤) ← (٣) ← (١) ← (٢) ← (٥)"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0039",
+"question": "عند إضافة 10 mL من حمض الكبريتيك تركيزه 0.5 M إلى 5 mL من محلول هيدروكسيد الصوديوم تركيزه 2 M أثناء عملية المعايرة، يصبح ..........",
+"explanation": "عدد مولات $\\ce{H^{+}}$ = 2 × 0.5 × 10 = 10 mmol عدد مولات $\\ce{OH^{-}}$ = 2 × 5 = 10 mmol فهما متساويان، أي أن التعادل تام",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "عدد مولات $\\ce{H^{+}(aq)}$ = عدد مولات $\\ce{OH^{-}(aq)}$"
+},
+{
+"k": "ب",
+"t": "nb < na"
+},
+{
+"k": "ج",
+"t": "عدد مولات $\\ce{H2SO4}$ < عدد مولات $\\ce{NaOH}$"
+},
+{
+"k": "د",
+"t": "(Mb Vb) = (Ma Va)"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0040",
+"question": "من التفاعل التالى :$\\ce{3 KOH(aq) + H3PO4(aq) -> K3PO4(aq) + 3 H2O(l)}$ ما حجم هيدروكسيد البوتاسيوم 0.2 M اللازم لمعايرة 25 mL من حمض الفوسفوريك 0.1 M ؟",
+"explanation": "عدد مولات الحمض = 0.1 × 25 = 2.5 mmol عدد مولات $\\ce{KOH}$ = 3 × 2.5 = 7.5 mmol الحجم = 7.5 ÷ 0.2 = 37.5 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "37.5 mL"
+},
+{
+"k": "ب",
+"t": "25 mL"
+},
+{
+"k": "ج",
+"t": "12.5 mL"
+},
+{
+"k": "د",
+"t": "18.75 mL"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0041",
+"question": "أُجريت معايرة 30 mL من حمض النيتريك 0.15 M باستخدام محلول بيكربونات الصوديوم 0.1 M. ما حجم محلول بيكربونات الصوديوم اللازم لعملية المعايرة ؟",
+"explanation": "$\\ce{HNO3}$ + $\\ce{NaHCO3}$ → $\\ce{NaNO3}$ + $\\ce{H2O}$ + $\\ce{CO2}$ (نسبة 1 : 1)\nعدد مولات الحمض = 0.15 × 30 = 4.5 mmol حجم $\\ce{NaHCO3}$ = 4.5 ÷ 0.1 = 45 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "30 mL"
+},
+{
+"k": "ب",
+"t": "35 mL"
+},
+{
+"k": "ج",
+"t": "40 mL"
+},
+{
+"k": "د",
+"t": "45 mL"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0042",
+"question": "يتفاعل محلول بيكبريتات الصوديوم مع محلول هيدروكسيد الصوديوم، تبعًا للمعادلة التالية :$\\ce{NaHSO4(aq) + NaOH(aq) -> Na2SO4(aq) + H2O(l)}$ ما حجم محلول $\\ce{NaOH}$ تركيزه 0.2 M اللازم للتفاعل تمامًا مع 0.01 mol من محلول بيكبريتات الصوديوم ؟",
+"explanation": "$\\ce{NaHSO4}$ + $\\ce{NaOH}$ → $\\ce{Na2SO4}$ + $\\ce{H2O}$ (نسبة 1 : 1)\nعدد مولات $\\ce{NaOH}$ = 0.01 mol الحجم = 0.01 ÷ 0.2 = 0.05 L = 50 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "20 mL"
+},
+{
+"k": "ب",
+"t": "50 mL"
+},
+{
+"k": "ج",
+"t": "100 mL"
+},
+{
+"k": "د",
+"t": "500 mL"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0043",
+"question": "أُجريت معايرة 23 mL من محلول هيدروكسيد الباريوم 1.63 M مع محلول حمض الكبريتيك فكان حجم الحمض المستهلك عند نقطة نهاية التفاعل 75 mL ، فإن مولارية الحمض تساوى ..........",
+"explanation": "$\\ce{Ba(OH)2}$ + $\\ce{H2SO4}$ → $\\ce{BaSO4}$ + $\\ce{2H2O}$ (نسبة 1 : 1)\nعدد مولات القاعدة = 1.63 × 23 ≈ 37.5 mmol تركيز الحمض = 37.5 ÷ 75 = 0.5 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.5 M"
+},
+{
+"k": "ب",
+"t": "0.25 M"
+},
+{
+"k": "ج",
+"t": "0.125 M"
+},
+{
+"k": "د",
+"t": "0.05 M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0044",
+"question": "من التفاعل المقابل :$\\ce{Na2CO3(s) + 2 HCl(aq) -> 2 NaCl(aq) + H2O(l) + CO2(g)}$ عند تمام معايرة 20 mL من كربونات الصوديوم 0.5 M استهلك 50 mL من المحلول القياسى الذى تركيزه ..........",
+"explanation": "عدد مولات $\\ce{Na2CO3}$ = 0.5 × 20 = 10 mmol عدد مولات $\\ce{HCl}$ = 2 × 10 = 20 mmol تركيز $\\ce{HCl}$ = 20 ÷ 50 = 0.4 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.4 M"
+},
+{
+"k": "ب",
+"t": "0.2 M"
+},
+{
+"k": "ج",
+"t": "0.02 M"
+},
+{
+"k": "د",
+"t": "0.04 M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0045",
+"question": "يتعادل 25 mL من هيدروكسيد الصوديوم تركيزه 0.1 M تمامًا مع 20 mL من حمض الكبريتيك. ما تركيز حمض الكبريتيك المستخدم ؟",
+"explanation": "$\\ce{H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O}$ عدد مولات $\\ce{NaOH}$ = 0.1 × 25 = 2.5 mmol ، فعدد مولات الحمض = 1.25 mmol التركيز = 1.25 ÷ 20 = 0.0625 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.0313 M"
+},
+{
+"k": "ب",
+"t": "0.0625 M"
+},
+{
+"k": "ج",
+"t": "0.125 M"
+},
+{
+"k": "د",
+"t": "0.25 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0046",
+"question": "عند خلط 100 mL من حمض $\\ce{HCl}$ تركيزه 0.1 M مع 100 mL من محلول $\\ce{NaOH}$ تركيزه 0.2 M يتكون ..........",
+"explanation": "عدد مولات $\\ce{HCl}$ = 0.1 × 100 = 10 mmol ، وعدد مولات $\\ce{NaOH}$ = 0.2 × 100 = 20 mmol يتبقى 10 mmol من $\\ce{NaOH}$ في 200 mL التركيز = 10 ÷ 200 = 0.05 M ، والمحلول قاعدي",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول قاعدى تركيزه 0.01 M"
+},
+{
+"k": "ب",
+"t": "محلول حامضى تركيزه 0.01 M"
+},
+{
+"k": "ج",
+"t": "محلول قاعدى تركيزه 0.05 M"
+},
+{
+"k": "د",
+"t": "محلول حامضى تركيزه 0.05 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0047",
+"question": "عند إضافة 25 mL من محلول هيدروكسيد الصوديوم إلى 50 mL من حمض الكبريتيك تستهلك كل المتفاعلات. أى مما يلى يُعبر عن تركيز محلول هيدروكسيد الصوديوم ؟",
+"explanation": "$\\ce{H2SO4 + 2 NaOH -> Na2SO4 + 2 H2O}$ مولات $\\ce{NaOH}$ = 2 × مولات $\\ce{H2SO4}$ ، أي M × 25 = 2 × M(acid) × 50 تركيز $\\ce{NaOH}$ = 4 × تركيز الحمض",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أربعة أمثال تركيز حمض الكبريتيك."
+},
+{
+"k": "ب",
+"t": "يساوى تركيز حمض الكبريتيك."
+},
+{
+"k": "ج",
+"t": "ضعف تركيز حمض الكبريتيك."
+},
+{
+"k": "د",
+"t": "نصف تركيز حمض الكبريتيك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0048",
+"question": "لزم 22.52 mL من محلول $\\ce{MnO4^{-}}$ تركيزه 0.015 M لحساب تركيز $\\ce{Fe^{2+}}$ فى 25 mL من محلول أحد أملاحه تبعًا للمعادلة التالية :$\\ce{MnO4^{-}(aq) + 5 Fe^{2+}(aq) + 8 H^{+}(aq) -> Mn^{2+}(aq) + 5 Fe^{3+}(aq) + 4 H2O(l)}$ ما تركيز محلول $\\ce{Fe^{2+}}$ المستخدم ؟",
+"explanation": "عدد مولات $\\ce{MnO4^{-}}$ = 0.015 × 22.52 = 0.3378 mmol كل 1 mol من $\\ce{MnO4^{-}}$ يتفاعل مع 5 mol من $\\ce{Fe^{2+}}$ ، فعدد مولات $\\ce{Fe^{2+}}$ = 1.689 mmol التركيز = 1.689 ÷ 25 ≈ 0.068 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.136 M"
+},
+{
+"k": "ب",
+"t": "0.068 M"
+},
+{
+"k": "ج",
+"t": "$1.689×10^{-3}$ M"
+},
+{
+"k": "د",
+"t": "$3.378×10^{-4}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0049",
+"question": "من التفاعل المقابل :$\\ce{2 MnO4^{-} + 5 H2C2O4 + 6 H^{+} -> 2 Mn^{2+} + 10 CO2 + 8 H2O}$ لزم لمعايرة 0.134 g من حمض الأكساليك $\\ce{H2C2O4}$ ، 24.7 mL من محلول البرمنجنات، تركيزه ..........$\\ce{[H2C2O4}$ = 90 g/mol]",
+"explanation": "عدد مولات $\\ce{H2C2O4}$ = 0.134 ÷ 90 = 1.489 mmol كل 5 mol من الحمض تتفاعل مع 2 mol من $\\ce{MnO4^{-}}$ ، فعدد مولات $\\ce{MnO4^{-}}$ = 1.489 × 2 ÷ 5 = 0.5956 mmol التركيز = 0.5956 ÷ 24.7 ≈ $2.41×10^{-2}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$5.96×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "$1.49×10^{-3}$ M"
+},
+{
+"k": "ج",
+"t": "$2.41×10^{-2}$ M"
+},
+{
+"k": "د",
+"t": "$6.03×10^{-2}$ M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0050",
+"question": "خليط كتلته 50 g مكون من ملحى كربونات الصوديوم وكلوريد الصوديوم، لزم للتفاعل تمامًا معه 1 L من حمض $\\ce{HCl}$ تركيزه 0.45 M ، فيكون تركيز $\\ce{NaCl}$ فى المحلول الناتج ..........$\\ce{[NaCl}$ = 58.5 g/mol , $\\ce{Na2CO3}$ = 106 g/mol]",
+"explanation": "$\\ce{Na2CO3 + 2 HCl -> 2 NaCl + H2O + CO2}$ عدد مولات $\\ce{HCl}$ = 0.45 mol ، فعدد مولات $\\ce{Na2CO3}$ = 0.225 mol أي 23.85 g كتلة $\\ce{NaCl}$ الأصلي = 50 − 23.85 = 26.15 g = 0.447 molNaCl الناتج من التفاعل = 0.45 mol المجموع = 0.897 mol في 1 L ، فالتركيز ≈ 0.9 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.364 M"
+},
+{
+"k": "ب",
+"t": "0.447 M"
+},
+{
+"k": "ج",
+"t": "0.6 M"
+},
+{
+"k": "د",
+"t": "0.9 M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0051",
+"question": "ما حجم وتركيز محلول هيدروكسيد الصوديوم اللازم للتعادل تمامًا مع 20 mL من حمض الكبريتيك تركيزه 0.5 M ؟",
+"explanation": "عدد مولات $\\ce{H2SO4}$ = 0.5 × 20 = 10 mmol ، فيلزم 20 mmol من $\\ce{NaOH40}$ mL × 0.5 M = 20 mmol ، فهذا هو الاختيار الصحيح",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "الحجم : 20 mL ؛ التركيز : 0.5 M"
+},
+{
+"k": "ب",
+"t": "الحجم : 40 mL ؛ التركيز : 0.5 M"
+},
+{
+"k": "ج",
+"t": "الحجم : 40 mL ؛ التركيز : 0.1 M"
+},
+{
+"k": "د",
+"t": "الحجم : 20 mL ؛ التركيز : 0.1 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0052",
+"question": "أى مما يلى يُعبر عن حجم وتركيز كلًا من محلول هيدروكسيد الكالسيوم وحمض الهيدروكلوريك اللازمين للتعادل ؟",
+"explanation": "$\\ce{Ca(OH)2 + 2 HCl -> CaCl2 + 2 H2O}$ ، أي أن مولات $\\ce{OH^{-}}$ = مولات $\\ce{H^{+}Ca(OH)2}$: x mL و y M → 2xy mmol من $\\ce{OH^{-}HCl}$: 2x mL و y M → 2xy mmol من $\\ce{H^{+}}$ ، فالكميتان متساويتان",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "هيدروكسيد الكالسيوم : الحجم x mL ، التركيز 2y M ؛ حمض الهيدروكلوريك : الحجم 2x mL ، التركيز y M"
+},
+{
+"k": "ب",
+"t": "هيدروكسيد الكالسيوم : الحجم 2x mL ، التركيز y M ؛ حمض الهيدروكلوريك : الحجم x mL ، التركيز 2y M"
+},
+{
+"k": "ج",
+"t": "هيدروكسيد الكالسيوم : الحجم x mL ، التركيز y M ؛ حمض الهيدروكلوريك : الحجم 2x mL ، التركيز y M"
+},
+{
+"k": "د",
+"t": "هيدروكسيد الكالسيوم : الحجم 2x mL ، التركيز 2y M ؛ حمض الهيدروكلوريك : الحجم x mL ، التركيز 2y M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0053",
+"question": "ما عدد مولات $\\ce{KOH}$ اللازمة للتعادل تمامًا مع 20 mL من حمض $\\ce{H2SO4}$ تركيزه 1 M ؟",
+"explanation": "عدد مولات $\\ce{H2SO4}$ = 1 × 0.02 = 0.02 molH₂SO₄ + $\\ce{2KOH}$ → $\\ce{K2SO4}$ + $\\ce{2H2O}$ ، فعدد مولات $\\ce{KOH}$ = 2 × 0.02 = 0.04 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.01 mol"
+},
+{
+"k": "ب",
+"t": "0.02 mol"
+},
+{
+"k": "ج",
+"t": "0.03 mol"
+},
+{
+"k": "د",
+"t": "0.04 mol"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0054",
+"question": "ما حجم حمض $\\ce{HCl}$ تركيزه 0.1 M اللازم للتفاعل تمامًا مع 1 g من كربونات الكالسيوم النقية ؟ $\\ce{[CaCO3}$ = 100 g/mol]",
+"explanation": "$\\ce{CaCO3 + 2 HCl -> CaCl2 + H2O + CO2}$ عدد مولات $\\ce{CaCO3}$ = 1 ÷ 100 = 0.01 mol ، فعدد مولات $\\ce{HCl}$ = 0.02 mol الحجم = 0.02 ÷ 0.1 = 0.2 L = 200 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "100 mL"
+},
+{
+"k": "ب",
+"t": "150 mL"
+},
+{
+"k": "ج",
+"t": "200 mL"
+},
+{
+"k": "د",
+"t": "250 mL"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0055",
+"question": "ما تركيز حمض الهيدروكلوريك الذى يتعادل 25 mL منه مع 0.84 g من بيكربونات الصوديوم ؟ $\\ce{[NaHCO3}$ = 84 g/mol]",
+"explanation": "عدد مولات $\\ce{NaHCO3}$ = 0.84 ÷ 84 = 0.01 molHCl + $\\ce{NaHCO3}$ → $\\ce{NaCl}$ + $\\ce{H2O}$ + $\\ce{CO2}$ (نسبة 1 : 1)التركيز = 0.01 ÷ 0.025 = 0.4 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.02 M"
+},
+{
+"k": "ب",
+"t": "0.04 M"
+},
+{
+"k": "ج",
+"t": "0.2 M"
+},
+{
+"k": "د",
+"t": "0.4 M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0056",
+"question": "ما حجم حمض الكبريتيك 0.2 M اللازم لمعايرة 500 mL من محلول هيدروكسيد الصوديوم يحتوى اللتر منه على 1.2 g من المادة المذابة ؟ $\\ce{[NaOH}$ = 40 g/mol]",
+"explanation": "كتلة $\\ce{NaOH}$ في 500 mL = 1.2 × 0.5 = 0.6 g ، أي 0.6 ÷ 40 = 15 mmolH₂SO₄ + $\\ce{2NaOH}$ → $\\ce{Na2SO4}$ + $\\ce{2H2O}$ ، فعدد مولات الحمض = 7.5 mmol الحجم = 7.5 ÷ 0.2 = 37.5 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "37.5 mL"
+},
+{
+"k": "ب",
+"t": "50 mL"
+},
+{
+"k": "ج",
+"t": "75 mL"
+},
+{
+"k": "د",
+"t": "100 mL"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0057",
+"question": "ما كتلة $\\ce{Ca(OH)2}$ التى تتعادل تمامًا مع 100 mL من حمض فوسفوريك تركيزه 0.1 M ؟[Ca = 40 , O = 16 , H = 1]",
+"explanation": "عدد مولات $\\ce{H3PO4}$ = 0.1 × 0.1 = 0.01 mol ، أي 0.03 mol من $\\ce{H^{+}Ca(OH)2}$ يعطي 2 $\\ce{OH^{-}}$ ، فعدد مولاته = 0.03 ÷ 2 = 0.015 mol الكتلة = 0.015 × 74 = 1.11 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.49 g"
+},
+{
+"k": "ب",
+"t": "0.74 g"
+},
+{
+"k": "ج",
+"t": "1.11 g"
+},
+{
+"k": "د",
+"t": "2.22 g"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0058",
+"question": "يلزم 15 mL من محلول هيدروكسيد الصوديوم لمعايرة 25 mL من حمض الكبريتيك تركيزه 0.1 M ما كتلة $\\ce{NaOH}$ المذابة فى 450 mL من محلول هيدروكسيد الصوديوم المستخدم فى عملية المعايرة ؟[Na = 23 , O = 16 , H = 1]",
+"explanation": "عدد مولات $\\ce{H2SO4}$ = 0.1 × 25 = 2.5 mmol ، فعدد مولات $\\ce{NaOH}$ = 5 mmol في 15 mL تركيز $\\ce{NaOH}$ = 5 ÷ 15 = 0.333 M مولات $\\ce{NaOH}$ في 450 mL = 0.333 × 450 = 150 mmol ، والكتلة = 0.15 × 40 = 6 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2 g"
+},
+{
+"k": "ب",
+"t": "4.5 g"
+},
+{
+"k": "ج",
+"t": "6 g"
+},
+{
+"k": "د",
+"t": "6.3 g"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0059",
+"question": "حمض أحادى البروتون كتلته المولية 204.22 g/mol يلزم 0.512 g منه للتعادل تمامًا مع 36.78 mL من محلول $\\ce{NaOH}$ ، ما تركيز محلول $\\ce{NaOH}$ المستخدم ؟",
+"explanation": "حمض أحادي البروتون: عدد مولاته = 0.512 ÷ 204.22 = 2.507 mmol وهو يساوي عدد مولات $\\ce{NaOH}$ (نسبة 1 : 1)التركيز = 2.507 ÷ 36.78 ≈ 0.0682 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.00251 M"
+},
+{
+"k": "ب",
+"t": "0.0139 M"
+},
+{
+"k": "ج",
+"t": "0.0682 M"
+},
+{
+"k": "د",
+"t": "0.092 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0060",
+"question": "0.307 g من حمض ثلاثى البروتون لزم لمعايرته 35.2 mL من محلول $\\ce{NaOH}$ تركيزه 0.106 M ما الكتلة المولية للحمض المستخدم ؟",
+"explanation": "عدد مولات $\\ce{NaOH}$ = 0.106 × 35.2 = 3.731 mmol الحمض ثلاثي البروتون، فعدد مولاته = 3.731 ÷ 3 = 1.244 mmol الكتلة المولية = 0.307 ÷ 1.244 × 1000 ≈ 246.84 g/mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "151.28 g/mol"
+},
+{
+"k": "ب",
+"t": "165 g/mol"
+},
+{
+"k": "ج",
+"t": "171 g/mol"
+},
+{
+"k": "د",
+"t": "246.84 g/mol"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0061",
+"question": "يتعادل 0.45 g من حمض معدنى كتلته المولية 90 g/mol تمامًا مع 20 mL من محلول $\\ce{KOH}$ تركيزه 0.5 M فيكون الحمض ..........",
+"explanation": "عدد مولات الحمض = 0.45 ÷ 90 = 5 mmol عدد مولات $\\ce{KOH}$ = 0.5 × 20 = 10 mmol كل مول من الحمض يستهلك 2 mol من $\\ce{KOH}$ ، فالحمض ثنائي البروتون",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أحادى البروتون."
+},
+{
+"k": "ب",
+"t": "ثنائى البروتون."
+},
+{
+"k": "ج",
+"t": "ثلاثى البروتون."
+},
+{
+"k": "د",
+"t": "رباعى البروتون."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0062",
+"question": "أُذيب 0.06 g من قاعدة أحادية الهيدروكسيد فى الماء لعمل محلول، وقد تم استهلاك هذا المحلول فى معايرة 15 mL من حمض أحادى البروتون تركيزه 0.1 M ما الكتلة المولية للقاعدة المستخدمة ؟",
+"explanation": "عدد مولات الحمض = 0.1 × 15 = 1.5 mmol ، وهي تساوي عدد مولات القاعدة (1 : 1)الكتلة المولية = 0.06 ÷ 1.5 × 1000 = 40 g/mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "40 g/mol"
+},
+{
+"k": "ب",
+"t": "56 g/mol"
+},
+{
+"k": "ج",
+"t": "60 g/mol"
+},
+{
+"k": "د",
+"t": "98 g/mol"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0063",
+"question": "عند معايرة محلول يحتوى على 1 g من عينة غير نقية من بيكربونات الصوديوم، لزم 7.15 mL من حمض الكبريتيك تركيزه 0.1 M للوصول إلى نقطة التعادل. ما النسبة المئوية الكتلية لبيكربونات الصوديوم فى العينة ؟ $\\ce{[NaHCO3}$ = 84 g/mol]",
+"explanation": "$\\ce{H2SO4 + 2 NaHCO3 -> Na2SO4 + 2 H2O + 2 CO2}$ عدد مولات الحمض = 0.1 × 7.15 = 0.715 mmol ، فعدد مولات $\\ce{NaHCO3}$ = 1.43 mmol الكتلة = 1.43 × 84 = 120 mg = 0.12 g ، فالنسبة = 12%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3%"
+},
+{
+"k": "ب",
+"t": "6%"
+},
+{
+"k": "ج",
+"t": "12%"
+},
+{
+"k": "د",
+"t": "24%"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0064",
+"question": "عينة كتلتها 0.2 g من خليط يحتوى على كلوريد الصوديوم وهيدروكسيد الصوديوم، لزم للتفاعل معها تمامًا 10 mL من حمض الهيدروكلوريك 0.2 M ما النسبة المئوية الكتلية لكلوريد الصوديوم فى الخليط ؟[Na = 23 , O = 16 , H = 1]",
+"explanation": "عدد مولات $\\ce{HCl}$ = 0.2 × 10 = 2 mmol ، وهي تساوي عدد مولات $\\ce{NaOH}$ كتلة $\\ce{NaOH}$ = 2 × 40 = 80 mg = 0.08 g كتلة $\\ce{NaCl}$ = 0.2 − 0.08 = 0.12 g ، فالنسبة = (0.12 ÷ 0.2) × 100 = 60%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "80%"
+},
+{
+"k": "ب",
+"t": "60%"
+},
+{
+"k": "ج",
+"t": "40%"
+},
+{
+"k": "د",
+"t": "20%"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0065",
+"question": "يلزم 10 mL من حمض $\\ce{HCl}$ لمعادلة 0.3 g من عينة غير نقية من أكسيد الماغنسيوم، ويلزم 3 mL من نفس الحمض لمعادلة 0.045 g من كربونات الكالسيوم النقية. ما النسبة المئوية لأكسيد الماغنسيوم فى العينة غير النقية ؟ $\\ce{[MgO}$ = 40 g/mol , $\\ce{CaCO3}$ = 100 g/mol]",
+"explanation": "$\\ce{CaCO3}$ النقي: 0.045 ÷ 100 = 0.45 mmol يلزمه 0.9 mmol من $\\ce{HCl}$ في 3 mL ، فتركيز الحمض = 0.3 M في 10 mL يوجد 3 mmol من $\\ce{HCl}$ ، فعدد مولات $\\ce{MgO}$ = 1.5 mmol $\\ce{(MgO}$ + $\\ce{2HCl)}$ كتلة $\\ce{MgO}$ = 1.5 × 40 = 60 mg = 0.06 g ، فالنسبة = (0.06 ÷ 0.3) × 100 = 20%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "20%"
+},
+{
+"k": "ب",
+"t": "30%"
+},
+{
+"k": "ج",
+"t": "60%"
+},
+{
+"k": "د",
+"t": "80%"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0066",
+"question": "عينة غير نقية من كربونات الكالسيوم كتلتها 12 g أُضيف إليها وفرة من حمض الهيدروكلوريك المخفف، فتكون 2.64 L من غاز ثانى أكسيد الكربون (at STP). ما درجة نقاء عينة كربونات الكالسيوم ؟ $\\ce{[CaCO3}$ = 100 g/mol]",
+"explanation": "$\\ce{CaCO3 + 2 HCl -> CaCl2 + H2O + CO2}$ عدد مولات $\\ce{CO2}$ = 2.64 ÷ 22.4 = 0.1179 mol ، وهو يساوي عدد مولات $\\ce{CaCO3}$ الكتلة النقية = 11.79 g ، فالنقاء = (11.79 ÷ 12) × 100 ≈ 98.2%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "42.75%"
+},
+{
+"k": "ب",
+"t": "47.88%"
+},
+{
+"k": "ج",
+"t": "70%"
+},
+{
+"k": "د",
+"t": "98.2%"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0067",
+"question": "عينة من كربونات الكالسيوم درجة نقاءها 85% وكتلتها 100 g يلزم لمعايرتها 2.5 L من حمض الهيدروكلوريك تركيزه ..........$\\ce{[CaCO3}$ = 100 g/mol]",
+"explanation": "كتلة $\\ce{CaCO3}$ النقية = 100 × 0.85 = 85 g = 0.85 mol عدد مولات $\\ce{HCl}$ = 2 × 0.85 = 1.7 mol التركيز = 1.7 ÷ 2.5 = 0.68 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.34 M"
+},
+{
+"k": "ب",
+"t": "0.4 M"
+},
+{
+"k": "ج",
+"t": "0.68 M"
+},
+{
+"k": "د",
+"t": "0.8 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0068",
+"question": "محلول مائى يحتوى على 6.5 g من $\\ce{NaCl}$ درجة نقاءه 90% تم تحليله كهربيًا، تبعًا للمعادلة التالية :$\\ce{2 NaCl(aq) + 2 H2O(l) -> Cl2(g) + H2(g) + 2 NaOH(aq)}$ ما حجم حمض الهيدروكلوريك تركيزه 1 M اللازم للتعادل تمامًا مع $\\ce{NaOH}$ الناتج ؟ $\\ce{[NaCl}$ = 58.5 g/mol]",
+"explanation": "كتلة $\\ce{NaCl}$ النقية = 6.5 × 0.9 = 5.85 g = 0.1 mol من المعادلة: 2 mol من $\\ce{NaCl}$ تعطي 2 mol من $\\ce{NaOH}$ ، فعدد مولات $\\ce{NaOH}$ = 0.1 mol مولات $\\ce{HCl}$ اللازمة = 0.1 mol ، فالحجم = 0.1 ÷ 1 = 0.1 L = 100 mL",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "100 mL"
+},
+{
+"k": "ب",
+"t": "200 mL"
+},
+{
+"k": "ج",
+"t": "1000 mL"
+},
+{
+"k": "د",
+"t": "2000 mL"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0069",
+"question": "عينة من كربونات الماغنسيوم كتلتها 1.68 g قُسمت إلى جزئين متساويين وأُضيف إلى :• الجزء الأول منها 25 mL من حمض $\\ce{HCl}$ تركيزه 2 M (الحالة الأولى).• الجزء الثانى منها 25 mL من حمض $\\ce{H2SO4}$ تركيزه 0.25 M (الحالة الثانية). ما حجم الغاز الناتج فى كل من الحالتين (at STP) ؟ $\\ce{[MgCO3}$ = 84 g/mol]",
+"explanation": "كل جزء كتلته 0.84 g أي 0.01 mol من $\\ce{MgCO3}$ الحالة الأولى: $\\ce{HCl}$ = 50 mmol وهو أكثر من اللازم (20 mmol)، فالغاز = 0.01 mol = 224 mL الحالة الثانية: $\\ce{H2SO4}$ = 6.25 mmol أقل من اللازم (10 mmol)، فالغاز = 6.25 mmol = 140 mL أقل من الأولى",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "فى الحالة الأولى : 140 mL ، فى الحالة الثانية : يساوى حجم غاز الحالة الأولى."
+},
+{
+"k": "ب",
+"t": "فى الحالة الأولى : 140 mL ، فى الحالة الثانية : أكبر من حجم غاز الحالة الأولى."
+},
+{
+"k": "ج",
+"t": "فى الحالة الأولى : 224 mL ، فى الحالة الثانية : أقل من حجم غاز الحالة الأولى."
+},
+{
+"k": "د",
+"t": "فى الحالة الأولى : 224 mL ، فى الحالة الثانية : يساوى حجم غاز الحالة الأولى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0070",
+"question": "عينة من ملح متهدرت كتلتها 4.92 g سُخنت حتى ثبتت كتلتها عند 2.4 g ، ما عدد جزيئات ماء التبلر فى العينة ؟ $\\ce{[H2O}$ = 18 g/mol]",
+"explanation": "كتلة الماء المفقود = 4.92 − 2.4 = 2.52 g عدد المولات = 2.52 ÷ 18 = 0.14 mol عدد الجزيئات = 0.14 × $6.02×10^{23}$ = $8.428×10^{22}$ molecule",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$8.428×10^{22}$ Molecule"
+},
+{
+"k": "ب",
+"t": "$4.34×10^{24}$ Molecule"
+},
+{
+"k": "ج",
+"t": "14 Molecule"
+},
+{
+"k": "د",
+"t": "7 Molecule"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0071",
+"question": "عند تسخين عينة من كلوريد الكالسيوم المتهدرت بشدة تم فقد 24.5% من كتلة العينة، ما الصيغة الجزيئية للملح المتهدرت ؟ $\\ce{[CaCl2}$ = 111 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "نفرض عينة 100 g: كتلة الماء 24.5 g أي 1.36 mol كتلة $\\ce{CaCl2}$ = 75.5 g أي 0.68 mol النسبة = 1.36 ÷ 0.68 = 2 ، فالصيغة $\\ce{CaCl2.2H2O}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CaCl2.4H2O}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CaCl2.3H2O}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CaCl2.2H2O}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CaCl2.6H2O}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0072",
+"question": "عند تسخين 2.68 g من بللورات كبريتات الصوديوم بشدة، تبخر 1.26 g من الماء، ويستنتج من ذلك أن الصيغة الجزيئية لهذه البللورات هى ..........[Na = 23 , S = 32 , O = 16 , H = 1]",
+"explanation": "عدد مولات الماء = 1.26 ÷ 18 = 0.07 mol كتلة $\\ce{Na2SO4}$ = 2.68 − 1.26 = 1.42 g = 0.01 mol (الكتلة المولية 142)\nعدد مولات الماء لكل مول ملح = 0.07 ÷ 0.01 = 7 ، فالصيغة $\\ce{Na2SO4.7H2O}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 72,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Na2SO4.H2O}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2Na2SO4.H2O}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Na2SO4.7H2O}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Na2SO4.8H2O}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0073",
+"question": "ما عدد مولات ماء التبلر الموجودة فى المول الواحد من بللورات كبريتات الخارصين المتهدرتة كتلته المولية 287.4 g/mol ؟[Zn = 65.4 , S = 32 , O = 16 , H = 1]",
+"explanation": "كتلة $\\ce{ZnSO4}$ اللامائي = 65.4 + 32 + 64 = 161.4 g/mol كتلة ماء التبلر = 287.4 − 161.4 = 126 g عدد المولات = 126 ÷ 18 = 7 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 73,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "5 mol"
+},
+{
+"k": "ب",
+"t": "6 mol"
+},
+{
+"k": "ج",
+"t": "7 mol"
+},
+{
+"k": "د",
+"t": "8 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0074",
+"question": "عينة من كلوريد الكوبلت المتهدرت $\\ce{CoCl2.6H2O}$ ، تم تسخينها بشدة حتى ثبتت كتلتها عند 1.7 g ما عدد مولات بخار الماء المتطاير من العينة ؟ $\\ce{[CoCl2}$ = 130 g/mol]",
+"explanation": "كتلة $\\ce{CoCl2}$ اللامائي = 1.7 g أي 1.7 ÷ 130 = 0.01308 mol كل 1 mol منه يرتبط بـ 6 mol من الماءعدد مولات بخار الماء = 6 × 0.01308 ≈ 0.078 mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 74,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.156 mol"
+},
+{
+"k": "ب",
+"t": "0.0156 mol"
+},
+{
+"k": "ج",
+"t": "0.078 mol"
+},
+{
+"k": "د",
+"t": "0.78 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0075",
+"question": "إذا كانت النسبة المئوية لماء التبلر فى كبريتات الماغنسيوم المائية تساوى 51.22% ما قيمة (X) فى MgSO₄.XH₂O ؟ $\\ce{[MgSO4}$ = 120 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "نفرض 100 g من الملح: كتلة الماء 51.22 g وكتلة $\\ce{MgSO4}$ = 48.78 gX = (51.22 ÷ 18) ÷ (48.78 ÷ 120) = 2.846 ÷ 0.4065 = 7",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 75,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "7"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0076",
+"question": "عينة من كربونات الصوديوم المائية Na₂CO₃.XH₂O تمت معادلتها تمامًا بحمض هيدروكلوريك تركيزه 0.1 M وحجمه 50 mL ما عدد مولات ماء التبلر فى العينة ؟",
+"explanation": "$\\ce{Na2CO3 + 2 HCl -> 2 NaCl + H2O + CO2}$ عدد مولات $\\ce{HCl}$ = 0.1 × 0.05 = 0.005 mol ، فعدد مولات $\\ce{Na2CO3}$ = 0.0025 mol لكل مول من الملح X مول من ماء التبلر، فعدد مولات الماء = 0.0025X mol",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 76,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.025X mol"
+},
+{
+"k": "ب",
+"t": "0.05X mol"
+},
+{
+"k": "ج",
+"t": "0.0025X mol"
+},
+{
+"k": "د",
+"t": "0.052X mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0077",
+"question": "عينة كتلتها 2 g من كربونات الصوديوم المتبلرة Na₂CO₃.XH₂O يلزم لمعايرتها 0.025 mol من حمض $\\ce{HCl}$ ما قيمة عدد مولات ماء التبلر (X) ؟ $\\ce{[Na2CO3}$ = 106 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "عدد مولات $\\ce{Na2CO3}$ = 0.025 ÷ 2 = 0.0125 mol الكتلة المولية للملح المتبلر = 2 ÷ 0.0125 = 160 g/mol كتلة الماء = 160 − 106 = 54 g ، فعدد المولات = 54 ÷ 18 = 3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 77,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "3 mol"
+},
+{
+"k": "ب",
+"t": "5 mol"
+},
+{
+"k": "ج",
+"t": "7 mol"
+},
+{
+"k": "د",
+"t": "10 mol"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0078",
+"question": "أُذيب 0.2537 g من بللورات صودا الغسيل (كربونات الصوديوم المتبلرة) فى الماء لعمل محلول حجمه 20 mL فإذا لزم لمعايرة هذا الحجم من المحلول 10.8 mL من حمض الكبريتيك تركيزه 0.05 M ما النسبة المئوية لماء التبلر فى هذه البللورات ؟ $\\ce{[Na2CO3}$ = 106 g/mol]",
+"explanation": "$\\ce{Na2CO3}$ + $\\ce{H2SO4}$ → $\\ce{Na2SO4}$ + $\\ce{H2O}$ + $\\ce{CO2}$ (نسبة 1 : 1)\nعدد مولات $\\ce{H2SO4}$ = 0.05 × 10.8 = 0.54 mmol ، فكتلة $\\ce{Na2CO3}$ = 0.54 × 106 = 57.24 mg كتلة الماء = 0.2537 − 0.05724 = 0.19646 g النسبة = (0.19646 ÷ 0.2537) × 100 ≈ 77.44%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 78,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "22.56%"
+},
+{
+"k": "ب",
+"t": "34.32%"
+},
+{
+"k": "ج",
+"t": "46.12%"
+},
+{
+"k": "د",
+"t": "77.44%"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0079",
+"question": "عينة من CuSO₄.XH₂O كتلتها 8.84 g تم تجفيفها تمامًا فأصبحت كتلتها 5.65 g ، ما عدد جزيئات الماء فى مول من الملح المتهدرت ؟ $\\ce{[CuSO4}$ = 159.5 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "كتلة الماء = 8.84 − 5.65 = 3.19 g أي 0.1772 mol عدد مولات $\\ce{CuSO4}$ = 5.65 ÷ 159.5 = 0.03542 mol عدد مولات الماء لكل مول ملح = 0.1772 ÷ 0.03542 = 5 عدد الجزيئات = 5 × $6.02×10^{23}$ = $3.01×10^{24}$ molecule",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 79,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.204×10^{24}$ Molecule"
+},
+{
+"k": "ب",
+"t": "$1.07×10^{23}$ Molecule"
+},
+{
+"k": "ج",
+"t": "$3.01×10^{24}$ Molecule"
+},
+{
+"k": "د",
+"t": "$2.14×10^{23}$ Molecule"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0080",
+"question": "عملية التحليل الكتلى بطريقة الترسيب تتم بتفاعل حمض الكبريتيك المخفف مع ..........",
+"explanation": "$\\ce{H2SO4 + BaCl2 -> BaSO4 + 2 HCl}$ يتكون راسب $\\ce{BaSO4}$ الأبيض الذي يُرشَّح ويُوزن",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 80,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول كلوريد الباريوم."
+},
+{
+"k": "ب",
+"t": "محلول هيدروكسيد الصوديوم."
+},
+{
+"k": "ج",
+"t": "محلول نترات الصوديوم."
+},
+{
+"k": "د",
+"t": "ملح كربونات النحاس $\\ce{(II)}$."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0081",
+"question": "أُضيف 15 mL من محلول $\\ce{AgNO3}$ تركيزه 1 M إلى 10 mL من محلول $\\ce{K2CrO4}$ تركيزه 1 M فتكون راسب. ما الأيونات الموجودة فى خليط التفاعل بعد انتهاء التفاعل ؟",
+"explanation": "$\\ce{2 AgNO3 + K2CrO4 -> Ag2CrO4 + 2 KNO3}$ عدد مولات $\\ce{Ag^{+}}$ = 15 mmol تحتاج 7.5 mmol من $\\ce{CrO4^{2-}}$ والمتوفر 10 mmol يزيد 2.5 mmol من $\\ce{CrO4^{2-}}$ ، وتبقى أيونات $\\ce{NO3^{-}}$ و $\\ce{K^{+}}$ ، ولا يبقى $\\ce{Ag^{+}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 81,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$ , $\\ce{NO3^{-}}$ , $\\ce{K^{+}}$ , $\\ce{CrO4^{2-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ag^{+}}$ , $\\ce{NO3^{-}}$ , $\\ce{K^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{K^{+}}$ , $\\ce{CrO4^{2-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{NO3^{-}}$ , $\\ce{K^{+}}$ , $\\ce{CrO4^{2-}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0082",
+"question": "فى إحدى التجارب المعملية تم خلط 4 mL من محلول كلوريد الحديد $\\ce{(III)}$ تركيزه 1 M مع 4 mL من محلول هيدروكسيد الصوديوم تركيزه 1 M ما الذى يمكن ملاحظته عند انتهاء التفاعل ؟",
+"explanation": "$\\ce{FeCl3}$ + $\\ce{3NaOH}$ → $\\ce{Fe(OH)3}$ + $\\ce{3NaClNaOH}$: 4 mmol تحتاج 1.33 mmol من $\\ce{FeCl3}$ فقط ، فيزيد $\\ce{FeCl3}$ يترسب $\\ce{Fe(OH)3}$ البني المحمر ويبقى في المحلول مركبان: $\\ce{FeCl3}$ و $\\ce{NaCl}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 82,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تكوَّن راسب بنى محمر فى محلول لمركب واحد."
+},
+{
+"k": "ب",
+"t": "تكوَّن راسب أبيض مخضر فى محلول لمركب واحد."
+},
+{
+"k": "ج",
+"t": "تكوَّن راسب بنى محمر فى محلول لمركبين."
+},
+{
+"k": "د",
+"t": "تكوَّن راسب أبيض مخضر فى محلول لمركبين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0083",
+"question": "عند إضافة وفرة من محلول نترات الفضة إلى عينة ماء تحتوى على أيونات الكلوريد، ترسب 1 g من كلوريد الفضة. ما كتلة أيونات الكلوريد فى العينة ؟ الكتلة المولية : $\\ce{AgCl}$ = 143.5 g/mol ، $\\ce{Cl^{-}}$ = 35.5 g/mol",
+"explanation": "كتلة $\\ce{Cl^{-}}$ = كتلة $\\ce{AgCl}$ × (35.5 ÷ 143.5)= 1 × 0.2474 ≈ 0.25 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 83,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.25 g"
+},
+{
+"k": "ب",
+"t": "0.34 g"
+},
+{
+"k": "ج",
+"t": "0.5 g"
+},
+{
+"k": "د",
+"t": "0.75 g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0084",
+"question": "عينة نقية من ملح بروميد الصوديوم 25.75 g أضيف إليها وفرة من $\\ce{H2SO4}$ المركز الساخن. ما كتلة الأبخرة المتصاعدة التى تسبب اصفرار ورقة مبللة من النشا ؟[Na = 23 , Br = 80]",
+"explanation": "عدد مولات $\\ce{NaBr}$ = 25.75 ÷ 103 = 0.25 molH₂SO₄ المركز الساخن يؤكسد $\\ce{HBr}$ إلى بروم $\\ce{Br2}$ البني المحمر $\\ce{2 NaBr -> Br2}$ ، فعدد مولات $\\ce{Br2}$ = 0.125 mol وكتلته = 0.125 × 160 = 20 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 84,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "20 g"
+},
+{
+"k": "ب",
+"t": "40 g"
+},
+{
+"k": "ج",
+"t": "80 g"
+},
+{
+"k": "د",
+"t": "160 g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L07-0085",
+"question": "تترسب كل أيونات الكلوريد [Cl = 35.5] الموجودة فى عينة كتلتها 3.734 g من كلوريد أحد الفلزات بعدما يضاف إليها 70.9 mL من محلول $\\ce{AgNO3}$ تركيزه 0.2 M ما النسبة المئوية الكتلية لأيونات الكلوريد فى العينة ؟",
+"explanation": "عدد مولات $\\ce{Cl^{-}}$ = عدد مولات $\\ce{AgNO3}$ = 0.2 × 70.9 = 14.18 mmol كتلة $\\ce{Cl^{-}}$ = 14.18 × 35.5 = 503.4 mg = 0.5034 g النسبة = (0.5034 ÷ 3.734) × 100 ≈ 13.48%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 85,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "50.52 %"
+},
+{
+"k": "ب",
+"t": "13.48 %"
+},
+{
+"k": "ج",
+"t": "1.425 %"
+},
+{
+"k": "د",
+"t": "7.391 %"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0086",
+"question": "عينة كتلتها 3 g من سبيكة تتكون من Pb ، Sn أُذيبت فى حمض النيتريك، ثم أُضيف إليها حمض الكبريتيك فترسب 2.37 g من $\\ce{PbSO4}$ بفرض أن كل الرصاص تم ترسيبه. ما النسبة المئوية لعنصر Sn فى العينة ؟ $\\ce{[PbSO4}$ = 303 g/mol , Pb = 207 g/mol]",
+"explanation": "عدد مولات $\\ce{PbSO4}$ = 2.37 ÷ 303 = 0.00782 mol ، وهي مولات Pb كتلة Pb = 0.00782 × 207 ≈ 1.62 g كتلة Sn = 3 − 1.62 = 1.38 g ، فالنسبة = (1.38 ÷ 3) × 100 = 46%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 86,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "54%"
+},
+{
+"k": "ب",
+"t": "1.62%"
+},
+{
+"k": "ج",
+"t": "1.38%"
+},
+{
+"k": "د",
+"t": "46%"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L07-0087",
+"question": "يلزم لترسيب 80% من أيونات الفضة الموجودة فى 0.5 L من محلول $\\ce{AgNO3}$ 0.1 M استخدام ..........",
+"explanation": "عدد مولات $\\ce{Ag^{+}}$ = 0.1 × 500 = 50 mmol ، والمطلوب ترسيب 80% أي 40 mmol من $\\ce{Cl^{-}CaCl2}$: 0.2 × 100 = 20 mmol ويعطي 40 mmol من $\\ce{Cl^{-}}$ ، وهو المطلوب",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 87,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1 L من محلول $\\ce{HCl}$ (0.05 M)."
+},
+{
+"k": "ب",
+"t": "0.1 L من محلول $\\ce{CaCl2}$ (0.2 M)."
+},
+{
+"k": "ج",
+"t": "0.25 L من محلول $\\ce{NH4Cl}$ (0.15 M)."
+},
+{
+"k": "د",
+"t": "0.3 L من محلول $\\ce{MgCl2}$ (0.2 M)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0088",
+"question": "يمكن الحصول على 2 mol من هيدروكسيد الحديد $\\ce{(III)}$ نتيجة تفاعل 1 mol من أكسيد الحديد الأحمر مع حمض النيتريك المركز الساخن، ثم تفاعل ملح الحديد الناتج مع محلول هيدروكسيد الصوديوم. ما كتلة أكسيد الحديد $\\ce{(III)}$ اللازمة لترسيب 53.6 g من هيدروكسيد الحديد $\\ce{(III)}$ ؟ $\\ce{[Fe2O3}$ = 159.7 g/mol , $\\ce{Fe(OH)3}$ = 106.85 g/mol]",
+"explanation": "$\\ce{Fe2O3}$ يعطي 2 mol من $\\ce{Fe(OH)3}$\nعدد مولات $\\ce{Fe(OH)3}$ = 53.6 ÷ 106.85 ≈ 0.5 mol ، فعدد مولات $\\ce{Fe2O3}$ = 0.25 mol الكتلة = 0.25 × 159.7 ≈ 40 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 88,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "80 g"
+},
+{
+"k": "ب",
+"t": "71.6 g"
+},
+{
+"k": "ج",
+"t": "40 g"
+},
+{
+"k": "د",
+"t": "35.8 g"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L07-0089",
+"question": "أُجريت معايرة مخلوط صلب من $\\ce{NaCl}$ ، $\\ce{Na2CO3}$ كتلته 11.15 g باستخدام 200 mL من $\\ce{HCl(aq)}$ تركيزه 0.5 M ثم أُضيف إلى المحلول المتكوِّن وفرة من محلول نترات الرصاص $\\ce{(II)}$. ما كتلة الراسب المتكوِّن ؟ $\\ce{[NaCl}$ = 58.5 g/mol , $\\ce{PbCl2}$ = 278 g/mol , $\\ce{Na2CO3}$ = 106 g/mol]",
+"explanation": "$\\ce{HCl}$: 0.5 × 200 = 100 mmol يتفاعل مع $\\ce{Na2CO3}$ فيكون 50 mmol منه أي 5.3 g كتلة $\\ce{NaCl}$ الأصلية = 11.15 − 5.3 = 5.85 g = 0.1 molNaCl الناتج من التفاعل = 0.1 mol ، فالمجموع = 0.2 mol2NaCl + $\\ce{Pb(NO3)2}$ → $\\ce{PbCl2}$ + $\\ce{2NaNO3}$ ، فعدد مولات $\\ce{PbCl2}$ = 0.1 mol والكتلة = 27.8 g",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 89,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2.78 g"
+},
+{
+"k": "ب",
+"t": "27.8 g"
+},
+{
+"k": "ج",
+"t": "13.9 g"
+},
+{
+"k": "د",
+"t": "55.6 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L07-0090",
+"question": "يمكن استخلاص الحديد من خام المجنتيت بنفس طريقة استخلاص الحديد من خام الهيماتيت فى الفرن العالى. فإذا أمكن إنتاج 4.959 ton من الحديد من 7.87 ton من خام المجنتيت. فإن النسبة المئوية لنقاء الخام تساوى ..........[Fe = 55.85 , $\\ce{Fe3O4}$ = 231.55 g/mol]",
+"explanation": "3 mol من Fe تنتج من 1 mol من $\\ce{Fe3O4}$\nعدد مولات Fe = 4.959 ÷ 55.85 = 0.08879 ، فعدد مولات $\\ce{Fe3O4}$ = 0.0296 كتلة $\\ce{Fe3O4}$ النقي = 0.0296 × 231.55 ≈ 6.853 ton النقاء = (6.853 ÷ 7.87) × 100 ≈ 87%",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis.json",
+"group": "بنك الدرس",
+"position": 90,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": "قراءة مباشرة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "31%"
+},
+{
+"k": "ب",
+"t": "45%"
+},
+{
+"k": "ج",
+"t": "68%"
+},
+{
+"k": "د",
+"t": "87%"
+}
+],
+"answer": "د"
+}
+]
+}
