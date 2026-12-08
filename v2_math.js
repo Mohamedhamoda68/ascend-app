@@ -80,6 +80,11 @@
       if(!p) return '';
       if((m = /^\$\$([\s\S]+)\$\$$/.exec(p))) return texHTML(m[1], true);
       if((m = /^\$([^$\n]+)\$$/.exec(p))) return texHTML(m[1], false);
+      if(p.indexOf('\\ce{') >= 0){
+        return p.split(/(\\ce\{[^{}]*\}(?:\s*[\^_]\{[^{}]*\})*)/).map(function(q){
+          return /^\\ce\{/.test(q) ? texHTML(q, false) : iso(esc(q));
+        }).join('');
+      }
       return iso(esc(p));
     }).join('');
   }
