@@ -1,0 +1,111 @@
+{
+"lesson": "4-3",
+"title": "تآكل المعادن",
+"chapter": 4,
+"archive_lesson_no": 14,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L14-0046",
+"question": "عند حدوث صدأ الحديد ، يتحد الأيون الناتج من عملية الأكسدة مع الأيون الناتج من عملية الاختزال ، مكونًا المركب (X) :(١) اكتب معادلة تكوين المركب (X) ، مع ذكر لونه بعد تعرضه للهواء.(٢) ما التغير الحادث فى لون المركب (X) بمرور الزمن ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{Fe^{2+}(aq)}$ + $\\ce{2OH^{-}(aq)}$ → $\\ce{Fe(OH)2(s)}$ لونه أبيض مخضر.(٢) يتحول لون المركب (X) بمرور الزمن إلى اللون البني المحمر ، لتأكسده إلى $\\ce{Fe(OH)3}$"
+},
+{
+"id": "CH-L14-0047",
+"question": "الشكل المقابل يوضح ماسورة حديد يتم حمايتها من الصدأ بتوصيلها بساق من الفلز (X) :(١) هل يحل الفلز (X) محل الحديد فى محاليل أملاحه ؟ مع التفسير.(٢) ما التغير الحادث فى كتلة كل من الساق وماسورة الحديد بمرور الزمن ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) يحل الفلز (X) محل الحديد في محاليل أملاحه ، لأنه في الحماية الأنودية يتم توصيل الحديد بفلز مضحي أكثر منه نشاطًا.(٢) تقل كتلة الساق (X) بمرور الزمن لتآكلها بدلًا من ماسورة الحديد التي لا يحدث تغير في كتلتها.",
+"figure": "figs/ch/metal_corrosion/07.png",
+"figures": [
+"figs/ch/metal_corrosion/07.png"
+]
+},
+{
+"id": "CH-L14-0048",
+"question": "من الشكل المقابل :(١) أى القطبين (X) أو (Y) يمكن استخدامه فى جلفنة الفلزات ؟ مع التفسير.(٢) اكتب معادلة التفاعل الفعلى الحادث على سطح كل من :(أ) القطب (X).(ب) القطب (Y).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+}
+]
+},
+"archive": {
+"lesson": "تآكل المعادن",
+"file": "./questions/chem/metal_corrosion_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/metal-corrosion/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) القطب (X) ، لأن قراءة الفولتميتر تدل على أن الشكل يُعبر عن خلية دانيال التي يعمل فيها الخارصين كأنود تنتقل منه الإلكترونات في دائرة السلك الخارجية.(٢) (أ) Zn(s) → $\\ce{Zn^{2+}(aq)}$ + 2e⁻(ب) $\\ce{Cu^{2+}(aq)}$ + 2e⁻ → Cu(s)",
+"figure": "figs/ch/metal_corrosion/08.png",
+"figures": [
+"figs/ch/metal_corrosion/08.png"
+]
+}
+]
+}

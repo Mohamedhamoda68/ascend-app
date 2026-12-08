@@ -1,0 +1,430 @@
+{
+"lesson": "3-3",
+"title": "تأثير درجة الحرارة على معدل التفاعل",
+"chapter": 3,
+"archive_lesson_no": 10,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L10-0118",
+"question": "الجدول المقابل يُعبر عن نتائج تجربتين : التجربة (١) : التركيز الابتدائي $\\ce{[NO2]}$ = 0.03 M ، $\\ce{[N2O4]}$ = 0.5 M ، التركيز عند الاتزان $\\ce{[NO2]}$ = 0.0475 M ، $\\ce{[N2O4]}$ = 0.491 M التجربة (٢) : التركيز الابتدائي $\\ce{[NO2]}$ = 0.04 M ، $\\ce{[N2O4]}$ = 0.6 M ، التركيز عند الاتزان $\\ce{[NO2]}$ = 0.0523 M ، $\\ce{[N2O4]}$ = 0.594 M\n(١) اكتب معادلة التفاعل الكيميائي الحادث متضمنة قيمة Kc\n(٢) هل تم إجراء كل من التجربتين (١) ، (٢) في نفس درجة الحرارة ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{N2O4(g)}$ ⇌ 2NO₂(g)Kc = $\\ce{[NO2]^{2}}$ / $\\ce{[N2O4]}$ التجربة (١) : Kc = (0.0475)² / 0.491 = $4.6×10^{-3}$ التجربة (٢) : Kc = (0.0523)² / 0.594 = $4.6×10^{-3}$(٢) نعم، تم إجراء التجربتين في نفس درجة الحرارة، لتساوي قيمة Kc لكل منهما."
+},
+{
+"id": "CH-L10-0119",
+"question": "الشكل البياني المقابل يوضح التغير الحادث في [X] عند خفض درجة حرارة التفاعل التالي بدءًا من الزمن t₁ :$\\ce{CaCO3(s)}$ ⇌ $\\ce{CaO(s)}$ + $\\ce{CO2(g)}$\n(١) ما المادة (X) ؟ مع التفسير.(٢) هل التفاعل الحادث طارد أم ماص للحرارة ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) المادة (X) : $\\ce{CO2(g)}$ ، لأنها المادة الوحيدة من مواد التفاعل التي يمكن أن يتغير تركيزها.(٢) التفاعل ماص للحرارة، لأنه عند t₁ بخفض درجة الحرارة ينشط التفاعل في الاتجاه العكسي ويقل تركيز المادة (X)",
+"figure": "figs/ch/temperature_effect/18.png",
+"figures": [
+"figs/ch/temperature_effect/18.png"
+]
+},
+{
+"id": "CH-L10-0120",
+"question": "حدد ثلاثة مؤثرات خارجية تؤدي إلى إزاحة تفاعل غازي متزن طارد للحرارة باتجاه تكوين المتفاعلات.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "رفع درجة الحرارة. زيادة تركيز أحد النواتج. نزع أحد المتفاعلات من حيز التفاعل."
+},
+{
+"id": "CH-L10-0121",
+"question": "احسب مقدار الضغط الجزئي لكل من $\\ce{CO2(g)}$ ، H₂O(v) في التفاعل المتزن التالي :$\\ce{2NaHCO3(s)}$ ⇌ $\\ce{Na2CO3(s)}$ + $\\ce{CO2(g)}$ + H₂O(v) Kp = $2.6×10^{3}$",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "Kp = (P_$\\ce{CO2)}$ × (P_$\\ce{H2O)}$\nعدد مولات $\\ce{CO2}$ تساوي عدد مولات $\\ce{H2O}$ في المعادلة الموزونة.(P_$\\ce{CO2)}$ = (P_$\\ce{H2O)}$ = √($2.6×10^{3}$) = 50.99 atm"
+},
+{
+"id": "CH-L10-0122",
+"question": "من التفاعل المتزن : $\\ce{PCl3(g)}$ + $\\ce{Cl2(g)}$ ⇌ $\\ce{PCl5(g)}$ ΔH = −124 kJ/mol\n(١) وضح أثر زيادة الضغط على هذا التفاعل.(٢) وضح أثر خفض درجة الحرارة على هذا التفاعل.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) ينشط التفاعل في الاتجاه الطردي (اتجاه تكوين العدد الأقل من مولات الغازات).(٢) ينشط التفاعل في الاتجاه الطردي."
+},
+{
+"id": "CH-L10-0123",
+"question": "يُحضر غاز النشادر في الصناعة من عنصريه. اقترح طريقتين مختلفتين لزيادة $\\ce{[NH3]}$ الناتج دون إضافة المزيد من المواد المتفاعلة.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "$\\ce{N2(g)}$ + $\\ce{3H2(g)}$ ⇌ $\\ce{2NH3(g)}$ ΔH = −92 kJ الطريقة الأولى : خفض درجة حرارة التفاعل المتزن. الطريقة الثانية : زيادة الضغط الواقع على التفاعل المتزن."
+},
+{
+"id": "CH-L10-0124",
+"question": "يتغير موضع اتزان التفاعل التالي بتغير تركيز مواد التفاعل : $\\ce{2SO2(g)}$ + $\\ce{O2(g)}$ ⇌ $\\ce{2SO3(g)}$\n(١) حدد عاملين آخرين يمكن أن يؤثرا في موضع اتزان هذا التفاعل.(٢) كيف يُستدل من الشكل البياني المقابل على وصول التفاعل لحالة الاتزان ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) درجة الحرارة ، الضغط.(٢) عند ثبات تركيز $\\ce{SO3}$ بمرور الزمن.",
+"figure": "figs/ch/temperature_effect/19.png",
+"figures": [
+"figs/ch/temperature_effect/19.png"
+]
+},
+{
+"id": "CH-L10-0125",
+"question": "في التفاعل المتزن المقابل : $\\ce{2 SO2(g) + O2(g) <=> 2 SO3(g)}$ ما أثر إضافة $\\ce{V2O5}$ على كل من :(١) تركيز $\\ce{SO3}$\n(٢) قيمة Kc للتفاعل.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) لا يتغير تركيز $\\ce{SO3}$\n(٢) لا تتغير قيمة Kc للتفاعل."
+},
+{
+"id": "CH-L10-0126",
+"question": "الشكل المقابل يوضح التغير الحادث في $\\ce{[CO]}$ ، $\\ce{[CH4]}$ بمرور الزمن في التفاعل :$\\ce{CH4(g)}$ + H₂O(v) ⇌ $\\ce{CO(g)}$ + $\\ce{3H2(g)}$ ΔH = +206 kJ/mol ارسم على الشكل البياني المقابل منحنى يوضح التغير الحادث في :(١) $\\ce{[H2]}$ بمرور الزمن.(٢) $\\ce{[CO]}$ فقط عند استخدام عامل حفاز مناسب.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) يبدأ منحنى $\\ce{[H2]}$ من الصفر ويزداد تدريجيًا حتى يثبت عند الاتزان، ويكون أعلى من منحنى $\\ce{CO}$ (ثلاثة أمثال الزيادة في $\\ce{[CO]).(}$ ٢) يرتفع منحنى $\\ce{[CO]}$ بسرعة أكبر ويثبت عند نفس المستوى (نفس تركيز الاتزان) لأن العامل الحفاز لا يغير موضع الاتزان.",
+"figure": "figs/ch/temperature_effect/20.png"
+},
+{
+"id": "CH-L10-0127",
+"question": "الشكل البياني المقابل : يُمثل التفاعل الطردي لأحد التفاعلات الانعكاسية.(١) وضح التغير الحادث في تركيز كل من : (أ) (A) عند رفع درجة حرارة التفاعل المتزن. (ب) (C) عند زيادة الضغط الخارجي على التفاعل المتزن.(٢) ما أثر إضافة عامل حفاز إلى خليط التفاعل على كل من : (أ) طاقة تنشيط التفاعل. (ب) ΔH للتفاعل.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (أ) يزداد [A] لنشاط التفاعل في الاتجاه العكسي.(ب) لا يتأثر [C] لتساوي عدد مولات المتفاعلات مع عدد مولات النواتج.(٢) (أ) تقل طاقة تنشيط التفاعل.(ب) لا تتغير قيمة ΔH للتفاعل.",
+"figure": "figs/ch/temperature_effect/21.png",
+"figures": [
+"figs/ch/temperature_effect/21.png"
+]
+},
+{
+"id": "CH-L10-0128",
+"question": "ما العاملان اللذان لا يُغيران من موضع اتزان التفاعل الانعكاسي التالي ؟ مع التفسير :$\\ce{SO2(g)}$ + $\\ce{NO2(g)}$ ⇌ $\\ce{SO3(g)}$ + $\\ce{NO(g)}$ + Energy",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "الضغط / لتساوي عدد مولات المتفاعلات مع عدد مولات النواتج. العامل الحفاز / لأنه يزيد معدل التفاعلين الطردي والعكسي بنفس المقدار."
+},
+{
+"id": "CH-L10-0129",
+"question": "الشكل البياني المقابل يُعبر عن حجم غاز الهيدروجين المتصاعد من تفاعل مسحوق الخارصين مع وفرة من حمض الهيدروكلوريك :(١) لماذا يثبت حجم الغاز بعد مرور 6 min من بدء التفاعل ؟(٢) ارسم على نفس الشكل البياني المقابل منحنى يُعبر عن معدل التفاعل عند تسخين خليط المتفاعلات.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) لأن التفاعل انتهى باستهلاك كل مسحوق الخارصين.(٢) منحنى أسرع ميلًا من المنحنى الأصلي (يصل إلى أقصى حجم في زمن أقل) ويثبت عند نفس الحجم النهائي (حوالي 55 mL).",
+"figure": "figs/ch/temperature_effect/22.png",
+"figures": [
+"figs/ch/temperature_effect/22.png"
+]
+},
+{
+"id": "CH-L10-0130",
+"question": "فسر ما يلي في ضوء نظرية التصادم :(١) يتفاعل خليط من الغاز الطبيعي والهواء في درجة حرارة عالية، في نفس الوقت الذي يحدث انفجار في نفس هذا الخليط عند إضافة قطعة من البلاتين إليه في درجة حرارة أقل.(٢) عدم تفاعل قطعة من الفحم مع الأكسجين في درجة حرارة الغرفة.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير درجة الحرارة على معدل التفاعل",
+"file": "./questions/chem/temperature_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/temperature-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) لأن قطعة البلاتين تقوم بدور العامل الحفاز الذي يقلل طاقة التنشيط وبالتالي تؤدي التصادمات بين الجزيئات إلى حدوث التفاعل في درجة حرارة أقل لوصول الجزيئات إلى طاقة التنشيط اللازمة للتفاعل.(٢) لأن طاقة حركة الجزيئات تكون أقل من طاقة التنشيط اللازمة لحدوث التفاعل عند تصادم الجزيئات فلا يحدث التفاعل الكيميائي."
+}
+]
+}

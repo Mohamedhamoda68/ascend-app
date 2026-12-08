@@ -1,0 +1,3491 @@
+{
+"lesson": "1-4",
+"title": "خواص الحديد",
+"chapter": 1,
+"archive_lesson_no": 4,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L04-0001",
+"question": "كل مما يلى من الخواص الفيزيائية للحديد، عدا ..........",
+"explanation": "الحديد مغناطيسي (بارامغناطيسي قوي) أما الخارصين Zn فديامغناطيسيفالعبارة (D) غير صحيحة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أقل توصيلًا للكهرباء من النحاس."
+},
+{
+"k": "ب",
+"t": "يسهل تشكيله كالنحاس."
+},
+{
+"k": "ج",
+"t": "أكبر كثافة من المنجنيز."
+},
+{
+"k": "د",
+"t": "خواصه المغناطيسية كالخارصين."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0002",
+"question": "من المخطط التالى : أى مما يلى يُعبر عن كل من (1) ، (2) ، (A) ؟",
+"explanation": "(1) تحول $\\ce{Fe2O3}$ إلى Fe اختزال(2) تحول Fe إلى (A) بالكلور أكسدة، والناتج $\\ce{FeCl3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : اختزال ، (2) : أكسدة ، (A) : $\\ce{FeCl3}$"
+},
+{
+"k": "ب",
+"t": "(1) : أكسدة ، (2) : اختزال ، (A) : $\\ce{FeCl2}$"
+},
+{
+"k": "ج",
+"t": "(1) : اختزال ، (2) : أكسدة ، (A) : $\\ce{FeCl2}$"
+},
+{
+"k": "د",
+"t": "(1) : أكسدة ، (2) : اختزال ، (A) : $\\ce{FeCl3}$"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/iron_properties/01.png",
+"figures": [
+"figs/ch/iron_properties/01.png"
+]
+},
+{
+"id": "CH-L04-0003",
+"question": "من المخطط التالى : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "تحميص السيدريت يعطي A هو $\\ce{Fe2O3}$ (أحمر)الغاز المائي يختزل $\\ce{Fe2O3}$ إلى B هو Fe تسخين Fe في الهواء يعطي C هو $\\ce{Fe3O4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(A) : أسود اللون ، (B) : $\\ce{Fe2O3}$"
+},
+{
+"k": "ب",
+"t": "(B) : Fe ، (C) : $\\ce{Fe3O4}$"
+},
+{
+"k": "ج",
+"t": "(A) : أحمر اللون ، (C) : $\\ce{FeO}$"
+},
+{
+"k": "د",
+"t": "(A) : $\\ce{FeO}$ ، (B) : Fe"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/02.png",
+"figures": [
+"figs/ch/iron_properties/02.png"
+]
+},
+{
+"id": "CH-L04-0004",
+"question": "يتصاعد غاز الهيدروجين عند تفاعل الحديد مع ..........",
+"explanation": "$\\ce{3Fe}$ + 4H₂O(v) ⟶(500°C) $\\ce{Fe3O4}$ + $\\ce{4H2}$ الحمض المركز لا يعطي $\\ce{H2}$ والماء عند 100°C لا يتفاعل مع الحديد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "بخار الماء (at 500°C)."
+},
+{
+"k": "ب",
+"t": "حمض الكبريتيك المركز (at 400°C)."
+},
+{
+"k": "ج",
+"t": "بخار الماء (at 100°C)."
+},
+{
+"k": "د",
+"t": "حمض النيتريك المركز (at 200°C)."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L04-0005",
+"question": "الفلز المستخدم كعامل حفاز فى تحضير غاز النشادر يتفاعل مع الهواء فى ظروف مناسبة للتفاعل، مكونًا مركب صيغته الكيميائية ..........",
+"explanation": "العامل الحفاز في تحضير النشادر هو الحديدوتفاعله مع الهواء الساخن يعطي $\\ce{Fe3O4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{FeO}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{MnO2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe3O4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Mn2O3}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0006",
+"question": "ما عدد مولات الكبريت اللازمة للتفاعل تمامًا مع 4 mol من الحديد ؟",
+"explanation": "$\\ce{Fe + S -> FeS}$ بنسبة 1 : 1 فيلزم 4 mol من الكبريت لتفاعل 4 mol من الحديد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "2 mol"
+},
+{
+"k": "ب",
+"t": "4 mol"
+},
+{
+"k": "ج",
+"t": "6 mol"
+},
+{
+"k": "د",
+"t": "8 mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0007",
+"question": "يتفق مركب $\\ce{FeS}$ مع مركب ..........",
+"explanation": "$\\ce{FeS}$ و $\\ce{FeCl3}$ يمكن تحضير كل منهما من الحديد مباشرةً (مع الكبريت والكلور $\\ce{)FeS}$ بارامغناطيسي و $\\ce{Cu2Cl2}$ ديامغناطيسي، و $\\ce{FeS}$ يمكن أكسدته بعكس $\\ce{ZnO}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cu2Cl2}$ فى الخواص المغناطيسية."
+},
+{
+"k": "ب",
+"t": "$\\ce{ZnO}$ فى إمكانية أكسدته."
+},
+{
+"k": "ج",
+"t": "$\\ce{FeCl3}$ فى إمكانية تحضيره من الحديد مباشرةً."
+},
+{
+"k": "د",
+"t": "$\\ce{KMnO4}$ فى إمكانية استخدامه كعامل مؤكسد قوى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0008",
+"question": "الملح الناتج من تفاعل الحديد مع حمض الهيدروكلوريك المخفف يتفق مع الملح الناتج من تفاعل الحديد مع حمض الكبريتيك المخفف فى كل مما يلى، عدا إنهما ............",
+"explanation": "$\\ce{FeCl2}$ و $\\ce{FeSO4}$ من أملاح الحديد $\\ce{(II)}$ البارامغناطيسية وتذوبان في الماءلكن $\\ce{FeCl2}$ يحتوي أيونين من $\\ce{Cl^{-}}$ بينما $\\ce{FeSO4}$ يحتوي أيونًا واحدًا من $\\ce{SO4^{2-}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "من المواد البارامغناطيسية."
+},
+{
+"k": "ب",
+"t": "من أملاح الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "يحتويان على نفس عدد الأنيونات."
+},
+{
+"k": "د",
+"t": "يذوبان فى الماء."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0009",
+"question": "عند تفاعل الحديد مع المادة (1) أو مع المادة (2) فى نفس ظروف التفاعل تتكون المادة (3). أى مما يلى يُعد صحيحًا ؟",
+"explanation": "الحديد مع الهواء أو بخار الماء عند 500°C يعطي $\\ce{Fe3O4}$ (الأكسيد المغناطيسي)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : الهواء ، (2) : بخار الماء ، (3) : أكسيد الحديد المغناطيسى."
+},
+{
+"k": "ب",
+"t": "(1) : الكلور ، (2) : حمض الهيدروكلوريك ، (3) : كلوريد الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "(1) : الأكسجين ، (2) : ثانى أكسيد الكربون ، (3) : أكسيد الحديد $\\ce{(III)}$."
+},
+{
+"k": "د",
+"t": "(1) : بخار الماء ، (2) : هيدروكسيد الأمونيوم ، (3) : أكسيد الحديد المغناطيسى."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L04-0010",
+"question": "كل مما يأتى من خواص الحديد، عدا إنه ............",
+"explanation": "الحديد يتفاعل مع حمض الكبريتيك المركز الساخن، فالعبارة (B) غير صحيحة $\\ce{FeCl3}$ لا يتأكسد لأن $\\ce{Fe^{3+}}$ أعلى حالة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "لا يتفاعل مع الهواء الجاف فى درجات الحرارة العادية."
+},
+{
+"k": "ب",
+"t": "لا يتفاعل مع حمض الكبريتيك المركز الساخن."
+},
+{
+"k": "ج",
+"t": "يتفاعل مع غاز الكلور مكونًا ملح غير قابل للأكسدة."
+},
+{
+"k": "د",
+"t": "يتفاعل مع حمض $\\ce{HCl}$ المخفف مكونًا ملح يسهل أكسدته."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0011",
+"question": "المخطط الآتى يوضح بعض التفاعلات الكيميائية : كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "(1) $\\ce{FeCl3}$ (+3) و (3) $\\ce{FeCl2}$ (+2) سهل الأكسدة(2) حمض مخفف مثل $\\ce{HCl}$ لأنه ينتج $\\ce{H2}$ ، أما حمض النيتريك المركز فلا ينتج $\\ce{H2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "عدد تأكسد كاتيون المركب (1) يساوى +3"
+},
+{
+"k": "ب",
+"t": "عدد تأكسد كاتيون المركب (3) يساوى +2"
+},
+{
+"k": "ج",
+"t": "المركب (3) سهل الأكسدة."
+},
+{
+"k": "د",
+"t": "المركب (2) هو حمض نيتريك مركز."
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/03.png",
+"figures": [
+"figs/ch/iron_properties/03.png"
+]
+},
+{
+"id": "CH-L04-0012",
+"question": "تختلف نواتج تفاعل الحديد مع الحمض (X) المخفف والمركز. ما الحمض (X)، وما الناتج المشترك بين التفاعلين ؟",
+"explanation": "حمض الكبريتيك يعطي نواتج مختلفة مع الحديد في المخفف $\\ce{(FeSO4}$ و $\\ce{H2)}$ وفي المركز الساخن (كبريتات الحديد $\\ce{II}$ و $\\ce{III}$ مع $\\ce{SO2)}$ والناتج المشترك أيونات $\\ce{Fe^{2+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حمض الكبريتيك / تصاعد غاز $\\ce{SO2}$"
+},
+{
+"k": "ب",
+"t": "حمض الكبريتيك / تكون أيونات $\\ce{Fe^{2+}}$"
+},
+{
+"k": "ج",
+"t": "حمض النيتريك / تصاعد بخار الماء."
+},
+{
+"k": "د",
+"t": "حمض النيتريك / تكون أيونات $\\ce{Fe^{3+}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0013",
+"question": "من تفاعلات الأكسدة والاختزال التالية :(1) : تفاعل احتراق فحم الكوك فى الفرن العالى.(2) : تفاعل أكسيد الحديد $\\ce{(III)}$ مع الغاز المائى.(3) : تفاعل الحديد مع حمض الهيدروكلوريك المخفف. ما المادة التى تقوم بدور العامل المؤكسد فى كل من التفاعلات السابقة ؟",
+"explanation": "(1) $\\ce{O2}$ يؤكسد الكربون(2) $\\ce{Fe^{3+}}$ في $\\ce{Fe2O3}$ يؤكسد الغاز المائي(3) $\\ce{H^{+}}$ يؤكسد الحديد في $\\ce{HCl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : C ، (2) : $\\ce{Fe^{3+}}$ ، (3) : $\\ce{H^{+}}$"
+},
+{
+"k": "ب",
+"t": "(1) : C ، (2) : $\\ce{CO}$ + $\\ce{H2}$ ، (3) : Fe"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{O2}$ ، (2) : $\\ce{Fe^{3+}}$ ، (3) : Fe"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{O2}$ ، (2) : $\\ce{Fe^{3+}}$ ، (3) : $\\ce{H^{+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0014",
+"question": "أى مما يلى يعد صحيحًا عند تفاعل الحديد مع ..........",
+"explanation": "الحديد مع بخار الماء أو الأكسجين عند 500°C يعطي $\\ce{Fe3O4}$ (المغناطيس القوي)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حمض الكبريتيك المخفف أو المركز الساخن يكوِّن كبريتات الحديد $\\ce{(III)}$."
+},
+{
+"k": "ب",
+"t": "عنصرى الكبريت أو الكلور يكوِّن مركبى الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "بخار الماء أو الأكسجين (at 500°C) يكوِّن مغناطيس قوى."
+},
+{
+"k": "د",
+"t": "حمض النيتريك المخفف أو المركز يكوِّن نترات الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0015",
+"question": "أُضيفت أربعة أحجام متماثلة من أحماض مختلفة إلى أربع قطع متماثلة من الحديد (كلٍ على حدة). ما الحمض الذى يُكوِّن طبقة من الأكسيد كناتج نهائى للتفاعل ؟",
+"explanation": "حمض النيتريك المركز يجعل الحديد خاملًا (سلبيًا) بتكوين طبقة أكسيد على سطحه",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حمض الكبريتيك المخفف."
+},
+{
+"k": "ب",
+"t": "حمض الكبريتيك المركز."
+},
+{
+"k": "ج",
+"t": "حمض الهيدروكلوريك المخفف."
+},
+{
+"k": "د",
+"t": "حمض النيتريك المركز."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0016",
+"question": "غُمرت قطعة من الحديد فى الحمض (X) لمدة زمنية وعند نقلها بعد غسلها بالماء المقطر إلى كأس بها محلول $\\ce{HCl}$ مخفف، تصاعد فقاعات غازية بعد فترة زمنية. ما الحمض (X) ؟",
+"explanation": "الحديد في حمض النيتريك المركز تغطيه طبقة أكسيد تحميهوعند نقله إلى $\\ce{HCl}$ المخفف تتأخر فقاعات $\\ce{H2}$ حتى تذوب الطبقة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حمض الكبريتيك المخفف."
+},
+{
+"k": "ب",
+"t": "حمض الكبريتيك المركز الساخن."
+},
+{
+"k": "ج",
+"t": "حمض الهيدروكلوريك المخفف."
+},
+{
+"k": "د",
+"t": "حمض النيتريك المركز."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0017",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) $\\ce{Fe3O4}$ من تسخين الحديد في الهواء(2) $\\ce{FeCl3}$ من الكلور(3) $\\ce{FeCl2}$ من $\\ce{HCl}$ المخفف",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{FeO}$ ، (2) : $\\ce{FeCl3}$ ، (3) : $\\ce{FeCl2}$"
+},
+{
+"k": "ب",
+"t": "(1) : $\\ce{Fe3O4}$ ، (2) : $\\ce{FeCl2}$ ، (3) : $\\ce{FeCl3}$"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{Fe3O4}$ ، (2) : $\\ce{FeCl3}$ ، (3) : $\\ce{FeCl2}$"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{FeO}$ ، (2) : $\\ce{FeCl2}$ ، (3) : $\\ce{FeCl3}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/iron_properties/04.png",
+"figures": [
+"figs/ch/iron_properties/04.png"
+]
+},
+{
+"id": "CH-L04-0018",
+"question": "ما العمليات التى تُجرى بالترتيب للحصول على كلوريد الحديد $\\ce{(III)}$ من خام السيدريت ؟",
+"explanation": "السيدريت: تحميص إلى $\\ce{Fe2O3}$ ثم اختزال إلى Fe عند 800°C ثم أكسدة بالكلور إلى $\\ce{FeCl3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تحميص – اختزال عند 800°C – أكسدة."
+},
+{
+"k": "ب",
+"t": "أكسدة – اختزال عند 800°C – تحميص."
+},
+{
+"k": "ج",
+"t": "تسخين – اختزال عند 300°C – أكسدة."
+},
+{
+"k": "د",
+"t": "اختزال عند 300°C – أكسدة – تسخين عند 800°C"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L04-0019",
+"question": "من المخطط التالى : أى مما يلى يُعبر عن فلز الحديد ؟",
+"explanation": "الحديد يتفاعل مع $\\ce{H2SO4}$ المركز الساخن، ويكوّن أملاح الحديد $\\ce{(II)}$ و $\\ce{(III)}$ فمساره يصل إلى (2)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1)."
+},
+{
+"k": "ب",
+"t": "(2)."
+},
+{
+"k": "ج",
+"t": "(3)."
+},
+{
+"k": "د",
+"t": "(4)."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/05.png",
+"figures": [
+"figs/ch/iron_properties/06.png",
+"figs/ch/iron_properties/05.png"
+]
+},
+{
+"id": "CH-L04-0020",
+"question": "من المخطط التالى : أى مما يلى يُعبر عن فلز الحديد ؟",
+"explanation": "كثافة الحديد (7.87) أكبر من المنجنيز (7.43) فنعميتفاعل مع الكبريت فنعموعدد تأكسد الحديد في $\\ce{FeS}$ هو +2",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1)."
+},
+{
+"k": "ب",
+"t": "(2)."
+},
+{
+"k": "ج",
+"t": "(3)."
+},
+{
+"k": "د",
+"t": "(4)."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/iron_properties/06.png"
+},
+{
+"id": "CH-L04-0021",
+"question": "عند تسخين أكسالات الحديد $\\ce{(II)}$ فى الهواء ينتج ............",
+"explanation": "تسخين $\\ce{FeC2O4}$ في الهواء يؤكسد $\\ce{Fe^{2+}}$ فيعطي $\\ce{Fe2O3}$ و $\\ce{CO2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{FeO}$ ، $\\ce{CO}$ فقط."
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe2O3}$ ، $\\ce{CO2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{FeO}$ ، $\\ce{CO}$ ، $\\ce{CO2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Fe3O4}$ ، $\\ce{CO2}$ ، $\\ce{CO}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0022",
+"question": "لتحويل الليمونيت إلى أكسيد الحديد $\\ce{(II)}$ يلزم ............",
+"explanation": "الليمونيت يحمّص إلى $\\ce{Fe2O3}$ ثم يختزل عند حوالي 600°C إلى $\\ce{FeO}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تحميص ثم أكسدة."
+},
+{
+"k": "ب",
+"t": "تحميص ثم اختزال عند 600°C"
+},
+{
+"k": "ج",
+"t": "اختزال ثم أكسدة."
+},
+{
+"k": "د",
+"t": "أكسدة ثم اختزال عند 800°C"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0023",
+"question": "تقل كتلة الناتج الصلب عن كتلة المتفاعل الصلب فى كل مما يلى، عدا ............",
+"explanation": "الكتلة تقل عند تحلل الأوكسالات والكربونات وعند اختزال الأكسيدلكنها تزداد عند تسخين الحديد في الهواء بسبب اكتساب الأكسجين",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تسخين أكسالات الحديد $\\ce{(II)}$ بمعزل عن الهواء."
+},
+{
+"k": "ب",
+"t": "تسخين كربونات الحديد $\\ce{(II)}$ بمعزل عن الهواء."
+},
+{
+"k": "ج",
+"t": "تسخين الحديد لدرجة الاحمرار فى الهواء."
+},
+{
+"k": "د",
+"t": "اختزال أكسيد الحديد $\\ce{(III)}$ عند درجة حرارة أعلى من 700°C"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0024",
+"question": "عند تفاعل $\\ce{KMnO4}$ محمضة مع $\\ce{FeSO4}$ ............",
+"explanation": "$\\ce{MnO4^{-}}$ يؤكسد $\\ce{Fe^{2+}}$ إلى $\\ce{Fe^{3+}}$ ويختزل إلى $\\ce{Mn^{2+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتأكسد $\\ce{FeSO4}$ فقط."
+},
+{
+"k": "ب",
+"t": "يتأكسد $\\ce{KMnO4}$ فقط."
+},
+{
+"k": "ج",
+"t": "يتأكسد $\\ce{FeSO4}$ ويُختزل $\\ce{KMnO4}$"
+},
+{
+"k": "د",
+"t": "لا تحدث عملية أكسدة أو اختزال."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0025",
+"question": "أكسيد الحديد الناتج من الانحلال الحرارى للسيدريت يتميز بكل مما يلى، عدا ............",
+"explanation": "هذا الأكسيد هو $\\ce{FeO}$ يتكون من تحلل السيدريت (وبمعزل عن الهواء) ومن اختزال $\\ce{Fe2O3}$ بالهيدروجين عند 650°C أما تحميص $\\ce{FeC2O4}$ في الهواء فيعطي $\\ce{Fe2O3}$ وليس $\\ce{FeO}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كاتيون الأكسيد سهل الأكسدة."
+},
+{
+"k": "ب",
+"t": "يتكون بتحميص المركب $\\ce{(FeC2O4)}$."
+},
+{
+"k": "ج",
+"t": "يتكون بإمرار غاز الهيدروجين على أكسيد الحديد الأحمر عند 650°C"
+},
+{
+"k": "د",
+"t": "يتفاعل مع الأحماض المخففة مكونًا محلول يسهل أكسدته."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0026",
+"question": "كل مما يأتى من خواص مركب $\\ce{FeO}$ ، عدا إنه ..........",
+"explanation": "$\\ce{FeO}$ أكسيد قاعدي يتأكسد في الهواء الساخن ويذوب في الأحماضاختزاله يحتاج تسخينًا وعاملًا مختزلًا، فلا يسهل في درجة حرارة الغرفة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتغير لونه عند تعرضه للهواء الساخن."
+},
+{
+"k": "ب",
+"t": "يذوب فى الأحماض مكونًا أملاح الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "أكسيد قاعدى يتفاعل مع الأحماض المخففة."
+},
+{
+"k": "د",
+"t": "يسهل اختزاله فى درجة حرارة الغرفة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0027",
+"question": "ينتج أكسيد الحديد (X) من اختزال أكسيد الحديد الأعلى منه فى حالة التأكسد بالهيدروجين عند 500°C أى مما يلى يعبر عن الأكسيد (X) ؟",
+"explanation": "اختزال $\\ce{Fe2O3}$ بالهيدروجين عند 500°C يعطي $\\ce{FeOFeO}$ أكسيد قاعدي يذوب في $\\ce{H2SO4}$ مكونًا $\\ce{FeSO4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "ديامغناطيسى."
+},
+{
+"k": "ب",
+"t": "يمثل الشحنة الرئيسية فى المحول الأكسجينى."
+},
+{
+"k": "ج",
+"t": "يذوب فى $\\ce{H2SO4(aq)}$"
+},
+{
+"k": "د",
+"t": "يتأثر بأول أكسيد الكربون فى الظروف العادية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0028",
+"question": "أكسيد الحديد (X) يمكن أكسدته أكسدة تامة إلى أكسيد الحديد (Y). أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{FeO}$ يتأكسد كليًا إلى $\\ce{Fe2O34FeO + O2 -> 2 Fe2O3}$ أي 2 mol من $\\ce{FeO}$ تعطي 1 mol من $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أكسدة 1 mol من الأكسيد (X) تُكون 1 mol من الأكسيد (Y)."
+},
+{
+"k": "ب",
+"t": "أكسدة 2 mol من الأكسيد (X) تُكون 1 mol من الأكسيد (Y)."
+},
+{
+"k": "ج",
+"t": "الأكسيد (Y) يمكن اختزاله أو أكسدته."
+},
+{
+"k": "د",
+"t": "الأكسيد (X) يمكن اختزاله إلى أكسيد الحديد المختلط."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0029",
+"question": "المعادلات التالية توضح بعض تفاعلات الفلز (R) وأكسيده RO :• 3R(s) + $\\ce{2O2(g)}$ ⟶(Δ) R₃O₄(s)• R(s) + $\\ce{2HCl(aq)}$ ⟶ RCl₂(aq) + $\\ce{H2(g)}$• RO(s) + $\\ce{2HCl(aq)}$ ⟶ RCl₂(aq) + $\\ce{H2O(l)}$ يحتمل أن يكون العنصر (R) ..........",
+"explanation": "R₃O₄ و RCl₂ و RO ينطبقان على الحديد $\\ce{(Fe3O4}$ و $\\ce{FeCl2}$ و $\\ce{FeO)}$ أما النحاس فلا يتفاعل مع $\\ce{HCl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "سكانديوم."
+},
+{
+"k": "ب",
+"t": "نحاس."
+},
+{
+"k": "ج",
+"t": "حديد."
+},
+{
+"k": "د",
+"t": "خارصين."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0030",
+"question": "ما الملح الذى يتأكسد كاتيون الحديد الموجود فيه عند تسخينه بشدة بمعزل عن الهواء ؟",
+"explanation": "تسخين $\\ce{FeSO4}$ بشدة بمعزل عن الهواء: $\\ce{2 FeSO4 -> Fe2O3 + SO2 + SO3}$ فيتأكسد $\\ce{Fe^{2+}}$ إلى $\\ce{Fe^{3+}}$ أما الأكسالات والكربونات فتعطيان $\\ce{FeO}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أكسالات الحديد $\\ce{(II)}$."
+},
+{
+"k": "ب",
+"t": "كبريتات الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "كربونات الحديد $\\ce{(II)}$."
+},
+{
+"k": "د",
+"t": "هيدروكسيد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0031",
+"question": "كل مما يأتى من طرق تحضير أكسيد أحمر اللون، عدا ..........",
+"explanation": "$\\ce{Fe2O3}$ الأحمر يتكون من أكسدة $\\ce{Fe3O4}$ ومن تحميص الأكسالات ومن تحلل $\\ce{Fe(OH)3}$ أما تسخين الحديد في الهواء فيعطي $\\ce{Fe3O4}$ الأسود",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أكسدة مركب أكسيد الحديد الأسود."
+},
+{
+"k": "ب",
+"t": "تفاعل الحديد المسخن لدرجة الاحمرار مع الهواء."
+},
+{
+"k": "ج",
+"t": "تسخين أكسالات الحديد $\\ce{(II)}$ فى الهواء."
+},
+{
+"k": "د",
+"t": "الانحلال الحرارى لهيدروكسيد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0032",
+"question": "من العبارات التالية :(١) : ينتج من تسخين $\\ce{FeC2O4}$ فى الهواء.(٢) : ينتج من اختزال $\\ce{Fe2O3}$ بواسطة $\\ce{H2}$\n(٣) : يتفاعل مع الأكسجين مكونًا $\\ce{Fe3O4}$\n(٤) : يتفاعل مع الأحماض المخففة مكونًا ملح الحديد $\\ce{(II)}$. أى العبارات السابقة تعبر عن أكسيد الحديد $\\ce{(II)}$ ؟",
+"explanation": "$\\ce{FeO}$ ينتج من اختزال $\\ce{Fe2O3}$ بالهيدروجين (2) ويتفاعل مع الأحماض المخففة (4)وتحميص $\\ce{FeC2O4}$ في الهواء يعطي $\\ce{Fe2O3}$ لا $\\ce{FeO}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(١) ، (٢)."
+},
+{
+"k": "ب",
+"t": "(١) ، (٤)."
+},
+{
+"k": "ج",
+"t": "(٢) ، (٣)."
+},
+{
+"k": "د",
+"t": "(٢) ، (٤)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0033",
+"question": "يتكون أكسيد الحديد $\\ce{(III)}$ من التسخين الشديد للملح (X). ما الأيونات المماهة المتكونة عند ذوبان الملح (X) فى الماء ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Fe^{2+}}$ ، $\\ce{SO4^{2-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe^{2+}}$ ، $\\ce{SO4^{3-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe^{3+}}$ ، $\\ce{SO4^{3-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Fe^{3+}}$ ، $\\ce{SO4^{2-}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L04-0034",
+"question": "كل مما يلى ينتج عنه مادة سوداء، عدا ..........",
+"explanation": "تسخين الحديد في الهواء يعطي $\\ce{Fe3O4}$ (أسود)تسخين السيدريت بمعزل عن الهواء ينتج $\\ce{FeO}$ (أسود $\\ce{)H2}$ على الهيماتيت عند 550°C ينتج $\\ce{FeO}$ (أسود)أما تسخين $\\ce{FeSO4}$ بشدة فيعطي $\\ce{Fe2O3}$ الأحمر",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تسخين الحديد للاحمرار فى الهواء."
+},
+{
+"k": "ب",
+"t": "تسخين السيدريت بمعزل عن الهواء."
+},
+{
+"k": "ج",
+"t": "إمرار $\\ce{H2(g)}$ على الهيماتيت عند 550°C"
+},
+{
+"k": "د",
+"t": "تسخين كبريتات الحديد $\\ce{(II)}$ تسخينًا شديدًا."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0035",
+"question": "أى مما يلى يعبر عن تفاعل انحلال حرارى وأكسدة واختزال ؟",
+"explanation": "تسخين $\\ce{FeSO4}$: انحلال حراري، وفيه $\\ce{Fe^{2+}}$ يتأكسد إلى $\\ce{Fe^{3+}}$ والكبريت يختزل من +6 إلى +4 فهو انحلال وأكسدة واختزال",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تسخين الحديد فى الهواء الجوى."
+},
+{
+"k": "ب",
+"t": "تسخين كربونات الحديد $\\ce{(II)}$ فى غياب الهواء."
+},
+{
+"k": "ج",
+"t": "تسخين كبريتات الحديد $\\ce{(II)}$."
+},
+{
+"k": "د",
+"t": "تسخين هيدروكسيد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0036",
+"question": "ما الغازات أو الأبخرة المحتمل تكوينها عند تحويل كبريتات الحديد $\\ce{(II)}$ إلى حديد ؟",
+"explanation": "$\\ce{FeSO4}$ المتهدرت عند التسخين يعطي بخار الماء ثم $\\ce{SO2}$ و $\\ce{SO3}$ ثم يختزل الأكسيد الناتج إلى حديد بالكربون فيتكون $\\ce{CO2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{SO2}$ ، $\\ce{SO3}$ فقط."
+},
+{
+"k": "ب",
+"t": "$\\ce{SO2}$ ، $\\ce{CO2}$ فقط."
+},
+{
+"k": "ج",
+"t": "$\\ce{SO2}$ ، $\\ce{SO3}$ ، $\\ce{H2O}$ ، $\\ce{CO2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{SO2}$ ، $\\ce{SO3}$ ، $\\ce{H2O}$ ، $\\ce{CO}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0037",
+"question": "تحويل هيدروكسيد الحديد $\\ce{(III)}$ إلى أكسيد الحديد $\\ce{(II)}$ يتضمن عمليتى ............",
+"explanation": "$\\ce{Fe(OH)3}$ ⟶(انحلال حراري) $\\ce{Fe2O3}$ ⟶(اختزال) $\\ce{FeO}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أكسدة ثم اختزال."
+},
+{
+"k": "ب",
+"t": "انحلال حرارى ثم اختزال."
+},
+{
+"k": "ج",
+"t": "اختزال ثم إحلال بسيط."
+},
+{
+"k": "د",
+"t": "انحلال حرارى ثم أكسدة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0038",
+"question": "يدخل الفلز (M) فى التركيب الكيميائى للخام المتهدرت (X) ذو اللون الأصفر. كل مما يلى يُعد صحيحًا، عدا ............",
+"explanation": "الخام الأصفر المتهدرت هو الليمونيت (أكسيد حديد $\\ce{(III)}$ متهدرت) والفلز M هو الحديدالذي ينحل إلى $\\ce{FeO}$ و $\\ce{SO2}$ و $\\ce{SO3}$ هو $\\ce{FeSO4}$ وليس الليمونيت",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الفلز (M) يتفاعل مع حمض الكبريتيك المركز الساخن ولكن حمض النيتريك المركز يسبب له خمولًا ظاهريًا."
+},
+{
+"k": "ب",
+"t": "الفلز (M) يستخدم كعامل حفاز فى تحضير النشادر فى الصناعة."
+},
+{
+"k": "ج",
+"t": "الخام (X) ينحل بالحرارة مكونًا $\\ce{FeO}$ ، $\\ce{SO2}$ ، $\\ce{SO3}$"
+},
+{
+"k": "د",
+"t": "الخام (X) يستخدم للحصول منه على الفلز (M)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0039",
+"question": "سجل أحد الطلاب الملاحظات التالية على أحد التفاعلات الكيميائية :• لم يتصاعد غاز.• حدث تغير لونى.• لم يتكون راسب. ما المتفاعلات المستخدمة فى هذا التفاعل ؟",
+"explanation": "$\\ce{FeO}$ + $\\ce{H2SO4}$ المخفف ⟶ $\\ce{FeSO4}$ + $\\ce{H2O}$ يتغير اللون من الأسود إلى محلول أخضر ولا يتصاعد غاز ولا يتكون راسب",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كلوريد الحديد $\\ce{(III)}$ ، هيدروكسيد الأمونيوم."
+},
+{
+"k": "ب",
+"t": "أكسيد الحديد $\\ce{(II)}$ ، حمض الكبريتيك المخفف."
+},
+{
+"k": "ج",
+"t": "الحديد ، بخار الماء (at 500°C)."
+},
+{
+"k": "د",
+"t": "الحديد ، حمض الكبريتيك المخفف."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0040",
+"question": "فى سلسلة التفاعلات التالية : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) $\\ce{FeCO3}$ ينحل بالحرارة إلى $\\ce{FeO}$ (W) (2) أكسدة $\\ce{FeO}$ إلى $\\ce{Fe2O3}$ (X)\n(3) $\\ce{Fe2O3}$ مع $\\ce{HCl}$ المركز الساخن يعطي $\\ce{FeCl3}$ (Y) ، (4) $\\ce{NaOH}$ يرسب $\\ce{Fe(OH)3}$ أما $\\ce{Fe2O3}$ فلا يذوب في $\\ce{HCl}$ المخفف",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : تفاعل انحلال حرارى ، (3) : حمض الهيدروكلوريك المخفف."
+},
+{
+"k": "ب",
+"t": "(2) : تفاعل أكسدة ، (4) : هيدروكسيد الصوديوم."
+},
+{
+"k": "ج",
+"t": "(1) : تفاعل أكسدة ، (4) : هيدروكسيد الصوديوم."
+},
+{
+"k": "د",
+"t": "(2) : تفاعل اختزال ، (3) : حمض الكبريتيك المركز."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/07.png",
+"figures": [
+"figs/ch/iron_properties/07.png"
+]
+},
+{
+"id": "CH-L04-0041",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) اختزال $\\ce{Fe2O3}$ (A) إلى Fe\n(2) أكسدة Fe بالكلور إلى $\\ce{FeCl3}$ (B)(X) هو $\\ce{NaOH(aq)}$ يعطي راسب $\\ce{Fe(OH)3}$ البني المحمر(3) انحلال حراري لـ $\\ce{Fe(OH)3}$ إلى $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "عملية (1) : أكسدة ، عملية (2) : اختزال ، المادة (X) : $\\ce{NaOH(aq)}$ ، عملية (3) : إحلال"
+},
+{
+"k": "ب",
+"t": "عملية (1) : اختزال ، عملية (2) : أكسدة ، المادة (X) : $\\ce{H2O(l)}$ ، عملية (3) : انحلال حرارى"
+},
+{
+"k": "ج",
+"t": "عملية (1) : أكسدة ، عملية (2) : اختزال ، المادة (X) : $\\ce{H2O(l)}$ ، عملية (3) : إحلال"
+},
+{
+"k": "د",
+"t": "عملية (1) : اختزال ، عملية (2) : أكسدة ، المادة (X) : $\\ce{NaOH(aq)}$ ، عملية (3) : انحلال حرارى"
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/08.png"
+},
+{
+"id": "CH-L04-0042",
+"question": "أى مما يأتى يعتبر صحيحًا بالنسبة لمركب الحديد المستخدم كلون أحمر فى الدهانات ؟",
+"explanation": "اللون الأحمر في الدهانات هو $\\ce{Fe2O3}$ (حديد +3)يختزل بـ $\\ce{CO}$ فوق 700°C إلى حديد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "عدد تأكسد الحديد فى هذا المركب يساوى +2"
+},
+{
+"k": "ب",
+"t": "يُختزل بواسطة $\\ce{CO}$ عند درجة حرارة أعلى من 700°C مكونًا حديد."
+},
+{
+"k": "ج",
+"t": "تزداد كتلة الحديد فيه عند تحميصه."
+},
+{
+"k": "د",
+"t": "يمكن الحصول عليه من تفاعل $\\ce{FeO}$ مع حمض $\\ce{H2SO4}$ المخفف."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0043",
+"question": "كل مما يأتى ينطبق على أكسيد الحديد $\\ce{(III)}$ ، عدا إنه ............",
+"explanation": "$\\ce{Fe2O3}$ لا يذوب في $\\ce{HCl}$ المخفف (يحتاج حمضًا مركزًا ساخنًا)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "بارامغناطيسى."
+},
+{
+"k": "ب",
+"t": "ناتج تحميص السيدريت."
+},
+{
+"k": "ج",
+"t": "يذوب فى حمض $\\ce{HCl}$ المخفف."
+},
+{
+"k": "د",
+"t": "أكسيد قاعدى."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0044",
+"question": "الشكل المقابل : لأحد صخور القشرة الأرضية التى تحتوى على أحد خامات الحديد. ما المعادلة الكيميائية المعبرة عن أحد تفاعلات المركب الكيميائى الأساسى فى هذا الخام ؟",
+"explanation": "الصخر أحمر هو الهيماتيت $\\ce{Fe2O3}$ يتفاعل مع $\\ce{H2SO4}$ المركز الساخن: $\\ce{Fe2O3 + 3 H2SO4 -> Fe2(SO4)3 + 3 H2O}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Fe3O4(s)}$ + $\\ce{H2(g)}$ ⟶(400 : 700°C) $\\ce{3FeO(s)}$ + H₂O(v)"
+},
+{
+"k": "ب",
+"t": "$\\ce{4FeO(s)}$ + $\\ce{O2(g)}$ ⟶(Δ) $\\ce{2Fe2O3(s)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe2O3(s)}$ + 3H₂SO₄(l , conc) ⟶(Δ) $\\ce{Fe2(SO4)3(aq)}$ + 3H₂O(v)"
+},
+{
+"k": "د",
+"t": "$\\ce{FeO(s) + 2 HCl(aq) -> FeCl2(aq) + H2O(l)}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/iron_properties/09.png",
+"figures": [
+"figs/ch/iron_properties/09.png"
+]
+},
+{
+"id": "CH-L04-0045",
+"question": "ما العمليات المستخدمة فى تحويل أكسيد الحديد المغناطيسى إلى كلوريد الحديد $\\ce{(III)}$ ؟",
+"explanation": "اختزال $\\ce{Fe3O4}$ بالهيدروجين إلى $\\ce{FeO}$ ثم أكسدته إلى $\\ce{Fe2O3}$ ثم تعادل $\\ce{Fe2O3}$ مع $\\ce{HCl}$ المركز الساخن فينتج $\\ce{FeCl3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "اختزال ← أكسدة ← تعادل."
+},
+{
+"k": "ب",
+"t": "أكسدة ← أكسدة ← تعادل."
+},
+{
+"k": "ج",
+"t": "أكسدة ← تعادل ← اختزال."
+},
+{
+"k": "د",
+"t": "تعادل ← اختزال ← أكسدة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L04-0046",
+"question": "يتفاعل 1 mol من غاز $\\ce{SO3}$ مع 1 mol من أكسيد الحديد (X) مكونًا 1 mol فقط من الملح (Y) كناتج للتفاعل، والذى ينحل بالحرارة مكونًا أكسيد الحديد $\\ce{(III)}$. ما الصيغة الكيميائية للأكسيد (X) و الملح (Y) ؟",
+"explanation": "$\\ce{FeO + SO3 -> FeSO4}$ بنسبة 1 : $\\ce{1FeSO4}$ ينحل بالحرارة إلى $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الأكسيد (X) : $\\ce{Fe2O3}$ ، الملح (Y) : $\\ce{Fe2(SO4)3}$"
+},
+{
+"k": "ب",
+"t": "الأكسيد (X) : $\\ce{FeO}$ ، الملح (Y) : $\\ce{FeSO4}$"
+},
+{
+"k": "ج",
+"t": "الأكسيد (X) : $\\ce{Fe2O3}$ ، الملح (Y) : $\\ce{FeSO4}$"
+},
+{
+"k": "د",
+"t": "الأكسيد (X) : $\\ce{FeO}$ ، الملح (Y) : $\\ce{Fe2(SO4)3}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0047",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{FeSO4}$ بالتسخين الشديد يعطي $\\ce{Fe2O3}$ (1)اختزاله جزئيًا يعطي $\\ce{Fe3O4}$ (2) ثم $\\ce{FeO}$ $\\ce{(3)FeO}$ مع $\\ce{H2SO4}$ يرجع $\\ce{FeSO4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{Fe2O3}$ ، (2) : $\\ce{FeO}$ ، (3) : $\\ce{Fe3O4}$"
+},
+{
+"k": "ب",
+"t": "(1) : $\\ce{Fe2O3}$ ، (2) : $\\ce{Fe3O4}$ ، (3) : $\\ce{FeO}$"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{FeO}$ ، (2) : $\\ce{Fe2O3}$ ، (3) : $\\ce{Fe3O4}$"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{FeO}$ ، (2) : $\\ce{Fe3O4}$ ، (3) : $\\ce{Fe2O3}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/10.png",
+"figures": [
+"figs/ch/iron_properties/18.png",
+"figs/ch/iron_properties/10.png"
+]
+},
+{
+"id": "CH-L04-0048",
+"question": "تحويل أكسيد الحديد $\\ce{(III)}$ إلى كبريتات الحديد $\\ce{(II)}$ يتضمن كل مما يلى، عدا ..........",
+"explanation": "اختزال $\\ce{Fe2O3}$ يعطي نواتج تختلف حسب الحرارة $\\ce{(Fe3O4}$ ثم $\\ce{FeO}$ ثم Fe)فالعبارة (D) غير صحيحة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "اختزال المركب $\\ce{Fe2O3}$ مكونًا أكسيد قاعدى."
+},
+{
+"k": "ب",
+"t": "تفاعل أكسيد الحديد $\\ce{(II)}$ مع حمض الكبريتيك مكونًا ملح و ماء."
+},
+{
+"k": "ج",
+"t": "استخدام غاز $\\ce{H2}$ كعامل مختزل."
+},
+{
+"k": "د",
+"t": "عدم اختلاف نواتج اختزال $\\ce{Fe2O3}$ باختلاف درجة حرارة التفاعل."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0049",
+"question": "يمكن عمليًا تحويل ملح كبريتات الحديد $\\ce{(II)}$ إلى محلول كلوريد الحديد $\\ce{(III)}$. ما عدد مولات كل من أكسيد الحديد و الحمض المستخدمين لإنتاج 4 mol من محلول كلوريد الحديد $\\ce{(III)}$ على الترتيب ؟",
+"explanation": "$\\ce{FeSO4 -> Fe2O3}$ بالتسخين الشديد $\\ce{Fe2O3 + 6 HCl -> 2 FeCl3 + 3 H2O}$ فلإنتاج 4 mol من $\\ce{FeCl3}$ يلزم 2 mol من $\\ce{Fe2O3}$ و 12 mol من $\\ce{HCl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "2 ، 4"
+},
+{
+"k": "ب",
+"t": "2 ، 12"
+},
+{
+"k": "ج",
+"t": "4 ، 6"
+},
+{
+"k": "د",
+"t": "2 ، 2"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0050",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) $\\ce{Fe(OH)3}$ ⟶ (فوق 200°C) (2) $\\ce{Fe2O3Fe2O3}$ مع $\\ce{H2SO4}$ المركز يعطي (3) $\\ce{Fe2(SO4)3}$ ومحلول النشادر يرجع $\\ce{Fe2(SO4)3}$ إلى $\\ce{Fe(OH)3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : هيدروكسيد الحديد $\\ce{(III)}$ ، (2) : أكسيد الحديد $\\ce{(II)}$."
+},
+{
+"k": "ب",
+"t": "(1) : هيدروكسيد الحديد $\\ce{(II)}$ ، (3) : كبريتات الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "(1) : هيدروكسيد الحديد $\\ce{(II)}$ ، (2) : أكسيد الحديد $\\ce{(III)}$."
+},
+{
+"k": "د",
+"t": "(2) : أكسيد الحديد $\\ce{(III)}$ ، (3) : كبريتات الحديد $\\ce{(III)}$."
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/11.png",
+"figures": [
+"figs/ch/iron_properties/11.png"
+]
+},
+{
+"id": "CH-L04-0051",
+"question": "المخطط التالى يوضح بعض التفاعلات الكيميائية : أى مما يُعد صحيحًا ؟",
+"explanation": "$\\ce{FeSO4}$ + $\\ce{NH4OH}$ يعطي $\\ce{Fe(OH)2}$ و $\\ce{(NH4)2SO4FeCl3}$ + $\\ce{NH4OH}$ يعطي (3) $\\ce{Fe(OH)3}$ و $\\ce{NH4ClFe(OH)3}$ ينحل بالتسخين الشديد إلى $\\ce{Fe2O3}$ مسحوق أحمر",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يذوب كل من المركبين (1) ، (3) فى الماء."
+},
+{
+"k": "ب",
+"t": "يذوب كل من المركبين (2) ، (3) فى الماء."
+},
+{
+"k": "ج",
+"t": "ينحل المركب (1) بالتسخين الشديد مكونًا حديد وبخار ماء."
+},
+{
+"k": "د",
+"t": "ينحل المركب (3) بالتسخين الشديد مكونًا مسحوق أحمر اللون."
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/12.png",
+"figures": [
+"figs/ch/iron_properties/12.png"
+]
+},
+{
+"id": "CH-L04-0052",
+"question": "عند تسخين المادة (X) يتكون $\\ce{Fe2O3}$ وعند تسخين المادة (Y) بمعزل عن الهواء يتكون $\\ce{FeO}$ وعند تسخين المادة (Z) لدرجة حرارة 500°C فى الهواء يتكون $\\ce{Fe3O4}$\nأى مما يُعد صحيحًا ؟",
+"explanation": "(X) $\\ce{FeSO4}$ يعطي $\\ce{Fe2O3}$ بالتسخين الشديد(Y) $\\ce{FeC2O4}$ يعطي $\\ce{FeO}$ بمعزل عن الهواء(Z) الحديد عند 500°C في الهواء يعطي $\\ce{Fe3O4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : $\\ce{FeSO4}$ ، (Y) : Fe ، (Z) : $\\ce{FeC2O4}$"
+},
+{
+"k": "ب",
+"t": "(X) : Fe ، (Y) : $\\ce{FeC2O4}$ ، (Z) : $\\ce{FeSO4}$"
+},
+{
+"k": "ج",
+"t": "(X) : $\\ce{FeSO4}$ ، (Y) : $\\ce{FeC2O4}$ ، (Z) : Fe"
+},
+{
+"k": "د",
+"t": "(X) : $\\ce{FeC2O4}$ ، (Y) : Fe ، (Z) : $\\ce{FeSO4}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0053",
+"question": "المخطط المقابل : يتضمن ثلاثة أنواع من مركبات الحديد. أى مما يلى يعبر عن أنواع هذه المركبات ؟",
+"explanation": "(X) هو ملح $\\ce{(FeCl3)}$ يعطي بـ $\\ce{NH4OH}$ (Y) هيدروكسيد $\\ce{Fe(OH)3(Y)}$ بالتسخين يعطي (Z) أكسيد $\\ce{Fe2O3}$ ، وهو مع $\\ce{HCl}$ المركز الساخن يرجع الملح",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : أكسيد حديد ، (Y) : هيدروكسيد حديد ، (Z) : ملح حديد."
+},
+{
+"k": "ب",
+"t": "(X) : ملح حديد ، (Y) : أكسيد حديد ، (Z) : هيدروكسيد حديد."
+},
+{
+"k": "ج",
+"t": "(X) : هيدروكسيد حديد ، (Y) : أكسيد حديد ، (Z) : ملح حديد."
+},
+{
+"k": "د",
+"t": "(X) : ملح حديد ، (Y) : هيدروكسيد حديد ، (Z) : أكسيد حديد."
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/13.png",
+"figures": [
+"figs/ch/iron_properties/13.png"
+]
+},
+{
+"id": "CH-L04-0054",
+"question": "من المخطط التالى : أى مما يُعد صحيحًا ؟",
+"explanation": "Fe مع $\\ce{Cl2}$ عند التسخين يعطي $\\ce{FeCl3}$ $\\ce{(2)FeCl3}$ + $\\ce{NH4OH}$ ⟶ $\\ce{Fe(OH)3}$ (4) + $\\ce{NH4Cl}$ (3)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{HCl}$ ، (3) : $\\ce{Fe(OH)3}$"
+},
+{
+"k": "ب",
+"t": "(2) : $\\ce{FeCl3}$ ، (4) : $\\ce{Fe(OH)3}$"
+},
+{
+"k": "ج",
+"t": "(3) : $\\ce{Fe(OH)2}$ ، (4) : $\\ce{NH4Cl}$"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{Cl2}$ ، (2) : $\\ce{FeCl2}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/14.png",
+"figures": [
+"figs/ch/iron_properties/14.png"
+]
+},
+{
+"id": "CH-L04-0055",
+"question": "عند تسخين الملح $\\ce{(FeC2O4)}$ فى الهواء ينتج المركب الصلب (X)، عند اختزال (X) عند 270°C ينتج المركب الصلب (Y)، أى مما يُعد صحيحًا ؟",
+"explanation": "(X) هو $\\ce{Fe2O3}$ و (Y) هو $\\ce{Fe3O4}$ (اختزال عند 270°C)كلاهما لا يتفاعل إلا مع الأحماض المركزة الساخنة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : يتفاعل مع $\\ce{HCl(aq)}$ ، (Y) : يتفاعل مع $\\ce{H2SO4(aq)}$"
+},
+{
+"k": "ب",
+"t": "(X) : يتفاعل مع $\\ce{H2SO4(l)}$ ، (Y) : يتفاعل مع $\\ce{H2SO4(l)}$"
+},
+{
+"k": "ج",
+"t": "(X) : يتفاعل مع $\\ce{HCl(aq)}$ ، (Y) : يتفاعل مع $\\ce{H2SO4(l)}$"
+},
+{
+"k": "د",
+"t": "(X) : يتفاعل مع $\\ce{H2SO4(l)}$ ، (Y) : يتفاعل مع $\\ce{HCl(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0056",
+"question": "من الصيغة الكيميائية الموضحة بالشكل المقابل : ما العنصر (M)، ويمكن الحصول عليه من الأكسيد M₂O₃ ؟",
+"explanation": "الصيغة M₃O₄ هي $\\ce{Fe3O4}$ والعنصر (M) هو الحديدويمكن الحصول عليه باختزال أكسيد الحديد $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Fe ، بالأكسدة."
+},
+{
+"k": "ب",
+"t": "Fe ، بالاختزال."
+},
+{
+"k": "ج",
+"t": "Co ، بالأكسدة."
+},
+{
+"k": "د",
+"t": "Co ، بالاختزال."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/15.png",
+"figures": [
+"figs/ch/iron_properties/15.png"
+]
+},
+{
+"id": "CH-L04-0057",
+"question": "ما عدد المركبات الملونة المستخدمة والناتجة من عملية تحويل هيدروكسيد الحديد $\\ce{(III)}$ إلى أكسيد الحديد المغناطيسى ؟",
+"explanation": "الملونة: $\\ce{Fe(OH)3}$ (بني محمر) و $\\ce{Fe2O3}$ (أحمر) و $\\ce{Fe3O4}$ (أسود)والماء عديم اللون",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "1"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "4"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0058",
+"question": "عند تفاعل الحديد المسخن لدرجة الاحمرار مع الهواء يتكون مركب ..........",
+"explanation": "تسخين الحديد في الهواء يعطي $\\ce{Fe3O4Fe3O4}$ + $\\ce{H2}$ ⟶(600°C) $\\ce{3FeO}$ + $\\ce{H2O}$ بنسبة 1 : 1",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يُختزل 1 mol منه بواسطة 4 mol من $\\ce{H2}$ مكونًا 1 mol من الحديد."
+},
+{
+"k": "ب",
+"t": "يتفاعل 1 mol منه مع 8 mol من $\\ce{HCl}$ مكونًا 2 mol من $\\ce{FeCl3}$ وماء فقط."
+},
+{
+"k": "ج",
+"t": "يُختزل 1 mol منه بواسطة 1 mol من $\\ce{H2}$ (at 600°C)."
+},
+{
+"k": "د",
+"t": "يتأكسد إلى $\\ce{FeO}$ عند تسخينه فى الهواء."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0059",
+"question": "كل مما يأتى يعتبر صحيحًا بالنسبة لأحد أكاسيد الحديد، عدا إنه ..........",
+"explanation": "$\\ce{Fe2O3}$ يحضر بأكسدة $\\ce{Fe3O4}$ وبتحميص الأكسالاتويتفاعل مع الأحماض المركزة الساخنة مكونًا أملاح $\\ce{Fe^{3+}}$ أما الاختزال فيعطي أكاسيد أقل في الأكسدة لا $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يُحضر بأكسدة $\\ce{Fe3O4}$"
+},
+{
+"k": "ب",
+"t": "يُحضر بتسخين أكسالات الحديد $\\ce{(II)}$ فى الهواء."
+},
+{
+"k": "ج",
+"t": "يتفاعل مع الأحماض المعدنية المركزة الساخنة مكونًا أملاح الحديد $\\ce{(III)}$ وبخار ماء."
+},
+{
+"k": "د",
+"t": "يُحضر باختزال أحد أكاسيد الحديد السوداء."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0060",
+"question": "كل مما يُعبر عن خواص أكسيد الحديد الأحمر ، عدا إنه ..........",
+"explanation": "أكسيد الحديد الأحمر $\\ce{Fe2O3}$ لا يتفاعل مع الأحماض المخففة (فقط المركزة الساخنة)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يُحضر بتسخين كبريتات الحديد $\\ce{(II)}$ فى الهواء."
+},
+{
+"k": "ب",
+"t": "يتفاعل مع الأحماض المخففة مكونًا محاليل أملاح الحديد $\\ce{(III)}$."
+},
+{
+"k": "ج",
+"t": "عند اختزاله يتكون مركب أسود اللون."
+},
+{
+"k": "د",
+"t": "يمكن اختزاله إلى نوعين من الأكاسيد."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L04-0061",
+"question": "أى مما ينتج عن تفاعل الأكسيد المقابل مع الأحماض المركزة الساخنة ؟",
+"explanation": "هذا الأكسيد هو $\\ce{Fe3O4}$ = $\\ce{FeO}$ · $\\ce{Fe2O3}$ مع الأحماض المركزة الساخنة يعطي أملاح $\\ce{Fe^{2+}}$ و $\\ce{Fe^{3+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أملاح M²⁺ فقط."
+},
+{
+"k": "ب",
+"t": "أملاح M³⁺ فقط."
+},
+{
+"k": "ج",
+"t": "أملاح M⁺ ، M²⁺"
+},
+{
+"k": "د",
+"t": "أملاح M²⁺ ، M³⁺"
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/16.png",
+"figures": [
+"figs/ch/iron_properties/16.png"
+]
+},
+{
+"id": "CH-L04-0062",
+"question": "عند تفاعل 1 mol من أكسيد الحديد المغناطيسى مع 8 mol من حمض الهيدروكلوريك المركز الساخن، يتكون ............",
+"explanation": "$\\ce{Fe3O4 + 8 HCl -> FeCl2 + 2 FeCl3 + 4 H2O}$ فينتج 2 mol من $\\ce{FeCl3}$ (والنواتج 7 mol ، وأيونات $\\ce{Cl^{-}}$ 8 mol)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "6 mol من النواتج."
+},
+{
+"k": "ب",
+"t": "5 mol من أيونات الكلوريد."
+},
+{
+"k": "ج",
+"t": "2 mol من كلوريد الحديد $\\ce{(III)}$."
+},
+{
+"k": "د",
+"t": "3 mol من أيونات الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0063",
+"question": "يمكن تحويل أكسيد الحديد المغناطيسى إلى محلول ملح يُكوِّن راسب بنى محمر مع محلول قلوى، عن طريق ............",
+"explanation": "الراسب البني المحمر هو $\\ce{Fe(OH)3}$ فنحتاج ملح $\\ce{Fe^{3+}}$ نؤكسد $\\ce{Fe3O4}$ إلى $\\ce{Fe2O3}$ ثم نذيبه في $\\ce{HCl}$ المركز الساخن فيعطي $\\ce{FeCl3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "اختزال أكسيد الحديد المغناطيسى، ثم تفاعل الناتج مع حمض $\\ce{HCl}$ المخفف."
+},
+{
+"k": "ب",
+"t": "اختزال أكسيد الحديد المغناطيسى، ثم تفاعل الناتج مع الماء."
+},
+{
+"k": "ج",
+"t": "أكسدة أكسيد الحديد المغناطيسى، ثم تفاعل الناتج مع محلول $\\ce{NaOH}$"
+},
+{
+"k": "د",
+"t": "أكسدة أكسيد الحديد المغناطيسى، ثم تفاعل الناتج مع حمض $\\ce{HCl}$ المركز الساخن."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0064",
+"question": "أكسيد الحديد الذى يُحضر بتسخين الحديد فى الهواء إلى درجة الاحمرار، يتفاعل مع ..........",
+"explanation": "Fe المسخن في الهواء يعطي $\\ce{Fe3O4}$ وهو مع $\\ce{HCl}$ المركز الساخن يعطي $\\ce{FeCl2}$ و $\\ce{FeCl3}$ وماء",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حمض الهيدروكلوريك المركز الساخن مكونًا ملح الحديد $\\ce{(II)}$ وماء."
+},
+{
+"k": "ب",
+"t": "حمض الكبريتيك المركز الساخن مكونًا ملح الحديد $\\ce{(III)}$ وماء."
+},
+{
+"k": "ج",
+"t": "حمض الهيدروكلوريك المركز الساخن مكونًا ملحى الحديد $\\ce{(II)}$ والحديد $\\ce{(III)}$ وماء."
+},
+{
+"k": "د",
+"t": "حمض الكبريتيك المركز الساخن مكونًا ملحى الحديد (I) والحديد $\\ce{(II)}$ وماء."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0065",
+"question": "عند أكسدة 1 mol من إحدى أكسيدى الحديد الأسود فى الهواء يتكون ..........",
+"explanation": "الأكسيدان الأسودان $\\ce{FeO}$ و $\\ce{Fe3O44FeO + O2 -> 2 Fe2O3}$ أي 1 mol من $\\ce{FeO}$ يعطي 0.5 mol من $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "2 mol من أكسيد الحديد الأحمر."
+},
+{
+"k": "ب",
+"t": "0.5 mol من أكسيد الحديد الأصفر."
+},
+{
+"k": "ج",
+"t": "2 mol من أكسيد الحديد الأصفر."
+},
+{
+"k": "د",
+"t": "0.5 mol من أكسيد الحديد الأحمر."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L04-0066",
+"question": "عند تسخين عينة من مركب خام الحديد الأسود (X) فى الهواء يتحول إلى مركب خام الحديد الأحمر (Y)، وتكون النسبة بين معاملات مركب الخام (X) إلى معاملات مركب الخام (Y) فى المعادلة الموزونة ..........",
+"explanation": "$\\ce{4 Fe3O4 + O2 -> 6 Fe2O3}$ فالنسبة 4 : 6 = 2 : 3",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X : 1) : (Y : 2)"
+},
+{
+"k": "ب",
+"t": "(X : 2) : (Y : 5)"
+},
+{
+"k": "ج",
+"t": "(X : 2) : (Y : 3)"
+},
+{
+"k": "د",
+"t": "(X : 3) : (Y : 4)"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0067",
+"question": "أمامك أربع معادلات كيميائية :(1) $\\ce{4Ca}$ + W ⟶ $\\ce{4CaO}$ + $\\ce{3Fe}$\n(2) $\\ce{3C}$ + $\\ce{2Fe2O3}$ ⟶ $\\ce{3CO2}$ + X\n(3) $\\ce{4FeS}$ + $\\ce{7O2}$ ⟶ $\\ce{4SO2}$ + $\\ce{2Y}$\n(4) $\\ce{CO}$ + Z ⟶ $\\ce{CO2}$ + Fe أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) $\\ce{4Ca}$ + $\\ce{Fe3O4}$ ⟶ $\\ce{4CaO}$ + $\\ce{3Fe}$ فـ (W) مركب مغناطيسي(2) $\\ce{3C}$ + $\\ce{2Fe2O3}$ ⟶ $\\ce{3CO2}$ + $\\ce{4Fe}$ فـ (X) حديد عصب الصناعات الثقيلة(3) $\\ce{4FeS}$ + $\\ce{7O2}$ ⟶ $\\ce{4SO2}$ + $\\ce{2Fe2O3}$ فـ (Y) أحمر(4) $\\ce{CO}$ + $\\ce{FeO}$ ⟶ $\\ce{CO2}$ + Fe فـ (Z) أسود",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(W) : يختزل إلى $\\ce{Fe2O3}$ ، (X) : يستخدم كعامل حفاز ، (Y) : يوجد فى خام الهيماتيت ، (Z) : يتأكسد بسهولة فى الهواء الساخن"
+},
+{
+"k": "ب",
+"t": "(W) : يختزل إلى $\\ce{Fe2O3}$ ، (X) : قابل للسحب والطرق ، (Y) : لا يذوب فى الماء ، (Z) : مركب له خواص مغناطيسية"
+},
+{
+"k": "ج",
+"t": "(W) : مركب له خواص مغناطيسية ، (X) : عصب الصناعات الثقيلة ، (Y) : مركب أحمر اللون ، (Z) : مركب أسود اللون"
+},
+{
+"k": "د",
+"t": "(W) : مركب له خواص مغناطيسية ، (X) : عصب الصناعات الثقيلة ، (Y) : مركب أسود اللون ، (Z) : مركب أحمر اللون"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L04-0068",
+"question": "يعبر عن كيفية الحصول على أكسيد الحديد المغناطيسى من أكسيد الحديد $\\ce{(II)}$ بالشكل المنظومى ..........",
+"explanation": "$\\ce{FeO + H2SO4 -> FeSO4}$ ثم تسخين شديد ⟶ $\\ce{Fe2O3}$ ثم اختزال ⟶ $\\ce{Fe3O4}$ وهذا ما يعبر عنه الشكل (د)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الشكل (أ)"
+},
+{
+"k": "ب",
+"t": "الشكل (ب)"
+},
+{
+"k": "ج",
+"t": "الشكل (ج)"
+},
+{
+"k": "د",
+"t": "الشكل (د)"
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/17.png",
+"figures": [
+"figs/ch/iron_properties/17.png"
+]
+},
+{
+"id": "CH-L04-0069",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) $\\ce{Fe2O3}$ ⟶ اختزال Fe (2) ⟶ أكسدة $\\ce{Fe3O4}$ (3) ⟶ اختزال $\\ce{FeO}$ (4) ⟶ أكسدة $\\ce{Fe2O3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : $\\ce{Fe2O3}$ ، (2) : $\\ce{FeO}$ ، (3) : $\\ce{Fe3O4}$ ، (4) : $\\ce{Fe2O3}$"
+},
+{
+"k": "ب",
+"t": "(1) : $\\ce{Fe3O4}$ ، (2) : $\\ce{FeO}$ ، (3) : Fe ، (4) : $\\ce{Fe2O3}$"
+},
+{
+"k": "ج",
+"t": "(1) : $\\ce{Fe3O4}$ ، (2) : Fe ، (3) : $\\ce{FeO}$ ، (4) : $\\ce{Fe2O3}$"
+},
+{
+"k": "د",
+"t": "(1) : $\\ce{Fe2O3}$ ، (2) : Fe ، (3) : $\\ce{Fe3O4}$ ، (4) : $\\ce{FeO}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/iron_properties/18.png"
+},
+{
+"id": "CH-L04-0070",
+"question": "الشكل المنظومى المقابل : يتضمن تفاعلات أكسدة وتفاعلات اختزال للحديد وأكاسيده. أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(1) الحديد ⟶ أكسدة أكسيد أسود (2) ⟶ أكسدة أكسيد أحمر (3)⟶ اختزال أكسيد أسود (4) ⟶ اختزال الحديد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : أكسيد أسود ، (2) : أكسيد أسود ، (3) : أكسيد أحمر ، (4) : الحديد"
+},
+{
+"k": "ب",
+"t": "(1) : أكسيد أسود ، (2) : أكسيد أحمر ، (3) : أكسيد أسود ، (4) : الحديد"
+},
+{
+"k": "ج",
+"t": "(1) : الحديد ، (2) : أكسيد أسود ، (3) : أكسيد أحمر ، (4) : أكسيد أسود"
+},
+{
+"k": "د",
+"t": "(1) : الحديد ، (2) : أكسيد أحمر ، (3) : أكسيد أسود ، (4) : أكسيد أسود"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/iron_properties/19.png",
+"figures": [
+"figs/ch/iron_properties/19.png"
+]
+},
+{
+"id": "CH-L04-0071",
+"question": "من المخطط المقابل : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{Fe3O4}$ + $\\ce{H2}$ (520°C) يعطي (A) $\\ce{FeOFeO}$ + $\\ce{H2SO4}$ يعطي (B) $\\ce{FeSO4}$ ، وتسخينه يعطي (C) $\\ce{Fe2O3}$ اختزال $\\ce{Fe2O3}$ بـ $\\ce{CO}$ يعطي (D) الحديد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+}
+]
+},
+"archive": {
+"lesson": "خواص الحديد",
+"file": "./questions/chem/iron_properties.json",
+"group": "بنك الدرس",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/transition-elements/iron-properties/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(A) : $\\ce{Fe2O3}$ ، (B) : $\\ce{FeSO4}$ ، (C) : $\\ce{FeO}$"
+},
+{
+"k": "ب",
+"t": "(A) : $\\ce{FeO}$ ، (B) : $\\ce{FeSO4}$ ، (D) : Fe"
+},
+{
+"k": "ج",
+"t": "(B) : $\\ce{Fe2O3}$ ، (C) : Fe ، (D) : $\\ce{FeSO4}$"
+},
+{
+"k": "د",
+"t": "(B) : Fe ، (C) : $\\ce{Fe2O3}$ ، (D) : $\\ce{FeO}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/iron_properties/20.png",
+"figures": [
+"figs/ch/iron_properties/20.png"
+]
+}
+]
+}

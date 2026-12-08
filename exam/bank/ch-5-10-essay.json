@@ -1,0 +1,328 @@
+{
+"lesson": "5-10",
+"title": "الفينولات",
+"chapter": 5,
+"archive_lesson_no": 26,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L26-0056",
+"question": "كيف يمكن التمييز بتجربة عملية واحدة بين الهبتين و الفينول ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "يضاف ماء البروم إلى كل منهما : الهبتين : يزول لون ماء البروم. الفينول : يتكون راسب أبيض اللون."
+},
+{
+"id": "CH-L26-0057",
+"question": "المركب (X) قيمة pOH له zero ويستخدم فى تحضير :• المركب العضوى (Y) شحيح الذوبان فى الماء والذى يستخدم بدوره فى تحضير حمض البكريك.• المركب غير العضوى (Z) ذو اللون البنى المحمر الذى لا يذوب فى الماء.(١) هل يتفاعل المركب (Y) مع $\\ce{HCl}$ ؟ مع التفسير.(٢) اكتب المعادلة الرمزية الدالة على تحضير المركب (Z) باستخدام المركب (X).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "المركب (X) : هيدروكسيد الصوديوم ، المركب (Y) : الفينول ، المركب (Z) : هيدروكسيد الحديد $\\ce{(III).(}$ ١) لا يتفاعل الفينول مع $\\ce{HCl}$ لقصر الرابطة (C – O) بين ذرة كربون حلقة البنزين وذرة أكسجين مجموعة الهيدروكسيل مما يزيد من قوتها، وبالتالى لا يمكن نزع مجموعة الهيدروكسيل من الفينول.(٢) $\\ce{FeCl3(aq)}$ + $\\ce{3NaOH(aq)}$ → $\\ce{3NaCl(aq)}$ + $\\ce{Fe(OH)3(s)}$"
+},
+{
+"id": "CH-L26-0058",
+"question": "يستخدم المركب الأروماتى (X) فى تطهير وعلاج الحروق، اكتب المعادلة الرمزية الدالة على تحضير المركب (X).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "المركب الأروماتى (X) : حمض البكريك.$\\ce{C6H5OH}$ + $\\ce{3HNO3}$ → $\\ce{C6H2(NO2)3OH}$ + $\\ce{3H2O}$ (فى وجود $\\ce{H2SO4}$ المركز)"
+},
+{
+"id": "CH-L26-0059",
+"question": "وضح بالمعادلات الرمزية كيفية الحصول على الفينول من أبسط هيدروكربون أروماتى.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "$\\ce{C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ (فى وجود $\\ce{FeCl3)C6H5Cl}$ + $\\ce{NaOH}$ → $\\ce{C6H5OH}$ + $\\ce{NaCl}$ (عند 300°C و 300 atm)"
+},
+{
+"id": "CH-L26-0060",
+"question": "مركب عضوى (X) صيغته الجزيئية $\\ce{CH2O}$ :(١) ارسم الصيغة البنائية للمركب (X) ، مع تحديد نوع السلسلة المتجانسة التى يتبعها.(٢) حدد أحد استخدامات البوليمر الذى يدخل فى صناعته المركب (X).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) H–$\\ce{CHO}$ (الفورمالدهيد) ، من الألدهيدات.(٢) صناعة طفايات السجائر أو الأدوات الكهربائية (الباكليت)."
+},
+{
+"id": "CH-L26-0061",
+"question": "من المخطط التالى :(١) استبدل الأرقام الموضحة بالمخطط بصيغ المركبات المناسبة.(٢) ما اسم الطريقة المستخدمة فى تحضير المركب (1) ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (1) : $\\ce{C6H6}$ ، (2) : $\\ce{C6H5Cl}$ ، (3) : $\\ce{C6H5OH}$\n(٢) بلمرة ثلاثية.",
+"figure": "figs/ch/phenols/08.png",
+"figures": [
+"figs/ch/phenols/08.png"
+]
+},
+{
+"id": "CH-L26-0062",
+"question": "من الجدول التالى : 2– بروبانول ، كاتيكول ، حمض البكريك ، 1– بروبانول ، 2– ميثيل –2– بروبانول ، 2– ميثيل –1– بروبانولاختر مركب واحد فقط يعبر عن :(١) كحول ينتج عن أكسدته كيتون.(٢) كحول ينتج عن أكسدته ألدهيد.(٣) مشتق ثنائى للبنزين.(٤) مشتق رباعى للبنزين.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) 2– بروبانول.(٢) 1– بروبانول أو 2– ميثيل –1– بروبانول.(٣) كاتيكول.(٤) حمض البكريك."
+},
+{
+"id": "CH-L26-0063",
+"question": "(X) ، (Y) ، (Z) ثلاثة مركبات تحتوى كل منها على مجموعة $\\ce{(OH}$–) :• المركب (X) : ترتبط فيه مجموعة $\\ce{(OH}$–) بمجموعة ألكيل.• المركب (Y) : ترتبط فيه مجموعة $\\ce{(OH}$–) بمجموعة فينيل.• المركب (Z) : غير عضوى.(١) اذكر تسمية الأيوباك للمركبين (X) ، (Y) «علمًا بأن كل منهما يمثل أبسط فرد فى سلسلته المتجانسة».(٢) أى المركبين (X) أم (Y) يتفاعل مع المركب (Z) ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) المركب (X) : ميثانول ، المركب (Y) : هيدروكسى بنزين أو فينول.(٢) يتفاعل المركب (Y) (الفينول) مع المركب (Z) $\\ce{(NaOH)}$."
+},
+{
+"id": "CH-L26-0064",
+"question": "من المركب المقابل :(١) أيًا من مجموعتى الهيدروكسيل (a) أم (b) يتفاعل مع هيدروكسيد الصوديوم ؟(٢) وضح بالمعادلات الكيميائية ماذا يحدث لهذا المركب عندما يُضاف إليه :(أ) محلول هيدروكسيد الصوديوم.(ب) حمض الهيدروكلوريك المركز فى وجود $\\ce{ZnCl2}$",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) مجموعة الهيدروكسيل (b).(٢) (أ) $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{NaOH}$ → $\\ce{NaO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{H2O(}$ ب) $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2OH}$ + $\\ce{HCl}$ → $\\ce{HO}$–$\\ce{C6H4}$–$\\ce{CH2CH2Cl}$ + $\\ce{H2O}$ (فى وجود $\\ce{ZnCl2)}$",
+"figure": "figs/ch/phenols/09.png",
+"figures": [
+"figs/ch/phenols/09.png"
+]
+},
+{
+"id": "CH-L26-0065",
+"question": "رتب الخطوات الآتية، مع كتابة معادلات التفاعلات الحادثة للحصول على الفينول من كربيد الكالسيوم :• تحلل مائى فى وسط قلوى. • هلجنة. • تنقيط ماء. • بلمرة حلقية.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+}
+]
+},
+"archive": {
+"lesson": "الفينولات",
+"file": "./questions/chem/phenols_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/phenols/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "الترتيب : تنقيط ماء ← بلمرة حلقية ← هلجنة ← تحلل مائى فى وسط قلوى.$\\ce{CaC2}$ + $\\ce{2H2O}$ → $\\ce{C2H2}$ + $\\ce{Ca(OH)23C2H2}$ → $\\ce{C6H6}$ (أنبوبة نيكل مسخنة لدرجة الاحمرار $\\ce{)C6H6}$ + $\\ce{Cl2}$ → $\\ce{C6H5Cl}$ + $\\ce{HCl}$ (فى وجود $\\ce{FeCl3)C6H5Cl}$ + $\\ce{NaOH}$ → $\\ce{C6H5OH}$ + $\\ce{NaCl}$ (عند 300°C و 300 atm)"
+}
+]
+}

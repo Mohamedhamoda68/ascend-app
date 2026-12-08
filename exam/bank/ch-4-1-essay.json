@@ -1,0 +1,438 @@
+{
+"lesson": "4-1",
+"title": "الخلايا الجلفانية",
+"chapter": 4,
+"archive_lesson_no": 12,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L12-0138",
+"question": "يُعبر عن تفاعل مركب كبريتيت الخارصين مع حمض الهيدروكلوريك بالمعادلة الأيونية التالية :$\\ce{ZnSO3(s)}$ + $\\ce{2H^{+}(aq)}$ → $\\ce{Zn^{2+}(aq)}$ + $\\ce{SO2(g)}$ + $\\ce{H2O(l)}$\n(١) هل هذا التفاعل يعتبر من تفاعلات الأكسدة والاختزال ؟ مع التفسير.(٢) ما تأثير إمرار الغاز الناتج على لون محلول $\\ce{(H^{+}}$ + $\\ce{Cr2O7^{2-})}$ ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) لا يعتبر من تفاعلات الأكسدة والاختزال، لعدم تغير عدد تأكسد كل من Zn ، S ، O ، H في المتفاعلات والنواتج.(٢) يتحول لون المحلول من البرتقالي إلى الأخضر."
+},
+{
+"id": "CH-L12-0139",
+"question": "أجريت التجربتان الموضحتان بالشكلين الآتيين باستخدام لوحين من الخارصين :(١) هل التفاعل الحادث في التجربة (١) تام أم انعكاسي ؟ مع التفسير.(٢) حدد تغيرين في التجربة (٢) يستدل منهما على حدوث تفاعلي الأكسدة والاختزال.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) تفاعل تام، لخروج غاز $\\ce{H2}$ الناتج من حيز إناء التفاعل المفتوح.(٢) • تغير لون محلول كبريتات النحاس $\\ce{(II)}$ من الأزرق إلى عديم اللون.• ترسب طبقة من النحاس على سطح لوح الخارصين.",
+"figure": "figs/ch/galvanic_cells/15.png",
+"figures": [
+"figs/ch/galvanic_cells/15.png"
+]
+},
+{
+"id": "CH-L12-0140",
+"question": "خلية جلفانية يحتوي إلكتروليت نصف الخلية الأول فيها على أيونات $\\ce{Ag^{+}(aq)}$ ونصفها الثاني على أيونات $\\ce{Ni^{2+}(aq)}$ :(١) استنتج المعادلة الأيونية للتفاعل الكلي الحادث في هذه الخلية، مع التفسير.(٢) احسب قيمة emf لهذه الخلية بمعلومية جهدي التأكسد التاليين :Ni → $\\ce{Ni^{2+}}$ + 2e⁻ E° = +0.23 $\\ce{VAg}$ → $\\ce{Ag^{+}}$ + e⁻ E° = –0.8 V",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) Ni(s) + $\\ce{2Ag^{+}(aq)}$ → $\\ce{Ni^{2+}(aq)}$ + $\\ce{2Ag(s)}$ لأن Ni يسبق Ag في سلسلة الجهود الكهروكيميائية (جهد أكسدة Ni أكبر من جهد أكسدة Ag) فقطب Ni يمثل الأنود وقطب Ag يمثل الكاثود.(٢) emf = 0.23 – (–0.8) = 1.03 V"
+},
+{
+"id": "CH-L12-0141",
+"question": "المعادلة الأيونية التالية تُعبر عن التفاعل الكلي الحادث في إحدى الخلايا الجلفانية :$\\ce{H2(g)}$ + $\\ce{Cu^{2+}(aq)}$ → $\\ce{2H^{+}(aq)}$ + Cu(s)\n(١) ما العامل المؤكسد في هذا التفاعل ؟ مع التفسير.(٢) احسب قيمة emf لهذه الخلية.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) أيونات $\\ce{Cu^{2+}}$ ، لأن العامل المؤكسد تحدث له عملية اختزال.(٢) emf = 0 + 0.34 = 0.34 V"
+},
+{
+"id": "CH-L12-0142",
+"question": "• فلز (A) : أحادي التكافؤ جهد تأكسده +0.7 V• فلز (B) : ثنائي التكافؤ جهد تأكسده –0.4 V\n(١) احسب قيمة emf للخلية الجلفانية المكونة منهما.(٢) اكتب معادلة التفاعل الكلي الحادث في هذه الخلية.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) emf = 0.7 – (–0.4) = 1.1 V\n(٢) 2A(s) + $\\ce{B^{2+}(aq)}$ → 2A⁺(aq) + B(s)"
+},
+{
+"id": "CH-L12-0143",
+"question": "من الجهود الكهروكيميائية المقابلة :A⁴⁺(aq) + e⁻ → A³⁺(aq) E° = 0.01 $\\ce{VB^{3+}(aq)}$ + e⁻ → $\\ce{B^{2+}(aq)}$ E° = 0.77 V وضح مدى تلقائية التفاعل التالي، مع التفسير :A⁴⁺(aq) + $\\ce{B^{2+}(aq)}$ → A³⁺(aq) + $\\ce{B^{3+}(aq)}$",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "يتضح من معادلة التفاعل حدوث اختزال لأيونات A⁴⁺ وأكسدة لأيونات B²⁺.emf = 0.01 – 0.77 = –0.76 V∴ التفاعل الحادث غير تلقائي، لأن قيمة emf بإشارة سالبة."
+},
+{
+"id": "CH-L12-0144",
+"question": "من الشكل المقابل :(١) هل يقوم الماغنسيوم في هذه الخلية بدور الكاثود أم الأنود ؟ مع تفسير إجابتك.(٢) حدد تغيران من التغيرات الحادثة عند استبدال ساق Mg بساق من Ag في هذه الخلية.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) يقوم الماغنسيوم في هذه الخلية بدور الأنود، لأن جهد أكسدة قطب الماغنسيوم أكبر من جهد أكسدة قطب الهيدروجين القياسي.(٢) • يتغير اتجاه مرور الإلكترونات في السلك الخارجي.• تتغير قراءة الفولتميتر (تقل قيمة emf).",
+"figure": "figs/ch/galvanic_cells/16.png",
+"figures": [
+"figs/ch/galvanic_cells/16.png"
+]
+},
+{
+"id": "CH-L12-0145",
+"question": "الشكل المقابل يُعبر عن خلية جلفانية، إذا علمت أن جهد أكسدة الكادميوم 0.4 V وجهد أكسدة النحاس –0.34 V :(١) اذكر الرقم الدال على كل من :(أ) اتجاه حركة الإلكترونات.(ب) اتجاه حركة الأنيونات.(٢) اكتب معادلة التفاعل الكلي الحادث.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (أ) الاتجاه (1). (ب) الاتجاه (3). لأن جهد أكسدة الكادميوم أكبر من جهد أكسدة النحاس، فالكادميوم يعمل كأنود والنحاس ككاثود.(٢) Cd(s) + $\\ce{Cu^{2+}(aq)}$ → $\\ce{Cd^{2+}(aq)}$ + Cu(s)",
+"figure": "figs/ch/galvanic_cells/17.png",
+"figures": [
+"figs/ch/galvanic_cells/17.png"
+]
+},
+{
+"id": "CH-L12-0146",
+"question": "من المواد التالية : نيكل ، ألومنيوم ، فضة ، $\\ce{Ni(NO3)2(aq)}$ ، $\\ce{Al(NO3)3(aq)}$ ، $\\ce{AgNO3(aq)}$ استبدل الأرقام الموضحة على الشكل المقابل بما يناسبها من المواد السابقة بما يحقق أكبر قراءة للفولتميتر، مع حساب قيمة هذه القراءة بمعلومية قيم الجهود الكهروكيميائية.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "• القطب (1) : فضة. • القطب (2) : ألومنيوم. • المحلول (3) : $\\ce{AgNO3}$• قراءة الفولتميتر : E_cell = 1.67 – (–0.8) = 2.47 V",
+"figure": "figs/ch/galvanic_cells/18.png"
+},
+{
+"id": "CH-L12-0147",
+"question": "من الجدول التالي : الفلز (A) : جهد الاختزال –1.66 V الفلز (B) : جهد الاختزال +0.34 V الفلز (C) : جهد الاختزال –0.44 V الفلز (D) : جهد الاختزال –2.73 V الفلز (E) : جهد الاختزال –0.76 V رتب هذه الفلزات تبعًا لقدرتها على الإحلال محل بعضها في محاليل أملاحها، مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "لأن الفلزات ذات جهود الأكسدة الأكبر تحل محل الفلزات الأقل منها في جهود الأكسدة في محاليل أملاحها. ترتيب الفلزات : (B) < (C) < (E) < (A) < (D)"
+},
+{
+"id": "CH-L12-0148",
+"question": "أُجريت التجارب الموضحة بالأشكال التالية للمقارنة بين درجة النشاط الكيميائي لأربعة فلزات، علمًا بأن جميعها كان مصحوبًا بحدوث تغير كيميائي :(١) ما التغير الحادث بمرور الزمن في التجربة (1) لكل مما يلي، مع ذكر السبب :(أ) الساق (X). (ب) محلول أيونات $\\ce{Cu^{2+}(}$ ٢) رتب الفلزات الأربعة المتضمنة في هذه التجارب تصاعديًا حسب نشاطها الكيميائي.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (أ) يتآكل الساق (X) لتأكسد ذراته.(ب) تقل درجة لون محلول أيونات $\\ce{Cu^{2+}}$ الأزرق تدريجيًا حتى يصبح عديم اللون، لإحلال أيونات الفلز (X) محل أيوناته.(٢) النحاس < الفلز (X) < الفلز (Z) < الفلز (Y)",
+"figure": "figs/ch/galvanic_cells/19.png",
+"figures": [
+"figs/ch/galvanic_cells/19.png"
+]
+},
+{
+"id": "CH-L12-0149",
+"question": "الأشكال التالية تُعبر عن ثلاث تجارب مختلفة : يمكن تكوين خليتين جلفانيتين من توصيل :• الفلز (P) مع الفلز (R).• الفلز (P) مع الفلز (Q). اذكر دور الفلز (P) في كل خلية، مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "ترتيب الفلزات حسب نشاطها الكيميائي : R > P > Q• في الخلية المكونة من فلزي (P) ، (R) يقوم الفلز (P) بدور الكاثود، لأن جهد أكسدة الفلز (P) أقل من جهد أكسدة الفلز (R).• في الخلية المكونة من فلزي (P) ، (Q) يقوم الفلز (P) بدور الأنود، لأن جهد أكسدة الفلز (P) أكبر من جهد أكسدة الفلز (Q).",
+"figure": "figs/ch/galvanic_cells/20.png",
+"figures": [
+"figs/ch/galvanic_cells/20.png"
+]
+},
+{
+"id": "CH-L12-0150",
+"question": "أضيف حمض الهيدروكلوريك المخفف إلى ثلاث أنابيب، تحتوي على فلزات الحديد، النحاس، الماغنسيوم - كلٍ على حدة - ومثلت كميات الهيدروجين المتصاعدة مع كل فلز بالمنحنى الموضح بالشكل المقابل. انسب لكل فلز المنحنى الذي يعبر عنه، مع تفسير إجابتك.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells_essay.json",
+"group": "أسئلة مقالية",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "• المنحنى (3) يعبر عن فلز النحاس، لأن النحاس لا يتفاعل مع حمض الهيدروكلوريك المخفف.• المنحنى (1) يعبر عن الماغنسيوم، المنحنى (2) يعبر عن الحديد، لأن جهد أكسدة الماغنسيوم أكبر من جهد أكسدة الحديد، وبالتالي يكون معدل تفاعل الماغنسيوم مع الحمض أكبر من معدل تفاعل الحديد معه.",
+"figure": "figs/ch/galvanic_cells/21.png",
+"figures": [
+"figs/ch/galvanic_cells/21.png"
+]
+}
+]
+}

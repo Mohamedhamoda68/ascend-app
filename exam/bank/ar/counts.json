@@ -1,0 +1,145 @@
+{
+ "ar-2021-first-literary.json": {
+  "count": 60,
+  "lesson": "ar-2021-2",
+  "title": "الدور الأول ٢٠٢١ - أدبى",
+  "text_unverified": 0,
+  "sections": {
+   "None": 24,
+   "grammar": 13,
+   "reading": 13,
+   "literature": 5,
+   "rhetoric": 3,
+   "expression": 2
+  },
+  "answers": 17
+ },
+ "ar-2021-first-science.json": {
+  "count": 60,
+  "lesson": "ar-2021-1",
+  "title": "الدور الأول ٢٠٢١ - علمى",
+  "text_unverified": 1,
+  "sections": {
+   "None": 20,
+   "grammar": 17,
+   "reading": 13,
+   "literature": 7,
+   "story": 2,
+   "rhetoric": 1
+  },
+  "answers": 4
+ },
+ "ar-2021-second.json": {
+  "count": 60,
+  "lesson": "ar-2021-3",
+  "title": "الدور الثانى ٢٠٢١",
+  "text_unverified": 0,
+  "sections": {
+   "None": 20,
+   "reading": 13,
+   "grammar": 12,
+   "literature": 6,
+   "rhetoric": 4,
+   "expression": 3,
+   "story": 1,
+   "criticism": 1
+  },
+  "answers": 0
+ },
+ "ar-2022-first.json": {
+  "count": 60,
+  "lesson": "ar-2022-4",
+  "title": "الدور الأول ٢٠٢٢",
+  "text_unverified": 0,
+  "sections": {
+   "None": 23,
+   "reading": 13,
+   "grammar": 13,
+   "literature": 5,
+   "rhetoric": 2,
+   "story": 2,
+   "expression": 2
+  },
+  "answers": 0
+ },
+ "ar-2022-second.json": {
+  "count": 60,
+  "lesson": "ar-2022-5",
+  "title": "الدور الثانى ٢٠٢٢",
+  "text_unverified": 0,
+  "sections": {
+   "None": 22,
+   "reading": 13,
+   "grammar": 12,
+   "literature": 4,
+   "story": 3,
+   "rhetoric": 3,
+   "expression": 2,
+   "criticism": 1
+  },
+  "answers": 0
+ },
+ "ar-2023-first.json": {
+  "count": 55,
+  "lesson": "ar-2023-7",
+  "title": "الدور الأول ٢٠٢٣",
+  "text_unverified": 0,
+  "sections": {
+   "None": 18,
+   "grammar": 13,
+   "reading": 12,
+   "literature": 5,
+   "expression": 4,
+   "rhetoric": 3
+  },
+  "answers": 0
+ },
+ "ar-2023-guidance.json": {
+  "count": 60,
+  "lesson": "ar-2023-6",
+  "title": "الامتحان الاسترشادى ٢٠٢٣",
+  "text_unverified": 0,
+  "sections": {
+   "reading": 21,
+   "None": 14,
+   "grammar": 14,
+   "literature": 6,
+   "expression": 3,
+   "rhetoric": 1,
+   "story": 1
+  },
+  "answers": 0
+ },
+ "ar-2023-second.json": {
+  "count": 55,
+  "lesson": "ar-2023-8",
+  "title": "الدور الثانى ٢٠٢٣",
+  "text_unverified": 0,
+  "sections": {
+   "None": 18,
+   "grammar": 15,
+   "reading": 6,
+   "literature": 6,
+   "expression": 5,
+   "rhetoric": 3,
+   "criticism": 1,
+   "story": 1
+  },
+  "answers": 0
+ },
+ "_totals": {
+  "questions": 470,
+  "answers": 0,
+  "text_unverified": 1,
+  "sections": {
+   "None": 159,
+   "grammar": 109,
+   "reading": 104,
+   "literature": 44,
+   "expression": 21,
+   "rhetoric": 20,
+   "story": 10,
+   "criticism": 3
+  }
+ }
+}

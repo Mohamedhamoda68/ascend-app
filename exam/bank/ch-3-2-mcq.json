@@ -1,0 +1,1282 @@
+{
+"lesson": "3-2",
+"title": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"chapter": 3,
+"archive_lesson_no": 9,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L09-0001",
+"question": "أي مما يلي يوضح الشروط اللازم توافرها لزيادة معدل تفاعل المغنسيوم مع حمض النيتريك في بدايته ؟",
+"explanation": "معدل التفاعل يزداد بزيادة تركيز الحمض. ويزداد أيضًا بزيادة مساحة سطح الفلز.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "زيادة تركيز الحمض للضعف وتقليل مساحة سطح المغنسيوم للنصف."
+},
+{
+"k": "ب",
+"t": "زيادة تركيز الحمض للضعف وزيادة مساحة سطح المغنسيوم للضعف."
+},
+{
+"k": "ج",
+"t": "تقليل تركيز الحمض للنصف وتقليل مساحة سطح المغنسيوم للنصف."
+},
+{
+"k": "د",
+"t": "تقليل تركيز الحمض للنصف وزيادة مساحة سطح المغنسيوم للضعف."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0002",
+"question": "تتفاعل أربع كتل متماثلة من الخارصين مع الأحماض في ظروف مختلفة. أي مما يلي يُعبر عن ظروف التفاعل التي تؤدي إلى زيادة معدل التفاعل الحادث ؟(طبيعة الخارصين / الحمض المستخدم / حجم الحمض / تركيز الحمض)",
+"explanation": "أعلى معدل يكون مع المسحوق لأن مساحة سطحه أكبر. ومع الحمض الأعلى تركيزًا في $\\ce{H^{+}}$ وهو $\\ce{H2SO4}$ تركيزه 2 M",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "شرائح / $\\ce{HCl}$ / 20 mL / 2 M"
+},
+{
+"k": "ب",
+"t": "مسحوق / $\\ce{HCl}$ / 20 mL / 2 M"
+},
+{
+"k": "ج",
+"t": "شرائح / $\\ce{H2SO4}$ / 40 mL / 1 M"
+},
+{
+"k": "د",
+"t": "مسحوق / $\\ce{H2SO4}$ / 20 mL / 2 M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0003",
+"question": "مكعبان لهما نفس الحجم من كربونات الكالسيوم، أُضيف إلى أحدهما 25 mL من حمض الهيدروكلوريك تركيزه 1 M (at 40°C). ما أثر إضافة 60 mL من حمض الهيدروكلوريك تركيزه 0.5 M (at 40°C) إلى المكعب الثاني مقارنةً بتفاعل المكعب الأول ؟",
+"explanation": "تركيز الحمض الجديد (0.5 M) أقل فيقل معدل التفاعل. عدد مولات الحمض الأول = 1 × 0.025 = 0.025 mol عدد مولات الحمض الثاني = 0.5 × 0.06 = 0.03 mol فتنتج كمية أكبر من الغاز.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يقل معدل التفاعل وتنتج كمية أكبر."
+},
+{
+"k": "ب",
+"t": "يزداد معدل التفاعل وتنتج كمية أقل."
+},
+{
+"k": "ج",
+"t": "يزداد معدل التفاعل وتنتج كمية أكبر."
+},
+{
+"k": "د",
+"t": "يقل معدل التفاعل وتنتج كمية أقل."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0004",
+"question": "الشكل المقابل : يُعبر عن تجربتين في بدايتهما. أي مما يلي يُعبر عن كل من الحمضين (1) ، (2) ؟",
+"explanation": "الأنبوبة (1) فقاعاتها أكثر فمعدل التفاعل فيها أكبر. أي أن حمضها أعلى تركيزًا من حمض الأنبوبة (2) من نفس النوع.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : 0.01 M $\\ce{CH3COOH}$ ، (2) : 0.01 M $\\ce{H2SO4}$"
+},
+{
+"k": "ب",
+"t": "(1) : 0.01 M $\\ce{HCl}$ ، (2) : 0.1 M $\\ce{HCl}$"
+},
+{
+"k": "ج",
+"t": "(1) : 0.1 M $\\ce{CH3COOH}$ ، (2) : 0.1 M $\\ce{HCl}$"
+},
+{
+"k": "د",
+"t": "(1) : 0.1 M $\\ce{H2SO4}$ ، (2) : 0.01 M $\\ce{H2SO4}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/concentration_effect/01.png",
+"figures": [
+"figs/ch/concentration_effect/01.png"
+]
+},
+{
+"id": "CH-L09-0005",
+"question": "المنحنى (X) في الشكل البياني المقابل : يُعبر عن حجم الغاز الناتج بمرور الزمن عند تفاعل وفرة من كربونات الكالسيوم مع 100 mL من حمض الهيدروكلوريك تركيزه 1 M وعند تكرار التفاعل باستخدام نفس الحمض بحجم وتركيز آخرين في نفس الظروف من الضغط ودرجة الحرارة نتج المنحنى (Y). ما حجم وتركيز الحمض الذي نتج عنهما تكوين المنحنى (Y) ؟",
+"explanation": "معدل التفاعل في (Y) أكبر فتركيز حمضه أكبر. عدد مولات حمض (X) = 0.1 × 1 = 0.1 mol حجم الغاز في (Y) نصف حجمه في (X) فعدد مولات حمضه = 0.05 mol حجم حمض (Y) = 0.05 ÷ 2 = 0.025 L = 25 mL",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "50 mL ، 1 mol/L"
+},
+{
+"k": "ب",
+"t": "25 mL ، 1 mol/L"
+},
+{
+"k": "ج",
+"t": "50 mL ، 2 mol/L"
+},
+{
+"k": "د",
+"t": "25 mL ، 2 mol/L"
+}
+],
+"answer": "د",
+"figure": "figs/ch/concentration_effect/02.png",
+"figures": [
+"figs/ch/concentration_effect/02.png"
+]
+},
+{
+"id": "CH-L09-0006",
+"question": "المنحنى (1) في الشكل البياني المقابل : يُعبر عن حجم الغاز المتصاعد بمرور الزمن عند تفاعل وفرة من الحديد مع 100 mL من حمض $\\ce{HCl}$ تركيزه 0.1 M ، أما المنحنى (2) فيعبر عن إضافة وفرة من ..........",
+"explanation": "حجم الغاز النهائي متساوٍ فعدد مولات الحمض متساوٍ. المعدل أكبر لأن السكانديوم أنشط من الحديد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "السكانديوم مع 100 mL من حمض $\\ce{HCl}$ تركيزه 0.1 M"
+},
+{
+"k": "ب",
+"t": "الحديد مع 100 mL من حمض $\\ce{H2SO4}$ تركيزه 0.1 M"
+},
+{
+"k": "ج",
+"t": "السكانديوم مع 100 mL من حمض $\\ce{CH3COOH}$ تركيزه 0.2 M"
+},
+{
+"k": "د",
+"t": "الحديد مع 100 mL من حمض $\\ce{HCl}$ تركيزه 0.2 M"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/concentration_effect/03.png",
+"figures": [
+"figs/ch/concentration_effect/03.png"
+]
+},
+{
+"id": "CH-L09-0007",
+"question": "أجريت تجربتين لقياس معدل تصاعد غاز الأكسجين الناتج من تحلل فوق أكسيد الهيدروجين في الظروف المناسبة، كما يتضح من الجدول التالي : التجربة (X) : 100 mL من محلول $\\ce{H2O2}$ تركيزه 2 M التجربة (Y) : 100 mL من محلول $\\ce{H2O2}$ تركيزه 2 M + 50 mL من محلول $\\ce{H2O2}$ تركيزه 1 M ما الشكل البياني المُعبر عن نتائج كل من التجربتين ؟",
+"explanation": "عدد مولات $\\ce{H2O2}$ في (X) = 0.2 mol عدد مولات $\\ce{H2O2}$ في (Y) = 0.05 + 0.2 = 0.25 mol فحجم $\\ce{O2}$ الناتج في (Y) أكبر. تركيز (Y) أقل من (X) فمعدل تفاعله أبطأ.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/concentration_effect/04.png",
+"figures": [
+"figs/ch/concentration_effect/04.png"
+]
+},
+{
+"id": "CH-L09-0008",
+"question": "أُجريت أربع تجارب (1) ، (2) ، (3) ، (4) على تفاعل حجم ثابت من حمض النيتريك مع قطع متماثلة من كربونات الكالسيوم وكان تركيز الحمض مختلف من تجربة إلى أخرى، ويوضح الشكل البياني المقابل حجم غاز $\\ce{CO2}$ الناتج في كل تجربة بمرور الزمن. أي مما يلي يمكن استنتاجه من هذا الشكل البياني ؟",
+"explanation": "حجم الحمض ثابت، وحجم الغاز النهائي في (3) = 100 mL أقل من (1) = 200 mL. فتركيز الحمض في (3) أقل من (1).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تركيز الحمض المستخدم في التجربة (3) أقل من المستخدم في التجربة (1)."
+},
+{
+"k": "ب",
+"t": "معدل التفاعل في التجربة (4) أسرع مما في التجربة (3)."
+},
+{
+"k": "ج",
+"t": "تركيز الحمض المستخدم في التجربة (2) أكبر من المستخدم في التجربة (1)."
+},
+{
+"k": "د",
+"t": "تركيز الحمض المستخدم في التجربة (2) أقل من المستخدم في التجربة (4)."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/concentration_effect/05.png",
+"figures": [
+"figs/ch/concentration_effect/05.png"
+]
+},
+{
+"id": "CH-L09-0009",
+"question": "التفاعل الانعكاسي المقابل : $\\ce{2 N2O(g) + 3 O2(g) <=> 4 NO2(g)}$ يُعبر عنه بصيغة ثابت الاتزان ..........",
+"explanation": "Kc = [النواتج] ÷ [المتفاعلات] مرفوعة لأسس معاملاتها.Kc = $\\ce{[NO2]^{4}}$ / $\\ce{([N2O]^{2}[O2]^{3})}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Kc = $\\ce{([2N2O][3O2])}$ / $\\ce{[4NO2]}$"
+},
+{
+"k": "ب",
+"t": "Kc = $\\ce{([N2O]^{2}[O2]^{3})}$ / $\\ce{[NO2]^{4}}$"
+},
+{
+"k": "ج",
+"t": "Kc = $\\ce{[4NO2]}$ / $\\ce{([2N2O][3O2])}$"
+},
+{
+"k": "د",
+"t": "Kc = $\\ce{[NO2]^{4}}$ / $\\ce{([N2O]^{2}[O2]^{3})}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0010",
+"question": "في التفاعل المتزن : $\\ce{2 KClO3(s) <=> 2 KCl(s) + 3 O2(g)}$ أي مما يلي يُعبر عن ثابت اتزان هذا التفاعل ؟",
+"explanation": "المواد الصلبة لا تظهر في ثابت الاتزان.Kc = $\\ce{[O2]^{3}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Kc = $\\ce{[O2]^{3}}$"
+},
+{
+"k": "ب",
+"t": "Kc = 1 / $\\ce{[O2]^{3}}$"
+},
+{
+"k": "ج",
+"t": "Kc = $\\ce{[KClO3]^{2}}$ / $\\ce{([KCl]^{2}[O2]^{3})}$"
+},
+{
+"k": "د",
+"t": "Kc = $\\ce{([KCl]^{2}[O2]^{3})}$ / $\\ce{[KClO3]^{2}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0011",
+"question": "في المعادلة المقابلة : $\\ce{2H2(g)}$ + $\\ce{O2(g)}$ ⇌ 2H₂O(v)\nأي مما يأتي يُعبر عن معدل التفاعل الطردي (r₁) الحادث ؟",
+"explanation": "معدل التفاعل الطردي يتناسب مع حاصل ضرب تركيزات المتفاعلات مرفوعة لأسس معاملاتها.r₁ = K $\\ce{[H2]^{2}}$ $\\ce{[O2]}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "r₁ = K $\\ce{[H2O]^{2}}$"
+},
+{
+"k": "ب",
+"t": "r₁ = K $\\ce{[H2][O2]}$"
+},
+{
+"k": "ج",
+"t": "r₁ = K $\\ce{[H2]^{2}[O2]}$"
+},
+{
+"k": "د",
+"t": "r₁ = K $\\ce{[H2O]^{2}}$ / $\\ce{([H2]^{2}[O2])}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0012",
+"question": "في التفاعل المتزن : $\\ce{CO2(g)}$ + 2H₂O(v) ⇌ $\\ce{CH4(g)}$ + $\\ce{2O2(g)}$\nأي مما يلي يشير إلى أن التفاعل العكسي هو السائد ؟",
+"explanation": "السيادة للتفاعل العكسي تعني أن تركيز النواتج أقل من المتفاعلات. أي أن Kc أقل من 1",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "r₁ < r₂ ، 1 > Kc"
+},
+{
+"k": "ب",
+"t": "r₁ < r₂ ، 1 < Kc"
+},
+{
+"k": "ج",
+"t": "$\\ce{K1}$ < $\\ce{K2}$ ، 1 > Kc"
+},
+{
+"k": "د",
+"t": "$\\ce{K1}$ < $\\ce{K2}$ ، 1 < Kc"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0013",
+"question": "أُجريت تجربة على التفاعل : 2A(g) + B(g) ⇌ C(g) ، Kc = $1×10^{-20}$ استخدم فيها 1 mol من كل من المادتين (A) ، (B) في وعاء فارغ حجمه 1 L أي مما يلي يُعبر عن تركيز المواد المستخدمة عند الوصول إلى حالة الاتزان ؟",
+"explanation": "Kc صغيرة جدًا فالتفاعل العكسي هو السائد وتركيز [C] صغير جدًا. كل 2 mol من A تتفاعل مع 1 mol من B. فعند الاتزان يكون [A] < [B]",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "[A] < [B] < [C]"
+},
+{
+"k": "ب",
+"t": "[A] > [B] > [C]"
+},
+{
+"k": "ج",
+"t": "[A] = [B] < [C]"
+},
+{
+"k": "د",
+"t": "[B] > [A] > [C]"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0014",
+"question": "أُجري التفاعل التالي في وعاء مغلق (at STP) :2H₂O(v) + $\\ce{2Cl2(g)}$ ⇌ $\\ce{4HCl(g)}$ + $\\ce{O2(g)}$ ، Kc = $5×10^{-4}$ أي مما يلي يُعبر عن العلاقة بين تركيزات مواد التفاعل عند الوصول إلى حالة الاتزان ؟",
+"explanation": "Kc = $5×10^{-4}$ أقل من 1 فحاصل تركيزات النواتج أقل من حاصل تركيزات المتفاعلات.$\\ce{[O2][HCl]^{4}}$ < $\\ce{[H2O]^{2}[Cl2]^{2}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[Cl2]^{2}[H2O]^{2}}$ < $\\ce{[O2][HCl]^{4}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{[O2][HCl]^{4}}$ < $\\ce{[H2O]^{2}[Cl2]^{2}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{[2Cl2][2H2O]}$ < $\\ce{[O2][4HCl]}$"
+},
+{
+"k": "د",
+"t": "$\\ce{[O2][4HCl]}$ < $\\ce{[2H2O][2Cl2]}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0015",
+"question": "في التفاعل المتزن المقابل : $\\ce{Cl2(g) + 2 NO(g) <=> 2 NOCl(g)}$ ، Kc = 5 إذا كان $\\ce{[Cl2]}$ يساوي 1 M ، $\\ce{[NO]}$ يساوي 2 M ، فإن $\\ce{[NOCl]}$ يساوي ..........",
+"explanation": "Kc = $\\ce{[NOCl]^{2}}$ / $\\ce{([Cl2][NO]^{2})}$ = $\\ce{5[NOCl]^{2}}$ = 5 × 1 × 2² = $\\ce{20[NOCl]}$ = 4.5 M",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "0.8 M"
+},
+{
+"k": "ب",
+"t": "0.89 M"
+},
+{
+"k": "ج",
+"t": "4.5 M"
+},
+{
+"k": "د",
+"t": "10 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0016",
+"question": "تم خلط 0.2 mol من غاز $\\ce{SO2}$ مع 0.2 mol من غاز $\\ce{O2}$ في إناء مغلق سعته 1 L وعند الاتزان كان عدد مولات $\\ce{SO3}$ يساوي 0.1 mol ما قيمة Kc لهذا التفاعل : $\\ce{2 SO2(g) + O2(g) <=> 2 SO3(g)}$ ؟",
+"explanation": "$\\ce{SO2}$ المتبقي = 0.2 − 0.1 = 0.1 molO₂ المتبقي = 0.2 − 0.05 = 0.15 molSO₃ = 0.1 mol والحجم 1 L فالتركيز = عدد المولات.Kc = (0.1)² / ((0.1)² × 0.15) = 6.67",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "0.15"
+},
+{
+"k": "ب",
+"t": "0.8"
+},
+{
+"k": "ج",
+"t": "1.25"
+},
+{
+"k": "د",
+"t": "6.67"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0017",
+"question": "أُجري التفاعل المقابل في إناء مغلق حجمه 2 L : A₂(g) + $\\ce{B2(g)}$ ⇌ 2AB(g)وعند الاتزان كان الإناء يحتوي على :• 0.7 mol من A₂• 0.5 mol من $\\ce{B2}$• 0.2 mol من AB ما قيمة Kc لهذا التفاعل ؟",
+"explanation": "التركيز = عدد المولات ÷ 2 L[A₂] = 0.35 M ، $\\ce{[B2]}$ = 0.25 M ، [AB] = 0.1 MKc = (0.1)² / (0.35 × 0.25) = 0.11",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "1.14"
+},
+{
+"k": "ب",
+"t": "0.57"
+},
+{
+"k": "ج",
+"t": "0.11"
+},
+{
+"k": "د",
+"t": "0.055"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0018",
+"question": "أُجريت العملية المقابلة في إناء مغلق : I₂(v) ⇌ $\\ce{2I(g)}$ ، Kc = 0.01 وعند الاتزان كان عدد مولات $\\ce{I2}$ يساوي 1 mol وعدد مولات I يساوي 0.5 mol ما حجم إناء التفاعل المغلق ؟",
+"explanation": "Kc = [I]² / $\\ce{[I2]0.01}$ = (0.5 ÷ V)² / (1 ÷ $\\ce{V)V}$ = (0.5)² ÷ 0.01 = 25 L",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "12.5 L"
+},
+{
+"k": "ب",
+"t": "15 L"
+},
+{
+"k": "ج",
+"t": "25 L"
+},
+{
+"k": "د",
+"t": "40 L"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0019",
+"question": "معلومية Kc للتفاعل : A(g) + $\\ce{2B(g)}$ ⇌ C(g) + ⁵⁄₂ D(g) ، Kc = 4 ما قيمة Kc للتفاعل المقابل بفرض ثبات التركيزات : $\\ce{2C(g)}$ + 5D(g) ⇌ 2A(g) + $\\ce{4B(g)}$ ؟",
+"explanation": "المطلوب عكس التفاعل المعطى مضروبًا في 2Kc = (1 ÷ 4)² = 0.0625 ≈ 0.063",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "0.25"
+},
+{
+"k": "ب",
+"t": "0.063"
+},
+{
+"k": "ج",
+"t": "8"
+},
+{
+"k": "د",
+"t": "16"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0020",
+"question": "من العملية : $\\ce{Cl2(g) <=> 2 Cl(g)}$ ، Kc = $1.13×10^{-6}$ ما قيمة Kc للتفاعل $\\ce{2 Cl(g) <=> Cl2(g)}$ عند نفس درجة الحرارة ؟",
+"explanation": "المطلوب عكس التفاعل المعطى.Kc = 1 ÷ ($1.13×10^{-6}$) = $8.85×10^{5}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$8.85×10^{5}$"
+},
+{
+"k": "ب",
+"t": "$4.42×10^{5}$"
+},
+{
+"k": "ج",
+"t": "$2.26×10^{-6}$"
+},
+{
+"k": "د",
+"t": "$1.13×10^{-6}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L09-0021",
+"question": "في التفاعل الانعكاسي : $\\ce{2ICl(g)}$ ⇌ $\\ce{Cl2(g)}$ + I₂(v)كان التركيز الابتدائي لغاز $\\ce{ICl}$ يساوي 0.75 M وكان ثابت اتزان التفاعل Kc يساوي 16 ما النسبة المئوية التي تحللت من $\\ce{ICl}$ عند الاتزان ؟",
+"explanation": "نفرض أن تركيز $\\ce{Cl2}$ = تركيز $\\ce{I2}$ = x16 = x² / (0.75 − 2x)²4 = x / (0.75 − 2x)x = 0.33 MICl المتحلل = 2x = 0.66 M النسبة المئوية = 0.66 ÷ 0.75 × 100 = 88%",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "44%"
+},
+{
+"k": "ب",
+"t": "88%"
+},
+{
+"k": "ج",
+"t": "60%"
+},
+{
+"k": "د",
+"t": "80%"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0022",
+"question": "أُضيف محلول كلوريد الحديد $\\ce{(III)}$ إلى محلول ثيوسيانات الأمونيوم حتى وصل النظام إلى حالة الاتزان. ما أثر إضافة وفرة من محلول النشادر إلى النظام المتزن ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "ينشط النظام في الاتجاه العكسي."
+},
+{
+"k": "ب",
+"t": "يختل الاتزان ويتوقف التفاعل."
+},
+{
+"k": "ج",
+"t": "يزداد تركيز ثيوسيانات الأمونيوم."
+},
+{
+"k": "د",
+"t": "يقل تركيز ثيوسيانات الأمونيوم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L09-0023",
+"question": "المعادلة التالية تُعبر عن تفاعل انعكاسي في حالة اتزان :$\\ce{2 SO2(g) + O2(g) <=> 2 SO3(g)}$ ، Kc = $1.2×10^{4}$ ماذا يحدث لكل من اتجاه التفاعل وقيمة Kc عند إضافة المزيد من $\\ce{SO2}$ إلى هذا التفاعل ؟",
+"explanation": "إضافة $\\ce{SO2}$ (متفاعل) تزيح التفاعل جهة اليمين. قيمة Kc تتغير بتغير درجة الحرارة فقط فلا تتغير.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يُزاح التفاعل جهة اليسار / تقل قيمة Kc"
+},
+{
+"k": "ب",
+"t": "يُزاح التفاعل جهة اليمين / تزداد قيمة Kc"
+},
+{
+"k": "ج",
+"t": "يُزاح التفاعل جهة اليمين / لا تتغير قيمة Kc"
+},
+{
+"k": "د",
+"t": "يُزاح التفاعل جهة اليسار / لا تتغير قيمة Kc"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0024",
+"question": "في التفاعل الانعكاسي : $\\ce{Ni(s) + 4 CO(g) <=> Ni(CO)4(s)}$ ما تأثير زيادة $\\ce{[CO]}$ على هذا التفاعل المتزن ؟",
+"explanation": "Ni صلب فلا يتغير تركيزه. زيادة $\\ce{[CO]}$ تزيح التفاعل جهة اليمين. فيتحول جزء من Ni إلى $\\ce{Ni(CO)4}$ وتقل كتلة Ni",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يقل $\\ce{[Ni(CO)4]}$."
+},
+{
+"k": "ب",
+"t": "يقل [Ni]."
+},
+{
+"k": "ج",
+"t": "تقل كتلة Ni"
+},
+{
+"k": "د",
+"t": "تزداد قيمة Kc"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L09-0025",
+"question": "في التفاعل المتزن : $\\ce{4NH3(g)}$ + $\\ce{5O2(g)}$ ⇌ $\\ce{4NO(g)}$ + 6H₂O(v)\nماذا يحدث عند سحب غاز $\\ce{NH3}$ من وعاء التفاعل ؟",
+"explanation": "سحب $\\ce{NH3}$ (متفاعل) يقلل تركيزه. فينشط التفاعل جهة اليسار لتعويض النقص.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يزداد معدل التفاعل الطردي."
+},
+{
+"k": "ب",
+"t": "ينشط التفاعل جهة اليمين."
+},
+{
+"k": "ج",
+"t": "يزداد إنتاج غاز $\\ce{NO}$"
+},
+{
+"k": "د",
+"t": "ينشط التفاعل جهة اليسار."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L09-0026",
+"question": "في التفاعل المتزن : $\\ce{N2(g) + O2(g) <=> 2 NO(g)}$ عند نزع كمية من غاز $\\ce{NO}$ من حيز التفاعل، أي الأشكال البيانية التالية يوضح عودة النظام إلى حالة الاتزان عند نفس درجة الحرارة ؟",
+"explanation": "نزع كمية من $\\ce{NO}$ يقلل تركيزه فجأة. يزداد معدل التفاعل الطردي فيزداد تركيز $\\ce{NO}$ تدريجيًا حتى الاتزان. لكن بتركيز أقل من التركيز الابتدائي.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/concentration_effect/06.png",
+"figures": [
+"figs/ch/concentration_effect/06.png"
+]
+}
+]
+}

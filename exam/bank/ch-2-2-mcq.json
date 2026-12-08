@@ -1,0 +1,3440 @@
+{
+"lesson": "2-2",
+"title": "الكشف عن الكاتيونات",
+"chapter": 2,
+"archive_lesson_no": 6,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L06-0001",
+"question": "يستخدم حمض $\\ce{HCl}$ المخفف فى الكشف عن أيونات ..........",
+"explanation": "$\\ce{HCl}$ المخفف يرسّب كاتيونات المجموعة الأولى: $\\ce{Ag^{+}}$ و $\\ce{Hg^{+}}$ و $\\ce{Pb^{2+}}$ في صورة كلوريدات بيضاءويكشف أيضًا عن أنيون الثيوكبريتات $\\ce{S2O3^{2-}}$ فيعطي كبريتًا أصفر وغاز $\\ce{SO2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{Ca^{2+}}$ ، $\\ce{CO3^{2-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe^{2+}}$ ، $\\ce{Pb^{2+}}$ ، $\\ce{S^{2-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{Hg^{+}}$ ، $\\ce{SO4^{2-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Pb^{2+}}$ ، $\\ce{Hg^{+}}$ ، $\\ce{S2O3^{2-}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0002",
+"question": "يمكن التمييز بين محلول نترات الزئبق (I) ومحلول نيتريت البوتاسيوم باستخدام ..........",
+"explanation": "محلول نترات الزئبق (I) يعطي مع $\\ce{NaCl}$ راسب كلوريد الزئبق (I) الأبيضومحلول نيتريت البوتاسيوم لا يعطي راسبًا مع $\\ce{NaCl}$ ، فيمكن التمييز بينهما",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NaCl}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{PbCl2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NH4NO3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{KNO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0003",
+"question": "يتكوَّن محلول رائق عند إضافة حمض الهيدروكلوريك إلى ملح ..........",
+"explanation": "$\\ce{Ag2CO3}$ و $\\ce{Hg2CO3}$ و $\\ce{Pb(CO3)2}$ تعطي كلوريدات بيضاء غير ذائبة مع $\\ce{HClCuCO3}$ يتفاعل مع الحمض وينتج $\\ce{CuCl2}$ الذائب، فيتكوّن محلول رائق",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag2CO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Pb(CO3)2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Hg2CO3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CuCO3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0004",
+"question": "الأيون الذى يمكن الكشف عنه باستخدام حمض $\\ce{HCl}$ المخفف، هو ..........",
+"explanation": "$\\ce{Pb^{2+}}$ من كاتيونات المجموعة الأولى، يعطي مع $\\ce{HCl}$ المخفف راسب $\\ce{PbCl2}$ الأبيض",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{SO4^{2-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{PO4^{3-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Pb^{2+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0005",
+"question": "لدينا محلول يحتوى على خليط من أنيونى $\\ce{SO4^{2-}}$ ، $\\ce{Cl^{-}}$ ما الكاتيون الذى يضاف إلى هذا الخليط ويؤدى إلى ترسيب أحد هذين الأنيونين ؟",
+"explanation": "$\\ce{Ba^{2+}}$ يرسّب $\\ce{SO4^{2-}}$ على هيئة $\\ce{BaSO4}$ ، أما $\\ce{BaCl2}$ فيذوبأما $\\ce{Pb^{2+}}$ فيرسّب الأنيونين معًا $\\ce{(PbCl2}$ و $\\ce{PbSO4)}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Pb^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ba^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NH4^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Mg^{2+}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0006",
+"question": "يستخدم $\\ce{HCl(aq)}$ فى الكشف عن كاتيون الكاشف التأكيدى لكل من الأنيونات الآتية، عدا ..........",
+"explanation": "الكاشف التأكيدي لـ $\\ce{PO4^{3-}}$ و $\\ce{I^{-}}$ يحتوي على $\\ce{Ag^{+}}$ ، ولـ $\\ce{SO4^{2-}}$ يحتوي على $\\ce{Pb^{2+}}$ ، وكلاهما يُكشف بـ $\\ce{HCl}$ الكاشف التأكيدي لـ $\\ce{NO3^{-}}$ هو $\\ce{FeSO4}$ ، وكاتيونه $\\ce{Fe^{2+}}$ لا يُكشف عنه بـ $\\ce{HCl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{PO4^{3-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{SO4^{2-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NO3^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{I^{-}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0007",
+"question": "أى الأملاح التالية قابلة للذوبان فى الماء ؟",
+"explanation": "$\\ce{PbCl2}$ شحيح الذوبان و $\\ce{PbS}$ لا يذوب، أما $\\ce{Pb(NO3)2}$ فيذوب في الماء",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{PbCl2}$ : لا يذوب ؛ $\\ce{Pb(NO3)2}$ : يذوب ؛ $\\ce{PbS}$ : لا يذوب"
+},
+{
+"k": "ب",
+"t": "$\\ce{PbCl2}$ : لا يذوب ؛ $\\ce{Pb(NO3)2}$ : يذوب ؛ $\\ce{PbS}$ : يذوب"
+},
+{
+"k": "ج",
+"t": "$\\ce{PbCl2}$ : يذوب ؛ $\\ce{Pb(NO3)2}$ : لا يذوب ؛ $\\ce{PbS}$ : لا يذوب"
+},
+{
+"k": "د",
+"t": "$\\ce{PbCl2}$ : يذوب ؛ $\\ce{Pb(NO3)2}$ : لا يذوب ؛ $\\ce{PbS}$ : يذوب"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0008",
+"question": "أُضيف حمض الهيدروكلوريك المخفف إلى ملح صلب فتصاعد غاز يؤدى إمراره فى محلول أسيتات الرصاص $\\ce{(II)}$ إلى تكوُّن راسب أسود، وعند إضافة حمض الهيدروكلوريك إلى الراسب الأسود تحول إلى راسب أبيض اللون. فإن الصيغة الكيميائية للراسب الأبيض المتكوِّن، هى ..........",
+"explanation": "الغاز الذي يعطي راسبًا أسود مع أسيتات الرصاص $\\ce{(II)}$ هو $\\ce{H2S}$ فيتكوّن $\\ce{PbS}$ الأسود $\\ce{HCl}$ يحوّل $\\ce{PbS}$ إلى كلوريد الرصاص $\\ce{PbCl2}$ الأبيض",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CaCl2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{PbCl2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HgCl2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{AgCl}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0009",
+"question": "محلول يحتوى على أيونات $\\ce{Cu^{2+}}$ ، $\\ce{Mn^{2+}}$ ، $\\ce{Ba^{2+}}$ ، $\\ce{Pb^{2+}}$ أُضيف إليه حمض الهيدروكلوريك المخفف، فتكوَّن الراسب (X)، وبعد فصل هذا الراسب أُضيف حمض الكبريتيك إلى المحلول المتبقى، فتكوَّن الراسب (Y). أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{HCl}$ المخفف يرسّب $\\ce{Pb^{2+}}$ على هيئة $\\ce{PbCl2}$ (X)بعد فصله يبقى $\\ce{Ba^{2+}}$ في المحلول، فيعطي مع $\\ce{H2SO4}$ راسب $\\ce{BaSO4}$ الأبيض (Y)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الراسب (X) : $\\ce{PbCl2}$ ، الراسب (Y) : $\\ce{BaSO4}$"
+},
+{
+"k": "ب",
+"t": "الراسب (X) : $\\ce{BaCl2}$ ، الراسب (Y) : $\\ce{PbSO4}$"
+},
+{
+"k": "ج",
+"t": "الراسب (X) : $\\ce{PbCl2}$ ، الراسب (Y) : $\\ce{MnSO4}$"
+},
+{
+"k": "د",
+"t": "الراسب (X) : $\\ce{MnCl2}$ ، الراسب (Y) : $\\ce{CuSO4}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0010",
+"question": "تفاعل محلول NaX(aq) مع محلول $\\ce{AgY(aq)}$ فتكوَّن محلول وراسب أصفر. ما اسم المجموعتين اللتين ينتمى إليهما كلًا من الشق الموجب والشق السالب فى الراسب المتكوِّن على الترتيب ؟",
+"explanation": "الراسب الأصفر هو $\\ce{AgI}$ ، فالكاتيون $\\ce{Ag^{+}}$ من المجموعة التحليلية الأولىوالأنيون $\\ce{I^{-}}$ ينتمي لمجموعة حمض $\\ce{H2SO4}$ المركز",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "المجموعة التحليلية الثانية ، مجموعة حمض $\\ce{H2SO4}$ المخفف."
+},
+{
+"k": "ب",
+"t": "المجموعة التحليلية الأولى ، مجموعة حمض $\\ce{HCl}$ المخفف."
+},
+{
+"k": "ج",
+"t": "المجموعة التحليلية الخامسة ، مجموعة محلول $\\ce{BaCl2}$"
+},
+{
+"k": "د",
+"t": "المجموعة التحليلية الأولى ، مجموعة حمض $\\ce{H2SO4}$ المركز."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0011",
+"question": "يمكن الكشف عن شقى محلول المركب المستخدم فى عمليات تنقية مياه الشرب كلٍ على حدة باستخدام ..........",
+"explanation": "المركب المستخدم في تنقية مياه الشرب هو $\\ce{CuSO4}$ يُكشف $\\ce{Cu^{2+}}$ بـ $\\ce{H2S}$ فيتكوّن $\\ce{CuS}$ الأسود، ويُكشف $\\ce{SO4^{2-}}$ بإضافة $\\ce{CaCl2}$ فيترسب $\\ce{CaSO4}$ الأبيض",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NH4OH(aq)}$ ، $\\ce{HCl(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{(NH4)2CO3(aq)}$ ، $\\ce{H2S(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CaCl2(aq)}$ ، $\\ce{H2S(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{(CH3COO)2Pb(aq)}$ ، $\\ce{HCl(aq)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0012",
+"question": "جميع محاليل الأملاح الآتية تُكوِّن راسب أسود عند إمرار غاز $\\ce{H2S}$ فيها، عدا ..........",
+"explanation": "$\\ce{Ag^{+}}$ و $\\ce{Pb^{2+}}$ و $\\ce{Cu^{2+}}$ تعطي كبريتيدات سوداء مع $\\ce{H2S}$ أما كاتيون الصوديوم $\\ce{Na^{+}}$ فلا يرسب مع $\\ce{H2S}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{AgNO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{(CH3COO)2Pb}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cu(NO3)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{NaCl}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0013",
+"question": "الرواسب المتكوِّنة عند إمرار غاز $\\ce{H2S}$ فى محلول يحتوى على أيونات $\\ce{Cu^{2+}}$ ، $\\ce{Pb^{2+}}$ ، $\\ce{K^{+}}$ هى ..........",
+"explanation": "$\\ce{Cu^{2+}}$ و $\\ce{Pb^{2+}}$ يعطيان $\\ce{CuS}$ و $\\ce{PbS}$ الأسودين، أما $\\ce{K^{+}}$ فلا يرسب",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{PbS}$ ، $\\ce{CuS}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CuS}$ ، $\\ce{K2S}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{PbS}$ ، $\\ce{K2S}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CuS}$ ، Pb"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0014",
+"question": "أى من أزواج الكاتيونات التالية يمكن استخدامه فى فصل أنيون الكبريتيد ؟",
+"explanation": "الكبريتيد $\\ce{S^{2-}}$ يترسب مع الكاتيونات التي تعطي كبريتيدات غير ذائبة مثل $\\ce{Ag^{+}}$ و $\\ce{Cu^{2+}}$ أما $\\ce{K^{+}}$ و $\\ce{Na^{+}}$ فكبريتيداتهما تذوب",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{K^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{Cu^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cu^{2+}}$ ، $\\ce{Na^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{K^{+}}$ ، $\\ce{Na^{+}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0015",
+"question": "محلول مائى يحتوى على خليط من أيونات $\\ce{Cu^{2+}}$ ، $\\ce{Ag^{+}}$ ما الذى يلزم إضافته إلى هذا المحلول لترسيب أحد الأيونين دون الآخر ؟",
+"explanation": "$\\ce{HCl}$ يرسّب $\\ce{Ag^{+}}$ فقط على هيئة $\\ce{AgCl}$ ، أما $\\ce{Cu^{2+}}$ فيبقى ذائبًا $\\ce{(CuCl2}$ يذوب $\\ce{)H2S}$ يرسّب كليهما فلا يميّز",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2S(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HNO3(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Na2CO3(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0016",
+"question": "عند الكشف عن الكاتيون المكوِّن لأحد محاليل الأملاح، وُجد أنه لا يُكوِّن راسب مع أنيون $\\ce{SO4^{2-}}$ ولكنه يُكوِّن راسب مع أنيون $\\ce{S^{2-}}$ ما رمز هذا الكاتيون ؟",
+"explanation": "الكاتيون الذي لا يعطي راسبًا مع $\\ce{SO4^{2-}}$ ويعطي راسبًا مع $\\ce{S^{2-}}$ هو $\\ce{Cu^{2+}}$ $\\ce{(CuS}$ أسود)أما $\\ce{Ba^{2+}}$ فيعطي $\\ce{BaSO4}$ ، و $\\ce{NH4^{+}}$ لا يعطي راسبًا في أي منهما",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ba^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NH4^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ca^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cu^{2+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0017",
+"question": "تم إضافة كمية محددة من $\\ce{CuSO4(aq)}$ إلى ثلاث أنابيب بها كميات متساوية من $\\ce{BaCl2(aq)}$ ، $\\ce{KCl(aq)}$ ، $\\ce{Na2S(aq)}$ كلٍ على حدى، فى أى الحالات الآتية يتكوَّن راسب ؟",
+"explanation": "$\\ce{CuSO4}$ مع $\\ce{BaCl2}$ يعطي $\\ce{BaSO4}$ الأبيض $\\ce{CuSO4}$ مع $\\ce{KCl}$ لا يعطي راسبًا $\\ce{CuSO4}$ مع $\\ce{Na2S}$ يعطي $\\ce{CuS}$ الأسودفيتكوّن راسب في حالتي $\\ce{BaCl2}$ و $\\ce{Na2S}$ فقط",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "فى حالة $\\ce{Na2S}$ فقط."
+},
+{
+"k": "ب",
+"t": "فى حالتى $\\ce{BaCl2}$ ، $\\ce{Na2S}$ فقط."
+},
+{
+"k": "ج",
+"t": "فى حالتى $\\ce{BaCl2}$ ، $\\ce{KCl}$ فقط."
+},
+{
+"k": "د",
+"t": "فى كل الحالات يتكوَّن راسب."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0018",
+"question": "أى مما يأتى يعبر عن التجارب المناسبة للكشف عن محلول كبريتات النحاس $\\ce{(II)}$ ؟",
+"explanation": "كبريتات النحاس $\\ce{(II)}$ لا تعطي راسبًا مع $\\ce{HCl}$ يعطي $\\ce{Cu^{2+}}$ راسب $\\ce{CuS}$ الأسود مع $\\ce{H2S}$ في وسط حمضيويعطي $\\ce{SO4^{2-}}$ راسب $\\ce{BaSO4}$ الأبيض مع $\\ce{Ba(NO3)2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "بإضافة حمض $\\ce{HCl}$ : صح ؛ بإضافة حمض $\\ce{H2S}$ فى وسط حامضى : صح ؛ بإضافة محلول $\\ce{Ba(NO3)2}$ : خطأ"
+},
+{
+"k": "ب",
+"t": "بإضافة حمض $\\ce{HCl}$ : صح ؛ بإضافة حمض $\\ce{H2S}$ فى وسط حامضى : خطأ ؛ بإضافة محلول $\\ce{Ba(NO3)2}$ : صح"
+},
+{
+"k": "ج",
+"t": "بإضافة حمض $\\ce{HCl}$ : خطأ ؛ بإضافة حمض $\\ce{H2S}$ فى وسط حامضى : صح ؛ بإضافة محلول $\\ce{Ba(NO3)2}$ : خطأ"
+},
+{
+"k": "د",
+"t": "بإضافة حمض $\\ce{HCl}$ : خطأ ؛ بإضافة حمض $\\ce{H2S}$ فى وسط حامضى : صح ؛ بإضافة محلول $\\ce{Ba(NO3)2}$ : صح"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0019",
+"question": "عند خلط الأيونات التالية فى الماء :$\\ce{NO3^{-}}$ ، $\\ce{CO3^{2-}}$ ، $\\ce{Cl^{-}}$ ، $\\ce{Cu^{2+}}$ ، $\\ce{Ba^{2+}}$ ، $\\ce{K^{+}}$ ، $\\ce{Pb^{2+}}$ ، $\\ce{Ag^{+}}$ ، $\\ce{NH4^{+}}$ يكون عدد المركبات المحتمل تكوُّنها فى صورة رواسب ..........",
+"explanation": "الكربونات: $\\ce{CuCO3}$ و $\\ce{BaCO3}$ و $\\ce{PbCO3}$ و $\\ce{Ag2CO3}$ (4 رواسب)الكلوريدات: $\\ce{PbCl2}$ و $\\ce{AgCl}$ (راسبان)المجموع = 6 مركبات",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "5"
+},
+{
+"k": "ب",
+"t": "6"
+},
+{
+"k": "ج",
+"t": "7"
+},
+{
+"k": "د",
+"t": "8"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0020",
+"question": "من المخطط التالى : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(X) مادة سوداء تذوب في $\\ce{HNO3}$ المخفف وهي $\\ce{CuO}$ ، فيكون المحلول (Y) هو $\\ce{Cu(NO3)2H2S}$ مع محلول $\\ce{Cu^{2+}}$ يعطي $\\ce{CuS}$ الأسود (Z)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "المادة (X) : $\\ce{CuO}$ ، المحلول (Y) : $\\ce{Cu(NO3)2}$ ، المادة (Z) : $\\ce{CuS}$"
+},
+{
+"k": "ب",
+"t": "المادة (X) : $\\ce{CuS}$ ، المحلول (Y) : $\\ce{Cu(NO2)2}$ ، المادة (Z) : $\\ce{CuCl2}$"
+},
+{
+"k": "ج",
+"t": "المادة (X) : $\\ce{FeO}$ ، المحلول (Y) : $\\ce{Fe(NO3)2}$ ، المادة (Z) : $\\ce{FeCl2}$"
+},
+{
+"k": "د",
+"t": "المادة (X) : $\\ce{Fe3O4}$ ، المحلول (Y) : $\\ce{Fe(NO2)2}$ ، المادة (Z) : $\\ce{FeS}$"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/cations_detection/01.png"
+},
+{
+"id": "CH-L06-0021",
+"question": "يمكن فصل الكاتيونات التالية فى صورة رواسب، عدا ..........",
+"explanation": "$\\ce{Ag^{+}}$ و $\\ce{Cu^{2+}}$ و $\\ce{Fe^{3+}}$ يمكن ترسيبها، أما كاتيون الصوديوم $\\ce{Na^{+}}$ فلا يُرسَّب",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Na^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe^{3+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cu^{2+}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0022",
+"question": "عند تعرض محلول كبريتات الحديد $\\ce{(II)}$ للهواء الجوى لفترة كافية، ثم إضافة محلول هيدروكسيد الصوديوم إليه يحدث ............",
+"explanation": "$\\ce{Fe^{2+}}$ يتأكسد بأكسجين الهواء إلى $\\ce{Fe^{3+}}$ (أكسدة)ثم يعطي $\\ce{NaOH}$ راسب $\\ce{Fe(OH)3}$ (ترسيب)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "اختزال ثم ترسيب."
+},
+{
+"k": "ب",
+"t": "ترسيب ثم أكسدة."
+},
+{
+"k": "ج",
+"t": "أكسدة ثم ترسيب."
+},
+{
+"k": "د",
+"t": "ترسيب ثم اختزال."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0023",
+"question": "من المعلومات التالية :• الكاتيون (X) : يترسب على هيئة المركب XCl₂• الكاتيون (Y) : يترسب على هيئة المركب $\\ce{Y(OH)2}$• الكاتيون (Z) : يترسب على هيئة المركب ZS ترتب هذه الكاتيونات تصاعديًا حسب مجموعاتها التحليلية، كالتالى ..........",
+"explanation": "(X) يترسب على هيئة كلوريد XCl₂ ، فهو من المجموعة الأولى (HCl)(Z) يترسب على هيئة كبريتيد ZS ، فهو من المجموعة الثانية $\\ce{(H2S)(Y)}$ يترسب على هيئة هيدروكسيد $\\ce{Y(OH)2}$ ، فهو من المجموعة الثالثة $\\ce{(NH4OH)}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "X ثم Y ثم Z"
+},
+{
+"k": "ب",
+"t": "X ثم Z ثم Y"
+},
+{
+"k": "ج",
+"t": "Z ثم X ثم Y"
+},
+{
+"k": "د",
+"t": "Y ثم X ثم Z"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0024",
+"question": "من المخطط المقابل : أى مما يلى يُعبر عن كل من (X) ، (Y) ؟",
+"explanation": "الراسب البني المحمر مع النشادر يدل على $\\ce{Fe^{3+}}$ $\\ce{(Fe(OH)3)}$ ، وراسب $\\ce{AgNO3}$ الأبيض يدل على $\\ce{Cl^{-}}$ فالملح (X) هو كلوريد الحديد $\\ce{(III)Fe(OH)3}$ يذوب في $\\ce{HCl}$ فيعطي كلوريد الحديد $\\ce{(III)}$ (Y)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : كلوريد الحديد $\\ce{(II)}$ ، (Y) : كلوريد الحديد $\\ce{(II)}$."
+},
+{
+"k": "ب",
+"t": "(X) : يوديد الحديد $\\ce{(II)}$ ، (Y) : كلوريد الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "(X) : كلوريد الحديد $\\ce{(III)}$ ، (Y) : كلوريد الحديد $\\ce{(III)}$."
+},
+{
+"k": "د",
+"t": "(X) : يوديد الحديد $\\ce{(III)}$ ، (Y) : كلوريد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/02.png",
+"figures": [
+"figs/ch/cations_detection/02.png"
+]
+},
+{
+"id": "CH-L06-0025",
+"question": "الغاز (X) :• يتفاعل محلوله المائى مع محلول $\\ce{FeCl3}$ مكوِّنًا راسب بنى محمر يذوب فى المركب $\\ce{(Y).}$• يتفاعل مع الغاز (Z) مكوِّنًا سُحب بيضاء. أى مما يلى يُعد صحيحًا ؟",
+"explanation": "الغاز (X) هو $\\ce{NH3}$ يذوب في الماء مكوّنًا $\\ce{NH4OH}$ فيعطي مع $\\ce{FeCl3}$ راسب $\\ce{Fe(OH)3}$ البني المحمر $\\ce{Fe(OH)3}$ يذوب في الأحماض مثل $\\ce{HNO3NH3}$ مع $\\ce{HCl}$ يعطي سحبًا بيضاء من $\\ce{NH4Cl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الغاز (X) : $\\ce{NH3}$ ، المركب (Y) : حمض النيتريك ، الغاز (Z) : $\\ce{HCl}$"
+},
+{
+"k": "ب",
+"t": "الغاز (X) : $\\ce{NH3}$ ، المركب (Y) : هيدروكسيد الصوديوم ، الغاز (Z) : $\\ce{NH4Cl}$"
+},
+{
+"k": "ج",
+"t": "الغاز (X) : $\\ce{SO3}$ ، المركب (Y) : هيدروكسيد الصوديوم ، الغاز (Z) : $\\ce{CO}$"
+},
+{
+"k": "د",
+"t": "الغاز (X) : $\\ce{SO3}$ ، المركب (Y) : حمض النيتريك ، الغاز (Z) : $\\ce{NH3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0026",
+"question": "عينتان متماثلتان من ملح مجهول، أُضيف إلى العينة الأولى حمض الكبريتيك المركز الساخن فتصاعدت أبخرة بنية حمراء، وأُضيف إلى محلول العينة الثانية محلول هيدروكسيد الأمونيوم فتكوَّن راسب أبيض مخضر. ما الصيغة الكيميائية لهذا الملح ؟",
+"explanation": "الأبخرة البنية المحمرة من $\\ce{NO2}$ مع $\\ce{H2SO4}$ المركز الساخن تدل على أنيون النتراتالراسب الأبيض المخضر مع $\\ce{NH4OH}$ يدل على $\\ce{Fe^{2+}}$ فالملح هو $\\ce{Fe(NO3)2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Fe(NO3)2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe(NO2)3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ca(NO3)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Ca(NO2)2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0027",
+"question": "أُضيف وفرة من محلول هيدروكسيد الصوديوم ببطء إلى محلول كبريتات الحديد $\\ce{(II)}$ ، كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "$\\ce{NaOH}$ مع $\\ce{FeSO4}$ يعطي $\\ce{Fe(OH)2}$ أبيض مخضر يتأكسد في الهواء إلى $\\ce{Fe(OH)3}$ البني المحمر ويذوب في $\\ce{HCl}$ لا يتصاعد غاز النشادر لأن المحلول لا يحتوي أيونات الأمونيوم",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتكوَّن راسب أبيض مخضر."
+},
+{
+"k": "ب",
+"t": "يتصاعد غاز ذو رائحة نفاذة يُزرق ورقة عباد شمس حمراء مبللة بالماء."
+},
+{
+"k": "ج",
+"t": "يتحول لون الراسب فى الوعاء بعد فترة من الزمن إلى اللون البنى المحمر."
+},
+{
+"k": "د",
+"t": "الراسب المتكوِّن يذوب فى حمض الهيدروكلوريك."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0028",
+"question": "مادة صلبة (X) تستخدم كلون أحمر فى الدهانات. أى مما يأتى يمثل طريقة الكشف عن كاتيون المادة (X) ؟",
+"explanation": "الأكسيد الأحمر المستخدم في الدهانات هو $\\ce{Fe2O3}$ ، وهو لا يذوب في الماءيُسخَّن مع $\\ce{H2SO4}$ المركز فيتكوّن $\\ce{Fe2(SO4)3}$ ، ثم يضاف $\\ce{KOH}$ فيترسب $\\ce{Fe(OH)3}$ البني المحمر",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "ذوبان المادة (X) فى الماء، ثم إضافة $\\ce{NH4OH(aq)}$"
+},
+{
+"k": "ب",
+"t": "ذوبان المادة (X) فى الماء، ثم إضافة $\\ce{HNO3(aq)}$"
+},
+{
+"k": "ج",
+"t": "تفاعل المادة (X) مع $\\ce{H2SO4(aq)}$ ، ثم إضافة $\\ce{(NH4)2CO3(aq)}$"
+},
+{
+"k": "د",
+"t": "تفاعل المادة (X) مع $\\ce{H2SO4(l)}$ الساخن، ثم إضافة $\\ce{KOH(aq)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0029",
+"question": "الجدول الآتى يوضح بعض خواص كل من مركبى $\\ce{Fe(NO3)2}$ ، $\\ce{Al(NO3)3}$ :• ناتج تفاعل $\\ce{Fe(NO3)2}$ مع محلول هيدروكسيد الصوديوم : (X)• ناتج تفاعل $\\ce{Al(NO3)3}$ مع محلول هيدروكسيد الصوديوم : (Y)\nأى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{Fe(OH)2}$ أبيض مخضر (X)Al(OH)₃ أبيض جيلاتيني لا يذوب في محلول النشادر (Y)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : راسب أبيض مخضر ، (Y) : راسب أبيض يذوب فى $\\ce{NH4OH(aq)}$"
+},
+{
+"k": "ب",
+"t": "(X) : راسب بنى محمر ، (Y) : راسب أسود."
+},
+{
+"k": "ج",
+"t": "(X) : راسب بنى محمر ، (Y) : راسب أبيض يسود بالتسخين."
+},
+{
+"k": "د",
+"t": "(X) : راسب أبيض مخضر ، (Y) : راسب أبيض لا يذوب فى $\\ce{NH4OH(aq)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0030",
+"question": "قُسِّم محلول من كلوريد الحديد $\\ce{(III)}$ إلى ثلاث عينات متساوية، ثم أُضيف إلى العينة :• (١) : محلول $\\ce{AgNO3}$• (٢) : محلول $\\ce{Ba(NO3)2}$• (٣) : وفرة من محلول $\\ce{NaOH}$ أى مما يلى يُعبر عن المشاهدات الصحيحة للثلاث عينات ؟",
+"explanation": "$\\ce{FeCl3}$ مع $\\ce{AgNO3}$ يعطي راسب $\\ce{AgCl}$ الأبيض $\\ce{FeCl3}$ مع $\\ce{Ba(NO3)2}$ لا يعطي راسبًاوفرة $\\ce{NaOH}$ تعطي $\\ce{Fe(OH)3}$ البني المحمر ولا يذوب في الزيادة",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(١) : لا يتكوَّن راسب ، (٢) : يتكوَّن راسب ، (٣) : يتكوَّن راسب بنى محمر."
+},
+{
+"k": "ب",
+"t": "(١) : لا يتكوَّن راسب ، (٢) : لا يتكوَّن راسب ، (٣) : يتكوَّن راسب ثم يزول."
+},
+{
+"k": "ج",
+"t": "(١) : يتكوَّن راسب أبيض ، (٢) : لا يتكوَّن راسب ، (٣) : يتكوَّن راسب بنى محمر."
+},
+{
+"k": "د",
+"t": "(١) : يتكوَّن راسب أبيض ، (٢) : يتكوَّن راسب ، (٣) : يتكوَّن راسب ثم يزول."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0031",
+"question": "من المخطط التالى : لون الراسب المتكوِّن ..........",
+"explanation": "العنصر في أبراج الكهرباء هو الحديد، وبتسخينه مع $\\ce{Cl2}$ يتكوّن $\\ce{FeCl3FeCl3}$ مع النشادر يعطي $\\ce{Fe(OH)3}$ ولونه بني محمر",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أبيض."
+},
+{
+"k": "ب",
+"t": "بنى محمر."
+},
+{
+"k": "ج",
+"t": "أبيض مخضر."
+},
+{
+"k": "د",
+"t": "أسود."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/cations_detection/03.png",
+"figures": [
+"figs/ch/cations_detection/03.png"
+]
+},
+{
+"id": "CH-L06-0032",
+"question": "من المخطط التالى : كاتيون الراسب المتكوِّن، هو ..........",
+"explanation": "غاز النشادر مع الماء يعطي $\\ce{NH4OH}$ الراسب الأبيض المخضر مع محلول الملح هو $\\ce{Fe(OH)2}$ ، فكاتيونه $\\ce{Fe^{2+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ca^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Al^{3+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Fe^{3+}}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/04.png",
+"figures": [
+"figs/ch/cations_detection/04.png"
+]
+},
+{
+"id": "CH-L06-0033",
+"question": "عند إضافة قطرات من محلول $\\ce{NaOH}$ إلى نواتج تفاعل أكسيد الحديد المغناطيسى مع حمض الكبريتيك المركز الساخن، يتكوَّن ..........",
+"explanation": "$\\ce{Fe3O4}$ مع $\\ce{H2SO4}$ المركز الساخن يعطي $\\ce{FeSO4}$ و $\\ce{Fe2(SO4)3NaOH}$ يرسّب $\\ce{Fe(OH)2}$ و $\\ce{Fe(OH)3}$ معًا، ويذوب كلاهما في $\\ce{HCl}$ المخفف",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "راسب أبيض مخضر فقط."
+},
+{
+"k": "ب",
+"t": "راسبين يذوب أحدهما فى حمض $\\ce{HCl}$ المخفف."
+},
+{
+"k": "ج",
+"t": "راسب بنى محمر فقط."
+},
+{
+"k": "د",
+"t": "راسبين يذوب كلاهما فى حمض $\\ce{HCl}$ المخفف."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0034",
+"question": "عند إذابة المركب (X) فى الماء المقطر يتكوَّن محلول، وعند إضافة محلول هيدروكسيد الأمونيوم إلى محلول المركب (X)، يتكوَّن راسب بنى محمر. فإن المركب (X)، هو ..............",
+"explanation": "الراسب البني المحمر مع $\\ce{NH4OH}$ يدل على $\\ce{Fe^{3+}}$ ، والمركب يذوب في الماءنترات الحديد $\\ce{(III)}$ تذوب في الماء، أما هيدروكسيد الحديد $\\ce{(III)}$ فلا يذوب",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كلوريد الحديد $\\ce{(II)}$."
+},
+{
+"k": "ب",
+"t": "كبريتات الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "نترات الحديد $\\ce{(III)}$."
+},
+{
+"k": "د",
+"t": "هيدروكسيد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0035",
+"question": "عند إضافة حمض الهيدروكلوريك المخفف إلى الملح (X) يتكوَّن المحلول (Y) والغاز (Z)، وعند إمرار الغاز (Z) فى ماء الجير لمدة قصيرة يتكوَّن راسب أبيض، وعند إضافة محلول النشادر إلى المحلول (Y) يتكوَّن راسب أبيض مخضر عند تعرضه للهواء. فإن الملح (X)، هو ..........",
+"explanation": "الغاز (Z) يعكّر ماء الجير فهو $\\ce{CO2}$ ، فالملح كربوناتالراسب الأبيض المخضر مع النشادر يدل على $\\ce{Fe^{2+}}$ فالملح هو كربونات الحديد $\\ce{(II)}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كلوريد الحديد $\\ce{(II)}$."
+},
+{
+"k": "ب",
+"t": "كربونات الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "كربونات الكالسيوم."
+},
+{
+"k": "د",
+"t": "كلوريد الكالسيوم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0036",
+"question": "من المخطط المقابل : أى مما يأتى يعتبر صحيحًا بالنسبة لكل من المركبين (A) ، (B) ؟",
+"explanation": "(A) يتحلل بالتسخين إلى $\\ce{Fe2O3}$ وماء، فهو $\\ce{Fe(OH)3(B)}$ ناتج تفاعل $\\ce{Fe2O3}$ مع $\\ce{HCl}$ المركز، فهو $\\ce{FeCl3}$ كلا المركبين يحتوي على كاتيون $\\ce{Fe^{3+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كلاهما يذوب فى الماء."
+},
+{
+"k": "ب",
+"t": "كلاهما يتفاعل مع حمض الهيدروكلوريك."
+},
+{
+"k": "ج",
+"t": "كلاهما يتفاعل مع محلول النشادر."
+},
+{
+"k": "د",
+"t": "كلاهما يحتوى على كاتيونات $\\ce{Fe^{3+}}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/cations_detection/05.png",
+"figures": [
+"figs/ch/cations_detection/05.png"
+]
+},
+{
+"id": "CH-L06-0037",
+"question": "أنيون وكاتيون أحد الأملاح يمكنهما إزالة لون محلول برمنجنات البوتاسيوم المحمض. ما الصيغة الكيميائية المحتملة لهذا الملح ؟",
+"explanation": "الذي يزيل لون $\\ce{KMnO4}$ المحمض مادة مختزلةالنيتريت $\\ce{NO2^{-}}$ وكاتيون $\\ce{Fe^{2+}}$ كلاهما مختزل، فالملح هو $\\ce{Fe(NO2)2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Fe(NO2)3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cu(NO3)2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe(NO2)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cu(NO2)2}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0038",
+"question": "مادة صلبة (X) لا تذوب فى الماء، يتصاعد منها غاز عند كل من تسخينها بشدة وتفاعلها مع حمض الكبريتيك. فإن المادة (X)، هى ..........",
+"explanation": "المادة لا تذوب في الماء ويتصاعد منها غاز بالتسخين الشديد وبالحمضكربونات الحديد $\\ce{(II)}$ $\\ce{FeCO3}$ تتحلل بالحرارة وتتفاعل مع $\\ce{H2SO4}$ فيتصاعد منها $\\ce{CO2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "هيدروكسيد الحديد $\\ce{(III)}$."
+},
+{
+"k": "ب",
+"t": "كربونات الحديد $\\ce{(II)}$."
+},
+{
+"k": "ج",
+"t": "هيدروكسيد الألومنيوم."
+},
+{
+"k": "د",
+"t": "كربونات الصوديوم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0039",
+"question": "باستخدام ما يلى حيث (X ، Y ، A) رموز افتراضية لمجموعات ذرية أو عناصر : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "X⁻ يزيل لون $\\ce{KMnO4}$ المحمض فيتأكسد، وهو النيتريت إلى نترات $\\ce{Y^{-}}$ النترات مع $\\ce{H2SO4}$ و $\\ce{Fe^{2+}}$ تؤكسد $\\ce{Fe^{2+}}$ إلى $\\ce{Fe^{3+}}$ (تفاعل الحلقة البنية)فتكون $\\ce{Y^{-}}$ نترات و A⁽ⁿ⁺¹⁾⁺ هو $\\ce{Fe^{3+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(Xᵐ⁻) : كبريتيت ، (Aⁿ⁺) : $\\ce{Fe^{2+}}$"
+},
+{
+"k": "ب",
+"t": "(Xᵐ⁻) : نيتريت ، (Aⁿ⁺) : $\\ce{Fe^{3+}}$"
+},
+{
+"k": "ج",
+"t": "(Yᵐ⁻) : نترات ، (A⁽ⁿ⁺¹⁾⁺) : $\\ce{Fe^{3+}}$"
+},
+{
+"k": "د",
+"t": "(Yᵐ⁻) : نترات ، (A⁽ⁿ⁺¹⁾⁺) : $\\ce{Fe^{2+}}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/06.png",
+"figures": [
+"figs/ch/cations_detection/06.png"
+]
+},
+{
+"id": "CH-L06-0040",
+"question": "عند إضافة محلول هيدروكسيد البوتاسيوم إلى المحلول (X) يتكوَّن راسب يذوب فى الزيادة من $\\ce{KOH(aq)}$ وعند إضافة محلول كلوريد الباريوم إلى نفس المحلول (X) يتكوَّن راسب (Y). ما المحلول (X) وما لون الراسب (Y) ؟",
+"explanation": "محلول $\\ce{KOH}$ يعطي راسبًا يذوب في الزيادة، وهذا خاصية $\\ce{Al(OH)3BaCl2}$ يعطي مع الكبريتات راسب $\\ce{BaSO4}$ الأبيضفالمحلول (X) هو $\\ce{Al2(SO4)3}$ والراسب (Y) أبيض",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : $\\ce{CaCl2}$ ، (Y) : أبيض."
+},
+{
+"k": "ب",
+"t": "(X) : $\\ce{Al2(SO4)3}$ ، (Y) : أبيض."
+},
+{
+"k": "ج",
+"t": "(X) : $\\ce{FeCl2}$ ، (Y) : أبيض مخضر."
+},
+{
+"k": "د",
+"t": "(X) : $\\ce{Al2(SO4)3}$ ، (Y) : بنى محمر."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0041",
+"question": "الخليط المكوَّن من مركبات هيدروكسيد الحديد $\\ce{(II)}$ وهيدروكسيد الألومنيوم وهيدروكسيد الحديد $\\ce{(III)}$ ، يمكن تحويله إلى محلول رائق بإضافة وفرة من ..........",
+"explanation": "إضافة وفرة من $\\ce{NaOH}$ تذيب $\\ce{Al(OH)3}$ فقط، ويبقى هيدروكسيدا الحديدوفرة $\\ce{HCl}$ تذيب هيدروكسيدات الثلاثة فيتكوّن محلول رائق",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NaOH(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NH4OH(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{H2O(l)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0042",
+"question": "أُجريت التجربتان التاليتان على المحلول (X) :• أُضيف إلى عينة منه محلول هيدروكسيد الصوديوم فتكوَّن راسب أبيض يذوب فى الزيادة من $\\ce{NaOH}$• أُضيف إلى عينة أخرى منه محلول نترات الفضة فتكوَّن راسب أبيض. نستنتج من المشاهدات السابقة أن المحلول (X) يحتوى على أيونات ..........",
+"explanation": "راسب أبيض مع $\\ce{NaOH}$ يذوب في الزيادة يدل على $\\ce{Al^{3+}}$ وراسب أبيض مع $\\ce{AgNO3}$ يدل على $\\ce{Cl^{-}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{I^{-}}$ ، $\\ce{Al^{3+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NO3^{-}}$ ، $\\ce{Fe^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cl^{-}}$ ، $\\ce{Cu^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cl^{-}}$ ، $\\ce{Al^{3+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0043",
+"question": "يمكن التمييز بين ملحى كلوريد الرصاص $\\ce{(II)}$ وكلوريد الألومنيوم باستخدام ..........",
+"explanation": "كلوريد الألومنيوم يذوب في الماء، أما كلوريد الرصاص $\\ce{(II)}$ فلا يذوب في الماء البارد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الماء."
+},
+{
+"k": "ب",
+"t": "حمض النيتريك."
+},
+{
+"k": "ج",
+"t": "محلول نترات الأمونيوم."
+},
+{
+"k": "د",
+"t": "الماء المحتوى على $\\ce{CO2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0044",
+"question": "أى مما يلى يحدث عند إضافة وفرة من محلول هيدروكسيد الأمونيوم إلى محلول كلوريد الألومنيوم ؟",
+"explanation": "هيدروكسيد الألومنيوم لا يذوب في وفرة محلول النشادرفيتكوّن راسب أبيض جيلاتيني ويبقى",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتكوَّن راسب أبيض جيلاتينى وسرعان ما يذوب."
+},
+{
+"k": "ب",
+"t": "لا يُلاحظ حدوث تفاعل."
+},
+{
+"k": "ج",
+"t": "يتكوَّن راسب أبيض جيلاتينى."
+},
+{
+"k": "د",
+"t": "يتكوَّن محلول أزرق غامق."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0045",
+"question": "تذوب المادة الصلبة (X) فى حمض الكبريتيك مكونة محلول عديم اللون (Y) وغاز يشتعل بفرقعة، وعند إضافة محلول $\\ce{NaOH}$ إلى المحلول (Y) يتكوَّن راسب أبيض يذوب فى وفرة من $\\ce{NaOH(aq)}$ وعند إضافة محلول نترات الباريوم إلى المحلول (Y) تتكوَّن المادة (Z). ما اسم المادة (X) ، وما لون وصيغة المادة (Z) ؟",
+"explanation": "المادة (X) فلز يتفاعل مع $\\ce{H2SO4}$ ويتصاعد الهيدروجين الذي يشتعل بفرقعةالراسب الأبيض مع $\\ce{NaOH}$ يذوب في الزيادة، فهو $\\ce{Al(OH)3}$ والفلز ألومنيوم $\\ce{Ba(NO3)2}$ مع الكبريتات يعطي راسب $\\ce{BaSO4}$ الأبيض (Z)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الألومنيوم ، راسب أبيض من $\\ce{BaSO4}$"
+},
+{
+"k": "ب",
+"t": "الكالسيوم ، راسب أبيض من $\\ce{Ba(NO3)2}$"
+},
+{
+"k": "ج",
+"t": "كبريتات الألومنيوم ، محلول مائى من $\\ce{BaSO4}$"
+},
+{
+"k": "د",
+"t": "كبريتات الكالسيوم ، محلول مائى من $\\ce{BaCl2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0046",
+"question": "من شكل فن المقابل : أى مما يلى يُعبر عن كل من الخصائص (1) ، (2) ، (3) ؟",
+"explanation": "(1) في $\\ce{Fe(OH)2}$ فقط: يتأكسد في الهواء ويتغير لونه(2) المشتركة بينهما: كلاهما يذوب في $\\ce{HCl}$\n(3) في $\\ce{Al(OH)3}$ فقط: يذوب في $\\ce{NaOH}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : يذوب فى حمض $\\ce{HCl}$ ، (2) : يذوب فى $\\ce{NaOH}$ ، (3) : يتغير لونه فى الهواء"
+},
+{
+"k": "ب",
+"t": "(1) : يذوب فى حمض $\\ce{HCl}$ ، (2) : يتغير لونه فى الهواء ، (3) : يذوب فى $\\ce{NaOH}$"
+},
+{
+"k": "ج",
+"t": "(1) : يتغير لونه فى الهواء ، (2) : يذوب فى حمض $\\ce{HCl}$ ، (3) : يذوب فى $\\ce{NaOH}$"
+},
+{
+"k": "د",
+"t": "(1) : يذوب فى $\\ce{NaOH}$ ، (2) : يذوب فى حمض $\\ce{HCl}$ ، (3) : يتغير لونه فى الهواء"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/07.png",
+"figures": [
+"figs/ch/cations_detection/07.png"
+]
+},
+{
+"id": "CH-L06-0047",
+"question": "من المخططين التاليين : عدد المركبات التى لا تذوب فى الماء ..........",
+"explanation": "$\\ce{Al(NO3)3}$ مع $\\ce{Na2CO3}$ يعطي (M) $\\ce{Al(OH)3}$ غير الذائب، ثم $\\ce{HCl}$ يعطي (N) $\\ce{AlCl3}$ الذائب، ثم وفرة $\\ce{NaOH}$ تعطي (O) ملحًا ذائبًا $\\ce{Fe(NO3)2}$ مع $\\ce{Na2CO3}$ يعطي (P) $\\ce{FeCO3}$ غير الذائب، ثم $\\ce{HCl}$ يعطي (Q) $\\ce{FeCl2}$ الذائب، ثم $\\ce{NaOH}$ يعطي (R) $\\ce{Fe(OH)2}$ غير الذائبالمركبات غير الذائبة: M ، P ، R",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/cations_detection/08.png",
+"figures": [
+"figs/ch/cations_detection/08.png"
+]
+},
+{
+"id": "CH-L06-0048",
+"question": "من المخطط التالى : أى مما يلى يستخدم فى التمييز بين كل من المحلولين (X) ، (Y) ؟",
+"explanation": "(X) هو $\\ce{Al(NO3)3}$ ، و(Y) هو $\\ce{NaClPb(NO3)2}$ يعطي مع $\\ce{NaCl}$ راسب $\\ce{PbCl2}$ الأبيض، ولا يعطي راسبًا مع $\\ce{Al(NO3)3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2SO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Pb(NO3)2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CaCl2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{(NH4)2SO4}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/cations_detection/09.png",
+"figures": [
+"figs/ch/cations_detection/09.png"
+]
+},
+{
+"id": "CH-L06-0049",
+"question": "أى المواد التالية تتفاعل مع كل من محلولى حمض الهيدروكلوريك وهيدروكسيد الصوديوم ؟",
+"explanation": "$\\ce{Al(OH)3}$ متردد، فيتفاعل مع الأحماض ومع القواعد مثل $\\ce{NaOH}$ باقي الهيدروكسيدات تتفاعل مع الحمض فقط",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NH4OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe(OH)3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe(OH)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Al(OH)3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0050",
+"question": "إذا كان :• كلوريد الكاتيون (X) لا يذوب فى الماء، بينما مركب أسيتات (X) يذوب فى الماء.• كلوريد الكاتيون (Y) يذوب فى الماء وهيدروكسيد (Y) يذوب فى $\\ce{NaOH}$ فإن كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "كلوريد (X) لا يذوب وأسيتاته يذوب، فهو $\\ce{Pb^{2+}}$ ، وهيدروكسيد (Y) يذوب في $\\ce{NaOH}$ فهو $\\ce{Al^{3+}PbSO4}$ لا يذوب في الماء، فالعبارة (أ) خطأ $\\ce{Al2(SO4)3}$ يذوب، وشحنة $\\ce{Pb^{2+}}$ أقل من شحنة $\\ce{Al^{3+}}$ ، وهما في مجموعتين مختلفتين",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تذوب كبريتات (X) فى الماء."
+},
+{
+"k": "ب",
+"t": "تذوب كبريتات (Y) فى الماء."
+},
+{
+"k": "ج",
+"t": "شحنة الكاتيون (X) أقل مما للكاتيون (Y)."
+},
+{
+"k": "د",
+"t": "(X) ، (Y) لا يقعان فى مجموعة تحليلية واحدة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L06-0051",
+"question": "أُضيف 7 mol من محلول هيدروكسيد الصوديوم إلى 2 mol من محلول كلوريد الألومنيوم. أى الأشكال البيانية الآتية يُعبر عن التغير فى كتلة الراسب المتكوِّن بمرور الزمن ؟",
+"explanation": "كل 3 mol من $\\ce{NaOH}$ ترسب 1 mol من $\\ce{Al(OH)3}$ ، فأول 6 mol ترسب 2 mol من $\\ce{Al(OH)3}$ الـ 1 mol المتبقي من $\\ce{NaOH}$ يذيب 1 mol من الراسب فتقل الكتلة إلى النصف ثم تثبتالشكل (أ): يرتفع ثم ينخفض ثم يثبت",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الشكل (أ)"
+},
+{
+"k": "ب",
+"t": "الشكل (ب)"
+},
+{
+"k": "ج",
+"t": "الشكل (ج)"
+},
+{
+"k": "د",
+"t": "الشكل (د)"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/cations_detection/10.png",
+"figures": [
+"figs/ch/cations_detection/10.png"
+]
+},
+{
+"id": "CH-L06-0052",
+"question": "ما الشكل البيانى الذى يُعبر عن كتل الرواسب المتكوِّنة عند إضافة وفرة من محلول $\\ce{NaOH}$ إلى ثلاثة محاليل مختلفة من أيونات $\\ce{Fe^{2+}(aq)}$ ، $\\ce{Fe^{3+}(aq)}$ ، $\\ce{Al^{3+}(aq)}$ يحتوى كل منها على 1 g من أيوناته ؟",
+"explanation": "كتلة الراسب من 1 g من كل أيون: $\\ce{Fe^{2+} -> Fe(OH)2}$ ، و $\\ce{Fe^{3+} -> Fe(OH)3}$ ، وكتلة راسب $\\ce{Fe^{3+}}$ أكبر $\\ce{Al^{3+}}$ مع وفرة $\\ce{NaOH}$ لا يعطي راسبًا لأنه يذوبالشكل (ب)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الشكل (أ)"
+},
+{
+"k": "ب",
+"t": "الشكل (ب)"
+},
+{
+"k": "ج",
+"t": "الشكل (ج)"
+},
+{
+"k": "د",
+"t": "الشكل (د)"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/cations_detection/11.png",
+"figures": [
+"figs/ch/cations_detection/11.png"
+]
+},
+{
+"id": "CH-L06-0053",
+"question": "محلول (A) يحتوى على خليط من نترات كاتيونات $\\ce{(Fe^{3+}}$ ، $\\ce{Ag^{+}}$ ، $\\ce{Fe^{2+}}$ ، $\\ce{Al^{3+})}$ أُجريت عليه التجارب الموضحة بالمخطط التالى : أى مما يلى يُعبر عن كل من الرواسب (B) ، (C) وكاتيونات المحلول (D) ؟",
+"explanation": "$\\ce{HCl}$ يرسّب $\\ce{Ag^{+}}$ على هيئة $\\ce{AgCl}$ (B)وفرة $\\ce{NaOH}$ تعطي $\\ce{Fe(OH)2}$ و $\\ce{Fe(OH)3}$ (الراسبان C) ، ويذوب $\\ce{Al(OH)3}$ في الزيادةالمحلول (D) يحتوي على $\\ce{Na^{+}}$ (وأيونات الألومينات)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الراسب (B) : $\\ce{FeCl2}$ ؛ الراسبان (C) : $\\ce{Fe(OH)3}$ ، $\\ce{Al(OH)3}$ ؛ كاتيونات المحلول (D) : $\\ce{Na^{+}}$"
+},
+{
+"k": "ب",
+"t": "الراسب (B) : $\\ce{FeCl2}$ ؛ الراسبان (C) : $\\ce{Fe(OH)2}$ ، $\\ce{Al(OH)3}$ ؛ كاتيونات المحلول (D) : $\\ce{Na^{+}}$ ، $\\ce{Ag^{+}}$"
+},
+{
+"k": "ج",
+"t": "الراسب (B) : $\\ce{AgCl}$ ؛ الراسبان (C) : $\\ce{Fe(OH)2}$ ، $\\ce{Fe(OH)3}$ ؛ كاتيونات المحلول (D) : $\\ce{Na^{+}}$"
+},
+{
+"k": "د",
+"t": "الراسب (B) : $\\ce{AgCl}$ ؛ الراسبان (C) : $\\ce{Fe(OH)2}$ ، $\\ce{Fe(OH)3}$ ؛ كاتيونات المحلول (D) : $\\ce{Na^{+}}$ ، $\\ce{Al^{3+}}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/12.png",
+"figures": [
+"figs/ch/cations_detection/12.png"
+]
+},
+{
+"id": "CH-L06-0054",
+"question": "قُسِّم محلول من كلوريد الألومنيوم على ثلاث أنابيب اختبار. أى مما يأتى يوضح الكواشف الثلاثة المناسبة للكشف عن محلول كلوريد الألومنيوم ؟",
+"explanation": "$\\ce{Al^{3+}}$ يُكشف بـ $\\ce{NaOH}$ أو $\\ce{NH4OH}$ (راسب أبيض جيلاتيني يذوب في وفرة $\\ce{NaOH}$ فقط)و $\\ce{Cl^{-}}$ يُكشف بـ $\\ce{HNO3}$ المخفف و $\\ce{AgNO3}$ (راسب $\\ce{AgCl}$ الأبيض $\\ce{)HCl}$ المخفف و $\\ce{NH4OH}$ لا يكشفان معًا عن الألومنيوم والكلوريد",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الأنبوبة الأولى : محلول $\\ce{NaOH}$ ؛ الأنبوبة الثانية : محلول $\\ce{NH4OH}$ ؛ الأنبوبة الثالثة : حمض $\\ce{HCl}$ مخفف"
+},
+{
+"k": "ب",
+"t": "الأنبوبة الأولى : محلول $\\ce{NaOH}$ ؛ الأنبوبة الثانية : حمض $\\ce{HNO3}$ مخفف ومحلول $\\ce{AgNO3}$ ؛ الأنبوبة الثالثة : حمض $\\ce{HCl}$ مخفف"
+},
+{
+"k": "ج",
+"t": "الأنبوبة الأولى : محلول $\\ce{NH4OH}$ ؛ الأنبوبة الثانية : حمض $\\ce{HNO3}$ مخفف ومحلول $\\ce{AgNO3}$ ؛ الأنبوبة الثالثة : محلول $\\ce{Ba(NO3)2}$"
+},
+{
+"k": "د",
+"t": "الأنبوبة الأولى : محلول $\\ce{NaOH}$ ؛ الأنبوبة الثانية : محلول $\\ce{NH4OH}$ ؛ الأنبوبة الثالثة : محلول $\\ce{AgNO3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0055",
+"question": "من المخطط التالى : الملح (X)، هو ..........",
+"explanation": "المحلول عديم اللون، و $\\ce{NaOH}$ يعطي راسبًا أبيض يذوب في الزيادة، فالكاتيون $\\ce{Al^{3+}Ba(NO3)2}$ يعطي راسبًا أبيض، فالأنيون $\\ce{SO4^{2-}}$ فالملح هو كبريتات الألومنيوم",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كلوريد الألومنيوم."
+},
+{
+"k": "ب",
+"t": "كبريتات الصوديوم."
+},
+{
+"k": "ج",
+"t": "كلوريد الخارصين."
+},
+{
+"k": "د",
+"t": "كبريتات الألومنيوم."
+}
+],
+"answer": "د",
+"figure": "figs/ch/cations_detection/13.png",
+"figures": [
+"figs/ch/cations_detection/13.png"
+]
+},
+{
+"id": "CH-L06-0056",
+"question": "أُجريت سلسلة من التفاعلات على السبيكة (A) المكونة من فلزين، كما بالمخطط التالى : فإن الفلزين المكونين للسبيكة (A)، هما ..........",
+"explanation": "السبيكة تذوب في $\\ce{H2SO4}$ ثم $\\ce{NaOH}$ يعطي الراسب (B)بالمزيد من $\\ce{NaOH}$ تقل كمية الراسب لأن $\\ce{Al(OH)3}$ يذوب، ويبقى $\\ce{Fe(OH)2}$ أبيض مخضرفالفلزان هما الحديد والألومنيوم",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "نحاس و ألومنيوم."
+},
+{
+"k": "ب",
+"t": "نحاس و حديد."
+},
+{
+"k": "ج",
+"t": "حديد و ألومنيوم."
+},
+{
+"k": "د",
+"t": "خارصين و رصاص."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/14.png",
+"figures": [
+"figs/ch/cations_detection/14.png"
+]
+},
+{
+"id": "CH-L06-0057",
+"question": "أُضيف 4 mol من محلول هيدروكسيد الصوديوم إلى 1 mol من كبريتات الألومنيوم. أى الأشكال البيانية الآتية تُعبر عن كتلة الراسب بمرور الزمن ؟",
+"explanation": "4 mol من $\\ce{NaOH}$ أقل من اللازم لترسيب كل الألومنيوم (يلزم 6 mol)فيزداد الراسب حتى يتم استهلاك $\\ce{NaOH}$ ثم يثبت دون أن يذوبالشكل (د)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الشكل (أ)"
+},
+{
+"k": "ب",
+"t": "الشكل (ب)"
+},
+{
+"k": "ج",
+"t": "الشكل (ج)"
+},
+{
+"k": "د",
+"t": "الشكل (د)"
+}
+],
+"answer": "د",
+"figure": "figs/ch/cations_detection/15.png",
+"figures": [
+"figs/ch/cations_detection/15.png"
+]
+},
+{
+"id": "CH-L06-0058",
+"question": "أُضيف 0.3 mol من محلول هيدروكسيد الصوديوم إلى 0.1 mol من هيدروكسيد الحديد $\\ce{(III)}$ ، أى مما يلى يُعبر عن كتلة هيدروكسيد الحديد $\\ce{(III)}$ ؟",
+"explanation": "$\\ce{Fe(OH)3}$ لا يتفاعل مع $\\ce{NaOH}$ ولا يذوب فيهفتبقى كتلته ثابتة مع الزمن",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الشكل (أ)"
+},
+{
+"k": "ب",
+"t": "الشكل (ب)"
+},
+{
+"k": "ج",
+"t": "الشكل (ج)"
+},
+{
+"k": "د",
+"t": "الشكل (د)"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/16.png",
+"figures": [
+"figs/ch/cations_detection/16.png"
+]
+},
+{
+"id": "CH-L06-0059",
+"question": "الكاتيونات التى تُكوِّن راسب أبيض مع أنيون الكبريتات، هى ..........",
+"explanation": "$\\ce{Ca^{2+}}$ و $\\ce{Ba^{2+}}$ يعطيان مع الكبريتات راسبين أبيضين $\\ce{(CaSO4}$ و $\\ce{BaSO4)}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Na^{+}}$ ، $\\ce{Ba^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ca^{2+}}$ ، $\\ce{NH4^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ca^{2+}}$ ، $\\ce{Ba^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Al^{3+}}$ ، $\\ce{Fe^{2+}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0060",
+"question": "كل أزواج الكاتيونات الآتية يمكن فصلها عن بعضهما باستخدام محلول كربونات الصوديوم، عدا ..........",
+"explanation": "$\\ce{Na2CO3}$ يرسّب كربونات $\\ce{Hg^{+}}$ و $\\ce{Mg^{2+}}$ و $\\ce{Cu^{2+}}$ ، ولا يرسّب كربونات $\\ce{NH4^{+}}$ و $\\ce{K^{+}}$ و $\\ce{Na^{+}}$ أما $\\ce{Ca^{2+}}$ و $\\ce{Pb^{2+}}$ فكلاهما يعطي راسب كربونات، فلا يمكن فصلهما",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Hg^{+}}$ ، $\\ce{NH4^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Mg^{2+}}$ ، $\\ce{K^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Na^{+}}$ ، $\\ce{Cu^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Ca^{2+}}$ ، $\\ce{Pb^{2+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0061",
+"question": "عند خلط محلول $\\ce{CaCl2}$ مع محلول $\\ce{Al2(SO4)3}$ ..........",
+"explanation": "$\\ce{CaCl2 + Al2(SO4)3 -> CaSO4 + AlCl3CaSO4}$ شحيح الذوبان فيترسب، و $\\ce{AlCl3}$ يذوب في الماء",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يترسب $\\ce{AlCl3}$"
+},
+{
+"k": "ب",
+"t": "يتكوَّن محلول $\\ce{CaSO4}$"
+},
+{
+"k": "ج",
+"t": "يترسب $\\ce{CaSO4}$ ، $\\ce{AlCl3}$"
+},
+{
+"k": "د",
+"t": "يتكوَّن محلول $\\ce{AlCl3}$ ويترسب $\\ce{CaSO4}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L06-0062",
+"question": "يتفاعل المحلول (X) مع المحلولين التاليين - كلٍ على حدى - مكوِّنًا راسب أبيض اللون :• محلول نترات الفضة.• محلول كبريتات الصوديوم. ما الاسم المحتمل للمحلول (X) ؟",
+"explanation": "المحلول (X) كلوريد لأنه يعطي $\\ce{AgCl}$ الأبيض مع $\\ce{AgNO3}$ ومع $\\ce{Na2SO4}$ يعطي راسب كبريتات أبيض، وهذا يتحقق مع $\\ce{Ca^{2+}}$ في $\\ce{CaCl2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كلوريد الألومنيوم."
+},
+{
+"k": "ب",
+"t": "كلوريد الصوديوم."
+},
+{
+"k": "ج",
+"t": "كلوريد الكالسيوم."
+},
+{
+"k": "د",
+"t": "كلوريد الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L06-0063",
+"question": "يمكن تمييز محلول يحتوى على أيونات $\\ce{Pb^{2+}}$ عن محلول يحتوى على أيونات $\\ce{Ca^{2+}}$ باستخدام ..........",
+"explanation": "$\\ce{KCl}$ يرسّب $\\ce{Pb^{2+}}$ على هيئة $\\ce{PbCl2}$ الأبيضأما $\\ce{Ca^{2+}}$ فلا يتكوّن معه راسب لأن $\\ce{CaCl2}$ يذوب في الماء",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حمض النيتريك المخفف."
+},
+{
+"k": "ب",
+"t": "محلول كلوريد البوتاسيوم."
+},
+{
+"k": "ج",
+"t": "محلول كبريتات الصوديوم."
+},
+{
+"k": "د",
+"t": "حمض الكبريتيك المخفف."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0064",
+"question": "إذا أُضيف حمض الكبريتيك المركز الساخن إلى الملح (X) فتكوَّن راسب أبيض اللون مع تصاعد أبخرة بنية حمراء. فإن الملح (X)، هو ..........",
+"explanation": "تصاعد الأبخرة البنية المحمرة $\\ce{(NO2)}$ مع $\\ce{H2SO4}$ المركز الساخن يدل على أنيون النتراتوالراسب الأبيض هو $\\ce{CaSO4}$ ، فالملح هو نترات الكالسيوم",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كربونات الكالسيوم."
+},
+{
+"k": "ب",
+"t": "نترات الكالسيوم."
+},
+{
+"k": "ج",
+"t": "كربونات الحديد $\\ce{(II)}$."
+},
+{
+"k": "د",
+"t": "نترات الحديد $\\ce{(III)}$."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0065",
+"question": "من المخطط التالى : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "$\\ce{CaCl2}$ مع $\\ce{H2SO4}$ (X) يعطي راسب $\\ce{CaSO4}$ الأبيض $\\ce{CaCl2}$ مع $\\ce{NaOH}$ (Y) يعطي $\\ce{Ca(OH)2}$ (Z) ، وهو ماء الجيرماء الجير مع $\\ce{CO2}$ يعطي راسب $\\ce{CaCO3}$ الأبيض",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "المادة (X) : $\\ce{H2SO4}$ ، المادة (Y) : $\\ce{Ca(OH)2}$ ، المادة (Z) : $\\ce{NaOH}$"
+},
+{
+"k": "ب",
+"t": "المادة (X) : $\\ce{CaCO3}$ ، المادة (Y) : $\\ce{NaOH}$ ، المادة (Z) : $\\ce{CaSO4}$"
+},
+{
+"k": "ج",
+"t": "المادة (X) : $\\ce{H2SO4}$ ، المادة (Y) : $\\ce{NaOH}$ ، المادة (Z) : $\\ce{Ca(OH)2}$"
+},
+{
+"k": "د",
+"t": "المادة (X) : $\\ce{CaSO4}$ ، المادة (Y) : $\\ce{Ca(OH)2}$ ، المادة (Z) : $\\ce{CaCO3}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/cations_detection/17.png"
+},
+{
+"id": "CH-L06-0066",
+"question": "محلول ملح (A)، أُضيف إليه محلول كربونات الأمونيوم فتكوَّن راسب أبيض اللون (B). ما أثر إضافة حمض $\\ce{HCl}$ المخفف إلى الراسب (B) ، وما اللون الذى تكونه كاتيونات الملح (A) بالكشف الجاف ؟",
+"explanation": "$\\ce{(NH4)2CO3}$ يرسّب كربونات الكاتيون (B) ، وهي تذوب في $\\ce{HCl}$ المخفف مع تصاعد $\\ce{CO2}$ الكاتيون الذي يعطي لونًا أحمر طوبى في لهب بنزن هو $\\ce{Ca^{2+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتصاعد غاز يُعكر ماء الجير الرائق ويُكوِّن الكاتيون لون أصفر ذهبى."
+},
+{
+"k": "ب",
+"t": "يذوب الراسب وتتلون المنطقة غير المضيئة من لهب بنزن بلون أحمر طوبى."
+},
+{
+"k": "ج",
+"t": "يتصاعد غاز ثانى أكسيد الكربون ويُكوِّن الكاتيون لون بنفسجى."
+},
+{
+"k": "د",
+"t": "لا يذوب الراسب وتتلون المنطقة غير المضيئة من لهب بنزن بلون أحمر طوبى."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0067",
+"question": "من الجدول التالى : أى أزواج كاتيونات العمود (A) يمكن فصل إحداهما عن الآخر فى محلولهما المائى، باستخدام الكواشف الموضحة بالعمود (B) ؟",
+"explanation": "(٢) $\\ce{HCl}$ المخفف يرسّب $\\ce{Ag^{+}}$ على هيئة $\\ce{AgCl}$ ولا يرسّب $\\ce{Cu^{2+}(}$ ٤) $\\ce{H2S}$ في وسط حمضي يرسّب $\\ce{Cu^{2+}}$ على هيئة $\\ce{CuS}$ ولا يرسّب $\\ce{Na^{+}(}$ ١) كلا الكاتيونين يترسب بالنشادر، و(٣) كلاهما لا يترسب بـ $\\ce{HCl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(١) ، (٢)"
+},
+{
+"k": "ب",
+"t": "(١) ، (٣)"
+},
+{
+"k": "ج",
+"t": "(٢) ، (٣)"
+},
+{
+"k": "د",
+"t": "(٢) ، (٤)"
+}
+],
+"answer": "د",
+"figure": "figs/ch/cations_detection/18.png",
+"figures": [
+"figs/ch/cations_detection/18.png"
+]
+},
+{
+"id": "CH-L06-0068",
+"question": "من المخطط التالى : أى مما يلى يُعد صحيحًا ؟",
+"explanation": "(C) محلول يحتوي على كبريتات، فمع $\\ce{Ca(NO3)2}$ يتكوّن راسب $\\ce{CaSO4}$ الأبيض (D)كاتيون (D) هو $\\ce{Ca^{2+}}$ ويكسب اللهب لونًا أحمر طوبى",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "المادتان (B) ، (C) تحتويان على كاتيونات ثلاثية التكافؤ."
+},
+{
+"k": "ب",
+"t": "كاتيون المادة (D) يكسب المنطقة غير المضيئة من لهب بنزن لون أحمر طوبى."
+},
+{
+"k": "ج",
+"t": "محلول المادة (B) يحتوى على أيونات $\\ce{Ag^{+}}$"
+},
+{
+"k": "د",
+"t": "المحلول (A) يستخدم فى ترسيب كاتيونات المجموعة التحليلية الأولى."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/cations_detection/19.png",
+"figures": [
+"figs/ch/cations_detection/19.png"
+]
+},
+{
+"id": "CH-L06-0069",
+"question": "عينة من أحد أملاح الكالسيوم تم اختبارها بشكل مستقل مع كل من أيونات الكلوريد وأيونات الكبريتات وكشف اللهب. أى مما يلى يوضح النتائج التى تم الحصول عليها فى الظروف المناسبة ؟",
+"explanation": "$\\ce{CaCl2}$ ذائب، فلا يتكوّن راسب مع أيونات الكلوريد $\\ce{CaSO4}$ شحيح الذوبان، فيتكوّن راسب مع أيونات الكبريتات $\\ce{Ca^{2+}}$ يعطي لونًا أحمر طوبى في كشف اللهب",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "مع أيونات الكلوريد : يتكوَّن راسب ؛ مع أيونات الكبريتات : لا يتكوَّن راسب ؛ مع كشف اللهب : يتكوَّن لون أخضر"
+},
+{
+"k": "ب",
+"t": "مع أيونات الكلوريد : لا يتكوَّن راسب ؛ مع أيونات الكبريتات : يتكوَّن راسب ؛ مع كشف اللهب : يتكوَّن لون أحمر طوبى"
+},
+{
+"k": "ج",
+"t": "مع أيونات الكلوريد : يتكوَّن راسب ؛ مع أيونات الكبريتات : لا يتكوَّن راسب ؛ مع كشف اللهب : يتكوَّن لون أحمر طوبى"
+},
+{
+"k": "د",
+"t": "مع أيونات الكلوريد : لا يتكوَّن راسب ؛ مع أيونات الكبريتات : يتكوَّن راسب ؛ مع كشف اللهب : يتكوَّن لون أخضر"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L06-0070",
+"question": "محلول يحتوى على الكاتيونات التالية :$\\ce{Fe^{2+}}$ ، $\\ce{Mn^{2+}}$ ، $\\ce{Ag^{+}}$ ، $\\ce{Hg^{+}}$ ، $\\ce{Ca^{2+}}$ تمت معالجته بحمض $\\ce{HCl}$ ، فأصبح المحلول يحتوى على أيونات ..........",
+"explanation": "$\\ce{HCl}$ يرسّب $\\ce{Ag^{+}}$ و $\\ce{Hg^{+}}$ على هيئة $\\ce{AgCl}$ و $\\ce{Hg2Cl2}$ تبقى $\\ce{Fe^{2+}}$ و $\\ce{Mn^{2+}}$ و $\\ce{Ca^{2+}}$ في المحلول",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+}
+]
+},
+"archive": {
+"lesson": "الكشف عن الكاتيونات",
+"file": "./questions/chem/cations_detection.json",
+"group": "بنك الدرس",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/cations-detection/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$ ، $\\ce{Hg^{+}}$ ، $\\ce{Ca^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Fe^{2+}}$ ، $\\ce{Ag^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Hg^{+}}$ ، $\\ce{Mn^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Fe^{2+}}$ ، $\\ce{Mn^{2+}}$ ، $\\ce{Ca^{2+}}$"
+}
+],
+"answer": "د"
+}
+]
+}

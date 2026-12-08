@@ -1,0 +1,212 @@
+{
+"lesson": "4-5",
+"title": "تطبيقات التحليل الكهربي",
+"chapter": 4,
+"archive_lesson_no": 16,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L16-0060",
+"question": "الشكل المقابل : يمثل خلية طلاء كهربى. فسر كيف يمكن التحكم فى سُمك طبقة طلاء الحلقة المعدنية فى ضوء قانون فاراداى الأول ، مع كتابة المعادلة الأيونية المعبرة عن تآكل قطب الفضة.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "كمية الفضة المترسبة على الكاثود (سُمك طبقة الطلاء) تتناسب طرديًا مع كمية الكهرباء المارة فى الإلكتروليت (محلول نترات الفضة). فبزيادة كمية الكهرباء المارة فى الإلكتروليت (بزيادة زمن التحليل الكهربى مع ثبات شدة التيار) يزداد سُمك طبقة الطلاء ، والعكس صحيح. المعادلة الأيونية لتآكل قطب الفضة : $\\ce{Ag(s) -> Ag^{+}(aq) + e^{-}}$",
+"figure": "figs/ch/electrolysis_applications/13.png",
+"figures": [
+"figs/ch/electrolysis_applications/13.png"
+]
+},
+{
+"id": "CH-L16-0061",
+"question": "يمكن طلاء الحديد كهربيًا بطبقة رقيقة من الكروم باستخدام محلول كبريتات الكروم $\\ce{(III)}$ كإلكتروليت ولوح من الخارصين كأنود :(١) اكتب المعادلة الأيونية المعبرة عن نصف تفاعل الكاثود.(٢) لماذا يلزم إضافة المزيد من كبريتات الكروم $\\ce{(III)}$ أثناء عملية الطلاء الكهربى هذه ، بينما لا يلزم إضافة المزيد من محلول كبريتات النحاس $\\ce{(II)}$ أثناء طلاء قطعة من الحديد باستخدام أنود من النحاس ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{Cr^{3+}(aq)}$ + 3e⁻ → Cr(s)\n(٢) لاستهلاك أيونات $\\ce{Cr^{3+}}$ فى الإلكتروليت أثناء طلاء الحديد بالكروم ، لأن أنود الخارصين لا يعوضها. بينما لا يستهلك الإلكتروليت $\\ce{CuSO4}$ فى طلاء الحديد بالنحاس ، لأن النقص الحادث فى أيونات $\\ce{Cu^{2+}}$ يُعوض بأيونات $\\ce{Cu^{2+}}$ الناتجة من أكسدة أنود النحاس."
+},
+{
+"id": "CH-L16-0062",
+"question": "الشكل المقابل يمثل خلية التحليل الكهربى لخام البوكسيت :(١) ما الذى يمثل مصهور الألومنيوم (X) أم (Y) ؟ ولماذا ؟(٢) ما رمز القطب الذى يلزم تغييره من وقت إلى آخر ؟ ولماذا ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (Y) ، لأن كثافة مصهور الألومنيوم أكبر من كثافة مصهور الإلكتروليت (مصهور البوكسيت فى الكريوليت) فيستقر أسفل الخلية.(٢) (Z) ، لأن أقطاب جرافيت الأنود تتآكل نتيجة تفاعلها مع الأكسجين المتصاعد من عملية الأكسدة مكونة غازى أول وثانى أكسيد الكربون.",
+"figure": "figs/ch/electrolysis_applications/14.png",
+"figures": [
+"figs/ch/electrolysis_applications/14.png"
+]
+},
+{
+"id": "CH-L16-0063",
+"question": "من شكل فن المقابل :(١) اكتب المعادلة المعبرة عن كل من :(أ) تفاعل الاختزال ①.(ب) تفاعل الاختزال ③.(٢) ما الغاز ② ؟ مع كتابة معادلة الحصول عليه من الانحلال الحرارى لأحد مركبات الحديد $\\ce{(II)}$.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (أ) تفاعل الاختزال ① : $\\ce{Fe2O3(s)}$ + $\\ce{3CO(g)}$ → $\\ce{2Fe(s)}$ + $\\ce{3CO2(g)}$ (عند درجة حرارة أعلى من 700°C)(ب) تفاعل الاختزال ③ : $\\ce{2Al^{3+}(l)}$ + 6e⁻ → $\\ce{2Al(l)}$\n(٢) الغاز ② هو ثانى أكسيد الكربون $\\ce{CO2}$ المعادلة : $\\ce{FeCO3(s)}$ → $\\ce{FeO(s)}$ + $\\ce{CO2(g)}$ (بالتسخين)",
+"figure": "figs/ch/electrolysis_applications/15.png",
+"figures": [
+"figs/ch/electrolysis_applications/15.png"
+]
+},
+{
+"id": "CH-L16-0064",
+"question": "الشكل البيانى المقابل يُعبر عن تجربتين للتحليل الكهربى لمحلول $\\ce{CuSO4}$ يحتوى على 0.64 g من أيونات $\\ce{Cu^{2+}}$ استخدم فى إحداهما قطبين من النحاس وفى الأخرى قطبين من الجرافيت ، حدد مع التفسير :(١) القطبان المستخدمان فى التجربة (1).(٢) القطبان المستخدمان فى التجربة (2).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) قطبا الجرافيت ، لأن كتلة النحاس المترسبة على الكاثود هى كتلة أيونات $\\ce{Cu^{2+}}$ الموجودة فى الإلكتروليت فقط (0.64 g) ثم تثبت الكتلة.(٢) قطبا النحاس ، لأن كتلة النحاس المترسبة على الكاثود تزيد عن 0.64 g بمرور الزمن ، حيث يعوض أنود النحاس أيونات $\\ce{Cu^{2+}}$ المستهلكة.",
+"figure": "figs/ch/electrolysis_applications/16.png",
+"figures": [
+"figs/ch/electrolysis_applications/16.png"
+]
+},
+{
+"id": "CH-L16-0065",
+"question": "فى إحدى الخلايا المستخدمة فى تنقية النحاس كهربيًا ، كانت الكتلة الابتدائية للأنود 7 g وللكاثود 15 g ولزم لأكسدة كل ذرات النحاس [Cu = 63.5] الموجودة فى عينة النحاس غير النقية المستخدمة كمية من الكهربية مقدارها 20000 C احسب :(١) كتلة الكاثود النهائية.(٢) النسبة المئوية للشوائب فى لوح النحاس غير النقى.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات التحليل الكهربي",
+"file": "./questions/chem/electrolysis_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/electrolysis-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) الكتلة المكافئة للنحاس = 63.5 ÷ 2 = 31.75 g كتلة النحاس المترسبة = (31.75 × 20000) ÷ 96500 = 6.58 g كتلة الكاثود النهائية = 15 + 6.58 = 21.58 g\n(٢) كتلة النحاس النقى فى الأنود = 6.58 g ، فتكون كتلة الشوائب = 7 − 6.58 = 0.42 g النسبة المئوية للشوائب = (0.42 ÷ 7) × 100 = 6 %"
+}
+]
+}

@@ -1,0 +1,239 @@
+{
+"lesson": "4-2",
+"title": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"chapter": 4,
+"archive_lesson_no": 13,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L13-0069",
+"question": "خلية الزئبق من الخلايا الأولية :(١) لماذا توصف خلية الزئبق بأنها خلية قلوية ؟(٢) لماذا يكون الخارصين المستخدم في أنود هذه الخلية على هيئة مسحوق ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) لأن الإلكتروليت المستخدم فيها $\\ce{(KOH)}$ قلوي.(٢) لزيادة مساحة سطحه المعرض للتفاعل وبالتالي زيادة معدل التفاعل الحادث."
+},
+{
+"id": "CH-L13-0070",
+"question": "من الشكل المقابل ، اكتب التفاعل الحادث عند :(١) القطب (X) عند تفريغ شحنة البطارية.(٢) القطب (Y) عند إعادة شحن البطارية.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) عند تفريغ شحنة البطارية يقوم القطب (X) بدور الكاثود :$\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) القطب (Y) في البطارية المشحونة يمثل قطب الرصاص الذي تحدث له عملية أكسدة ، وعند إعادة شحن البطارية تنعكس عملية الأكسدة إلى عملية اختزال :$\\ce{PbSO4(s) + 2 e^{-} -> Pb(s) + SO4^{2-}(aq)}$",
+"figure": "figs/ch/galvanic_applications/07.png",
+"figures": [
+"figs/ch/galvanic_applications/07.png"
+]
+},
+{
+"id": "CH-L13-0071",
+"question": "الشكل التالي يُعبر عن أحد التفاعلات الحادثة في مركم الرصاص :(١) اكتب المعادلة الرمزية المعبرة عن التفاعل الحادث.(٢) هل التفاعل الحادث يتم عند الكاثود أم الأنود ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$\n(٢) يتم عند الكاثود ، لأنه تفاعل اختزال يتم فيه اكتساب الإلكترونات.",
+"figure": "figs/ch/galvanic_applications/08.png",
+"figures": [
+"figs/ch/galvanic_applications/08.png"
+]
+},
+{
+"id": "CH-L13-0072",
+"question": "استخدم 75 mL من محلول هيدروكسيد الصوديوم تركيزه 0.2 M فى معايرة عينة حجمها 1.5 mL من إلكتروليت المركم الرصاصى المشحون :(١) احسب تركيز هذا الإلكتروليت.(٢) هل يكون تركيز الإلكتروليت أكبر فى المركم المشحون أم فى المركم غير المشحون ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{2NaOH}$ + $\\ce{H2SO4}$ → $\\ce{Na2SO4}$ + 2H₂O(M_b × V_b) ÷ n_b = (M_a × V_a) ÷ n_a(0.2 × 75) ÷ 2 = (M_a × 1.5) ÷ 1 تركيز الإلكتروليت M_a = (0.2 × 75) ÷ (1.5 × 2) = 5 M\n(٢) يكون تركيز الإلكتروليت أكبر في المركم المشحون ، لأن طول مدة استعمال البطارية يؤدي إلى تخفيف الإلكتروليت بالماء الناتج من تفاعلات التفريغ."
+},
+{
+"id": "CH-L13-0073",
+"question": "وضح مع كتابة معادلة التفاعل الحادث نوع الأيونات التى يتم :(١) إنتاجها عند الكاثود فى خلية الوقود.(٢) استهلاكها عند الكاثود فى مركم الرصاص.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{O2(g)}$ + 2H₂O(v) + 4e⁻ → $\\ce{4OH^{-}(aq)}$ يتم إنتاج أيونات الهيدروكسيد السالبة عند الكاثود.(٢) $\\ce{PbO2(s)}$ + $\\ce{4H^{+}(aq)}$ + $\\ce{SO4^{2-}(aq)}$ + 2e⁻ → $\\ce{PbSO4(s)}$ + $\\ce{2H2O(l)}$ يتم استهلاك أيونات الهيدروجين الموجبة وأيونات $\\ce{SO4^{2-}}$ عند الكاثود."
+},
+{
+"id": "CH-L13-0074",
+"question": "تنتقل أيونات الليثيوم عبر المحلول الإلكتروليتى لبطارية أيون الليثيوم باتجاه القطب الموجب فى الحالة (X) ، وينعكس مسارها فى الحالة (Y) :(١) اكتب المعادلة الرمزية المعبرة عن التفاعل الحادث فى الحالة (X).(٢) هل الحالة (Y) تمثل عملية شحن أم تفريغ ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$\n(٢) عملية شحن ، لأن حركة $\\ce{Li^{+}}$ باتجاه المهبط الكاثود (–) تعني حدوث تفاعل أكسدة واختزال غير تلقائي."
+},
+{
+"id": "CH-L13-0075",
+"question": "الشكل المقابل يوضح تركيب بطارية أيون الليثيوم :(١) هل الجهاز (X) يمثل جهاز موبايل أم مصدر للتيار الكهربى ؟ مع التفسير.(٢) اكتب معادلة التفاعل الحادث فى هذه الحالة.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+}
+]
+},
+"archive": {
+"lesson": "تطبيقات الخلايا الجلفانية وإنتاج الطاقة الكهربية",
+"file": "./questions/chem/galvanic_applications_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-applications/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) الجهاز (X) يمثل موبايل ، لأن أيونات $\\ce{Li^{+}}$ تنتقل من قطب $\\ce{LiC6}$ باتجاه قطب $\\ce{LiCoO2}$ عند تفريغ البطارية.(٢) $\\ce{LiC6(s)}$ + $\\ce{CoO2(s)}$ → $\\ce{C6(s)}$ + $\\ce{LiCoO2(s)}$",
+"figure": "figs/ch/galvanic_applications/09.png",
+"figures": [
+"figs/ch/galvanic_applications/09.png"
+]
+}
+]
+}

@@ -1,0 +1,231 @@
+{
+"lesson": "2-3",
+"title": "التحليل الكيميائي الكمي",
+"chapter": 2,
+"archive_lesson_no": 7,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L07-0140",
+"question": "يتفاعل المول من محلول هيدروكسيد الصوديوم تمامًا مع مول من الحمض (X) ، ويلزم 25 mL من الحمض (X) للتفاعل تمامًا مع 20 mL من محلول هيدروكسيد الصوديوم تركيزه 0.1 M احسب تركيز الحمض (X) المستخدم.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "∵ na = nb∴ Ma Va = Mb Vb∴ Ma × 0.025 = 0.1 × 0.02Ma = (0.1 × 0.02) / 0.025 = 0.08 M طريقة حل أخرى : عدد مولات الحمض = عدد مولات $\\ce{NaOH}$ = 0.02 × 0.1 = 0.002 mol تركيز الحمض = عدد المولات / حجم المحلول = 0.002 / 0.025 = 0.08 M"
+},
+{
+"id": "CH-L07-0141",
+"question": "يتفاعل 20.2 mL من محلول $\\ce{NaOH}$ تركيزه 0.1 M تمامًا مع 20.2 mL من حمض ثنائى القاعدية. احسب تركيز الحمض المستخدم.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "∵ الحمض ثنائى القاعدية.∴ كل 1 mol من الحمض يتعادل مع 2 mol من NaOHMa Va / na = Mb Vb / nbMa = (0.1 × 20.2 × 1) / (2 × 20.2) = 0.05 M"
+},
+{
+"id": "CH-L07-0142",
+"question": "محلول يحتوى اللتر منه على 12.6 g من الحمض H₃XO₃ ويتفاعل 25 mL من هذا الحمض مع 25 mL من محلول $\\ce{NaOH}$ تركيزه 0.1 M تبعًا للمعادلة :H₃XO₃ + $\\ce{NaOH}$ → NaH₂XO₃ + $\\ce{H2O[H}$ = 1 , O = 16]احسب الكتلة الذرية الجرامية للعنصر (X).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "عدد مولات $\\ce{NaOH}$ = 0.025 × 0.1 = $2.5×10^{-3}$ mol∵ يتضح من معادلة التفاعل أن 1 mol من $\\ce{NaOH}$ يتفاعل مع 1 mol من الحمض∴ عدد مولات الحمض المتفاعلة = $2.5×10^{-3}$ mol0.025 L من الحمض يحتوى على $2.5×10^{-3}$ mol1 L من الحمض يحتوى على ؟ mol عدد مولات الحمض فى لتر منه = ($2.5×10^{-3}$) / 0.025 = 0.1 mol الكتلة المولية للحمض = 12.6 / 0.1 = 126 g/mol(1 × 3) + X + (16 × 3) = 126 g∴ الكتلة الذرية الجرامية للعنصر X = 75 g/mol"
+},
+{
+"id": "CH-L07-0143",
+"question": "المخطط التالى يوضح نتائج تفكك المركب (1) غير الثابت : اكتب المعادلة الرمزية الموزونة الدالة على تفاعل كل من :(١) الغاز (2) مع الأكسجين.(٢) السائل (3) المركز الساخن مع النحاس.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) المركب (1) : حمض النيتروز ؛ (2) : أكسيد النيتريك ؛ (3) : حمض النيتريك.$\\ce{2NO(g)}$ + $\\ce{O2(g)}$ → $\\ce{2NO2(g)}$\n(٢) Cu(s) + $\\ce{4HNO3(l)}$ → $\\ce{Cu(NO3)2(aq)}$ + $\\ce{2H2O(l)}$ + 2NO₂(g)(التفاعل بالتسخين مع حمض النيتريك المركز)",
+"figure": "figs/ch/quantitative_analysis/03.png",
+"figures": [
+"figs/ch/quantitative_analysis/03.png"
+]
+},
+{
+"id": "CH-L07-0144",
+"question": "احسب كتلة المادة الصلبة المتبقية بعد التسخين الشديد لعينة كتلتها 5 g من المركب $\\ce{Na2B4O7.10H2O}$ بعد تبخر كل ماء التهدرت.$\\ce{[Na2B4O7}$ = 201.2 g/mol , $\\ce{H2O}$ = 18 g/mol]",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "$\\ce{Na2B4O7.10H2O}$ → $\\ce{Na2B4O7}$ + $\\ce{10H2O201.2}$ + (10 × 18) = 381.2 g كتلة المادة المتبقية بعد التسخين = (5 × 201.2) / 381.2 = 2.64 g"
+},
+{
+"id": "CH-L07-0145",
+"question": "تنحل عينة غير نقية من فوق أكسيد الهيدروجين كتلتها 5 g فى وجود $\\ce{MnO2}$ مكوِّنًا 1.12 L من غاز الأكسجين (at STP) ، تبعًا للمعادلة :$\\ce{2H2O2(aq)}$ → $\\ce{2H2O(l)}$ + O₂(g)[H = 1 , O = 16]احسب النسبة المئوية لنقاء فوق أكسيد الهيدروجين فى العينة.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "$\\ce{2H2O2}$ → $\\ce{O22}$ (2 + 2 × 16) = 68 g ينتج 22.4 L ؟ g ينتج 1.12 L كتلة $\\ce{H2O2}$ المنحلة = (68 × 1.12) / 22.4 = 3.4 g النسبة المئوية لنقاء فوق أكسيد الهيدروجين = 100% × 3.4 / 5 = 68%"
+},
+{
+"id": "CH-L07-0146",
+"question": "احسب كتلة الراسب المتكوِّن من إضافة 10 mL من محلول هيدروكسيد الصوديوم تركيزه 0.25 mol/L إلى وفرة من محلول نترات الألومنيوم.[Al = 27 , O = 16 , H = 1]",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+}
+]
+},
+"archive": {
+"lesson": "التحليل الكيميائي الكمي",
+"file": "./questions/chem/quantitative_analysis_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-analysis/quantitative-analysis/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "$\\ce{3 NaOH(aq) + Al(NO3)3(aq) -> 3 NaNO3(aq) + Al(OH)3(s)}$ عدد مولات $\\ce{NaOH}$ = 0.01 × 0.25 = $2.5×10^{-3}$ mol3 mol $\\ce{NaOH}$ تعطى $\\ce{Al(OH)3}$ كتلته 27 + (3 × 16) + 3 = 78 g$2.5×10^{-3}$ mol تعطى ؟ g∴ كتلة الراسب المتكوِّن = ($2.5×10^{-3}$ × 78) / 3 = 0.065 g"
+}
+]
+}

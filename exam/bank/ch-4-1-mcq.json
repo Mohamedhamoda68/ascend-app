@@ -1,0 +1,3519 @@
+{
+"lesson": "4-1",
+"title": "الخلايا الجلفانية",
+"chapter": 4,
+"archive_lesson_no": 12,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L12-0001",
+"question": "من التفاعلات المقابلة :(1) $\\ce{BaCl2(aq)}$ + $\\ce{H2SO4(aq)}$ → $\\ce{BaSO4(s)}$ + $\\ce{2HCl(aq)}$\n(2) $\\ce{2H2O2(aq)}$ → $\\ce{2H2O(l)}$ + $\\ce{O2(g)}$\n(3) $\\ce{NaOH(aq)}$ + $\\ce{HCl(aq)}$ → $\\ce{NaCl(aq)}$ + $\\ce{H2O(l)}$\n(4) $\\ce{Fe2O3(s)}$ + $\\ce{2Al(s)}$ → $\\ce{Al2O3(s)}$ + $\\ce{2Fe(s)}$\nأي مما يلي يعبر عن تفاعلي أكسدة واختزال ؟",
+"explanation": "تفاعل الأكسدة والاختزال يتغير فيه عدد تأكسد عنصرين.(2) الأكسجين في $\\ce{H2O2}$ يتحول من -1 إلى -2 و 0.(4) Al يتأكسد و Fe يختزل.(1) ، (3) تفاعلات ترسيب وتعادل بدون تغير في أعداد التأكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) ، (2)."
+},
+{
+"k": "ب",
+"t": "(2) ، (3)."
+},
+{
+"k": "ج",
+"t": "(1) ، (4)."
+},
+{
+"k": "د",
+"t": "(2) ، (4)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0002",
+"question": "أي المعادلات التالية تعبر عن تفاعل أكسدة واختزال ؟",
+"explanation": "Mg يتأكسد من 0 إلى +2 و $\\ce{H^{+}}$ يختزل إلى $\\ce{H2}$. باقي المعادلات ترسيب أو اتحاد أو تعادل بدون تغير في أعداد التأكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Pb^{2+}(aq) + 2 Cl^{-}(aq) -> PbCl2(s)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CaO(s) + CO2(g) -> CaCO3(s)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mg(s) + 2 HCl(aq) -> MgCl2(aq) + H2(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0003",
+"question": "أي من معادلات الأكسدة والاختزال التالية تعتبر موزونة ؟",
+"explanation": "المعادلة الموزونة تتساوى فيها الذرات والشحنات.$\\ce{Pb + 2 H^{+} -> Pb^{2+} + H2}$ : الشحنة +2 على الجانبين.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cr(s) + 3 Fe^{2+}(aq) -> 2 Cr^{3+}(aq) + Fe(s)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Pb(s) + 2 H^{+}(aq) -> Pb^{2+}(aq) + H2(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Pb(s) + Ag^{+}(aq) -> Pb^{2+}(aq) + Ag(s)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Zn(s) + Br2(aq) -> Zn^{2+}(aq) + Br^{-}(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0004",
+"question": "في التفاعل : $\\ce{Mg(s) + Cl2(g) -> MgCl2(s)}$ نصف تفاعل الأكسدة الصحيح هو ..........",
+"explanation": "الأكسدة فقد إلكترونات.$\\ce{Mg -> Mg^{2+} + 2 e^{-}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Mg + 2 e^{-} -> Mg^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cl2 + 2 e^{-} -> 2 Cl^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mg -> Mg^{2+} + 2 e^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cl2 -> 2 Cl^{-} + 2 e^{-}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0005",
+"question": "تحدث عمليتي (أكسدة - اختزال) عند إضافة محلول كبريتات الحديد $\\ce{(II)}$ إلى ..........",
+"explanation": "$\\ce{Fe^{2+}}$ يتأكسد إلى $\\ce{Fe^{3+}}$ بمحلول $\\ce{KMnO4}$ المحمض.$\\ce{Mn^{7+}}$ يختزل إلى $\\ce{Mn^{2+}}$ فتحدث أكسدة واختزال.(ملحوظة : محلول $\\ce{AgNO3}$ يمكنه أيضًا أكسدة $\\ce{Fe^{2+}}$ ، والمفتاح (ب).)",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "محلول هيدروكسيد الصوديوم."
+},
+{
+"k": "ب",
+"t": "محلول محمض من برمنجنات البوتاسيوم."
+},
+{
+"k": "ج",
+"t": "محلول نترات الفضة."
+},
+{
+"k": "د",
+"t": "محلول النشادر."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0006",
+"question": "في تفاعل الأكسدة والاختزال : $\\ce{Al + MnO4^{-} + 2 H2O -> Al(OH)4^{-} + MnO2}$ تحدث عملية أكسدة لمادة ..........",
+"explanation": "Al يتحول إلى $\\ce{Al(OH)4^{-}}$ فيزداد عدد تأكسده من 0 إلى $\\ce{+3.Al}$ هو الذي يتأكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Al"
+},
+{
+"k": "ب",
+"t": "$\\ce{MnO4^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Al(OH)4^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{MnO2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0007",
+"question": "في التفاعل : $\\ce{Pb(s) + Cu^{2+}(aq) -> Pb^{2+}(aq) + Cu(s)}$ العامل المختزل هو ..........",
+"explanation": "Pb يفقد إلكترونات ويتأكسد. المادة التي تتأكسد هي العامل المختزل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Pb^{2+}(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cu^{2+}(aq)}$"
+},
+{
+"k": "ج",
+"t": "Pb(s)"
+},
+{
+"k": "د",
+"t": "Cu(s)"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0008",
+"question": "في التفاعل : $\\ce{2 Cs(s) + Cl2(g) -> 2 CsCl(s)}$ أي مما يلي يوضح دور $\\ce{Cl2}$ في هذا التفاعل ؟",
+"explanation": "$\\ce{Cl2}$ يكتسب إلكترونات ويتحول إلى $\\ce{Cl^{-}}$. المادة التي تختزل هي العامل المؤكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "عامل مختزل."
+},
+{
+"k": "ب",
+"t": "عامل مؤكسد."
+},
+{
+"k": "ج",
+"t": "مانح للإلكترونات."
+},
+{
+"k": "د",
+"t": "عامل حفاز."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0009",
+"question": "أي المعادلات الآتية تُعبر عن عملية اختزال لتكوين أيون مستقر ؟",
+"explanation": "الاختزال اكتساب إلكترونات.$\\ce{Mn^{3+} + e^{-} -> Mn^{2+}}$ ينتج $\\ce{Mn^{2+}}$ ، وهو أيون مستقر لأن تركيبه (3d⁵) نصف ممتلئ.$\\ce{Ti^{4+}}$ أكثر استقرارًا من $\\ce{Ti^{3+}}$ فلا يكون هذا الاختزال لتكوين أيون مستقر.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cr^{2+} -> Cr^{3+} + e^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{V^{2+} -> V^{3+} + e^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mn^{3+} + e^{-} -> Mn^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Ti^{4+} + e^{-} -> Ti^{3+}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0010",
+"question": "يمكن أن يتغير عدد تأكسد العامل المختزل من ..........",
+"explanation": "العامل المختزل يتأكسد فيزداد عدد تأكسده. الزيادة الوحيدة هي -2 → -1",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "-1 → -3"
+},
+{
+"k": "ب",
+"t": "-2 → -1"
+},
+{
+"k": "ج",
+"t": "3 → -1"
+},
+{
+"k": "د",
+"t": "4 → -3"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0011",
+"question": "المعادلة التالية تُعبر عن تفاعل أكسدة واختزال : $\\ce{Mn^{2+}}$ + $\\ce{IO3^{-}}$ + $\\ce{H2O}$ → $\\ce{MnO4^{-}}$ + ½$\\ce{I2}$ + $\\ce{2H^{+}}$ يكون العامل المختزل فيها هو ..........",
+"explanation": "$\\ce{Mn^{2+}}$ يتحول إلى $\\ce{MnO4^{-}}$ فيزداد عدد تأكسد Mn من +2 إلى $\\ce{+7.Mn^{2+}}$ يتأكسد فهو العامل المختزل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{I2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{IO3^{-}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{H2O}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Mn^{2+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0012",
+"question": "من المعادلة الأيونية : xFe²⁺(aq) + $\\ce{Cr2O7^{2-}(aq)}$ + $\\ce{14H^{+}(aq)}$ → xFe³⁺(aq) + $\\ce{2Cr^{3+}(aq)}$ + $\\ce{7H2O(l)}$\nما قيمة المعامل (x) ؟",
+"explanation": "$\\ce{Cr2O7^{2-}}$ يكتسب 6 إلكترونات (Cr من +6 إلى +3 لكل ذرة). كل $\\ce{Fe^{2+}}$ يفقد إلكترونًا واحدًا.x = 6",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "6"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "2"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0013",
+"question": "ما عدد مولات الإلكترونات اللازمة لزوال لون 1 mol من أيون البرمنجنات في وسط حامضي ؟",
+"explanation": "$\\ce{MnO4^{-}}$ يختزل في وسط حامضي إلى $\\ce{Mn^{2+}.Mn^{7+} + 5 e^{-} -> Mn^{2+}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "5"
+},
+{
+"k": "ب",
+"t": "4"
+},
+{
+"k": "ج",
+"t": "3"
+},
+{
+"k": "د",
+"t": "2"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0014",
+"question": "أي مما يلي يُعبر عن التغير الحادث في عدد تأكسد كل من اليود والكبريت في تفاعل يوديد الهيدروجين مع حمض الكبريتيك المركز ؟",
+"explanation": "في $\\ce{HI}$ : عدد تأكسد اليود -1 ويصبح 0 في $\\ce{I2}$. في $\\ce{H2SO4}$ : عدد تأكسد S هو +6 ويصبح +4 في $\\ce{SO2}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "اليود : -1 → 0 ، الكبريت : +6 → +2"
+},
+{
+"k": "ب",
+"t": "اليود : +1 → 0 ، الكبريت : -6 → -2"
+},
+{
+"k": "ج",
+"t": "اليود : +1 → 0 ، الكبريت : -6 → +4"
+},
+{
+"k": "د",
+"t": "اليود : -1 → 0 ، الكبريت : +6 → +4"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0015",
+"question": "إمرار غاز $\\ce{CO2}$ على فحم ساخن ينتج عنه المركب (X). أي التفاعلات الآتية لا يمكن حدوثه ؟",
+"explanation": "$\\ce{CO2 + C -> 2 CO}$ ، فالمركب (X) هو $\\ce{CO.CO}$ عامل مختزل فلا يمكنه أكسدة $\\ce{SO3^{2-}}$ إلى $\\ce{SO4^{2-}.(}$ د) تفاعل أكسدة لا يحدث بوجود $\\ce{CO}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "X + A₂(SO₄)₃ → ASO₄ + Y"
+},
+{
+"k": "ب",
+"t": "X + ZO₄⁻ → ZO₂ + Y"
+},
+{
+"k": "ج",
+"t": "X + A(NO₃)₃ → A(NO₃)₂ + Y"
+},
+{
+"k": "د",
+"t": "X + ZSO₃ → ZSO₄ + Y"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0016",
+"question": "عند وضع ساق خارصين في محلول كبريتات النحاس $\\ce{(II)}$. أي العلاقات الآتية تُعبر عن $\\ce{[Zn^{2+}]}$ بمرور الزمن ؟",
+"explanation": "$\\ce{Zn + Cu^{2+} -> Zn^{2+} + Cu[Zn^{2+}]}$ يبدأ من الصفر ويزداد بمرور الزمن. يثبت عندما تنتهي أيونات $\\ce{Cu^{2+}}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/galvanic_cells/01.png",
+"figures": [
+"figs/ch/galvanic_cells/01.png"
+]
+},
+{
+"id": "CH-L12-0017",
+"question": "وضع ساق من السكانديوم في محلول كلوريد الحديد $\\ce{(III)}$. أي مما يلي يُعد غير صحيحًا ؟",
+"explanation": "Sc + $\\ce{Fe^{3+}}$ → $\\ce{Sc^{3+}}$ + Fe (عدد مولات المادة المستهلكة = عدد مولات المادة المترسبة). كتلة Sc المستهلكة (45 g/mol) أقل من كتلة Fe المترسبة (56 g/mol). فالعبارة (ج) غير صحيحة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تحدث عمليتي أكسدة واختزال."
+},
+{
+"k": "ب",
+"t": "يقل $\\ce{[Fe^{3+}]}$ ولا يتغير $\\ce{[Cl^{-}]}$."
+},
+{
+"k": "ج",
+"t": "كتلة المادة المستهلكة أكبر من كتلة المادة المترسبة."
+},
+{
+"k": "د",
+"t": "عدد مولات المادة المترسبة = عدد مولات المادة المستهلكة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0018",
+"question": "كل مما يحدث عند وضع قطعة من الخارصين في محلول كبريتات النحاس $\\ce{(II)}$ ، عدا ..........",
+"explanation": "$\\ce{Zn + Cu^{2+} -> Zn^{2+} + Cu}$ الخارصين يتغطى بالنحاس وتقل كتلته ويقل لون المحلول الأزرق. لا تتولد طاقة كهربية إلا في خلية جلفانية لها دائرة خارجية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تتغطى قطعة الخارصين بطبقة من النحاس."
+},
+{
+"k": "ب",
+"t": "تقل كتلة الخارصين."
+},
+{
+"k": "ج",
+"t": "يمكن الحصول على طاقة كهربية."
+},
+{
+"k": "د",
+"t": "تقل درجة لون المحلول."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0019",
+"question": "يُعبر عن التفاعل الحادث في خلية جلفانية بالمعادلة الأيونية : $\\ce{Co^{2+}(aq) + Fe(s) -> Co(s) + Fe^{2+}(aq)}$ أي مما يأتي يُعبر عن التفاعل الحادث ؟",
+"explanation": "Fe يفقد إلكترونات (يتأكسد) و $\\ce{Co^{2+}}$ يكتسبها (يختزل).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تتأكسد أيونات الكوبلت."
+},
+{
+"k": "ب",
+"t": "تختزل أيونات الكوبلت نتيجة فقد الإلكترونات."
+},
+{
+"k": "ج",
+"t": "تتأكسد ذرات الحديد."
+},
+{
+"k": "د",
+"t": "تختزل ذرات الحديد باكتساب الإلكترونات."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0020",
+"question": "تفاعل الأكسدة والاختزال التالي يحدث في أحد الخلايا الجلفانية : $\\ce{2 Au^{3+} + 3 Cu -> 3 Cu^{2+} + 2 Au}$ ما الذي يحدث عند كاثود هذه الخلية ؟",
+"explanation": "الكاثود هو القطب الذي يحدث عنده اختزال.$\\ce{Au^{3+} + 3 e^{-} -> Au}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تفقد ذرات الذهب إلكترونات."
+},
+{
+"k": "ب",
+"t": "تكتسب أيونات الذهب إلكترونات."
+},
+{
+"k": "ج",
+"t": "تفقد ذرات النحاس إلكترونات."
+},
+{
+"k": "د",
+"t": "تكتسب أيونات النحاس إلكترونات."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0021",
+"question": "الاختزال في الخلية الجلفانية يحدث لـ ..........",
+"explanation": "الاختزال يحدث عند الكاثود. تكتسب كاتيونات إلكتروليت الكاثود الإلكترونات.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "ساق الأنود."
+},
+{
+"k": "ب",
+"t": "ساق الكاثود."
+},
+{
+"k": "ج",
+"t": "كاتيونات إلكتروليت الأنود."
+},
+{
+"k": "د",
+"t": "كاتيونات إلكتروليت الكاثود."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0022",
+"question": "الشكل المقابل : يُعبر عن خلية جلفانية. أي مما يلي يُعبر عن تفاعل الأنود في هذه الخلية ؟",
+"explanation": "الأنود هو القطب الأنشط الذي يتأكسد.Mg أنشط من Cu فهو الأنود.$\\ce{Mg -> Mg^{2+} + 2 e^{-}}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cu -> Cu^{2+} + 2 e^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cu^{2+} + 2 e^{-} -> Cu}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mg -> Mg^{2+} + 2 e^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Mg^{2+} + 2 e^{-} -> Mg}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/02.png",
+"figures": [
+"figs/ch/galvanic_cells/02.png"
+]
+},
+{
+"id": "CH-L12-0023",
+"question": "عند تشغيل خلية دانيال ، تنتقل الأيونات بين نصفي الخلية ، عن طريق ..........",
+"explanation": "تنتقل الأيونات بين نصفي الخلية عبر القنطرة الملحية. الإلكترونات تنتقل في الدائرة الخارجية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الأنود."
+},
+{
+"k": "ب",
+"t": "الكاثود."
+},
+{
+"k": "ج",
+"t": "القنطرة الملحية."
+},
+{
+"k": "د",
+"t": "الدائرة الخارجية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0024",
+"question": "التفاعل المقابل يحدث في خلية جلفانية : $\\ce{Zn + Fe^{2+} -> Zn^{2+} + Fe}$ أي مما يُعد صحيحًا ؟",
+"explanation": "$\\ce{Fe^{2+}}$ يختزل إلى Fe فيكون قطب الحديد هو الكاثود.Zn يتأكسد فهو الأنود.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الخارصين هو الكاثود."
+},
+{
+"k": "ب",
+"t": "الحديد هو الكاثود."
+},
+{
+"k": "ج",
+"t": "الاختزال يحدث عند قطب الخارصين."
+},
+{
+"k": "د",
+"t": "الأكسدة تحدث عند قطب الحديد."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0025",
+"question": "أي مما يلي يُعبر عن تفاعل نصف خلية ؟",
+"explanation": "نصف التفاعل يوزن بالذرات والشحنات.$\\ce{IO3^{-}}$ + $\\ce{6H^{+}}$ + 5e⁻ → ½$\\ce{I2}$ + $\\ce{3H2O}$ الشحنة صفر على الجانبين.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{IO3^{-} + 6 H^{+} + 5 e^{-} -> I2 + 3 H2O}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{IO3^{-}}$ + $\\ce{6H^{+}}$ + 4e⁻ → ½$\\ce{I2}$ + $\\ce{3H2O}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{IO3^{-}}$ + $\\ce{6H^{+}}$ → ½$\\ce{I2}$ + $\\ce{3H2O}$ + 5e⁻"
+},
+{
+"k": "د",
+"t": "$\\ce{IO3^{-}}$ + $\\ce{6H^{+}}$ + 5e⁻ → ½$\\ce{I2}$ + $\\ce{3H2O}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0026",
+"question": "خلية جلفانية مكونة من قطب Zn مغموس في محلول من أيونات $\\ce{Zn^{2+}(aq)}$ تركيزه 0.1 M ، وقطب Cu مغموس في محلول من أيونات $\\ce{Cu^{2+}(aq)}$ تركيزه 0.1 M أي الأشكال البيانية التالية يُعبر عن تركيز أيونات كل من $\\ce{Zn^{2+}(aq)}$ ، $\\ce{Cu^{2+}(aq)}$ في إلكتروليت نصف كل خلية بمرور الزمن ؟",
+"explanation": "Zn أنود يتأكسد فيزداد $\\ce{[Zn^{2+}].Cu^{2+}}$ يختزل عند الكاثود فيقل $\\ce{[Cu^{2+}]}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/galvanic_cells/03.png",
+"figures": [
+"figs/ch/galvanic_cells/03.png"
+]
+},
+{
+"id": "CH-L12-0027",
+"question": "الشكل المقابل : يُعبر عن خلية جلفانية. ماذا يحدث عند تشغيل هذه الخلية ؟",
+"explanation": "Zn أنشط من Cu فهو الأنود، و Cu هو الكاثود.$\\ce{Cu^{2+} + 2 e^{-} -> Cu}$ فتزداد كتلة قطب النحاس. تنتقل الكاتيونات نحو الكاثود (النحاس).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تنتقل أيونات النحاس باتجاه القنطرة الملحية."
+},
+{
+"k": "ب",
+"t": "تنتقل الكاتيونات باتجاه قطب الخارصين."
+},
+{
+"k": "ج",
+"t": "تزداد كتلة قطب النحاس."
+},
+{
+"k": "د",
+"t": "تزداد كتلة قطب الخارصين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/04.png",
+"figures": [
+"figs/ch/galvanic_cells/04.png"
+]
+},
+{
+"id": "CH-L12-0028",
+"question": "الشكل المقابل : يُعبر عن خلية كهربية تتكون من قطبي الحديد والنحاس. أي مما يلي يُعد صحيحًا ؟",
+"explanation": "الإلكترونات تغادر القطب (1) فهو الأنود (Fe). الأنيونات تتجه إلى الأنود (2) والكاتيونات $\\ce{K^{+}}$ إلى الكاثود (3).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Fe : (1) ، $\\ce{K^{+}}$ : (2)"
+},
+{
+"k": "ب",
+"t": "Cu : (1) ، $\\ce{NO3^{-}}$ : (2)"
+},
+{
+"k": "ج",
+"t": "Cu : (1) ، $\\ce{K^{+}}$ : (3)"
+},
+{
+"k": "د",
+"t": "Fe : (1) ، $\\ce{K^{+}}$ : (3)"
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_cells/05.png",
+"figures": [
+"figs/ch/galvanic_cells/05.png"
+]
+},
+{
+"id": "CH-L12-0029",
+"question": "الشكل المقابل : يُعبر عن أحد الخلايا الجلفانية. أي مما يُعد صحيحًا ؟",
+"explanation": "الإلكترونات تغادر القطب الأيسر فهو الأنود.(1) كاتيون الأنود $\\ce{(Zn^{2+})}$ و (2) الأنيون $\\ce{SO4^{2-}}$ يتجه إلى الأنود.(3) كاتيون القنطرة $\\ce{K^{+}}$ يتجه إلى الكاثود.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Zn^{2+}}$ : (1) ، $\\ce{SO4^{2-}}$ : (2) ، $\\ce{Ba^{2+}}$ : (3)"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ba^{2+}}$ : (1) ، $\\ce{SO4^{2-}}$ : (2) ، $\\ce{Cu^{2+}}$ : (3)"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cu^{2+}}$ : (1) ، $\\ce{Cl^{-}}$ : (2) ، $\\ce{Pb^{2+}}$ : (3)"
+},
+{
+"k": "د",
+"t": "$\\ce{Zn^{2+}}$ : (1) ، $\\ce{SO4^{2-}}$ : (2) ، $\\ce{K^{+}}$ : (3)"
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_cells/06.png",
+"figures": [
+"figs/ch/galvanic_cells/06.png"
+]
+},
+{
+"id": "CH-L12-0030",
+"question": "بعد تشغيل الخلية الجلفانية الموضحة بالشكل المقابل عدة ساعات ، لوحظ أن :• درجة لون المحلول A²⁺ تقل.• درجة لون المحلول $\\ce{B^{2+}}$ تزداد. أي مما يلي يُعبر عن هذه الخلية ؟",
+"explanation": "لون A²⁺ يقل : A²⁺ يختزل فالقطب (A) كاثود. لون $\\ce{B^{2+}}$ يزداد : B يتأكسد فهو الأنود. الأنيونات تتجه إلى نصف الأنود (B).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تنتقل الإلكترونات من القطب (A) إلى القطب (B)."
+},
+{
+"k": "ب",
+"t": "كتلة القطب (B) ازدادت بعد ساعات من تشغيل الخلية."
+},
+{
+"k": "ج",
+"t": "أنيونات القنطرة الملحية تنتقل إلى نصف الخلية (B)."
+},
+{
+"k": "د",
+"t": "القطب (A) يمثل العامل المختزل."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/07.png",
+"figures": [
+"figs/ch/galvanic_cells/07.png"
+]
+},
+{
+"id": "CH-L12-0031",
+"question": "في الخلية الجلفانية المقابلة. أي مما يأتي يُعد صحيحًا ؟",
+"explanation": "الأنيونات تتجه إلى الأنود والكاتيونات إلى الكاثود.(A) هو الأنود فتتأكسد ذراته وتقل كتلته.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تقل كتلة (A)."
+},
+{
+"k": "ب",
+"t": "تنتقل الإلكترونات من (B) إلى (A)."
+},
+{
+"k": "ج",
+"t": "يزداد لون محلول إلكتروليت (B)."
+},
+{
+"k": "د",
+"t": "(A) كاثود ، (B) أنود."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/galvanic_cells/08.png",
+"figures": [
+"figs/ch/galvanic_cells/08.png"
+]
+},
+{
+"id": "CH-L12-0032",
+"question": "أي مما يُعبر عن الخلية الجلفانية الموضحة بالشكل المقابل ؟",
+"explanation": "M هو الأنود (القطب السالب) و Cu هو الكاثود. الإلكترونات تسري من M إلى Cu.2M + $\\ce{3Cu^{2+}}$ → 2M³⁺ + $\\ce{3Cu}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تسري الإلكترونات في السلك الخارجي من Cu إلى (M)."
+},
+{
+"k": "ب",
+"t": "جهد اختزال (M) أكبر من جهد اختزال Cu"
+},
+{
+"k": "ج",
+"t": "تفاعل الخلية هو : 2M + $\\ce{3Cu^{2+}}$ → 2M³⁺ + $\\ce{3Cu}$"
+},
+{
+"k": "د",
+"t": "تفاعل الخلية هو : Cu + M²⁺ → $\\ce{Cu^{2+}}$ + M"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/09.png",
+"figures": [
+"figs/ch/galvanic_cells/09.png"
+]
+},
+{
+"id": "CH-L12-0033",
+"question": "خلية جلفانية أنودها فلز (A) ثنائي التكافؤ وكاثودها فلز (B) ثلاثي التكافؤ ، فإن التفاعل الكلي الموزون لهذه الخلية ..........",
+"explanation": "A يفقد إلكترونين و $\\ce{B^{3+}}$ يكتسب 3 إلكترونات. المضاعف المشترك 6 إلكترونات: 3A و 2B³⁺3A + $\\ce{2B^{3+}}$ → 3A²⁺ + $\\ce{2B}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "A + $\\ce{B^{3+}}$ → A²⁺ + B"
+},
+{
+"k": "ب",
+"t": "B + A²⁺ → $\\ce{B^{3+}}$ + A"
+},
+{
+"k": "ج",
+"t": "3A + $\\ce{2B^{3+}}$ → 3A²⁺ + $\\ce{2B}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2B}$ + 3A²⁺ → $\\ce{2B^{3+}}$ + 3A"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0034",
+"question": "تقوم القنطرة الملحية في الخلايا الجلفانية بمعادلة ..........",
+"explanation": "القنطرة الملحية تعادل الشحنات بتحريك الأنيونات والكاتيونات معًا.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الأنيونات فقط."
+},
+{
+"k": "ب",
+"t": "الإلكترونات."
+},
+{
+"k": "ج",
+"t": "الكاتيونات فقط."
+},
+{
+"k": "د",
+"t": "الأيونات."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0035",
+"question": "معادلة الأكسدة والاختزال التالية تعبر عن أحد الخلايا الجلفانية : $\\ce{Ni(s) + Pb^{2+}(aq) -> Ni^{2+}(aq) + Pb(s)}$ وتستخدم القنطرة الملحية في هذه الخلية في توصيل ..........",
+"explanation": "القنطرة الملحية توصل بين محلولي نصفي الخلية.$\\ce{Ni^{2+}(aq)}$ مع $\\ce{Pb^{2+}(aq)}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Pb(s) مع Ni(s)"
+},
+{
+"k": "ب",
+"t": "$\\ce{Ni^{2+}(aq)}$ مع $\\ce{Pb^{2+}(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ni^{2+}(aq)}$ مع Ni(s)"
+},
+{
+"k": "د",
+"t": "$\\ce{Pb^{2+}(aq)}$ مع Pb(s)"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0036",
+"question": "كل مما يأتي يمثل دور الحاجز المسامي في الخلية الجلفانية ، عدا ..........",
+"explanation": "الحاجز المسامي يسمح بمرور الأيونات ولا يتفاعل مع أيونات المحلولين.(ب) ليست من أدواره.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "معادلة الأيونات الناتجة عن الأكسدة والاختزال."
+},
+{
+"k": "ب",
+"t": "التفاعل مع أيونات محلولي نصفي الخلية."
+},
+{
+"k": "ج",
+"t": "توصيل محلولي نصفي الخلية بطريقة غير مباشرة."
+},
+{
+"k": "د",
+"t": "استمرار تفاعلي الأكسدة والاختزال."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0037",
+"question": "أي من محاليل المواد الآتية يؤثر على قيمة emf للخلية عند استخدامها في القنطرة الملحية لخلية دانيال ؟",
+"explanation": "$\\ce{Na2CO3}$ يعطي أيون $\\ce{CO3^{2-}}$ الذي يرسب $\\ce{Zn^{2+}}$ و $\\ce{Cu^{2+}}$. تتغير تراكيز الأيونات فتتغير emf. الأملاح الأخرى لا تتفاعل مع أيونات الخلية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{K2SO4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NaNO3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{KNO3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Na2CO3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0038",
+"question": "خلية جلفانية يحتوي إلكتروليت نصفيها على $\\ce{(SO4^{2-})}$ وتحتوي القنطرة الملحية على كاتيون المجموعة التحليلية الخامسة. ماذا يحدث بعد فترة من تشغيل هذه الخلية ؟",
+"explanation": "كاتيونات المجموعة الخامسة $\\ce{(Ba^{2+}}$ ، $\\ce{Sr^{2+}}$ ، $\\ce{Ca^{2+})}$ ترسب كبريتاتها. تتجه الكاتيونات إلى نصف الكاثود (الموجب) فيرسب منها كبريتات ويقل $\\ce{[SO4^{2-}]}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يقل $\\ce{[SO4^{2-}]}$ في نصف خلية الكاثود."
+},
+{
+"k": "ب",
+"t": "تتجه كاتيونات القنطرة إلى نصف الخلية السالب."
+},
+{
+"k": "ج",
+"t": "تزداد قيمة emf للخلية."
+},
+{
+"k": "د",
+"t": "تزداد درجة لون إلكتروليت نصف الخلية الموجب."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0039",
+"question": "نصف الخلية المنفرد ..........",
+"explanation": "نصف الخلية المنفرد لا يمكن قياس جهده وحده. لا تسري إلكترونات منه أو إليه فهو دائرة مفتوحة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يمثل دائرة مفتوحة حيث لا يوجد سريان للإلكترونات منه أو إليها."
+},
+{
+"k": "ب",
+"t": "يحدث على سطح القطب المغمور فيه عملية أكسدة فقط."
+},
+{
+"k": "ج",
+"t": "يحدث على سطح القطب المغمور فيه عملية اختزال فقط."
+},
+{
+"k": "د",
+"t": "قيمة جهد الاختزال القطبي له تساوي zero دائمًا."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0040",
+"question": "كل مما يلي من مكونات قطب الهيدروجين القياسي ، عدا ..........",
+"explanation": "قطب الهيدروجين القياسي : أيونات $\\ce{H^{+}}$ (1 M) وغاز $\\ce{H2}$ (1 atm) ولوح بلاتين. لا توجد فيه ذرات H منفصلة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أيونات $\\ce{H^{+}}$"
+},
+{
+"k": "ب",
+"t": "غاز $\\ce{H2}$"
+},
+{
+"k": "ج",
+"t": "ذرات H"
+},
+{
+"k": "د",
+"t": "لوح Pt"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0041",
+"question": "من جهد اختزال أيونات الحديد $\\ce{(II)}$ المقابل : $\\ce{Fe^{2+}(aq)}$ + 2e⁻ → Fe(s) E° = –0.44 V ما قيمة emf للتفاعل : $\\ce{Fe(s) + 2 H^{+}(aq) -> H2(g) + Fe^{2+}(aq)}$ ؟",
+"explanation": "E° للخلية = E° اختزال $\\ce{H^{+}}$ - E° اختزال $\\ce{Fe^{2+}0}$ - (-0.44) = +0.44 V",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "–0.22 V"
+},
+{
+"k": "ب",
+"t": "–0.44 V"
+},
+{
+"k": "ج",
+"t": "+0.22 V"
+},
+{
+"k": "د",
+"t": "+0.44 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0042",
+"question": "يُعبر عن أحد الخلايا الجلفانية بالمعادلة التالية : 2M⁺(aq) + $\\ce{H2(g)}$ → 2M(s) + $\\ce{2H^{+}(aq)}$ emf = +0.8 V ما جهد الأكسدة القياسي للقطب (M) ؟",
+"explanation": "emf = E° اختزال M⁺ - E° اختزال $\\ce{H^{+}}$ = 0.8 - 0 = 0.8 V جهد اختزال M⁺ = +0.8 V جهد الأكسدة = -0.8 V",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "–0.2 V"
+},
+{
+"k": "ب",
+"t": "+0.4 V"
+},
+{
+"k": "ج",
+"t": "–0.8 V"
+},
+{
+"k": "د",
+"t": "+0.8 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0043",
+"question": "أي المحاليل الآتية يتحول لونه إلى اللون الأزرق عند إضافة خراطة نحاس إليه ؟",
+"explanation": "النحاس يطرد الأيونات الأقل نشاطًا منه فقط.$\\ce{Ag^{+}}$ جهد اختزاله +0.8 V أكبر من $\\ce{Cu^{2+}}$ (+0.34 $\\ce{V).Cu}$ + $\\ce{2Ag^{+}}$ → $\\ce{Cu^{2+}}$ + $\\ce{2Ag}$ فيظهر لون $\\ce{Cu^{2+}}$ الأزرق.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{AgNO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Zn(NO3)2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ba(NO3)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{NaNO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0044",
+"question": "المعادلة المقابلة : $\\ce{Fe(s) + CuCl2(aq) -> Cu(s) + FeCl2(aq)}$ تُعبر عن تفاعل ..........",
+"explanation": "Fe أنشط من Cu فيحل محله. التفاعل تلقائي وتقل كتلة Fe وتتغير درجة لون المحلول.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تلقائي تتغير فيه درجة لون المحلول المستخدم بمرور الزمن."
+},
+{
+"k": "ب",
+"t": "غير تلقائي تزداد فيه كتلة Cu بمرور الزمن."
+},
+{
+"k": "ج",
+"t": "تلقائي تزداد فيه كتلة Fe بمرور الزمن."
+},
+{
+"k": "د",
+"t": "غير تلقائي تقل فيه كتلة Fe بمرور الزمن."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0045",
+"question": "من الشكل المقابل : ما الذي يحدث عند تشغيل الخلية ؟",
+"explanation": "Cu أنشط من Ag فهو الأنود. يفقد قطب النحاس الإلكترونات ويتأكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تزداد أيونات $\\ce{Ag^{+}}$ في المحلول."
+},
+{
+"k": "ب",
+"t": "يفقد قطب النحاس الإلكترونات."
+},
+{
+"k": "ج",
+"t": "تنتقل الإلكترونات خلال الإلكتروليت."
+},
+{
+"k": "د",
+"t": "تزداد كتلة قطب النحاس."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/galvanic_cells/10.png",
+"figures": [
+"figs/ch/galvanic_cells/10.png"
+]
+},
+{
+"id": "CH-L12-0046",
+"question": "تقدر قيمة E°cell لإحدى الخلايا الجلفانية من العلاقة : E°cell = E°(1) – E°(2)\nأي مما يلي يُعبر عن كل من (1) ، (2) ؟",
+"explanation": "emf = جهد أكسدة الأنود - جهد أكسدة الكاثود. الفلز الأنشط (Fe) له جهد أكسدة أكبر من Au.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : جهد اختزال $\\ce{H^{+}}$ ، (2) : جهد اختزال $\\ce{Cu^{2+}}$"
+},
+{
+"k": "ب",
+"t": "(1) : جهد أكسدة $\\ce{H2}$ ، (2) : جهد أكسدة Fe"
+},
+{
+"k": "ج",
+"t": "(1) : جهد أكسدة Fe ، (2) : جهد أكسدة Au"
+},
+{
+"k": "د",
+"t": "(1) : جهد اختزال $\\ce{Cu^{2+}}$ ، (2) : جهد اختزال $\\ce{Pt^{2+}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0047",
+"question": "من الجدول المقابل : جهد الاختزال القياسي E° لنصف الخلية :$\\ce{Cu^{2+}}$/Cu : +0.34 V ، $\\ce{Fe^{3+}}$/$\\ce{Fe^{2+}}$ : +0.77 V ، $\\ce{Al^{3+}}$/Al : –1.66 V ، $\\ce{Zn^{2+}}$/Zn : –0.76 V ، $\\ce{Ag^{+}}$/Ag : +0.8 V أي زوج من أزواج أنصاف الخلايا التالية يُكوّن خلية قيمة E°cell لها تساوي + 0.43 V ؟",
+"explanation": "emf = جهد اختزال الكاثود - جهد اختزال الأنود.$\\ce{Fe^{3+}}$/$\\ce{Fe^{2+}}$ كاثود (0.77) و $\\ce{Cu^{2+}}$/Cu أنود (0.34)0.77 - 0.34 = 0.43 V",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cu^{2+}}$/Cu ، $\\ce{Zn^{2+}}$/Zn"
+},
+{
+"k": "ب",
+"t": "$\\ce{Al^{3+}}$/Al ، $\\ce{Zn^{2+}}$/Zn"
+},
+{
+"k": "ج",
+"t": "$\\ce{Fe^{3+}}$/$\\ce{Fe^{2+}}$ ، $\\ce{Cu^{2+}}$/Cu"
+},
+{
+"k": "د",
+"t": "$\\ce{Ag^{+}}$/Ag ، $\\ce{Cu^{2+}}$/Cu"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0048",
+"question": "المعادلتان المقابلتان : تعبران عن جهدي اختزال نصفي إحدى الخلايا الجلفانية.• $\\ce{Cr^{3+}(aq)}$ + 3e⁻ → Cr(s) E° = –0.727 V• $\\ce{Br2(l)}$ + 2e⁻ → $\\ce{2Br^{-}(aq)}$ E° = +1.09 V ما قيمة emf لهذه الخلية الجلفانية ؟",
+"explanation": "emf = 1.09 - (-0.727) = 1.817 V",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "1.817 V"
+},
+{
+"k": "ب",
+"t": "0.363 V"
+},
+{
+"k": "ج",
+"t": "4.724 V"
+},
+{
+"k": "د",
+"t": "1.316 V"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0049",
+"question": "من الخلايا الجلفانية الموضحة بالجدول التالي : الخلية (1) : الأنود Ga ، الكاثود Pd ، E°cell = +1.18 V الخلية (2) : الأنود Ga ، الكاثود Cd ، E°cell = +0.16 V الخلية (3) : الأنود Cd ، الكاثود Pd ، E°cell = ؟ ما قيمة E°cell للخلية (3) ؟",
+"explanation": "emf (3) = emf (1) - emf (2)1.18 - 0.16 = 1.02 V",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "–1.34 V"
+},
+{
+"k": "ب",
+"t": "–1.02 V"
+},
+{
+"k": "ج",
+"t": "+1.02 V"
+},
+{
+"k": "د",
+"t": "+1.34 V"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0050",
+"question": "يحل الفلز (X) محل هيدروجين حمض $\\ce{HCl}$ ، بينما الفلز (Y) لا يمكنه ذلك ، فإذا كانت emf للخلية المتكونة من نصفي الخلية (X) ، (Y) تساوي 2.46 V وجهد اختزال القطب (Y) يساوي 0.8 V ، فإن جهد اختزال القطب (X) يساوي ..........",
+"explanation": "X يحل محل هيدروجين الحمض فجهد اختزاله سالب.emf = جهد اختزال Y - جهد اختزال X2.46 = 0.8 - جهد اختزال X جهد اختزال X = -1.66 V",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "+1.66 V"
+},
+{
+"k": "ب",
+"t": "–3.26 V"
+},
+{
+"k": "ج",
+"t": "+3.26 V"
+},
+{
+"k": "د",
+"t": "–1.66 V"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0051",
+"question": "تتغير قيمة جهد الهيدروجين القياسي عند استخدام كل مما يأتي ، عدا ..........",
+"explanation": "جهد الهيدروجين القياسي يقاس عند $\\ce{[H^{+}]}$ = 1 M.0.5 M $\\ce{H2SO4}$ يعطي $\\ce{[H^{+}]}$ = 1 M فلا يتغير الجهد. باقي التراكيز تعطي $\\ce{[H^{+}]}$ مختلف عن 1 M.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1 M) $\\ce{H2SO4}$"
+},
+{
+"k": "ب",
+"t": "(0.5 M) $\\ce{H2SO4}$"
+},
+{
+"k": "ج",
+"t": "(0.5 M) $\\ce{HCl}$"
+},
+{
+"k": "د",
+"t": "(1.5 M) $\\ce{HCl}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0052",
+"question": "خلية جلفانية مكونة من نصف خلية الخارصين القياسية ونصف خلية الهيدروجين القياسية. أي مما يلي يُعبر عن هذه الخلية بعد فترة من تشغيلها ؟",
+"explanation": "$\\ce{H2}$ يتصاعد عند قطب الهيدروجين (الكاثود): $\\ce{2H^{+}}$ + 2e⁻ → $\\ce{H2}$ يقل $\\ce{[H^{+}]}$ ويزداد $\\ce{[OH^{-}]}$ فتزداد pH وتقل pOH.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تقل قيمة pH حول قطب الهيدروجين."
+},
+{
+"k": "ب",
+"t": "تقل قيمة pOH حول قطب الهيدروجين."
+},
+{
+"k": "ج",
+"t": "لا يتغير $\\ce{[OH^{-}]}$ في نصف خلية الهيدروجين."
+},
+{
+"k": "د",
+"t": "لا يتغير $\\ce{[H^{+}]}$ في نصف خلية الهيدروجين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0053",
+"question": "الشكلان التاليان يعبران عن خليتين من الخلايا الجلفانية التي يستخدم فيهما قطب الهيدروجين القياسي : ما الدور الذي يقوم به قطب الهيدروجين القياسي في كل من الخليتين (1) ، (2) ؟",
+"explanation": "الخلية (1) : Zn أنشط من الهيدروجين فالهيدروجين كاثود. الخلية (2) : Cu أقل نشاطًا من الهيدروجين فالهيدروجين أنود.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : نصف خلية كاثود ، (2) : نصف خلية كاثود."
+},
+{
+"k": "ب",
+"t": "(1) : نصف خلية أنود ، (2) : نصف خلية كاثود."
+},
+{
+"k": "ج",
+"t": "(1) : نصف خلية كاثود ، (2) : نصف خلية أنود."
+},
+{
+"k": "د",
+"t": "(1) : نصف خلية أنود ، (2) : نصف خلية أنود."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/11.png",
+"figures": [
+"figs/ch/galvanic_cells/11.png"
+]
+},
+{
+"id": "CH-L12-0054",
+"question": "من الجهود القياسية لأنصاف الخلايا المقابلة :$\\ce{2H^{+}(aq)}$ + 2e⁻ → $\\ce{H2(g)}$ E° = $\\ce{0K^{+}(aq)}$ + e⁻ → K(s) E° = –2.93 $\\ce{VF2(g)}$ + 2e⁻ → $\\ce{2F^{-}(aq)}$ E° = +2.87 $\\ce{VAl^{3+}(aq)}$ + 3e⁻ → Al(s) E° = –1.66 V ما أقوى عامل مختزل مما يلي ؟",
+"explanation": "أقوى عامل مختزل هو أقل جهد اختزال.$\\ce{K^{+}}$ جهده -2.93 V أقل الجهود. الصورة المختزلة K هي أقوى عامل مختزل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H^{+}(aq)}$"
+},
+{
+"k": "ب",
+"t": "K(s)"
+},
+{
+"k": "ج",
+"t": "$\\ce{F^{-}(aq)}$"
+},
+{
+"k": "د",
+"t": "Al(s)"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0055",
+"question": "في نصف الخلية : X²⁺ + 2e⁻ → X E° = –0.13 V يُستنتج أن ..........",
+"explanation": "جهد اختزال X²⁺ سالب (-0.13 V).X أنشط من الهيدروجين فيحل محله، ويفقد إلكترونات.X عامل مختزل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : لا يحل محل هيدروجين الأحماض."
+},
+{
+"k": "ب",
+"t": "(X) : عامل مختزل."
+},
+{
+"k": "ج",
+"t": "(X²⁺) : عامل مختزل."
+},
+{
+"k": "د",
+"t": "(X) : عامل مؤكسد."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0056",
+"question": "من الجهود القياسية المقابلة :$\\ce{Ag^{+}}$ + e⁻ → Ag E° = +0.8 $\\ce{VNi^{2+}}$ + 2e⁻ → Ni E° = –0.25 V عند استخدام نصفي الخلية المقابلين في عمل خلية جلفانية ، يكون ..........",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ag^{+}}$ عامل مؤكسد ، بينما $\\ce{Ni^{2+}}$ عامل مختزل."
+},
+{
+"k": "ب",
+"t": "$\\ce{Ni^{2+}}$ يمكن اختزاله بفلز الفضة."
+},
+{
+"k": "ج",
+"t": "$\\ce{Ni^{2+}}$ عامل مؤكسد أقوى من $\\ce{Ag^{+}}$"
+},
+{
+"k": "د",
+"t": "Ni عامل مختزل أقوى من Ag"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0057",
+"question": "من تفاعلات الأكسدة والاختزال التلقائية المقابلة :(1) X + Y → X⁻ + $\\ce{Y^{+}(2)}$ $\\ce{Y^{+}}$ + Z → Y + Z⁺(3) Z + X → Z⁺ + X⁻الترتيب الصحيح لقوة العوامل المؤكسدة ..........",
+"explanation": "(1) : X أقوى كعامل مؤكسد من $\\ce{Y^{+}.(2)}$ : $\\ce{Y^{+}}$ أقوى كعامل مؤكسد من Z⁺.(3) : X أقوى من Z⁺. الترتيب : Z < $\\ce{Y^{+}}$ < X",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "X⁻ < Y < Z"
+},
+{
+"k": "ب",
+"t": "Z < Y < X⁻"
+},
+{
+"k": "ج",
+"t": "Z < $\\ce{Y^{+}}$ < X"
+},
+{
+"k": "د",
+"t": "X < $\\ce{Y^{+}}$ < Z"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0058",
+"question": "أربعة فلزات (A) ، (B) ، (C) ، (D) تتميز بما يلي :• الفلزين (A) ، (C) فقط يمكنهما التفاعل مع حمض $\\ce{HCl}$• الفلز (C) يتفاعل مع محاليل أملاح باقي الفلزات.• الفلز (D) يتفاعل مع كاتيونات الفلز (B). أي مما يلي يُعبر عن قوة هذه الفلزات كعوامل مختزلة ؟",
+"explanation": "(A) ، (C) فقط يتفاعلان مع $\\ce{HCl}$ فهما أنشط من الهيدروجين.(C) يتفاعل مع أملاح الباقي فهو الأنشط.(D) يحل محل (B) فهو أنشط منه. الأنشط عامل مختزل أقوى: B < D < A < C",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "D < C < B < A"
+},
+{
+"k": "ب",
+"t": "D < B < C < A"
+},
+{
+"k": "ج",
+"t": "D < B < A < C"
+},
+{
+"k": "د",
+"t": "B < D < A < C"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L12-0059",
+"question": "من الجدول المقابل :$\\ce{I2(s)}$ + 2e⁻ → $\\ce{2I^{-}(aq)}$ E° = +0.535 $\\ce{VCu^{2+}(aq)}$ + 2e⁻ → Cu(s) E° = +0.34 $\\ce{V2H^{+}(aq)}$ + 2e⁻ → $\\ce{H2(g)}$ E° = 0 $\\ce{VFe^{2+}(aq)}$ + 2e⁻ → Fe(s) E° = –0.409 $\\ce{VZn^{2+}(aq)}$ + 2e⁻ → Zn(s) E° = –0.762 V أي مما يلي يعتبر صحيحًا ؟",
+"explanation": "Zn أقل جهد اختزال فهو أقوى عامل مختزل.Zn يمكنه اختزال $\\ce{I2}$ و $\\ce{Fe^{2+}}$ (جهدا اختزالهما أعلى).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{I2(s)}$ أقوى عامل مؤكسد وأقوى عامل مختزل Zn(s)"
+},
+{
+"k": "ب",
+"t": "Zn(s) يمكنه اختزال $\\ce{I2(s)}$ ، $\\ce{Fe^{2+}(aq)}$"
+},
+{
+"k": "ج",
+"t": "Cu(s) يمكنه أكسدة Zn(s) ، $\\ce{Fe^{2+}(aq)}$"
+},
+{
+"k": "د",
+"t": "Fe(s) يمكنه أكسدة Cu(s) ، $\\ce{Zn^{2+}(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0060",
+"question": "من الجدول المقابل : A²⁺/A : E° = –1.029 V ، $\\ce{B^{+}}$/B : E° = +0.8 V ماذا يحدث عند غمس ساق من الفلز (A) في محلول مائي من أيونات $\\ce{(B^{+})}$ تركيزه 1 M ؟",
+"explanation": "جهد اختزال $\\ce{B^{+}}$ (+0.8) أكبر من جهد اختزال A²⁺ (-1.029).A أنشط فيحل محل B فيترسب B على A.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يذوب (B) تدريجيًا."
+},
+{
+"k": "ب",
+"t": "يترسب (B) على (A)."
+},
+{
+"k": "ج",
+"t": "لا يحدث تفاعل."
+},
+{
+"k": "د",
+"t": "ينحل الماء إلى $\\ce{H2}$ ، $\\ce{O2}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0061",
+"question": "من الجدول المقابل :$\\ce{Cr^{3+}}$/$\\ce{Cr^{2+}}$ : E° = –0.41 V ، $\\ce{Mn^{3+}}$/$\\ce{Mn^{2+}}$ : E° = +1.57 $\\ce{VFe^{3+}}$/$\\ce{Fe^{2+}}$ : E° = +0.77 V ، $\\ce{Co^{3+}}$/$\\ce{Co^{2+}}$ : E° = +1.97 V أي مما يلي يدل على الترتيب الصحيح لسهولة تحول الأيون من حالة التأكسد (+2) إلى حالة التأكسد (+3) ؟",
+"explanation": "سهولة التأكسد من +2 إلى +3 تزداد بنقص جهد الاختزال.Cr < Fe < Mn < Co جهود الاختزال. أصعب أكسدة $\\ce{Co^{2+}}$ ثم $\\ce{Mn^{2+}}$ ثم $\\ce{Fe^{2+}}$ ثم $\\ce{Cr^{2+}}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Co^{2+}}$ < $\\ce{Mn^{2+}}$ < $\\ce{Fe^{2+}}$ < $\\ce{Cr^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cr^{2+}}$ < $\\ce{Fe^{2+}}$ < $\\ce{Mn^{2+}}$ < $\\ce{Co^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Mn^{2+}}$ < $\\ce{Co^{2+}}$ < $\\ce{Fe^{2+}}$ < $\\ce{Cr^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cr^{2+}}$ < $\\ce{Co^{2+}}$ < $\\ce{Mn^{2+}}$ < $\\ce{Fe^{2+}}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0062",
+"question": "من الجدول المقابل ، والمعادلة التالية : $\\ce{Mn^{3+}}$ + e⁻ → $\\ce{Mn^{2+}}$ E° = –1.029 $\\ce{VPb^{2+}}$ + 2e⁻ → Pb E° = –0.126 V ، $\\ce{Fe^{2+}}$ + 2e⁻ → Fe E° = –0.409 $\\ce{VMg^{2+}}$ + 2e⁻ → Mg E° = –2.375 V ، $\\ce{Zn^{2+}}$ + 2e⁻ → Zn E° = –0.762 V أي مما يأتي يمكن أن يختزل أيون $\\ce{Mn^{3+}}$ إلى أيون $\\ce{Mn^{2+}}$ ؟",
+"explanation": "المختزل لأيون $\\ce{Mn^{3+}}$ يجب أن يكون جهد اختزاله أقل من -1.029 $\\ce{V.Mg}$ فقط جهده -2.375 V أقل من -1.029 V.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Mg فقط."
+},
+{
+"k": "ب",
+"t": "Zn فقط."
+},
+{
+"k": "ج",
+"t": "Fe ، Pb فقط."
+},
+{
+"k": "د",
+"t": "Zn ، Fe ، Pb"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0063",
+"question": "من الجدول المقابل :$\\ce{Mn^{7+}(aq)}$ + 5e⁻ → $\\ce{Mn^{2+}(aq)}$ E° = +1.51 $\\ce{VZn^{2+}(aq)}$ + 2e⁻ → Zn(s) E° = –0.76 $\\ce{VAg^{+}(aq)}$ + e⁻ → Ag(s) E° = +0.8 $\\ce{VAu^{+}(aq)}$ + e⁻ → Au(s) E° = +1.69 V أي الفلزات التالية يمكن أكسدتها باستخدام الأيون $\\ce{MnO4^{-}}$ ؟",
+"explanation": "$\\ce{Mn^{7+}}$ جهد اختزاله +1.51 V. يؤكسد الفلزات التي جهد اختزالها أقل: Zn (-0.76) و Ag $\\ce{(+0.8).Au^{+}}$ جهده +1.69 V أكبر فلا يتأكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 63,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Zn ، Ag فقط"
+},
+{
+"k": "ب",
+"t": "Ag ، Au فقط"
+},
+{
+"k": "ج",
+"t": "Zn ، Au فقط"
+},
+{
+"k": "د",
+"t": "Zn ، Ag ، Au"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L12-0064",
+"question": "المعادلات التالية تُعبر عن ثلاث عمليات كهروكيميائية :(1) Fe(s) + $\\ce{Ni^{2+}(aq)}$ → $\\ce{Fe^{2+}(aq)}$ + Ni(s)\n(2) Ni(s) + $\\ce{Pb^{2+}(aq)}$ → $\\ce{Ni^{2+}(aq)}$ + Pb(s)\n(3) Pb(s) + $\\ce{Fe^{2+}(aq)}$ → $\\ce{Pb^{2+}(aq)}$ + Fe(s)وجهود الاختزال القياسية : $\\ce{Pb^{2+}}$/Pb : –0.13 V ، $\\ce{Ni^{2+}}$/Ni : –0.25 V ، $\\ce{Fe^{2+}}$/Fe : –0.44 V أي مما يلي يُعبر عن العمليات التلقائية ؟",
+"explanation": "العملية التلقائية يكون فيها الفلز الأنشط هو المختزل.(1) Fe أنشط من Ni تلقائي.(2) Ni أنشط من Pb تلقائي.(3) Pb أقل نشاطًا من Fe غير تلقائي.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 64,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "العمليات (1) ، (2) ، (3)."
+},
+{
+"k": "ب",
+"t": "العمليتان (1) ، (2) فقط."
+},
+{
+"k": "ج",
+"t": "العمليتان (1) ، (3) فقط."
+},
+{
+"k": "د",
+"t": "العمليتان (2) ، (3) فقط."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0065",
+"question": "من الخليتين التاليتين : أي مما يأتي يُعد صحيحًا ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Cu : (R) ، Ag : (Q) ، Zn : (P)"
+},
+{
+"k": "ب",
+"t": "Cu : (R) ، Zn : (Q) ، Ag : (P)"
+},
+{
+"k": "ج",
+"t": "Ag : (R) ، Zn : (Q) ، Cu : (P)"
+},
+{
+"k": "د",
+"t": "Ag : (R) ، Cu : (Q) ، Zn : (P)"
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_cells/12.png",
+"figures": [
+"figs/ch/galvanic_cells/12.png"
+]
+},
+{
+"id": "CH-L12-0066",
+"question": "الدائرة الموضحة بالشكل المقابل تستخدم في المقارنة بين مدى نشاط أربعة فلزات مجهولة (X) ، (Q) ، (Y) ، (Z) ، والجدول التالي يوضح قراءات الفولتميتر في الحالات الأربعة : الفلز (X) : اتجاه حركة الإلكترونات في الدائرة الخارجية X → Cu ، قراءة الفولتميتر +0.87 V الفلز (Q) : اتجاه حركة الإلكترونات Cu → Q ، قراءة الفولتميتر +1.2 V الفلز (Y) : اتجاه حركة الإلكترونات $\\ce{Y -> Cu}$ ، قراءة الفولتميتر +1.58 V الفلز (Z) : اتجاه حركة الإلكترونات Z → Cu ، قراءة الفولتميتر +0.36 V أي مما يلي يدل على ترتيب نشاط هذه الفلزات ؟",
+"explanation": "الفلز الذي تنتقل منه الإلكترونات إلى Cu أنشط من Cu.Q أقل نشاطًا من Cu. فرق الجهد : Y أكبر ثم X ثم Z.Q < Z < X < Y",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Z < Y < Q < X"
+},
+{
+"k": "ب",
+"t": "Q < Y < X < Z"
+},
+{
+"k": "ج",
+"t": "Q < Z < X < Y"
+},
+{
+"k": "د",
+"t": "X < Q < Z < Y"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/galvanic_cells/13.png"
+},
+{
+"id": "CH-L12-0067",
+"question": "أضيفت وفرة من مسحوق الخارصين إلى خليط صغير الحجم من محلولي نترات الماغنسيوم وكلوريد النحاس $\\ce{(II)}$. ما الكاتيونات الموجودة في خليط التفاعل بعد انتهاء التفاعل ؟",
+"explanation": "Zn أنشط من Cu فيحل محله ويترسب $\\ce{Cu.Zn}$ أقل نشاطًا من Mg فلا يحل محله. بعد التفاعل : $\\ce{Zn^{2+}}$ و $\\ce{Mg^{2+}}$ فقط.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Mg^{2+}}$ ، $\\ce{Cu^{2+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Zn^{2+}}$ ، $\\ce{Cu^{2+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Zn^{2+}}$ ، $\\ce{Mg^{2+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cu^{2+}}$ ، $\\ce{Zn^{2+}}$ ، $\\ce{Mg^{2+}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0068",
+"question": "الشكل التالي يعبر عن ثلاث تجارب أُجريت لتحديد مدى النشاط الكيميائي لثلاثة فلزات (X) ، (Y) ، (Z) :• الفلز (X) في محلول Z²⁺ : لا يحدث تفاعل.• الفلز (X) في محلول $\\ce{Y^{2+}}$ : الفلز (Y) يترسب على الفلز (X).• الفلز (Z) في محلول $\\ce{Y^{2+}}$ : الفلز (Y) يترسب على الفلز (Z). أي مما يلي يُعبر عن تدرج نشاط هذه الفلزات ؟",
+"explanation": "X لا يحل محل Z : Z أنشط من X.Y يترسب على X وعلى Z : X و Z أنشط من $\\ce{Y.Y}$ < X < Z",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Y < Z < X"
+},
+{
+"k": "ب",
+"t": "Z < X < Y"
+},
+{
+"k": "ج",
+"t": "X < Y < Z"
+},
+{
+"k": "د",
+"t": "Y < X < Z"
+}
+],
+"answer": "د",
+"figure": "figs/ch/galvanic_cells/14.png",
+"figures": [
+"figs/ch/galvanic_cells/14.png"
+]
+},
+{
+"id": "CH-L12-0069",
+"question": "أي مما يلي يُعد صحيحًا نتيجة وضع ساق من الحديد في محلول $\\ce{CuSO4}$ بعد فترة من الزمن ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كتلة الحديد : تقل ، $\\ce{[Cu^{2+}]}$ : يقل ، عدد مولات الأيونات : يقل"
+},
+{
+"k": "ب",
+"t": "كتلة الحديد : تزداد ، $\\ce{[Cu^{2+}]}$ : يزداد ، عدد مولات الأيونات : يقل"
+},
+{
+"k": "ج",
+"t": "كتلة الحديد : تقل ، $\\ce{[Cu^{2+}]}$ : يقل ، عدد مولات الأيونات : لا يتغير"
+},
+{
+"k": "د",
+"t": "كتلة الحديد : تزداد ، $\\ce{[Cu^{2+}]}$ : يزداد ، عدد مولات الأيونات : لا يتغير"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0070",
+"question": "عند غمس ساق من الفلز (A) في محلول مائي مركز (B) ، أصبح لون المحلول أزرق ، وعند إضافة $\\ce{NaCl(aq)}$ إلى المحلول (B) تكوّن الراسب (C) الذي يذوب عند إضافة محلول مركز من النشادر إليه. أي مما يلي يُعد صحيحًا ؟",
+"explanation": "الفلز (A) يذيب لونًا أزرق : $\\ce{Cu^{2+}}$ ، فالفلز نحاس. المحلول (B) يحتوي $\\ce{Ag^{+}}$ : Cu + $\\ce{2Ag^{+}}$ → $\\ce{Cu^{2+}}$ + $\\ce{2AgAg^{+}}$ + $\\ce{Cl^{-}}$ → $\\ce{AgCl}$ يذوب في النشادر المركز.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Fe : (A) ، $\\ce{Zn(NO3)2}$ : (B) ، $\\ce{ZnCl2}$ : (C)"
+},
+{
+"k": "ب",
+"t": "Cu : (A) ، $\\ce{AgNO3}$ : (B) ، $\\ce{AgCl}$ : (C)"
+},
+{
+"k": "ج",
+"t": "Ni : (A) ، $\\ce{Al(NO3)3}$ : (B) ، $\\ce{AlCl3}$ : (C)"
+},
+{
+"k": "د",
+"t": "Co : (A) ، $\\ce{Pb(NO3)2}$ : (B) ، $\\ce{PbCl2}$ : (C)"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L12-0071",
+"question": "الجدول التالي يوضح إمكانية تفاعل 5 فلزات مختلفة (A) ، (B) ، (C) ، (D) ، (E) مع محاليل نتراتها (✓ يحدث تفاعل ، ✗ لا يحدث) : محلول A(NO₃)₂ : الفلزات (B) ✓ ، (C) ✓ ، (D) ✗ ، (E) ✓محلول $\\ce{B(NO3)2}$ : الفلزات (A) ✗ ، (C) ✗ ، (D) ✗ ، (E) ✗محلول $\\ce{C(NO3)2}$ : الفلزات (A) ✗ ، (B) ✓ ، (D) ✗ ، (E) ✗محلول DNO₃ : الفلزات (A) ✓ ، (B) ✓ ، (C) ✓ ، (E) ✓محلول E(NO₃)₂ : الفلزات (A) ✗ ، (B) ✓ ، (C) ✓ ، (D) ✗ما الترتيب الصحيح للنشاط الكيميائي لهذه العناصر ؟",
+"explanation": "(B) لا يحل محل أي فلز : أنشط الفلزات.(A) لا يحل محل (E) فنشاط A أقل من E. الترتيب في (ج) : D < A < E < C < B هو المتوافق مع الجدول.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "D < E < A < C < B"
+},
+{
+"k": "ب",
+"t": "C < B < E < A < D"
+},
+{
+"k": "ج",
+"t": "D < A < E < C < B"
+},
+{
+"k": "د",
+"t": "C < A < B < E < D"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L12-0072",
+"question": "الجدول التالي يوضح نتائج إضافة 6 g من النيكل إلى أربعة محاليل من أملاح الفلزات (W) ، (X) ، (Y) ، (Z) لها نفس الحجم والتركيز ، لفترة زمنية محددة : محلول ملح الفلز (W) : كتلة النيكل بعد 15 min = 5 g محلول ملح الفلز (X) : كتلة النيكل بعد 15 min = 5.5 g محلول ملح الفلز (Y) : كتلة النيكل بعد 15 min = 4.5 g محلول ملح الفلز (Z) : كتلة النيكل بعد 15 min = 0 أي مما يلي يُعد صحيحًا ؟",
+"explanation": "الفلز (Z) استهلك النيكل كله فهو أنشط منه ومن غيره.Y يسبق النيكل في الجهود فالنيكل يترسب عليه ويحل Y محل Z في محلول ملحه ممكن. الفلز Y يحل محل Z في محلول ملحه.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+}
+]
+},
+"archive": {
+"lesson": "الخلايا الجلفانية",
+"file": "./questions/chem/galvanic_cells.json",
+"group": "بنك الدرس",
+"position": 72,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/electrochemistry/galvanic-cells/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الفلز (W) يسبق الفلز (X) في سلسلة الجهود الكهربية."
+},
+{
+"k": "ب",
+"t": "الفلز (Y) يمكن أن يحل محل الفلز (Z) في محلول ملحه."
+},
+{
+"k": "ج",
+"t": "الفلز (Y) يسبق فلز النيكل في سلسلة الجهود الكهربية."
+},
+{
+"k": "د",
+"t": "الفلز (Z) هو محلول كلوريد النيكل $\\ce{(II)}$."
+}
+],
+"answer": "ب"
+}
+]
+}

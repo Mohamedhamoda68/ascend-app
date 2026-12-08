@@ -1,0 +1,271 @@
+{
+"lesson": "3-2",
+"title": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"chapter": 3,
+"archive_lesson_no": 9,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L09-0052",
+"question": "عند إذابة ملح الحديد (X) في الماء يتكون محلول لونه أصفر باهت :(١) ما لون الراسب المتكون عند إضافة قاعدة قوية إلى محلول الملح (X) ؟(٢) ما لون المحلول الناتج من إضافة محلول من أيون الثيوسيانات إلى محلول الملح (X) ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) بني محمر.(٢) أحمر دموي."
+},
+{
+"id": "CH-L09-0053",
+"question": "الشكل البياني المقابل يوضح أثر إضافة المزيد من $\\ce{SCN^{-}(aq)}$ إلى النظام المتزن التالي :$\\ce{Fe^{3+}(aq)}$ + $\\ce{SCN^{-}(aq)}$ ⇌ Fe(SCN)²⁺(aq)(Fe³⁺ : أصفر باهت) ، $\\ce{(SCN^{-}}$ : عديم اللون) ، $\\ce{(Fe(SCN)^{2+}}$ : أحمر)\n(١) استبدل الأرقام الموضحة على الشكل بما يناسبها من الأيونات.(٢) وضح التغير الحادث في لون وسط التفاعل بعد إضافة $\\ce{SCN^{-}(aq)}$",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) (1) : $\\ce{Fe(SCN)^{2+}(aq)}$ ، (2) : $\\ce{Fe^{3+}(aq)}$ ، (3) : $\\ce{SCN^{-}(aq)}$\n(٢) تزداد درجة اللون الأحمر.",
+"figure": "figs/ch/concentration_effect/07.png"
+},
+{
+"id": "CH-L09-0054",
+"question": "الشكل البياني المقابل يُعبر عن التغير الحادث (at 10 min) في التفاعل الانعكاسي التالي :$\\ce{2 SO2(g) + O2(g) <=> 2 SO3(g)}$ ، ΔH = −192 kJ/mol\n(١) ما حالة التفاعل (متزن أم غير متزن) at 5 min ؟ مع التفسير.(٢) ما المادتين المشار إليهما بالرمزين (X) ، (Y) على الشكل عند زيادة $\\ce{[O2]}$ at 10 min ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) التفاعل في حالة اتزان لثبات تركيز كل من المتفاعلات والنواتج.(٢) (X) : $\\ce{SO3(g)}$ ، (Y) : $\\ce{SO2(g)}$ لأن زيادة $\\ce{[O2]}$ تجعل النظام ينشط في اتجاه تكوين $\\ce{SO3}$ باستهلاك المزيد من $\\ce{SO2}$",
+"figure": "figs/ch/concentration_effect/08.png",
+"figures": [
+"figs/ch/concentration_effect/08.png"
+]
+},
+{
+"id": "CH-L09-0055",
+"question": "الشكل البياني المقابل يعبر عن التفاعل الانعكاسي : A(g) ⇌ $\\ce{2B(g)}$\nاحسب ثابت اتزان هذا التفاعل.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "Kc = [B]² / [A] = (0.06)² / (0.07) = 0.05",
+"figure": "figs/ch/concentration_effect/09.png",
+"figures": [
+"figs/ch/concentration_effect/09.png"
+]
+},
+{
+"id": "CH-L09-0056",
+"question": "أُجري تفاعل بين 0.5 mol من غاز $\\ce{H2}$ مع 0.5 mol من بخار $\\ce{I2}$ (at 430°C) في وعاء مغلق حجمه 1 L تبعًا للمعادلة : $\\ce{H2(g)}$ + I₂(v) ⇌ $\\ce{2HI(g)}$ ، Kc = 54.3 وعند الاتزان كان $\\ce{[H2]}$ يساوي 0.107 M استنتج قيمة تركيز كل مما يلي عند الاتزان، مع التفسير.(١) $\\ce{[I2](}$ ٢) $\\ce{[HI]}$",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) عدد مولات $\\ce{H2}$ = عدد مولات $\\ce{I2}$ ، وحجم الوعاء 1 L∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ في بداية التفاعل.∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ = 0.107 M عند الاتزان لتساوي عدد مولاتهما في المعادلة الموزونة.(٢) Kc = $\\ce{[HI]^{2}}$ / $\\ce{([H2][I2])}$∴ $\\ce{[HI]}$ = √(54.3 × 0.107 × 0.107) = 0.788 M"
+},
+{
+"id": "CH-L09-0057",
+"question": "من التفاعلات الانعكاسية :(1) $\\ce{Cl2(g)}$ + $\\ce{2NO(g)}$ ⇌ $\\ce{2NOCl(g)}$ ، Kc = $3.7×10^{8}$(2) $\\ce{2HCl(g)}$ ⇌ $\\ce{H2(g)}$ + $\\ce{Cl2(g)}$ ، Kc = $2×10^{-7}$(١) اكتب صيغة ثابت الاتزان للتفاعل (1).(٢) وضح مع التفسير أيًا من التفاعلين الطردي أم العكسي هو السائد في :(أ) التفاعل (1).(ب) التفاعل (2).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) Kc = $\\ce{[NOCl]^{2}}$ / $\\ce{([Cl2][NO]^{2})}$\n(٢) (أ) تفاعل الاتحاد المباشر (التفاعل الطردي) هو السائد / لأن قيمة Kc له أكبر من واحد.(ب) تفاعل الاتحاد المباشر (التفاعل العكسي) هو السائد / لأن قيمة Kc لتفاعل الانحلال أقل من واحد."
+},
+{
+"id": "CH-L09-0058",
+"question": "الشكلان التاليان يعبران عن معدل التفاعل الطردي والعكسي «بدون ترتيب» لتفاعل غازي انعكاسي يتضمن غازات : $\\ce{O2}$ ، $\\ce{SO2}$ ، $\\ce{SO3}$\nاكتب رقمي المنحنيين المعبرين عن كل مما يلي، مع التفسير :(١) تركيز غاز $\\ce{O2}$\n(٢) تركيز غاز $\\ce{SO3}$",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "الشكل (١) يعبر عن معدل التفاعل : $\\ce{2 SO2 + O2 -> 2 SO3}$ ، بينما الشكل (٢) يعبر عن معدل التفاعل : $\\ce{2SO3}$ → $\\ce{2SO2}$ + $\\ce{O2}$\n(١) الشكل (١) تمثل فيه المتفاعلات بالمنحنيين (2) ، (3) لأن تركيزهما يكون أكبر ما يمكن في بداية التفاعل.∵ عدد مولات $\\ce{SO2}$ ضعف عدد مولات $\\ce{O2}$ ∴ $\\ce{[O2]}$ يعبر عنه بالمنحنيين (3) ، (6).(٢) ∵ $\\ce{SO3}$ في الشكل (١) يعبر عن المادة الناتجة وفي الشكل (٢) يعبر عن المادة المتفاعلة ∴ $\\ce{[SO3]}$ يعبر عنه بالمنحنيين (4) ، (1).",
+"figure": "figs/ch/concentration_effect/10.png",
+"figures": [
+"figs/ch/concentration_effect/10.png"
+]
+},
+{
+"id": "CH-L09-0059",
+"question": "أضيف 100 mL من حمض $\\ce{HCl}$ تركيزه 0.1 M إلى 4 g من مسحوق كربونات الكالسيوم، وتم تسجيل كمية غاز $\\ce{CO2}$ المتصاعدة كل 30 s في الجدول التالي :$\\ce{[CaCO3}$ = 100 g/mol]الزمن (s) : 30 ، 60 ، 90 ، 120 ، 150 ، 180 ، 210 ، 240 كمية غاز $\\ce{CO2}$ المتصاعدة (mL) : 40 ، 70 ، 88 ، 101 ، 110 ، 112 ، 112 ، 112\n(١) ماذا يحدث لمعدل التصادمات بين جزيئات المتفاعلات بمرور الزمن ؟(٢) ما سبب توقف التفاعل عند 180 s ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+}
+]
+},
+"archive": {
+"lesson": "تأثير تركيز المواد المتفاعلة على معدل التفاعل",
+"file": "./questions/chem/concentration_effect_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/concentration-effect/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) معدل التفاعل الحادث يقل بمرور الزمن، ∴ يقل معدل التصادمات بين جزيئات المتفاعلات بمرور الزمن.(٢) استهلاك كل حمض $\\ce{HCl}$"
+}
+]
+}

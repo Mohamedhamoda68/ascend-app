@@ -1,0 +1,2418 @@
+{
+"lesson": "5-3",
+"title": "الميثان",
+"chapter": 5,
+"archive_lesson_no": 19,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L19-0001",
+"question": "تسخين RCOONa مع الجير الصودى، يُكوِّن ..........",
+"explanation": "RCOONa + $\\ce{NaOH}$ → RH + $\\ce{Na2CO3}$ (بالتسخين مع الجير الصودى).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "RH + $\\ce{Na2CO3}$"
+},
+{
+"k": "ب",
+"t": "ROH + $\\ce{NaHCO3}$"
+},
+{
+"k": "ج",
+"t": "RCHO + $\\ce{Na2CO3}$"
+},
+{
+"k": "د",
+"t": "RNa + $\\ce{NaHCO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0002",
+"question": "التقطير الجاف لمركب بيوتانوات الصوديوم $\\ce{CH3(CH2)2COONa}$ فى وجود الجير الصودى، يُكوِّن ..........",
+"explanation": "$\\ce{C3H7COONa + NaOH -> C3H8 + Na2CO3}$ تُنزع مجموعة الكربوكسيل فيتكون البروبان.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "بروبان."
+},
+{
+"k": "ب",
+"t": "بروبين."
+},
+{
+"k": "ج",
+"t": "إيثان."
+},
+{
+"k": "د",
+"t": "بيوتان."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0003",
+"question": "سُمى أحد المركبات خطأ : 1 ، 1- ثنائى ميثيل بروبان، ما التسمية الصحيحة لهذا المركب تبعًا لنظام الأيوباك، وما الملح الصوديومى الذى يمكن تحضير هذا المركب منه بالتقطير الجاف ؟",
+"explanation": "أطول سلسلة فى المركب 4 ذرات كربون والميثيل على $\\ce{C2}$ : 2- ميثيل بيوتان. تُنزع $\\ce{COONa}$ ويحل محلها H ، فالملح : $\\ce{CH3CH2C(CH3)2COONa}$ (2 ، 2- ثنائى ميثيل بيوتانوات الصوديوم).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "التسمية : 1 ، 2- ثنائى ميثيل بروبان / الملح : 2 ، 2- ثنائى ميثيل بيوتانوات الصوديوم"
+},
+{
+"k": "ب",
+"t": "التسمية : 2- ميثيل بيوتان / الملح : 2- ميثيل بيوتانوات الصوديوم"
+},
+{
+"k": "ج",
+"t": "التسمية : 1 ، 2- ثنائى ميثيل بروبان / الملح : 2- ميثيل بيوتانوات الصوديوم"
+},
+{
+"k": "د",
+"t": "التسمية : 2- ميثيل بيوتان / الملح : 2 ، 2- ثنائى ميثيل بيوتانوات الصوديوم"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0004",
+"question": "الألكان الناتج من التقطير الجاف للملح ذو الصيغة (Cₙ$\\ce{H2}$ₙ₋$\\ce{1O2Na)}$ تكون صيغته ..........",
+"explanation": "الملح Cₙ$\\ce{H2}$ₙ₋$\\ce{1O2Na}$ هو Cₙ₋$\\ce{1H2}$ₙ₋$\\ce{1COONa}$ ينتج الألكان Cₙ₋$\\ce{1H2}$ₙ₋$\\ce{1H}$ = Cₙ₋$\\ce{1H2}$₍ₙ₋₁₎₊₂",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Cₙ$\\ce{H2}$ₙ₊₂"
+},
+{
+"k": "ب",
+"t": "Cₙ₋$\\ce{1H2}$₍ₙ₋₁₎₊₂"
+},
+{
+"k": "ج",
+"t": "Cₙ₋$\\ce{1H2}$₍ₙ₋₁₎₊₁"
+},
+{
+"k": "د",
+"t": "Cₙ$\\ce{H2}$ₙ"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0005",
+"question": "المركب ذو الصيغة Cₙ₋$\\ce{1H2}$ₙ ينتج من التقطير الجاف لـ ..........",
+"explanation": "Cₙ₋$\\ce{1H2}$ₙ = Cₙ₋$\\ce{1H2}$₍ₙ₋₁₎₊₂ ألكان به (n − 1) ذرة كربون. ينتج من الملح Cₙ₋$\\ce{1H2}$ₙ₋$\\ce{1COONa}$ أى Cₙ$\\ce{H2}$ₙ₋$\\ce{1O2Na}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Cₙ$\\ce{H2}$ₙ₋$\\ce{1O2Na}$"
+},
+{
+"k": "ب",
+"t": "Cₙ₋$\\ce{1H2}$₍ₙ₋₁₎₊$\\ce{2O2Na}$"
+},
+{
+"k": "ج",
+"t": "Cₙ$\\ce{H2}$₍ₙ₋₁₎₊$\\ce{2O2Na}$"
+},
+{
+"k": "د",
+"t": "Cₙ₋$\\ce{1H2}$₍ₙ₋₁₎₊$\\ce{1O2Na}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0006",
+"question": "بعد انتهاء عملية تحضير عينة من الميثان فى المعمل، نتج مسحوق (X) فى إناء التفاعل. أى مما يلى يُعبر عن ذوبان المسحوق (X) فى الماء ؟",
+"explanation": "المسحوق (X) هو $\\ce{Na2CO3}$ ويذوب فى الماء مكونًا محلولًا قلويًا (pH > 7).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "لا يذوب، لأن أكاسيد وكربونات الفلزات لا تذوب فى الماء."
+},
+{
+"k": "ب",
+"t": "يذوب مكونًا محلول قيمة pH له تساوى 7"
+},
+{
+"k": "ج",
+"t": "لا يذوب، لأن المركبات العضوية لا تذوب فى المذيبات القطبية."
+},
+{
+"k": "د",
+"t": "يذوب مكونًا محلول قيمة pH له أكبر من 7"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0007",
+"question": "أى مما يلى يُعد من المواد الصهارة ؟",
+"explanation": "أكسيد الكالسيوم فى الجير الصودى والفلورسبار فى استخلاص الألومنيوم كلاهما مادة صهارة تخفض درجة الانصهار.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "هيدروكسيد الصوديوم و أكسيد الكالسيوم."
+},
+{
+"k": "ب",
+"t": "أكسيد الكالسيوم و الفلورسبار"
+},
+{
+"k": "ج",
+"t": "هيدروكسيد الصوديوم و الفلورسبار."
+},
+{
+"k": "د",
+"t": "كربيد الكالسيوم و قطران الفحم."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0008",
+"question": "تتشابه طريقة تحضير غاز الميثان فى المعمل مع طريقة استخلاص الألومنيوم فى الصناعة، فى أن كلاهما ..........",
+"explanation": "فى تحضير الميثان يستخدم الجير الصودى $\\ce{(CaO}$ مادة صهارة)، وفى استخلاص الألومنيوم يستخدم الكريوليت والفلورسبار.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "من عمليات الأكسدة."
+},
+{
+"k": "ب",
+"t": "تستخدم فيه مادة صهارة."
+},
+{
+"k": "ج",
+"t": "يتم فى وجود وسط مائى."
+},
+{
+"k": "د",
+"t": "تستخدم فيه مذيبات عضوية."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0009",
+"question": "المركب السائل فى الظروف القياسية من الضغط و درجة الحرارة هو ..........",
+"explanation": "أقل عدد من ذرات الكربون فى الألكانات السائلة 5 : البنتان العادى.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "البروبان."
+},
+{
+"k": "ب",
+"t": "الإيثان."
+},
+{
+"k": "ج",
+"t": "البنتان العادى."
+},
+{
+"k": "د",
+"t": "2- ميثيل بروبان."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0010",
+"question": "أى الهيدروكربونات التالية يتوقع وجودها فى الغازات البترولية ؟",
+"explanation": "الغازات البترولية ألكانات صغيرة (1 إلى 4 ذرات كربون) مثل $\\ce{C3H8}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C3H8}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C7H14}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C16H34}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C20H22}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0011",
+"question": "الكيروسين من ..........",
+"explanation": "الكيروسين خليط من الألكانات.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الألكاينات."
+},
+{
+"k": "ب",
+"t": "الألكينات."
+},
+{
+"k": "ج",
+"t": "الهيدروكربونات الأروماتية."
+},
+{
+"k": "د",
+"t": "الألكانات."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0012",
+"question": "أى مما يلى يُعبر عن درجات غليان الأفراد الثلاثة الأولى من الألكانات ؟",
+"explanation": "الأفراد الثلاثة الأولى غازات فدرجات غليانها أقل من الصفر وتزداد بزيادة الكتلة : الميثان −160°C ، الإيثان −89°C ، البروبان −42°C",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الأول : 160°C ، الثانى : 89°C ، الثالث : 42°C"
+},
+{
+"k": "ب",
+"t": "الأول : 42°C ، الثانى : 89°C ، الثالث : 160°C"
+},
+{
+"k": "ج",
+"t": "الأول : −160°C ، الثانى : −89°C ، الثالث : −42°C"
+},
+{
+"k": "د",
+"t": "الأول : −42°C ، الثانى : −89°C ، الثالث : −160°C"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0013",
+"question": "الزيادة فى عدد ذرات كربون الألكانات ينتج عنها ..........",
+"explanation": "بزيادة عدد ذرات الكربون تزداد درجة الغليان فتقل القابلية للتطاير.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "انخفاض فى درجة غليانها."
+},
+{
+"k": "ب",
+"t": "انخفاض قابليتها للتطاير."
+},
+{
+"k": "ج",
+"t": "زيادة نشاطها الكيميائى."
+},
+{
+"k": "د",
+"t": "زيادة النسبة المئوية للهيدروچين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0014",
+"question": "أى المركبات التالية درجة غليانه هى الأكبر ؟",
+"explanation": "الأوكتان العادى به أكبر عدد من ذرات الكربون وغير متفرع فدرجة غليانه الأعلى.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "بيوتان عادى."
+},
+{
+"k": "ب",
+"t": "أوكتان عادى."
+},
+{
+"k": "ج",
+"t": "2 ، 2 ، 3- ثلاثى ميثيل بيوتان."
+},
+{
+"k": "د",
+"t": "2 ، 2- ثنائى ميثيل بروبان."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0015",
+"question": "شمع البرافين من ..........",
+"explanation": "شمع البرافين ألكانات صلبة، أى هيدروكربونات مشبعة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "المركبات الأروماتية."
+},
+{
+"k": "ب",
+"t": "الألكاينات."
+},
+{
+"k": "ج",
+"t": "الهيدروكربونات غير المشبعة."
+},
+{
+"k": "د",
+"t": "الهيدروكربونات المشبعة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0016",
+"question": "تذوب البارافينات فى ..........",
+"explanation": "البارافينات غير قطبية فتذوب فى المذيبات العضوية مثل البنزين $\\ce{C6H6}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2O(l)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NaCl(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C6H6(l)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{NaOH(aq)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0017",
+"question": "كل مما يلى من خواص الألكانات، عدا ..........",
+"explanation": "الألكانات تذوب فى المذيبات العضوية مثل الأسيتون، فالعبارة (أ) خاطئة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يذوب عدد قليل منها فى الأسيتون."
+},
+{
+"k": "ب",
+"t": "تعتبر خاملة كيميائيًا نسبيًا."
+},
+{
+"k": "ج",
+"t": "جميعها قابلة للاحتراق."
+},
+{
+"k": "د",
+"t": "قد تكون فى صورة صلبة أو سائلة أو غازية."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0018",
+"question": "أى مما يلى يُعبر عن الألكانات ؟",
+"explanation": "الألكانات تختلف فى درجات الغليان فيمكن فصلها بالتقطير التجزيئى.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تحترق فى الهواء مكونة بخار ماء وأكسچين."
+},
+{
+"k": "ب",
+"t": "لها نفس الصيغة البنائية."
+},
+{
+"k": "ج",
+"t": "يمكن فصلها عن بعضها بالتقطير التجزيئى."
+},
+{
+"k": "د",
+"t": "مركبات غير مشبعة."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0019",
+"question": "عدد مولات الأكسچين اللازمة لاحتراق 1 mol من الألكانات ذات السلسلة المفتوحة احتراقًا تامًا، يعين من العلاقة ..........«علمًا بأن n يساوى عدد ذرات الكربون فى الألكان»",
+"explanation": "Cₙ$\\ce{H2}$ₙ₊₂ + X $\\ce{O2}$ → n $\\ce{CO2}$ + (n + 1) H₂O2X = 2n + (n + 1) ، X = (3n + 1)/2",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "n + 2"
+},
+{
+"k": "ب",
+"t": "(n + 1)/2"
+},
+{
+"k": "ج",
+"t": "(3n + 1)/2"
+},
+{
+"k": "د",
+"t": "n"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0020",
+"question": "من الجدول المقابل : الميثان : الكتلة المولية 16 g/mol ، ΔH = −891 kJ/mol الإيثان : الكتلة المولية 30 g/mol ، ΔH = −1561 kJ/mol البروبان : الكتلة المولية 44 g/mol ، ΔH = −2220 kJ/mol البيوتان : الكتلة المولية 58 g/mol ، ΔH = −2878 kJ/mol أى الألكانات الآتية يعطى أكبر قدر من الطاقة عند احتراق 1 g منه ؟",
+"explanation": "الطاقة لكل جرام = ΔH ÷ الكتلة المولية : الميثان 891 ÷ 16 = 55.7 kJ وهى الأكبر (الإيثان 52 ، البروبان 50.5 ، البيوتان 49.6).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الميثان."
+},
+{
+"k": "ب",
+"t": "الإيثان."
+},
+{
+"k": "ج",
+"t": "البروبان."
+},
+{
+"k": "د",
+"t": "البيوتان."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0021",
+"question": "عند الاحتراق الكامل لعينة من أحد الهيدروكربونات يتكون 11 g من غاز ثانى أكسيد الكربون، 9 g من بخار الماء. ما الصيغة الجزيئية لهذا الهيدروكربون ؟[C = 12 , H = 1 , O = 16]",
+"explanation": "مولات $\\ce{CO2}$ = 11 ÷ 44 = 0.25 mol فعدد مولات C = 0.25 مولات $\\ce{H2O}$ = 9 ÷ 18 = 0.5 mol فعدد مولات H = $\\ce{1C}$ : H = 1 : 4 ، الصيغة $\\ce{CH4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C2H2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C2H6}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0022",
+"question": "ما كتلة غاز الأكسچين اللازمة لاحتراق 11.2 L من غاز البروبان (at STP) احتراقًا تامًا ؟[C = 12 , H = 1 , O = 16]",
+"explanation": "$\\ce{C3H8 + 5 O2 -> 3 CO2 + 4 H2O}$ مولات البروبان = 11.2 ÷ 22.4 = 0.5 mol ، مولات $\\ce{O2}$ = 2.5 mol الكتلة = 2.5 × 32 = 80 g",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "60 g"
+},
+{
+"k": "ب",
+"t": "80 g"
+},
+{
+"k": "ج",
+"t": "120 g"
+},
+{
+"k": "د",
+"t": "160 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0023",
+"question": "عدد مولات H₂O(v) الناتجة من الاحتراق التام لـ 1 mol من ألكان مفتوح السلسلة يساوى ..........",
+"explanation": "Cₙ$\\ce{H2}$ₙ₊₂ به (2n + 2) ذرة H فيعطى (n + 1) mol $\\ce{H2O}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "n"
+},
+{
+"k": "ب",
+"t": "n + 1"
+},
+{
+"k": "ج",
+"t": "2n + 2"
+},
+{
+"k": "د",
+"t": "3n + 1"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0024",
+"question": "ما حجم الغاز الحامضى (at STP) الناتج من الاحتراق التام لـ 0.5 mol من المركب الذى له أيزومر فى خليط غاز البوتاجاز ؟",
+"explanation": "المركب هو البيوتان $\\ce{C4H10}$ (له أيزومر 2- ميثيل بروبان فى البوتاجاز).0.5 mol بيوتان تعطى 2 mol $\\ce{CO2}$ = 2 × 22.4 = 44.8 L",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "11.2 L"
+},
+{
+"k": "ب",
+"t": "22.4 L"
+},
+{
+"k": "ج",
+"t": "44.8 L"
+},
+{
+"k": "د",
+"t": "67.2 L"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0025",
+"question": "وعاء يحتوى على عينة من غاز الميثان ووفرة من غاز الكلور مُعرض للأشعة فوق البنفسجية. ما المواد الموجودة فى هذا الوعاء بعد انتهاء التفاعل ؟",
+"explanation": "مع وفرة الكلور يستمر الاستبدال حتى $\\ce{CCl4}$ ويتكون $\\ce{HCl}$ فى كل خطوة. لا يتكون $\\ce{H2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CCl4}$ ✓ ، $\\ce{HCl}$ ✗ ، $\\ce{H2}$ ✗"
+},
+{
+"k": "ب",
+"t": "$\\ce{CCl4}$ ✗ ، $\\ce{HCl}$ ✓ ، $\\ce{H2}$ ✗"
+},
+{
+"k": "ج",
+"t": "$\\ce{CCl4}$ ✓ ، $\\ce{HCl}$ ✓ ، $\\ce{H2}$ ✗"
+},
+{
+"k": "د",
+"t": "$\\ce{CCl4}$ ✓ ، $\\ce{HCl}$ ✓ ، $\\ce{H2}$ ✓"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0026",
+"question": "يتفاعل الميثان مع الكلور فى سلسلة من تفاعلات الاستبدال. أى مما يلى يدل على درجة غليان كل من الميثان والناتج الرئيسى النهائى ؟",
+"explanation": "الميثان غاز فدرجة غليانه أقل من الصفر (−162°C). الناتج النهائى $\\ce{CCl4}$ سائل فدرجة غليانه أكبر من الصفر (77°C).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الميثان : −162°C ، الناتج النهائى : −77°C"
+},
+{
+"k": "ب",
+"t": "الميثان : 162°C ، الناتج النهائى : −77°C"
+},
+{
+"k": "ج",
+"t": "الميثان : −162°C ، الناتج النهائى : 77°C"
+},
+{
+"k": "د",
+"t": "الميثان : 162°C ، الناتج النهائى : 77°C"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0027",
+"question": "أى مما يلى يمثل الظروف اللازمة لإنتاج كلوريد الإيثيل ؟",
+"explanation": "لتكوين ناتج أحادى الاستبدال $\\ce{C2H5Cl}$ يلزم وفرة من الإيثان وكمية محدودة من الكلور فى $\\ce{UV}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "وفرة من غاز الإيثان و 1 mol من غاز الكلور فى $\\ce{UV}$"
+},
+{
+"k": "ب",
+"t": "غاز الإيثان ووفرة من غاز الكلور فى الظلام at 25°C"
+},
+{
+"k": "ج",
+"t": "1 mol من غاز الإيثان ووفرة من غاز الكلور فى $\\ce{UV}$"
+},
+{
+"k": "د",
+"t": "وفرة من غاز الإيثان و 1 mol من غاز الكلور at 100°C"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0028",
+"question": "عند تفاعل خليط من غازى الكلور والبروبان فى وجود $\\ce{UV}$ ينتج غاز غير عضوى يمكن الكشف عنه بواسطة ..........",
+"explanation": "الغاز غير العضوى هو $\\ce{HCl}$ ويكشف عنه بالنشادر $\\ce{NH3}$ (سحب بيضاء من $\\ce{NH4Cl)}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ca(OH)2(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NaOH(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NH3(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{SO2(g)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0029",
+"question": "كل مما يلى يُعبر عن غاز المستنقعات (X) ، عدا ..........",
+"explanation": "غاز المستنقعات هو الميثان. مشتقه ثلاثى الكلور هو الكلوروفورم $\\ce{CHCl3}$ ولا يستخدم فى التنظيف الجاف.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "X → C + $\\ce{2H2}$ (1000°C ، فى غياب الهواء)"
+},
+{
+"k": "ب",
+"t": "X + $\\ce{2Cl2}$ → $\\ce{CH2Cl2}$ + $\\ce{2HCl}$ $\\ce{(UV)}$"
+},
+{
+"k": "ج",
+"t": "المشتق ثلاثى كلورو (X) يستخدم فى التنظيف الجاف."
+},
+{
+"k": "د",
+"t": "الغاز (X) مصدر لتحضير خليط الاختزال فى فرن مدركس."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0030",
+"question": "يتفاعل أحد الهيدروكربونات الأليفاتية مع الفلور، تبعًا للمعادلة :Cₓ$\\ce{H6}$ + $\\ce{2F2}$ → Cₓ$\\ce{H4F2}$ + $\\ce{2HF}$ أى مما يلى يُعد صحيحًا ؟",
+"explanation": "Cₓ$\\ce{H6}$ + $\\ce{2F2}$ → Cₓ$\\ce{H4F2}$ + $\\ce{2HF}$ تفاعل استبدال، فالمركب ألكان $\\ce{(C2H6)}$. تفاعلات استبدال الألكانات بالهالوچينات تحتاج أشعة فوق بنفسجية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "التفاعل الحادث من نوع تفاعلات الإضافة."
+},
+{
+"k": "ب",
+"t": "الهيدروكربون المستخدم غير مشبع."
+},
+{
+"k": "ج",
+"t": "الصيغة الجزيئية للهيدروكربون المستخدم هى $\\ce{C3H6}$"
+},
+{
+"k": "د",
+"t": "يلزم لحدوث هذا التفاعل توافر أشعة فوق بنفسجية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0031",
+"question": "ما عدد أيزومرات الصيغة الجزيئية الناتجة من تفاعل 1 mol من البروبان مع 2 mol من البروم فى وجود الأشعة فوق البنفسجية ؟",
+"explanation": "$\\ce{C3H8 + 2 Br2 -> C3H6Br2 + 2 HBr}$ أيزومرات $\\ce{C3H6Br2}$ : 1 ، 1- ، 1 ، 2- ، 1 ، 3- ، 2 ، 2- ثنائى بروموبروبان = 4",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0032",
+"question": "يمكن استخدام المكون الرئيسى للغاز الطبيعى فى تحضير المركبات العضوية التالية، عدا ..........",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الإيثاين."
+},
+{
+"k": "ب",
+"t": "رباعى كلوروميثان."
+},
+{
+"k": "ج",
+"t": "الغاز المائى."
+},
+{
+"k": "د",
+"t": "الكلوروفورم."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0033",
+"question": "ما عدد المتشكلات أحادية الهالوچين للصيغة الجزيئية التى تحتوى على نفس عدد ذرات الكربون الموجودة فى أكبر ألكان غازى ؟",
+"explanation": "أكبر ألكان غازى هو البيوتان (4 ذرات كربون).C₄H₉X له 4 متشكلات.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "2"
+},
+{
+"k": "ب",
+"t": "3"
+},
+{
+"k": "ج",
+"t": "4"
+},
+{
+"k": "د",
+"t": "5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0034",
+"question": "يتصاعد (x) mol من أبخرة البروم عند تفاعل $10^{23}$ × 24.08 جزىء من بروميد الهيدروچين مع 2 mol من حمض الكبريتيك المركز. ما عدد مولات الهالوثان التى يدخل فى تركيبها (x) mol من البروم ؟",
+"explanation": "مولات $\\ce{HBr}$ = $24.08×10^{23}$ ÷ $6.02×10^{23}$ = 4 mol4HBr + $\\ce{2H2SO4}$ → $\\ce{2Br2}$ + $\\ce{2SO2}$ + $\\ce{4H2O}$ ، x = 2 mol $\\ce{Br2}$ = 4 mol ذرات Br الهالوثان $\\ce{CF3CHBrCl}$ به ذرة بروم واحدة، فالعدد 4 mol",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "1 mol"
+},
+{
+"k": "ب",
+"t": "2 mol"
+},
+{
+"k": "ج",
+"t": "3 mol"
+},
+{
+"k": "د",
+"t": "4 mol"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0035",
+"question": "أجرى تفاعل فى ظروف مناسبة بين 190.4 L من غاز الكلور مع 32 g من الغاز المحضر بالتقطير الجاف لأسيتات الصوديوم اللامائية مع الجير الصودى. ما عدد مولات المادة المتبقية بدون تفاعل ؟[C = 12 , H = 1 , Cl = 35.5]",
+"explanation": "الغاز هو الميثان : 32 ÷ 16 = 2 mol ، الكلور : 190.4 ÷ 22.4 = 8.5 molCH₄ + $\\ce{4Cl2}$ → $\\ce{CCl4}$ + $\\ce{4HCl}$ ، يلزم 8 mol $\\ce{Cl2}$ المتبقى 0.5 mol $\\ce{Cl2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "0.25 mol"
+},
+{
+"k": "ب",
+"t": "0.5 mol"
+},
+{
+"k": "ج",
+"t": "1 mol"
+},
+{
+"k": "د",
+"t": "2 mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L19-0036",
+"question": "وعاء زجاجى شفاف معرض للأشعة فوق البنفسجية يحتوى على $10^{23}$ × 12.04 جزىء من الميثان، 10 mol من غاز الكلور. ما المواد الموجودة فى وعاء التفاعل بعد انتهاء التفاعل ؟",
+"explanation": "مولات الميثان = $12.04×10^{23}$ ÷ $6.02×10^{23}$ = 2 mol يلزمها 8 mol $\\ce{Cl2}$ لتكوين $\\ce{CCl4}$ يتبقى 2 mol $\\ce{Cl2}$ ، فالموجود : $\\ce{Cl2}$ ، $\\ce{HCl}$ ، $\\ce{CCl4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Cl2}$ ، $\\ce{HCl}$ ، $\\ce{CCl4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{Cl2}$ ، $\\ce{HCl}$ ، $\\ce{CH2Cl2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Cl2}$ ، $\\ce{HCl}$ ، $\\ce{CHCl3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Cl2}$ ، $\\ce{HCl}$ ، $\\ce{CH3Cl}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0037",
+"question": "بعد إجراء عملية التقطير التجزيئى لزيت البترول يمكن تحويل جزيئات الهيدروكربونات طويلة السلسلة إلى بروبان، عن طريق ..........",
+"explanation": "تحويل الهيدروكربونات طويلة السلسلة إلى جزيئات أصغر يتم بالتكسير.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "عمليات التكسير."
+},
+{
+"k": "ب",
+"t": "عمليات التلبيد."
+},
+{
+"k": "ج",
+"t": "عمليات التنقية."
+},
+{
+"k": "د",
+"t": "عمليات البلمرة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0038",
+"question": "يمكن إجراء عملية تكسير حرارى حفزى للمركب الذى صيغته الكيميائية ..........",
+"explanation": "التكسير الحرارى الحفزى يُجرى للألكانات طويلة السلسلة مثل $\\ce{C6H14}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C3H6}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C3H8}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C6H14}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H6}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0039",
+"question": "ينتج عن التكسير الحرارى الحفزى لمركب $\\ce{C12H26}$ ثلاثة مركبات مختلفة (X) ، (Y) ، (Z). أى مما يلى يمكن أن يُعبر عن كل من المركبات (X) ، (Y) ، (Z) ؟",
+"explanation": "$\\ce{C12H26 -> C6H14 + C4H8 + C2H4}$ : هكسان + 1- بيوتين + إيثين.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : هكسان ، (Y) : إيثاين ، (Z) : 1- بيوتين"
+},
+{
+"k": "ب",
+"t": "(X) : أوكتان ، (Y) : ألكين ، (Z) : ألكاين"
+},
+{
+"k": "ج",
+"t": "(X) : بيوتان ، (Y) : ألكين ، (Z) : ألكان"
+},
+{
+"k": "د",
+"t": "(X) : هكسان ، (Y) : 1- بيوتين ، (Z) : إيثين"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0040",
+"question": "المعادلة الآتية تعبر عن إحدى العمليات التى تُجرى على أحد نواتج زيت البترول فى الظروف المناسبة للتفاعل : مركب (X) → $\\ce{C8H18}$ + $\\ce{C4H8}$ + $\\ce{2C2H4}$\nأى مما يلى يُعبر عن العملية السابقة ؟",
+"explanation": "تحويل جزىء طويل السلسلة إلى جزيئات أصغر تكسير حرارى حفزى، ويُجرى للألكانات Cₙ$\\ce{H2}$ₙ₊₂",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "العملية : تقطير جاف ، الصيغة العامة للمركب (X) : Cₙ$\\ce{H2}$ₙ₋₂"
+},
+{
+"k": "ب",
+"t": "العملية : تقطير جاف ، الصيغة العامة للمركب (X) : Cₙ$\\ce{H2}$ₙ₊₂"
+},
+{
+"k": "ج",
+"t": "العملية : تكسير حرارى حفزى ، الصيغة العامة للمركب (X) : Cₙ$\\ce{H2}$ₙ₊₂"
+},
+{
+"k": "د",
+"t": "العملية : تكسير حرارى حفزى ، الصيغة العامة للمركب (X) : Cₙ$\\ce{H2}$ₙ"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0041",
+"question": "عند التكسير الحرارى الحفزى للمركب (X) يتكون مركب غير مشبع (Y) ومركب مشبع تكون نسبته فى خليط البوتاجاز المستخدم فى المناطق الباردة هى الأكبر، فإذا كان عدد ذرات الكربون فى جزىء من المركب غير المشبع أكبر بمقدار 4 عن عددها فى جزىء المركب الآخر الناتج. ما الحالة الفيزيائية للمركب (X) والصيغة الجزيئية للمركب (Y) ؟",
+"explanation": "المركب المشبع هو البروبان $\\ce{C3H8}$ فالألكين C₇H₁₄X = $\\ce{C10H22}$ وهو سائل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(X) : سائل ، (Y) : $\\ce{C7H14}$"
+},
+{
+"k": "ب",
+"t": "(X) : سائل ، (Y) : $\\ce{C6H12}$"
+},
+{
+"k": "ج",
+"t": "(X) : صلب ، (Y) : $\\ce{C7H14}$"
+},
+{
+"k": "د",
+"t": "(X) : صلب ، (Y) : $\\ce{C6H12}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0042",
+"question": "المخطط التالى يوضح نواتج إحدى عمليات التكسير الحرارى الحفزى : أى مما يلى يُعبر عن كل من المادتين (P) ، (Q) ؟",
+"explanation": "(P) كتلتها المولية 28 : الإيثين C₂H₄(Q) وقود السيارات : الأوكتان.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(P) : أوكتان ، (Q) : إيثين."
+},
+{
+"k": "ب",
+"t": "(P) : إيثين ، (Q) : أوكتين."
+},
+{
+"k": "ج",
+"t": "(P) : إيثين ، (Q) : أوكتان."
+},
+{
+"k": "د",
+"t": "(P) : أوكتين ، (Q) : إيثين."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/methane/01.png",
+"figures": [
+"figs/ch/methane/01.png"
+]
+},
+{
+"id": "CH-L19-0043",
+"question": "أى مما يأتى يُعبر عن التصنيف الصحيح لأحد تفاعلات الألكانات ؟",
+"explanation": "$\\ce{C2H6 + Cl2 -> C2H5Cl + HCl}$ تفاعل استبدال.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH4 -> C + 2 H2}$ : هدرجة حفزية."
+},
+{
+"k": "ب",
+"t": "$\\ce{(CH3)2CHCH2CH3 + 8 O2 -> 5 CO2 + 6 H2O}$ : إضافة."
+},
+{
+"k": "ج",
+"t": "$\\ce{C8H18 -> C4H10 + C4H8}$ : تقطير تجزيئى."
+},
+{
+"k": "د",
+"t": "$\\ce{C2H6 + Cl2 -> C2H5Cl + HCl}$ : استبدال."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0044",
+"question": "تفاعل غاز الميثان مع بخار الماء مكونًا الغاز المائى من التفاعلات الانعكاسية. أى مما يلى يُعبر عن العوامل التى تؤدى إلى زيادة غاز الميثان المتحول إلى الغاز المائى ؟",
+"explanation": "$\\ce{CH4 + H2O <=> CO + 3 H2}$ : عدد مولات الغازات يزداد (2 → 4). يزداد التحول بتقليل الضغط وزيادة بخار الماء.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الضغط : يزداد ، بخار الماء : يقل"
+},
+{
+"k": "ب",
+"t": "الضغط : يزداد ، بخار الماء : يزداد"
+},
+{
+"k": "ج",
+"t": "الضغط : يقل ، بخار الماء : يزداد"
+},
+{
+"k": "د",
+"t": "الضغط : يقل ، بخار الماء : يقل"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0045",
+"question": "عند تسخين أبسط هيدروكربون بمعزل عن الهواء at 1000°C يتكون الغاز (A). فإذا كانت خلية وقود تستهلك 1500 L من الغاز (A) at STP فما عدد مولات الغاز (B) المستهلك فى نفس الخلية ؟",
+"explanation": "$\\ce{CH4 -> C + 2 H2}$ فالغاز (A) هو الهيدروچين، و (B) هو الأكسچين. مولات $\\ce{H2}$ = 1500 ÷ 22.4 = 66.96 mol2H₂ + $\\ce{O2}$ → $\\ce{2H2O}$ ، مولات $\\ce{O2}$ = 33.48 mol",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "133.92 mol"
+},
+{
+"k": "ب",
+"t": "66.96 mol"
+},
+{
+"k": "ج",
+"t": "33.48 mol"
+},
+{
+"k": "د",
+"t": "16.74 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0046",
+"question": "ما عدد مولات غاز الكلور اللازمة للتفاعل مع 1 mol من غاز الإيثان لتكوين 1 mol من المركب المستخدم فى عمليات التنظيف الجاف ؟",
+"explanation": "المركب المستخدم فى التنظيف الجاف من الإيثان : 1 ، 1 ، 1- ثلاثى كلوروإيثان.$\\ce{C2H6 + 3 Cl2 -> CH3CCl3 + 3 HCl}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "1 mol"
+},
+{
+"k": "ب",
+"t": "2 mol"
+},
+{
+"k": "ج",
+"t": "3 mol"
+},
+{
+"k": "د",
+"t": "6 mol"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L19-0047",
+"question": "ما نوع التفاعل المستخدم فى تحضير الفريون $\\ce{CF2Cl2}$ من الميثان ؟",
+"explanation": "الفريون يحضر من الميثان باستبدال ذرات الهيدروچين بالهالوچينات.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الاستبدال."
+},
+{
+"k": "ب",
+"t": "الإضافة."
+},
+{
+"k": "ج",
+"t": "النزع."
+},
+{
+"k": "د",
+"t": "البلمرة."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L19-0048",
+"question": "أى المواد التالية يؤدى تفاعلها معًا إلى تكوين خليط غازى يمكن تحويله إلى وقود سائل ؟",
+"explanation": "$\\ce{CH4}$ + $\\ce{H2O}$ → $\\ce{CO}$ + $\\ce{3H2}$ (الغاز المائى) ويمكن تحويله إلى وقود سائل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الميثان وغاز الأكسچين."
+},
+{
+"k": "ب",
+"t": "الحديد وبخار الماء."
+},
+{
+"k": "ج",
+"t": "ثنائى كلوروميثان وغاز الكلور."
+},
+{
+"k": "د",
+"t": "الميثان وبخار الماء."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0049",
+"question": "ما الترتيب الصحيح لخطوات الحصول على المادة المستخدمة كصبغة فى الحبر الأسود من الملح الصوديومى لحمض الخليك ؟",
+"explanation": "تقطير جاف لأسيتات الصوديوم مع الجير الصودى يعطى الميثان. ثم تسخين الميثان بمعزل عن الهواء يعطى أسود الكربون (C + $\\ce{2H2)}$.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تقطير تجزيئى، ثم تسخين بمعزل عن الهواء."
+},
+{
+"k": "ب",
+"t": "تقطير جاف، ثم تسخين فى الهواء."
+},
+{
+"k": "ج",
+"t": "تقطير تجزيئى، ثم تسخين فى الهواء."
+},
+{
+"k": "د",
+"t": "تقطير جاف، ثم تسخين بمعزل عن الهواء."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L19-0050",
+"question": "من المخطط التالى : أى مما يلى يدل على أنواع كل من العمليات (1) ، (2) ، (3) ؟",
+"explanation": "(1) $\\ce{C8H18}$ → $\\ce{C4H10}$ + $\\ce{C4H8}$ : تكسير حرارى حفزى.(2) احتراق البيوتان يعطى $\\ce{CO2}$ و $\\ce{H2O}$\n(3) $\\ce{CO2}$ + $\\ce{CH4}$ → $\\ce{2CO}$ + $\\ce{2H2}$ : أكسدة واختزال.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+}
+]
+},
+"archive": {
+"lesson": "الميثان",
+"file": "./questions/chem/methane.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/methane/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : تكسير حرارى حفزى ، (2) : أكسدة واختزال ، (3) : تعادل"
+},
+{
+"k": "ب",
+"t": "(1) : تقطير تجزيئى ، (2) : احتراق ، (3) : أكسدة واختزال"
+},
+{
+"k": "ج",
+"t": "(1) : تكسير حرارى حفزى ، (2) : احتراق ، (3) : أكسدة واختزال"
+},
+{
+"k": "د",
+"t": "(1) : تقطير تجزيئى ، (2) : أكسدة واختزال ، (3) : تعادل"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/methane/02.png",
+"figures": [
+"figs/ch/methane/02.png"
+]
+}
+]
+}

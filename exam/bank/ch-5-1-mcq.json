@@ -1,0 +1,1826 @@
+{
+"lesson": "5-1",
+"title": "مقدمة الكيمياء العضوية",
+"chapter": 5,
+"archive_lesson_no": 17,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L17-0001",
+"question": "كل مما يلى يُعد صحيحًا بالنسبة لأول مركب عضوى تم تحضيره فى المعمل، عدا إنه ..........",
+"explanation": "أول مركب عضوى حُضر فى المعمل هو اليوريا (فوهلر). اليوريا تذوب فى الماء، فالعبارة (د) خاطئة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أحد مكوناته عنصر النيتروجين."
+},
+{
+"k": "ب",
+"t": "يمكن تحضيره من مركب غير عضوى."
+},
+{
+"k": "ج",
+"t": "يتكون بشكل طبيعى فى أجسام الحيوانات."
+},
+{
+"k": "د",
+"t": "لا يذوب فى الماء."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0002",
+"question": "فشلت نظرية القوى الحيوية بسبب المركب ..........",
+"explanation": "حضر فوهلر اليوريا $\\ce{(NH2)2CO}$ من مادة غير عضوية فسقطت نظرية القوى الحيوية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{NH4CNO}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{(NH2)2CO}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NH4SCN}$"
+},
+{
+"k": "د",
+"t": "$\\ce{(NH4)2CO}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L17-0003",
+"question": "يهتم علم الكيمياء العضوية بدراسة مركبات ..........",
+"explanation": "الكيمياء العضوية هى كيمياء مركبات الكربون.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الهيدروجين."
+},
+{
+"k": "ب",
+"t": "الكبريت."
+},
+{
+"k": "ج",
+"t": "الأكسجين."
+},
+{
+"k": "د",
+"t": "الكربون."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0004",
+"question": "صُنفت المركبات العضوية بعد تحضير اليوريا على أساس ..........",
+"explanation": "بعد تحضير اليوريا صارت المركبات تصنف حسب بنيتها التركيبية لا حسب مصدرها.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "مصدرها."
+},
+{
+"k": "ب",
+"t": "بنيتها التركيبية."
+},
+{
+"k": "ج",
+"t": "حالتها الفيزيائية."
+},
+{
+"k": "د",
+"t": "عدد ذرات الكربون فيها."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L17-0005",
+"question": "يمكن التمييز بين شمع البرافين و الأسيتون عن طريق ..........",
+"explanation": "كلاهما لا يوصل الكهرباء ويعطى $\\ce{CO2}$ و $\\ce{H2O}$ عند الاحتراق ويذوب فى البنزين. لكن الشمع صلب والأسيتون سائل، فالفرق فى الحالة الفيزيائية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "التوصيل الكهربى."
+},
+{
+"k": "ب",
+"t": "نواتج الاحتراق."
+},
+{
+"k": "ج",
+"t": "الذوبان فى البنزين."
+},
+{
+"k": "د",
+"t": "الحالة الفيزيائية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0006",
+"question": "كل مما يلى من خواص المركبات العضوية، عدا أن ..........",
+"explanation": "ليست كل المركبات العضوية قابلة للبلمرة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "معظمها ضعيفة التأين."
+},
+{
+"k": "ب",
+"t": "تفاعلاتها بطيئة."
+},
+{
+"k": "ج",
+"t": "جميعها قابلة للبلمرة."
+},
+{
+"k": "د",
+"t": "جميعها تحتوى على روابط تساهمية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L17-0007",
+"question": "الاحتراق الكامل للإثير ثنائى الميثيل يعطى ..........",
+"explanation": "الإثير ثنائى الميثيل مركب عضوى (C, H, O) فاحتراقه الكامل يعطى $\\ce{CO2}$ و $\\ce{H2O}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C2H5OH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{H2O}$ + $\\ce{CO2}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H4}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C2H2}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L17-0008",
+"question": "يتفق الكحول الإيثيلى مع ملح كلوريد الصوديوم فى ..........",
+"explanation": "الكحول الإيثيلى وكلوريد الصوديوم كلاهما يذوب فى الماء.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الحالة الفيزيائية."
+},
+{
+"k": "ب",
+"t": "التفاعل مع فلز الصوديوم."
+},
+{
+"k": "ج",
+"t": "نوع الروابط فى الجزىء."
+},
+{
+"k": "د",
+"t": "الذوبان فى الماء."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0009",
+"question": "تتميز معظم المركبات العضوية بخاصية ..........",
+"explanation": "معظم المركبات العضوية درجات انصهارها وغليانها منخفضة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "انخفاض درجة الانصهار."
+},
+{
+"k": "ب",
+"t": "ارتفاع درجة الغليان."
+},
+{
+"k": "ج",
+"t": "قابلية الذوبان فى الماء."
+},
+{
+"k": "د",
+"t": "توصيل محاليلها المائية للكهرباء."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L17-0010",
+"question": "الجدول الآتى يوضح بعض أوجه المقارنة بين المركبين (A) ، (B) المتقاربين فى الكتلة المولية :(A) : تساهمى ، غاز ، لا يذوب فى الماء ، قابل للاشتعال.(B) : أيونى ، صلب ، يذوب فى الماء ، غير قابل للاشتعال. ما اسم كل من المركبين (A) ، (B) ؟",
+"explanation": "(A) تساهمى غازى قابل للاشتعال: البيوتان (النفثالين صلب والكحول سائل $\\ce{).(B)}$ أيونى صلب يذوب فى الماء: كلوريد الصوديوم.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(A) : النفثالين ، (B) : كلوريد الصوديوم."
+},
+{
+"k": "ب",
+"t": "(A) : البيوتان ، (B) : كلوريد الصوديوم."
+},
+{
+"k": "ج",
+"t": "(A) : ثانى أكسيد الكربون ، (B) : شمع البرافين."
+},
+{
+"k": "د",
+"t": "(A) : الكحول الإيثيلى ، (B) : شمع البرافين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L17-0011",
+"question": "كل مما يلى يُعد صحيحًا، عدا ..........",
+"explanation": "فى (د) ذرة النيتروجين مرتبطة برابطتين فقط، والنيتروجين ثلاثى التكافؤ. فالرابطة مكتوبة بشكل خاطئ.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/organic_intro/01.png",
+"figures": [
+"figs/ch/organic_intro/01.png"
+]
+},
+{
+"id": "CH-L17-0012",
+"question": "النموذجان المقابلان : يعبرا عن الجزىء XY₂ و الجزىء Z₂Y ما النموذج المعبر عن الجزىء الناتج من اتحاد العنصرين (X) ، (Z) ؟",
+"explanation": "XY₂ هو $\\ce{CO2}$ و Z₂Y هو $\\ce{H2O}$ ، فالعنصر X كربون و Z هيدروجين. اتحادهما يعطى $\\ce{CH4}$ (ذرة مركزية مرتبطة بأربع ذرات).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/organic_intro/02.png",
+"figures": [
+"figs/ch/organic_intro/02.png"
+]
+},
+{
+"id": "CH-L17-0013",
+"question": "جزىء المركب العضوى المقابل : غير موضح به ذرات الهيدروجين. ما عدد ذرات الهيدروجين فى هذا الجزىء وما نوع هذا المركب ؟",
+"explanation": "الحلقة بها ذرة نيتروجين فهى غير متجانسة، وكل الروابط أحادية فهى مشبعة. كل ذرة كربون تحمل 2 H (المجموع 6) والنيتروجين يحمل 1 H ، فالمجموع 7",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "7 / حلقى مشبع متجانس."
+},
+{
+"k": "ب",
+"t": "8 / حلقى مشبع غير متجانس."
+},
+{
+"k": "ج",
+"t": "8 / حلقى مشبع متجانس."
+},
+{
+"k": "د",
+"t": "7 / حلقى مشبع غير متجانس."
+}
+],
+"answer": "د",
+"figure": "figs/ch/organic_intro/03.png",
+"figures": [
+"figs/ch/organic_intro/03.png"
+]
+},
+{
+"id": "CH-L17-0014",
+"question": "أى أزواج المركبات التالية يُعتبر من المشابهات الجزيئية ؟",
+"explanation": "$\\ce{CH3COOH}$ و $\\ce{HCOOCH3}$ لهما نفس الصيغة الجزيئية $\\ce{C2H4O2}$ فهما أيزومران.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H6}$ ، $\\ce{C2H2}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C3H8}$ ، $\\ce{C2H6}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C2H5OH}$ ، $\\ce{CH3OH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3COOH}$ ، $\\ce{HCOOCH3}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0015",
+"question": "المركبات الآتية تعتبر أيزومرات لصيغة جزيئية واحدة، عدا ..........",
+"explanation": "(أ) ، (ب) ، (د) صيغتها $\\ce{C3H8O(}$ ج) صيغته $\\ce{C3H6O}$ فهو ليس أيزومرًا لها.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/organic_intro/04.png",
+"figures": [
+"figs/ch/organic_intro/04.png"
+]
+},
+{
+"id": "CH-L17-0016",
+"question": "من الصيغ البنائية التالية : أى مما يلى يكون أيزومرات لبعضها ؟",
+"explanation": "(١) ، (٢) صيغتهما $\\ce{C4H10}$\n(٣) صيغته $\\ce{C4H8}$ و (٤) صيغته $\\ce{C5H12}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(١) ، (٢)."
+},
+{
+"k": "ب",
+"t": "(٣) ، (٤)."
+},
+{
+"k": "ج",
+"t": "(١) ، (٢) ، (٣)."
+},
+{
+"k": "د",
+"t": "(١) ، (٢) ، (٤)."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/organic_intro/05.png",
+"figures": [
+"figs/ch/organic_intro/05.png"
+]
+},
+{
+"id": "CH-L17-0017",
+"question": "كل مما يأتى يعتبر أيزومرات لصيغة جزيئية واحدة، عدا ..........",
+"explanation": "(أ) ، (ب) ، (ج) صيغتها $\\ce{C4H8(}$ د) صيغته $\\ce{C4H4}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/organic_intro/06.png",
+"figures": [
+"figs/ch/organic_intro/06.png"
+]
+},
+{
+"id": "CH-L17-0018",
+"question": "أى زوج من الهيدروكربونات الآتية يمثل أيزومر للآخر ؟",
+"explanation": "(1) $\\ce{C3H8}$ ، (2) $\\ce{C4H10}$ ، (3) $\\ce{C4H8}$ ، (4) $\\ce{C4H10}$ فالمركبان (2) ، (4) أيزومران.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) ، (2)."
+},
+{
+"k": "ب",
+"t": "(1) ، (4)."
+},
+{
+"k": "ج",
+"t": "(2) ، (3)."
+},
+{
+"k": "د",
+"t": "(2) ، (4)."
+}
+],
+"answer": "د",
+"figure": "figs/ch/organic_intro/07.png",
+"figures": [
+"figs/ch/organic_intro/07.png"
+]
+},
+{
+"id": "CH-L17-0019",
+"question": "ما الصيغة الجزيئية للمركب المقابل ؟",
+"explanation": "الجزىء به 12 ذرة كربون وذرتا نيتروجين و 8 ذرات هيدروجين: $\\ce{C12H8N2}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H4N}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C6H6N}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C12H8N2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C12H12N2}$"
+}
+],
+"answer": "ج",
+"figure": "figs/ch/organic_intro/08.png",
+"figures": [
+"figs/ch/organic_intro/08.png"
+]
+},
+{
+"id": "CH-L17-0020",
+"question": "ما الصيغة الجزيئية للمركب المقابل ؟",
+"explanation": "حلقة سداسية مشبعة $\\ce{(C6H10)}$ عليها مجموعتا ميثيل: $\\ce{C8H16}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C8H10}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C8H12}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C8H14}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C8H16}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/organic_intro/09.png",
+"figures": [
+"figs/ch/organic_intro/09.png"
+]
+},
+{
+"id": "CH-L17-0021",
+"question": "يمكن التمييز بين أيزومران لهما الصيغة الجزيئية $\\ce{C2H6O}$ باستخدام ..........",
+"explanation": "أيزوميرا $\\ce{C2H6O}$ هما الكحول الإيثيلى والإثير ثنائى الميثيل. الكحول يتفاعل مع فلز البوتاسيوم ويتصاعد الهيدروجين، والإثير لا يتفاعل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "كبريتات النحاس اللامائية."
+},
+{
+"k": "ب",
+"t": "بيكربونات الصوديوم."
+},
+{
+"k": "ج",
+"t": "فلز البوتاسيوم."
+},
+{
+"k": "د",
+"t": "محلول هيدروكسيد الكالسيوم."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L17-0022",
+"question": "يمكن التمييز بين الماء والكحول الإيثيلى النقى باستخدام ..........",
+"explanation": "كبريتات النحاس اللامائية البيضاء تزرق مع الماء ولا تتأثر بالكحول النقى.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CuSO4(s)}$ لامائية."
+},
+{
+"k": "ب",
+"t": "$\\ce{CuSO4(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ca(OH)2(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CaCO3(s)}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L17-0023",
+"question": "عند إمرار بخار الماء على برادة حديد مسخنة لدرجة الإحمرار، ثم إمرار الغاز الناتج على مسحوق أكسيد النحاس $\\ce{(II)}$ مسخن لدرجة الإحمرار، تتكون المواد التالية، عدا ..........",
+"explanation": "$\\ce{3Fe}$ + $\\ce{4H2O}$ → $\\ce{Fe3O4}$ + $\\ce{4H2H2}$ + $\\ce{CuO}$ → Cu + $\\ce{H2O}$ لا يتكون الأكسجين.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "النحاس."
+},
+{
+"k": "ب",
+"t": "أكسيد الحديد المغناطيسى."
+},
+{
+"k": "ج",
+"t": "الأكسجين."
+},
+{
+"k": "د",
+"t": "بخار الماء."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L17-0024",
+"question": "المركب XSO₄ يستخدم كمبيد للفطريات فى عمليات تنقية مياه الشرب. ما الدور الذى يقوم به المركب XO فى تجربة الكشف عن العناصر المكونة للبنزين العطرى ؟",
+"explanation": "XSO₄ هو $\\ce{CuSO4}$ ، فالمركب XO هو $\\ce{CuOCuO}$ يؤكسد الكربون إلى $\\ce{CO2}$ والهيدروجين إلى $\\ce{H2O}$ فهو عامل مؤكسد.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الكشف عن H₂O(v) فقط."
+},
+{
+"k": "ب",
+"t": "الكشف عن $\\ce{CO2(g)}$ فقط."
+},
+{
+"k": "ج",
+"t": "العامل المختزل."
+},
+{
+"k": "د",
+"t": "العامل المؤكسد."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0025",
+"question": "يمكن التعرف على العنصر الناتج من تجربة الكشف عن العناصر المكونة لمركب هيدروكربونى باستخدام ..........",
+"explanation": "العنصر الناتج هو النحاس من اختزال $\\ce{CuO}$ النحاس يتفاعل مع حمض النيتريك فيمكن التعرف عليه به.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{Ca(OH)2(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CuSO4(s)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HNO3(l)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{(NH4)2CO3(aq)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L17-0026",
+"question": "أى مما يلى قد يُعبر عن ترتيب ذرات الكربون فى المركبات التى صيغتها الكيميائية $\\ce{C5H12}$ ؟",
+"explanation": "$\\ce{C5H12}$ ألكان (Cₙ$\\ce{H2}$ₙ₊₂)، فسلسلته مستمرة أو متفرعة وليست حلقية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "سلسلة مستمرة ✗ ، سلسلة متفرعة ✗ ، حلقية ✓"
+},
+{
+"k": "ب",
+"t": "سلسلة مستمرة ✓ ، سلسلة متفرعة ✗ ، حلقية ✓"
+},
+{
+"k": "ج",
+"t": "سلسلة مستمرة ✗ ، سلسلة متفرعة ✓ ، حلقية ✗"
+},
+{
+"k": "د",
+"t": "سلسلة مستمرة ✓ ، سلسلة متفرعة ✓ ، حلقية ✗"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0027",
+"question": "أى الصيغ التالية تمثل ألكان ؟",
+"explanation": "الألكان يتبع Cₙ$\\ce{H2}$ₙ₊₂ ، وعند n = 4 : $\\ce{C4H10}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C6H12}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C4H10}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C4H6}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C6H6}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L17-0028",
+"question": "الصيغة البنائية للمركب $\\ce{C3H4}$ تتضمن روابط تساهمية ..........",
+"explanation": "$\\ce{C3H4}$ هو البروباين $\\ce{HC}$≡C–$\\ce{CH3}$ وبه روابط أحادية وثلاثية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أحادية فقط."
+},
+{
+"k": "ب",
+"t": "ثلاثية فقط."
+},
+{
+"k": "ج",
+"t": "ثنائية وثلاثية."
+},
+{
+"k": "د",
+"t": "أحادية وثلاثية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0029",
+"question": "الصيغة الجزيئية $\\ce{C5H10}$ تُعبر عن مركب ..........",
+"explanation": "$\\ce{C5H10}$ يتبع Cₙ$\\ce{H2}$ₙ مثل البنتين وهو مركب أليفاتى.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أليفاتى."
+},
+{
+"k": "ب",
+"t": "أروماتى."
+},
+{
+"k": "ج",
+"t": "حلقى غير مشبع."
+},
+{
+"k": "د",
+"t": "من الأسيتيلينات."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L17-0030",
+"question": "الصيغة الجزيئية $\\ce{C4H8}$ لها أيزومرين مفتوحى السلسلة يتضمنان روابط تساهمية ..........",
+"explanation": "أيزومرا $\\ce{C4H8}$ مفتوحا السلسلة هما 1-بيوتين و 2-بيوتين، وبهما روابط أحادية وثنائية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أحادية فقط."
+},
+{
+"k": "ب",
+"t": "ثنائية فقط."
+},
+{
+"k": "ج",
+"t": "أحادية وثنائية."
+},
+{
+"k": "د",
+"t": "أحادية وثلاثية."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L17-0031",
+"question": "كل مما يلى يُعبر عن مركب الصيغة الجزيئية له $\\ce{C3H4}$ ، عدا ..........",
+"explanation": "$\\ce{C3H4}$ يتبع Cₙ$\\ce{H2}$ₙ₋₂ وليس Cₙ$\\ce{H2}$ₙ",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "من سلسلة الألكاينات."
+},
+{
+"k": "ب",
+"t": "يحتوى الجزىء منه على رابطتين باى."
+},
+{
+"k": "ج",
+"t": "يسمى البروباين."
+},
+{
+"k": "د",
+"t": "يتبع القانون العام Cₙ$\\ce{H2}$ₙ"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0032",
+"question": "كل مما يلى يُعبر عن الصيغة الجزيئية $\\ce{C3H6}$ ، عدا ..........",
+"explanation": "$\\ce{C3H6}$ قد يكون البروبين (به رابطة ثنائية) أو البروبان الحلقى (مشبع). والمركبات الأروماتية تحتوى على حلقة بنزين، فلا يكون أروماتيًا.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتبع القانون العام Cₙ$\\ce{H2}$ₙ"
+},
+{
+"k": "ب",
+"t": "مركب حلقى مشبع."
+},
+{
+"k": "ج",
+"t": "يحتوى على الرابطة (=)."
+},
+{
+"k": "د",
+"t": "مركب حلقى أروماتى."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0033",
+"question": "تصنيفات المركبات الآتية جميعها صحيحة، عدا ..........",
+"explanation": "المركب (أ) حلقته بها ذرة نيتروجين، فهو حلقى غير متجانس وليس متجانسًا.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/organic_intro/10.png",
+"figures": [
+"figs/ch/organic_intro/10.png"
+]
+},
+{
+"id": "CH-L17-0034",
+"question": "أى الصيغ الكيميائية التالية تُعبر عن مركب حلقى مشبع غير متجانس ؟",
+"explanation": "الحلقى المشبع غير المتجانس روابطه أحادية فقط وبه ذرة غير الكربون.$\\ce{C5H11N}$ (البيبريدين) هو المشبع، والباقى به روابط ثنائية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C5H5N}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{C5H11N}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{C5H9N}$"
+},
+{
+"k": "د",
+"t": "$\\ce{C5H7N}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L17-0035",
+"question": "يختلف الهكسان الحلقى عن البنزين العطرى فى ..........",
+"explanation": "الهكسان الحلقى $\\ce{C6H12}$ والبنزين $\\ce{C6H6}$ يتفقان فى عدد ذرات الكربون ويختلفان فى عدد ذرات الهيدروجين والصيغة الجزيئية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "عدد ذرات الكربون فقط."
+},
+{
+"k": "ب",
+"t": "عدد ذرات الهيدروجين فقط."
+},
+{
+"k": "ج",
+"t": "عدد ذرات الكربون والصيغة الجزيئية."
+},
+{
+"k": "د",
+"t": "عدد ذرات الهيدروجين والصيغة الجزيئية."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0036",
+"question": "النفثالين يعتبر من المركبات ..........",
+"explanation": "النفثالين حلقتا بنزين ملتحمتان، فهو حلقى غير مشبع (أروماتى).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "الأليفاتية المشبعة."
+},
+{
+"k": "ب",
+"t": "الأليفاتية غير المشبعة."
+},
+{
+"k": "ج",
+"t": "الحلقية المشبعة."
+},
+{
+"k": "د",
+"t": "الحلقية غير المشبعة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L17-0037",
+"question": "كل مما يأتى يعبر عن المركب الذى صيغته الجزيئية $\\ce{C6H6}$ ، عدا أنه ..........",
+"explanation": "البنزين $\\ce{C6H6}$ له رائحة مميزة، فليس عديم الرائحة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+}
+]
+},
+"archive": {
+"lesson": "مقدمة الكيمياء العضوية",
+"file": "./questions/chem/organic_intro.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/organic-chemistry/organic-intro/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أروماتى."
+},
+{
+"k": "ب",
+"t": "حلقى متجانس."
+},
+{
+"k": "ج",
+"t": "غير مشبع."
+},
+{
+"k": "د",
+"t": "عديم الرائحة."
+}
+],
+"answer": "د"
+}
+]
+}

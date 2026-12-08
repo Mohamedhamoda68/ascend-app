@@ -1,0 +1,1630 @@
+{
+"lesson": "3-1",
+"title": "معدل التفاعل الكيميائي",
+"chapter": 3,
+"archive_lesson_no": 8,
+"section": "mcq",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L08-0001",
+"question": "عند تسخين كمية من الماء في إناء مغلق والوصول إلى الضغط البخاري المشبع. كل مما يأتي يُعد صحيحًا، عدا ..........",
+"explanation": "عند الوصول إلى الضغط البخاري المشبع في إناء مغلق يحدث اتزان فيزيائي. معدل التبخر = معدل التكثف. استمرار التسخين عند نفس درجة الحرارة لا يزيد عملية التبخر.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يحدث اتزان فيزيائي."
+},
+{
+"k": "ب",
+"t": "استمرار التسخين عند نفس درجة الحرارة يؤدي إلى زيادة عملية التبخر."
+},
+{
+"k": "ج",
+"t": "عدد جزيئات الماء التي تتبخر = عدد جزيئات البخار التي تتكثف."
+},
+{
+"k": "د",
+"t": "يتساوى الضغط البخاري مع ضغط بخار الماء المشبع."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0002",
+"question": "أي المعادلات التالية تُعبر عن عملية اتزان فيزيائي ؟",
+"explanation": "الاتزان الفيزيائي يحدث بين حالتين فيزيائيتين لنفس المادة.$\\ce{N2(l) <=> N2(g)}$ تغير في الحالة الفيزيائية فقط. باقي المعادلات تفاعلات كيميائية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2(g)}$ + $\\ce{Cl2(g)}$ = $\\ce{2HCl(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2SO2(g)}$ + $\\ce{O2(g)}$ = $\\ce{2SO3(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{3O2(g)}$ = $\\ce{2O3(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{N2(l)}$ = $\\ce{N2(g)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0003",
+"question": "أي التفاعلات التالية تسير في كل من الاتجاهين الطردي والعكسي ؟",
+"explanation": "التفاعل الانعكاسي يتم في إناء مغلق ولا يتكون منه ناتج يخرج من التفاعل.(أ) ، (د) يتصاعد منهما غاز، و(ب) يتكون منه راسب.(ج) في إناء مغلق فيسير في الاتجاهين.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "Fe(s) + $\\ce{2HCl(aq)}$ = $\\ce{FeCl2(aq)}$ + $\\ce{H2(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{BaCl2(aq)}$ + $\\ce{K2SO4(aq)}$ = $\\ce{2KCl(aq)}$ + $\\ce{BaSO4(s)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CO(g)}$ + H₂O(v) = $\\ce{CO2(g)}$ + $\\ce{H2(g)}$ (في إناء مغلق)"
+},
+{
+"k": "د",
+"t": "$\\ce{2Cu(NO3)2(s)}$ = $\\ce{2CuO(s)}$ + $\\ce{4NO2(g)}$ + $\\ce{O2(g)}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0004",
+"question": "أي التفاعلات التالية تصل إلى حالة اتزان بعد فترة زمنية من بدء التفاعل ؟",
+"explanation": "الاتزان يحدث في التفاعلات الانعكاسية فقط. تفاعل الأسترة (ب) انعكاسي: ينتج إستر وماء ويتفاعلان معًا مرة أخرى.(أ) ، (ج) يتكون فيهما راسب، و(د) يتصاعد منه غاز، فكلها تفاعلات تامة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{KCl(aq)}$ + $\\ce{AgNO3(aq)}$ = $\\ce{KNO3(aq)}$ + $\\ce{AgCl(s)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3COOC2H5(l)}$ + $\\ce{H2O(l)}$ = $\\ce{C2H5OH(aq)}$ + $\\ce{CH3COOH(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{K2SO4(aq)}$ + $\\ce{(CH3COO)2Pb(aq)}$ = $\\ce{2CH3COOK(aq)}$ + $\\ce{PbSO4(s)}$"
+},
+{
+"k": "د",
+"t": "Zn(s) + $\\ce{2HCl(aq)}$ = $\\ce{ZnCl2(aq)}$ + $\\ce{H2(g)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0005",
+"question": "أي أزواج المواد التالية يحدث بينها تفاعل تام ؟",
+"explanation": "التفاعل التام يتكون فيه راسب أو غاز.$\\ce{2Ag^{+}}$ + $\\ce{SO3^{2-}}$ ← $\\ce{Ag2SO3}$ راسب.Mg + $\\ce{2H^{+}}$ ← $\\ce{Mg^{2+}}$ + $\\ce{H2}$ غاز يتصاعد. أما تفاعل الحمض مع الكحول والإستر مع الماء فانعكاسي.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{(CH3COOH}$ + $\\ce{C2H5OH)}$ ، $\\ce{(2Ag^{+}}$ + $\\ce{SO3^{2-})}$."
+},
+{
+"k": "ب",
+"t": "$\\ce{(2H^{+}}$ + Mg) ، $\\ce{(2Ag^{+}}$ + $\\ce{SO3^{2-})}$."
+},
+{
+"k": "ج",
+"t": "$\\ce{(CH3COOC2H5}$ + $\\ce{H2O)}$ ، $\\ce{(Na2S2O3}$ + $\\ce{HCl)}$."
+},
+{
+"k": "د",
+"t": "$\\ce{(CH3COOC2H5}$ + $\\ce{H2O)}$ ، $\\ce{(2H^{+}}$ + Mg)."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0006",
+"question": "تفاعل محلول نترات الرصاص $\\ce{(II)}$ مع محلول كلوريد البوتاسيوم ..........",
+"explanation": "$\\ce{Pb(NO3)2}$ + $\\ce{2KCl}$ ← $\\ce{PbCl2}$ + $\\ce{2KNO3}$ يتكون راسب $\\ce{PbCl2}$ فالتفاعل تام. تفاعلات الأيونات في المحاليل لحظية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تام و بطيء."
+},
+{
+"k": "ب",
+"t": "غير تام و لحظي."
+},
+{
+"k": "ج",
+"t": "تام و لحظي."
+},
+{
+"k": "د",
+"t": "غير تام و بطيء."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0007",
+"question": "من التفاعل المقابل : X₂(g) + $\\ce{Y2(g)}$ = 2XY(g) (إناء مغلق)كل مما يأتي يصف حالة الاتزان الكيميائي، عدا ..........",
+"explanation": "في حالة الاتزان تظل التركيزات ثابتة وليست متساوية بالضرورة.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "لا يحدث استهلاك كلي للمتفاعلات."
+},
+{
+"k": "ب",
+"t": "معدل استهلاك (X₂) نصف معدل تكوين (XY)."
+},
+{
+"k": "ج",
+"t": "معدل استهلاك $\\ce{(Y2)}$ يساوي معدل استهلاك (X₂)."
+},
+{
+"k": "د",
+"t": "تركيزات (X₂ ، $\\ce{Y2}$ ، XY) في حالة تساوي دائمًا."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0008",
+"question": "أي مما يلي يعبر عن تفاعل $\\ce{HNO3(aq)}$ مع ثيوكبريتات الصوديوم ؟",
+"explanation": "$\\ce{HNO3}$ مع ثيوكبريتات الصوديوم يكوّن راسب الكبريت S وغاز $\\ce{SO2}$. التفاعل تام مصحوب بتكوين غاز وراسب.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تام مصحوب بتكوين غاز فقط."
+},
+{
+"k": "ب",
+"t": "تام مصحوب بتكوين غاز وراسب."
+},
+{
+"k": "ج",
+"t": "غير تام وبطيء."
+},
+{
+"k": "د",
+"t": "غير تام وسريع."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0009",
+"question": "في التفاعل المُعبر عنه بالمعادلة : $\\ce{CaCO3(s) + 2 HCl(aq) -> H2O(l) + CO2(g) + CaCl2(aq)}$ ما التغير الحادث في تركيز الأيونات بمرور الزمن ؟",
+"explanation": "$\\ce{H^{+}}$ يُستهلك في التفاعل فيقل تركيزه. يتكون $\\ce{CaCl2}$ فيزداد تركيز $\\ce{Ca^{2+}.Cl^{-}}$ لا يشارك في التفاعل فلا يتغير تركيزه.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[H^{+}]}$ : يقل ، $\\ce{[Ca^{2+}]}$ : يزداد ، $\\ce{[Cl^{-}]}$ : يزداد."
+},
+{
+"k": "ب",
+"t": "$\\ce{[H^{+}]}$ : يقل ، $\\ce{[Ca^{2+}]}$ : يزداد ، $\\ce{[Cl^{-}]}$ : لا يتغير."
+},
+{
+"k": "ج",
+"t": "$\\ce{[H^{+}]}$ : يقل ، $\\ce{[Ca^{2+}]}$ : لا يتغير ، $\\ce{[Cl^{-}]}$ : يزداد."
+},
+{
+"k": "د",
+"t": "$\\ce{[H^{+}]}$ : لا يتغير ، $\\ce{[Ca^{2+}]}$ : يزداد ، $\\ce{[Cl^{-}]}$ : لا يتغير."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0010",
+"question": "تفاعل تسخين محلول بيكربونات الماغنسيوم ..........",
+"explanation": "$\\ce{Mg(HCO3)2}$ ← $\\ce{MgCO3}$ + $\\ce{H2O}$ + $\\ce{CO2}$ يتكون راسب $\\ce{MgCO3}$ وغاز $\\ce{CO2}$ فالتفاعل تام.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تام مصحوب بتكوين راسب فقط."
+},
+{
+"k": "ب",
+"t": "تام مصحوب بتكوين غاز وراسب."
+},
+{
+"k": "ج",
+"t": "غير تام لعدم تكوين راسب أو غاز."
+},
+{
+"k": "د",
+"t": "غير تام لا يحدث فيه اتزان كيميائي."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0011",
+"question": "يتوقف معدل التفاعل الكيميائي على كل مما يلي، عدا ..........",
+"explanation": "يتوقف معدل التفاعل على التركيز ودرجة الحرارة والعامل الحفاز. المحتوى الحراري للمتفاعلات لا يؤثر في معدل التفاعل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "وجود عامل حفاز."
+},
+{
+"k": "ب",
+"t": "تركيز المتفاعلات."
+},
+{
+"k": "ج",
+"t": "درجة حرارة وسط التفاعل."
+},
+{
+"k": "د",
+"t": "المحتوى الحراري للمتفاعلات."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0012",
+"question": "أجرى تفاعل في دورق مفتوح بين حمض الهيدروكلوريك وشريط من المغنسيوم. أي مما يلي يُستفاد منه في قياس معدل هذا التفاعل قبل وبعد حدوثه ؟",
+"explanation": "التفاعل في دورق مفتوح يتصاعد منه غاز $\\ce{H2}$ فتقل كتلة الدورق بمحتوياته. قياس النقص في الكتلة مع الزمن يعطي معدل التفاعل.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "حجم الحمض."
+},
+{
+"k": "ب",
+"t": "لون الغاز الناتج."
+},
+{
+"k": "ج",
+"t": "تركيز أيونات الكلوريد."
+},
+{
+"k": "د",
+"t": "كتلة الدورق بمحتوياته."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0013",
+"question": "كل مما يلي يعبر عن نظام في حالة اتزان، عدا أن ..........",
+"explanation": "عند الاتزان تظل كميات المواد ثابتة وليست متساوية.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "التفاعل يكون انعكاسيًا."
+},
+{
+"k": "ب",
+"t": "كميات المواد المشتركة في التفاعل تظل متساوية."
+},
+{
+"k": "ج",
+"t": "تركيزات المتفاعلات والنواتج تظل ثابتة."
+},
+{
+"k": "د",
+"t": "معدل التفاعل الطردي يساوي معدل التفاعل العكسي."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0014",
+"question": "الشكل البياني المقابل : يوضح التغير الحادث في حجم غاز الهيدروجين الناتج من تفاعل برادة الحديد مع وفرة من حمض الكبريتيك المخفف. أي مما يلي يفسر الجزء PQ من المنحنى ؟",
+"explanation": "الجزء PQ يقل ميل المنحنى فيه، أي يقل معدل التفاعل. السبب أن تركيز الحمض يقل بمرور الزمن.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "فلز الحديد متوسط النشاط الكيميائي."
+},
+{
+"k": "ب",
+"t": "تناقص تركيز الحمض بمرور الزمن يقلل من سرعة التفاعل الحادث."
+},
+{
+"k": "ج",
+"t": "غاز الهيدروجين الناتج يقلل من سرعة التفاعل الحادث."
+},
+{
+"k": "د",
+"t": "الماء الناتج من التفاعل يزيد من تخفيف الحمض وهو ما يزيد من سرعة التفاعل الحادث."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/rate_of_reaction/01.png",
+"figures": [
+"figs/ch/rate_of_reaction/01.png"
+]
+},
+{
+"id": "CH-L08-0015",
+"question": "الشكل البياني المقابل : يُعبر عن التفاعل ..........",
+"explanation": "(A) يقل تركيزه فهو متفاعل، و(B) ، (C) يزداد تركيزهما فهما ناتجان. النسبة بين التغير في تركيز A : B : C ≈ 2 : 1 : 4 المعادلة المناسبة: 2A → B + $\\ce{4C}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "A → B + $\\ce{2C}$"
+},
+{
+"k": "ب",
+"t": "2A → B + $\\ce{4C}$"
+},
+{
+"k": "ج",
+"t": "B + $\\ce{2C}$ → A"
+},
+{
+"k": "د",
+"t": "B + $\\ce{4C}$ → 2A"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/rate_of_reaction/02.png",
+"figures": [
+"figs/ch/rate_of_reaction/02.png"
+]
+},
+{
+"id": "CH-L08-0016",
+"question": "كل مما يلي يصف دائمًا التفاعل المتزن، عدا أن ..........",
+"explanation": "تركيز المتفاعلات لا يساوي تركيز النواتج بالضرورة. المهم أنها تظل ثابتة عند الاتزان.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تركيز المتفاعلات يساوي تركيز النواتج دائمًا."
+},
+{
+"k": "ب",
+"t": "معدل استهلاك المادة يساوي معدل تكوينها."
+},
+{
+"k": "ج",
+"t": "جميع المواد المتفاعلة والناتجة متواجدة في وسط التفاعل."
+},
+{
+"k": "د",
+"t": "معدل التفاعل الطردي يساوي معدل التفاعل العكسي."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L08-0017",
+"question": "كل مما يلي يُعبر دائمًا عن تفاعل كيميائي غازي في حالة اتزان، عدا ..........",
+"explanation": "عند الاتزان يظل التفاعل العكسي مستمرًا. معدله يساوي معدل التفاعل الطردي.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتم في إناء مغلق."
+},
+{
+"k": "ب",
+"t": "يتم في درجة حرارة وضغط ثابتين."
+},
+{
+"k": "ج",
+"t": "معدل التفاعل الطردي يساوي معدل التفاعل العكسي."
+},
+{
+"k": "د",
+"t": "التفاعل العكسي يتوقف بعد فترة."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0018",
+"question": "يُجرى التفاعل التالي في إناء مغلق :H₂O(v) + $\\ce{CO(g)}$ ⇌ $\\ce{H2(g)}$ + $\\ce{CO2(g)}$ ولكي يصل التفاعل إلى حالة الاتزان، ..........",
+"explanation": "التفاعل يبدأ بالمتفاعلين $\\ce{H2O}$ ، $\\ce{CO}$. يقل تركيزهما ويزداد تركيز النواتج $\\ce{CO2}$ ، $\\ce{H2}$ حتى الاتزان.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز كل من $\\ce{CO}$ ، $\\ce{CO2}$"
+},
+{
+"k": "ب",
+"t": "يقل تركيز كل من $\\ce{CO}$ ، $\\ce{CO2}$"
+},
+{
+"k": "ج",
+"t": "يزداد تركيز $\\ce{CO}$ ويقل تركيز $\\ce{CO2}$"
+},
+{
+"k": "د",
+"t": "يقل تركيز $\\ce{CO}$ ويزداد تركيز $\\ce{CO2}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0019",
+"question": "يصل أحد التفاعلات الانعكاسية إلى حالة الاتزان بعد مرور 60 s من بدء التفاعل، كل مما يلي يُعبر عن قيمة معدل التفاعل الطردي (r₁) مقارنةً بقيمة معدل التفاعل العكسي (r₂)، عدا ..........",
+"explanation": "قبل الاتزان (أقل من 60 s) يكون معدل التفاعل الطردي أكبر من العكسي. عند 30 s : r₂ < r₁ وليس r₂ > r₁بعد 60 s يتساوى المعدلان.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(at 2 s) r₂ < r₁"
+},
+{
+"k": "ب",
+"t": "(at 30 s) r₂ > r₁"
+},
+{
+"k": "ج",
+"t": "(at 55 s) r₂ < r₁"
+},
+{
+"k": "د",
+"t": "(at 65 s) r₂ = r₁"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0020",
+"question": "يتفاعل $\\ce{H2O}$ ، $\\ce{CO}$ في إناء مغلق عند درجة حرارة مرتفعة، تبعًا للمعادلة :H₂O(v) + $\\ce{CO(g)}$ ⇌ $\\ce{H2(g)}$ + $\\ce{CO2(g)}$ وقبل الوصول إلى نقطة الاتزان ..........",
+"explanation": "قبل الاتزان يقل تركيز المتفاعلات فيقل معدل التفاعل الطردي. ويزداد تركيز النواتج فيزداد معدل التفاعل العكسي.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "يتساوى معدل كل من التفاعلين الطردي والعكسي."
+},
+{
+"k": "ب",
+"t": "يزداد معدل كل من التفاعلين الطردي والعكسي."
+},
+{
+"k": "ج",
+"t": "يقل معدل التفاعل الطردي ويزداد معدل التفاعل العكسي."
+},
+{
+"k": "د",
+"t": "يزداد معدل التفاعل الطردي ويقل معدل التفاعل العكسي."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0021",
+"question": "الشكل المقابل : يُعبر عن معدل عملية تحضير النشادر من عنصريه. أي مما يلي يُعد صحيحًا ؟",
+"explanation": "المنحنيان المتناقصان متفاعلان، والمتزايد ناتج.$\\ce{H2}$ معامله أكبر فيقل أكثر وهو (1) ، و $\\ce{N2}$ هو $\\ce{(3).NH3}$ ناتج يزداد تركيزه وهو (2).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[H2]}$ : (1) ، $\\ce{[NH3]}$ : (2) ، $\\ce{[N2]}$ : (3)."
+},
+{
+"k": "ب",
+"t": "$\\ce{[N2]}$ : (1) ، $\\ce{[H2]}$ : (2) ، $\\ce{[NH3]}$ : (3)."
+},
+{
+"k": "ج",
+"t": "$\\ce{[H2]}$ : (1) ، $\\ce{[N2]}$ : (2) ، $\\ce{[NH3]}$ : (3)."
+},
+{
+"k": "د",
+"t": "$\\ce{[N2]}$ : (1) ، $\\ce{[NH3]}$ : (2) ، $\\ce{[H2]}$ : (3)."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/rate_of_reaction/03.png",
+"figures": [
+"figs/ch/rate_of_reaction/03.png"
+]
+},
+{
+"id": "CH-L08-0022",
+"question": "تنحل إحدى المواد الكيميائية عند درجة حرارة 30°C مكونة 50 mL من غاز الأكسجين، واستغرق ذلك زمنًا قدره 80 s أي مما يأتي يُعبر عن معدل تكون غاز الأكسجين ؟",
+"explanation": "معدل تكون الغاز = الحجم ÷ الزمن= 50 mL / 80 s",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "50 mL / 80 s"
+},
+{
+"k": "ب",
+"t": "50 mL / 30°C"
+},
+{
+"k": "ج",
+"t": "20 mL / 80 s"
+},
+{
+"k": "د",
+"t": "25 mL / 30°C"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L08-0023",
+"question": "في التفاعل المقابل : $\\ce{2 N2O5(g) -> 4 NO2(g) + O2(g)}$ عند درجة حرارة معينة كان معدل انحلال $\\ce{N2O5}$ يساوي $2.5×10^{-6}$ mol/s ما معدل تكون $\\ce{NO2}$ ؟",
+"explanation": "$\\ce{N2O5}$ : $\\ce{NO2}$ = 2 : 4 = 1 : 2 معدل تكون $\\ce{NO2}$ = 2 × $2.5×10^{-6}$ = $5×10^{-6}$ mol/s",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$1×10^{-6}$ mol/s"
+},
+{
+"k": "ب",
+"t": "$1.25×10^{-6}$ mol/s"
+},
+{
+"k": "ج",
+"t": "$2.5×10^{-6}$ mol/s"
+},
+{
+"k": "د",
+"t": "$5×10^{-6}$ mol/s"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0024",
+"question": "عند تفاعل الألومنيوم مع محلول كلوريد النحاس $\\ce{(II)}$ ، لوحظ إنتاج 0.56 g من النحاس في زمن قدره 1 min[Cu = 63.5 , Al = 27]ما كتلة الألومنيوم المستهلكة في زمن قدره 20 s ؟",
+"explanation": "كتلة Cu الناتجة في 20 s = 0.56 × 20 ÷ 60 = 0.187 g2Al ← $\\ce{3Cu(2}$ × 27) g ← (3 × 63.5) g كتلة Al المستهلكة = 2 × 27 × 0.187 ÷ (3 × 63.5) = 0.053 g",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "0.053 g"
+},
+{
+"k": "ب",
+"t": "0.12 g"
+},
+{
+"k": "ج",
+"t": "0.16 g"
+},
+{
+"k": "د",
+"t": "0.37 g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L08-0025",
+"question": "في التفاعل المتزن : $\\ce{2 NO2(g) <=> N2O4(g)}$ ما الشكل البياني المعبر عن $\\ce{[NO2]}$ أثناء سير التفاعل وحتى الوصول إلى حالة الاتزان ؟",
+"explanation": "$\\ce{NO2}$ متفاعل فيقل تركيزه تدريجيًا. يقل ميل المنحنى بمرور الزمن ثم يثبت عند الاتزان دون أن يصل للصفر.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/rate_of_reaction/04.png",
+"figures": [
+"figs/ch/rate_of_reaction/04.png"
+]
+},
+{
+"id": "CH-L08-0026",
+"question": "المعادلة التالية تعبر عن التفاعل المتزن بين (X) ، (Y) لإنتاج المركب (Z) :X + Y ⇌ Z أي مما يلي يعبر عن التغير الحادث في معدل كل من التفاعل الطردي والتفاعل العكسي بمرور الزمن ؟",
+"explanation": "معدل التفاعل الطردي يقل بنقص تركيز المتفاعلات. معدل التفاعل العكسي يزداد بزيادة تركيز الناتج. عند الاتزان يتساوى المعدلان ويثبتان.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "د",
+"figure": "figs/ch/rate_of_reaction/05.png",
+"figures": [
+"figs/ch/rate_of_reaction/05.png"
+]
+},
+{
+"id": "CH-L08-0027",
+"question": "الشكل البياني المقابل : يُعبر عن تركيزات ثلاثة غازات في تفاعل انعكاسي يصل إلى حالة الاتزان. ما التفاعل الذي يُعبر عنه هذا الشكل ؟",
+"explanation": "يوجد منحنيان متناقصان (متفاعلان) ومنحنى متزايد (ناتج). نقص أحد المتفاعلين ضعف نقص الآخر، وزيادة الناتج تساوي نقص المتفاعل الأول. هذا يطابق: $\\ce{2 SO2 + O2 <=> 2 SO3}$",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{2 NO2(g) <=> N2(g) + 2 O2(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CO(g)}$ + $\\ce{3H2(g)}$ ⇌ $\\ce{CH4(g)}$ + H₂O(v)"
+},
+{
+"k": "ج",
+"t": "$\\ce{N2(g) + 3 H2(g) <=> 2 NH3(g)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{2 SO2(g) + O2(g) <=> 2 SO3(g)}$"
+}
+],
+"answer": "د",
+"figure": "figs/ch/rate_of_reaction/06.png",
+"figures": [
+"figs/ch/rate_of_reaction/06.png"
+]
+},
+{
+"id": "CH-L08-0028",
+"question": "الشكلان البيانيان التاليان يعبرا عن التفاعل : $\\ce{2 NO2(g) <=> N2O4(g)}$ أي مما يأتي يُعد صحيحًا ؟",
+"explanation": "الشكل الأول يعبر عن التركيز: (1) يقل فهو $\\ce{NO2}$ ، (2) يزداد فهو $\\ce{N2O4}$. الشكل الثاني يعبر عن معدل التفاعل: يتساوى المعدلان الطردي والعكسي عند الاتزان (3).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "(1) : التركيز ، (2) : $\\ce{NO2}$ ، (3) : معدل التفاعل."
+},
+{
+"k": "ب",
+"t": "(1) : التركيز ، (2) : $\\ce{N2O4}$ ، (3) : معدل التفاعل."
+},
+{
+"k": "ج",
+"t": "(1) : معدل التفاعل ، (2) : $\\ce{N2O4}$ ، (3) : التركيز."
+},
+{
+"k": "د",
+"t": "(1) : معدل التفاعل ، (2) : $\\ce{NO2}$ ، (3) : التركيز."
+}
+],
+"answer": "ب",
+"figure": "figs/ch/rate_of_reaction/07.png",
+"figures": [
+"figs/ch/rate_of_reaction/07.png"
+]
+},
+{
+"id": "CH-L08-0029",
+"question": "من الشكل المقابل : ما نوع الترابط في المواد المتفاعلة، وما تصنيف معدل هذا التفاعل ؟",
+"explanation": "المتفاعلات $\\ce{NO}$ ، $\\ce{H2}$ جزيئات تساهمية. التفاعل بين الجزيئات التساهمية بطيء لأنه يتطلب كسر روابط.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "تساهمي / بطيء."
+},
+{
+"k": "ب",
+"t": "تساهمي / سريع."
+},
+{
+"k": "ج",
+"t": "أيوني / بطيء."
+},
+{
+"k": "د",
+"t": "أيوني / سريع."
+}
+],
+"answer": "أ",
+"figure": "figs/ch/rate_of_reaction/08.png",
+"figures": [
+"figs/ch/rate_of_reaction/08.png"
+]
+},
+{
+"id": "CH-L08-0030",
+"question": "أي المعادلات التالية تُعبر عن التفاعل الذي يكون معدل حدوثه هو الأسرع ؟",
+"explanation": "التفاعلات الأيونية في المحاليل لحظية.(د) يتكون فيه راسب $\\ce{Fe(OH)3}$ من اتحاد الأيونات فهو الأسرع.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{C(s) + O2(g) -> CO2(g)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{2 H2O2(l) -> 2 H2O(l) + O2(g)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{2 Al(s) + 3 CuCl2(aq) -> 2 AlCl3(aq) + 3 Cu(s)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{FeCl3(aq) + 3 NaOH(aq) -> 3 NaCl(aq) + Fe(OH)3(s)}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L08-0031",
+"question": "استغرق تفاعل كتلة معلومة من قطع كربونات الخارصين مع وفرة من حمض الهيدروكلوريك المخفف 5 دقائق، وعند تكرار التفاعل السابق بعد سحق نفس الكتلة من قطع كربونات الخارصين، فإن التفاعل يتم في ..........",
+"explanation": "سحق كربونات الخارصين يزيد مساحة سطحها المعرضة للتفاعل. فيزداد معدل التفاعل ويقل الزمن اللازم.",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "وقت أقل / لكبر حجم دقائق كربونات الخارصين."
+},
+{
+"k": "ب",
+"t": "وقت أقل / لكبر مساحة سطح كربونات الخارصين المعرضة للتفاعل."
+},
+{
+"k": "ج",
+"t": "نفس الوقت / لأن كتلة كربونات الخارصين لم تتغير."
+},
+{
+"k": "د",
+"t": "وقت أطول / لكبر عدد دقائق كربونات الخارصين مع ثبات تركيز الحمض."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L08-0032",
+"question": "لزم لتفاعل قطعة من الحديد مع 0.1 M من حمض $\\ce{HCl}$ زمن قدره 270 s ، ما معدل تفاعل نفس الحمض مع نفس الكتلة من برادة الحديد ؟",
+"explanation": "برادة الحديد مساحة سطحها أكبر من القطعة فمعدل التفاعل أكبر. معدل تفاعل القطعة = 0.1 ÷ 270 = $3.7×10^{-4}$ M/s القيمة الأكبر منه هي $5.4×10^{-3}$ M/s",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "$3.7×10^{-4}$ M/s"
+},
+{
+"k": "ب",
+"t": "$2.5×10^{-4}$ M/s"
+},
+{
+"k": "ج",
+"t": "$5.4×10^{-3}$ M/s"
+},
+{
+"k": "د",
+"t": "$6.1×10^{-5}$ M/s"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L08-0033",
+"question": "أي الأشكال البيانية التالية تُعبر عن العلاقة بين مساحة سطح المتفاعلات وزمن التفاعل ؟",
+"explanation": "مساحة سطح المادة الصلبة المتفاعلة تتناقص بمرور الزمن. فالمنحنى هو (ب).",
+"source": {
+"category": "غير مذكور",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/rate_of_reaction/09.png",
+"figures": [
+"figs/ch/rate_of_reaction/09.png"
+]
+}
+]
+}

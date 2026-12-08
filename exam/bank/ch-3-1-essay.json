@@ -1,0 +1,136 @@
+{
+"lesson": "3-1",
+"title": "معدل التفاعل الكيميائي",
+"chapter": 3,
+"archive_lesson_no": 8,
+"section": "essay",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L08-0046",
+"question": "متى يحدث الاتزان في دورق مغلق بين :(١) الثلج والماء السائل (at 0°$\\ce{C).(}$ ٢) البروم السائل وبخار البروم (at 20°C).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) عند تساوي معدل عملية التجمد مع معدل عملية الانصهار.(٢) عند تساوي معدل عملية التبخر مع معدل عملية التكثف."
+},
+{
+"id": "CH-L08-0047",
+"question": "يُحضر غاز النشادر من عنصريه :(١) لماذا لا تمثل النسبة المئوية لغاز النشادر الناتج 100% من مواد التفاعل ؟(٢) ما أثر تقريب ورقة عباد شمس حمراء جافة من الغاز الناتج ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) لأن التفاعل الحادث من التفاعلات الانعكاسية التي يتحول فيها جزء من غاز النشادر الناتج إلى عنصريه مرة أخرى.(٢) لا يتغير لونها، لعدم وجود ماء يذوب فيه غاز النشادر."
+},
+{
+"id": "CH-L08-0048",
+"question": "أُجريت تجربتين على تفاعل كربونات الكالسيوم مع حمض الهيدروكلوريك المخفف في نفس الظروف من الضغط ودرجة الحرارة :• في التجربة (١) : أُضيف 20 mL من حمض الهيدروكلوريك المخفف إلى وفرة من مسحوق كربونات الكالسيوم.• في التجربة (٢) : أُضيف 20 mL من حمض الهيدروكلوريك المخفف إلى وفرة من قطع كربونات الكالسيوم. من الشكل البياني المقابل حدد مع التفسير رمز المنحنى الذي يمثل :(١) التجربة (١).(٢) التجربة (٢).",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) التجربة (١) يُعبر عنها المنحنى (X)، لأن استخدام كربونات الكالسيوم في صورة مسحوق يزيد من مساحة سطحها المعرض للتفاعل وبالتالي يكون معدل تفاعلها هو الأكبر.(٢) التجربة (٢) يُعبر عنها المنحنى (Y)، لأنها تنتج نفس الحجم من غاز $\\ce{CO2}$ لتساوي حجم وتركيز الحمض في التجربتين ولكن معدل التفاعل أبطأ، لأن كربونات الكالسيوم تكون في صورة قطع.",
+"figure": "figs/ch/rate_of_reaction/10.png"
+},
+{
+"id": "CH-L08-0049",
+"question": "الشكل البياني المقابل يُعبر عن حجم غاز ثاني أكسيد الكربون الناتج من تفاعل قطع متساوية الكتل من كربونات الكالسيوم مع حمض الهيدروكلوريك وقد استخدم في التجربة الأولى قطع متوسطة من كربونات الكالسيوم وفي التجربة الثانية قطع صغيرة الحجم :(١) أي المنحنيين (X) ، (Y) يمثل تفاعل القطع صغيرة الحجم مع الحمض ؟ مع التفسير.(٢) ما الزمن المستغرق في استهلاك كل قطع كربونات الكالسيوم متوسطة الحجم ؟",
+"explanation": "",
+"source": {
+"category": "غير مذكور",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "غير مذكور",
+"year": null,
+"label": "غير مذكور",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+}
+]
+},
+"archive": {
+"lesson": "معدل التفاعل الكيميائي",
+"file": "./questions/chem/rate_of_reaction_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/rate-of-reaction/"
+},
+"mapping_rule": "1:1",
+"diff": null,
+"diff_source": "idea_review",
+"idea_id": null,
+"diff_reason": null,
+"type": "essay",
+"answer": "(١) المنحنى (X)، لأنه يعبر عن الحصول على نفس كمية الغاز (45 mL) في زمن أقل (200 s) نتيجة لزيادة مساحة السطح المعرض للتفاعل.(٢) 300 s",
+"figure": "figs/ch/rate_of_reaction/11.png"
+}
+]
+}
