@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '23';
+  var BV = '24';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -500,8 +500,18 @@
     EXI.quiz();
   };
   EXI.next = function () { if (qi + 1 < Q.length) { qi++; EXI.quiz(); } else EXI.result(); };
-  EXI.close = function () { document.body.classList.remove('v2q'); go({ s: 'ph', pane: 'exam', ch: (lessonNow || '1-1').split('-')[0] }); };
-  EXI.backSets = function () { document.body.classList.remove('v2q'); go({ s: 'ph', pane: 'exam', ch: (lessonNow || '1-1').split('-')[0], exl: lessonNow }); };
+  function exitExam(withSets) {
+    document.body.classList.remove('v2q');
+    if (shTimer) { clearInterval(shTimer); shTimer = 0; }
+    shT0 = 0;
+    var sid = (window.st && st.s) || 'ph';
+    if (String(lessonNow) === '@@ALL') { go({ s: sid, pane: 'exam' }); return; }
+    var dest = { s: sid, pane: 'exam', ch: (lessonNow || '1-1').split('-')[0] };
+    if (withSets) dest.exl = lessonNow;
+    go(dest);
+  }
+  EXI.close = function () { exitExam(false); };
+  EXI.backSets = function () { exitExam(true); };
 
   EXI.result = function () {
     var m = mainEl(); if (!m) return;
