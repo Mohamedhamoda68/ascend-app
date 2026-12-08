@@ -357,11 +357,14 @@
     if(!srcTxt&&!q.gen) tags+='<span class="v2tag" style="background:#F0EEF5;color:#6B6F80">تدريب من إعداد التطبيق</span>';
     var opts=q.o.map(function(o,j){
       var cls='v2opt', mark='';
-      if(answered!=null){ if(j===q.a){cls+=' ok'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>';} else if(j===answered){cls+=' no'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg>';} }
+      if(answered!=null&&q.a!=null){ if(j===q.a){cls+=' ok'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>';} else if(j===answered){cls+=' no'; mark='<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg>';} }
       return '<button class="'+cls+'" '+(answered!=null?'disabled':'')+' onclick="V2.answer('+j+')"><span class="rd">'+mark+'</span><span>'+MTH(o)+'</span></button>';
     }).join('');
     var why='';
-    if(answered!=null){
+    if(answered!=null&&q.a==null){
+      why='<div class="v2why"><h3>اتسجل جوابك</h3><p>السؤال ده مالوش مفتاح إجابة، فمفيش تصحيح آلي.</p>'+(q.why?('<p>'+MTH(q.why)+'</p>'):'')+'</div>';
+    }
+    if(answered!=null&&q.a!=null){
       var ok=answered===q.a;
       var src=q.sr&&q.sr.s?('<span class="v2src"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A6A24" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5z"/><path d="M8 7h7"/></svg>'+ESC(q.sr.s)+'</span>'):'';
       why='<div class="v2why"><h3 class="'+(ok?'':'bad')+'">'+(ok?'برافو عليك!':'مش المرة دي')+'</h3><p>'+MTH(q.why||('الإجابة الصحيحة: '+q.o[q.a]))+'</p>'+src+'</div>'+
