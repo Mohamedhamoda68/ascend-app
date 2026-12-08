@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '22';
+  var BV = '23';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -170,7 +170,10 @@
       }
       var rows = mine.slice().sort(function (a, b) { return String(b.lesson || b.file || '').localeCompare(String(a.lesson || a.file || '')); });
       var tot = 0; rows.forEach(function (x) { tot += countOf(d, x); });
-      var html = '<div class="exsum" style="--c:' + c + '"><b>' + arN(rows.length, PL.ex) + '</b><span>' + num(tot) + ' سؤال</span></div>';
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + arN(rows.length, PL.ex) + '</b><span>' + num(tot) + ' سؤال</span></div>' +
+        '<div class="exrow exrowch" style="--c:' + c + '"><div class="exrb"><b>امتحان شامل</b>' +
+        '<span class="mut">٣٠ سؤال من كل الأبواب بنسبة أسئلة كل باب · مؤقت وتصحيح فوري</span></div>' +
+        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:1,exl:\'@@ALL\'};R()">ابدأ</button></div></div>';
       rows.forEach(function (x, i) {
         var n = countOf(d, x);
         var t = String(x.title || x.lesson || '').replace(/\s*\((أحياء|جيولوجيا|علمى|علمي|أدبى|أدبي)\)\s*/g, ' ').trim();
@@ -250,9 +253,69 @@
     return MTH2(txt);
   }
   var SETS = {};
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function sampleChapter(pool, want) {
+    var by = { easy: [], medium: [], hard: [], other: [] };
+    pool.forEach(function (q) { by[diffOf(q)].push(q); });
+    ['easy', 'medium', 'hard', 'other'].forEach(function (k) { by[k] = shuffle(by[k]); });
+    var n = pool.length, picked = [];
+    ['easy', 'medium', 'hard', 'other'].forEach(function (k) {
+      var q = Math.round(want * by[k].length / n);
+      while (q-- > 0 && by[k].length) picked.push(by[k].shift());
+    });
+    while (picked.length < want) {
+      var k = ['easy', 'medium', 'hard', 'other'].filter(function (x) { return by[x].length; })
+        .sort(function (a, b) { return by[b].length - by[a].length; })[0];
+      if (!k) break;
+      picked.push(by[k].shift());
+    }
+    return picked.slice(0, want);
+  }
+  function allBanks(sid) {
+    var rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0; });
+    return Promise.all(rows.map(function (x) {
+      return fetch('exam/bank/' + x.file + '?v=' + BV, { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+        .then(function (b) { return b ? { ch: String(x.chapter || '1'), qs: (b.questions || []) } : null; });
+    }));
+  }
+  function pickAll(banks, N) {
+    var perCh = {};
+    banks.forEach(function (b) {
+      if (!b) return;
+      var good = (b.qs || []).filter(function (q) { return q && q.type !== 'essay' && !q.off_syllabus; });
+      if (good.length) perCh[b.ch] = (perCh[b.ch] || []).concat(good);
+    });
+    var chs = Object.keys(perCh), tot = 0;
+    chs.forEach(function (k) { tot += perCh[k].length; });
+    if (!tot) return [];
+    var out = [], seen = {};
+    chs.forEach(function (k) {
+      var want = Math.max(1, Math.round(N * perCh[k].length / tot));
+      sampleChapter(perCh[k], want).forEach(function (q) { if (!seen[q.id]) { seen[q.id] = 1; out.push(q); } });
+    });
+    if (out.length < N) {
+      var rest = [];
+      chs.forEach(function (k) { perCh[k].forEach(function (q) { if (!seen[q.id]) rest.push(q); }); });
+      shuffle(rest).forEach(function (q) { if (out.length < N && !seen[q.id]) { seen[q.id] = 1; out.push(q); } });
+    }
+    return shuffle(out).slice(0, N);
+  }
+  var shT0 = 0, shTimer = 0;
   EXI.open = function (sid, target, ch, key) {
     var m = mainEl(); if (!m) return;
     if (!key) m.innerHTML = headHTML('اختر الامتحان', "st={s:'" + sid + "',pane:'exam',ch:" + (ch || 1) + "};R()") + '<div id="exbody"><div class="mut" style="padding:18px 4px">جارٍ التحميل…</div></div>';
+    if (String(target) === '@@ALL') {
+      if (!key) m.innerHTML = headHTML('امتحان شامل', "st={s:'" + sid + "',pane:'exam'};R()") + '<div id="exbody"><div class="mut" style="padding:18px 4px">بنجهز الامتحان…</div></div>';
+      loadIndex().then(function () {
+        return allBanks(sid).then(function (banks) {
+          var qs = pickAll(banks, 30);
+          if (!qs.length) { var b = document.getElementById('exbody'); if (b) b.innerHTML = '<div class="warn">مفيش أسئلة كفاية للامتحان الشامل.</div>'; return; }
+          EXI.start(sid, '@@ALL', { k: 'all', d: 'all', label: 'امتحان شامل', part: 1, parts: 1, n: qs.length, qs: qs }, 1);
+        });
+      });
+      return;
+    }
     loadIndex().then(function () {
       return banksFor(sid, target, curSec(), ch).then(function (qs) {
         var vis = qs.filter(function (q) { return !q.off_syllabus; });
@@ -292,6 +355,7 @@
     lessonNow = target; var _pt = paperTitleOf(target, sid); paperTitle = _pt; var _lb = String(set.label || ''); lessonTag = (_lb === '' || _lb === 'غير مصنف')   ? (_pt || _lb)   : (_lb + (set.parts > 1 ? (' · ج' + set.part) : '')); qi = 0; ans = {};
     document.body.classList.add('v2q'); document.body.classList.remove('v2les', 'v2chap', 'v2unit');
     Q = (set.qs || []).map(mapQ);
+    if (String(target) === '@@ALL') { shT0 = Date.now(); } else { shT0 = 0; }
     if (!Q.length) { m.innerHTML = '<div class="warn">الامتحان ده فاضي.</div>'; return; }
     EXI.quiz();
   };
@@ -410,11 +474,19 @@
     var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + (wide ? ' exfigwide' : '') + '" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(figV(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig)) + '" alt="شكل السؤال" loading="lazy">' : '';
     var hint = (q.lo && q.fig) ? '<div class="exhint">اختر اللوحة الصحيحة من الشكل</div>' : '';
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
-      '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
+      '<div class="v2qbar"><i style="width:' + pct + '%"></i></div>' + (shT0 ? '<div class="v2qcount" id="shtmr" style="margin-inline-end:10px;font-variant-numeric:tabular-nums">00:00</div>' : '') + '<div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
       '<div class="v2tags">' + tags + '</div>' +
       psg + qtHTML(q.q) + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
       '<button class="v2next" ' + ((answered == null && !isEssay) ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
     window.scrollTo(0, 0);
+    if (shT0) {
+      clearInterval(shTimer);
+      shTimer = setInterval(function () {
+        var el = document.getElementById('shtmr'); if (!el || !shT0) { clearInterval(shTimer); return; }
+        var t = Math.floor((Date.now() - shT0) / 1000), mm = Math.floor(t / 60), ss = t % 60;
+        el.textContent = (mm < 10 ? '0' : '') + mm + ':' + (ss < 10 ? '0' : '') + ss;
+      }, 1000);
+    }
   };
 
   EXI.answer = function (j) {
