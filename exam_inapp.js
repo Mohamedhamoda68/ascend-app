@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '17';
+  var BV = '18';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -168,18 +168,16 @@
           '<button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'study\'};R()">افتح الشرح والملخص</button></div>';
         return;
       }
-      var byCh = {}, tot = 0;
-      mine.forEach(function (x) { tot += countOf(d, x); (byCh[x.chapter] = byCh[x.chapter] || []).push(x); });
-      var units = unitsOf(s.id);
-      var html = '<div class="exsum" style="--c:' + c + '"><b>' + arN(Object.keys(byCh).length, PL.ch) + '</b><span>' + arN(mine.length, PL.ex) + '</span><span>' + num(tot) + ' سؤال</span></div>';
-      Object.keys(byCh).sort(function (a, b) { return a - b; }).forEach(function (ch) {
-        var arr = byCh[ch], n = 0;
-        arr.forEach(function (x) { n += countOf(d, x); });
-        var t = (units[ch - 1] && units[ch - 1].t) || ('الباب ' + ch);
-        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\'};R()">' +
-          '<span class="exchn">' + num(ch) + '</span>' +
-          '<span class="exchb"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b>' +
-          '<span class="mut">' + arN(arr.length, PL.ls) + ' · ' + num(n) + ' سؤال</span></span>' +
+      var rows = mine.slice().sort(function (a, b) { return String(b.lesson || b.file || '').localeCompare(String(a.lesson || a.file || '')); });
+      var tot = 0; rows.forEach(function (x) { tot += countOf(d, x); });
+      var html = '<div class="exsum" style="--c:' + c + '"><b>' + arN(rows.length, PL.ex) + '</b><span>' + num(tot) + ' سؤال</span></div>';
+      rows.forEach(function (x, i) {
+        var n = countOf(d, x);
+        var t = String(x.title || x.lesson || '').replace(/\s*\((أحياء|جيولوجيا|علمى|علمي|أدبى|أدبي)\)\s*/g, ' ').trim();
+        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + (i + 1) + ',sect:\'' + sec + '\',exl:\'' + ESC(x.lesson) + '\'};R()">' +
+          '<span class="exchn">' + num(i + 1) + '</span>' +
+          '<span class="exchb"><b>' + ESC(t) + '</b>' +
+          '<span class="mut">' + num(n) + ' سؤال</span></span>' +
           '<span class="exchev"><svg width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></button>';
       });
       body.innerHTML = html;
@@ -388,7 +386,8 @@
       var ok = answered === q.a, corr = q.a >= 0 ? ('الإجابة الصحيحة: ' + q.o[q.a]) : '';
       why = '<div class="v2why"><h3 class="' + (ok ? '' : 'bad') + '">' + (ok ? 'برافو عليك!' : 'مش المرة دي') + '</h3><p>' + MTH2(q.why || corr) + '</p></div>';
     }
-    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + '" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
+    var wide = /^(bi|geo)-/.test(String(lessonNow || ''));
+    var fig = q.fig ? '<img class="exfig' + (q.lo ? ' exfigfull' : '') + (wide ? ' exfigwide' : '') + '" onload="if(this.naturalWidth&&this.naturalWidth<200)this.classList.add(\'exfigsm\')" src="' + ESC(q.fig.indexOf('exam/') === 0 ? q.fig : 'exam/' + q.fig) + '" alt="شكل السؤال" loading="lazy">' : '';
     var hint = (q.lo && q.fig) ? '<div class="exhint">اختر اللوحة الصحيحة من الشكل</div>' : '';
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
