@@ -86,16 +86,17 @@ CSS = '''
  h2{font-size:17px;margin:0 0 2mm;color:#101828;font-weight:900}
  .meta{font-size:10.5px;color:#667085;margin-bottom:6mm;padding-bottom:3mm;border-bottom:1px solid #F2F4F7}
  .meta b{color:#101828}
- .hint{font-size:10.5px;color:#667085;margin-bottom:5mm;padding:3mm 4mm;background:#F9FAFB;
+ .hint{font-size:10.5px;color:#667085;margin-bottom:4mm;padding:3mm 4mm;background:#F9FAFB;
    border:1px solid #EAECF0;border-radius:2mm}
- .psg{margin:0 0 5mm;padding:3.5mm 4mm;background:#FCFCFD;border:1px solid #EAECF0;border-radius:2mm;
+ .psg{margin:0 0 3mm;padding:3.5mm 4mm;background:#FCFCFD;border:1px solid #EAECF0;border-radius:2mm;
    font-size:11.2px;line-height:1.9;page-break-inside:auto}
  .psg b{display:block;font-size:10.5px;color:#6B2D8C;margin-bottom:1.5mm}
+ .psg + .pq{page-break-inside:auto;break-inside:auto}
  .sect{margin:5mm 0 3mm;padding:2.4mm 3mm;border-radius:2mm;font-weight:900;font-size:11.5px;
    border:1px solid #EAECF0;background:#F9FAFB;color:#475467;page-break-after:avoid}
  .sect .n{font-weight:700;opacity:.8;margin-inline-start:2mm}
- .pq{margin:0 0 3.4mm;page-break-inside:avoid;break-inside:avoid;orphans:4;widows:4}
- .pq .qt{font-size:12.4px;line-height:1.9;white-space:pre-line}
+ .pq{margin:0 0 3.2mm;page-break-inside:avoid;break-inside:avoid;orphans:4;widows:4}
+ .pq .qt{font-size:12.4px;line-height:1.85;white-space:pre-line}
  .pq .qn{font-weight:900;color:#6B2D8C;margin-inline-end:2mm}
  .ltrq{direction:ltr;unicode-bidi:isolate;text-align:left;display:inline-block;vertical-align:top;max-width:100%}
  .pq .qt:has(.ltrq){white-space:normal;direction:ltr;text-align:left}
@@ -103,7 +104,7 @@ CSS = '''
  .psrc::before{content:"· ";color:#D0D5DD}
  .tagt{display:inline-block;font-size:9.5px;font-weight:800;color:#4338CA;background:#EEF2FF;
    border-radius:1.4mm;padding:0.6mm 2mm;margin-bottom:1.5mm}
- .popt{font-size:12.2px;line-height:1.85;margin:0.6mm 0;padding-inline-start:6mm;white-space:pre-line}
+ .popt{font-size:12.2px;line-height:1.8;margin:0.5mm 0;padding-inline-start:6mm;white-space:pre-line}
  .popt b{color:#6B2D8C;font-weight:900;margin-inline-end:1mm}
  .ansbox{margin:2mm 0 4mm;border:1px dashed #CBD5E1;border-radius:2mm;height:34mm;
    background:repeating-linear-gradient(#fff,#fff 7.6mm,#EEF2F6 7.6mm,#EEF2F6 7.8mm)}
@@ -168,6 +169,18 @@ def build(subject, sid, lesson, title, section_name, bank):
     return ''.join(p) + TAIL
 
 
+LAYER_BAD = ('عىل', 'إىل', 'اإل', 'األ', 'اآل')
+
+
+def layer_bad(path):
+    """طبقة نص الـPDF فيها «لا» بالترتيب البصري (Chrome بيكتب الليجاتشر كده)."""
+    try:
+        t = subprocess.run(['pdftotext', path, '-'], capture_output=True, text=True, timeout=180).stdout
+    except Exception:
+        return False
+    return any(b in t for b in LAYER_BAD)
+
+
 def render(name, html_text):
     os.makedirs(GEN, exist_ok=True)
     hp = f'{GEN}/{name}.html'
@@ -179,17 +192,20 @@ def render(name, html_text):
                     '--no-pdf-header-footer', '--virtual-time-budget=8000',
                     f'--print-to-pdf={pdf}', 'file://' + hp], capture_output=True, timeout=300)
     if os.path.exists(pdf):
-        try:
-            tmp = pdf + '.small'
-            subprocess.run(['gs', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.5', '-dPDFSETTINGS=/ebook',
+        tmp = pdf + '.small'
+        for preset in ('/ebook', '/prepress'):
+            subprocess.run(['gs', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.5', '-dPDFSETTINGS=' + preset,
                             '-dNOPAUSE', '-dQUIET', '-dBATCH', f'-sOutputFile={tmp}', pdf],
                            capture_output=True, timeout=300)
-            if os.path.exists(tmp) and 8000 < os.path.getsize(tmp) < os.path.getsize(pdf):
+            if os.path.exists(tmp) and os.path.getsize(tmp) > 8000:
                 os.replace(tmp, pdf)
             elif os.path.exists(tmp):
                 os.remove(tmp)
-        except Exception as e:
-            print('gs fail', name, e)
+            if not layer_bad(pdf):
+                break
+        if layer_bad(pdf):
+            print('LAYER-FAIL ' + name, flush=True)
+            raise RuntimeError('انقلاب لام-ألف في طبقة النص: ' + pdf)
     ok = os.path.exists(pdf) and os.path.getsize(pdf) > 8000
     print(('ok ' if ok else 'FAIL ') + name, os.path.getsize(pdf) if os.path.exists(pdf) else 0, flush=True)
     return ok

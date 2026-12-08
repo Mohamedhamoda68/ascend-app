@@ -239,6 +239,18 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
 SEC_NAMES = {'past': 'أسئلة السنوات الماضية والاسترشادي', 'ext': 'أسئلة وأفكار خارجية', 'essay': 'أسئلة مقالية'}
 
 
+LAYER_BAD = ('عىل', 'إىل', 'اإل', 'األ', 'اآل')
+
+
+def layer_bad(path):
+    """طبقة نص الـPDF فيها «لا» بالترتيب البصري (Chrome بيكتب الليجاتشر كده)."""
+    try:
+        t = subprocess.run(['pdftotext', path, '-'], capture_output=True, text=True, timeout=180).stdout
+    except Exception:
+        return False
+    return any(b in t for b in LAYER_BAD)
+
+
 def render(tag, html_text):
     hp = f'{GEN}/ch-{tag}.html'
     open(hp, 'w', encoding='utf-8').write(html_text)
@@ -249,17 +261,20 @@ def render(tag, html_text):
                     '--no-pdf-header-footer', '--virtual-time-budget=8000',
                     f'--print-to-pdf={pdf}', 'file://' + hp], capture_output=True, timeout=300)
     if os.path.exists(pdf):
-        try:
-            tmp = pdf + '.small'
-            subprocess.run(['gs', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.5', '-dPDFSETTINGS=/ebook',
+        tmp = pdf + '.small'
+        for preset in ('/ebook', '/prepress'):
+            subprocess.run(['gs', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.5', '-dPDFSETTINGS=' + preset,
                             '-dNOPAUSE', '-dQUIET', '-dBATCH', f'-sOutputFile={tmp}', pdf],
                            capture_output=True, timeout=300)
-            if os.path.exists(tmp) and 8000 < os.path.getsize(tmp) < os.path.getsize(pdf):
+            if os.path.exists(tmp) and os.path.getsize(tmp) > 8000:
                 os.replace(tmp, pdf)
             elif os.path.exists(tmp):
                 os.remove(tmp)
-        except Exception as e:
-            print('gs fail', tag, e)
+            if not layer_bad(pdf):
+                break
+        if layer_bad(pdf):
+            print('LAYER-FAIL ' + tag, flush=True)
+            raise RuntimeError('انقلاب لام-ألف في طبقة النص: ' + pdf)
     ok = os.path.exists(pdf) and os.path.getsize(pdf) > 8000
     print(('ok ' if ok else 'FAIL ') + tag, os.path.getsize(pdf) if os.path.exists(pdf) else 0, flush=True)
     return ok

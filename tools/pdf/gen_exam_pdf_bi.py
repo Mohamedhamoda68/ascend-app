@@ -190,6 +190,18 @@ def build(subject, sid, lesson, title, section_name, bank):
     return ''.join(p) + TAIL
 
 
+LAYER_BAD = ('عىل', 'إىل', 'اإل', 'األ', 'اآل')
+
+
+def layer_bad(path):
+    """طبقة نص الـPDF فيها «لا» بالترتيب البصري (Chrome بيكتب الليجاتشر كده)."""
+    try:
+        t = subprocess.run(['pdftotext', path, '-'], capture_output=True, text=True, timeout=180).stdout
+    except Exception:
+        return False
+    return any(b in t for b in LAYER_BAD)
+
+
 def render(name, html_text):
     os.makedirs(GEN, exist_ok=True)
     hp = f'{GEN}/{name}.html'
@@ -201,17 +213,20 @@ def render(name, html_text):
                     '--no-pdf-header-footer', '--virtual-time-budget=8000',
                     f'--print-to-pdf={pdf}', 'file://' + hp], capture_output=True, timeout=300)
     if os.path.exists(pdf):
-        try:
-            tmp = pdf + '.small'
-            subprocess.run(['gs', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.5', '-dPDFSETTINGS=/ebook',
+        tmp = pdf + '.small'
+        for preset in ('/ebook', '/prepress'):
+            subprocess.run(['gs', '-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.5', '-dPDFSETTINGS=' + preset,
                             '-dNOPAUSE', '-dQUIET', '-dBATCH', f'-sOutputFile={tmp}', pdf],
                            capture_output=True, timeout=300)
-            if os.path.exists(tmp) and 8000 < os.path.getsize(tmp) < os.path.getsize(pdf):
+            if os.path.exists(tmp) and os.path.getsize(tmp) > 8000:
                 os.replace(tmp, pdf)
             elif os.path.exists(tmp):
                 os.remove(tmp)
-        except Exception as e:
-            print('gs fail', name, e)
+            if not layer_bad(pdf):
+                break
+        if layer_bad(pdf):
+            print('LAYER-FAIL ' + name, flush=True)
+            raise RuntimeError('انقلاب لام-ألف في طبقة النص: ' + pdf)
     ok = os.path.exists(pdf) and os.path.getsize(pdf) > 8000
     print(('ok ' if ok else 'FAIL ') + name, os.path.getsize(pdf) if os.path.exists(pdf) else 0, flush=True)
     return ok
