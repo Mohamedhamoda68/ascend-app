@@ -259,13 +259,14 @@
     EXI.quiz();
   };
   var lessonTag = '';
+  function LB(x) { x = String(x || ''); return x.indexOf('امتحان') === 0 ? x : 'امتحان ' + x; }
 
   EXI.quiz = function () {
     var m = mainEl(); if (!m) return;
     var q = Q[qi]; if (!q) return EXI.result();
     var answered = ans[qi];
     var pct = (100 * (qi + 1) / Q.length).toFixed(2);
-    var tags = '<span class="v2tag" style="background:#F2F4F7;color:#475467">امتحان ' + ESC(lessonTag || lessonNow) + '</span>';
+    var tags = '<span class="v2tag" style="background:#F2F4F7;color:#475467">' + ESC(LB(lessonTag || lessonNow)) + '</span>';
     if (q.diff === 'easy') tags += '<span class="exd e">سهل</span>';
     else if (q.diff === 'medium') tags += '<span class="exd m">متوسط</span>';
     else if (q.diff === 'hard') tags += '<span class="exd h">صعب</span>';
@@ -313,7 +314,7 @@
     Q.forEach(function (q, i) { if (ans[i] === q.a) { right++; rightList.push([i, q]); } else wrongList.push([i, q]); });
     var pc = Q.length ? Math.round(100 * right / Q.length) : 0;
     var rate = pc >= 85 ? 'ممتاز' : pc >= 70 ? 'كويس' : pc >= 50 ? 'محتاج مراجعة' : 'ابدأ من الشرح';
-    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">امتحان ' + ESC(lessonNow) + ' · ' + Q.length + ' سؤال</div></div>' +
+    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' +
       '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + Q.length + ' · ' + ESC(rate) + '</div>' +
       '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (Q.length - right) + '</span></div></div>';
     function block(list, title) {
