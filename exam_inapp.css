@@ -176,3 +176,10 @@ body.v2q #main{width:100%!important}
 .v2why h3.bad{background:#FBE3E1!important;color:#8E1F12!important}
 .v2why h3:not(.bad){background:#E4F5EB!important;color:#12603A!important}
 .v2why p{font-size:14px!important;line-height:1.95!important;color:#25293A!important}
+/* كارت النتيجة: النسبة كبيرة والملخص تحتها */
+body.v2q .v2rcard{padding:18px 18px 16px}
+body.v2q .v2rrate{display:block!important;margin:0!important;font-size:46px;font-weight:900;color:#5B2C7E;line-height:1.05;letter-spacing:-.5px}
+body.v2q .v2rsum{margin:8px 0 0!important;padding:0!important;font-size:14px!important;color:#3A3F52!important;line-height:1.8}
+body.v2q .v2rtags{margin:14px 0 0!important;gap:8px}
+body.v2q .v2rtag{background:#F3EDF9!important;color:#5B2C7E!important;font-size:12px!important;padding:7px 14px!important}
+body.v2q .v2rhi{font-size:20px}
