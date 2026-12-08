@@ -50,6 +50,7 @@
       for(var i=0;i<arr.length;i++){
         var v=arr[i]||{};
         if(!/^[A-Za-z0-9_-]{11}$/.test(String(v.id||''))) continue;
+        if(out.some(function(o){return o.id===v.id})) continue;
         out.push({id:v.id,title:v.title||'',teacher:v.teacher||''});
       }
     }catch(e){}
@@ -59,8 +60,8 @@
     var c=cur(); var V=vids(c); if(!V.length) return '';
     return '<div class="v2vid">'+V.map(function(v){
       return '<a class="v2vb" href="https://www.youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener">'+
-        '<span class="v2vpl" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>'+
-        '<span class="v2vt"><b>شاهد الشرح</b>'+(v.teacher?'<i>'+ESC(v.teacher)+'</i>':'')+'</span></a>';
+        '<span class="v2vth"><img src="https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg" alt="" loading="lazy"><i class="v2vpl"><svg width="13" height="13" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></i></span>'+
+        '<span class="v2vt"><b>'+ESC(v.title||'شاهد الشرح')+'</b>'+(v.teacher?'<i>'+ESC(v.teacher)+'</i>':'')+'</span></a>';
     }).join('')+'</div>';
   }
   function lessonFiles(){
