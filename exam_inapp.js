@@ -149,7 +149,7 @@
         var arr = byCh[ch], n = 0;
         arr.forEach(function (x) { n += countOf(d, x); });
         var t = (units[ch - 1] && units[ch - 1].t) || ('الباب ' + ch);
-        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + '\',sect:\'' + sec + '\'};R()">' +
+        html += '<button class="exch" style="--c:' + c + '" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\'};R()">' +
           '<span class="exchn">' + num(ch) + '</span>' +
           '<span class="exchb"><b>' + ESC(t.replace(/^الباب\s+\S+:\s*/, '')) + '</b>' +
           '<span class="mut">' + num(arr.length) + ' دروس · ' + num(n) + ' سؤال</span></span>' +
