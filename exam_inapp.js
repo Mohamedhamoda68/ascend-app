@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '11';
+  var BV = '12';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -226,9 +226,9 @@
     if (img && img.o && img.o.length === 4) {
       opts = img.o.map(function (p) { return '@@' + p; });
       if (typeof img.a === 'number' && img.a >= 0) a = img.a;
-      return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q) };
+      return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), tr: q.type === 'translation', dir: q.direction || '' };
     }
-    return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q), src: srclab(q), psg: q._psg || '', noKey: (q.answer == null || q.answer === '') };
+    return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q), src: srclab(q), psg: q._psg || '', tr: q.type === 'translation', dir: q.direction || '', noKey: (q.answer == null || q.answer === '') };
   }
   function optHTML(txt) {
     if (String(txt).indexOf('@@') === 0) return '<img class="exoimg" src="exam/' + ESC(String(txt).slice(2)) + '" alt="لوحة" loading="lazy">';
@@ -337,6 +337,7 @@
       else if (q.diff === 'medium') tags += '<span class="exd m">متوسط</span>';
       else if (q.diff === 'hard') tags += '<span class="exd h">صعب</span>';
     }
+    if (q.tr) tags += '<span class="exd" style="background:#EEF2FF;color:#4338CA">' + (q.dir === 'ar-en' ? 'ترجمة: عربي \u2190 إنجليزي' : 'ترجمة: إنجليزي \u2190 عربي') + '</span>';
     var isEssay = !!q.essay;
     var psg = q.psg ? '<details class="expsg" open><summary>القطعة</summary><div class="expsgtx">' + nl2br(q.psg) + '</div></details>' : '';
     var opts = isEssay ? '<div class="exessay">سؤال مقالي: اكتب إجابتك هنا أو في ورقة خارجية. الإجابة النموذجية هتظهر في ورقة النتيجة تحت «أسئلة مقالية — راجعها بنفسك».</div><textarea class="exta" rows="7" placeholder="اكتب إجابتك..."></textarea>' : q.o.map(function (o, j) {
