@@ -529,14 +529,16 @@
     var answeredN = 0; Q.forEach(function (q, i) { if (ans[i] != null) answeredN++; });
     var card;
     if (!mcqN && noKeyList.length) {
-      card = '<div class="v2rcard"><div class="v2rrate">' + answeredN + ' / ' + Q.length + '</div>' +
-        '<div class="v2rsum">جاوبت ' + answeredN + ' من ' + Q.length + ' سؤال · البنك ده من غير مفتاح إجابة، فمفيش نسبة صح</div>' +
-        '<div class="v2rtags"><span class="v2rtag">اتجاوب ' + answeredN + '</span><span class="v2rtag">فاضي ' + (Q.length - answeredN) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + '</div></div>';
+      card = '<div class="v2rcard"><div class="v2rrate">' + num(answeredN) + ' / ' + num(Q.length) + '</div>' +
+        '<div class="v2rsum">جاوبت ' + num(answeredN) + ' من ' + num(Q.length) + ' سؤال · البنك ده من غير مفتاح إجابة، فمفيش نسبة صح</div>' +
+        '<div class="v2rtags"><span class="v2rtag">اتجاوب ' + num(answeredN) + '</span><span class="v2rtag">فاضي ' + num(Q.length - answeredN) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + num(essays.length) + '</span>' : '') + '</div></div>';
     } else {
-      card = '<div class="v2rcard"><div class="v2rrate">' + pc + '%</div><div class="v2rsum">' + right + ' صح من ' + mcqN + ' · ' + ESC(rate) + '</div>' +
-        '<div class="v2rtags"><span class="v2rtag">صح ' + right + '</span><span class="v2rtag">غلط ' + (mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + essays.length + '</span>' : '') + (noKeyList.length ? '<span class="v2rtag">من غير مفتاح ' + noKeyList.length + '</span>' : '') + '</div></div>';
+      card = '<div class="v2rcard"><div class="v2rrate">' + num(pc) + '٪</div><div class="v2rsum">' + num(right) + ' صح من ' + num(mcqN) + ' · ' + ESC(rate) + '</div>' +
+        '<div class="v2rtags"><span class="v2rtag">صح ' + num(right) + '</span><span class="v2rtag">غلط ' + num(mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + num(essays.length) + '</span>' : '') + (noKeyList.length ? '<span class="v2rtag">من غير مفتاح ' + num(noKeyList.length) + '</span>' : '') + '</div></div>';
     }
-    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(paperTitle || lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' + card;
+    var _sid0 = (window.st && st.s) || ''; var _nm = ''; try { ((window.ALL_SUBJ ? ALL_SUBJ() : []) || []).forEach(function (x) { if (x && x.id === _sid0) _nm = String(x.name || ''); }); } catch (e) { }
+    var _ttl = (String(lessonNow) === '@@ALL') ? ('امتحان شامل' + (_nm ? (' · ' + _nm) : '')) : LB(paperTitle || lessonNow);
+    var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(_ttl) + ' · ' + num(Q.length) + ' سؤال</div></div>' + card;
     function block(list, title) {
       if (!list.length) return '';
       return '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">' + title + '</div></div>' + list.map(function (it) {
@@ -554,8 +556,8 @@
           return '<div class="v2rbody"><div class="v2rtitle">' + fmtQ(q.q) + '</div><div class="v2rans">اختيارك: ' + ch + '</div></div>';
         }).join('');
     }
-    html += block(wrongList, 'اللي غلط (' + wrongList.length + ')');
-    html += block(rightList.slice(0, 10), 'اللي صح (' + rightList.length + ')' + (rightList.length > 10 ? ' · أول ١٠' : ''));
+    html += block(wrongList, 'اللي غلط (' + num(wrongList.length) + ')');
+    html += block(rightList.slice(0, 10), 'اللي صح (' + num(rightList.length) + ')' + (rightList.length > 10 ? ' · أول ١٠' : ''));
     if (essays.length) {
       html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">أسئلة مقالية — راجعها بنفسك</div></div>' + essays.map(function (it) {
         var q = it[1];

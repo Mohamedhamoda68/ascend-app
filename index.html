@@ -643,7 +643,7 @@ VIZ.bohr=function(el){el.innerHTML=`<div class="card">محاكي ذرة الهي
 (function(){
 const $=s=>document.querySelector(s),NB=window.NB,E=NB.esc,A=NB.attr,ic=window.ic;
 const ST=()=>NB.tools(),SV=o=>NB.saveTools(o);
-const SCOL={ph:'#22d3ee',ch:'#a78bfa',bi:'#34d399',ar:'#fbbf24',en:'#60a5fa'};
+const SCOL={ph:'#22d3ee',ch:'#a78bfa',bi:'#34d399',ar:'#fbbf24',en:'#60a5fa',geo:'#C9A227'};
 const SUBS=()=>window.ALL_SUBJ()||[];
 const col=n=>{const s=SUBS().find(x=>x.name==n);return SCOL[s&&s.id]||'#22d3ee'};
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
@@ -815,7 +815,7 @@ M.forEach(([q,o])=>(idx[q]||Object.keys(idx).filter(k=>k.indexOf(q)===0).reduce(
 const $=s=>document.querySelector(s),NB=window.NB,E=NB.esc,ic=window.ic,T=window.TOOLS;
 const ST=()=>NB.tools(),SV=o=>NB.saveTools(o);
 const SUBS=()=>window.ALL_SUBJ()||[];
-const SCOL={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA'};
+const SCOL={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA',geo:'#C9A227'};
 const strip=s=>String(s||'').replace(/<[^>]+>/g,'').trim();
 function lessons(sid){const out=[];SUBS().filter(s=>!sid||s.id==sid).forEach(s=>{const add=(L,u,k)=>{const sm=(L.sum||[]).map(strip).filter(x=>x.length>6);if(sm.length)out.push({k:s.id+'|'+k,sid:s.id,subj:s.name,u:u,t:strip(L.t),sum:sm})};(s.foundation||[]).forEach((L,i)=>add(L,'تأسيس','f'+i));(s.units||[]).forEach((un,ui)=>un.lessons.forEach((L,li)=>add(L,strip(un.t),'u'+ui+'_'+li)))});return out}
 const head=(t,sub)=>`<div class="card"><h3 style="margin:0 0 4px">${t}</h3><div class="mut">${sub}</div></div>`;
@@ -902,7 +902,7 @@ const $=s=>document.querySelector(s),NBx=window.NB;
 let S=NBx.prog();const save=()=>NBx.saveProg(S);
 const esc=NBx.esc,ATTR=NBx.attr;
 window.ALL_SUBJ=()=>ALL;
-const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN].filter(Boolean);
+const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN,window.SUBJ_GEO].filter(Boolean);
 // >>> reconcile type claims with the real file list
 (function(){
  var LX='شرح هذا الدرس في ملف PDF داخل قسم «ملفات الدرس» بالأسفل (معاينة داخل التطبيق وتنزيل).';
@@ -1318,7 +1318,7 @@ function bnav(){
 }
 
 R();try{history.replaceState({st:JSON.parse(sig())},'')}catch(e){}
-</script><script src="youtube.js"></script><script src="plan.js"></script><script src="shuffle_opts.js"></script><div id="splash"><div class="sl">ASCEND<span>2027</span></div><div class="sn">من تطوير<b>محمد حموده</b></div></div><script>(function(){var d=document.getElementById("splash");if(!d)return;var seen=0;try{seen=sessionStorage.getItem("asc_splash")}catch(e){}if(seen){d.remove();return}try{sessionStorage.setItem("asc_splash","1")}catch(e){}setTimeout(function(){d.classList.add("off");setTimeout(function(){d.remove()},700)},1500)})()</script><link rel="stylesheet" href="v2.css?v=12"><link rel="stylesheet" href="exam_inapp.css?v=11"><script src="v2_bank.js?v=5"></script><script src="v2.js?v=13"></script><script src="exam_inapp.js?v=26"></script><script src="bank/physics_ch1.js?v=5"></script><script src="bank/physics_ch2.js?v=1"></script><script src="bank/physics_ch3.js?v=2"></script><script src="bank/physics_ch4.js?v=3"></script><script src="bank/physics_ch5.js?v=2"></script><script src="bank/physics_ch6.js?v=1"></script><script src="bank/physics_ch7.js?v=1"></script><script src="bank/physics_ch8.js?v=1"></script><script src="game.js?v=1" defer></script><script src="media.js?v=296" defer></script><script src="player.js?v=1" defer></script><style id="v2excss">
+</script><script src="youtube.js"></script><script src="plan.js"></script><script src="shuffle_opts.js"></script><div id="splash"><div class="sl">ASCEND<span>2027</span></div><div class="sn">من تطوير<b>محمد حموده</b></div></div><script>(function(){var d=document.getElementById("splash");if(!d)return;var seen=0;try{seen=sessionStorage.getItem("asc_splash")}catch(e){}if(seen){d.remove();return}try{sessionStorage.setItem("asc_splash","1")}catch(e){}setTimeout(function(){d.classList.add("off");setTimeout(function(){d.remove()},700)},1500)})()</script><link rel="stylesheet" href="v2.css?v=12"><link rel="stylesheet" href="exam_inapp.css?v=11"><script src="b_geo.js?v=1"></script><script src="v2_bank.js?v=5"></script><script src="v2.js?v=14"></script><script src="exam_inapp.js?v=27"></script><script src="bank/physics_ch1.js?v=5"></script><script src="bank/physics_ch2.js?v=1"></script><script src="bank/physics_ch3.js?v=2"></script><script src="bank/physics_ch4.js?v=3"></script><script src="bank/physics_ch5.js?v=2"></script><script src="bank/physics_ch6.js?v=1"></script><script src="bank/physics_ch7.js?v=1"></script><script src="bank/physics_ch8.js?v=1"></script><script src="game.js?v=1" defer></script><script src="media.js?v=296" defer></script><script src="player.js?v=1" defer></script><style id="v2excss">
 .v2exbar{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
 .v2exgo,.v2exdl{flex:1 1 150px;display:flex;align-items:center;justify-content:center;padding:13px 14px;border-radius:14px;font-weight:700;font-size:14.5px;text-decoration:none;line-height:1.2}
 .v2exgo{background:#0E7490;color:#fff}

@@ -28,7 +28,7 @@
   }
   function cur(){ return window.NB_CURRENT_LESSON||null; }
   function subjectObj(id){
-    var m={ph:'SUBJ_PH',ch:'SUBJ_CH',bi:'SUBJ_BI',ar:'SUBJ_AR',en:'SUBJ_EN'};
+    var m={ph:'SUBJ_PH',ch:'SUBJ_CH',bi:'SUBJ_BI',ar:'SUBJ_AR',en:'SUBJ_EN',geo:'SUBJ_GEO'};
     return window[m[id]]||null;
   }
   var SHARED_NOTE={'bi|0|1':'\u064a\u063a\u0637\u064a \u0627\u0644\u062f\u0631\u0633\u064a\u0646 1-1 \u0648 1-2',
@@ -88,7 +88,7 @@
   var ENK={'شرح':'sharh','ملخص':'molakhas','أسئلة':'asela','إجابات':'egabat','مراجعة':'moragaa'};
   function wirePdfs(){
     if(WIRED) return;
-    var A=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN].filter(Boolean);
+    var A=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN,window.SUBJ_GEO].filter(Boolean);
     if(!A.length) return;
     WIRED=true;
     function sub(id){ for(var i=0;i<A.length;i++){ if(A[i].id===id) return A[i]; } return null; }
