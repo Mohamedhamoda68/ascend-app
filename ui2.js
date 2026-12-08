@@ -45,8 +45,18 @@ const isFull = t => /الباب كاملًا|الفصل كاملًا|كاملً�
 function fileKinds(u, j){ return ((u.lessons[j].pdfs) || []).map(p => p.k); }
 function has(u, j, ks){ const have = fileKinds(u, j); return ks.some(k => have.indexOf(k) >= 0); }
 function pct(part, all){ return all ? Math.round(part * 100 / all) : 0; }
+/* فيه بنك أسئلة داخلي للدرس؟ (نفس ترتيب qset في v2.js: q ثم qb ثم V2BANK) */
+function bankCount(s, i, j, L){
+  try{
+    if (L && L.q && L.q.length) return L.q.length;
+    if (L && L.qb && L.qb.length) return L.qb.length;
+    const B = window.V2BANK || {};
+    const k = ((s && s.id) || '') + '|' + i + '|' + j;
+    return (B[k] && B[k].length) || 0;
+  }catch(e){ return 0; }
+}
 
-function chapterStats(u){
+function chapterStats(u, s){
   const L = u.lessons || [];
   const real = L.filter(l => !isBank(l.t));
   let files = 0, sh = 0, qa = 0;
@@ -54,13 +64,14 @@ function chapterStats(u){
     const ks = (l.pdfs || []).map(p => p.k);
     files += ks.length;
     if (ks.indexOf('شرح') >= 0) sh++;
-    if (ks.indexOf('أسئلة') >= 0 || ks.indexOf('إجابات') >= 0) qa++;
+    const j = L.indexOf(l);
+    if (ks.indexOf('أسئلة') >= 0 || ks.indexOf('إجابات') >= 0 || bankCount(s, (s && s.units) ? s.units.indexOf(u) : 0, j, l) > 0) qa++;
   });
   return { lessons: real.length, files, sh: pct(sh, real.length), qa: pct(qa, real.length), all: real.length };
 }
 
 function chapterCard(s, u, i, c){
-  const st2 = chapterStats(u);
+  const st2 = chapterStats(u, s);
   const done = Math.round((st2.sh + st2.qa) / 2);
   const num = String(i + 1).padStart(2, '0');
   return '<button class="ch2" style="--c:' + c + '" onclick="st.u=' + i + ';st.sec=null;st.i=0;st.l=0;R()">'
@@ -75,6 +86,7 @@ function chapterCard(s, u, i, c){
 
 function lessonRow(s, u, i, j, c, idx){
   const L = u.lessons[j], have = (L.pdfs || []).map(p => p.k);
+  if (bankCount(s, i, j, L) > 0 && have.indexOf('أسئلة') < 0) have.push('أسئلة');
   const tags = KINDS.map(k => have.indexOf(k) >= 0
       ? '<span class="tg">' + k + '</span>'
       : '<span class="tg miss">' + k + ' ناقص</span>').join('');
@@ -87,9 +99,9 @@ function lessonRow(s, u, i, j, c, idx){
 function subjectPage(s){
   const c = (window.SC && SC[s.id]) || '#22d3ee';
   const us = (s.units || []).map((u, i) => [u, i]).filter(x => x[0] && x[0].lessons);
-  const totFiles = us.reduce((a, x) => a + chapterStats(x[0]).files, 0);
-  const totLessons = us.reduce((a, x) => a + chapterStats(x[0]).lessons, 0);
-  const done = us.length ? Math.round(us.reduce((a, x) => { const k = chapterStats(x[0]); return a + (k.sh + k.qa) / 2; }, 0) / us.length) : 0;
+  const totFiles = us.reduce((a, x) => a + chapterStats(x[0], s).files, 0);
+  const totLessons = us.reduce((a, x) => a + chapterStats(x[0], s).lessons, 0);
+  const done = us.length ? Math.round(us.reduce((a, x) => { const k = chapterStats(x[0], s); return a + (k.sh + k.qa) / 2; }, 0) / us.length) : 0;
   let h = '<div class="card" style="--c:' + c + '">'
     + '<div class="row" style="flex-wrap:nowrap;gap:14px"><div class="sic" style="margin:0">' + ic(SUBIC[s.id] || 'book') + '</div>'
     + '<div style="flex:1"><h2 style="margin:0;font-size:22px">' + esc(s.name) + '</h2>'
@@ -102,7 +114,7 @@ function subjectPage(s){
 
 function chapterPage(s, i){
   const c = (window.SC && SC[s.id]) || '#22d3ee';
-  const u = s.units[i], st2 = chapterStats(u);
+  const u = s.units[i], st2 = chapterStats(u, s);
   const bank = (u.lessons || []).map((l, j) => [l, j]).filter(x => isBank(x[0].t));
   const full = (u.lessons || []).map((l, j) => [l, j]).filter(x => isFull(x[0].t) && !isBank(x[0].t));
   const lessons = (u.lessons || []).map((l, j) => [l, j]).filter(x => !isBank(x[0].t) && !isFull(x[0].t));
