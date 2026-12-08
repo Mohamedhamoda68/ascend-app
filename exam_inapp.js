@@ -64,20 +64,32 @@
       else ess.forEach(function (q) { var t = out[0]; out.forEach(function (s) { if (s.qs.length < t.qs.length) t = s; }); t.qs.push(q); t.n = t.qs.length; });
     }
     if (out.length === 1 && out[0].label === 'متنوع') out[0].label = 'امتحان الدرس';
+    if (out.length === 1 && out[0].label === 'غير مصنف') out[0].label = 'امتحان الورقة';
     return out;
   }
   function banksFor(sid, target, sec) {
     sec = sec || 'past';
+    function collect(bs) {
+      var out = [], psg = {};
+      bs.forEach(function (b) {
+        if (!b) return;
+        (b.passages || []).forEach(function (x) { if (x && x.id) psg[x.id] = x.text || ''; });
+        (b.questions || []).forEach(function (q) { out.push(q); });
+      });
+      out.forEach(function (q) { if (q.passage_id && psg[q.passage_id]) q._psg = psg[q.passage_id]; });
+      return out;
+    }
+    var rows;
     if (String(target).indexOf('ch') === 0) {
       var ch = String(target).slice(2);
-      var rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0 && String(x.chapter) === String(ch) && (x.section || 'past') === sec; });
-      return Promise.all(rows.map(function (x) {
-        return fetch('exam/bank/' + x.file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
-      })).then(function (bs) { var out = []; bs.forEach(function (b) { if (b && b.questions) out = out.concat(b.questions); }); return out; });
+      rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0 && String(x.chapter) === String(ch) && (x.section || 'past') === sec; });
+    } else {
+      rows = (IDX || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0 && String(x.lesson) === String(target) && (x.section || 'past') === sec; });
     }
-    return fetch('exam/bank/' + sid + '-' + target + '-' + sec + '.json', { cache: 'force-cache' })
-      .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
-      .then(function (b) { return (b && b.questions) || []; });
+    if (!rows.length) return Promise.resolve([]);
+    return Promise.all(rows.map(function (x) {
+      return fetch('exam/bank/' + x.file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    })).then(collect);
   }
 
   /* ============ 1) اختيارين على صفحة المادة ============ */
@@ -206,7 +218,7 @@
     try { var p = ((q.source || {}).parts || [])[0] || {}; return num(p.label || ''); } catch (e) { return ''; }
   }
   function mapQ(q) {
-    if (q && q.type === 'essay') return { id: q.id, q: q.question || '', o: [], a: -1, why: q.answer_model || q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), essay: true };
+    if (q && q.type === 'essay') return { id: q.id, q: q.question || '', o: [], a: -1, why: q.answer_model || q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), essay: true, psg: q._psg || '' };
     var img = (OPT && OPT[q.id]) || null;
     var opts = (q.options || []).map(function (o) { return (o && (o.t != null ? o.t : o)) || ''; });
     var a = (typeof q.answer === 'string' && LET[q.answer] != null) ? LET[q.answer] : (typeof q.answer === 'number' ? q.answer : -1);
@@ -215,7 +227,7 @@
       if (typeof img.a === 'number' && img.a >= 0) a = img.a;
       return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q) };
     }
-    return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q), src: srclab(q) };
+    return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q), src: srclab(q), psg: q._psg || '', noKey: (q.answer == null || q.answer === '') };
   }
   function optHTML(txt) {
     if (String(txt).indexOf('@@') === 0) return '<img class="exoimg" src="exam/' + ESC(String(txt).slice(2)) + '" alt="لوحة" loading="lazy">';
@@ -325,17 +337,20 @@
       else if (q.diff === 'hard') tags += '<span class="exd h">صعب</span>';
     }
     var isEssay = !!q.essay;
-    var opts = isEssay ? '<div class="exessay">سؤال مقالي: اكتب إجابتك في ورقة خارجية. الإجابة النموذجية هتظهر في ورقة النتيجة تحت «أسئلة مقالية — راجعها بنفسك».</div>' : q.o.map(function (o, j) {
+    var psg = q.psg ? '<details class="expsg" open><summary>القطعة</summary><div class="expsgtx">' + nl2br(q.psg) + '</div></details>' : '';
+    var opts = isEssay ? '<div class="exessay">سؤال مقالي: اكتب إجابتك هنا أو في ورقة خارجية. الإجابة النموذجية هتظهر في ورقة النتيجة تحت «أسئلة مقالية — راجعها بنفسك».</div><textarea class="exta" rows="7" placeholder="اكتب إجابتك..."></textarea>' : q.o.map(function (o, j) {
       var cls = 'v2opt', mark = '';
       if (answered != null) {
-        if (j === q.a) { cls += ' ok'; mark = '<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>'; }
+        if (q.noKey) { if (j === answered) cls += ' sel'; }
+        else if (j === q.a) { cls += ' ok'; mark = '<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M5 13l4.5 4.5L19 7"/></svg>'; }
         else if (j === answered) { cls += ' no'; mark = '<svg width="12" height="12" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg>'; }
       }
       var L = ['أ', 'ب', 'ج', 'د'][j] || '';
       return '<button class="' + cls + '" ' + (answered != null ? 'disabled' : '') + ' onclick="EXI.answer(' + j + ')"><span class="rd">' + mark + '</span><span class="exl">' + L + '</span><span class="ext">' + optHTML(o) + '</span></button>';
     }).join('');
     var why = '';
-    if (answered != null && !isEssay) {
+    if (answered != null && q.noKey) why = '<div class="exsaved">اتسجل جوابك. السؤال ده مالوش مفتاح إجابة، فمفيش تصحيح آلي.</div>';
+    else if (answered != null && !isEssay) {
       var ok = answered === q.a, corr = q.a >= 0 ? ('الإجابة الصحيحة: ' + q.o[q.a]) : '';
       why = '<div class="v2why"><h3 class="' + (ok ? '' : 'bad') + '">' + (ok ? 'برافو عليك!' : 'مش المرة دي') + '</h3><p>' + MTH2(q.why || corr) + '</p></div>';
     }
@@ -344,7 +359,7 @@
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
       '<div class="v2tags">' + tags + '</div>' +
-      '<div class="v2qt">' + fmtQ(q.q) + '</div>' + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
+      psg + '<div class="v2qt">' + fmtQ(q.q) + '</div>' + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
       '<button class="v2next" ' + ((answered == null && !isEssay) ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
     window.scrollTo(0, 0);
   };
@@ -365,8 +380,12 @@
 
   EXI.result = function () {
     var m = mainEl(); if (!m) return;
-    var right = 0, wrongList = [], rightList = [], essays = [], mcqN = 0;
-    Q.forEach(function (q, i) { if (q.essay) { essays.push([i, q]); return; } mcqN++; if (ans[i] === q.a) { right++; rightList.push([i, q]); } else wrongList.push([i, q]); });
+    var right = 0, wrongList = [], rightList = [], essays = [], noKeyList = [], mcqN = 0;
+    Q.forEach(function (q, i) {
+      if (q.essay) { essays.push([i, q]); return; }
+      if (q.noKey) { noKeyList.push([i, q]); return; }
+      mcqN++; if (ans[i] === q.a) { right++; rightList.push([i, q]); } else wrongList.push([i, q]);
+    });
     var pc = mcqN ? Math.round(100 * right / mcqN) : 0;
     var rate = pc >= 85 ? 'ممتاز' : pc >= 70 ? 'كويس' : pc >= 50 ? 'محتاج مراجعة' : 'ابدأ من الشرح';
     var html = '<div class="v2rhead"><div class="v2rhi">نتيجة الامتحان</div><div class="v2rhs">' + ESC(LB(lessonNow)) + ' · ' + Q.length + ' سؤال</div></div>' +
@@ -380,6 +399,14 @@
           '<div class="v2rans"><b>الصح: ' + optHTML(q.o[q.a] || '') + '</b>' + (ans[i] != null && ans[i] !== q.a ? ' · إجابتك: ' + optHTML(q.o[ans[i]] || '') : '') + '</div>' +
           (q.why ? '<div class="mut" style="margin-top:6px">' + MTH2(q.why) + '</div>' : '') + '</div>';
       }).join('');
+    }
+    if (noKeyList.length) {
+      html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">إجاباتك المسجلة (' + noKeyList.length + ')</div>' +
+        '<div class="v2rhs">الأسئلة دي من بنك من غير مفتاح، فمفيش صح أو غلط — بس اختيارك محفوظ.</div></div>' + noKeyList.map(function (it) {
+          var i = it[0], q = it[1];
+          var ch = (ans[i] != null && q.o[ans[i]] != null) ? ('<b>' + ['أ', 'ب', 'ج', 'د'][ans[i]] + ') </b>' + optHTML(q.o[ans[i]])) : '<span class="mut">مفيش اختيار</span>';
+          return '<div class="v2rbody"><div class="v2rtitle">' + fmtQ(q.q) + '</div><div class="v2rans">اختيارك: ' + ch + '</div></div>';
+        }).join('');
     }
     html += block(wrongList, 'اللي غلط (' + wrongList.length + ')');
     html += block(rightList.slice(0, 10), 'اللي صح (' + rightList.length + ')' + (rightList.length > 10 ? ' · أول ١٠' : ''));
