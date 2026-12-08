@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '14';
+  var BV = '15';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -187,6 +187,7 @@
       (d.idx || []).forEach(function (x) { if (String(x.file || '').indexOf(s.id + '-') === 0) has[x.section || 'past'] = true; });
       var sg = document.querySelector('.exseg');
       if (sg) { ['past', 'ext'].forEach(function (k) { var b = sg.querySelector('[data-sec="' + k + '"]'); if (b && !has[k]) b.style.display = 'none'; }); }
+      hideMissingPdf();
     });
   };
 
@@ -218,7 +219,7 @@
           '<span class="mut">' + num(n) + ' سؤال · الدرس <span dir="ltr" style="display:inline-block">' + ESC(x.lesson) + '</span></span></div>' +
           '<div class="exacts">' +
           '<button class="exbtn" onclick="st={s:\'' + s.id + '\',pane:\'exam\',ch:' + ch + ',sect:\'' + sec + '\',exl:\'' + ESC(x.lesson) + '\'};R()">امتحان إلكتروني</button>' +
-          '<a class="exghost" href="exam/pdf/' + ESC(s.id) + '-' + ESC(x.lesson) + '-' + ESC(sec) + '.pdf" target="_blank" rel="noopener">ملف الامتحان PDF</a>' +
+          '<a class="exghost expdf" href="exam/pdf/' + ESC(s.id) + '-' + ESC(x.lesson) + '-' + ESC(sec) + '.pdf" target="_blank" rel="noopener">ملف الامتحان PDF</a>' +
           '</div></div>';
       }).join('');
       body.innerHTML = html;
@@ -226,6 +227,7 @@
       (d.idx || []).forEach(function (x) { if (String(x.file || '').indexOf(s.id + '-') === 0) has[x.section || 'past'] = true; });
       var sg = document.querySelector('.exseg');
       if (sg) { ['past', 'ext'].forEach(function (k) { var b = sg.querySelector('[data-sec="' + k + '"]'); if (b && !has[k]) b.style.display = 'none'; }); }
+      hideMissingPdf();
     });
   };
 
@@ -279,9 +281,10 @@
         '<span class="mut">' + num(st.n) + ' سؤال</span></div>' +
         '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + sid + '\',pane:\'exam\',ch:' + (ch || 1) + ',exl:\'' + ESC(target) + '\',exk:\'' + st.k + '\'};R()">ابدأ</button></div></div>';
     }).join('');
-    var pdf = (!isCh) ? '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb"><b>ملف الامتحان PDF</b><span class="mut">كل أسئلة الدرس + مفتاح الإجابة</span></div>' +
-      '<div class="exacts"><a class="exghost" href="exam/pdf/' + ESC(sid) + '-' + ESC(target) + '-' + ESC(curSec()) + '.pdf" target="_blank" rel="noopener">افتح الـPDF</a></div></div>' : '';
+    var pdf = (!isCh) ? '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb"><b>ملف الامتحان PDF</b><span class="mut">' + ((sid === 'ar' || sid === 'en') ? 'كل أسئلة الورقة زي ما هي في المصدر' : 'كل أسئلة الدرس + مفتاح الإجابة') + '</span></div>' +
+      '<div class="exacts"><a class="exghost expdf" href="exam/pdf/' + ESC(sid) + '-' + ESC(target) + '-' + ESC(curSec()) + '.pdf" target="_blank" rel="noopener">افتح الـPDF</a></div></div>' : '';
     body.innerHTML = head + rows + pdf;
+    hideMissingPdf();
     window.scrollTo(0, 0);
   };
   EXI.start = function (sid, target, set, ch) {
@@ -294,6 +297,19 @@
     EXI.quiz();
   };
   var lessonTag = '';
+  function qtHTML(t) {
+    t = String(t || '');
+    var ltr = !/[\u0600-\u06FF]/.test(t);
+    return '<div class="v2qt"' + (ltr ? ' dir="ltr" style="text-align:left;unicode-bidi:isolate"' : '') + '>' + fmtQ(t) + '</div>';
+  }
+  function hideMissingPdf() {
+    [].slice.call(document.querySelectorAll('a.expdf')).forEach(function (a) {
+      var u = a.getAttribute('href');
+      fetch(u, { method: 'HEAD' }).then(function (r) {
+        if (!r.ok) { var b = a.closest ? a.closest('.exrow') : null; if (b) b.style.display = 'none'; else a.style.display = 'none'; }
+      }).catch(function () { });
+    });
+  }
   function LB(x) { x = String(x || ''); return x.indexOf('امتحان') === 0 ? x : 'امتحان ' + x; }
   function nl2br(t) { return String(t || '').split('\n').map(function (x) { return MTH2(x); }).join('<br>'); }
   var QMARK = /^(ما|أي|أى|عند|ادرس|حدد|رتب|قارن|اذكر|علل|فسر|توقع|أثبت|ماذا|اختر|أكمل|اكتب|بم|كيف|لماذا|استنتج|أوجد|احسب|بين|وضح|صنف|سمِّ|سمى)\b/;
@@ -376,7 +392,7 @@
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="v2qbar"><i style="width:' + pct + '%"></i></div><div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
       '<div class="v2tags">' + tags + '</div>' +
-      psg + '<div class="v2qt">' + fmtQ(q.q) + '</div>' + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
+      psg + qtHTML(q.q) + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
       '<button class="v2next" ' + ((answered == null && !isEssay) ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
     window.scrollTo(0, 0);
   };
