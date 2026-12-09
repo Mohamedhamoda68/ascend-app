@@ -105,8 +105,10 @@
         var p0 = (q.source && q.source.parts && q.source.parts[0]) || {};
         var lab = p0.label ? String(p0.label) : '';
         var yr = p0.year ? String(p0.year) : '';
+        var yrAr = yr.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
         if (gen) return 'مولّد';
         if (!lab) return 'بنك الدرس';
+        if (yr && (lab.indexOf(yr) >= 0 || lab.indexOf(yrAr) >= 0)) yr = '';
         return [lab, yr].filter(function (z) { return z !== ''; }).join(' ');
       })()
     };
