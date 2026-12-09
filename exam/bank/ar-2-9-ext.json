@@ -1,0 +1,868 @@
+{
+ "lesson": "2-9",
+ "title": "المصدر وصوغه وعمله",
+ "chapter": 2,
+ "questions": [
+  {
+   "id": "AR-SIM-2-9-001",
+   "question": "المصدر اسم:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جامد يدل على الحدث مجرداً من الزمن"
+    },
+    {
+     "k": "ب",
+     "t": "يدل على من قام بالحدث"
+    },
+    {
+     "k": "ج",
+     "t": "يدل على ما وقع عليه الحدث"
+    },
+    {
+     "k": "د",
+     "t": "يدل على زمن الحدث"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المصدر حدث مجرد من الزمن، ولا يدل على فاعل ولا على مفعول: ضرب، فهم، جلوس.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حد المصدر"
+  },
+  {
+   "id": "AR-SIM-2-9-002",
+   "question": "مصدر الفعل الثلاثي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قياسي على وزن واحد"
+    },
+    {
+     "k": "ب",
+     "t": "سماعي لا قاعدة مطردة له"
+    },
+    {
+     "k": "ج",
+     "t": "يُصاغ من المضارع بميم مضمومة"
+    },
+    {
+     "k": "د",
+     "t": "يُصاغ بزيادة تاء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مصدر الثلاثي سماعي يُحفظ من المعجم، وقد جاء على أوزان كثيرة: ضرب، فهم، جلوس، كتابة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "سماعي الثلاثي"
+  },
+  {
+   "id": "AR-SIM-2-9-003",
+   "question": "مصدر الفعل غير الثلاثي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "سماعي مثل الثلاثي"
+    },
+    {
+     "k": "ب",
+     "t": "يُصاغ على وزن اسم الفاعل"
+    },
+    {
+     "k": "ج",
+     "t": "قياسي على وزن الماضي مع كسر ما قبل الآخر"
+    },
+    {
+     "k": "د",
+     "t": "لا مصدر له"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "القاعدة: مصدر غير الثلاثي على وزن الماضي مع كسر ما قبل الآخر: أكرم ← إكرام، استخرج ← استخراج.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "قياسي غير الثلاثي"
+  },
+  {
+   "id": "AR-SIM-2-9-004",
+   "question": "مصدر «استخرج»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مُستخرج"
+    },
+    {
+     "k": "ب",
+     "t": "خروج"
+    },
+    {
+     "k": "ج",
+     "t": "استخرجة"
+    },
+    {
+     "k": "د",
+     "t": "استخراج"
+    }
+   ],
+   "answer": "د",
+   "explanation": "على وزن الماضي مع كسر ما قبل الآخر: استخرج ← استخراج، على وزن استفعال.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق القاعدة"
+  },
+  {
+   "id": "AR-SIM-2-9-005",
+   "question": "مصدر «انطلق»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "انطلاق"
+    },
+    {
+     "k": "ب",
+     "t": "مُنطلق"
+    },
+    {
+     "k": "ج",
+     "t": "طلاقة"
+    },
+    {
+     "k": "د",
+     "t": "انطلقة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "وزنه «انفعال» بكسر ما قبل الآخر: انطلق ← انطلاق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "وزن انفعال"
+  },
+  {
+   "id": "AR-SIM-2-9-006",
+   "question": "مصدر «علّم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عالم"
+    },
+    {
+     "k": "ب",
+     "t": "تعليم"
+    },
+    {
+     "k": "ج",
+     "t": "مُعلَّم"
+    },
+    {
+     "k": "د",
+     "t": "علامة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "وزنه «تفعيل»: علّم ← تعليم، ودرّس ← تدريس.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "وزن تفعيل"
+  },
+  {
+   "id": "AR-SIM-2-9-007",
+   "question": "مصدر «شارك»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "شركة"
+    },
+    {
+     "k": "ب",
+     "t": "مشارك"
+    },
+    {
+     "k": "ج",
+     "t": "مشاركة"
+    },
+    {
+     "k": "د",
+     "t": "تشريك"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "وزنه «مفاعلة»: شارك ← مشاركة، وقاتل ← قتال.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "وزن مفاعلة"
+  },
+  {
+   "id": "AR-SIM-2-9-008",
+   "question": "مصدر «تقابل»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مقابلة"
+    },
+    {
+     "k": "ب",
+     "t": "تقابل بمعنى المقابلة دوماً"
+    },
+    {
+     "k": "ج",
+     "t": "قبلة"
+    },
+    {
+     "k": "د",
+     "t": "تقابل على وزن تفعيل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "وزنه «تفاعل»: تقابل ← تقابل، وتعاون ← تعاون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "وزن تفاعل"
+  },
+  {
+   "id": "AR-SIM-2-9-009",
+   "question": "مصدر «اجتهد»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اجتهاد"
+    },
+    {
+     "k": "ب",
+     "t": "جاهد"
+    },
+    {
+     "k": "ج",
+     "t": "مجتهد"
+    },
+    {
+     "k": "د",
+     "t": "جهد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "وزنه «افتعال»: اجتهد ← اجتهاد، وانتصر ← انتصار.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "وزن افتعال"
+  },
+  {
+   "id": "AR-SIM-2-9-010",
+   "question": "مصدر «زلزل»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زلزال بمعنى الأرض"
+    },
+    {
+     "k": "ب",
+     "t": "زلزلة على وزن فعللة"
+    },
+    {
+     "k": "ج",
+     "t": "مزلزل"
+    },
+    {
+     "k": "د",
+     "t": "زلزول"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مصدر المضعف الرباعي «فعللة»: زلزل ← زلزلة، ووسوس ← وسوسة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "وزن فعللة"
+  },
+  {
+   "id": "AR-SIM-2-9-011",
+   "question": "المصدر القياسي للفعل «قدّم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مقدمة"
+    },
+    {
+     "k": "ب",
+     "t": "قادم"
+    },
+    {
+     "k": "ج",
+     "t": "تقديم"
+    },
+    {
+     "k": "د",
+     "t": "قدام"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«قدّم» على وزن فعّل، ومصدره «تفعيل»: تقديم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ردّ الفعل إلى وزنه"
+  },
+  {
+   "id": "AR-SIM-2-9-012",
+   "question": "المصدر الميمي من «دخل»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "دخول"
+    },
+    {
+     "k": "ب",
+     "t": "داخل"
+    },
+    {
+     "k": "ج",
+     "t": "مُدخل بضم الميم"
+    },
+    {
+     "k": "د",
+     "t": "مَدْخَل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المصدر الميمي من الثلاثي على «مَفعَل»: دخل ← مَدْخَل، ومثله مخرج وملعب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "صوغ المصدر الميمي"
+  },
+  {
+   "id": "AR-SIM-2-9-013",
+   "question": "المصدر الصناعي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم تلحقه ياء مشددة وتاء مربوطة"
+    },
+    {
+     "k": "ب",
+     "t": "اسم تلحقه ياء مشددة بلا تاء"
+    },
+    {
+     "k": "ج",
+     "t": "مصدر على وزن مفعول"
+    },
+    {
+     "k": "د",
+     "t": "مصدر من الفعل الثلاثي فقط"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المصدر الصناعي ياء مشددة وتاء مربوطة: الحرية، الإنسانية، القومية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حد المصدر الصناعي"
+  },
+  {
+   "id": "AR-SIM-2-9-014",
+   "question": "الفرق بين المصدر الصناعي والاسم المنسوب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا فرق بينهما"
+    },
+    {
+     "k": "ب",
+     "t": "الصناعي بياء وتاء والمنسوب بياء بلا تاء"
+    },
+    {
+     "k": "ج",
+     "t": "المنسوب بياء وتاء والصناعي بلا ياء"
+    },
+    {
+     "k": "د",
+     "t": "الصناعي مصدر والمنسوب فعل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الحرية مصدر صناعي، والحر اسم منسوب؛ فالتاء المربوطة هي الفارق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز بينهما"
+  },
+  {
+   "id": "AR-SIM-2-9-015",
+   "question": "المصدر يعمل عمل فعله، فيرفع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعولاً به"
+    },
+    {
+     "k": "ب",
+     "t": "حالاً"
+    },
+    {
+     "k": "ج",
+     "t": "فاعلاً وينصب مفعولاً به"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأً فقط"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المصدر يعمل عمل الفعل: يرفع فاعلاً وينصب مفعولاً به، مثل «إتقانُك العملَ».",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "عمل المصدر"
+  },
+  {
+   "id": "AR-SIM-2-9-016",
+   "question": "في «أعجبني إتقانُك العملَ» إعراب «العملَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به للمصدر «إتقان»"
+    }
+   ],
+   "answer": "د",
+   "explanation": "«إتقان» مصدر عمل عمل فعله، و«الكاف» فاعله، و«العملَ» مفعول به منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب معمول المصدر"
+  },
+  {
+   "id": "AR-SIM-2-9-017",
+   "question": "المصدر المؤول يتكون من:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أنْ أو أنّ أو ما المصدرية مع الفعل"
+    },
+    {
+     "k": "ب",
+     "t": "اسم وفعل فقط"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر واسم"
+    },
+    {
+     "k": "د",
+     "t": "مصدر صريح وتاء"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المصدر المؤول من «أنْ + الفعل» أو «أنّ ومعموليها» أو «ما + الفعل»، ويؤول بمصدر صريح.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حد المصدر المؤول"
+  },
+  {
+   "id": "AR-SIM-2-9-018",
+   "question": "في «يسرني أن تنجحَ» موقع المصدر المؤول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التأويل: يسرني نجاحُك، فالمصدر المؤول في محل رفع فاعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الموقع الإعرابي"
+  },
+  {
+   "id": "AR-SIM-2-9-019",
+   "question": "في «علمتُ أنك مجتهدٌ» موقع المصدر المؤول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "خبر"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به في محل نصب"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "التأويل: علمت اجتهادَك، فالمصدر المؤول في محل نصب مفعول به.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "موقع آخر للمؤول"
+  },
+  {
+   "id": "AR-SIM-2-9-020",
+   "question": "شرط إعمال المصدر عمل فعله:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن يكون ثلاثياً"
+    },
+    {
+     "k": "ب",
+     "t": "أن يكون مرفوعاً"
+    },
+    {
+     "k": "ج",
+     "t": "أن يسبقه فعل"
+    },
+    {
+     "k": "د",
+     "t": "أن يصح تأويله بـ«أن + الفعل»"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الضابط: يصح أن تؤول المصدر بـ«أن والفعل»: إتقانُك ← أن تتقن، فيعمل عمل فعله.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ضابط الإعمال"
+  }
+ ],
+ "section": "ext"
+}
