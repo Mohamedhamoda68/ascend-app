@@ -366,7 +366,7 @@
       var chip = '<span class="exd ' + ({ easy: 'e', medium: 'm', hard: 'h' }[st.d] || 'o') + '">' + ESC(lab) + '</span>';
       return '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb">' + chip +
         '<span class="mut">' + num(st.n) + ' سؤال</span></div>' +
-        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + sid + '\',pane:\'exam\',ch:' + (ch || 1) + ',exl:\'' + ESC(target) + '\',exk:\'' + st.k + '\'};R()">ابدأ</button></div></div>';
+        '<div class="exacts"><button class="exbtn" onclick="st={s:\'' + sid + '\',pane:\'exam\',sect:\'' + curSec() + '\',ch:' + (ch || 1) + ',exl:\'' + ESC(target) + '\',exk:\'' + st.k + '\'};R()">ابدأ</button></div></div>';
     }).join('');
     var pdf = (!isCh) ? '<div class="exrow exrowset" style="--c:' + c + '"><div class="exrb"><b>ملف الامتحان PDF</b><span class="mut">' + ((sid === 'ar' || sid === 'en') ? 'كل أسئلة الورقة زي ما هي في المصدر' : 'كل أسئلة الدرس + مفتاح الإجابة') + '</span></div>' +
       '<div class="exacts"><a class="exghost expdf" href="exam/pdf/' + ESC(sid) + '-' + ESC(target) + '-' + ESC(curSec()) + '.pdf" target="_blank" rel="noopener">افتح الـPDF</a></div></div>' : '';
