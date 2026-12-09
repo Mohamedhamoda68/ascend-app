@@ -43,6 +43,19 @@
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  var ARCLS = /[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]/;
+  function bdi(str) {
+    var s = String(str == null ? '' : str);
+    if (!ARCLS.test(s)) return '<bdi dir="ltr">' + s + '</bdi>';
+    var out = '', buf = '', i, ch;
+    for (i = 0; i < s.length; i++) {
+      ch = s.charAt(i);
+      if (ARCLS.test(ch)) { if (buf) { out += '<bdi dir="ltr">' + buf + '</bdi>'; buf = ''; } out += ch; }
+      else buf += ch;
+    }
+    if (buf) out += '<bdi dir="ltr">' + buf + '</bdi>';
+    return out;
+  }
   function math(root) {
     if (!window.renderMathInElement || !root) return;
     try {
@@ -543,7 +556,7 @@
     var card = el('div', 'card');
     card.appendChild(el('div', 'qhead', '<span>سؤال ' + q.n + '</span>' +
       srcchip(q)));
-    card.appendChild(el('div', 'qtext', esc(q.text)));
+    card.appendChild(el('div', 'qtext', bdi(esc(q.text))));
     if (!hasKey(q)) card.appendChild(el('div', 'mut', '<b style="color:#C06B22">بدون مفتاح إجابة</b> — السؤال ده مش داخل في الدرجة، واختيارك بيتسجل للمراجعة بس.'));
     if (q.img) card.appendChild(figure(q.img, 'qimg'));
     var opts = el('div', 'opts');
@@ -552,7 +565,7 @@
       var cls = 'opt' + (cur === ix ? ' sel' : '');
       if (answered) { if (ix === q.answer) cls += ' right'; else if (cur === ix) cls += ' wrong'; }
       var d = el('div', cls,
-        '<span class="k">' + LET[ix] + '</span><span>' + esc(op) + '</span>');
+        '<span class="k">' + LET[ix] + '</span><span>' + bdi(esc(op)) + '</span>');
       d.onclick = function () { e.answers[S.i] = ix; screenExam(); };
       opts.appendChild(d);
     });
