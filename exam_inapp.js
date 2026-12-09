@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '92';
+  var BV = '93';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -135,10 +135,10 @@
   function loadIndex() {
     if (IDX && MAP) return Promise.resolve({ idx: IDX, map: MAP });
     return Promise.all([
-      fetch('exam/bank/index.json?v=' + BV, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
-      fetch('exam/lessons.json', { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch('exam/bank/counts.json?v=' + BV, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-      fetch('exam/figs/ph/opt/index.json', { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      fetch('exam/bank/index.json?v=' + BV, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+      fetch('exam/lessons.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('exam/bank/counts.json?v=' + BV, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('exam/figs/ph/opt/index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
     ]).then(function (a) { IDX = a[0] || []; MAP = a[1] || {}; CNT = a[2] || {}; OPT = a[3] || {}; return { idx: IDX, map: MAP, cnt: CNT, opt: OPT }; });
   }
   function curSec() { try { return (typeof st !== 'undefined' && st && st.sect) || 'past'; } catch (e) { return 'past'; } }

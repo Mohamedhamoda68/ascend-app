@@ -9,7 +9,7 @@ from qhtml import fmt as qfmt
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EX = R + '/exam'
-OUT = EX + '/pdf/chem'
+OUT = EX + '/pdf'
 GEN = OUT + '/_gen'
 
 AR_DIGITS = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
