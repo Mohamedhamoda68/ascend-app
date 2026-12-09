@@ -1,0 +1,868 @@
+{
+ "lesson": "3-10",
+ "title": "إنّ وأخواتها: معانيها وعملها",
+ "chapter": 3,
+ "questions": [
+  {
+   "id": "AR-SIM-3-10-001",
+   "question": "إن وأخواتها حروف ناسخة تعمل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عكس عمل كان: تنصب الاسم وترفع الخبر"
+    },
+    {
+     "k": "ب",
+     "t": "عمل كان: ترفع الاسم وتنصب الخبر"
+    },
+    {
+     "k": "ج",
+     "t": "ترفع الاسم والخبر"
+    },
+    {
+     "k": "د",
+     "t": "تجزم الفعل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تنصب المبتدأ ويسمى اسمها، وترفع الخبر ويسمى خبرها، فعملها عكس عمل كان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "القاعدة"
+  },
+  {
+   "id": "AR-SIM-3-10-002",
+   "question": "أخوات إن هي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كان وأصبح وأمسى"
+    },
+    {
+     "k": "ب",
+     "t": "أن ولكن ولعل وليت وكأن"
+    },
+    {
+     "k": "ج",
+     "t": "ظن وحسب وجعل"
+    },
+    {
+     "k": "د",
+     "t": "ليس وما دام"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أخوات إن: أن، لكن، لعل، ليت، كأن، وكلها حروف ناسخة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حصر الأخوات"
+  },
+  {
+   "id": "AR-SIM-3-10-003",
+   "question": "«كأن» تفيد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "التوكيد"
+    },
+    {
+     "k": "ب",
+     "t": "الاستدراك"
+    },
+    {
+     "k": "ج",
+     "t": "التشبيه"
+    },
+    {
+     "k": "د",
+     "t": "التمني"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كأن تفيد تشبيه المبتدأ بالخبر: كأن النجوم درٌّ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعاني"
+  },
+  {
+   "id": "AR-SIM-3-10-004",
+   "question": "«ليت» تفيد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاستدراك"
+    },
+    {
+     "k": "ب",
+     "t": "التشبيه"
+    },
+    {
+     "k": "ج",
+     "t": "الترجي"
+    },
+    {
+     "k": "د",
+     "t": "التمني"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ليت حرف تمنٍّ لما لا يمكن حصوله أو يبعد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعاني"
+  },
+  {
+   "id": "AR-SIM-3-10-005",
+   "question": "«لكن» تفيد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاستدراك"
+    },
+    {
+     "k": "ب",
+     "t": "التشبيه"
+    },
+    {
+     "k": "ج",
+     "t": "التوكيد"
+    },
+    {
+     "k": "د",
+     "t": "التمني"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لكن حرف استدراك: يرفع ما يتوهم من حكم سابق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعاني"
+  },
+  {
+   "id": "AR-SIM-3-10-006",
+   "question": "«لعل» تفيد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "التشبيه"
+    },
+    {
+     "k": "ب",
+     "t": "الترجي والإشفاق"
+    },
+    {
+     "k": "ج",
+     "t": "الاستدراك"
+    },
+    {
+     "k": "د",
+     "t": "النفي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لعل تفيد الترجي في المحبوب والإشفاق في المكروه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعاني"
+  },
+  {
+   "id": "AR-SIM-3-10-007",
+   "question": "«إن» و«أن» تفيدان:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاستدراك"
+    },
+    {
+     "k": "ب",
+     "t": "التشبيه"
+    },
+    {
+     "k": "ج",
+     "t": "توكيد الخبر وتقويته"
+    },
+    {
+     "k": "د",
+     "t": "التمني"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "إن وأن يفيدان توكيد الحكم لا مجرد الإخبار: إن الصدق منجاة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعاني"
+  },
+  {
+   "id": "AR-SIM-3-10-008",
+   "question": "«إن» المكسورة الهمزة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يسبقها كلام دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "لا تبدأ الكلام"
+    },
+    {
+     "k": "ج",
+     "t": "تختص بالشعر"
+    },
+    {
+     "k": "د",
+     "t": "تأتي في أول الكلام"
+    }
+   ],
+   "answer": "د",
+   "explanation": "إن المكسورة تأتي في الابتداء وأول الكلام، و«أن» المفتوحة لا بد أن يسبقها كلام.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إن وأن"
+  },
+  {
+   "id": "AR-SIM-3-10-009",
+   "question": "«أن» المفتوحة الهمزة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تأتي أول الكلام دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "لا بد أن يسبقها كلام"
+    },
+    {
+     "k": "ج",
+     "t": "لا تعمل"
+    },
+    {
+     "k": "د",
+     "t": "تختص بالنداء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أن المفتوحة لا تقع في الابتداء، بل يسبقها كلام: اعلم أن طريق النجاح شاق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إن وأن"
+  },
+  {
+   "id": "AR-SIM-3-10-010",
+   "question": "في «إن الصدقَ منجاةٌ» إعراب «الصدق»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبتدأ مرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "اسم إن منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "خبر إن"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اسم إن منصوب وعلامة نصبه الفتحة، و«منجاة» خبرها مرفوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الاسم"
+  },
+  {
+   "id": "AR-SIM-3-10-011",
+   "question": "في «إن الصدقَ منجاةٌ» إعراب «منجاة»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم إن منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "خبر إن مرفوع بالضمة"
+    },
+    {
+     "k": "ج",
+     "t": "نعت"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "خبر إن مرفوع وعلامة رفعه الضمة الظاهرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الخبر"
+  },
+  {
+   "id": "AR-SIM-3-10-012",
+   "question": "في «كأن النجومَ درٌّ» إعراب «النجوم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم كأن منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "خبر كأن"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "كأن تعمل عمل إن، فـ«النجوم» اسمها منصوب و«درٌّ» خبرها مرفوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب كأن"
+  },
+  {
+   "id": "AR-SIM-3-10-013",
+   "question": "في «كأن المجاهدين أسودٌ» إعراب «المجاهدين»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم كأن منصوب بالياء"
+    },
+    {
+     "k": "ب",
+     "t": "منصوب بالفتحة"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع بالواو"
+    },
+    {
+     "k": "د",
+     "t": "مجرور"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "جمع مذكر سالم ينصب بالياء، فهو اسم كأن منصوب بالياء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "علامة النصب الفرعية"
+  },
+  {
+   "id": "AR-SIM-3-10-014",
+   "question": "إعراب «إن» في «إن الصدق منجاة»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف توكيد ونصب مبني على الفتح"
+    },
+    {
+     "k": "ب",
+     "t": "فعل ماض"
+    },
+    {
+     "k": "ج",
+     "t": "اسم ناسخ"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«إن» حرف توكيد ونصب مبني على الفتح لا محل له من الإعراب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الحرف"
+  },
+  {
+   "id": "AR-SIM-3-10-015",
+   "question": "من أعرب الاسم بعد «إن» مرفوعاً:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أصاب"
+    },
+    {
+     "k": "ب",
+     "t": "أخطأ في عملها"
+    },
+    {
+     "k": "ج",
+     "t": "أعرب الخبر"
+    },
+    {
+     "k": "د",
+     "t": "لا يخطئ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عملها نصب الاسم ورفع الخبر، فرفع الاسم خطأ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الامتحان"
+  },
+  {
+   "id": "AR-SIM-3-10-016",
+   "question": "في «اعلم أن طريقَ النجاح شاقٌّ» إعراب «أن ومعمولاها»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جملة لا محل لها"
+    },
+    {
+     "k": "ب",
+     "t": "مصدر مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "سدت مسد مفعولي «اعلم»"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«اعلم» تنصب مفعولين، وقد سدّت «أن» ومعمولاها مسدهما.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أن ومعمولاها"
+  },
+  {
+   "id": "AR-SIM-3-10-017",
+   "question": "«لكن» في «الطريق طويل لكنه ممهد» تفيد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "التشبيه"
+    },
+    {
+     "k": "ب",
+     "t": "التمني"
+    },
+    {
+     "k": "ج",
+     "t": "التوكيد"
+    },
+    {
+     "k": "د",
+     "t": "الاستدراك"
+    }
+   ],
+   "answer": "د",
+   "explanation": "لكن تستدرك الحكم، فترفع ما يتوهم من دوام الأول.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاستدراك"
+  },
+  {
+   "id": "AR-SIM-3-10-018",
+   "question": "«ليت» في «ليت الشباب يعود»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تمنٍ لما لا يمكن حصوله"
+    },
+    {
+     "k": "ب",
+     "t": "استدراك"
+    },
+    {
+     "k": "ج",
+     "t": "تشبيه"
+    },
+    {
+     "k": "د",
+     "t": "توكيد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ليت للتمني، وغالباً فيما لا يُرجى حصوله.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمني"
+  },
+  {
+   "id": "AR-SIM-3-10-019",
+   "question": "«لعل» في «لعل المريضَ يشفى»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تمنٍ"
+    },
+    {
+     "k": "ب",
+     "t": "ترجٍ وإشفاق"
+    },
+    {
+     "k": "ج",
+     "t": "استدراك"
+    },
+    {
+     "k": "د",
+     "t": "تشبيه"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لعل تفيد الترجي، ومع المكروه تفيد الإشفاق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الترجي"
+  },
+  {
+   "id": "AR-SIM-3-10-020",
+   "question": "عمل إن وأخواتها مقارنة بعمل كان:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مماثل له تماماً"
+    },
+    {
+     "k": "ب",
+     "t": "لا عمل لها"
+    },
+    {
+     "k": "ج",
+     "t": "عكسه: نصب الاسم ورفع الخبر"
+    },
+    {
+     "k": "د",
+     "t": "نصب الاسمين"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كان ترفع الاسم وتنصب الخبر، وإن تنصب الاسم وترفع الخبر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المقارنة"
+  }
+ ],
+ "section": "ext"
+}
