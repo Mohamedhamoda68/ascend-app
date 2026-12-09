@@ -6,10 +6,30 @@
 <title>ASCEND · امتحانات الفيزياء</title>
 <link rel="stylesheet" href="vendor/katex/katex.min.css">
 <link rel="stylesheet" href="app.css">
+<style>
+#subjnav{max-width:900px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap}
+#subjnav a{flex:1 1 110px;text-align:center;text-decoration:none;padding:9px 10px;border-radius:11px;
+  border:1px solid var(--line);background:#0E1D31;color:var(--mut);font-weight:700;font-size:14px}
+#subjnav a:hover{filter:brightness(1.15)}
+#subjnav a[aria-current="page"]{background:linear-gradient(180deg,#28d7f5,#12a8c6);color:#04222b;border-color:transparent}
+</style>
 </head>
 <body>
+<nav id="subjnav" aria-label="المواد">
+<a href="?subject=ph">الفيزياء</a>
+<a href="?subject=chem">الكيمياء</a>
+<a href="?subject=bi">الأحياء</a>
+<a href="?subject=geo">الجيولوجيا</a>
+<a href="?subject=ar">اللغة العربية</a>
+<a href="?subject=en">اللغة الإنجليزية</a>
+</nav>
 <div id="app"></div>
 <div id="printroot"></div>
+<script>
+(function(){var s=new URLSearchParams(location.search).get('subject')||document.documentElement.getAttribute('data-subject')||'ph';
+var links=document.querySelectorAll('#subjnav a');
+for(var i=0;i<links.length;i++){if(links[i].getAttribute('href')==='?subject='+s){links[i].setAttribute('aria-current','page');}}})();
+</script>
 <script src="vendor/katex/katex.min.js"></script>
 <script src="vendor/katex/auto-render.min.js"></script>
 <script src="app.js?v=8"></script>
