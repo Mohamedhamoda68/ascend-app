@@ -1,0 +1,868 @@
+{
+ "lesson": "8-4",
+ "title": "العطف على الضمير",
+ "chapter": 8,
+ "questions": [
+  {
+   "id": "AR-SIM-8-4-001",
+   "question": "العطف على الضمير المرفوع المتصل يشترط فيه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفصل بضمير منفصل أو أي فاصل"
+    },
+    {
+     "k": "ب",
+     "t": "إعادة الجار"
+    },
+    {
+     "k": "ج",
+     "t": "حذف العاطف"
+    },
+    {
+     "k": "د",
+     "t": "تقديم المعطوف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "قمتُ أنا وزيدٌ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع المتصل"
+  },
+  {
+   "id": "AR-SIM-8-4-002",
+   "question": "«قمتُ وزيدٌ» الأفصح أن نقول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قمتُ وزيدٍ"
+    },
+    {
+     "k": "ب",
+     "t": "قمتُ أنا وزيدٌ"
+    },
+    {
+     "k": "ج",
+     "t": "قمتُ زيداً"
+    },
+    {
+     "k": "د",
+     "t": "قمتُ وأنا زيدٌ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفصل بالضمير.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفصل"
+  },
+  {
+   "id": "AR-SIM-8-4-003",
+   "question": "الفاصل في «اذهبْ أنتَ وزيدٌ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زيدٌ"
+    },
+    {
+     "k": "ب",
+     "t": "الواو"
+    },
+    {
+     "k": "ج",
+     "t": "الضمير المنفصل أنتَ"
+    },
+    {
+     "k": "د",
+     "t": "اذهبْ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تأكيد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفاصل"
+  },
+  {
+   "id": "AR-SIM-8-4-004",
+   "question": "الفاصل غير الضمير المنفصل يكون مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إلى الجارة"
+    },
+    {
+     "k": "ب",
+     "t": "قد المحققة"
+    },
+    {
+     "k": "ج",
+     "t": "اللام الجارة"
+    },
+    {
+     "k": "د",
+     "t": "«لا» النافية في «ما أشركنا ولا آباؤنا»"
+    }
+   ],
+   "answer": "د",
+   "explanation": "وقع الفصل بها.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفصل بغير الضمير"
+  },
+  {
+   "id": "AR-SIM-8-4-005",
+   "question": "«ما أشركنا ولا آباؤنا»: «آباؤنا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معطوف على الضمير المرفوع المتصل (نا)"
+    },
+    {
+     "k": "ب",
+     "t": "نعت"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "وفصلت «لا».",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-8-4-006",
+   "question": "العطف على الضمير المجرور:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يجوز"
+    },
+    {
+     "k": "ب",
+     "t": "يعاد الجار على الأفصح"
+    },
+    {
+     "k": "ج",
+     "t": "يحذف الجار"
+    },
+    {
+     "k": "د",
+     "t": "لا يعاد"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مررتُ بك وبزيدٍ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المجرور"
+  },
+  {
+   "id": "AR-SIM-8-4-007",
+   "question": "«مررتُ بك وبزيدٍ» الأفصح لأن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حذف الجار"
+    },
+    {
+     "k": "ب",
+     "t": "فصل بضمير"
+    },
+    {
+     "k": "ج",
+     "t": "أعيد الجار"
+    },
+    {
+     "k": "د",
+     "t": "لا قاعدة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "العطف على المجرور.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المجرور"
+  },
+  {
+   "id": "AR-SIM-8-4-008",
+   "question": "«مررتُ بك وزيدٍ» عند البصريين:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أفصح"
+    },
+    {
+     "k": "ب",
+     "t": "واجب"
+    },
+    {
+     "k": "ج",
+     "t": "لا يجوز مطلقاً"
+    },
+    {
+     "k": "د",
+     "t": "ضعيف أو غير فصيح"
+    }
+   ],
+   "answer": "د",
+   "explanation": "يجوز عند الكوفيين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المجرور"
+  },
+  {
+   "id": "AR-SIM-8-4-009",
+   "question": "العطف على الضمير المنصوب المتصل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جائز بلا شرط"
+    },
+    {
+     "k": "ب",
+     "t": "يمنع"
+    },
+    {
+     "k": "ج",
+     "t": "يلزم فاصل"
+    },
+    {
+     "k": "د",
+     "t": "يلزم الجار"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أكرمتُك وزيداً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المنصوب"
+  },
+  {
+   "id": "AR-SIM-8-4-010",
+   "question": "«أكرمتُك وزيداً»: «زيداً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "معطوف على الكاف في محل نصب"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-8-4-011",
+   "question": "العطف على الضمير المنصوب المتصل يكون المعطوف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوعاً"
+    },
+    {
+     "k": "ب",
+     "t": "مجروراً"
+    },
+    {
+     "k": "ج",
+     "t": "منصوباً"
+    },
+    {
+     "k": "د",
+     "t": "مجزوماً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تبع الإعراب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المنصوب"
+  },
+  {
+   "id": "AR-SIM-8-4-012",
+   "question": "«قمتَ وزيدٌ» غير الأفصح لأن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أعيد الجار"
+    },
+    {
+     "k": "ب",
+     "t": "حُذف العاطف"
+    },
+    {
+     "k": "ج",
+     "t": "المعطوف منصوب"
+    },
+    {
+     "k": "د",
+     "t": "لم يفصل بين الضمير المرفوع والمعطوف"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المرفوع المتصل يحتاج فاصلاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المرفوع"
+  },
+  {
+   "id": "AR-SIM-8-4-013",
+   "question": "«كنتُ أنا وزيدٌ» «أنا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير فصل بين المعطوف والمعطوف عليه"
+    },
+    {
+     "k": "ب",
+     "t": "اسم كان"
+    },
+    {
+     "k": "ج",
+     "t": "خبر كان"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تأكيد للتاء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفصل"
+  },
+  {
+   "id": "AR-SIM-8-4-014",
+   "question": "«أنا» في «قمتُ أنا وزيدٌ» إعرابه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "توكيد للضمير المتصل في محل رفع"
+    },
+    {
+     "k": "ج",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تأكيد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التوكيد"
+  },
+  {
+   "id": "AR-SIM-8-4-015",
+   "question": "إعراب «زيدٌ» في «قمتُ أنا وزيدٌ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نعت"
+    },
+    {
+     "k": "ب",
+     "t": "بدل"
+    },
+    {
+     "k": "ج",
+     "t": "معطوف على الضمير المرفوع"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مرفوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-8-4-016",
+   "question": "«ذهبتُ إليك وإلى زيدٍ»: إعادة الجار:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خطأ"
+    },
+    {
+     "k": "ب",
+     "t": "لا يجوز"
+    },
+    {
+     "k": "ج",
+     "t": "لا معنى"
+    },
+    {
+     "k": "د",
+     "t": "أفصح من الحذف"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قاعدة المجرور.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-8-4-017",
+   "question": "الفصل بين الضمير المتصل والمعطوف يكون في الضمير:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "المنصوب"
+    },
+    {
+     "k": "ج",
+     "t": "المجرور"
+    },
+    {
+     "k": "د",
+     "t": "لا في أي منها"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الشرط خاص به.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "القاعدة"
+  },
+  {
+   "id": "AR-SIM-8-4-018",
+   "question": "الخطأ في الأسلوب الأفصح:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قمتُ أنا وزيدٌ"
+    },
+    {
+     "k": "ب",
+     "t": "قمتُ وزيدٌ"
+    },
+    {
+     "k": "ج",
+     "t": "أكرمتُك وزيداً"
+    },
+    {
+     "k": "د",
+     "t": "مررتُ بك وبزيدٍ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يحتاج فاصلاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-8-4-019",
+   "question": "الضمير المنفصل «هو» في «جاء هو وأخوه»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خبر"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "توكيد للضمير المستتر ثم يعطف أخوه"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المستتر يحتاج فاصلاً أيضاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المستتر"
+  },
+  {
+   "id": "AR-SIM-8-4-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كلها بإعادة الجار"
+    },
+    {
+     "k": "ب",
+     "t": "كلها بفاصل"
+    },
+    {
+     "k": "ج",
+     "t": "كلها بلا شرط"
+    },
+    {
+     "k": "د",
+     "t": "المرفوع المتصل بفاصل والمجرور بإعادة الجار والمنصوب بلا شرط"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ملخص.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

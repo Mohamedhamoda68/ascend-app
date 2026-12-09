@@ -1,0 +1,868 @@
+{
+ "lesson": "7-2",
+ "title": "إعراب الممنوع من الصرف",
+ "chapter": 7,
+ "questions": [
+  {
+   "id": "AR-SIM-7-2-001",
+   "question": "«مررتُ بأحمدَ» علامة جر «أحمد»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة نيابة عن الكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "الكسرة"
+    },
+    {
+     "k": "ج",
+     "t": "الضمة"
+    },
+    {
+     "k": "د",
+     "t": "السكون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ممنوع من الصرف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجر"
+  },
+  {
+   "id": "AR-SIM-7-2-002",
+   "question": "«جاء أحمدُ» علامة رفعه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الكسرة"
+    },
+    {
+     "k": "د",
+     "t": "الواو"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الرفع كالمنصرف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-7-2-003",
+   "question": "«رأيتُ أحمدَ» علامة نصبه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "الياء"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "النصب كالمنصرف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-7-2-004",
+   "question": "الممنوع من الصرف لا ينون في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الرفع فقط"
+    },
+    {
+     "k": "ب",
+     "t": "النصب فقط"
+    },
+    {
+     "k": "ج",
+     "t": "الجر فقط"
+    },
+    {
+     "k": "د",
+     "t": "الرفع والنصب والجر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "يمنع التنوين مطلقاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التنوين"
+  },
+  {
+   "id": "AR-SIM-7-2-005",
+   "question": "«مررتُ بالأحمدِ» الجر بالكسرة لأن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاسم دخلته أل"
+    },
+    {
+     "k": "ب",
+     "t": "الاسم علم"
+    },
+    {
+     "k": "ج",
+     "t": "الاسم مؤنث"
+    },
+    {
+     "k": "د",
+     "t": "الاسم جمع"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أل تزيل المنع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أل"
+  },
+  {
+   "id": "AR-SIM-7-2-006",
+   "question": "«مررتُ بأحمدِكم» الجر بالكسرة لأن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاسم دخلته أل"
+    },
+    {
+     "k": "ب",
+     "t": "الاسم أضيف"
+    },
+    {
+     "k": "ج",
+     "t": "الاسم علم أعجمي"
+    },
+    {
+     "k": "د",
+     "t": "الاسم صفة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الإضافة تزيل المنع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإضافة"
+  },
+  {
+   "id": "AR-SIM-7-2-007",
+   "question": "«جاءت فاطمةُ»: «فاطمةُ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجرور"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل مرفوع بالضمة"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ممنوع من الصرف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-7-2-008",
+   "question": "«سلّمتُ على فاطمةَ»: «فاطمةَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "اسم مجرور بعلى وعلامة جره الفتحة نيابة عن الكسرة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ممنوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-7-2-009",
+   "question": "«رأيتُ مساجدَ كثيرةً» «مساجدَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به منصوب بالفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "مجرور"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "صيغة منتهى الجموع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-7-2-010",
+   "question": "«صليتُ في مساجدَ كثيرةٍ» «مساجدَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مجرور بالكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "اسم مجرور بالفتحة نيابة عن الكسرة"
+    },
+    {
+     "k": "ج",
+     "t": "منصوب"
+    },
+    {
+     "k": "د",
+     "t": "مرفوع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ممنوع من الصرف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجر"
+  },
+  {
+   "id": "AR-SIM-7-2-011",
+   "question": "«الصلاةُ في المساجدِ» علامة جر «المساجد»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الكسرة لأنه دخلته أل"
+    },
+    {
+     "k": "د",
+     "t": "السكون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أل"
+  },
+  {
+   "id": "AR-SIM-7-2-012",
+   "question": "«هذه مساجدُ» علامة الرفع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الكسرة"
+    },
+    {
+     "k": "ج",
+     "t": "الواو"
+    },
+    {
+     "k": "د",
+     "t": "الضمة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "رفع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-7-2-013",
+   "question": "الاسم المنقوص الممنوع مثل «جوارٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يرفع ويجر بضمة وكسرة مقدرتين"
+    },
+    {
+     "k": "ب",
+     "t": "يجر بالفتحة"
+    },
+    {
+     "k": "ج",
+     "t": "ينون دائماً"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ينون تنوين العوض.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المنقوص"
+  },
+  {
+   "id": "AR-SIM-7-2-014",
+   "question": "«مررتُ بجوارٍ» التنوين فيه عوض عن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الحرف"
+    },
+    {
+     "k": "ب",
+     "t": "الياء المحذوفة"
+    },
+    {
+     "k": "ج",
+     "t": "النون"
+    },
+    {
+     "k": "د",
+     "t": "الواو"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "على رأي النحاة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المنقوص"
+  },
+  {
+   "id": "AR-SIM-7-2-015",
+   "question": "«رأيتُ جواريَ» علامة النصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كسرة"
+    },
+    {
+     "k": "ب",
+     "t": "ضمة"
+    },
+    {
+     "k": "ج",
+     "t": "فتحة ظاهرة على الياء"
+    },
+    {
+     "k": "د",
+     "t": "سكون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الياء تظهر عليها الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-7-2-016",
+   "question": "قولنا «جاء أحمدٌ» بتنوين «أحمد» (علم ممنوع من الصرف):",
+   "options": [
+    {
+     "k": "أ",
+     "t": "صحيح"
+    },
+    {
+     "k": "ب",
+     "t": "صحيح بعد إن"
+    },
+    {
+     "k": "ج",
+     "t": "صحيح للضرورة الشعرية فقط"
+    },
+    {
+     "k": "د",
+     "t": "خطأ لأنه ممنوع من الصرف"
+    }
+   ],
+   "answer": "د",
+   "explanation": "يمنع التنوين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحكم"
+  },
+  {
+   "id": "AR-SIM-7-2-017",
+   "question": "«مررتُ بإبراهيمَ» علامة الجر:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الكسرة"
+    },
+    {
+     "k": "ج",
+     "t": "الضمة"
+    },
+    {
+     "k": "د",
+     "t": "الياء"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "علم أعجمي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجر"
+  },
+  {
+   "id": "AR-SIM-7-2-018",
+   "question": "إذا دخلت «أل» على «أحمر»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يجر بالفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "يجر بالكسرة"
+    },
+    {
+     "k": "ج",
+     "t": "يبنى"
+    },
+    {
+     "k": "د",
+     "t": "يرفع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ينصرف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أل"
+  },
+  {
+   "id": "AR-SIM-7-2-019",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مررتُ بفاطمةَ"
+    },
+    {
+     "k": "ب",
+     "t": "جاءت فاطمةُ"
+    },
+    {
+     "k": "ج",
+     "t": "مررتُ بفاطمةٍ"
+    },
+    {
+     "k": "د",
+     "t": "رأيتُ فاطمةَ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ممنوع من التنوين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-7-2-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يجر بالكسرة دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "ينون دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "لا يرفع"
+    },
+    {
+     "k": "د",
+     "t": "لا تنوين ويجر بالفتحة إلا بأل أو بالإضافة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ملخص.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

@@ -1,0 +1,868 @@
+{
+ "lesson": "7-1",
+ "title": "الممنوع من الصرف: أسبابه",
+ "chapter": 7,
+ "questions": [
+  {
+   "id": "AR-SIM-7-1-001",
+   "question": "الممنوع من الصرف هو الاسم الذي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يدخله الكسر ولا التنوين"
+    },
+    {
+     "k": "ب",
+     "t": "يدخله التنوين دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "يجر بالفتحة والتنوين"
+    },
+    {
+     "k": "د",
+     "t": "يبنى على السكون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يجر بالفتحة نيابة عن الكسرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-7-1-002",
+   "question": "«الصرف» في الاصطلاح هنا يعني:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجر"
+    },
+    {
+     "k": "ب",
+     "t": "التنوين"
+    },
+    {
+     "k": "ج",
+     "t": "النصب"
+    },
+    {
+     "k": "د",
+     "t": "الجزم"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الاسم المنصرف هو المنون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصطلح"
+  },
+  {
+   "id": "AR-SIM-7-1-003",
+   "question": "الممنوع من الصرف يجر بـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "السكون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ما لم يكن مضافاً أو معرفاً بأل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "علامة الجر"
+  },
+  {
+   "id": "AR-SIM-7-1-004",
+   "question": "«مررتُ بأحمدَ» «أحمدَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "مجرور بالكسرة"
+    },
+    {
+     "k": "د",
+     "t": "اسم مجرور بالفتحة نيابة عن الكسرة لأنه ممنوع من الصرف"
+    }
+   ],
+   "answer": "د",
+   "explanation": "علم على وزن الفعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-7-1-005",
+   "question": "أسباب المنع من الصرف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية والوصفية والعدل وغيرها"
+    },
+    {
+     "k": "ب",
+     "t": "الإضافة والتعريف فقط"
+    },
+    {
+     "k": "ج",
+     "t": "النداء والنفي"
+    },
+    {
+     "k": "د",
+     "t": "الاستفهام"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "وهي تسعة أسباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأسباب"
+  },
+  {
+   "id": "AR-SIM-7-1-006",
+   "question": "«أحمدُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية والتأنيث"
+    },
+    {
+     "k": "ب",
+     "t": "العلمية ووزن الفعل"
+    },
+    {
+     "k": "ج",
+     "t": "الوصفية والعدل"
+    },
+    {
+     "k": "د",
+     "t": "الجمع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "علم على وزن أفعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-007",
+   "question": "«فاطمةُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية ووزن الفعل"
+    },
+    {
+     "k": "ب",
+     "t": "الوصفية"
+    },
+    {
+     "k": "ج",
+     "t": "العلمية والتأنيث"
+    },
+    {
+     "k": "د",
+     "t": "العدل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "علم مؤنث.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-008",
+   "question": "«إبراهيمُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية والتأنيث"
+    },
+    {
+     "k": "ب",
+     "t": "الوصفية"
+    },
+    {
+     "k": "ج",
+     "t": "الجمع"
+    },
+    {
+     "k": "د",
+     "t": "العلمية والعجمة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "علم أعجمي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-009",
+   "question": "«عمرُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية والعدل"
+    },
+    {
+     "k": "ب",
+     "t": "العلمية والتأنيث"
+    },
+    {
+     "k": "ج",
+     "t": "العجمة"
+    },
+    {
+     "k": "د",
+     "t": "وزن الفعل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "معدول عن عامر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-010",
+   "question": "«مساجدُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية"
+    },
+    {
+     "k": "ب",
+     "t": "صيغة منتهى الجموع"
+    },
+    {
+     "k": "ج",
+     "t": "العجمة"
+    },
+    {
+     "k": "د",
+     "t": "التأنيث"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "على وزن مفاعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-011",
+   "question": "«أخضرُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية والتأنيث"
+    },
+    {
+     "k": "ب",
+     "t": "العلمية والعجمة"
+    },
+    {
+     "k": "ج",
+     "t": "الوصفية ووزن الفعل"
+    },
+    {
+     "k": "د",
+     "t": "صيغة منتهى الجموع"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "صفة على وزن أفعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-012",
+   "question": "«حمراءُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العجمة"
+    },
+    {
+     "k": "ب",
+     "t": "العدل"
+    },
+    {
+     "k": "ج",
+     "t": "الجمع"
+    },
+    {
+     "k": "د",
+     "t": "ألف التأنيث الممدودة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تأنيث لازم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-013",
+   "question": "«ذكرى» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ألف التأنيث المقصورة"
+    },
+    {
+     "k": "ب",
+     "t": "العدل"
+    },
+    {
+     "k": "ج",
+     "t": "العجمة"
+    },
+    {
+     "k": "د",
+     "t": "الجمع"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مقصورة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-014",
+   "question": "«سلمانُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العلمية والعدل"
+    },
+    {
+     "k": "ب",
+     "t": "العلمية وزيادة الألف والنون"
+    },
+    {
+     "k": "ج",
+     "t": "الوصفية"
+    },
+    {
+     "k": "د",
+     "t": "الجمع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "علم زيد فيه ألف ونون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-015",
+   "question": "«عطشانُ» ممنوع من الصرف لـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العدل"
+    },
+    {
+     "k": "ب",
+     "t": "العجمة"
+    },
+    {
+     "k": "ج",
+     "t": "الوصفية وزيادة الألف والنون"
+    },
+    {
+     "k": "د",
+     "t": "الجمع"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "صفة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "السبب"
+  },
+  {
+   "id": "AR-SIM-7-1-016",
+   "question": "الاسم الذي يمنع من الصرف إذا أضيف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يجر بالفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "يبنى"
+    },
+    {
+     "k": "ج",
+     "t": "ينصب"
+    },
+    {
+     "k": "د",
+     "t": "يجر بالكسرة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مررتُ بأحمدِكم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإضافة"
+  },
+  {
+   "id": "AR-SIM-7-1-017",
+   "question": "وإذا دخلت عليه «أل»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يجر بالكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "يجر بالفتحة"
+    },
+    {
+     "k": "ج",
+     "t": "يبنى"
+    },
+    {
+     "k": "د",
+     "t": "يرفع"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بالأحمرِ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أل"
+  },
+  {
+   "id": "AR-SIM-7-1-018",
+   "question": "«هذا أحمرُ» أحمرُ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خبر منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "خبر مرفوع بالضمة"
+    },
+    {
+     "k": "ج",
+     "t": "مجرور"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الرفع بالضمة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-7-1-019",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مررتُ بأحمدَ"
+    },
+    {
+     "k": "ب",
+     "t": "مررتُ بالأحمدِ"
+    },
+    {
+     "k": "ج",
+     "t": "مررتُ بأحمدٍ (علم)"
+    },
+    {
+     "k": "د",
+     "t": "مررتُ بأحمدِكم"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ممنوع فلا تنوين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-7-1-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يجر بالكسرة دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "لا يرفع"
+    },
+    {
+     "k": "ج",
+     "t": "لا ينصب"
+    },
+    {
+     "k": "د",
+     "t": "ممنوع من الصرف: لا تنوين ويجر بالفتحة إلا إذا أضيف أو دخلت أل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قاعدة الباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

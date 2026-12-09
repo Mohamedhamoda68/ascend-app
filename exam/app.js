@@ -193,6 +193,18 @@
   function loadManifest() {
     return fetch('bank/index.json', { cache: 'no-store' }).then(function (r) { return r.json(); })
       .then(function (man) {
+        /* المادة: من data-subject في <html> أو ?subject= (الافتراضي ph). الصفوف تُفلتر على x.subject أو بادئة اسم الملف */
+        var subj = (new URLSearchParams(location.search).get('subject')) || document.documentElement.getAttribute('data-subject') || 'ph';
+        man = man.filter(function (x) { return (x.subject || String(x.file || '').split('-')[0]) === subj; });
+        S.subject = subj;
+        /* درس واحد ممكن يكون له أكتر من ملف (past + ext): ندمجهم في صف واحد عشان العدّاد والتحميل ما يتكررش */
+        var byL = {}, merged = [];
+        man.forEach(function (x) {
+          var k = String(x.lesson);
+          if (!byL[k]) { byL[k] = Object.assign({}, x, { files: [], count: 0 }); merged.push(byL[k]); }
+          byL[k].files.push(x.file); byL[k].count += (x.count || 0);
+        });
+        man = merged;
         S.manifest = man.slice().sort(function (a, b) {
           return (a.chapter - b.chapter) || String(a.lesson).localeCompare(String(b.lesson), 'ar', { numeric: true });
         });
@@ -203,8 +215,13 @@
     if (S.cache[lesson]) return Promise.resolve(S.cache[lesson]);
     var it = S.manifest.filter(function (x) { return x.lesson === lesson; })[0];
     if (!it) return Promise.reject(new Error('الدرس غير موجود في الفهرس: ' + lesson));
-    return fetch('bank/' + it.file, { cache: 'no-store' }).then(function (r) { return r.json(); })
-      .then(function (b) { S.cache[lesson] = normBank(b); return S.cache[lesson]; });
+    return Promise.all((it.files || [it.file]).map(function (f) {
+      return fetch('bank/' + f, { cache: 'no-store' }).then(function (r) { return r.json(); });
+    })).then(function (raws) {
+      var b = Object.assign({}, raws[0], { questions: [], passages: [] });
+      raws.forEach(function (r) { b.questions = b.questions.concat(r.questions || []); b.passages = b.passages.concat(r.passages || []); });
+      S.cache[lesson] = normBank(b); return S.cache[lesson];
+    });
   }
   function getChapter(ch) {
     var items = S.manifest.filter(function (x) { return String(x.chapter) === String(ch); });
