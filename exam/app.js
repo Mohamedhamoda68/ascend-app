@@ -31,6 +31,14 @@
       '<span class="c2">' + esc(q.short) + '</span>' +
       (d ? '<span class="c3">' + d + '</span>' : '') + '</span>';
   }
+  /* نص مصادر الأسئلة اللي بدون مفتاح: «من الدور الأول ٢٠٢١» */
+  function nokeySrcText(by) {
+    var keys = Object.keys(by || {});
+    if (!keys.length) return 'مش محسوبة في الدرجة';
+    return keys.map(function (k) {
+      return 'من ' + esc(k) + (keys.length > 1 ? ' (' + by[k] + ')' : '');
+    }).join(' · ');
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -526,6 +534,7 @@
     card.appendChild(el('div', 'qhead', '<span>سؤال ' + q.n + '</span>' +
       srcchip(q)));
     card.appendChild(el('div', 'qtext', esc(q.text)));
+    if (!hasKey(q)) card.appendChild(el('div', 'mut', '<b style="color:#C06B22">بدون مفتاح إجابة</b> — السؤال ده مش داخل في الدرجة، واختيارك بيتسجل للمراجعة بس.'));
     if (q.img) card.appendChild(figure(q.img, 'qimg'));
     var opts = el('div', 'opts');
     var answered = cur != null && hasKey(q);
@@ -594,12 +603,14 @@
   function doFinish(auto) {
     if (S.tick) { clearInterval(S.tick); S.tick = null; }
     var e = S.exam, elapsed = Math.round((Date.now() - e.startedAt) / 1000);
-    var per = {}, right = 0, wrong = 0, blank = 0, noKey = 0, detail = [];
+    var per = {}, right = 0, wrong = 0, blank = 0, noKey = 0, detail = [], noKeyBy = {};
     e.qs.forEach(function (x, ix) {
       var a = e.answers[ix], q = x.q;
       per[x.lesson] = per[x.lesson] || { title: x.title, c: 0, n: 0, ch: x.chapter };
       if (!hasKey(q)) {
         noKey++;
+        var _sk = q.short || q.src || 'بنك بدون مفتاح';
+        noKeyBy[_sk] = (noKeyBy[_sk] || 0) + 1;
         detail.push({ text: q.text, options: q.options, answer: null, chosen: (a == null ? null : a),
           explain: q.explain, img: q.img, src: q.src, srcUrl: q.srcUrl, title: x.title, ok: false, nokey: true,
           lesson: x.lesson, idea: q.idea, short: q.short, diff: q.diff, gen: q.gen, passage: q.passage || null });
@@ -614,7 +625,7 @@
     });
     var scored = e.qs.length - noKey;
     var res = { name: e.name, label: e.label, at: Date.now(), elapsed: elapsed, minutes: e.minutes,
-      total: e.qs.length, scored: scored, noKey: noKey, right: right, wrong: wrong, blank: blank,
+      total: e.qs.length, scored: scored, noKey: noKey, noKeyBy: noKeyBy, right: right, wrong: wrong, blank: blank,
       auto: !!auto, per: per, detail: detail };
     try {
       var all = JSON.parse(localStorage.getItem('ascend_exam_results') || '[]');
@@ -641,8 +652,9 @@
       '</span> · بدون إجابة <span class="gold">' + res.blank + '</span></div>' +
       '<div class="mut" style="margin-top:6px">الزمن: ' + Math.floor(res.elapsed / 60) + ' د ' + (res.elapsed % 60) +
       ' ث من أصل ' + res.minutes + ' د' + (res.auto ? ' · تسليم تلقائي' : '') + '</div>' +
-      (res.noKey ? '<div class="mut" style="margin-top:6px;color:#C06B22">عدد الأسئلة اللي ملهاش مفتاح إجابة: ' +
-        res.noKey + ' — الدرجة محسوبة على ' + res.scored + ' سؤال بس</div>' : '') + '</div></div>'));
+      (res.noKey ? '<div class="mut" style="margin-top:6px;color:#C06B22">' + res.noKey +
+        ' سؤال بدون مفتاح إجابة (' + nokeySrcText(res.noKeyBy) + ') — الدرجة محسوبة على ' + res.scored +
+        ' سؤال بس</div>' : '') + '</div></div>'));
 
     var tb = el('div', 'card');
     var html = '<h3 style="margin-top:0">التفصيل حسب الدرس</h3><table class="t">' +
@@ -737,7 +749,7 @@
       '<div class="scorebox"><div class="bigscore" style="--p:' + pct + '"><span>' + pct + '%</span></div>' +
       '<div class="kv">الدرجة: <b>' + res.right + ' من ' + res.scored + '</b><br>التقدير: <b>' + grade + '</b><br>' +
       'صحيحة: <b>' + res.right + '</b> · خطأ: <b>' + res.wrong + '</b> · بدون إجابة: <b>' + res.blank + '</b>' +
-      (res.noKey ? '<br>أسئلة بدون مفتاح إجابة: <b>' + res.noKey + '</b> (مش محسوبة)' : '') + '</div></div>' +
+      (res.noKey ? '<br>أسئلة بدون مفتاح إجابة: <b>' + res.noKey + '</b> (مش محسوبة) — ' + nokeySrcText(res.noKeyBy) : '') + '</div></div>' +
       '<table><tr><th>الباب</th><th>الدرس</th><th>الدرجة</th><th>النسبة</th></tr>' + rows + '</table>' +
       (weak.length ? '<div class="stamp">دروس تحتاج مراجعة: <b>' + weak.map(esc).join(' · ') + '</b></div>' : '') +
       wHtml +

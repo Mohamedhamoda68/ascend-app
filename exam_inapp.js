@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '80';
+  var BV = '81';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
@@ -556,7 +556,7 @@
         '<div class="v2rtags"><span class="v2rtag">اتجاوب ' + num(answeredN) + '</span><span class="v2rtag">فاضي ' + num(Q.length - answeredN) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + num(essays.length) + '</span>' : '') + '</div></div>';
     } else {
       card = '<div class="v2rcard"><div class="v2rrate">' + num(pc) + '٪</div><div class="v2rsum">' + num(right) + ' صح من ' + num(mcqN) + ' · ' + ESC(rate) + '</div>' +
-        '<div class="v2rtags"><span class="v2rtag">صح ' + num(right) + '</span><span class="v2rtag">غلط ' + num(mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + num(essays.length) + '</span>' : '') + (noKeyList.length ? '<span class="v2rtag">من غير مفتاح ' + num(noKeyList.length) + '</span>' : '') + '</div></div>';
+        '<div class="v2rtags"><span class="v2rtag">صح ' + num(right) + '</span><span class="v2rtag">غلط ' + num(mcqN - right) + '</span>' + (essays.length ? '<span class="v2rtag">مقالي ' + num(essays.length) + '</span>' : '') + (noKeyList.length ? '<span class="v2rtag">بدون مفتاح إجابة ' + num(noKeyList.length) + '</span>' : '') + '</div></div>';
     }
     var _sid0 = ''; try { _sid0 = (typeof st !== 'undefined' && st && st.s) || (window.st && window.st.s) || ''; } catch (e) { } var _NM = { ph: 'الفيزياء', ch: 'الكيمياء', bi: 'الأحياء', ar: 'اللغة العربية', en: 'اللغة الإنجليزية', geo: 'الجيولوجيا' }; var _nm = _NM[_sid0] || ''; try { ((window.ALL_SUBJ ? ALL_SUBJ() : []) || []).forEach(function (x) { if (x && x.id === _sid0 && x.name) _nm = String(x.name); }); } catch (e) { }
     var _ttl = (String(lessonNow) === '@@ALL') ? ('امتحان شامل' + (_nm ? (' · ' + _nm) : '')) : LB(paperTitle || lessonNow);
@@ -571,8 +571,11 @@
       }).join('');
     }
     if (noKeyList.length) {
-      html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">إجاباتك المسجلة (' + num(noKeyList.length) + ')</div>' +
-        '<div class="v2rhs">الأسئلة دي من بنك من غير مفتاح، فمفيش صح أو غلط — بس اختيارك محفوظ.</div></div>' + noKeyList.map(function (it) {
+      var nkBy = {}; noKeyList.forEach(function (it) { var s = it[1].src || 'بنك بدون مفتاح'; nkBy[s] = (nkBy[s] || 0) + 1; });
+      var nkKeys = Object.keys(nkBy);
+      var nkTxt = nkKeys.map(function (k) { return 'من ' + ESC(k) + (nkKeys.length > 1 ? ' (' + num(nkBy[k]) + ')' : ''); }).join(' · ');
+      html += '<div class="v2rhead" style="margin-top:16px"><div class="v2rhi">' + num(noKeyList.length) + ' سؤال بدون مفتاح إجابة</div>' +
+        '<div class="v2rhs">' + nkTxt + ' — مفيش صح أو غلط، والدرجة مش محسوبة عليهم، واختيارك محفوظ.</div></div>' + noKeyList.map(function (it) {
           var i = it[0], q = it[1];
           var ch = (ans[i] != null && q.o[ans[i]] != null) ? ('<b>' + ['أ', 'ب', 'ج', 'د'][ans[i]] + ') </b>' + optHTML(q.o[ans[i]])) : '<span class="mut">مفيش اختيار</span>';
           return '<div class="v2rbody"><div class="v2rtitle">' + fmtQ(q.q) + '</div><div class="v2rans">اختيارك: ' + ch + '</div></div>';
