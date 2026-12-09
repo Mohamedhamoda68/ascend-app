@@ -10,7 +10,7 @@
   var ACC = '#6B2D8C';
   var SC = { ph: '#f59e0b', ch: '#35D69A', bi: '#81D99B', ar: '#A78BFA', en: '#27C8F0' };
   var IDX = null, MAP = null, CNT = null, OPT = null, BANK = {}, Q = [], qi = 0, ans = {}, lessonNow = '';
-  var BV = '64';
+  var BV = '65';
 
   var LETSET = { 'أ': 1, 'ب': 1, 'ج': 1, 'د': 1 };
   function letterOnly(q) {
