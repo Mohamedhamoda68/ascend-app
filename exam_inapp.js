@@ -113,7 +113,7 @@
       '<div class="expicklab">الامتحانات</div><div class="expair">' +
       '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'exam\',sect:\'past\'};R()">' +
       '<span class="exhead"><span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 3h6a2 2 0 0 1 2 2h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1a2 2 0 0 1 2-2z"/><path d="M8.5 13l2 2 4-4.5"/></svg></span>' +
-      '<b>السنوات الماضية والاسترشادي</b></span><span class="exsub">دور أول · دور ثاني · تجريبي · استرشادي · امتحان إلكتروني وملف PDF لكل درس</span>' +
+      '<b>السنوات الماضية والاسترشادي</b></span><span class="exsub">دور أول · دور ثاني · تجريبي · استرشادي · امتحان إلكتروني وملف PDF لكل درس · الصعوبة تقديرية من مراجعة أفكار الدروس</span>' +
       '<span class="exgo" id="exgoP">ادخل</span></button>' +
       '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'exam\',sect:\'ext\'};R()">' +
       '<span class="exhead"><span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18.5" cy="18" r="2.5"/></svg></span>' +

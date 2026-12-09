@@ -116,9 +116,9 @@ CSS = '''
  bdi{direction:ltr;unicode-bidi:isolate}
 '''
 
-TAIL = '''<script src="../../../vendor/katex/katex.min.js"></script>
-<script src="../../../vendor/katex/mhchem.min.js"></script>
-<script src="../../../vendor/katex/auto-render.min.js"></script>
+TAIL = '''<script src="../../vendor/katex/katex.min.js"></script>
+<script src="../../vendor/katex/mhchem.min.js"></script>
+<script src="../../vendor/katex/auto-render.min.js"></script>
 <script>
 try{renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false},{left:"\\\\(",right:"\\\\)",display:false}],throwOnError:false});}catch(e){}
 </script></body></html>'''
@@ -158,7 +158,7 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
     ess = [q for q in qs if q.get('type') == 'essay']
     head = f'''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>ASCEND · امتحان {esc(lesson)}</title>
-<link rel="stylesheet" href="../../../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
 <style>{CSS}</style></head><body>'''
     n = len(mcq) + len(ess)
     if not ess:
@@ -172,6 +172,7 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
           f'<div class="who"><div>المادة: <b>الكيمياء</b></div><div>الباب: <b>{ar(chapter)}</b></div><div>الدرس: <b>{ltr(ar(esc(lesson)))}</b></div><div>القسم: <b>{esc(secname)}</b></div></div></div>',
           f'<h2>امتحان: {esc(title)}</h2>',
           f'<div class="meta">عدد الأسئلة: <b>{ar(n)}</b> · {what} · الإجابات في آخر الورقة</div>',
+          ('<div class="hint" style="opacity:.75">الصعوبة تقديرية من مراجعة أفكار الدروس، مش تصنيف رسمي من الامتحان.</div>' if any(str(q.get('diff_source') or '') == 'idea_review' for q in qs) else ''),
           '<div class="hint">اكتب اسمك: .................................................... · الوقت: ....................</div>']
 
     ORDER = [('easy', 'القسم الأول: أسئلة سهلة'), ('medium', 'القسم الثاني: أسئلة متوسطة'), ('hard', 'القسم الثالث: أسئلة صعبة')]
@@ -189,11 +190,20 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
     if rest:
         groups.append(('القسم الرابع: أسئلة متنوعة', rest))
 
+    # لو أي قسم فيه أقل من 8 أسئلة: قسم واحد مرتب سهل→متوسط→صعب من غير هيدرات
+    if len(groups) > 1 and any(len(g) < 8 for _, g in groups):
+        flat = []
+        for key, _lab in ORDER:
+            flat += [q for q in mcq if _d(q) == key]
+        flat += rest
+        groups = [('', flat)]
+
     qi = 0
     for label, g in groups:
         cls = {'القسم الأول: أسئلة سهلة': 'e', 'القسم الثاني: أسئلة متوسطة': 'm',
                'القسم الثالث: أسئلة صعبة': 'h'}.get(label, 'o')
-        p1.append('<div class="sect ' + cls + '">' + esc(label) + '<span class="n">' + ar(len(g)) + ' سؤال</span></div>')
+        if label:
+            p1.append('<div class="sect ' + cls + '">' + esc(label) + '<span class="n">' + ar(len(g)) + ' سؤال</span></div>')
         for q in g:
             qi += 1
             opts = ''.join(f'<div class="popt"><b>{o.get("k")})</b> {bd(o.get("t"))}</div>' for o in (q.get('options') or []))
