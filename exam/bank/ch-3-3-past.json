@@ -32,7 +32,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -80,7 +80,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -100,7 +100,8 @@
 "t": "زيادة الحرارة في حيز التفاعل تقلل من قيمة ثابت الاتزان."
 }
 ],
-"answer": "ب"
+"answer": "ب",
+"idea_from": "ch-3-2"
 },
 {
 "id": "CH-L10-0070",
@@ -128,7 +129,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -148,7 +149,8 @@
 "t": "مسحوق ماغنسيوم كتلته 5 g مع 25 mL من 0.2 M $\\ce{H2SO4}$ في درجة حرارة 35°C"
 }
 ],
-"answer": "د"
+"answer": "د",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0071",
@@ -176,7 +178,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -197,7 +199,8 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/temperature_effect/23.png"
+"figure": "figs/ch/temperature_effect/23.png",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0072",
@@ -225,7 +228,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -273,7 +276,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -321,7 +324,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -369,7 +372,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -417,7 +420,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -465,7 +468,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-a",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -485,7 +488,8 @@
 "t": "إضافة محلول كلوريد الحديد $\\ce{(III)}$ إلى محلول ثيوسيانات الأمونيوم."
 }
 ],
-"answer": "ج"
+"answer": "ج",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0078",
@@ -513,7 +517,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-e",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -561,7 +565,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -609,7 +613,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-e",
 "diff_reason": "خطوتان، الشكل لازم يتقري الأول",
 "options": [
 {
@@ -658,7 +662,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -706,7 +710,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-e",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -754,7 +758,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-g",
 "diff_reason": "خطوتان، الشكل لازم يتقري الأول",
 "options": [
 {
@@ -803,7 +807,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -851,7 +855,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -899,7 +903,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -947,7 +951,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -995,7 +999,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -1044,7 +1048,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1064,7 +1068,8 @@
 "t": "قطعة من الخارصين مع حمض تركيزه 1 M عند 50°C"
 }
 ],
-"answer": "ب"
+"answer": "ب",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0090",
@@ -1092,7 +1097,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-e",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1140,7 +1145,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1188,7 +1193,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1236,7 +1241,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1284,7 +1289,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-e",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1332,7 +1337,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1352,7 +1357,8 @@
 "t": "إضافة قطرات من محلول $\\ce{Cu(NO3)2}$"
 }
 ],
-"answer": "ج"
+"answer": "ج",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0096",
@@ -1380,7 +1386,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1400,7 +1406,8 @@
 "t": "زيادة عدد مولات $\\ce{HCl}$ في وحدة الحجوم."
 }
 ],
-"answer": "د"
+"answer": "د",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0097",
@@ -1428,7 +1435,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1448,7 +1455,8 @@
 "t": "زيادة حجم إناء التفاعل."
 }
 ],
-"answer": "أ"
+"answer": "أ",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0098",
@@ -1476,7 +1484,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1496,7 +1504,8 @@
 "t": "زيادة الضغط."
 }
 ],
-"answer": "أ"
+"answer": "أ",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L10-0099",
@@ -1524,7 +1533,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1572,7 +1581,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1620,7 +1629,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1668,7 +1677,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1716,7 +1725,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-e",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1764,7 +1773,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1812,7 +1821,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1860,7 +1869,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1880,7 +1889,8 @@
 "t": "$1.1×10^{16}$"
 }
 ],
-"answer": "ج"
+"answer": "ج",
+"idea_from": "ch-3-2"
 },
 {
 "id": "CH-L10-0107",
@@ -1908,7 +1918,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-e",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1928,7 +1938,8 @@
 "t": "0.1 M"
 }
 ],
-"answer": "أ"
+"answer": "أ",
+"idea_from": "ch-3-2"
 },
 {
 "id": "CH-L10-0108",
@@ -1956,7 +1967,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2004,7 +2015,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2052,7 +2063,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2100,7 +2111,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2148,7 +2159,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2196,7 +2207,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2244,7 +2255,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2292,7 +2303,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2340,7 +2351,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-3-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2388,7 +2399,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -2409,7 +2420,8 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/temperature_effect/27.png"
+"figure": "figs/ch/temperature_effect/27.png",
+"idea_from": "ch-3-1"
 }
 ]
 }
