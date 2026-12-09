@@ -1,0 +1,868 @@
+{
+ "lesson": "5-3",
+ "title": "الفعل المعرب والمبني: نصب المضارع وجزمه",
+ "chapter": 5,
+ "questions": [
+  {
+   "id": "AR-SIM-5-3-001",
+   "question": "أدوات نصب المضارع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن ولن وكي وإذن"
+    },
+    {
+     "k": "ب",
+     "t": "لم ولما ولا الناهية"
+    },
+    {
+     "k": "ج",
+     "t": "إن وأخواتها"
+    },
+    {
+     "k": "د",
+     "t": "كان وأخواتها"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الأربعة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أدوات النصب"
+  },
+  {
+   "id": "AR-SIM-5-3-002",
+   "question": "أدوات جزم المضارع التي تجزم فعلاً واحداً:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن ولن"
+    },
+    {
+     "k": "ب",
+     "t": "لم ولما ولام الأمر ولا الناهية"
+    },
+    {
+     "k": "ج",
+     "t": "كي وإذن"
+    },
+    {
+     "k": "د",
+     "t": "إن وما"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الجازمة لفعل واحد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أدوات الجزم"
+  },
+  {
+   "id": "AR-SIM-5-3-003",
+   "question": "«لن يكتبَ» علامة النصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "السكون"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "حذف النون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "صحيح الآخر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-3-004",
+   "question": "«لم يكتبْ» علامة الجزم:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الكسرة"
+    },
+    {
+     "k": "د",
+     "t": "السكون"
+    }
+   ],
+   "answer": "د",
+   "explanation": "صحيح الآخر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-3-005",
+   "question": "«لم يدعُ» علامة الجزم:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حذف حرف العلة"
+    },
+    {
+     "k": "ب",
+     "t": "السكون"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "حذف النون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "معتل الآخر بالواو.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-3-006",
+   "question": "«لن يرميَ» علامة النصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حذف الياء"
+    },
+    {
+     "k": "ب",
+     "t": "الفتحة الظاهرة"
+    },
+    {
+     "k": "ج",
+     "t": "السكون"
+    },
+    {
+     "k": "د",
+     "t": "حذف النون"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الياء تظهر عليها الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-3-007",
+   "question": "«لن يسعى» علامة النصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فتحة ظاهرة"
+    },
+    {
+     "k": "ب",
+     "t": "سكون"
+    },
+    {
+     "k": "ج",
+     "t": "فتحة مقدرة"
+    },
+    {
+     "k": "د",
+     "t": "حذف النون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الألف يتعذر ظهور الحركة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المقدر"
+  },
+  {
+   "id": "AR-SIM-5-3-008",
+   "question": "«لن يدعوَ» علامة النصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فتحة مقدرة"
+    },
+    {
+     "k": "ب",
+     "t": "حذف النون"
+    },
+    {
+     "k": "ج",
+     "t": "سكون"
+    },
+    {
+     "k": "د",
+     "t": "فتحة ظاهرة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الواو تظهر عليها الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-3-009",
+   "question": "«أريدُ أن أقرأَ»: «أقرأَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضارع منصوب بأن"
+    },
+    {
+     "k": "ب",
+     "t": "مضارع مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بعد أن.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-3-010",
+   "question": "«جئتُ لأقرأَ»: «أقرأَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "منصوب بأن مضمرة بعد لام التعليل"
+    },
+    {
+     "k": "ج",
+     "t": "مجزوم بلام الأمر"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بأن مضمرة جوازاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضمرة"
+  },
+  {
+   "id": "AR-SIM-5-3-011",
+   "question": "«لتكتبْ» اللام:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لام التعليل"
+    },
+    {
+     "k": "ب",
+     "t": "لام الجر"
+    },
+    {
+     "k": "ج",
+     "t": "لام الأمر تجزم المضارع"
+    },
+    {
+     "k": "د",
+     "t": "لام الابتداء"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تجزم المضارع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لام الأمر"
+  },
+  {
+   "id": "AR-SIM-5-3-012",
+   "question": "«لا تهملْ»: «لا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نافية"
+    },
+    {
+     "k": "ب",
+     "t": "زائدة"
+    },
+    {
+     "k": "ج",
+     "t": "عاملة عمل ليس"
+    },
+    {
+     "k": "د",
+     "t": "ناهية جازمة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تجزم المضارع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لا الناهية"
+  },
+  {
+   "id": "AR-SIM-5-3-013",
+   "question": "«لا يهملُ» (خبر):",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوع لأن «لا» نافية"
+    },
+    {
+     "k": "ب",
+     "t": "مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "منصوب"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لا النافية لا تعمل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لا النافية"
+  },
+  {
+   "id": "AR-SIM-5-3-014",
+   "question": "«إذن» تنصب المضارع بشرط:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن تكون في آخر الكلام"
+    },
+    {
+     "k": "ب",
+     "t": "أن تكون في صدر الجواب"
+    },
+    {
+     "k": "ج",
+     "t": "أن يليها اسم"
+    },
+    {
+     "k": "د",
+     "t": "لا شرط"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "وأن يكون المضارع مستقبلاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إذن"
+  },
+  {
+   "id": "AR-SIM-5-3-015",
+   "question": "المضارع المعرب يرفع بـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "السكون"
+    },
+    {
+     "k": "ج",
+     "t": "الضمة"
+    },
+    {
+     "k": "د",
+     "t": "الياء"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "إذا خلا من الناصب والجازم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-5-3-016",
+   "question": "«يكتبُ الطالبُ» الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "مبني"
+    },
+    {
+     "k": "د",
+     "t": "مضارع مرفوع بالضمة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "لم يسبقه ناصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-5-3-017",
+   "question": "«لم يكتبْ» إعراب «لم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف نفي وجزم وقلب"
+    },
+    {
+     "k": "ب",
+     "t": "حرف نصب"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر"
+    },
+    {
+     "k": "د",
+     "t": "حرف عطف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تقلب زمن المضارع إلى المضي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لم"
+  },
+  {
+   "id": "AR-SIM-5-3-018",
+   "question": "الفرق بين «لم» و«لما»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا فرق"
+    },
+    {
+     "k": "ب",
+     "t": "لما تنفي مع توقع الحصول"
+    },
+    {
+     "k": "ج",
+     "t": "لما للنصب"
+    },
+    {
+     "k": "د",
+     "t": "لم للتوقع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«لما يحضر» أي لم يحضر بعد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لما"
+  },
+  {
+   "id": "AR-SIM-5-3-019",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لن يكتبَ"
+    },
+    {
+     "k": "ب",
+     "t": "لم يكتبْ"
+    },
+    {
+     "k": "ج",
+     "t": "لن يكتبْ"
+    },
+    {
+     "k": "د",
+     "t": "أن يكتبَ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لن تنصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-5-3-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الكل بالضمة"
+    },
+    {
+     "k": "ب",
+     "t": "الكل بالفتحة"
+    },
+    {
+     "k": "ج",
+     "t": "الكل بالسكون"
+    },
+    {
+     "k": "د",
+     "t": "النصب بالفتحة والجزم بالسكون والرفع بالضمة ما لم يعتل أو يكن من الخمسة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ملخص.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

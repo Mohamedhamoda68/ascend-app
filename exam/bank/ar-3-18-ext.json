@@ -1,0 +1,868 @@
+{
+ "lesson": "3-18",
+ "title": "الضمير المستتر (وجوبًا وجوازًا)",
+ "chapter": 3,
+ "questions": [
+  {
+   "id": "AR-SIM-3-18-001",
+   "question": "الضمير المستتر هو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير لا يظهر في اللفظ ويقدَّر في الذهن"
+    },
+    {
+     "k": "ب",
+     "t": "ضمير يظهر في آخر الفعل"
+    },
+    {
+     "k": "ج",
+     "t": "اسم ظاهر"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يُعرف بالتقدير لا بالنطق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-3-18-002",
+   "question": "في «محمدٌ يكتب» فاعل «يكتب»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "ضمير مستتر جوازاً تقديره هو"
+    },
+    {
+     "k": "ج",
+     "t": "محمد"
+    },
+    {
+     "k": "د",
+     "t": "ضمير منفصل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يمكن إحلال الاسم الظاهر محله فهو جائز الاستتار.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجواز"
+  },
+  {
+   "id": "AR-SIM-3-18-003",
+   "question": "الاستتار جوازاً يكون في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل الأمر للمخاطب"
+    },
+    {
+     "k": "ب",
+     "t": "المضارع المبدوء بالهمزة"
+    },
+    {
+     "k": "ج",
+     "t": "الفعل الماضي والمضارع للغائب والغائبة"
+    },
+    {
+     "k": "د",
+     "t": "المضارع المبدوء بالنون"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مثل: ذهبَ، تذهبُ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مواضع الجواز"
+  },
+  {
+   "id": "AR-SIM-3-18-004",
+   "question": "تقدير المستتر في «هندٌ تقرأ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "هو"
+    },
+    {
+     "k": "ب",
+     "t": "أنت"
+    },
+    {
+     "k": "ج",
+     "t": "أنا"
+    },
+    {
+     "k": "د",
+     "t": "هي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "للغائبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التقدير"
+  },
+  {
+   "id": "AR-SIM-3-18-005",
+   "question": "الاستتار وجوباً يكون في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل الأمر للمخاطب المفرد"
+    },
+    {
+     "k": "ب",
+     "t": "الماضي للغائب"
+    },
+    {
+     "k": "ج",
+     "t": "المضارع للغائب"
+    },
+    {
+     "k": "د",
+     "t": "الماضي للغائبة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مثل: اكتبْ، تقديره أنت.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مواضع الوجوب"
+  },
+  {
+   "id": "AR-SIM-3-18-006",
+   "question": "تقدير المستتر في «اكتبْ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "هو"
+    },
+    {
+     "k": "ب",
+     "t": "أنتَ"
+    },
+    {
+     "k": "ج",
+     "t": "هي"
+    },
+    {
+     "k": "د",
+     "t": "نحن"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "وجوباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التقدير"
+  },
+  {
+   "id": "AR-SIM-3-18-007",
+   "question": "في «أكتبُ» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "هو جوازاً"
+    },
+    {
+     "k": "ب",
+     "t": "أنتَ جوازاً"
+    },
+    {
+     "k": "ج",
+     "t": "ضمير مستتر وجوباً تقديره أنا"
+    },
+    {
+     "k": "د",
+     "t": "هي"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المضارع المبدوء بالهمزة يستتر فاعله وجوباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الوجوب"
+  },
+  {
+   "id": "AR-SIM-3-18-008",
+   "question": "في «نكتبُ» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "هو جوازاً"
+    },
+    {
+     "k": "ب",
+     "t": "أنا"
+    },
+    {
+     "k": "ج",
+     "t": "هم"
+    },
+    {
+     "k": "د",
+     "t": "ضمير مستتر وجوباً تقديره نحن"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المبدوء بالنون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الوجوب"
+  },
+  {
+   "id": "AR-SIM-3-18-009",
+   "question": "في «تكتبُ يا محمدُ» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر وجوباً تقديره أنت"
+    },
+    {
+     "k": "ب",
+     "t": "هو جوازاً"
+    },
+    {
+     "k": "ج",
+     "t": "هي جوازاً"
+    },
+    {
+     "k": "د",
+     "t": "أنا"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المضارع المبدوء بالتاء للمخاطب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الوجوب"
+  },
+  {
+   "id": "AR-SIM-3-18-010",
+   "question": "في «تكتبُ هندٌ» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "هند"
+    },
+    {
+     "k": "ج",
+     "t": "أنت"
+    },
+    {
+     "k": "د",
+     "t": "هي مستتر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفاعل ظاهر هنا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفاعل الظاهر"
+  },
+  {
+   "id": "AR-SIM-3-18-011",
+   "question": "الفرق بين الجواز والوجوب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا فرق"
+    },
+    {
+     "k": "ب",
+     "t": "الجواز في الأمر فقط"
+    },
+    {
+     "k": "ج",
+     "t": "الجواز يصح فيه إحلال الاسم الظاهر والوجوب لا يصح"
+    },
+    {
+     "k": "د",
+     "t": "الوجوب في الماضي فقط"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ضابط التفريق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الضابط"
+  },
+  {
+   "id": "AR-SIM-3-18-012",
+   "question": "في «ما أجملَ السماءَ!» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "السماء"
+    },
+    {
+     "k": "ب",
+     "t": "أنت جوازاً"
+    },
+    {
+     "k": "ج",
+     "t": "هي"
+    },
+    {
+     "k": "د",
+     "t": "ضمير مستتر وجوباً تقديره هو"
+    }
+   ],
+   "answer": "د",
+   "explanation": "فاعل فعل التعجب مستتر وجوباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعجب"
+  },
+  {
+   "id": "AR-SIM-3-18-013",
+   "question": "في «نجحَ الطالبُ» لو حذفنا «الطالبُ» يصبح الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر جوازاً تقديره هو"
+    },
+    {
+     "k": "ب",
+     "t": "ضمير مستتر وجوباً"
+    },
+    {
+     "k": "ج",
+     "t": "ضمير بارز"
+    },
+    {
+     "k": "د",
+     "t": "محذوفاً لا يُقدَّر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الفعل الماضي للغائب يستتر فاعله جوازاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجواز"
+  },
+  {
+   "id": "AR-SIM-3-18-014",
+   "question": "«يذهبُ» في «الطالبُ يذهبُ» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "هو وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "هو جوازاً"
+    },
+    {
+     "k": "ج",
+     "t": "أنتَ جوازاً"
+    },
+    {
+     "k": "د",
+     "t": "هي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يصح الطالب يذهب الطالب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجواز"
+  },
+  {
+   "id": "AR-SIM-3-18-015",
+   "question": "«قمتُ» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "ضمير مستتر جوازاً"
+    },
+    {
+     "k": "ج",
+     "t": "ضمير متصل «التاء» وليس مستتراً"
+    },
+    {
+     "k": "د",
+     "t": "نائب الفاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ظاهر في اللفظ فليس مستتراً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-3-18-016",
+   "question": "المثنى «يذهبان» الفاعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر"
+    },
+    {
+     "k": "ب",
+     "t": "هو"
+    },
+    {
+     "k": "ج",
+     "t": "هي"
+    },
+    {
+     "k": "د",
+     "t": "ألف الاثنين ضمير بارز"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بارز في اللفظ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-3-18-017",
+   "question": "إعراب «هو» في «محمدٌ يكتب» المقدَّر:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير مستتر في محل رفع فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "محله رفع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-3-18-018",
+   "question": "فعل الأمر المسند إلى المخاطبة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يستتر الفاعل وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "تظهر ياء المخاطبة"
+    },
+    {
+     "k": "ج",
+     "t": "يستتر جوازاً"
+    },
+    {
+     "k": "د",
+     "t": "لا فاعل له"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اكتبي: الياء بارزة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المخاطبة"
+  },
+  {
+   "id": "AR-SIM-3-18-019",
+   "question": "«يكتبُ الطالبُ» لو حُذف الطالب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يسقط الفاعل"
+    },
+    {
+     "k": "ب",
+     "t": "يبقى الفعل لازماً"
+    },
+    {
+     "k": "ج",
+     "t": "يعود الفاعل ضميراً مستتراً جوازاً"
+    },
+    {
+     "k": "د",
+     "t": "يصير وجوباً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "جواز الاستتار مرتبط بالغائب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التحويل"
+  },
+  {
+   "id": "AR-SIM-3-18-020",
+   "question": "الضابط في الاستتار:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كلها وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "كلها جوازاً"
+    },
+    {
+     "k": "ج",
+     "t": "لا تقدير"
+    },
+    {
+     "k": "د",
+     "t": "وجوباً لا يحل محله ظاهر وجوازاً يحل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "اختبار الإحلال.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

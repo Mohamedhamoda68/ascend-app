@@ -1,0 +1,868 @@
+{
+ "lesson": "5-4",
+ "title": "الأفعال الخمسة وإعرابها",
+ "chapter": 5,
+ "questions": [
+  {
+   "id": "AR-SIM-5-4-001",
+   "question": "الأفعال الخمسة هي كل مضارع اتصلت به:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ألف الاثنين أو واو الجماعة أو ياء المخاطبة"
+    },
+    {
+     "k": "ب",
+     "t": "نون النسوة"
+    },
+    {
+     "k": "ج",
+     "t": "نون التوكيد فقط"
+    },
+    {
+     "k": "د",
+     "t": "تاء الفاعل"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يفعلان، تفعلان، يفعلون، تفعلون، تفعلين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-5-4-002",
+   "question": "«يكتبان» من الأفعال الخمسة لأنه اتصلت به:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "واو الجماعة"
+    },
+    {
+     "k": "ب",
+     "t": "ألف الاثنين"
+    },
+    {
+     "k": "ج",
+     "t": "ياء المخاطبة"
+    },
+    {
+     "k": "د",
+     "t": "نون النسوة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مضارع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-5-4-003",
+   "question": "«تكتبين» من الأفعال الخمسة لأنه اتصلت به:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ألف الاثنين"
+    },
+    {
+     "k": "ب",
+     "t": "واو الجماعة"
+    },
+    {
+     "k": "ج",
+     "t": "ياء المخاطبة"
+    },
+    {
+     "k": "د",
+     "t": "نون النسوة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "للمخاطبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-5-4-004",
+   "question": "«يكتبن» (النسوة) ليس من الخمسة لأنه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معرب"
+    },
+    {
+     "k": "ب",
+     "t": "اتصلت به ألف"
+    },
+    {
+     "k": "ج",
+     "t": "مجزوم"
+    },
+    {
+     "k": "د",
+     "t": "مبني لاتصاله بنون النسوة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مبني.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-5-4-005",
+   "question": "رفع الأفعال الخمسة بـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ثبوت النون"
+    },
+    {
+     "k": "ب",
+     "t": "الضمة"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "حذف النون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "نيابة عن الضمة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-5-4-006",
+   "question": "نصب الأفعال الخمسة بـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ثبوت النون"
+    },
+    {
+     "k": "ب",
+     "t": "حذف النون"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "السكون"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "نيابة عن الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-4-007",
+   "question": "جزم الأفعال الخمسة بـ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ثبوت النون"
+    },
+    {
+     "k": "ب",
+     "t": "السكون"
+    },
+    {
+     "k": "ج",
+     "t": "حذف النون"
+    },
+    {
+     "k": "د",
+     "t": "الفتحة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "نيابة عن السكون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-4-008",
+   "question": "«الطلابُ يكتبونَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "مبني"
+    },
+    {
+     "k": "د",
+     "t": "مضارع مرفوع بثبوت النون"
+    }
+   ],
+   "answer": "د",
+   "explanation": "لم يسبقه جازم ولا ناصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الرفع"
+  },
+  {
+   "id": "AR-SIM-5-4-009",
+   "question": "«لن يكتبوا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضارع منصوب بحذف النون"
+    },
+    {
+     "k": "ب",
+     "t": "مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "مجزوم"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لن تنصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-4-010",
+   "question": "«لم يكتبوا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مضارع مجزوم بحذف النون"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لم تجزم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-4-011",
+   "question": "الواو في «لم يكتبوا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف عطف"
+    },
+    {
+     "k": "ب",
+     "t": "علامة جزم"
+    },
+    {
+     "k": "ج",
+     "t": "ضمير متصل في محل رفع فاعل"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "واو الجماعة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-5-4-012",
+   "question": "الألف في «لا تكتبوا» بعد الواو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر"
+    },
+    {
+     "k": "د",
+     "t": "ألف فارقة لا محل لها"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تكتب للتفريق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الألف الفارقة"
+  },
+  {
+   "id": "AR-SIM-5-4-013",
+   "question": "«تكتبين» إعراب الياء:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير متصل في محل رفع فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "علامة رفع"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر"
+    },
+    {
+     "k": "د",
+     "t": "حرف عطف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ياء المخاطبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-5-4-014",
+   "question": "«لن تكتبي»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوع بثبوت النون"
+    },
+    {
+     "k": "ب",
+     "t": "مضارع منصوب بحذف النون"
+    },
+    {
+     "k": "ج",
+     "t": "مجزوم بالسكون"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "خمسة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-5-4-015",
+   "question": "«لم تكتبا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "مضارع مجزوم بحذف النون"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ألف الاثنين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-4-016",
+   "question": "«هما يكتبانِ» النون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير"
+    },
+    {
+     "k": "ب",
+     "t": "حرف جر"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "علامة رفع الفعل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "نون الرفع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النون"
+  },
+  {
+   "id": "AR-SIM-5-4-017",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لن يكتبون"
+    },
+    {
+     "k": "ب",
+     "t": "لن يكتبوا"
+    },
+    {
+     "k": "ج",
+     "t": "لم يكتبوا"
+    },
+    {
+     "k": "د",
+     "t": "يكتبون"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "حذف النون في النصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-5-4-018",
+   "question": "«أن يكتبوا» «أن»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف جزم"
+    },
+    {
+     "k": "ب",
+     "t": "حرف نصب"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر"
+    },
+    {
+     "k": "د",
+     "t": "حرف عطف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بعدها يحذف النون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أن"
+  },
+  {
+   "id": "AR-SIM-5-4-019",
+   "question": "«هل تكتبون؟»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "مضارع مرفوع بثبوت النون"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "هل استفهام.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-5-4-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حذف النون رفع"
+    },
+    {
+     "k": "ب",
+     "t": "ثبوت النون جزم"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة نصب فقط"
+    },
+    {
+     "k": "د",
+     "t": "ثبوت النون رفع وحذفها نصب وجزم"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قاعدة الخمسة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

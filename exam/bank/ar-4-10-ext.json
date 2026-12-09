@@ -1,0 +1,868 @@
+{
+ "lesson": "4-10",
+ "title": "الاستثناء بخلا وعدا وحاشا",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-10-001",
+   "question": "أدوات الاستثناء في هذا الدرس:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خلا وعدا وحاشا"
+    },
+    {
+     "k": "ب",
+     "t": "إلا وغير"
+    },
+    {
+     "k": "ج",
+     "t": "لكن وبل"
+    },
+    {
+     "k": "د",
+     "t": "هل وما"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ثلاث أدوات.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأدوات"
+  },
+  {
+   "id": "AR-SIM-4-10-002",
+   "question": "«خلا» و«عدا» و«حاشا» يجوز فيها:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "النصب فقط"
+    },
+    {
+     "k": "ب",
+     "t": "النصب على أنها أفعال والجر على أنها حروف"
+    },
+    {
+     "k": "ج",
+     "t": "الجر فقط"
+    },
+    {
+     "k": "د",
+     "t": "الرفع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تعدد الوجهين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الوجهان"
+  },
+  {
+   "id": "AR-SIM-4-10-003",
+   "question": "«حضر الطلابُ خلا زيداً»: «زيداً» على أن «خلا» فعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به منصوب"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "والفاعل ضمير مستتر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-4-10-004",
+   "question": "«حضر الطلابُ خلا زيدٍ»: «زيدٍ» على أن «خلا» حرف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "بدل"
+    },
+    {
+     "k": "د",
+     "t": "مستثنى مجرور"
+    }
+   ],
+   "answer": "د",
+   "explanation": "خلا حرف جر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجر"
+  },
+  {
+   "id": "AR-SIM-4-10-005",
+   "question": "إذا سبقت «ما» المصدرية «خلا» أو «عدا»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "وجب نصب ما بعدها"
+    },
+    {
+     "k": "ب",
+     "t": "وجب جر ما بعدها"
+    },
+    {
+     "k": "ج",
+     "t": "جاز الجر"
+    },
+    {
+     "k": "د",
+     "t": "وجب الرفع"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ما خلا زيداً، ما عدا زيداً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ما المصدرية"
+  },
+  {
+   "id": "AR-SIM-4-10-006",
+   "question": "«حضر الطلابُ ما خلا زيداً» «ما»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نافية"
+    },
+    {
+     "k": "ب",
+     "t": "مصدرية"
+    },
+    {
+     "k": "ج",
+     "t": "استفهامية"
+    },
+    {
+     "k": "د",
+     "t": "موصولة اسمية"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تؤول مع ما بعدها بمصدر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ما"
+  },
+  {
+   "id": "AR-SIM-4-10-007",
+   "question": "إعراب «خلا» بعد «ما»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف جر"
+    },
+    {
+     "k": "ب",
+     "t": "حرف عطف"
+    },
+    {
+     "k": "ج",
+     "t": "فعل ماضٍ والفاعل ضمير مستتر"
+    },
+    {
+     "k": "د",
+     "t": "اسم"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يتعين الفعلية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-10-008",
+   "question": "«حاشا» عند الجمهور تكون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسماً فقط"
+    },
+    {
+     "k": "ب",
+     "t": "حرف عطف"
+    },
+    {
+     "k": "ج",
+     "t": "حرف نفي"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر أو فعلاً ماضياً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "وجهان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حاشا"
+  },
+  {
+   "id": "AR-SIM-4-10-009",
+   "question": "«ما حاشا» عند الجمهور:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا تسبقها ما غالباً"
+    },
+    {
+     "k": "ب",
+     "t": "تسبقها ما دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "لا تستعمل"
+    },
+    {
+     "k": "د",
+     "t": "تكون اسماً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الأكثر عدم دخول ما على حاشا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ما حاشا"
+  },
+  {
+   "id": "AR-SIM-4-10-010",
+   "question": "«جاء القومُ عدا عمرٍو»: «عمرٍو»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجرور بعدا الحرفية"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "مجزوم"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عدا حرف جر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجر"
+  },
+  {
+   "id": "AR-SIM-4-10-011",
+   "question": "«جاء القومُ عدا عمراً»: «عمراً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به لعدا الفعلية"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "عدا فعل ماض.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-4-10-012",
+   "question": "المستثنى بخلا وعدا وحاشا إذا نصب فإنه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حال"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول مطلق"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "د",
+   "explanation": "لأنها أفعال متعدية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النصب"
+  },
+  {
+   "id": "AR-SIM-4-10-013",
+   "question": "الأصل في «خلا» الفعلية:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل ماضٍ جامد"
+    },
+    {
+     "k": "ب",
+     "t": "فعل مضارع"
+    },
+    {
+     "k": "ج",
+     "t": "فعل أمر"
+    },
+    {
+     "k": "د",
+     "t": "حرف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تدل على الخلو.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفعلية"
+  },
+  {
+   "id": "AR-SIM-4-10-014",
+   "question": "جملة «حضر الطلاب ما عدا زيداً» الصواب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجر فقط"
+    },
+    {
+     "k": "ب",
+     "t": "النصب فقط"
+    },
+    {
+     "k": "ج",
+     "t": "الجر والنصب"
+    },
+    {
+     "k": "د",
+     "t": "الرفع"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "بعد ما لا يجوز الجر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحكم"
+  },
+  {
+   "id": "AR-SIM-4-10-015",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حضر الطلابُ ما خلا زيداً"
+    },
+    {
+     "k": "ب",
+     "t": "حضر الطلابُ خلا زيدٍ"
+    },
+    {
+     "k": "ج",
+     "t": "حضر الطلابُ ما خلا زيدٍ"
+    },
+    {
+     "k": "د",
+     "t": "حضر الطلابُ خلا زيداً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مع ما يتعين النصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-4-10-016",
+   "question": "«قرأتُ الكتبَ عدا كتابٍ»: «كتابٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "تمييز"
+    },
+    {
+     "k": "د",
+     "t": "مستثنى مجرور بعدا"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عدا حرف جر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-10-017",
+   "question": "«خلا» في «خلا زيدٌ من العيب» الأصح فيها:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل ماضٍ بمعنى فارق (ليست استثناء)"
+    },
+    {
+     "k": "ب",
+     "t": "حرف استثناء"
+    },
+    {
+     "k": "ج",
+     "t": "حرف عطف"
+    },
+    {
+     "k": "د",
+     "t": "اسم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الخلو هنا بمعنى المفارقة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفرق"
+  },
+  {
+   "id": "AR-SIM-4-10-018",
+   "question": "وجه الشبه بين إلا وخلا:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كلاهما يرفع"
+    },
+    {
+     "k": "ب",
+     "t": "كلاهما يخرج ما بعده من حكم ما قبله"
+    },
+    {
+     "k": "ج",
+     "t": "كلاهما حرف عطف"
+    },
+    {
+     "k": "د",
+     "t": "كلاهما فعل أمر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الإخراج.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعنى"
+  },
+  {
+   "id": "AR-SIM-4-10-019",
+   "question": "الفرق بين إلا وخلا في الإعراب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا فرق"
+    },
+    {
+     "k": "ب",
+     "t": "إلا تجر فقط"
+    },
+    {
+     "k": "ج",
+     "t": "إلا تنصب المستثنى وخلا تنصب أو تجر"
+    },
+    {
+     "k": "د",
+     "t": "خلا ترفع"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "إلا حرف فقط.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفرق"
+  },
+  {
+   "id": "AR-SIM-4-10-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجر دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "النصب دائماً بلا استثناء"
+    },
+    {
+     "k": "ج",
+     "t": "الرفع"
+    },
+    {
+     "k": "د",
+     "t": "مع «ما» المصدرية يجب النصب وبدونها يجوز النصب أو الجر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ثلاث أدوات وجهان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

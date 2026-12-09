@@ -1,0 +1,868 @@
+{
+ "lesson": "4-12",
+ "title": "المنادى وأنواعه",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-12-001",
+   "question": "المنادى هو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم يُطلب إقباله بحرف نداء"
+    },
+    {
+     "k": "ب",
+     "t": "اسم يطلب إدباره"
+    },
+    {
+     "k": "ج",
+     "t": "فعل أمر"
+    },
+    {
+     "k": "د",
+     "t": "اسم يفيد الشرط"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مثل: يا محمدُ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-4-12-002",
+   "question": "أشهر أدوات النداء:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "هل"
+    },
+    {
+     "k": "ب",
+     "t": "يا"
+    },
+    {
+     "k": "ج",
+     "t": "لم"
+    },
+    {
+     "k": "د",
+     "t": "إنّ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يا أم الباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأداة"
+  },
+  {
+   "id": "AR-SIM-4-12-003",
+   "question": "المنادى العلم المفرد يبنى على:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتح دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "الكسر"
+    },
+    {
+     "k": "ج",
+     "t": "ما يرفع به"
+    },
+    {
+     "k": "د",
+     "t": "السكون دائماً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يا محمدُ: ضم، يا محمدان: ألف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفرد"
+  },
+  {
+   "id": "AR-SIM-4-12-004",
+   "question": "«يا محمدُ»: إعراب «محمدُ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منادى منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "منادى مبني على الضم في محل نصب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "العلم المفرد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-12-005",
+   "question": "«يا محمدان»: «محمدان»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منادى مبني على الألف في محل نصب"
+    },
+    {
+     "k": "ب",
+     "t": "منادى منصوب بالألف"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المثنى يبنى على ما يرفع به.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المثنى"
+  },
+  {
+   "id": "AR-SIM-4-12-006",
+   "question": "«يا محمدون»: «محمدون»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منادى مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "منادى مبني على الواو في محل نصب"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "جمع المذكر السالم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجمع"
+  },
+  {
+   "id": "AR-SIM-4-12-007",
+   "question": "«يا طالباً» حيث لم يقصد معين:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبنية على الضم"
+    },
+    {
+     "k": "ب",
+     "t": "مجرورة"
+    },
+    {
+     "k": "ج",
+     "t": "نكرة غير مقصودة منصوبة"
+    },
+    {
+     "k": "د",
+     "t": "مرفوعة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يا غافلاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النكرة غير المقصودة"
+  },
+  {
+   "id": "AR-SIM-4-12-008",
+   "question": "«يا رجلُ» تقصد رجلاً بعينه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوبة"
+    },
+    {
+     "k": "ب",
+     "t": "مجرورة"
+    },
+    {
+     "k": "ج",
+     "t": "مضاف"
+    },
+    {
+     "k": "د",
+     "t": "نكرة مقصودة مبنية على الضم"
+    }
+   ],
+   "answer": "د",
+   "explanation": "يبنى على الضم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النكرة المقصودة"
+  },
+  {
+   "id": "AR-SIM-4-12-009",
+   "question": "المنادى المضاف يعرب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوباً"
+    },
+    {
+     "k": "ب",
+     "t": "مبنياً على الضم"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوعاً"
+    },
+    {
+     "k": "د",
+     "t": "مجروراً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يا طالبَ العلمِ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضاف"
+  },
+  {
+   "id": "AR-SIM-4-12-010",
+   "question": "«يا طالبَ العلمِ»: «طالبَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على الضم"
+    },
+    {
+     "k": "ب",
+     "t": "منادى منصوب وهو مضاف"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مضاف و«العلمِ» مضاف إليه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضاف"
+  },
+  {
+   "id": "AR-SIM-4-12-011",
+   "question": "المنادى الشبيه بالمضاف يعرب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبنياً"
+    },
+    {
+     "k": "ب",
+     "t": "مرفوعاً"
+    },
+    {
+     "k": "ج",
+     "t": "منصوباً"
+    },
+    {
+     "k": "د",
+     "t": "مجروراً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يا طالعاً جبلاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشبيه بالمضاف"
+  },
+  {
+   "id": "AR-SIM-4-12-012",
+   "question": "«يا طالعاً جبلاً»: «طالعاً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على الضم"
+    },
+    {
+     "k": "ب",
+     "t": "مضاف"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "منادى شبيه بالمضاف منصوب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "عمل فيما بعده.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشبيه بالمضاف"
+  },
+  {
+   "id": "AR-SIM-4-12-013",
+   "question": "أنواع المنادى المنصوب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المضاف والشبيه بالمضاف والنكرة غير المقصودة"
+    },
+    {
+     "k": "ب",
+     "t": "العلم المفرد"
+    },
+    {
+     "k": "ج",
+     "t": "النكرة المقصودة"
+    },
+    {
+     "k": "د",
+     "t": "المثنى"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ثلاثة منصوبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأنواع"
+  },
+  {
+   "id": "AR-SIM-4-12-014",
+   "question": "أنواع المنادى المبني:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المضاف"
+    },
+    {
+     "k": "ب",
+     "t": "العلم المفرد والنكرة المقصودة"
+    },
+    {
+     "k": "ج",
+     "t": "الشبيه بالمضاف"
+    },
+    {
+     "k": "د",
+     "t": "النكرة غير المقصودة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المبنيان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأنواع"
+  },
+  {
+   "id": "AR-SIM-4-12-015",
+   "question": "«يا أيها الناسُ»: إعراب «أيُّ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجرور"
+    },
+    {
+     "k": "ج",
+     "t": "منادى مبني على الضم و«ها» للتنبيه"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "والناس نعت لأي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أيها"
+  },
+  {
+   "id": "AR-SIM-4-12-016",
+   "question": "«يا أيها الناسُ» إعراب «الناسُ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منادى"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "نعت لأي مرفوع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "نعت لأي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أيها"
+  },
+  {
+   "id": "AR-SIM-4-12-017",
+   "question": "يجوز حذف حرف النداء في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "محمدُ أقبلْ"
+    },
+    {
+     "k": "ب",
+     "t": "لفظ الجلالة فقط"
+    },
+    {
+     "k": "ج",
+     "t": "المضمر"
+    },
+    {
+     "k": "د",
+     "t": "المستغاث"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تحذف «يا» مع غير المبهمات.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حذف الأداة"
+  },
+  {
+   "id": "AR-SIM-4-12-018",
+   "question": "الخطأ في النداء:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يا طالبَ العلمِ"
+    },
+    {
+     "k": "ب",
+     "t": "يا طالبُ العلمِ"
+    },
+    {
+     "k": "ج",
+     "t": "يا محمدُ"
+    },
+    {
+     "k": "د",
+     "t": "يا طالباً"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المضاف يجب نصبه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-4-12-019",
+   "question": "«يا ربّ» الأصل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يا ربّاً"
+    },
+    {
+     "k": "ب",
+     "t": "يا ربُّ"
+    },
+    {
+     "k": "ج",
+     "t": "يا ربي"
+    },
+    {
+     "k": "د",
+     "t": "يا الربّ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "حذفت ياء المتكلم وبقيت الكسرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضاف إلى ياء"
+  },
+  {
+   "id": "AR-SIM-4-12-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الكل يبنى"
+    },
+    {
+     "k": "ب",
+     "t": "الكل ينصب"
+    },
+    {
+     "k": "ج",
+     "t": "الكل يجر"
+    },
+    {
+     "k": "د",
+     "t": "المفرد المعرفة والنكرة المقصودة تبنى على الضم والباقي ينصب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مفتاح الباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

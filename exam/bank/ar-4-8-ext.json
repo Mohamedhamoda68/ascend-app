@@ -1,0 +1,868 @@
+{
+ "lesson": "4-8",
+ "title": "أحكام العدد: التمييز والتذكير والتأنيث",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-8-001",
+   "question": "تمييز العدد من ثلاثة إلى عشرة يكون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جمعاً مجروراً بالإضافة"
+    },
+    {
+     "k": "ب",
+     "t": "مفرداً منصوباً"
+    },
+    {
+     "k": "ج",
+     "t": "مفرداً مجروراً"
+    },
+    {
+     "k": "د",
+     "t": "جمعاً منصوباً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ثلاثةُ رجالٍ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ثلاثة إلى عشرة"
+  },
+  {
+   "id": "AR-SIM-4-8-002",
+   "question": "تمييز العدد من أحد عشر إلى تسعة وتسعين:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جمع مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "مفرد منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "مفرد مجرور"
+    },
+    {
+     "k": "د",
+     "t": "جمع منصوب"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "أحد عشر كوكباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "11 إلى 99"
+  },
+  {
+   "id": "AR-SIM-4-8-003",
+   "question": "تمييز «مئة» و«ألف»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جمع مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "مفرد منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "مفرد مجرور"
+    },
+    {
+     "k": "د",
+     "t": "جمع منصوب"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مئةُ كتابٍ، ألفُ رجلٍ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المئة والألف"
+  },
+  {
+   "id": "AR-SIM-4-8-004",
+   "question": "العددان واحد واثنان:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يخالفان المعدود"
+    },
+    {
+     "k": "ب",
+     "t": "يميَّزان بمفرد منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "يميَّزان بجمع مجرور"
+    },
+    {
+     "k": "د",
+     "t": "يوافقان المعدود ولا يحتاجان إلى تمييز"
+    }
+   ],
+   "answer": "د",
+   "explanation": "رجلٌ واحد، رجلان اثنان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "واحد واثنان"
+  },
+  {
+   "id": "AR-SIM-4-8-005",
+   "question": "من ثلاثة إلى عشرة يكون العدد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مخالفاً للمعدود في التذكير والتأنيث"
+    },
+    {
+     "k": "ب",
+     "t": "موافقاً للمعدود"
+    },
+    {
+     "k": "ج",
+     "t": "مذكراً دائماً"
+    },
+    {
+     "k": "د",
+     "t": "مؤنثاً دائماً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ثلاثُ طالباتٍ وثلاثةُ طلابٍ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المخالفة"
+  },
+  {
+   "id": "AR-SIM-4-8-006",
+   "question": "الصواب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حضرتْ ثلاثةُ طالباتٍ"
+    },
+    {
+     "k": "ب",
+     "t": "حضرتْ ثلاثُ طالباتٍ"
+    },
+    {
+     "k": "ج",
+     "t": "حضرتْ ثلاثُ طالبٍ"
+    },
+    {
+     "k": "د",
+     "t": "حضرتْ ثلاثُ طالباتٍ منصوبةً"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "طالبات مؤنث فالعدد ثلاث بلا تاء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-8-007",
+   "question": "الصواب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قرأتُ خمسَ كتبٍ"
+    },
+    {
+     "k": "ب",
+     "t": "قرأتُ خمسةَ كتاباً"
+    },
+    {
+     "k": "ج",
+     "t": "قرأتُ خمسةَ كتبٍ"
+    },
+    {
+     "k": "د",
+     "t": "قرأتُ خمسَ كتاباً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "كتب جمع مذكر فالعدد بالتاء، والمميز جمع مجرور.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-8-008",
+   "question": "الصواب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اشتريتُ إحدى عشرةَ كتاباً"
+    },
+    {
+     "k": "ب",
+     "t": "اشتريتُ أحدَ عشرَ كتبٍ"
+    },
+    {
+     "k": "ج",
+     "t": "اشتريتُ أحدَ عشرَ كتابٍ"
+    },
+    {
+     "k": "د",
+     "t": "اشتريتُ أحدَ عشرَ كتاباً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "11 فأكثر: المميز مفرد منصوب، والجزءان يوافقان المعدود.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أحد عشر"
+  },
+  {
+   "id": "AR-SIM-4-8-009",
+   "question": "في «إحدى عشرةَ طالبةً» التمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفرد منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "جمع مجرور"
+    },
+    {
+     "k": "ج",
+     "t": "مفرد مجرور"
+    },
+    {
+     "k": "د",
+     "t": "مثنى"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "طالبةً تمييز منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-8-010",
+   "question": "العددان «اثنا عشر» و«اثنتا عشرة» يوافقان المعدود في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الجزء الثاني فقط"
+    },
+    {
+     "k": "ب",
+     "t": "الجزء الأول والثاني معاً"
+    },
+    {
+     "k": "ج",
+     "t": "لا يوافقان"
+    },
+    {
+     "k": "د",
+     "t": "التنوين فقط"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اثنا عشر رجلاً، اثنتا عشرة امرأةً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "اثنا عشر"
+  },
+  {
+   "id": "AR-SIM-4-8-011",
+   "question": "الأعداد من ثلاثة عشر إلى تسعة عشر:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأول يوافق والثاني يخالف"
+    },
+    {
+     "k": "ب",
+     "t": "كلاهما يخالف"
+    },
+    {
+     "k": "ج",
+     "t": "الجزء الأول يخالف والثاني يوافق"
+    },
+    {
+     "k": "د",
+     "t": "كلاهما يوافق"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ثلاثةَ عشرَ ولداً، ثلاثَ عشرةَ بنتاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ثلاثة عشر"
+  },
+  {
+   "id": "AR-SIM-4-8-012",
+   "question": "الصواب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ثلاثةَ عشرةَ سنةً"
+    },
+    {
+     "k": "ب",
+     "t": "ثلاثَ عشرَ سنةً"
+    },
+    {
+     "k": "ج",
+     "t": "ثلاثَ عشرةَ سنواتٍ"
+    },
+    {
+     "k": "د",
+     "t": "ثلاثَ عشرةَ سنةً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "سنة مؤنثة: ثلاثَ عشرةَ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق"
+  },
+  {
+   "id": "AR-SIM-4-8-013",
+   "question": "العقود عشرون إلى تسعون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تلزم صورة واحدة للمذكر والمؤنث"
+    },
+    {
+     "k": "ب",
+     "t": "تخالف المعدود"
+    },
+    {
+     "k": "ج",
+     "t": "تتغير بالتاء"
+    },
+    {
+     "k": "د",
+     "t": "لا تحتاج تمييزاً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "عشرون طالباً وعشرون طالبةً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العقود"
+  },
+  {
+   "id": "AR-SIM-4-8-014",
+   "question": "تمييز «عشرون»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جمع مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "مفرد منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "مفرد مجرور"
+    },
+    {
+     "k": "د",
+     "t": "جمع منصوب"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عشرون كتاباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تمييز العقود"
+  },
+  {
+   "id": "AR-SIM-4-8-015",
+   "question": "إعراب «كتاباً» في «عندي عشرون كتاباً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حال منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "نعت منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "تمييز منصوب"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تمييز عدد ملفوظ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-8-016",
+   "question": "إعراب «رجالٍ» في «حضر ثلاثةُ رجالٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تمييز منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "نعت"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "مضاف إليه مجرور"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مع ثلاثة إلى عشرة يكون المميز مضافاً إليه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-8-017",
+   "question": "الصواب في العدد المركب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أحدَ عشرَ مبني على فتح الجزأين"
+    },
+    {
+     "k": "ب",
+     "t": "معرب دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "الجزء الثاني معرب"
+    },
+    {
+     "k": "د",
+     "t": "مبني على الضم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المركب مبني على فتح الجزأين إلا اثني عشر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "البناء"
+  },
+  {
+   "id": "AR-SIM-4-8-018",
+   "question": "«اثنا عشر» إعرابه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني بالكامل"
+    },
+    {
+     "k": "ب",
+     "t": "الجزء الأول يعرب إعراب المثنى والثاني مبني على الفتح"
+    },
+    {
+     "k": "ج",
+     "t": "معرب بالكامل"
+    },
+    {
+     "k": "د",
+     "t": "الجزء الثاني فقط يعرب"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اثنا عشر: الألف رفعاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "اثنا عشر"
+  },
+  {
+   "id": "AR-SIM-4-8-019",
+   "question": "الصواب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حضرَ ثمانيَ طلابٍ"
+    },
+    {
+     "k": "ب",
+     "t": "حضرَ ثمانيةَ طلاباً"
+    },
+    {
+     "k": "ج",
+     "t": "حضرَ ثمانيةُ طلابٍ"
+    },
+    {
+     "k": "د",
+     "t": "حضرَ ثمانيةُ طالبٍ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ثمانية مع المذكر وجمع مجرور.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-8-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كلها مفرد منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "كلها جمع مجرور"
+    },
+    {
+     "k": "ج",
+     "t": "كلها توافق"
+    },
+    {
+     "k": "د",
+     "t": "من ثلاثة إلى عشرة العدد يخالف وتمييزه جمع مجرور ومن 11 إلى 99 التمييز مفرد منصوب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قاعدتان مفتاح الباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

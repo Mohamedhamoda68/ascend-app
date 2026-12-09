@@ -1,0 +1,868 @@
+{
+ "lesson": "4-4",
+ "title": "ظرفا الزمان والمكان",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-4-001",
+   "question": "ظرف الزمان:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم منصوب لبيان زمن وقوع الفعل بتقدير «في»"
+    },
+    {
+     "k": "ب",
+     "t": "اسم مرفوع لبيان المكان"
+    },
+    {
+     "k": "ج",
+     "t": "مصدر قلبي"
+    },
+    {
+     "k": "د",
+     "t": "حال منصوبة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "اسم منصوب يبين زمن وقوع الفعل، وتقديره «في»: سافرت صباحاً، أي في الصباح.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحد"
+  },
+  {
+   "id": "AR-SIM-4-4-002",
+   "question": "في «سافرت صباحاً» إعراب «صباحاً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "ظرف زمان منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول مطلق"
+    },
+    {
+     "k": "د",
+     "t": "تمييز"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يدل على زمن السفر بتقدير «في الصباح»، فهو ظرف زمان منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-4-003",
+   "question": "في «صمتُ يوماً» إعراب «يوماً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "مفعول لأجله"
+    },
+    {
+     "k": "ج",
+     "t": "ظرف زمان منصوب"
+    },
+    {
+     "k": "د",
+     "t": "نائب فاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«يوماً» بمعنى «في يوم»، فهو ظرف زمان منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-4-004",
+   "question": "لا يكون الظرف منصوباً إلا إذا كان:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معرفة"
+    },
+    {
+     "k": "ب",
+     "t": "جمعاً"
+    },
+    {
+     "k": "ج",
+     "t": "مضافاً"
+    },
+    {
+     "k": "د",
+     "t": "على معنى «في»"
+    }
+   ],
+   "answer": "د",
+   "explanation": "إن خرج عن معنى «في» إلى معنى آخر تغير إعرابه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الضابط"
+  },
+  {
+   "id": "AR-SIM-4-4-005",
+   "question": "ظرف المكان:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم منصوب لبيان مكان وقوع الفعل بتقدير «في»"
+    },
+    {
+     "k": "ب",
+     "t": "اسم مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "مصدر منصوب"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "اسم منصوب يبين مكان وقوع الفعل: جلست أمام المعلم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحد"
+  },
+  {
+   "id": "AR-SIM-4-4-006",
+   "question": "من الظروف المكانية المبهمة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المسجد والمدرسة"
+    },
+    {
+     "k": "ب",
+     "t": "أمام وخلف وفوق وتحت"
+    },
+    {
+     "k": "ج",
+     "t": "محمد وعلي"
+    },
+    {
+     "k": "د",
+     "t": "صباح ومساء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الظرف المبهم يدل على جهة غير معينة تتحدد بالإضافة: أمام، وراء، فوق، تحت، ميلاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المبهم"
+  },
+  {
+   "id": "AR-SIM-4-4-007",
+   "question": "في «جلستُ أمامَ المعلم» إعراب «أمام»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "ظرف مكان منصوب"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«أمام» ظرف مكان مبهم منصوب، و«المعلم» مضاف إليه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-4-008",
+   "question": "في «سرتُ ميلاً» إعراب «ميلاً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول مطلق"
+    },
+    {
+     "k": "د",
+     "t": "ظرف مكان منصوب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "«ميلاً» مسافة تدل على مكان السير، فهو ظرف مكان مبهم منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المبهم"
+  },
+  {
+   "id": "AR-SIM-4-4-009",
+   "question": "«المسجد» في «دخلت المسجد»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "ظرف مكان منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "ظرف مبهم"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«المسجد» اسم لمكان معين، فينصب مفعولاً به لا ظرفاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الامتحان"
+  },
+  {
+   "id": "AR-SIM-4-4-010",
+   "question": "«الآن» ظرف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكان مبني"
+    },
+    {
+     "k": "ب",
+     "t": "زمان مبني في محل نصب"
+    },
+    {
+     "k": "ج",
+     "t": "زمان معرب منصوب"
+    },
+    {
+     "k": "د",
+     "t": "حرف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«الآن» ظرف زمان مبني على الفتح في محل نصب على الظرفية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الظرف المبني"
+  },
+  {
+   "id": "AR-SIM-4-4-011",
+   "question": "«حيث» ظرف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زمان مبني"
+    },
+    {
+     "k": "ب",
+     "t": "مكان معرب"
+    },
+    {
+     "k": "ج",
+     "t": "مكان مبني على الضم في محل نصب"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«حيث» ظرف مكان مبني على الضم في محل نصب على الظرفية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الظرف المبني"
+  },
+  {
+   "id": "AR-SIM-4-4-012",
+   "question": "في «اجلس حيث تستريح» الجملة بعد «حيث»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "في محل رفع خبر"
+    },
+    {
+     "k": "ب",
+     "t": "لا محل لها"
+    },
+    {
+     "k": "ج",
+     "t": "في محل نصب حال"
+    },
+    {
+     "k": "د",
+     "t": "في محل جر بالإضافة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الظرف المبني «حيث» يضاف إلى الجملة، فالجملة في محل جر بالإضافة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإضافة إلى الجملة"
+  },
+  {
+   "id": "AR-SIM-4-4-013",
+   "question": "في «وجاءوا أباهم عشاءً يبكون» إعراب «عشاءً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ظرف زمان منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "مفعول مطلق"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«عشاءً» بمعنى «في العشاء»، فهو ظرف زمان منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشاهد القرآني"
+  },
+  {
+   "id": "AR-SIM-4-4-014",
+   "question": "في «والركبُ أسفلَ منكم» إعراب «أسفل»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ب",
+     "t": "ظرف مكان منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«أسفل» ظرف مكان مبهم منصوب على الظرفية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشاهد"
+  },
+  {
+   "id": "AR-SIM-4-4-015",
+   "question": "الظرف يتعلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "بالمبتدأ دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "بالحرف قبله فقط"
+    },
+    {
+     "k": "ج",
+     "t": "بعامله من فعل أو شبهه"
+    },
+    {
+     "k": "د",
+     "t": "لا يتعلق بشيء"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الظرف معمول لعامله الذي يدل على الحدث، فيتعلق به.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعلق"
+  },
+  {
+   "id": "AR-SIM-4-4-016",
+   "question": "لا تعرب «صباحاً» مفعولاً به لأن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لأنه مبني"
+    },
+    {
+     "k": "ب",
+     "t": "لأنه معرفة"
+    },
+    {
+     "k": "ج",
+     "t": "لأنه جمع"
+    },
+    {
+     "k": "د",
+     "t": "معناه «في الصباح» لا أنه وقع عليه الفعل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المفعول به يقع عليه الفعل، أما «صباحاً» فيدل على زمنه بتقدير «في».",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الامتحان"
+  },
+  {
+   "id": "AR-SIM-4-4-017",
+   "question": "في «سافرت يومَ الجمعة» إعراب «يوم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ظرف زمان منصوب وهو مضاف"
+    },
+    {
+     "k": "ب",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ج",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«يوم» ظرف زمان منصوب مضاف، و«الجمعة» مضاف إليه مجرور.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضاف"
+  },
+  {
+   "id": "AR-SIM-4-4-018",
+   "question": "في «جلستُ تحتَ الشجرة» إعراب «تحت»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "ظرف مكان منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«تحت» ظرف مكان مبهم منصوب، و«الشجرة» مضاف إليه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-4-019",
+   "question": "علامة الظرفية التي تميز الظرف عن غيره:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كونه معرفة"
+    },
+    {
+     "k": "ب",
+     "t": "صحة تقدير «على»"
+    },
+    {
+     "k": "ج",
+     "t": "صحة تقدير «في» قبله"
+    },
+    {
+     "k": "د",
+     "t": "كونه مرفوعاً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "إذا صح تقدير «في» قبله كان ظرفاً، وإلا تغير إعرابه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الضابط العملي"
+  },
+  {
+   "id": "AR-SIM-4-4-020",
+   "question": "ظرف الزمان قد يكون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يكون مضافاً"
+    },
+    {
+     "k": "ب",
+     "t": "مبنياً دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوعاً دائماً"
+    },
+    {
+     "k": "د",
+     "t": "مبهماً كـ«يوماً» أو مختصاً كـ«يوم الجمعة»"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الزمان يكون مبهماً (يوماً، حيناً) ومختصاً (يوم الجمعة)، ويبقى منصوباً على الظرفية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أنواعه"
+  }
+ ],
+ "section": "ext"
+}

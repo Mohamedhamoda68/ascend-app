@@ -1,0 +1,868 @@
+{
+ "lesson": "4-7",
+ "title": "التمييز",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-7-001",
+   "question": "التمييز اسم:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نكرة منصوب يوضح مبهماً قبله"
+    },
+    {
+     "k": "ب",
+     "t": "معرفة مرفوع"
+    },
+    {
+     "k": "ج",
+     "t": "نكرة مجرور"
+    },
+    {
+     "k": "د",
+     "t": "معرفة منصوب يبين الهيئة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يرفع إبهام المميز.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-4-7-002",
+   "question": "المبهم الذي يوضحه التمييز يسمى:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الحال"
+    },
+    {
+     "k": "ب",
+     "t": "المميَّز"
+    },
+    {
+     "k": "ج",
+     "t": "المفعول"
+    },
+    {
+     "k": "د",
+     "t": "المضاف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المميَّز هو المبهم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصطلح"
+  },
+  {
+   "id": "AR-SIM-4-7-003",
+   "question": "أنواع التمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ظاهر ومضمر"
+    },
+    {
+     "k": "ب",
+     "t": "مفرد وجملة"
+    },
+    {
+     "k": "ج",
+     "t": "ملفوظ وملحوظ"
+    },
+    {
+     "k": "د",
+     "t": "متصل ومنفصل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تقسيم الدرس.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأنواع"
+  },
+  {
+   "id": "AR-SIM-4-7-004",
+   "question": "«اشتريتُ كيلو قمحاً»: «قمحاً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ملحوظ"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول مطلق"
+    },
+    {
+     "k": "د",
+     "t": "ملفوظ (وزن)"
+    }
+   ],
+   "answer": "د",
+   "explanation": "كيلو وزن مبهم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ملفوظ"
+  },
+  {
+   "id": "AR-SIM-4-7-005",
+   "question": "«عندي فدانٌ أرضاً»: «أرضاً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مساحة"
+    },
+    {
+     "k": "ب",
+     "t": "وزن"
+    },
+    {
+     "k": "ج",
+     "t": "كيل"
+    },
+    {
+     "k": "د",
+     "t": "عدد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فدان من المساحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المساحة"
+  },
+  {
+   "id": "AR-SIM-4-7-006",
+   "question": "«شربتُ لتراً لبناً»: «لبناً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عدد"
+    },
+    {
+     "k": "ب",
+     "t": "كيل"
+    },
+    {
+     "k": "ج",
+     "t": "مساحة"
+    },
+    {
+     "k": "د",
+     "t": "ملحوظ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اللتر كيل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الكيل"
+  },
+  {
+   "id": "AR-SIM-4-7-007",
+   "question": "«اشتريتُ عشرين كتاباً»: «كتاباً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كيل"
+    },
+    {
+     "k": "ب",
+     "t": "وزن"
+    },
+    {
+     "k": "ج",
+     "t": "عدد"
+    },
+    {
+     "k": "د",
+     "t": "محول عن المبتدأ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تمييز العدد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العدد"
+  },
+  {
+   "id": "AR-SIM-4-7-008",
+   "question": "«طاب النيلُ ماءً»: «ماءً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ملفوظ"
+    },
+    {
+     "k": "ب",
+     "t": "محول عن المبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "محول عن المفعول به"
+    },
+    {
+     "k": "د",
+     "t": "ملحوظ محول عن الفاعل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الأصل: طاب ماءُ النيل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحول عن الفاعل"
+  },
+  {
+   "id": "AR-SIM-4-7-009",
+   "question": "«زيدٌ أكثرُ مالاً»: «مالاً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "محول عن المبتدأ"
+    },
+    {
+     "k": "ب",
+     "t": "محول عن الفاعل"
+    },
+    {
+     "k": "ج",
+     "t": "ملفوظ"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الأصل: مالُ زيدٍ أكثر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحول عن المبتدأ"
+  },
+  {
+   "id": "AR-SIM-4-7-010",
+   "question": "«غرستُ الأرضَ شجراً»: «شجراً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "محول عن الفاعل"
+    },
+    {
+     "k": "ب",
+     "t": "محول عن المفعول به"
+    },
+    {
+     "k": "ج",
+     "t": "محول عن المبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "ملفوظ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الأصل: غرستُ شجرَ الأرض.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحول عن المفعول"
+  },
+  {
+   "id": "AR-SIM-4-7-011",
+   "question": "علامة إعراب التمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الرفع"
+    },
+    {
+     "k": "ب",
+     "t": "الجر"
+    },
+    {
+     "k": "ج",
+     "t": "النصب"
+    },
+    {
+     "k": "د",
+     "t": "الجزم"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "منصوب دائماً (إلا مع جر ثلاث إلى عشر).",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-7-012",
+   "question": "الفرق بين التمييز والحال:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا فرق"
+    },
+    {
+     "k": "ب",
+     "t": "الحال نكرة جامدة"
+    },
+    {
+     "k": "ج",
+     "t": "التمييز معرفة"
+    },
+    {
+     "k": "د",
+     "t": "التمييز يوضح ذاتاً مبهمة والحال يبين هيئة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الحال هيئة، والتمييز ذات.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفرق"
+  },
+  {
+   "id": "AR-SIM-4-7-013",
+   "question": "«جاء الطالبُ راكباً»: «راكباً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حال"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بيّن الهيئة لا الذات.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التفريق"
+  },
+  {
+   "id": "AR-SIM-4-7-014",
+   "question": "يصح دخول «من» على التمييز في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جاء محمد راكباً"
+    },
+    {
+     "k": "ب",
+     "t": "عندي رطلٌ من العسل (عسلاً)"
+    },
+    {
+     "k": "ج",
+     "t": "وصلتُ ضاحكاً"
+    },
+    {
+     "k": "د",
+     "t": "قرأتُ مسرعاً"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التمييز يقبل «من» بخلاف الحال.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "اختبار من"
+  },
+  {
+   "id": "AR-SIM-4-7-015",
+   "question": "التمييز يكون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "معرفة دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "معرفة أحياناً بالعلم"
+    },
+    {
+     "k": "ج",
+     "t": "نكرة دائماً"
+    },
+    {
+     "k": "د",
+     "t": "ضميراً"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "شرط التمييز التنكير.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشرط"
+  },
+  {
+   "id": "AR-SIM-4-7-016",
+   "question": "«اشتريتُ ذراعاً قماشاً»: المميَّز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قماشاً"
+    },
+    {
+     "k": "ب",
+     "t": "اشتريتُ"
+    },
+    {
+     "k": "ج",
+     "t": "التاء"
+    },
+    {
+     "k": "د",
+     "t": "ذراعاً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المبهم هو ذراع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المميز"
+  },
+  {
+   "id": "AR-SIM-4-7-017",
+   "question": "«طابَ محمدٌ نفساً»: «نفساً» تمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ملحوظ محول عن الفاعل"
+    },
+    {
+     "k": "ب",
+     "t": "ملفوظ"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "محول عن المبتدأ"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الأصل: طابتْ نفسُ محمد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحول"
+  },
+  {
+   "id": "AR-SIM-4-7-018",
+   "question": "إعراب «ماءً» في «طاب النيلُ ماءً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حال منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز منصوب وعلامة نصبه الفتحة"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "محول عن الفاعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-4-7-019",
+   "question": "الذي يعين على كشف المحول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حذف الفعل"
+    },
+    {
+     "k": "ب",
+     "t": "تقديم الخبر"
+    },
+    {
+     "k": "ج",
+     "t": "إعادة الجملة بجعل التمييز مضافاً إليه"
+    },
+    {
+     "k": "د",
+     "t": "إضافة أل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "نحو: ماءُ النيل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الطريقة"
+  },
+  {
+   "id": "AR-SIM-4-7-020",
+   "question": "الضابط الجامع للتمييز:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حال منصوب يبين الهيئة"
+    },
+    {
+     "k": "ب",
+     "t": "معرفة منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "اسم مرفوع نكرة"
+    },
+    {
+     "k": "د",
+     "t": "نكرة منصوب يزيل إبهام ذات قبله وهو ملفوظ أو ملحوظ"
+    }
+   ],
+   "answer": "د",
+   "explanation": "اسم نكرة منصوب لرفع الإبهام.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

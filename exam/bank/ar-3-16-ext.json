@@ -1,0 +1,868 @@
+{
+ "lesson": "3-16",
+ "title": "النواسخ (2): إنّ وأخواتها ومواضع كسر همزتها وفتحها",
+ "chapter": 3,
+ "questions": [
+  {
+   "id": "AR-SIM-3-16-001",
+   "question": "تُكسر همزة «إنّ» إذا:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "وقعت في ابتداء الكلام"
+    },
+    {
+     "k": "ب",
+     "t": "وقعت فاعلاً"
+    },
+    {
+     "k": "ج",
+     "t": "وقعت مفعولاً به"
+    },
+    {
+     "k": "د",
+     "t": "سُبكت مع ما بعدها بمصدر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تكسر في الابتداء لأنها لا تؤوَّل بمصدر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "قاعدة الكسر"
+  },
+  {
+   "id": "AR-SIM-3-16-002",
+   "question": "تُفتح همزة «أنّ» إذا:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "وقعت بعد القول"
+    },
+    {
+     "k": "ب",
+     "t": "أمكن تأويلها مع معموليها بمصدر"
+    },
+    {
+     "k": "ج",
+     "t": "وقعت في أول الجملة"
+    },
+    {
+     "k": "د",
+     "t": "وقعت بعد حيث"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفتح حيث يصح المصدر المؤول.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "قاعدة الفتح"
+  },
+  {
+   "id": "AR-SIM-3-16-003",
+   "question": "«قال إنّ العلم نور»: همزة إنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفتوحة لأنها بعد القول"
+    },
+    {
+     "k": "ب",
+     "t": "مفتوحة لأنها فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "مكسورة لأنها بعد القول"
+    },
+    {
+     "k": "د",
+     "t": "مكسورة لأنها فاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "بعد القول (غير الظن) تكسر لأنها حكاية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "بعد القول"
+  },
+  {
+   "id": "AR-SIM-3-16-004",
+   "question": "«يسرني أنك ناجح»: همزة أنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكسورة لأنها في أول الكلام"
+    },
+    {
+     "k": "ب",
+     "t": "مكسورة لأنها بعد القول"
+    },
+    {
+     "k": "ج",
+     "t": "مفتوحة لأنها بعد حيث"
+    },
+    {
+     "k": "د",
+     "t": "مفتوحة لأن المصدر المؤول فاعل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "التقدير: يسرني نجاحك، فالمصدر فاعل فتحت.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفتح"
+  },
+  {
+   "id": "AR-SIM-3-16-005",
+   "question": "«جلستُ حيث إنّ العلماء يجلسون»: كسر الهمزة بسبب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "وقوعها بعد «حيث»"
+    },
+    {
+     "k": "ب",
+     "t": "وقوعها بعد القول"
+    },
+    {
+     "k": "ج",
+     "t": "وقوعها فاعلاً"
+    },
+    {
+     "k": "د",
+     "t": "وقوعها مبتدأً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بعد «حيث» تكسر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "بعد حيث"
+  },
+  {
+   "id": "AR-SIM-3-16-006",
+   "question": "تُكسر همزة «إنّ» في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "موضع الفاعل"
+    },
+    {
+     "k": "ب",
+     "t": "جملة الصلة"
+    },
+    {
+     "k": "ج",
+     "t": "موضع المبتدأ المؤخر"
+    },
+    {
+     "k": "د",
+     "t": "موضع نائب الفاعل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تكسر في صدر الصلة لا في موضع المصدر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مواضع الكسر"
+  },
+  {
+   "id": "AR-SIM-3-16-007",
+   "question": "«أعجبني أنك مجتهد» تقدير الكلام:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أعجبني إنك"
+    },
+    {
+     "k": "ب",
+     "t": "أعجبني قولك"
+    },
+    {
+     "k": "ج",
+     "t": "أعجبني اجتهادُك"
+    },
+    {
+     "k": "د",
+     "t": "أعجبني حيث اجتهادك"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ينحل المصدر المؤول.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التأويل"
+  },
+  {
+   "id": "AR-SIM-3-16-008",
+   "question": "«ظننتُ أنّ الحق منتصر»: همزة أنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكسورة لأنها بعد القول"
+    },
+    {
+     "k": "ب",
+     "t": "مكسورة لأنها ابتداء"
+    },
+    {
+     "k": "ج",
+     "t": "مفتوحة لأنها بعد حيث"
+    },
+    {
+     "k": "د",
+     "t": "مفتوحة لأنها سدّت مسدّ مفعولي ظن"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بعد الظن تفتح لسدّها مسدّ المفعولين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "بعد الظن"
+  },
+  {
+   "id": "AR-SIM-3-16-009",
+   "question": "الجملة الصحيحة في كسر الهمزة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إنّ الصدق منجاة"
+    },
+    {
+     "k": "ب",
+     "t": "أنّ الصدق منجاة في أول الكلام"
+    },
+    {
+     "k": "ج",
+     "t": "يسرني إنّ الصدق منجاة"
+    },
+    {
+     "k": "د",
+     "t": "علمتُ إنّ الصدق منجاة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الابتداء موضع كسر، وبعد علم تفتح.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-3-16-010",
+   "question": "بعد «لولا»: «لولا أنك حاضر» همزة أنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكسورة"
+    },
+    {
+     "k": "ب",
+     "t": "مفتوحة"
+    },
+    {
+     "k": "ج",
+     "t": "تجوز الحالتان"
+    },
+    {
+     "k": "د",
+     "t": "لا تدخل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المصدر مبتدأ بعد لولا فتحت.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "بعد لولا"
+  },
+  {
+   "id": "AR-SIM-3-16-011",
+   "question": "اللام المزحلقة تدخل على:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خبر أنّ المفتوحة"
+    },
+    {
+     "k": "ب",
+     "t": "اسم إنّ مطلقاً"
+    },
+    {
+     "k": "ج",
+     "t": "خبر إنّ المكسورة"
+    },
+    {
+     "k": "د",
+     "t": "خبر كان"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تدخل اللام في خبر إنّ المكسورة فقط.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "اللام المزحلقة"
+  },
+  {
+   "id": "AR-SIM-3-16-012",
+   "question": "«إنّ المجتهدَ لناجحٌ» دلالة اللام:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "النفي"
+    },
+    {
+     "k": "ب",
+     "t": "الاستفهام"
+    },
+    {
+     "k": "ج",
+     "t": "التمني"
+    },
+    {
+     "k": "د",
+     "t": "التوكيد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "اللام تفيد توكيدًا زائدًا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المعنى"
+  },
+  {
+   "id": "AR-SIM-3-16-013",
+   "question": "تفتح همزة «أنّ» بعد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لو"
+    },
+    {
+     "k": "ب",
+     "t": "حيث"
+    },
+    {
+     "k": "ج",
+     "t": "الابتداء"
+    },
+    {
+     "k": "د",
+     "t": "القول"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "بعد لو (لو أنك) تفتح.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "بعد لو"
+  },
+  {
+   "id": "AR-SIM-3-16-014",
+   "question": "«سمعتُ أنك مسافر» همزة أنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكسورة بعد القول"
+    },
+    {
+     "k": "ب",
+     "t": "مفتوحة لأن المصدر في موضع مفعول به"
+    },
+    {
+     "k": "ج",
+     "t": "مكسورة بعد حيث"
+    },
+    {
+     "k": "د",
+     "t": "مكسورة في الابتداء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التقدير: سمعتُ سفرك.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفعول"
+  },
+  {
+   "id": "AR-SIM-3-16-015",
+   "question": "خطأ في ضبط الهمزة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إنّ الله غفور"
+    },
+    {
+     "k": "ب",
+     "t": "علمتُ أنّ الله غفور"
+    },
+    {
+     "k": "ج",
+     "t": "«أنّ الله غفور» في أول الكلام"
+    },
+    {
+     "k": "د",
+     "t": "قال إنّ الله غفور"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "أول الكلام يوجب الكسر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-3-16-016",
+   "question": "تكسر همزة «إنّ» بعد «ألا» الاستفتاحية: «ألا إنّ الله غفور» لأن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المصدر فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "المصدر مفعول"
+    },
+    {
+     "k": "ج",
+     "t": "المصدر مبتدأ بعد لولا"
+    },
+    {
+     "k": "د",
+     "t": "الكلام بعدها جملة مستأنفة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بعد «ألا» يبدأ كلام جديد فلا تأويل بمصدر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "بعد ألا"
+  },
+  {
+   "id": "AR-SIM-3-16-017",
+   "question": "«قولي إنّ الصبر جميل» همزة إنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكسورة لأنها بعد قول (خبر عن قول)"
+    },
+    {
+     "k": "ب",
+     "t": "مفتوحة"
+    },
+    {
+     "k": "ج",
+     "t": "يجوز الأمران بلا فرق"
+    },
+    {
+     "k": "د",
+     "t": "لا موضع لها"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "خبر عن قول ومحكي فتكسر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حكاية القول"
+  },
+  {
+   "id": "AR-SIM-3-16-018",
+   "question": "«أخبرتُك أنني قادم» همزة أنّ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مكسورة لأنها صلة"
+    },
+    {
+     "k": "ب",
+     "t": "مفتوحة (مصدر مؤول مفعول)"
+    },
+    {
+     "k": "ج",
+     "t": "مكسورة لأنها أول"
+    },
+    {
+     "k": "د",
+     "t": "لا يجوز مصدر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التقدير: أخبرتك قدومي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفعول الثاني"
+  },
+  {
+   "id": "AR-SIM-3-16-019",
+   "question": "الضابط في فتح الهمزة وكسرها:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتح دائمًا"
+    },
+    {
+     "k": "ب",
+     "t": "الكسر دائمًا"
+    },
+    {
+     "k": "ج",
+     "t": "إن صح المصدر فتحت وإلا كسرت"
+    },
+    {
+     "k": "د",
+     "t": "حسب طول الجملة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مفتاح الباب: تأويل المصدر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  },
+  {
+   "id": "AR-SIM-3-16-020",
+   "question": "«يعجبني أنك صادق» لو غيّرنا إلى «يعجبني إنك صادق»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "صحيح"
+    },
+    {
+     "k": "ب",
+     "t": "صحيح لأنه ابتداء"
+    },
+    {
+     "k": "ج",
+     "t": "صحيح بعد القول"
+    },
+    {
+     "k": "د",
+     "t": "خطأ لأن الموضع موضع مصدر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "موضع الفاعل يوجب الفتح.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحكم"
+  }
+ ],
+ "section": "ext"
+}

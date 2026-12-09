@@ -1,0 +1,868 @@
+{
+ "lesson": "5-6",
+ "title": "أسلوب الشرط وأدواته",
+ "chapter": 5,
+ "questions": [
+  {
+   "id": "AR-SIM-5-6-001",
+   "question": "أسلوب الشرط يتكون من:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أداة شرط وفعل الشرط وجواب الشرط"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل ومفعول"
+    },
+    {
+     "k": "ج",
+     "t": "مبتدأ وخبر"
+    },
+    {
+     "k": "د",
+     "t": "نعت ومنعوت"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ثلاثة أركان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأركان"
+  },
+  {
+   "id": "AR-SIM-5-6-002",
+   "question": "«إنْ تذاكرْ تنجحْ»: «إنْ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف نفي"
+    },
+    {
+     "k": "ب",
+     "t": "أداة شرط جازمة"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر"
+    },
+    {
+     "k": "د",
+     "t": "حرف عطف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تجزم فعلين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأداة"
+  },
+  {
+   "id": "AR-SIM-5-6-003",
+   "question": "«إنْ تذاكرْ تنجحْ»: «تذاكرْ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جواب الشرط"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "فعل الشرط مجزوم"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأول.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفعل"
+  },
+  {
+   "id": "AR-SIM-5-6-004",
+   "question": "«إنْ تذاكرْ تنجحْ»: «تنجحْ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل الشرط"
+    },
+    {
+     "k": "ب",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "جواب الشرط مجزوم"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الثاني.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجواب"
+  },
+  {
+   "id": "AR-SIM-5-6-005",
+   "question": "أدوات الشرط الجازمة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إن ومن وما ومهما ومتى"
+    },
+    {
+     "k": "ب",
+     "t": "لو ولولا"
+    },
+    {
+     "k": "ج",
+     "t": "كي وأن"
+    },
+    {
+     "k": "د",
+     "t": "هل وما"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "أشهرها.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأدوات"
+  },
+  {
+   "id": "AR-SIM-5-6-006",
+   "question": "الأدوات الحرفية من أدوات الشرط الجازمة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "من وما"
+    },
+    {
+     "k": "ب",
+     "t": "إن وإذما"
+    },
+    {
+     "k": "ج",
+     "t": "متى وأين"
+    },
+    {
+     "k": "د",
+     "t": "أي وكيفما"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "والباقي أسماء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحرفية"
+  },
+  {
+   "id": "AR-SIM-5-6-007",
+   "question": "«مَن يجتهدْ ينجحْ»: «مَن»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف شرط"
+    },
+    {
+     "k": "ب",
+     "t": "حرف جر"
+    },
+    {
+     "k": "ج",
+     "t": "اسم شرط جازم مبني في محل رفع مبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "للعاقل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من"
+  },
+  {
+   "id": "AR-SIM-5-6-008",
+   "question": "«ما تفعلْ من خيرٍ تجدْه»: «ما»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "للعاقل"
+    },
+    {
+     "k": "ب",
+     "t": "للزمان"
+    },
+    {
+     "k": "ج",
+     "t": "للمكان"
+    },
+    {
+     "k": "د",
+     "t": "اسم شرط لغير العاقل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تفيد ما لا يعقل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "ما"
+  },
+  {
+   "id": "AR-SIM-5-6-009",
+   "question": "«متى تحضرْ أحضرْ»: «متى»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم شرط للزمان"
+    },
+    {
+     "k": "ب",
+     "t": "للمكان"
+    },
+    {
+     "k": "ج",
+     "t": "للعاقل"
+    },
+    {
+     "k": "د",
+     "t": "حرف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ظرف زمان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "متى"
+  },
+  {
+   "id": "AR-SIM-5-6-010",
+   "question": "«أينما تذهبْ أذهبْ»: «أينما»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "للزمان"
+    },
+    {
+     "k": "ب",
+     "t": "اسم شرط للمكان"
+    },
+    {
+     "k": "ج",
+     "t": "للعاقل"
+    },
+    {
+     "k": "د",
+     "t": "حرف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ظرف مكان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "أين"
+  },
+  {
+   "id": "AR-SIM-5-6-011",
+   "question": "«مهما تفعلْ تجدْ»: «مهما»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف شرط"
+    },
+    {
+     "k": "ب",
+     "t": "للزمان"
+    },
+    {
+     "k": "ج",
+     "t": "اسم شرط لغير العاقل"
+    },
+    {
+     "k": "د",
+     "t": "للمكان"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "اسم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مهما"
+  },
+  {
+   "id": "AR-SIM-5-6-012",
+   "question": "إذا كان فعل الشرط مضارعاً بعد أداة جازمة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ينصب"
+    },
+    {
+     "k": "ب",
+     "t": "يرفع"
+    },
+    {
+     "k": "ج",
+     "t": "يبنى على الفتح"
+    },
+    {
+     "k": "د",
+     "t": "يجزم"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ويجزم الجواب أيضاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-6-013",
+   "question": "«إنْ جئتَ أكرمتُك»: «جئتَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل ماضٍ مبني في محل جزم"
+    },
+    {
+     "k": "ب",
+     "t": "مضارع مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "منصوب"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مبني لا يظهر عليه الجزم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحل"
+  },
+  {
+   "id": "AR-SIM-5-6-014",
+   "question": "«إنْ تجتهدوا تنجحوا»: علامة جزم الفعلين:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "السكون"
+    },
+    {
+     "k": "ب",
+     "t": "حذف النون"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "الضمة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "خمسة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجزم"
+  },
+  {
+   "id": "AR-SIM-5-6-015",
+   "question": "«إنْ لم تجتهدْ تندمْ»: «لم تجتهدْ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جواب الشرط"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "فعل الشرط مجزوم بلم"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«لم» تجزم أيضاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الجمع"
+  },
+  {
+   "id": "AR-SIM-5-6-016",
+   "question": "«إذا» الشرطية:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جازمة دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "للمكان"
+    },
+    {
+     "k": "ج",
+     "t": "حرف جر"
+    },
+    {
+     "k": "د",
+     "t": "غير جازمة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "«إذا جاء الصيفُ سافرنا».",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إذا"
+  },
+  {
+   "id": "AR-SIM-5-6-017",
+   "question": "«لو» الشرطية:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "غير جازمة"
+    },
+    {
+     "k": "ب",
+     "t": "جازمة"
+    },
+    {
+     "k": "ج",
+     "t": "للمكان"
+    },
+    {
+     "k": "د",
+     "t": "حرف نصب"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تفيد امتناع الجواب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لو"
+  },
+  {
+   "id": "AR-SIM-5-6-018",
+   "question": "محل جملة الشرط من الإعراب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "في محل رفع"
+    },
+    {
+     "k": "ب",
+     "t": "لا محل لها"
+    },
+    {
+     "k": "ج",
+     "t": "في محل نصب"
+    },
+    {
+     "k": "د",
+     "t": "في محل جر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الابتدائية أو الاستئنافية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحل"
+  },
+  {
+   "id": "AR-SIM-5-6-019",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إنْ تذاكرْ تنجحْ"
+    },
+    {
+     "k": "ب",
+     "t": "إنْ ذاكرتَ نجحتَ"
+    },
+    {
+     "k": "ج",
+     "t": "إنْ تذاكرُ تنجحُ"
+    },
+    {
+     "k": "د",
+     "t": "من يجتهدْ ينجحْ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "جزم بإن.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-5-6-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أداة بلا جواب"
+    },
+    {
+     "k": "ب",
+     "t": "فعل واحد فقط"
+    },
+    {
+     "k": "ج",
+     "t": "كلها أسماء"
+    },
+    {
+     "k": "د",
+     "t": "أداة جازمة ثم فعلا الشرط والجواب مجزومان"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ثلاثة أركان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

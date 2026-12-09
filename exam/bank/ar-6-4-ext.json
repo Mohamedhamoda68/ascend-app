@@ -1,0 +1,868 @@
+{
+ "lesson": "6-4",
+ "title": "أنواع «ما» و«مَن» و«لا» و«لم»",
+ "chapter": 6,
+ "questions": [
+  {
+   "id": "AR-SIM-6-4-001",
+   "question": "«ما» الاستفهامية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما اسمك؟"
+    },
+    {
+     "k": "ب",
+     "t": "ما حضر أحد"
+    },
+    {
+     "k": "ج",
+     "t": "ما أجمل السماء"
+    },
+    {
+     "k": "د",
+     "t": "لا تكتب ما كتبتُ"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "اسم استفهام.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاستفهامية"
+  },
+  {
+   "id": "AR-SIM-6-4-002",
+   "question": "«ما» النافية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما اسمك؟"
+    },
+    {
+     "k": "ب",
+     "t": "ما حضر أحد"
+    },
+    {
+     "k": "ج",
+     "t": "ما أجمل السماء"
+    },
+    {
+     "k": "د",
+     "t": "ما شئتَ فافعلْ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "حرف نفي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النافية"
+  },
+  {
+   "id": "AR-SIM-6-4-003",
+   "question": "«ما» التعجبية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما اسمك؟"
+    },
+    {
+     "k": "ب",
+     "t": "ما حضر زيد"
+    },
+    {
+     "k": "ج",
+     "t": "ما أجملَ الربيعَ"
+    },
+    {
+     "k": "د",
+     "t": "ما تفعلْ أفعلْ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "نكرة تامة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعجبية"
+  },
+  {
+   "id": "AR-SIM-6-4-004",
+   "question": "«ما» الموصولة مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما قلتَ شيئاً"
+    },
+    {
+     "k": "ب",
+     "t": "ما أحسنَ الصدقَ"
+    },
+    {
+     "k": "ج",
+     "t": "ما اسمك"
+    },
+    {
+     "k": "د",
+     "t": "أعجبني ما قلتَ"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بمعنى الذي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الموصولة"
+  },
+  {
+   "id": "AR-SIM-6-4-005",
+   "question": "«ما» الشرطية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما تفعلْ من خيرٍ تجدْه"
+    },
+    {
+     "k": "ب",
+     "t": "ما قلتُ ذلك"
+    },
+    {
+     "k": "ج",
+     "t": "ما أحسنَ هذا"
+    },
+    {
+     "k": "د",
+     "t": "ما اسمُك"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تجزم فعلين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشرطية"
+  },
+  {
+   "id": "AR-SIM-6-4-006",
+   "question": "«مَن» الاستفهامية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مَن يجتهدْ ينجحْ"
+    },
+    {
+     "k": "ب",
+     "t": "مَن فعل هذا؟"
+    },
+    {
+     "k": "ج",
+     "t": "حضر مَن يعرفُك"
+    },
+    {
+     "k": "د",
+     "t": "ما مَن جاء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اسم استفهام للعاقل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من"
+  },
+  {
+   "id": "AR-SIM-6-4-007",
+   "question": "«مَن» الشرطية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مَن فعل هذا؟"
+    },
+    {
+     "k": "ب",
+     "t": "أكرمتُ مَن حضر"
+    },
+    {
+     "k": "ج",
+     "t": "مَن يجتهدْ ينجحْ"
+    },
+    {
+     "k": "د",
+     "t": "لا أعرف مَن"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تجزم فعلين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من"
+  },
+  {
+   "id": "AR-SIM-6-4-008",
+   "question": "«مَن» الموصولة مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مَن يجتهدْ ينجحْ"
+    },
+    {
+     "k": "ب",
+     "t": "مَن أنت؟"
+    },
+    {
+     "k": "ج",
+     "t": "مَن ذا"
+    },
+    {
+     "k": "د",
+     "t": "أكرمتُ مَن حضر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "بمعنى الذي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من"
+  },
+  {
+   "id": "AR-SIM-6-4-009",
+   "question": "«لا» النافية للمضارع مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يكتبُ الطالبُ"
+    },
+    {
+     "k": "ب",
+     "t": "لا تكتبْ"
+    },
+    {
+     "k": "ج",
+     "t": "لا رجلَ في الدار"
+    },
+    {
+     "k": "د",
+     "t": "لا ناصحَ لك"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لا تجزم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لا"
+  },
+  {
+   "id": "AR-SIM-6-4-010",
+   "question": "«لا» الناهية مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يهملُ الطالبُ"
+    },
+    {
+     "k": "ب",
+     "t": "لا تهملْ واجبَك"
+    },
+    {
+     "k": "ج",
+     "t": "لا رجلَ في الدار"
+    },
+    {
+     "k": "د",
+     "t": "لا ريبَ فيه"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تجزم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لا"
+  },
+  {
+   "id": "AR-SIM-6-4-011",
+   "question": "«لا» النافية للجنس مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا تهملْ"
+    },
+    {
+     "k": "ب",
+     "t": "لا يكتبُ"
+    },
+    {
+     "k": "ج",
+     "t": "لا رجلَ في الدار"
+    },
+    {
+     "k": "د",
+     "t": "لا تسرعْ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تنفي الجنس كله.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لا"
+  },
+  {
+   "id": "AR-SIM-6-4-012",
+   "question": "«لم» تجزم:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الماضي"
+    },
+    {
+     "k": "ب",
+     "t": "الاسم"
+    },
+    {
+     "k": "ج",
+     "t": "الحرف"
+    },
+    {
+     "k": "د",
+     "t": "المضارع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "وتقلبه ماضياً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لم"
+  },
+  {
+   "id": "AR-SIM-6-4-013",
+   "question": "«لم» تفيد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نفي المضارع وقلبه للمضي"
+    },
+    {
+     "k": "ب",
+     "t": "نفي الماضي فقط"
+    },
+    {
+     "k": "ج",
+     "t": "نصب"
+    },
+    {
+     "k": "د",
+     "t": "الاستفهام"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لم يحضرْ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لم"
+  },
+  {
+   "id": "AR-SIM-6-4-014",
+   "question": "«لم» وفعلها:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "مجزوم"
+    },
+    {
+     "k": "ج",
+     "t": "مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "مبني"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "جزم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-6-4-015",
+   "question": "«لما» تنفي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "بلا توقع"
+    },
+    {
+     "k": "ب",
+     "t": "الماضي فقط"
+    },
+    {
+     "k": "ج",
+     "t": "مع توقع الحصول"
+    },
+    {
+     "k": "د",
+     "t": "المستقبل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لما يحضرْ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لما"
+  },
+  {
+   "id": "AR-SIM-6-4-016",
+   "question": "«لا» في «لا ريبَ فيه»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ناهية"
+    },
+    {
+     "k": "ب",
+     "t": "زائدة"
+    },
+    {
+     "k": "ج",
+     "t": "عاطفة"
+    },
+    {
+     "k": "د",
+     "t": "نافية للجنس"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تنصب الاسم وترفع الخبر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "لا"
+  },
+  {
+   "id": "AR-SIM-6-4-017",
+   "question": "عمل «لا» النافية للجنس:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تنصب الاسم وترفع الخبر"
+    },
+    {
+     "k": "ب",
+     "t": "ترفع الاسم وتنصب الخبر"
+    },
+    {
+     "k": "ج",
+     "t": "تجزم"
+    },
+    {
+     "k": "د",
+     "t": "تجر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مثل إنّ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "عملها"
+  },
+  {
+   "id": "AR-SIM-6-4-018",
+   "question": "«ما» في «ما أجملَ السماءَ!»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نافية"
+    },
+    {
+     "k": "ب",
+     "t": "نكرة تامة بمعنى شيء عظيم"
+    },
+    {
+     "k": "ج",
+     "t": "استفهامية"
+    },
+    {
+     "k": "د",
+     "t": "موصولة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "التعجب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعجب"
+  },
+  {
+   "id": "AR-SIM-6-4-019",
+   "question": "«ما» الحجازية تعمل عمل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كان"
+    },
+    {
+     "k": "ب",
+     "t": "إنّ"
+    },
+    {
+     "k": "ج",
+     "t": "ليس"
+    },
+    {
+     "k": "د",
+     "t": "ظنّ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ما محمدٌ كاتباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحجازية"
+  },
+  {
+   "id": "AR-SIM-6-4-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كلها نافية دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "كلها حروف"
+    },
+    {
+     "k": "ج",
+     "t": "كلها أسماء"
+    },
+    {
+     "k": "د",
+     "t": "يعرف نوع «ما» و«مَن» و«لا» من معناها في الجملة وعملها"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تحتاج تأمل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

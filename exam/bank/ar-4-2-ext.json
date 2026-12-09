@@ -1,0 +1,868 @@
+{
+ "lesson": "4-2",
+ "title": "المفعول المطلق وما ينوب عنه",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-2-001",
+   "question": "المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مصدر منصوب مأخوذ من لفظ الفعل"
+    },
+    {
+     "k": "ب",
+     "t": "اسم فاعل منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "اسم مفعول منصوب"
+    },
+    {
+     "k": "د",
+     "t": "حال منصوبة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مصدر منصوب من لفظ الفعل، يذكر لتوكيده أو بيان نوعه أو عدده: ضربت ضرباً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحد"
+  },
+  {
+   "id": "AR-SIM-4-2-002",
+   "question": "شرط تسميته مفعولاً مطلقاً:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن يكون اسم فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "أن يكون مصدراً من لفظ الفعل أو مرادفه منصوباً بعد فعله"
+    },
+    {
+     "k": "ج",
+     "t": "أن يكون مجروراً"
+    },
+    {
+     "k": "د",
+     "t": "أن يتقدم على فعله"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ثلاثة شروط: مصدر من لفظ الفعل أو مرادفه، منصوب، مذكور بعد فعله.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشروط"
+  },
+  {
+   "id": "AR-SIM-4-2-003",
+   "question": "في «ضربتُ ضرباً» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبين للنوع"
+    },
+    {
+     "k": "ب",
+     "t": "مبين للعدد"
+    },
+    {
+     "k": "ج",
+     "t": "مؤكد"
+    },
+    {
+     "k": "د",
+     "t": "نائب عن المفعول"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "جاء لتوكيد فعله من غير بيان نوع ولا عدد، فهو مؤكد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المؤكد"
+  },
+  {
+   "id": "AR-SIM-4-2-004",
+   "question": "في «سرتُ سيرَ الواثق» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مؤكد"
+    },
+    {
+     "k": "ب",
+     "t": "نائب عن المفعول"
+    },
+    {
+     "k": "ج",
+     "t": "مبين للعدد"
+    },
+    {
+     "k": "د",
+     "t": "مبين للنوع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المصدر مضاف، والإضافة علامة بيان النوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المبين للنوع"
+  },
+  {
+   "id": "AR-SIM-4-2-005",
+   "question": "علامتا المفعول المطلق المبين للنوع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن يكون موصوفاً أو مضافاً"
+    },
+    {
+     "k": "ب",
+     "t": "التنوين والجر"
+    },
+    {
+     "k": "ج",
+     "t": "أن يكون مرفوعاً"
+    },
+    {
+     "k": "د",
+     "t": "أن يكون جمعاً"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الوصف والإضافة هما العلامتان الظاهرتان على بيان النوع: صبراً جميلاً، دفاع الأسود.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العلامتان"
+  },
+  {
+   "id": "AR-SIM-4-2-006",
+   "question": "في «صبرتُ صبراً جميلاً» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مؤكد"
+    },
+    {
+     "k": "ب",
+     "t": "مبين للنوع"
+    },
+    {
+     "k": "ج",
+     "t": "مبين للعدد"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المصدر موصوف بـ«جميلاً»، فهو مبين للنوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق الوصف"
+  },
+  {
+   "id": "AR-SIM-4-2-007",
+   "question": "في «فرحتُ فرحاً» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبين للعدد"
+    },
+    {
+     "k": "ب",
+     "t": "مبين للنوع"
+    },
+    {
+     "k": "ج",
+     "t": "مؤكد"
+    },
+    {
+     "k": "د",
+     "t": "تمييز"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لم يوصف ولم يضف ولم يدل على عدد، فهو مؤكد لفعله.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق"
+  },
+  {
+   "id": "AR-SIM-4-2-008",
+   "question": "في «أكرمتُ المجتهدَ إكراماً» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبين للنوع"
+    },
+    {
+     "k": "ب",
+     "t": "مبين للعدد"
+    },
+    {
+     "k": "ج",
+     "t": "نائب عن المفعول"
+    },
+    {
+     "k": "د",
+     "t": "مؤكد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "جاء توكيداً للفعل، والمعنى واحد قبل ذكره وبعده.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق"
+  },
+  {
+   "id": "AR-SIM-4-2-009",
+   "question": "في «وكلم اللهُ موسى تكليماً» الغرض من المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "توكيد عظم الفعل"
+    },
+    {
+     "k": "ب",
+     "t": "بيان العدد"
+    },
+    {
+     "k": "ج",
+     "t": "بيان النوع"
+    },
+    {
+     "k": "د",
+     "t": "النفي"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«تكليماً» مفعول مطلق مؤكد لعظم الفعل وتوكيده.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشاهد القرآني"
+  },
+  {
+   "id": "AR-SIM-4-2-010",
+   "question": "المفعول المطلق يكون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "مصدراً"
+    },
+    {
+     "k": "ج",
+     "t": "اسم مفعول"
+    },
+    {
+     "k": "د",
+     "t": "صفة مشبهة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المفعول المطلق مصدر لا اسم فاعل ولا اسم مفعول ولا حال ولا تمييز.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الحد"
+  },
+  {
+   "id": "AR-SIM-4-2-011",
+   "question": "المفعول المطلق المبين للعدد يدل على:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "صفة الفعل"
+    },
+    {
+     "k": "ب",
+     "t": "توكيد الفعل"
+    },
+    {
+     "k": "ج",
+     "t": "عدد مرات الفعل"
+    },
+    {
+     "k": "د",
+     "t": "زمن الفعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "يدل على عدد: ضربته ضربتين، ودقت الساعة دقتين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المبين للعدد"
+  },
+  {
+   "id": "AR-SIM-4-2-012",
+   "question": "في «ضربتُه ضربتين» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مؤكد"
+    },
+    {
+     "k": "ب",
+     "t": "نائب عن المفعول"
+    },
+    {
+     "k": "ج",
+     "t": "مبين للنوع"
+    },
+    {
+     "k": "د",
+     "t": "مبين للعدد"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المصدر دل على عدد الضربات، فهو مبين للعدد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق العدد"
+  },
+  {
+   "id": "AR-SIM-4-2-013",
+   "question": "في «جلستُ القرفصاءَ» إعراب «القرفصاء»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نائب عن المفعول المطلق"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "تمييز"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«القرفصاء» اسم يدل على هيئة الجلوس، فهو نائب عن المفعول المطلق منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النائب"
+  },
+  {
+   "id": "AR-SIM-4-2-014",
+   "question": "من النائب عن المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفاعل"
+    },
+    {
+     "k": "ب",
+     "t": "ما يدل على نوع الفعل أو عدده كالمرة والصفة"
+    },
+    {
+     "k": "ج",
+     "t": "الخبر"
+    },
+    {
+     "k": "د",
+     "t": "المبتدأ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ينوب عن المفعول المطلق ما يدل على نوعه أو عدده: ضربته سوطاً، وأحببتك كثيراً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النيابة"
+  },
+  {
+   "id": "AR-SIM-4-2-015",
+   "question": "في «أحببتُك كثيراً» إعراب «كثيراً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "نائب عن المفعول المطلق منصوب"
+    },
+    {
+     "k": "د",
+     "t": "نعت"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«كثيراً» صفة تدل على مقدار الفعل، فهي نائبة عن المفعول المطلق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النيابة بالصفة"
+  },
+  {
+   "id": "AR-SIM-4-2-016",
+   "question": "في «سرتُ سيراً حسناً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مؤكد"
+    },
+    {
+     "k": "ب",
+     "t": "نائب عن المفعول"
+    },
+    {
+     "k": "ج",
+     "t": "مبين للعدد"
+    },
+    {
+     "k": "د",
+     "t": "مبين للنوع لوصفه"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المصدر موصوف بـ«حسناً»، فهو مبين للنوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تطبيق"
+  },
+  {
+   "id": "AR-SIM-4-2-017",
+   "question": "المفعول المطلق المؤكد:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يوصف ولا يضاف ولا يدل على عدد"
+    },
+    {
+     "k": "ب",
+     "t": "يضاف دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "يوصف دائماً"
+    },
+    {
+     "k": "د",
+     "t": "يدل على العدد"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المؤكد مجرد من الوصف والإضافة والدلالة على العدد، غايته التوكيد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الضابط"
+  },
+  {
+   "id": "AR-SIM-4-2-018",
+   "question": "في «ندافع عن حريتنا دفاعَ الأسود» نوع المفعول المطلق:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مؤكد"
+    },
+    {
+     "k": "ب",
+     "t": "مبين للنوع"
+    },
+    {
+     "k": "ج",
+     "t": "نائب"
+    },
+    {
+     "k": "د",
+     "t": "مبين للعدد"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المصدر مضاف إلى «الأسود»، والإضافة تدل على هيئة الفعل ونوعه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإضافة"
+  },
+  {
+   "id": "AR-SIM-4-2-019",
+   "question": "إذا قلتَ «ضربتُه سوطاً» فـ«سوطاً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز"
+    },
+    {
+     "k": "ج",
+     "t": "نائب عن المفعول المطلق"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«سوطاً» اسم يدل على آلة الفعل في موضع المفعول المطلق، فهو نائب عنه منصوب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النيابة"
+  },
+  {
+   "id": "AR-SIM-4-2-020",
+   "question": "الخطأ الشائع في إعراب «ضرباً» في «ضربته ضرباً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "إعرابه مفعولاً مطلقاً"
+    },
+    {
+     "k": "ب",
+     "t": "إعرابه منصوباً"
+    },
+    {
+     "k": "ج",
+     "t": "إعرابه مصدراً"
+    },
+    {
+     "k": "د",
+     "t": "إعرابه حالاً أو تمييزاً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "«ضرباً» مصدر منصوب مفعول مطلق، وليس حالاً ولا تمييزاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الامتحان"
+  }
+ ],
+ "section": "ext"
+}

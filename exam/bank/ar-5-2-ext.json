@@ -1,0 +1,868 @@
+{
+ "lesson": "5-2",
+ "title": "بناء الماضي والمضارع والأمر",
+ "chapter": 5,
+ "questions": [
+  {
+   "id": "AR-SIM-5-2-001",
+   "question": "إعراب «ذهبَ» في «ذهبَ الطالبُ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل ماضٍ مبني على الفتح"
+    },
+    {
+     "k": "ب",
+     "t": "فعل مضارع"
+    },
+    {
+     "k": "ج",
+     "t": "فعل أمر"
+    },
+    {
+     "k": "د",
+     "t": "فعل ماضٍ مبني على الضم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لا يتصل به شيء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الماضي"
+  },
+  {
+   "id": "AR-SIM-5-2-002",
+   "question": "«ذهبتْ» الفتاةُ: الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على السكون"
+    },
+    {
+     "k": "ب",
+     "t": "ماضٍ مبني على الفتح والتاء للتأنيث"
+    },
+    {
+     "k": "ج",
+     "t": "مضارع"
+    },
+    {
+     "k": "د",
+     "t": "أمر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تاء التأنيث الساكنة لا تغير بناءه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تاء التأنيث"
+  },
+  {
+   "id": "AR-SIM-5-2-003",
+   "question": "«ذهبتِ» (للمخاطبة): الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على الفتح"
+    },
+    {
+     "k": "ب",
+     "t": "معرب"
+    },
+    {
+     "k": "ج",
+     "t": "ماضٍ مبني على السكون والتاء فاعل"
+    },
+    {
+     "k": "د",
+     "t": "مضارع"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تاء الفاعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تاء الفاعل"
+  },
+  {
+   "id": "AR-SIM-5-2-004",
+   "question": "«ذهبوا» إعراب الواو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف عطف"
+    },
+    {
+     "k": "ب",
+     "t": "حرف جر"
+    },
+    {
+     "k": "ج",
+     "t": "حرف نفي"
+    },
+    {
+     "k": "د",
+     "t": "ضمير متصل في محل رفع فاعل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "واو الجماعة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الواو"
+  },
+  {
+   "id": "AR-SIM-5-2-005",
+   "question": "«ذهبا» الألف:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضمير متصل في محل رفع فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "حرف عطف"
+    },
+    {
+     "k": "ج",
+     "t": "تنوين"
+    },
+    {
+     "k": "د",
+     "t": "علامة تأنيث"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ألف الاثنين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الألف"
+  },
+  {
+   "id": "AR-SIM-5-2-006",
+   "question": "المضارع «يُكرمَنَّ» المتصل بنون التوكيد المباشرة يكون:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبنياً على السكون"
+    },
+    {
+     "k": "ب",
+     "t": "مبنياً على الفتح"
+    },
+    {
+     "k": "ج",
+     "t": "معرباً"
+    },
+    {
+     "k": "د",
+     "t": "مبنياً على الضم"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المضارع المؤكد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التوكيد"
+  },
+  {
+   "id": "AR-SIM-5-2-007",
+   "question": "«لتَكتُبَنَّ»: الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضارع معرب"
+    },
+    {
+     "k": "ب",
+     "t": "ماضٍ"
+    },
+    {
+     "k": "ج",
+     "t": "مضارع مبني على الفتح لاتصاله بنون التوكيد"
+    },
+    {
+     "k": "د",
+     "t": "أمر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "نون التوكيد المباشرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التوكيد"
+  },
+  {
+   "id": "AR-SIM-5-2-008",
+   "question": "«النساءُ يكتبنَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضارع معرب"
+    },
+    {
+     "k": "ب",
+     "t": "ماضٍ مبني"
+    },
+    {
+     "k": "ج",
+     "t": "أمر"
+    },
+    {
+     "k": "د",
+     "t": "مضارع مبني على السكون لاتصاله بنون النسوة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "نون النسوة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النسوة"
+  },
+  {
+   "id": "AR-SIM-5-2-009",
+   "question": "«الطلابُ يكتبونَ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضارع معرب مرفوع بثبوت النون"
+    },
+    {
+     "k": "ب",
+     "t": "مبني على السكون"
+    },
+    {
+     "k": "ج",
+     "t": "مبني على الفتح"
+    },
+    {
+     "k": "د",
+     "t": "ماضٍ"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "من الأفعال الخمسة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضارع المعرب"
+  },
+  {
+   "id": "AR-SIM-5-2-010",
+   "question": "«اقرأْ» إعرابه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضارع مجزوم"
+    },
+    {
+     "k": "ب",
+     "t": "فعل أمر مبني على السكون"
+    },
+    {
+     "k": "ج",
+     "t": "ماضٍ"
+    },
+    {
+     "k": "د",
+     "t": "مضارع معرب"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "صحيح الآخر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأمر"
+  },
+  {
+   "id": "AR-SIM-5-2-011",
+   "question": "«اقرأي»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على السكون"
+    },
+    {
+     "k": "ب",
+     "t": "مبني على الفتح"
+    },
+    {
+     "k": "ج",
+     "t": "فعل أمر مبني على حذف النون"
+    },
+    {
+     "k": "د",
+     "t": "مبني على الكسر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المخاطبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأمر"
+  },
+  {
+   "id": "AR-SIM-5-2-012",
+   "question": "«اسعَ» (من سعى):",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على السكون"
+    },
+    {
+     "k": "ب",
+     "t": "حذف النون"
+    },
+    {
+     "k": "ج",
+     "t": "الفتح"
+    },
+    {
+     "k": "د",
+     "t": "فعل أمر مبني على حذف حرف العلة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "معتل الآخر بالألف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأمر"
+  },
+  {
+   "id": "AR-SIM-5-2-013",
+   "question": "«قُلْ» (من قال):",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل أمر مبني على السكون"
+    },
+    {
+     "k": "ب",
+     "t": "حذف حرف العلة"
+    },
+    {
+     "k": "ج",
+     "t": "حذف النون"
+    },
+    {
+     "k": "د",
+     "t": "الفتح"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "حذف العين لالتقاء الساكنين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأجوف"
+  },
+  {
+   "id": "AR-SIM-5-2-014",
+   "question": "«لا تكتبْ» الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل أمر"
+    },
+    {
+     "k": "ب",
+     "t": "مضارع مجزوم بلا الناهية"
+    },
+    {
+     "k": "ج",
+     "t": "ماضٍ"
+    },
+    {
+     "k": "د",
+     "t": "مبني على الفتح"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "معرب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النهي"
+  },
+  {
+   "id": "AR-SIM-5-2-015",
+   "question": "«سيذهبُ» الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني"
+    },
+    {
+     "k": "ب",
+     "t": "ماضٍ"
+    },
+    {
+     "k": "ج",
+     "t": "مضارع معرب مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "أمر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "السين حرف استقبال.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاستقبال"
+  },
+  {
+   "id": "AR-SIM-5-2-016",
+   "question": "إذا اتصلت بالماضي «نا الفاعلين»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يبنى على الفتح"
+    },
+    {
+     "k": "ب",
+     "t": "يبنى على الضم"
+    },
+    {
+     "k": "ج",
+     "t": "يعرب"
+    },
+    {
+     "k": "د",
+     "t": "يبنى على السكون"
+    }
+   ],
+   "answer": "د",
+   "explanation": "كتبنا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "نا"
+  },
+  {
+   "id": "AR-SIM-5-2-017",
+   "question": "الماضي المعتل الآخر مثل «سعى» يبنى على:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فتح مقدر"
+    },
+    {
+     "k": "ب",
+     "t": "السكون"
+    },
+    {
+     "k": "ج",
+     "t": "الضم"
+    },
+    {
+     "k": "د",
+     "t": "الكسر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "التعذر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المقدر"
+  },
+  {
+   "id": "AR-SIM-5-2-018",
+   "question": "«رمى» الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبني على الضم"
+    },
+    {
+     "k": "ب",
+     "t": "ماضٍ مبني على فتح مقدر منع من ظهوره التعذر"
+    },
+    {
+     "k": "ج",
+     "t": "مضارع"
+    },
+    {
+     "k": "د",
+     "t": "أمر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المقدر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المقدر"
+  },
+  {
+   "id": "AR-SIM-5-2-019",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كتبوا مبني على الضم"
+    },
+    {
+     "k": "ب",
+     "t": "كتبتُ مبني على السكون"
+    },
+    {
+     "k": "ج",
+     "t": "كتبوا مبني على الفتح"
+    },
+    {
+     "k": "د",
+     "t": "كتبَ مبني على الفتح"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الضم مع الواو.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-5-2-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كلها فتح"
+    },
+    {
+     "k": "ب",
+     "t": "كلها سكون"
+    },
+    {
+     "k": "ج",
+     "t": "كلها ضم"
+    },
+    {
+     "k": "د",
+     "t": "انظر ما يتصل بالفعل لتعرف علامة بنائه"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تتغير بحسب المتصل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

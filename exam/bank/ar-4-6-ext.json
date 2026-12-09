@@ -1,0 +1,868 @@
+{
+ "lesson": "4-6",
+ "title": "علامات النصب ونماذج إعرابية في المنصوبات",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-6-001",
+   "question": "علامات النصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خمس"
+    },
+    {
+     "k": "ب",
+     "t": "أربع"
+    },
+    {
+     "k": "ج",
+     "t": "ثلاث"
+    },
+    {
+     "k": "د",
+     "t": "ست"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "خمس: الفتحة، والألف، والكسرة، والياء، وحذف النون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحصر"
+  },
+  {
+   "id": "AR-SIM-4-6-002",
+   "question": "الفتحة علامة نصب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جمع المؤنث السالم"
+    },
+    {
+     "k": "ب",
+     "t": "المفرد"
+    },
+    {
+     "k": "ج",
+     "t": "المثنى"
+    },
+    {
+     "k": "د",
+     "t": "الأسماء الخمسة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفتحة أصل في نصب المفرد وجمع التكسير.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العلامة الأصلية"
+  },
+  {
+   "id": "AR-SIM-4-6-003",
+   "question": "الألف علامة نصب في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المثنى"
+    },
+    {
+     "k": "ب",
+     "t": "جمع المذكر السالم"
+    },
+    {
+     "k": "ج",
+     "t": "الأسماء الخمسة"
+    },
+    {
+     "k": "د",
+     "t": "جمع المؤنث السالم"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الأسماء الخمسة تنصب بالألف: رأيت أخاك وأباك.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأسماء الخمسة"
+  },
+  {
+   "id": "AR-SIM-4-6-004",
+   "question": "الكسرة علامة نصب في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المفرد"
+    },
+    {
+     "k": "ب",
+     "t": "الأفعال الخمسة"
+    },
+    {
+     "k": "ج",
+     "t": "المثنى"
+    },
+    {
+     "k": "د",
+     "t": "جمع المؤنث السالم"
+    }
+   ],
+   "answer": "د",
+   "explanation": "جمع المؤنث السالم ينصب بالكسرة نيابة عن الفتحة: أكرمت الطالباتِ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "جمع المؤنث"
+  },
+  {
+   "id": "AR-SIM-4-6-005",
+   "question": "الياء علامة نصب في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المثنى وجمع المذكر السالم"
+    },
+    {
+     "k": "ب",
+     "t": "الأسماء الخمسة"
+    },
+    {
+     "k": "ج",
+     "t": "المفرد"
+    },
+    {
+     "k": "د",
+     "t": "جمع المؤنث السالم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المثنى وجمع المذكر السالم ينصبان بالياء: رأيت المعلمين والطالبين.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المثنى والجمع"
+  },
+  {
+   "id": "AR-SIM-4-6-006",
+   "question": "حذف النون علامة نصب في:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الأسماء الخمسة"
+    },
+    {
+     "k": "ب",
+     "t": "الأفعال الخمسة"
+    },
+    {
+     "k": "ج",
+     "t": "المثنى"
+    },
+    {
+     "k": "د",
+     "t": "جمع التكسير"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الأفعال الخمسة ترفع بثبوت النون وتنصب وتجزم بحذفها: لن تفعلوا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأفعال الخمسة"
+  },
+  {
+   "id": "AR-SIM-4-6-007",
+   "question": "في «رأيتُ المعلمَ» إعراب «المعلم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "منصوب بالياء"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به منصوب بالفتحة"
+    },
+    {
+     "k": "د",
+     "t": "مجرور"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "اسم مفرد منصوب بالفتحة الظاهرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-6-008",
+   "question": "في «رأيتُ المعلمين» علامة نصب المفعول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الألف"
+    },
+    {
+     "k": "ج",
+     "t": "الكسرة"
+    },
+    {
+     "k": "د",
+     "t": "الياء"
+    }
+   ],
+   "answer": "د",
+   "explanation": "جمع مذكر سالم ينصب بالياء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-6-009",
+   "question": "في «أكرمتُ الطالباتِ» علامة نصب المفعول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "الياء"
+    },
+    {
+     "k": "ج",
+     "t": "الفتحة"
+    },
+    {
+     "k": "د",
+     "t": "الألف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "جمع مؤنث سالم ينصب بالكسرة نيابة عن الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-6-010",
+   "question": "في «رأيتُ أخاك» علامة نصب المفعول:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الألف"
+    },
+    {
+     "k": "ج",
+     "t": "الكسرة"
+    },
+    {
+     "k": "د",
+     "t": "الياء"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«أخ» من الأسماء الخمسة، وينصب بالألف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-6-011",
+   "question": "في «تلا القارئُ القرآنَ أحسنَ تلاوة» إعراب «القرآن»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "نائب عن المفعول المطلق"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به منصوب بالفتحة"
+    },
+    {
+     "k": "د",
+     "t": "مضاف إليه"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "«القرآن» مفعول به منصوب بالفتحة الظاهرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النموذج"
+  },
+  {
+   "id": "AR-SIM-4-6-012",
+   "question": "في النموذج السابق إعراب «أحسن»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خبر"
+    },
+    {
+     "k": "ب",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "نائب عن المفعول المطلق منصوب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "«أحسن» اسم تفضيل أضيف إلى المصدر، فهو نائب عن المفعول المطلق منصوب بالفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النموذج"
+  },
+  {
+   "id": "AR-SIM-4-6-013",
+   "question": "في النموذج السابق إعراب «تلاوة»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضاف إليه مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "تمييز"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«تلاوة» مضاف إليه مجرور بالكسرة لأن «أحسن» مضاف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النموذج"
+  },
+  {
+   "id": "AR-SIM-4-6-014",
+   "question": "في النموذج السابق إعراب «القارئ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل مرفوع بالضمة"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«القارئ» فاعل مرفوع بالضمة الظاهرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "النموذج"
+  },
+  {
+   "id": "AR-SIM-4-6-015",
+   "question": "في «جاء الطالبُ مسرعاً» إعراب «مسرعاً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز"
+    },
+    {
+     "k": "ج",
+     "t": "حال منصوبة"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الحال منصوبة بالفتحة تبين هيئة الطالب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحال"
+  },
+  {
+   "id": "AR-SIM-4-6-016",
+   "question": "في «خيراً فعلتَ» إعراب «خيراً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حال"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به منصوب لفعل محذوف دل عليه دليل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "حُذف الفعل «فعلت» وبقي المفعول به منصوباً لأن الدليل عليه قائم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "حذف الفعل"
+  },
+  {
+   "id": "AR-SIM-4-6-017",
+   "question": "من نصب جمع المؤنث السالم بالفتحة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أخطأ، فهو ينصب بالكسرة"
+    },
+    {
+     "k": "ب",
+     "t": "أصاب"
+    },
+    {
+     "k": "ج",
+     "t": "أعرب الفاعل"
+    },
+    {
+     "k": "د",
+     "t": "لا يخطئ"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "جمع المؤنث السالم ينصب بالكسرة نيابة عن الفتحة، لا بالفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الامتحان"
+  },
+  {
+   "id": "AR-SIM-4-6-018",
+   "question": "من نصب المثنى بالفتحة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أصاب"
+    },
+    {
+     "k": "ب",
+     "t": "أخطأ، فالمثنى ينصب بالياء"
+    },
+    {
+     "k": "ج",
+     "t": "أعرب المرفوع"
+    },
+    {
+     "k": "د",
+     "t": "لا يخطئ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المثنى ينصب بالياء، والفتحة من نصيب المفرد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة"
+  },
+  {
+   "id": "AR-SIM-4-6-019",
+   "question": "في «لن تفعلوا» علامة نصب الفعل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "الياء"
+    },
+    {
+     "k": "ج",
+     "t": "حذف النون"
+    },
+    {
+     "k": "د",
+     "t": "الكسرة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "من الأفعال الخمسة، وينصب بحذف النون.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأفعال الخمسة"
+  },
+  {
+   "id": "AR-SIM-4-6-020",
+   "question": "ضبط العلامة قبل ضبط الاسم:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "غير مهم"
+    },
+    {
+     "k": "ب",
+     "t": "خاص بالأفعال"
+    },
+    {
+     "k": "ج",
+     "t": "خاص بالمرفوعات"
+    },
+    {
+     "k": "د",
+     "t": "مفتاح إعراب المنصوبات"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الخطأ في العلامة خطأ في الإعراب كله، فتُضبط العلامة أولاً ثم يُعرب الاسم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

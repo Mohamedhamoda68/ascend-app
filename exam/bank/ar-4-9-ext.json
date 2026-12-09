@@ -1,0 +1,868 @@
+{
+ "lesson": "4-9",
+ "title": "الاستثناء بإلا",
+ "chapter": 4,
+ "questions": [
+  {
+   "id": "AR-SIM-4-9-001",
+   "question": "أركان أسلوب الاستثناء:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "المستثنى منه وأداة الاستثناء والمستثنى"
+    },
+    {
+     "k": "ب",
+     "t": "الفاعل والفعل والمفعول"
+    },
+    {
+     "k": "ج",
+     "t": "المبتدأ والخبر"
+    },
+    {
+     "k": "د",
+     "t": "الحال وصاحبها"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الأركان الثلاثة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأركان"
+  },
+  {
+   "id": "AR-SIM-4-9-002",
+   "question": "«حضر الطلابُ إلا زيداً»: «زيداً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "مستثنى بإلا منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "بدل"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تام موجب يجب نصب المستثنى.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التام الموجب"
+  },
+  {
+   "id": "AR-SIM-4-9-003",
+   "question": "الكلام التام الموجب هو ما:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حذف منه المستثنى منه"
+    },
+    {
+     "k": "ب",
+     "t": "سبقه نفي"
+    },
+    {
+     "k": "ج",
+     "t": "ذكر فيه المستثنى منه ولم يسبقه نفي"
+    },
+    {
+     "k": "د",
+     "t": "خلا من الأداة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مثل: حضر الطلاب إلا زيداً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-4-9-004",
+   "question": "«ما حضر الطلابُ إلا زيدٌ»: إعراب «زيدٌ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مستثنى منصوب وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "بدل من الطلاب مرفوع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تام منفي: الإتباع (بدل) هو الأرجح ويجوز النصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التام المنفي"
+  },
+  {
+   "id": "AR-SIM-4-9-005",
+   "question": "في «ما حضر الطلابُ إلا زيداً» نصب «زيداً» جائز لأنه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مستثنى في كلام تام منفي"
+    },
+    {
+     "k": "ب",
+     "t": "كلام ناقص"
+    },
+    {
+     "k": "ج",
+     "t": "كلام موجب"
+    },
+    {
+     "k": "د",
+     "t": "لا نفي فيه"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الإتباع والنصب جائزان والإتباع أفصح.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "جواز النصب"
+  },
+  {
+   "id": "AR-SIM-4-9-006",
+   "question": "الكلام الناقص المنفي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما ذكر فيه المستثنى منه"
+    },
+    {
+     "k": "ب",
+     "t": "ما حذف منه المستثنى منه وسبقه نفي"
+    },
+    {
+     "k": "ج",
+     "t": "ما خلا من النفي"
+    },
+    {
+     "k": "د",
+     "t": "ما فيه أداة شرط"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مثل: ما حضر إلا زيدٌ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الناقص"
+  },
+  {
+   "id": "AR-SIM-4-9-007",
+   "question": "«ما حضرَ إلا زيدٌ»: إعراب «زيدٌ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مستثنى منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "بدل"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل مرفوع"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "في الناقص يعرب حسب العامل قبل إلا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الناقص"
+  },
+  {
+   "id": "AR-SIM-4-9-008",
+   "question": "«ما رأيتُ إلا زيداً»: إعراب «زيداً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مستثنى منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "بدل"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به منصوب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الناقص: على حسب العامل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الناقص"
+  },
+  {
+   "id": "AR-SIM-4-9-009",
+   "question": "«ما مررتُ إلا بزيدٍ»: «زيدٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم مجرور بالباء والجار والمجرور متعلقان بمررت"
+    },
+    {
+     "k": "ب",
+     "t": "مستثنى"
+    },
+    {
+     "k": "ج",
+     "t": "بدل"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الباء من العامل فيبقى الإعراب حسب العامل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الناقص"
+  },
+  {
+   "id": "AR-SIM-4-9-010",
+   "question": "أداة الاستثناء المشهورة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لكن"
+    },
+    {
+     "k": "ب",
+     "t": "إلا"
+    },
+    {
+     "k": "ج",
+     "t": "لو"
+    },
+    {
+     "k": "د",
+     "t": "هل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "إلا أم الباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الأداة"
+  },
+  {
+   "id": "AR-SIM-4-9-011",
+   "question": "«جاء الضيوفُ إلا محمداً» نوع الكلام:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تام منفي"
+    },
+    {
+     "k": "ب",
+     "t": "ناقص منفي"
+    },
+    {
+     "k": "ج",
+     "t": "تام موجب"
+    },
+    {
+     "k": "د",
+     "t": "ناقص موجب"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ذكر المستثنى منه ولا نفي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-4-9-012",
+   "question": "«ما جاء الضيوفُ إلا محمداً» نوع الكلام:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تام موجب"
+    },
+    {
+     "k": "ب",
+     "t": "ناقص منفي"
+    },
+    {
+     "k": "ج",
+     "t": "ناقص موجب"
+    },
+    {
+     "k": "د",
+     "t": "تام منفي"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ذكر المستثنى منه وسبقه نفي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-4-9-013",
+   "question": "«ما جاء إلا محمدٌ» نوع الكلام:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ناقص منفي"
+    },
+    {
+     "k": "ب",
+     "t": "تام منفي"
+    },
+    {
+     "k": "ج",
+     "t": "تام موجب"
+    },
+    {
+     "k": "د",
+     "t": "ناقص موجب"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "حذف المستثنى منه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التمييز"
+  },
+  {
+   "id": "AR-SIM-4-9-014",
+   "question": "إذا تقدم المستثنى على المستثنى منه في كلام تام منفي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يجب رفعه"
+    },
+    {
+     "k": "ب",
+     "t": "يجب نصبه"
+    },
+    {
+     "k": "ج",
+     "t": "يجب جره"
+    },
+    {
+     "k": "د",
+     "t": "يجوز الجزم"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«ما حضر إلا زيداً الطلابُ» بالنصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التقديم"
+  },
+  {
+   "id": "AR-SIM-4-9-015",
+   "question": "«ما قرأتُ إلا كتاباً» الأصح أن «كتاباً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مستثنى منصوب"
+    },
+    {
+     "k": "ب",
+     "t": "حال"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به منصوب"
+    },
+    {
+     "k": "د",
+     "t": "بدل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ناقص منفي.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-9-016",
+   "question": "الاستثناء بإلا في الكلام التام الموجب حكمه:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الرفع وجوباً"
+    },
+    {
+     "k": "ب",
+     "t": "الجر وجوباً"
+    },
+    {
+     "k": "ج",
+     "t": "الإتباع وجوباً"
+    },
+    {
+     "k": "د",
+     "t": "نصب المستثنى وجوباً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "قاعدة الباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الحكم"
+  },
+  {
+   "id": "AR-SIM-4-9-017",
+   "question": "«ما نجحَ الطلابُ إلا طالبٌ» «طالبٌ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "بدل من الطلاب"
+    },
+    {
+     "k": "ب",
+     "t": "مستثنى منصوب وجوباً"
+    },
+    {
+     "k": "ج",
+     "t": "مفعول به"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تام منفي: الإتباع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-9-018",
+   "question": "«أعجبني الطلابُ إلا طالباً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "رفعه جائز"
+    },
+    {
+     "k": "ب",
+     "t": "نصب «طالباً» وجوباً"
+    },
+    {
+     "k": "ج",
+     "t": "جره جائز"
+    },
+    {
+     "k": "د",
+     "t": "إتباعه جائز"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تام موجب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التطبيق"
+  },
+  {
+   "id": "AR-SIM-4-9-019",
+   "question": "ما الخطأ؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حضر الطلابُ إلا زيداً"
+    },
+    {
+     "k": "ب",
+     "t": "ما حضر الطلابُ إلا زيدٌ"
+    },
+    {
+     "k": "ج",
+     "t": "حضر الطلابُ إلا زيدٌ"
+    },
+    {
+     "k": "د",
+     "t": "ما حضر إلا زيدٌ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تام موجب فيجب النصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-4-9-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كله نصب"
+    },
+    {
+     "k": "ب",
+     "t": "كله رفع"
+    },
+    {
+     "k": "ج",
+     "t": "كله جر"
+    },
+    {
+     "k": "د",
+     "t": "تام موجب: نصب، تام منفي: إتباع أو نصب، ناقص: حسب العامل"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ثلاث حالات.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}

@@ -1,0 +1,868 @@
+{
+ "lesson": "3-14",
+ "title": "نماذج إعراب إن وأخواتها ولا النافية للجنس",
+ "chapter": 3,
+ "questions": [
+  {
+   "id": "AR-SIM-3-14-001",
+   "question": "اسم إن وخبرها:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الاسم منصوب والخبر مرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "الاسم مرفوع والخبر منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "كلاهما منصوب"
+    },
+    {
+     "k": "د",
+     "t": "كلاهما مرفوع"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "إن وأخواتها حروف ناسخة تنصب الاسم وترفع الخبر، فعملها عكس كان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "القاعدة"
+  },
+  {
+   "id": "AR-SIM-3-14-002",
+   "question": "علامة نصب اسم إن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أصلية دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "قد تكون أصلية أو فرعية"
+    },
+    {
+     "k": "ج",
+     "t": "فرعية دائماً"
+    },
+    {
+     "k": "د",
+     "t": "لا علامة له"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "الفتحة في المفرد، والياء في المثنى وجمع المذكر، والكسرة في جمع المؤنث السالم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العلامات"
+  },
+  {
+   "id": "AR-SIM-3-14-003",
+   "question": "في «إن المعلمين مخلصون» إعراب «المعلمين»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوع بالواو"
+    },
+    {
+     "k": "ب",
+     "t": "منصوب بالفتحة"
+    },
+    {
+     "k": "ج",
+     "t": "اسم إن منصوب بالياء"
+    },
+    {
+     "k": "د",
+     "t": "مجرور"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "جمع مذكر سالم ينصب بالياء، فهو اسم إن منصوب بالياء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "علامة فرعية"
+  },
+  {
+   "id": "AR-SIM-3-14-004",
+   "question": "في «إن المعلمين مخلصون» إعراب «مخلصون»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نعت مرفوع بالواو"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "اسم إن"
+    },
+    {
+     "k": "د",
+     "t": "خبر إن مرفوع بالواو"
+    }
+   ],
+   "answer": "د",
+   "explanation": "خبر إن مرفوع، وعلامة رفعه الواو لأنه جمع مذكر سالم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الخبر"
+  },
+  {
+   "id": "AR-SIM-3-14-005",
+   "question": "الخبر الجملة بعد إن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "في محل رفع خبر"
+    },
+    {
+     "k": "ب",
+     "t": "في محل جر"
+    },
+    {
+     "k": "ج",
+     "t": "في محل نصب"
+    },
+    {
+     "k": "د",
+     "t": "لا محل له"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الجملة الواقعة خبراً تكون في محل رفع خبر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخبر الجملة"
+  },
+  {
+   "id": "AR-SIM-3-14-006",
+   "question": "الخبر شبه الجملة بعد إن:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "في محل نصب"
+    },
+    {
+     "k": "ب",
+     "t": "في محل رفع خبر"
+    },
+    {
+     "k": "ج",
+     "t": "لا محل له"
+    },
+    {
+     "k": "د",
+     "t": "في محل جر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "شبه الجملة في محل رفع خبر، ويتعلق بمحذوف هو الخبر في الحقيقة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخبر شبه الجملة"
+  },
+  {
+   "id": "AR-SIM-3-14-007",
+   "question": "في «إن المتقين في جنات النعيم» إعراب «المتقين»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ب",
+     "t": "خبر إن"
+    },
+    {
+     "k": "ج",
+     "t": "اسم إن منصوب بالياء"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "اسم إن منصوب بالياء لأنه جمع مذكر سالم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب النموذج"
+  },
+  {
+   "id": "AR-SIM-3-14-008",
+   "question": "في «إن المتقين في جنات النعيم» إعراب «في جنات»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم إن"
+    },
+    {
+     "k": "ب",
+     "t": "نعت"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "جار ومجرور في محل رفع خبر إن"
+    }
+   ],
+   "answer": "د",
+   "explanation": "شبه الجملة في محل رفع خبر إن، و«جنات» مضاف و«النعيم» مضاف إليه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الخبر"
+  },
+  {
+   "id": "AR-SIM-3-14-009",
+   "question": "في «إن المتقين في جنات النعيم» إعراب «النعيم»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مضاف إليه مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "خبر"
+    },
+    {
+     "k": "ج",
+     "t": "اسم إن"
+    },
+    {
+     "k": "د",
+     "t": "نعت مجرور"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "«النعيم» مضاف إليه مجرور بالكسرة، و«جنات» مضاف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المضاف إليه"
+  },
+  {
+   "id": "AR-SIM-3-14-010",
+   "question": "إعراب «إن» في «إن الله غفور»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فعل ماض"
+    },
+    {
+     "k": "ب",
+     "t": "حرف ناسخ مبني على الفتح يفيد التوكيد"
+    },
+    {
+     "k": "ج",
+     "t": "اسم"
+    },
+    {
+     "k": "د",
+     "t": "حرف جر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "«إن» حرف ناسخ مبني على الفتح يفيد التوكيد، لا محل له من الإعراب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الحرف"
+  },
+  {
+   "id": "AR-SIM-3-14-011",
+   "question": "في «إن الله غفور» إعراب «لفظ الجلالة»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبتدأ مرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "خبر"
+    },
+    {
+     "k": "ج",
+     "t": "اسم إن منصوب"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لفظ الجلالة اسم إن منصوب وعلامة نصبه الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب الاسم"
+  },
+  {
+   "id": "AR-SIM-3-14-012",
+   "question": "في «كأن الجندَ أسود» إعراب «الجند»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "اسم كأن منصوب"
+    }
+   ],
+   "answer": "د",
+   "explanation": "كأن من أخوات إن، فاسمها منصوب وخبرها مرفوع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب كأن"
+  },
+  {
+   "id": "AR-SIM-3-14-013",
+   "question": "في «ليت الشبابَ يعود» إعراب «يعود»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جملة في محل رفع خبر ليت"
+    },
+    {
+     "k": "ب",
+     "t": "فعل لا محل له"
+    },
+    {
+     "k": "ج",
+     "t": "جملة في محل نصب"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الجملة الفعلية في محل رفع خبر «ليت»، وفيها ضمير مستتر يعود على الشباب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخبر الجملة"
+  },
+  {
+   "id": "AR-SIM-3-14-014",
+   "question": "في «لعل المريضَ يشفى» إعراب «المريض»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ب",
+     "t": "اسم لعل منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "فاعل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "اسم «لعل» منصوب بالفتحة، والجملة بعده خبرها.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب لعل"
+  },
+  {
+   "id": "AR-SIM-3-14-015",
+   "question": "في «لا طالبَ مهملٌ» إعراب «طالب»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مرفوع"
+    },
+    {
+     "k": "ب",
+     "t": "منصوب بالفتحة الظاهرة"
+    },
+    {
+     "k": "ج",
+     "t": "اسم لا مبني على الفتح في محل نصب"
+    },
+    {
+     "k": "د",
+     "t": "مبتدأ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لا النافية للجنس تعمل عمل إن، والمفرد من اسمها يبنى على الفتح في محل نصب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "إعراب لا"
+  },
+  {
+   "id": "AR-SIM-3-14-016",
+   "question": "في «لا طالبَ مهملٌ» إعراب «مهمل»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نعت"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "بدل"
+    },
+    {
+     "k": "د",
+     "t": "خبر لا مرفوع"
+    }
+   ],
+   "answer": "د",
+   "explanation": "خبر «لا» مرفوع بالضمة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخبر"
+  },
+  {
+   "id": "AR-SIM-3-14-017",
+   "question": "في «لا رجلَ في الدار» إعراب «في الدار»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "شبه جملة في محل رفع خبر"
+    },
+    {
+     "k": "ب",
+     "t": "نعت"
+    },
+    {
+     "k": "ج",
+     "t": "اسم لا"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "شبه الجملة في محل رفع خبر «لا».",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخبر شبه الجملة"
+  },
+  {
+   "id": "AR-SIM-3-14-018",
+   "question": "من أعرب اسم إن مرفوعاً:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أصاب"
+    },
+    {
+     "k": "ب",
+     "t": "أخطأ لأن عملها عكس كان"
+    },
+    {
+     "k": "ج",
+     "t": "أعرب الخبر"
+    },
+    {
+     "k": "د",
+     "t": "لا يخطئ"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "عمل إن نصب الاسم ورفع الخبر، فرفع الاسم خطأ في عملها.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "مصيدة الامتحان"
+  },
+  {
+   "id": "AR-SIM-3-14-019",
+   "question": "في «إن الطالباتِ مجتهداتٌ» إعراب «الطالبات»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منصوب بالفتحة"
+    },
+    {
+     "k": "ب",
+     "t": "مرفوع بالضمة"
+    },
+    {
+     "k": "ج",
+     "t": "اسم إن منصوب بالكسرة"
+    },
+    {
+     "k": "د",
+     "t": "مجرور"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "جمع مؤنث سالم ينصب بالكسرة نيابة عن الفتحة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "علامة فرعية"
+  },
+  {
+   "id": "AR-SIM-3-14-020",
+   "question": "في «إن الطالبين مجتهدان» إعراب «الطالبين»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مجرور بالياء"
+    },
+    {
+     "k": "ب",
+     "t": "مرفوع بالألف"
+    },
+    {
+     "k": "ج",
+     "t": "منصوب بالفتحة"
+    },
+    {
+     "k": "د",
+     "t": "اسم إن منصوب بالياء"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المثنى ينصب بالياء، فهو اسم إن منصوب بالياء.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المثنى"
+  }
+ ],
+ "section": "ext"
+}

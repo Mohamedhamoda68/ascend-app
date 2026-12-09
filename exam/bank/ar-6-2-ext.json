@@ -1,0 +1,868 @@
+{
+ "lesson": "6-2",
+ "title": "حروف الجر ومعانيها (2) والزائدة",
+ "chapter": 6,
+ "questions": [
+  {
+   "id": "AR-SIM-6-2-001",
+   "question": "حرف الجر الزائد هو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما يجر لفظ ما بعده ولا يتعلق بشيء"
+    },
+    {
+     "k": "ب",
+     "t": "ما يتعلق بالفعل"
+    },
+    {
+     "k": "ج",
+     "t": "ما يفيد الشرط"
+    },
+    {
+     "k": "د",
+     "t": "ما يرفع ما بعده"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يؤكد المعنى فقط.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعريف"
+  },
+  {
+   "id": "AR-SIM-6-2-002",
+   "question": "«ما جاءني من أحدٍ»: «من»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "حرف جر أصلي"
+    },
+    {
+     "k": "ب",
+     "t": "حرف جر زائد"
+    },
+    {
+     "k": "ج",
+     "t": "حرف نصب"
+    },
+    {
+     "k": "د",
+     "t": "حرف عطف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "سبقه نفي والمجرور نكرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من الزائدة"
+  },
+  {
+   "id": "AR-SIM-6-2-003",
+   "question": "إعراب «أحدٍ» في الجملة السابقة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "مضاف إليه"
+    },
+    {
+     "k": "ج",
+     "t": "فاعل مرفوع محلاً مجرور لفظاً"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "لفظه مجرور ومحله رفع.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-6-2-004",
+   "question": "شروط زيادة «من»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أن تسبق بقسم"
+    },
+    {
+     "k": "ب",
+     "t": "أن يكون المجرور علماً"
+    },
+    {
+     "k": "ج",
+     "t": "أن يتأخر الفعل"
+    },
+    {
+     "k": "د",
+     "t": "أن يسبقها نفي أو نهي أو استفهام وأن يكون مجرورها نكرة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "شرطان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الشروط"
+  },
+  {
+   "id": "AR-SIM-6-2-005",
+   "question": "«هل من خالقٍ غيرُ الله»: «من»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زائدة"
+    },
+    {
+     "k": "ب",
+     "t": "أصلية"
+    },
+    {
+     "k": "ج",
+     "t": "للابتداء"
+    },
+    {
+     "k": "د",
+     "t": "للتبعيض"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "استفهام ونكرة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من الزائدة"
+  },
+  {
+   "id": "AR-SIM-6-2-006",
+   "question": "«الباء» الزائدة تدخل على:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفاعل فقط"
+    },
+    {
+     "k": "ب",
+     "t": "خبر ليس وما"
+    },
+    {
+     "k": "ج",
+     "t": "المضاف"
+    },
+    {
+     "k": "د",
+     "t": "الصفة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "ليس محمدٌ بكاتبٍ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الباء الزائدة"
+  },
+  {
+   "id": "AR-SIM-6-2-007",
+   "question": "«ليس الله بغافلٍ»: «بغافلٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خبر مجرور"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "خبر ليس منصوب محلاً مجرور لفظاً"
+    },
+    {
+     "k": "د",
+     "t": "حال"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "الباء زائدة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-6-2-008",
+   "question": "«كفى بالله شهيداً»: «الله»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مفعول به"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "فاعل «كفى» مرفوع محلاً مجرور لفظاً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "الباء زائدة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "فاعل كفى"
+  },
+  {
+   "id": "AR-SIM-6-2-009",
+   "question": "«ما محمدٌ بمقصرٍ»: «بمقصرٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "خبر ما منصوب محلاً"
+    },
+    {
+     "k": "ب",
+     "t": "فاعل"
+    },
+    {
+     "k": "ج",
+     "t": "حال"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الباء زائدة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "خبر ما"
+  },
+  {
+   "id": "AR-SIM-6-2-010",
+   "question": "«رُبَّ» حرف جر:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "زائد"
+    },
+    {
+     "k": "ب",
+     "t": "شبيه بالزائد"
+    },
+    {
+     "k": "ج",
+     "t": "أصلي"
+    },
+    {
+     "k": "د",
+     "t": "عاطف"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "لا يتعلق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "رب"
+  },
+  {
+   "id": "AR-SIM-6-2-011",
+   "question": "الحرف الزائد يؤدي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "النفي"
+    },
+    {
+     "k": "ب",
+     "t": "الشرط"
+    },
+    {
+     "k": "ج",
+     "t": "التوكيد"
+    },
+    {
+     "k": "د",
+     "t": "الاستفهام"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ولا معنى جديداً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفائدة"
+  },
+  {
+   "id": "AR-SIM-6-2-012",
+   "question": "حرف الجر «من» قد يكون أصلياً مثل:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما جاءني من أحد"
+    },
+    {
+     "k": "ب",
+     "t": "هل من خالق"
+    },
+    {
+     "k": "ج",
+     "t": "ما رأيتُ من أحد"
+    },
+    {
+     "k": "د",
+     "t": "خرجتُ من البيت"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ابتداء الغاية فتتعلق بخرج.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "من الأصلية"
+  },
+  {
+   "id": "AR-SIM-6-2-013",
+   "question": "الزائد يتعلق بفعل؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يتعلق"
+    },
+    {
+     "k": "ب",
+     "t": "يتعلق بالفعل"
+    },
+    {
+     "k": "ج",
+     "t": "يتعلق بالاسم"
+    },
+    {
+     "k": "د",
+     "t": "يتعلق بالحرف"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "لأنه زائد.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "التعلق"
+  },
+  {
+   "id": "AR-SIM-6-2-014",
+   "question": "«وما ربُّك بظلامٍ للعبيدِ»: الباء:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "أصلية"
+    },
+    {
+     "k": "ب",
+     "t": "زائدة"
+    },
+    {
+     "k": "ج",
+     "t": "للقسم"
+    },
+    {
+     "k": "د",
+     "t": "للتعليل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "خبر ما.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الباء"
+  },
+  {
+   "id": "AR-SIM-6-2-015",
+   "question": "الحرف الأصلي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لا يتعلق"
+    },
+    {
+     "k": "ب",
+     "t": "يزاد للتوكيد"
+    },
+    {
+     "k": "ج",
+     "t": "يتعلق بفعل أو ما يشبهه"
+    },
+    {
+     "k": "د",
+     "t": "لا يجر"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مثل: في، على.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المقارنة"
+  },
+  {
+   "id": "AR-SIM-6-2-016",
+   "question": "«ما رأيتُ من أحدٍ»: «أحدٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "ج",
+     "t": "خبر"
+    },
+    {
+     "k": "د",
+     "t": "مفعول به منصوب محلاً مجرور لفظاً"
+    }
+   ],
+   "answer": "د",
+   "explanation": "من زائدة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-6-2-017",
+   "question": "«ليس محمدٌ بخائنٍ»: محل «بخائنٍ»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "نصب"
+    },
+    {
+     "k": "ب",
+     "t": "رفع"
+    },
+    {
+     "k": "ج",
+     "t": "جر"
+    },
+    {
+     "k": "د",
+     "t": "جزم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "خبر ليس.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المحل"
+  },
+  {
+   "id": "AR-SIM-6-2-018",
+   "question": "«كفى بالله وكيلاً»: «وكيلاً»:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فاعل"
+    },
+    {
+     "k": "ب",
+     "t": "تمييز أو حال منصوب"
+    },
+    {
+     "k": "ج",
+     "t": "مبتدأ"
+    },
+    {
+     "k": "د",
+     "t": "خبر"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "والباء زائدة في الفاعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الإعراب"
+  },
+  {
+   "id": "AR-SIM-6-2-019",
+   "question": "الخطأ:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما جاءني من أحدٍ"
+    },
+    {
+     "k": "ب",
+     "t": "ما جاءني أحدٌ"
+    },
+    {
+     "k": "ج",
+     "t": "ما جاءني من أحدٌ"
+    },
+    {
+     "k": "د",
+     "t": "هل جاءك من أحدٍ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "المجرور بمن مجرور لفظاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "تصحيح الخطأ"
+  },
+  {
+   "id": "AR-SIM-6-2-020",
+   "question": "الضابط الجامع:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الزائد يتعلق بالفعل"
+    },
+    {
+     "k": "ب",
+     "t": "الزائد يعمل رفعاً"
+    },
+    {
+     "k": "ج",
+     "t": "الزائد يغير المعنى"
+    },
+    {
+     "k": "د",
+     "t": "الزائد لا يتعلق ويؤكد ويجر لفظاً فقط"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ملخص.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الخلاصة"
+  }
+ ],
+ "section": "ext"
+}
