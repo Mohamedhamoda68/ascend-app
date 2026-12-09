@@ -326,6 +326,7 @@
     pre = pre || {};
     if (S.tick) { clearInterval(S.tick); S.tick = null; }
     var type = pre.type || 'lesson';
+    document.title = 'ASCEND · امتحانات ' + subjName();
     app.innerHTML = '';
     app.appendChild(el('div', 'hd', '<div><h1>امتحانات ' + esc(subjName()) + '</h1>' +
       '<div class="sub">ASCEND · درس · باب · شامل بأربع صعوبات · تصحيح فوري · ورقة A4</div></div>'));
@@ -470,7 +471,7 @@
       row3.appendChild(w3); body.appendChild(row3); body.appendChild(note3);
       body.appendChild(choiceWrap);
       var pick3 = function () {
-        busy('بحمّل بنك الفيزياء كله… (بيتخزن بعد أول مرة)');
+        busy('بحمّل بنك ' + subjName() + ' كله… (بيتخزن بعد أول مرة)');
         getAll().then(function (all) {
           var items = [];
           DIFFS.forEach(function (d) {
