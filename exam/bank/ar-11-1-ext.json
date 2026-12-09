@@ -1,0 +1,868 @@
+{
+ "lesson": "11-1",
+ "title": "التجربة الشعرية وعناصرها",
+ "chapter": 11,
+ "questions": [
+  {
+   "id": "AR-SIM-11-1-001",
+   "question": "التجربة الشعرية هي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الصورة النفسية والكونية الكاملة التي يصورها الشاعر حين يفكر في أمر يستحوذ على مشاعره"
+    },
+    {
+     "k": "ب",
+     "t": "القصيدة نفسها"
+    },
+    {
+     "k": "ج",
+     "t": "الوزن والقافية"
+    },
+    {
+     "k": "د",
+     "t": "مناسبة القصيدة فقط"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "مفهوم.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفهوم"
+  },
+  {
+   "id": "AR-SIM-11-1-002",
+   "question": "العلاقة بين التجربة والقصيدة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "القصيدة هي التجربة"
+    },
+    {
+     "k": "ب",
+     "t": "التجربة سابقة والقصيدة نتاجها"
+    },
+    {
+     "k": "ج",
+     "t": "القصيدة سابقة للتجربة"
+    },
+    {
+     "k": "د",
+     "t": "لا علاقة بينهما"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "سبق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفهوم"
+  },
+  {
+   "id": "AR-SIM-11-1-003",
+   "question": "الصورة النفسية في التجربة هي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما يصوره من الناس والطبيعة"
+    },
+    {
+     "k": "ب",
+     "t": "الوزن"
+    },
+    {
+     "k": "ج",
+     "t": "ما يعتمل في نفس الشاعر من مشاعر وأحاسيس"
+    },
+    {
+     "k": "د",
+     "t": "الألفاظ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "نفسية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفهوم"
+  },
+  {
+   "id": "AR-SIM-11-1-004",
+   "question": "الصورة الكونية في التجربة هي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ما في نفسه من مشاعر"
+    },
+    {
+     "k": "ب",
+     "t": "الوزن والقافية"
+    },
+    {
+     "k": "ج",
+     "t": "عنوان القصيدة"
+    },
+    {
+     "k": "د",
+     "t": "ما يصوره من العالم والناس والطبيعة حوله"
+    }
+   ],
+   "answer": "د",
+   "explanation": "كونية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المفهوم"
+  },
+  {
+   "id": "AR-SIM-11-1-005",
+   "question": "عناصر التجربة الشعرية بالترتيب:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الوجدان ثم الفكر ثم الصورة التعبيرية"
+    },
+    {
+     "k": "ب",
+     "t": "الفكر ثم الوجدان ثم الصورة"
+    },
+    {
+     "k": "ج",
+     "t": "الصورة ثم الفكر ثم الوجدان"
+    },
+    {
+     "k": "د",
+     "t": "الفكر ثم الصورة ثم الوجدان"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ترتيب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العناصر"
+  },
+  {
+   "id": "AR-SIM-11-1-006",
+   "question": "أبرز عناصر التجربة الشعرية:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الفكر"
+    },
+    {
+     "k": "ب",
+     "t": "الوجدان"
+    },
+    {
+     "k": "ج",
+     "t": "الصورة التعبيرية"
+    },
+    {
+     "k": "د",
+     "t": "الوزن"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "وجدان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "العناصر"
+  },
+  {
+   "id": "AR-SIM-11-1-007",
+   "question": "الوجدان هو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "موضوع القصيدة"
+    },
+    {
+     "k": "ب",
+     "t": "الألفاظ والتراكيب"
+    },
+    {
+     "k": "ج",
+     "t": "العاطفة أو الإحساس أو الانفعال"
+    },
+    {
+     "k": "د",
+     "t": "الوزن والقافية"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "وجدان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الوجدان"
+  },
+  {
+   "id": "AR-SIM-11-1-008",
+   "question": "الوجدان يمنح القصيدة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الدقة والتنسيق"
+    },
+    {
+     "k": "ب",
+     "t": "الوزن"
+    },
+    {
+     "k": "ج",
+     "t": "الغرابة"
+    },
+    {
+     "k": "د",
+     "t": "الصدق الشعري"
+    }
+   ],
+   "answer": "د",
+   "explanation": "صدق.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الوجدان"
+  },
+  {
+   "id": "AR-SIM-11-1-009",
+   "question": "الفكر يمنح التجربة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الدقة والترتيب"
+    },
+    {
+     "k": "ب",
+     "t": "الصدق"
+    },
+    {
+     "k": "ج",
+     "t": "الموسيقى"
+    },
+    {
+     "k": "د",
+     "t": "الصور"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "فكر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفكر"
+  },
+  {
+   "id": "AR-SIM-11-1-010",
+   "question": "الفكر هو:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العاطفة والانفعال"
+    },
+    {
+     "k": "ب",
+     "t": "موضوع القصيدة والمعاني التي يعبر عنها الشاعر"
+    },
+    {
+     "k": "ج",
+     "t": "الألفاظ والأخيلة"
+    },
+    {
+     "k": "د",
+     "t": "الوزن"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "فكر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفكر"
+  },
+  {
+   "id": "AR-SIM-11-1-011",
+   "question": "الصورة التعبيرية هي:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العاطفة وحدها"
+    },
+    {
+     "k": "ب",
+     "t": "موضوع القصيدة"
+    },
+    {
+     "k": "ج",
+     "t": "الصياغة التي تمتزج فيها الأفكار بالأحاسيس"
+    },
+    {
+     "k": "د",
+     "t": "عنوانها"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "صورة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الصورة"
+  },
+  {
+   "id": "AR-SIM-11-1-012",
+   "question": "تشمل الصورة التعبيرية:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "العاطفة والفكر"
+    },
+    {
+     "k": "ب",
+     "t": "الموضوع والمناسبة"
+    },
+    {
+     "k": "ج",
+     "t": "القارئ والناقد"
+    },
+    {
+     "k": "د",
+     "t": "الألفاظ والتراكيب والصور والأخيلة والوزن والقافية"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تشمل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الصورة"
+  },
+  {
+   "id": "AR-SIM-11-1-013",
+   "question": "من صور ما لا يعد تجربة ناجحة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "النقل عن الآخرين وتقليدهم"
+    },
+    {
+     "k": "ب",
+     "t": "الصدق في الانفعال"
+    },
+    {
+     "k": "ج",
+     "t": "المعاناة الصادقة"
+    },
+    {
+     "k": "د",
+     "t": "التأمل الصادق"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "غياب الوجدان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفشل"
+  },
+  {
+   "id": "AR-SIM-11-1-014",
+   "question": "من صور ما لا يعد تجربة ناجحة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "وحدة الموضوع"
+    },
+    {
+     "k": "ب",
+     "t": "الصنعة اللفظية والاهتمام بالشكل وحده"
+    },
+    {
+     "k": "ج",
+     "t": "صدق العاطفة"
+    },
+    {
+     "k": "د",
+     "t": "المعاناة"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "غياب الوجدان.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفشل"
+  },
+  {
+   "id": "AR-SIM-11-1-015",
+   "question": "العلامة المشتركة بين صور التجربة غير الناجحة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "غياب الوزن"
+    },
+    {
+     "k": "ب",
+     "t": "غياب القافية"
+    },
+    {
+     "k": "ج",
+     "t": "غياب الوجدان الصادق"
+    },
+    {
+     "k": "د",
+     "t": "قلة الألفاظ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "علامة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الفشل"
+  },
+  {
+   "id": "AR-SIM-11-1-016",
+   "question": "اشتراط عظمة موضوع التجربة الشعرية:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لازم دائماً"
+    },
+    {
+     "k": "ب",
+     "t": "لازم في الغزل"
+    },
+    {
+     "k": "ج",
+     "t": "لازم في الرثاء"
+    },
+    {
+     "k": "د",
+     "t": "غير لازم، فقد يكون صغيراً ويعظم في نفس الشاعر"
+    }
+   ],
+   "answer": "د",
+   "explanation": "ليس شرطاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الموضوع"
+  },
+  {
+   "id": "AR-SIM-11-1-017",
+   "question": "اشتراط واقعية موضوع التجربة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "غير لازم، فقد يكون خيالياً أو رمزياً ما دام صادق الإحساس"
+    },
+    {
+     "k": "ب",
+     "t": "لازم دائماً"
+    },
+    {
+     "k": "ج",
+     "t": "لازم في الوصف"
+    },
+    {
+     "k": "د",
+     "t": "لازم في الفخر"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "ليس شرطاً.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الموضوع"
+  },
+  {
+   "id": "AR-SIM-11-1-018",
+   "question": "غلبة الفكر على الوجدان تجعل القصيدة:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "ضبابية"
+    },
+    {
+     "k": "ب",
+     "t": "جافة تقريراً أو حكمة"
+    },
+    {
+     "k": "ج",
+     "t": "عاطفية مسرفة"
+    },
+    {
+     "k": "د",
+     "t": "موزونة فقط"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "غلبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الغلبة"
+  },
+  {
+   "id": "AR-SIM-11-1-019",
+   "question": "غلبة الوجدان على الفكر تنتج:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جفافاً وتقريراً"
+    },
+    {
+     "k": "ب",
+     "t": "حكمة"
+    },
+    {
+     "k": "ج",
+     "t": "ضبابية وغموضاً وضعفاً في البناء"
+    },
+    {
+     "k": "د",
+     "t": "دقة"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "غلبة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الغلبة"
+  },
+  {
+   "id": "AR-SIM-11-1-020",
+   "question": "التجربة الناجحة تقوم على:",
+   "options": [
+    {
+     "k": "أ",
+     "t": "عاطفة بلا فكر"
+    },
+    {
+     "k": "ب",
+     "t": "فكر بلا عاطفة"
+    },
+    {
+     "k": "ج",
+     "t": "ألفاظ جزلة فقط"
+    },
+    {
+     "k": "د",
+     "t": "عاطفة صادقة يوجهها فكر واضح وتصاغ بصورة فنية"
+    }
+   ],
+   "answer": "د",
+   "explanation": "توازن.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الغلبة"
+  }
+ ],
+ "section": "ext"
+}
