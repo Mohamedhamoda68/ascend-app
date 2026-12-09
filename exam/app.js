@@ -182,7 +182,7 @@
   function getIdeas(lesson) {
     var sid = S.subject || 'ph', key = sid + '|' + lesson;
     if (IDEAS[key]) return Promise.resolve(IDEAS[key]);
-    return fetch('ideas/' + sid + '-' + lesson + '.json', { cache: 'force-cache' })
+    return fetch('ideas/' + sid + '-' + lesson + '.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (arr) {
         var m = {};
@@ -207,8 +207,9 @@
         '<a class="ibl" href="' + esc(pdfUrl(lm0.pdf) + '#page=1') + '" target="_blank" rel="noopener">الشرح صفحة 1</a></div>';
     }
     var pg = +it.page || 0, lm = LMAP && LMAP[lesson], link = '';
-    if (pg && lm && lm.pdf) {
-      link = '<a class="ibl" href="' + esc(pdfUrl(lm.pdf) + '#page=' + pg) +
+    var ipdf = it.pdf || (lm && lm.pdf);
+    if (pg && ipdf) {
+      link = '<a class="ibl" href="' + esc(pdfUrl(ipdf) + '#page=' + pg) +
         '" target="_blank" rel="noopener">الشرح صفحة ' + pg + '</a>';
     }
     return '<div class="ideablk ' + (cls || '') + '">' +
