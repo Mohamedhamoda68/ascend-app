@@ -118,7 +118,12 @@
       '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'exam\',sect:\'ext\'};R()">' +
       '<span class="exhead"><span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18.5" cy="18" r="2.5"/></svg></span>' +
       '<b>أسئلة وأفكار خارجية</b></span><span class="exsub">بنك الدرس وأسئلة من برّه الامتحانات · امتحان إلكتروني وملف PDF لكل درس</span>' +
-      '<span class="exgo" id="exgoE">ادخل</span></button></div></div>';
+      '<span class="exgo" id="exgoE">ادخل</span></button></div>' +
+      '<div class="expicklab">الأفكار</div>' +
+      '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'ideas\',ch:1};R()">' +
+      '<span class="exhead"><span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0 0 12 3z"/></svg></span>' +
+      '<b>الأفكار</b></span><span class="exsub">كل فكرة في الدرس وتحتها أسئلتها · من بنك الثانوية العامة</span>' +
+      '<span class="exgo" id="exgoI">ادخل</span></button></div>';
     loadIndex().then(function (d) {
       function setN(id, sec) {
         var e = document.getElementById(id); if (!e) return;
@@ -373,6 +378,80 @@
     body.innerHTML = head + rows + pdf;
     hideMissingPdf();
     window.scrollTo(0, 0);
+  };
+  /* ===== خانة الأفكار: كل فكرة وتحتها أسئلتها ===== */
+  EXI.ideas = function (s, ch) {
+    var m = mainEl(); if (!m) return; ready();
+    var sid = s.id;
+    m.innerHTML = headHTML('الأفكار', "st={s:'" + sid + "',pane:'exam',ch:" + (ch || 1) + ",sect:'past'};R()") +
+      '<div id="exbody"><div class="mut" style="padding:18px 4px">جارٍ التحميل…</div></div>';
+    loadIndex().then(function (d) {
+      var rows = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-') === 0; });
+      var byLes = {}, order = [];
+      rows.forEach(function (x) {
+        var l = x.lesson; if (l == null) return;
+        if (ch && String(x.chapter) !== String(ch)) return;
+        if (!byLes[l]) { byLes[l] = { title: x.title || '', rows: [] }; order.push(l); }
+        byLes[l].rows.push(x);
+      });
+      var jobs = order.map(function (l) {
+        return Promise.all([
+          fetch('exam/ideas/' + sid + '-' + l + '.json?v=' + BV, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+          Promise.all(byLes[l].rows.map(function (x) {
+            return fetch('exam/bank/' + x.file + '?v=' + BV, { cache: 'force-cache' })
+              .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+          }))
+        ]).then(function (a) {
+          var ideas = a[0] || [], banks = a[1] || [], cnt = {}, qsBy = {};
+          banks.forEach(function (b) {
+            ((b && b.questions) || []).forEach(function (q) {
+              var i = q.idea_id; if (!i) return;
+              cnt[i] = (cnt[i] || 0) + 1; (qsBy[i] = qsBy[i] || []).push(q);
+            });
+          });
+          return { lesson: l, title: byLes[l].title, ideas: ideas, cnt: cnt, qsBy: qsBy };
+        });
+      });
+      return Promise.all(jobs).then(function (les) {
+        var html = '', tot = 0, totIdeas = 0;
+        les.forEach(function (L) {
+          var shown = L.ideas.filter(function (x) { return L.cnt[x.idea_id]; });
+          var qn = 0; Object.keys(L.cnt).forEach(function (k) { qn += L.cnt[k]; });
+          if (!shown.length) return;
+          tot += qn; totIdeas += shown.length;
+          html += '<div class="exrow" style="--c:#6B2D8C"><div class="exrb"><b>' + ESC(L.title) + '</b>' +
+            '<span class="mut">' + num(shown.length) + ' أفكار · ' + num(qn) + ' سؤال · الدرس ' + ESC(L.lesson) + '</span></div></div>';
+          shown.forEach(function (x) {
+            var n = L.cnt[x.idea_id] || 0;
+            html += '<div class="exrow"><div class="exrb"><b>' + ESC(x.title || '') + '</b>' +
+              '<span class="mut">' + num(n) + ' سؤال' + (x.page ? ' · الشرح صفحة ' + num(x.page) : '') + '</span></div>' +
+              '<div class="exacts"><button class="exbtn" onclick="EXI.ideaRun(\'' + sid + '\',\'' + ESC(L.lesson) + '\',\'' + ESC(x.idea_id) + '\')">افتح الأسئلة</button></div></div>';
+          });
+        });
+        var body = document.getElementById('exbody');
+        if (!body) return;
+        body.innerHTML = html ? ('<div class="mut" style="padding:6px 4px 10px">' + num(totIdeas) + ' فكرة · ' + num(tot) + ' سؤال مربوطة بأفكارها</div>' + html)
+          : '<div class="warn">مفيش أفكار مربوطة بأسئلة في الباب ده لسه.</div>';
+      });
+    });
+  };
+  EXI.ideaRun = function (sid, lesson, ideaId) {
+    var ch = 1; try { ch = (typeof st !== 'undefined' && st && st.ch) || 1; } catch (e) { }
+    loadIndex().then(function (d) {
+      var rows = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-' + lesson + '-') === 0; });
+      return Promise.all(rows.map(function (x) {
+        return fetch('exam/bank/' + x.file + '?v=' + BV, { cache: 'force-cache' })
+          .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+      })).then(function (banks) {
+        var qs = [];
+        banks.forEach(function (b) { ((b && b.questions) || []).forEach(function (q) { if (q.idea_id === ideaId) qs.push(q); }); });
+        var m2 = mainEl();
+        if (!qs.length) { if (m2) m2.innerHTML = '<div class="warn">مفيش أسئلة على الفكرة دي.</div>'; return; }
+        ensureIdeasInapp(qs.map(function (q) { return { idea: q.idea_id, lessonKey: lesson }; })).then(function () {
+          EXI.start(sid, lesson, { k: 'idea', d: 'all', label: ideaId, part: 1, parts: 1, n: qs.length, qs: qs }, ch);
+        });
+      });
+    });
   };
   /* ===== أفكار الدرس: بلوك المفهوم تحت السؤال ===== */
   var IDF = {}, IDM = {};
