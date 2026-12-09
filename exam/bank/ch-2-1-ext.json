@@ -32,7 +32,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-a",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -80,11 +80,12 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-4-f",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "المركب (X) : أكسيد الحديد $\\ce{(III)}$ ، الغاز (Y) : $\\ce{CO2}$\n(١) • $\\ce{Fe2O3}$ + $\\ce{3CO}$ ⟶(> 700°C) $\\ce{2Fe}$ + $\\ce{3CO2}$\n(٢) يتم الكشف عن غاز $\\ce{CO2}$ بإمراره لفترة قصيرة فى ماء الجير الرائق (هيدروكسيد الكالسيوم) فيحدث تعكير لتكوُّن كربونات الكالسيوم التى لا تذوب فى الماء.",
-"answer_model": "المركب (X) : أكسيد الحديد $\\ce{(III)}$ ، الغاز (Y) : $\\ce{CO2}$\n(١) • $\\ce{Fe2O3}$ + $\\ce{3CO}$ ⟶(> 700°C) $\\ce{2Fe}$ + $\\ce{3CO2}$\n(٢) يتم الكشف عن غاز $\\ce{CO2}$ بإمراره لفترة قصيرة فى ماء الجير الرائق (هيدروكسيد الكالسيوم) فيحدث تعكير لتكوُّن كربونات الكالسيوم التى لا تذوب فى الماء."
+"answer_model": "المركب (X) : أكسيد الحديد $\\ce{(III)}$ ، الغاز (Y) : $\\ce{CO2}$\n(١) • $\\ce{Fe2O3}$ + $\\ce{3CO}$ ⟶(> 700°C) $\\ce{2Fe}$ + $\\ce{3CO2}$\n(٢) يتم الكشف عن غاز $\\ce{CO2}$ بإمراره لفترة قصيرة فى ماء الجير الرائق (هيدروكسيد الكالسيوم) فيحدث تعكير لتكوُّن كربونات الكالسيوم التى لا تذوب فى الماء.",
+"idea_from": "ch-1-4"
 },
 {
 "id": "CH-L05-0002",
@@ -112,7 +113,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -160,11 +161,12 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-3-a",
 "diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "خام الحديد ذو اللون الرمادى المصفر هو خام السيديريت $\\ce{FeCO3}$\n(١) • $\\ce{FeCO3}$ ⟶(Δ، بمعزل عن الهواء) $\\ce{FeO}$ + $\\ce{CO2}$• $\\ce{FeO}$ + $\\ce{2HCl}$ ⟶(dil) $\\ce{FeCl2}$ + $\\ce{H2O}$\n(٢) عند إضافة حمض $\\ce{HCl}$ إلى ملح كربونات الحديد $\\ce{(II)}$ يتصاعد غاز $\\ce{CO2}$ الذى يعكر ماء الجير الرائق.$\\ce{CO2}$ + $\\ce{Ca(OH)2}$ ⟶(S.T) $\\ce{CaCO3}$ + $\\ce{H2O}$",
-"answer_model": "خام الحديد ذو اللون الرمادى المصفر هو خام السيديريت $\\ce{FeCO3}$\n(١) • $\\ce{FeCO3}$ ⟶(Δ، بمعزل عن الهواء) $\\ce{FeO}$ + $\\ce{CO2}$• $\\ce{FeO}$ + $\\ce{2HCl}$ ⟶(dil) $\\ce{FeCl2}$ + $\\ce{H2O}$\n(٢) عند إضافة حمض $\\ce{HCl}$ إلى ملح كربونات الحديد $\\ce{(II)}$ يتصاعد غاز $\\ce{CO2}$ الذى يعكر ماء الجير الرائق.$\\ce{CO2}$ + $\\ce{Ca(OH)2}$ ⟶(S.T) $\\ce{CaCO3}$ + $\\ce{H2O}$"
+"answer_model": "خام الحديد ذو اللون الرمادى المصفر هو خام السيديريت $\\ce{FeCO3}$\n(١) • $\\ce{FeCO3}$ ⟶(Δ، بمعزل عن الهواء) $\\ce{FeO}$ + $\\ce{CO2}$• $\\ce{FeO}$ + $\\ce{2HCl}$ ⟶(dil) $\\ce{FeCl2}$ + $\\ce{H2O}$\n(٢) عند إضافة حمض $\\ce{HCl}$ إلى ملح كربونات الحديد $\\ce{(II)}$ يتصاعد غاز $\\ce{CO2}$ الذى يعكر ماء الجير الرائق.$\\ce{CO2}$ + $\\ce{Ca(OH)2}$ ⟶(S.T) $\\ce{CaCO3}$ + $\\ce{H2O}$",
+"idea_from": "ch-1-3"
 },
 {
 "id": "CH-L05-0003",
@@ -192,7 +194,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-b",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -240,7 +242,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) تتصاعد فقاعات غازية من $\\ce{CO2}$\n(٢) يتكون راسب أبيض اللون من $\\ce{BaSO4}$",
@@ -272,7 +274,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-a",
 "diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -320,11 +322,12 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-3-c",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) ينتج غاز $\\ce{CO2}$ والذى يعكر محلول هيدروكسيد الكالسيوم.(٢) ينتج غاز $\\ce{SO2}$ والذى يخضر محلول ثانى كرومات البوتاسيوم المحمض.",
-"answer_model": "(١) ينتج غاز $\\ce{CO2}$ والذى يعكر محلول هيدروكسيد الكالسيوم.(٢) ينتج غاز $\\ce{SO2}$ والذى يخضر محلول ثانى كرومات البوتاسيوم المحمض."
+"answer_model": "(١) ينتج غاز $\\ce{CO2}$ والذى يعكر محلول هيدروكسيد الكالسيوم.(٢) ينتج غاز $\\ce{SO2}$ والذى يخضر محلول ثانى كرومات البوتاسيوم المحمض.",
+"idea_from": "ch-1-3"
 },
 {
 "id": "CH-L05-0005",
@@ -352,7 +355,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-b",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -400,7 +403,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) أنيون الكبريتيت.(٢) $\\ce{Na^{+}}$ ، $\\ce{K^{+}}$ ، $\\ce{NH4^{+}}$",
@@ -432,7 +435,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-b",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -480,11 +483,12 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-1-g",
 "diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) (أ) +7(ب) +6\n(٢) (أ) بنفسجى.(ب) برتقالى.",
-"answer_model": "(١) (أ) +7(ب) +6\n(٢) (أ) بنفسجى.(ب) برتقالى."
+"answer_model": "(١) (أ) +7(ب) +6\n(٢) (أ) بنفسجى.(ب) برتقالى.",
+"idea_from": "ch-1-1"
 },
 {
 "id": "CH-L05-0007",
@@ -512,7 +516,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -560,7 +564,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) $\\ce{CO2}$ ، $\\ce{H2S}$ فقط.(٢) $\\ce{CO2}$ ، $\\ce{HCl}$ فقط.",
@@ -592,7 +596,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -640,7 +644,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "يكوّن محلول نترات الفضة راسب أصفر مع أنيونى الفوسفات $\\ce{PO4^{3-}}$ واليوديد $\\ce{I^{-}}$ ، و $\\ce{Ag3PO4}$ يذوب فى حمض $\\ce{HNO3}$ المخفف بينما $\\ce{AgI}$ لا يذوب فيه.(١) $\\ce{K3PO4}$ + $\\ce{3AgNO3}$ ⟶ $\\ce{3KNO3}$ + $\\ce{Ag3PO4}$\n(٢) • $\\ce{2KI}$ + $\\ce{H2SO4}$ ⟶(conc ، Δ) $\\ce{K2SO4}$ + $\\ce{2HI}$• $\\ce{2HI}$ + $\\ce{H2SO4}$ ⟶(conc) $\\ce{2H2O}$ + $\\ce{SO2}$ + $\\ce{I2}$",
@@ -672,7 +676,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -720,7 +724,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (6) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• الغاز (X) : $\\ce{CO2}$ ، الغاز (Y) : $\\ce{SO2}$• الأنيونين (1) ، (2) : $\\ce{CO3^{2-}}$ ، $\\ce{HCO3^{-}}$• الأنيونين (3) ، (4) : $\\ce{SO3^{2-}}$ ، $\\ce{S2O3^{2-}}$",
@@ -752,7 +756,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -800,7 +804,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "يستخدم كلوريد الباريوم للكشف عن أنيونى $\\ce{SO4^{2-}}$ ، $\\ce{PO4^{3-}}$ حيث يُكوِّن مع :• فوسفات الصوديوم راسب أبيض من فوسفات الباريوم يذوب فى حمض الهيدروكلوريك المخفف.• كبريتات الصوديوم راسب أبيض من كبريتات الباريوم $\\ce{BaSO4}$ لا يذوب فى حمض الهيدروكلوريك المخفف.• الراسب الأول : $\\ce{Ba3(PO4)2}$• الراسب الثانى : $\\ce{BaSO4}$",
@@ -832,7 +836,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -880,7 +884,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "عند تقريب فوهة الزجاجة (A) (حمض الهيدروكلوريك المركز) من فوهة الزجاجة (B) (محلول النشادر المركز) يتحد غاز كلوريد الهيدروجين المتصاعد من (A) مع غاز النشادر المتصاعد من (B) مكونًا سحب بيضاء من كلوريد الأمونيوم.$\\ce{NH3 + HCl -> NH4Cl}$",
@@ -912,7 +916,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -960,7 +964,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-a",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "• الملاحظة الأولى : تصاعد فقاعات غازية.• الملاحظة الثانية : ظهور راسب أصفر اللون لتعلق الكبريت فى المحلول.",
@@ -993,7 +997,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1041,7 +1045,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1089,7 +1093,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1137,7 +1141,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1185,7 +1189,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1233,7 +1237,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1281,7 +1285,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -1330,7 +1334,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1378,7 +1382,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1426,7 +1430,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -1475,7 +1479,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1523,7 +1527,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1571,7 +1575,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-1-q",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1591,7 +1595,8 @@
 "t": "+4 ، +6"
 }
 ],
-"answer": "ب"
+"answer": "ب",
+"idea_from": "ch-1-1"
 },
 {
 "id": "CH-L05-0026",
@@ -1619,7 +1624,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
@@ -1668,7 +1673,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-4-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1688,7 +1693,8 @@
 "t": "(A) : $\\ce{FeSO4}$ ، (B) : $\\ce{FeO}$ ، (C) : $\\ce{SO3}$"
 }
 ],
-"answer": "ب"
+"answer": "ب",
+"idea_from": "ch-1-4"
 },
 {
 "id": "CH-L05-0028",
@@ -1716,7 +1722,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-4-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1736,7 +1742,8 @@
 "t": "(X) : $\\ce{FeSO4}$ ، (Y) : $\\ce{NaNO2}$"
 }
 ],
-"answer": "د"
+"answer": "د",
+"idea_from": "ch-1-4"
 },
 {
 "id": "CH-L05-0029",
@@ -1764,7 +1771,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1812,7 +1819,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1860,7 +1867,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1908,7 +1915,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1956,7 +1963,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2004,7 +2011,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2052,7 +2059,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2100,7 +2107,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
 "options": [
 {
@@ -2148,7 +2155,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2196,7 +2203,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2244,7 +2251,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2292,7 +2299,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2340,7 +2347,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2388,7 +2395,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
@@ -2437,7 +2444,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2485,7 +2492,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2533,7 +2540,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-h",
 "diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -2581,7 +2588,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-1-4-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2601,7 +2608,8 @@
 "t": "تتكون مجموعة من الغازات، إحداها يُخضر محلول برمنجنات البوتاسيوم المحمض."
 }
 ],
-"answer": "أ"
+"answer": "أ",
+"idea_from": "ch-1-4"
 },
 {
 "id": "CH-L05-0047",
@@ -2629,7 +2637,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -2678,7 +2686,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2726,7 +2734,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2774,7 +2782,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-h",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -2822,7 +2830,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-e",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2870,7 +2878,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2918,7 +2926,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -2966,7 +2974,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3014,7 +3022,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3062,7 +3070,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3110,7 +3118,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3158,7 +3166,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -3207,7 +3215,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-k",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3255,7 +3263,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3303,7 +3311,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -3352,7 +3360,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3400,7 +3408,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3448,7 +3456,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3496,7 +3504,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3544,7 +3552,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3592,7 +3600,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3640,7 +3648,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3688,7 +3696,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3736,7 +3744,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3784,7 +3792,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3832,7 +3840,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -3881,7 +3889,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3929,7 +3937,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -3977,7 +3985,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4025,7 +4033,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4073,7 +4081,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-o",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
 "options": [
 {
@@ -4121,7 +4129,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4169,7 +4177,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-o",
 "diff_reason": "خطوتان، السؤال متعدد الأجزاء (2)",
 "options": [
 {
@@ -4217,7 +4225,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-m",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -4266,7 +4274,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-m",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4314,7 +4322,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-m",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4362,7 +4370,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4410,7 +4418,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4458,7 +4466,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-m",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -4507,7 +4515,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-n",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4555,7 +4563,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4603,7 +4611,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4651,7 +4659,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (3)",
 "options": [
 {
@@ -4699,7 +4707,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4747,7 +4755,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4795,7 +4803,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4843,7 +4851,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4891,7 +4899,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-n",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4939,7 +4947,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -4987,7 +4995,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5035,7 +5043,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5083,7 +5091,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5131,7 +5139,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5179,7 +5187,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5227,7 +5235,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5275,7 +5283,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-o",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5323,7 +5331,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5371,7 +5379,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5419,7 +5427,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5467,7 +5475,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5515,7 +5523,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "خطوتان، الشكل لازم يتقري الأول",
 "options": [
 {
@@ -5564,7 +5572,7 @@
 "mapping_rule": "1:1",
 "diff": "easy",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -5612,7 +5620,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -5661,7 +5669,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -5710,7 +5718,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-p",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -5759,7 +5767,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-2-1-l",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
