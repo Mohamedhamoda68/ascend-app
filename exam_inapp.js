@@ -259,16 +259,16 @@
     try { var p = ((q.source || {}).parts || [])[0] || {}; return num(p.label || ''); } catch (e) { return ''; }
   }
   function mapQ(q) {
-    if (q && q.type === 'essay') return { id: q.id, q: q.question || '', o: [], a: -1, why: q.answer_model || q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), essay: true, psg: q._psg || '' };
+    if (q && q.type === 'essay') return { id: q.id, idea: q.idea_id || '', q: q.question || '', o: [], a: -1, why: q.answer_model || q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), essay: true, psg: q._psg || '' };
     var img = (OPT && OPT[q.id]) || null;
     var opts = (q.options || []).map(function (o) { return (o && (o.t != null ? o.t : o)) || ''; });
     var a = (typeof q.answer === 'string' && LET[q.answer] != null) ? LET[q.answer] : (typeof q.answer === 'number' ? q.answer : -1);
     if (img && img.o && img.o.length === 4) {
       opts = img.o.map(function (p) { return '@@' + p; });
       if (typeof img.a === 'number' && img.a >= 0) a = img.a;
-      return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), tr: q.type === 'translation', dir: q.direction || '' };
+      return { id: q.id, idea: q.idea_id || '', q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: false, src: srclab(q), tr: q.type === 'translation', dir: q.direction || '' };
     }
-    return { id: q.id, q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q), src: srclab(q), psg: q._psg || '', tr: q.type === 'translation', dir: q.direction || '', noKey: (q.answer == null || q.answer === '') };
+    return { id: q.id, idea: q.idea_id || '', q: q.question || '', o: opts, a: a, why: q.explanation || '', fig: q.figure || '', diff: q.diff || '', lo: letterOnly(q), src: srclab(q), psg: q._psg || '', tr: q.type === 'translation', dir: q.direction || '', noKey: (q.answer == null || q.answer === '') };
   }
   function optHTML(txt) {
     if (String(txt).indexOf('@@') === 0) return '<img class="exoimg" src="exam/' + ESC(String(txt).slice(2)) + '" alt="لوحة" loading="lazy">';
@@ -374,6 +374,42 @@
     hideMissingPdf();
     window.scrollTo(0, 0);
   };
+  /* ===== أفكار الدرس: بلوك المفهوم تحت السؤال ===== */
+  var IDF = {}, IDM = {};
+  function ideaStemOf(ideaId, sid) {
+    var p = String(ideaId || '').split('-');
+    if (p.length < 2) return '';
+    var lk = p.slice(0, -1).join('-');
+    return lk.indexOf(sid + '-') === 0 ? lk : sid + '-' + lk;
+  }
+  function loadIdeaFile(stem) {
+    if (!stem) return Promise.resolve(false);
+    if (IDF[stem]) return IDF[stem];
+    IDF[stem] = fetch('exam/ideas/' + stem + '.json?v=' + BV, { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (a) { (a || []).forEach(function (x) { if (x && x.idea_id) IDM[x.idea_id] = x; }); return true; })
+      .catch(function () { return false; });
+    return IDF[stem];
+  }
+  function curSid() { try { return (typeof st !== 'undefined' && st && st.s) ? st.s : 'ph'; } catch (e) { return 'ph'; } }
+  function ensureIdeasInapp(qs) {
+    var sid = curSid(), stems = {};
+    qs.forEach(function (x) {
+      if (x.lessonKey) stems[(sid === 'ph' ? '' : sid + '-') + x.lessonKey] = 1;
+      if (x.idea) { var s2 = ideaStemOf(x.idea, sid); if (s2) stems[s2] = 1; }
+    });
+    return Promise.all(Object.keys(stems).map(loadIdeaFile));
+  }
+  function ideaHTML(q) {
+    var it = (q && q.idea) ? IDM[q.idea] : null;
+    if (!it) return '';
+    var sid = curSid(), lk = (sid === 'ph' ? q.lessonKey : sid + '-' + q.lessonKey);
+    var lm = (MAP || {})[lk] || {};
+    var pdf = it.pdf || lm.pdf || '', pg = +it.page || 0, link = '';
+    if (pdf && pg) link = '<a class="ibl" href="' + ESC(pdf) + '#page=' + pg + '" target="_blank" rel="noopener">الشرح صفحة ' + pg + '</a>';
+    else if (pdf) link = '<a class="ibl" href="' + ESC(pdf) + '" target="_blank" rel="noopener">الشرح</a>';
+    return '<div class="ideablk"><div class="ibt">' + ESC(it.title || '') + '</div>' + link + '</div>';
+  }
   EXI.start = function (sid, target, set, ch) {
     var m = mainEl(); if (!m) return;
     try { document.body.style.setProperty('--acc', ACC); } catch (e) { }
@@ -382,7 +418,8 @@
     Q = (set.qs || []).map(mapQ);
     if (String(target) === '@@ALL') { shT0 = Date.now(); } else { shT0 = 0; }
     if (!Q.length) { m.innerHTML = '<div class="warn">الامتحان ده فاضي.</div>'; return; }
-    EXI.quiz();
+    Q.forEach(function (x) { x.lessonKey = target; });
+    ensureIdeasInapp(Q).then(function () { EXI.quiz(); }, function () { EXI.quiz(); });
   };
   var lessonTag = '', paperTitle = '';
   function qtHTML(t) {
@@ -501,7 +538,7 @@
     m.innerHTML = '<div class="v2qhead"><button class="v2qx" aria-label="إغلاق" onclick="EXI.close()"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#6B6F80" stroke-width="2.4" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="v2qbar"><i style="width:' + pct + '%"></i></div>' + (shT0 ? '<div class="v2qcount" id="shtmr" style="margin-inline-end:10px;font-variant-numeric:tabular-nums">00:00</div>' : '') + '<div class="v2qcount">' + ESC((qi + 1) + ' / ' + Q.length) + '</div></div>' +
       '<div class="v2tags">' + tags + '</div>' +
-      psg + qtHTML(q.q) + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why +
+      psg + qtHTML(q.q) + (q.src ? '<div class="exsrc">المصدر: ' + ESC(q.src) + '</div>' : '') + fig + opts + hint + why + ideaHTML(q) +
       '<button class="v2next" ' + ((answered == null && !isEssay) ? 'disabled' : '') + ' onclick="EXI.next()">' + (qi + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>';
     window.scrollTo(0, 0);
     if (shT0) {

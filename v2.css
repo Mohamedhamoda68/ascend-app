@@ -402,3 +402,8 @@ body.v2chap #main .u3chips>span:not(.miss),body.v2unit #main .u3chips>span:not(.
 body.v2chap #main .u3chips>span.miss,body.v2unit #main .u3chips>span.miss{display:inline-flex;align-items:center;justify-content:center;min-width:48px;padding:3px 10px;border-radius:999px}
 body.v2chap #main .u3chips>span.v2qcnt,body.v2unit #main .u3chips>span.v2qcnt{min-width:0;padding:3px 9px;background:#E9F6EE!important;border:1px solid #CFE9DA!important;color:#1F7A4D!important;font-weight:800}
 @media(max-width:400px){body.v2chap #main .u3chips,body.v2unit #main .u3chips{gap:6px}body.v2chap #main .u3chips>span:not(.miss),body.v2unit #main .u3chips>span:not(.miss){min-width:44px;padding:3px 8px}}
+
+/* بلوك المفهوم تحت سؤال الامتحان */
+.ideablk{border:1px solid #DCE7F5;border-radius:12px;padding:10px 12px;margin-top:10px;background:#F5F9FF}
+.ideablk .ibt{font-weight:800;font-size:13.5px;color:#1B4F72;line-height:1.7}
+.ideablk .ibl{display:inline-block;margin-top:6px;font-size:12.5px;color:#0E6E8C;text-decoration:none;border:1px solid #B9DEEC;border-radius:8px;padding:5px 10px;background:#EAF7FC;font-weight:700}

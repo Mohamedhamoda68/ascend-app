@@ -21,7 +21,7 @@
   var app = document.getElementById('app');
   var printroot = document.getElementById('printroot');
   var S = { manifest: [], cache: {}, exam: null, i: 0, tick: null };
-  var IDEAS = {}, LMAP = null;
+  var IDEAS = {}, IDEAS_BY_ID = {}, IDST = {}, LMAP = null;
 
   /* ---------- utils ---------- */
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
@@ -186,27 +186,51 @@
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (arr) {
         var m = {};
-        (arr || []).forEach(function (x) { if (x && x.idea_id) m[x.idea_id] = x; });
+        (arr || []).forEach(function (x) { if (x && x.idea_id) { m[x.idea_id] = x; IDEAS_BY_ID[x.idea_id] = x; } });
         IDEAS[key] = m; return m;
       })
       .catch(function () { IDEAS[key] = {}; return {}; });
   }
+  /* ملف أفكار أي مفهوم: من المعرّف نفسه (ch-1-1-m -> ch-1-1 / 1-1-m -> ph-1-1) */
+  function ideaStem(ideaId) {
+    var sid = S.subject || 'ph', p = String(ideaId || '').split('-');
+    if (p.length < 2) return '';
+    var lk = p.slice(0, -1).join('-');
+    return lk.indexOf(sid + '-') === 0 ? lk : sid + '-' + lk;
+  }
+  function loadIdeaFile(stem) {
+    if (!stem) return Promise.resolve(false);
+    if (IDST[stem]) return IDST[stem];
+    IDST[stem] = fetch('ideas/' + stem + '.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (arr) {
+        (arr || []).forEach(function (x) { if (x && x.idea_id) IDEAS_BY_ID[x.idea_id] = x; });
+        return true;
+      })
+      .catch(function () { return false; });
+    return IDST[stem];
+  }
   function ensureIdeas(qs) {
-    var ls = {};
-    qs.forEach(function (x) { if (x.lesson) ls[x.lesson] = 1; });
-    return Promise.all(Object.keys(ls).map(getIdeas))
-      .then(function () { return getLessonMap(); });
+    var ls = {}, stems = {};
+    qs.forEach(function (x) {
+      if (x.lesson) { ls[x.lesson] = 1; stems[(S.subject || 'ph') + '-' + x.lesson] = 1; }
+      if (x.idea) { var st = ideaStem(x.idea); if (st) stems[st] = 1; }
+    });
+    return Promise.all([
+      Promise.all(Object.keys(ls).map(getIdeas)),
+      Promise.all(Object.keys(stems).map(loadIdeaFile))
+    ]).then(function () { return getLessonMap(); });
   }
   function ideaHtml(lesson, ideaId, cls) {
-    var m = IDEAS[(S.subject || 'ph') + '|' + lesson] || {}, it = ideaId ? m[ideaId] : null;
+    var m = IDEAS[(S.subject || 'ph') + '|' + lesson] || {}, it = ideaId ? (IDEAS_BY_ID[ideaId] || m[ideaId]) : null;
     if (!it) {
       /* احتياطي: مفيش فكرة متطابقة → زرار يفتح بداية شرح الدرس */
-      var lm0 = LMAP && LMAP[lesson];
+      var lm0 = LMAP && LMAP[((S.subject && S.subject !== 'ph') ? S.subject + '-' + lesson : lesson)];
       if (!lm0 || !lm0.pdf) return '';
       return '<div class="ideablk ' + (cls || '') + '"><div class="ibt">الشرح</div>' +
         '<a class="ibl" href="' + esc(pdfUrl(lm0.pdf) + '#page=1') + '" target="_blank" rel="noopener">الشرح صفحة 1</a></div>';
     }
-    var pg = +it.page || 0, lm = LMAP && LMAP[lesson], link = '';
+    var pg = +it.page || 0, lm = LMAP && LMAP[((S.subject && S.subject !== 'ph') ? S.subject + '-' + lesson : lesson)], link = '';
     var ipdf = it.pdf || (lm && lm.pdf);
     if (pg && ipdf) {
       link = '<a class="ibl" href="' + esc(pdfUrl(ipdf) + '#page=' + pg) +
