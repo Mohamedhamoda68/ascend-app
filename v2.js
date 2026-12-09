@@ -217,6 +217,19 @@
           var sp=t.querySelector('span');
           if(sp && sp.textContent.trim()==='\u0645\u0643\u062a\u0645\u0644'){ sp.textContent='\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u062c\u0627\u0647\u0632'; t.classList.add('v2contentstat'); }
         });
+        try{
+          var _sj=sj; if(!_sj){ try{ _sj=(window.ALL||[]).find(function(x){return x.id==st.s}); }catch(e){} }
+          var _u=(_sj&&_sj.units&&_sj.units[st.i])||null;
+          var _reals=_u?((_u.lessons||[]).filter(function(L){return !isBundleLesson(L.t)})):[];
+          var _B=window.V2BANK||{};
+          [].forEach.call(main.querySelectorAll('.u3c'),function(card,ci){
+            var n=(_B[st.s+'|'+st.i+'|'+ci]||[]).length; if(!n) return;
+            if(!_reals[ci]) return;
+            if(card.querySelector('.v2qcnt')) return;
+            var chip=[].find.call(card.querySelectorAll('.u3pp'),function(e){return e.textContent.trim()==='أسئلة'});
+            if(chip) chip.insertAdjacentHTML('afterend','<span class="v2qcnt">'+arNum(n)+' سؤال</span>');
+          });
+        }catch(e){}
         [].forEach.call(main.querySelectorAll('.u3c'),function(card){
           var pp=[].map.call(card.querySelectorAll('.u3pp'),function(e){return e.textContent.trim()});
           if(pp.length===3 && pp[0]===pp[1] && pp[1]===pp[2]){
@@ -288,6 +301,7 @@
         '<div class="v2hrow"><div class="v2bar"><i style="width:'+pct+'%"></i></div><button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
       '<div class="v2note">'+(files.length?('الدرس فيه <b>'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
+      (Q.list.length?('<button class="v2drill v2drilltop" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'')+
       vidBlock()+
       '<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>'+
       '<div id="v2exbar" class="v2exbar"></div>'+
