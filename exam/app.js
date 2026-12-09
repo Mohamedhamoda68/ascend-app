@@ -511,13 +511,23 @@
     card.appendChild(el('div', 'qtext', esc(q.text)));
     if (q.img) card.appendChild(figure(q.img, 'qimg'));
     var opts = el('div', 'opts');
+    var answered = cur != null && hasKey(q);
     q.options.forEach(function (op, ix) {
-      var d = el('div', 'opt' + (cur === ix ? ' sel' : ''),
+      var cls = 'opt' + (cur === ix ? ' sel' : '');
+      if (answered) { if (ix === q.answer) cls += ' right'; else if (cur === ix) cls += ' wrong'; }
+      var d = el('div', cls,
         '<span class="k">' + LET[ix] + '</span><span>' + esc(op) + '</span>');
       d.onclick = function () { e.answers[S.i] = ix; screenExam(); };
       opts.appendChild(d);
     });
     card.appendChild(opts);
+    if (answered) {
+      var okNow = cur === q.answer;
+      card.appendChild(el('div', 'exp',
+        '<b class="' + (okNow ? 'ok' : 'no') + '">' +
+        (okNow ? 'إجابة صحيحة' : 'إجابة خاطئة — الصح ' + LET[q.answer]) + '</b>' +
+        (q.explain ? '<br>' + esc(q.explain) : '')));
+    }
     if (!e.qs.some(function (z) { return hasKey(z.q); })) {
       card.appendChild(el('div', 'mut', '<b style="color:#C06B22">الورقة دي بدون مفتاح إجابة</b> — للمراجعة بس، مفيش تصحيح ولا درجة.'));
     }
