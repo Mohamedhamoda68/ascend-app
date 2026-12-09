@@ -1,0 +1,868 @@
+{
+ "lesson": "2-12",
+ "title": "امتحان الوحدة",
+ "chapter": 2,
+ "questions": [
+  {
+   "id": "AR-SIM-2-12-001",
+   "question": "ما تثنية «الداعي» في الرفع؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الداعيان"
+    },
+    {
+     "k": "ب",
+     "t": "الداعان"
+    },
+    {
+     "k": "ج",
+     "t": "الداعون"
+    },
+    {
+     "k": "د",
+     "t": "الداعي"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "تثبت ياء المنقوص عند التثنية فتقول الداعيان رفعًا والداعيين نصبًا وجرًا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاسم المنقوص"
+  },
+  {
+   "id": "AR-SIM-2-12-002",
+   "question": "ما جمع «الداعي» جمع مذكر سالمًا في الرفع؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "الداعيون"
+    },
+    {
+     "k": "ب",
+     "t": "الداعون"
+    },
+    {
+     "k": "ج",
+     "t": "الداعيان"
+    },
+    {
+     "k": "د",
+     "t": "الدواعي"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "تحذف ياء المنقوص عند جمعه جمع مذكر سالمًا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاسم المنقوص"
+  },
+  {
+   "id": "AR-SIM-2-12-003",
+   "question": "كيف تكتب «قاضي» النكرة المنونة في حالة الجر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قاضيٍ بإثبات الياء"
+    },
+    {
+     "k": "ب",
+     "t": "قاضيًا"
+    },
+    {
+     "k": "ج",
+     "t": "قاضٍ بحذف الياء وتنوين العوض"
+    },
+    {
+     "k": "د",
+     "t": "القاضٍ"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "تحذف ياء المنقوص النكرة المنونة رفعًا وجرًا ويعوض عنها بتنوين الكسر.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاسم المنقوص"
+  },
+  {
+   "id": "AR-SIM-2-12-004",
+   "question": "متى تبقى ياء المنقوص؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "في الرفع والجر دائمًا"
+    },
+    {
+     "k": "ب",
+     "t": "في الجر فقط"
+    },
+    {
+     "k": "ج",
+     "t": "لا تبقى أبدًا"
+    },
+    {
+     "k": "د",
+     "t": "في النصب ومع أل ومع الإضافة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تبقى نصبًا (قاضيًا)، ومع أل (القاضي)، ومضافًا (قاضي المدينة).",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاسم المنقوص"
+  },
+  {
+   "id": "AR-SIM-2-12-005",
+   "question": "كيف تكتب «قاضي» المضاف في «جاء ... المدينة»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "جاء قاضي المدينة"
+    },
+    {
+     "k": "ب",
+     "t": "جاء قاضٍ المدينة"
+    },
+    {
+     "k": "ج",
+     "t": "جاء قاضيٌ المدينة"
+    },
+    {
+     "k": "د",
+     "t": "جاء قاضٌ المدينة"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "الياء لا تحذف إذا كان الاسم مضافًا.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "الاسم المنقوص"
+  },
+  {
+   "id": "AR-SIM-2-12-006",
+   "question": "ما صيغة الفعل الماضي المبني للمجهول من «كتب»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "كَتَب"
+    },
+    {
+     "k": "ب",
+     "t": "كُتِب"
+    },
+    {
+     "k": "ج",
+     "t": "كِتُب"
+    },
+    {
+     "k": "د",
+     "t": "كَتِب"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "يضم أوله ويكسر ما قبل آخره.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "نائب الفاعل"
+  },
+  {
+   "id": "AR-SIM-2-12-007",
+   "question": "ما نائب الفاعل؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم منصوب بعد فعل مبني للمعلوم"
+    },
+    {
+     "k": "ب",
+     "t": "فعل يبنى للمعلوم"
+    },
+    {
+     "k": "ج",
+     "t": "اسم مرفوع بعد فعل مبني للمجهول يحل محل الفاعل المحذوف"
+    },
+    {
+     "k": "د",
+     "t": "حرف يرفع الفاعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "نائب الفاعل اسم مرفوع يقع بعد فعل مبني للمجهول ويحل محل الفاعل بعد حذفه.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "نائب الفاعل"
+  },
+  {
+   "id": "AR-SIM-2-12-008",
+   "question": "كيف يبنى للمجهول الماضي المبدوء بهمزة وصل مثل «استخرج»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يضم أوله ويفتح ثانيه"
+    },
+    {
+     "k": "ب",
+     "t": "يكسر أوله ويضم ثالثه"
+    },
+    {
+     "k": "ج",
+     "t": "يفتح أوله ويكسر ثانيه"
+    },
+    {
+     "k": "د",
+     "t": "يضم أوله وثالثه ويكسر ما قبل آخره"
+    }
+   ],
+   "answer": "د",
+   "explanation": "تنتقل الضمة إلى الحرف الثالث لأن همزة الوصل لا تقبل الضمة: اُستُخرِج.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "نائب الفاعل"
+  },
+  {
+   "id": "AR-SIM-2-12-009",
+   "question": "ماذا يحدث لـ«الدرس» في «كُتب الدرسُ»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "يصير نائب فاعل لأنه ناب عن الفاعل المحذوف"
+    },
+    {
+     "k": "ب",
+     "t": "يبقى مفعولًا به"
+    },
+    {
+     "k": "ج",
+     "t": "يصير فاعلًا أصليًا"
+    },
+    {
+     "k": "د",
+     "t": "يصير مبتدأ"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المفعول به هو الذي صار نائبًا عن الفاعل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "نائب الفاعل"
+  },
+  {
+   "id": "AR-SIM-2-12-010",
+   "question": "ما المصدر؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "اسم مشتق يدل على الفاعل"
+    },
+    {
+     "k": "ب",
+     "t": "اسم جامد يدل على الحدث مجردًا من الزمن"
+    },
+    {
+     "k": "ج",
+     "t": "اسم يدل على الحدث والزمن"
+    },
+    {
+     "k": "د",
+     "t": "وصف يدل على من وقع عليه الفعل"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "المصدر يدل على الحدث وحده بلا زمن ولا فاعل ولا مفعول.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر"
+  },
+  {
+   "id": "AR-SIM-2-12-011",
+   "question": "كيف يعرف مصدر الفعل الثلاثي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "قياسي على وزن واحد"
+    },
+    {
+     "k": "ب",
+     "t": "على وزن اسم الفاعل"
+    },
+    {
+     "k": "ج",
+     "t": "سماعي يحفظ من المعجم"
+    },
+    {
+     "k": "د",
+     "t": "بزيادة ميم"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "ليس لمصدر الثلاثي قاعدة مطردة بل يحفظ.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر"
+  },
+  {
+   "id": "AR-SIM-2-12-012",
+   "question": "ما مصدر «أكرم»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تكريم"
+    },
+    {
+     "k": "ب",
+     "t": "مكرم"
+    },
+    {
+     "k": "ج",
+     "t": "أكرام"
+    },
+    {
+     "k": "د",
+     "t": "إكرام"
+    }
+   ],
+   "answer": "د",
+   "explanation": "مصدر غير الثلاثي على وزن الماضي مع كسر ما قبل آخره.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر"
+  },
+  {
+   "id": "AR-SIM-2-12-013",
+   "question": "ما مصدر «تعلّم»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "تعلُّم بضم ما قبل الآخر"
+    },
+    {
+     "k": "ب",
+     "t": "تعليم بكسر ما قبل الآخر"
+    },
+    {
+     "k": "ج",
+     "t": "تعلام"
+    },
+    {
+     "k": "د",
+     "t": "معلم"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "يضم ما قبل الآخر للدلالة على التضعيف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر"
+  },
+  {
+   "id": "AR-SIM-2-12-014",
+   "question": "ما مصدر «استخرج»؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "استخرَج"
+    },
+    {
+     "k": "ب",
+     "t": "استخراج"
+    },
+    {
+     "k": "ج",
+     "t": "مستخرَج"
+    },
+    {
+     "k": "د",
+     "t": "تخريج"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "على وزن الماضي مع كسر ما قبل آخره وزيادة ألف.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر"
+  },
+  {
+   "id": "AR-SIM-2-12-015",
+   "question": "ما المصدر الميمي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "مصدر مبدوء بتاء"
+    },
+    {
+     "k": "ب",
+     "t": "مصدر آخره ياء مشددة وتاء"
+    },
+    {
+     "k": "ج",
+     "t": "مصدر مبدوء بميم زائدة لغير المفاعلة"
+    },
+    {
+     "k": "د",
+     "t": "وصف مشتق من الفعل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مثل مدخل ومخرج وملعب.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر الميمي"
+  },
+  {
+   "id": "AR-SIM-2-12-016",
+   "question": "لماذا ليست «مقاتلة» مصدرًا ميميًّا؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لأنها فعل"
+    },
+    {
+     "k": "ب",
+     "t": "لأنها اسم آلة"
+    },
+    {
+     "k": "ج",
+     "t": "لأنها بلا ميم"
+    },
+    {
+     "k": "د",
+     "t": "لأن ميمها أصلية في وزن المفاعلة"
+    }
+   ],
+   "answer": "د",
+   "explanation": "احترز التعريف بـ«لغير المفاعلة».",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر الميمي"
+  },
+  {
+   "id": "AR-SIM-2-12-017",
+   "question": "لماذا يكتب «مَوْعِد» بكسر العين؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "لأنه من وعد يعد فحذفت فاؤه في المضارع"
+    },
+    {
+     "k": "ب",
+     "t": "لأنه من أكرم"
+    },
+    {
+     "k": "ج",
+     "t": "لأنه اسم آلة"
+    },
+    {
+     "k": "د",
+     "t": "لأنه مصدر صناعي"
+    }
+   ],
+   "answer": "أ",
+   "explanation": "المثال صحيح الآخر المحذوف الفاء في المضارع يصاغ ميميه على مفعِل.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر الميمي"
+  },
+  {
+   "id": "AR-SIM-2-12-018",
+   "question": "ما وزن اسم المرة من الثلاثي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فِعلة بكسر الفاء"
+    },
+    {
+     "k": "ب",
+     "t": "فَعلة بفتح الفاء"
+    },
+    {
+     "k": "ج",
+     "t": "مَفعَل"
+    },
+    {
+     "k": "د",
+     "t": "فعّال"
+    }
+   ],
+   "answer": "ب",
+   "explanation": "مثل ضربة وشربة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المرة والهيئة"
+  },
+  {
+   "id": "AR-SIM-2-12-019",
+   "question": "ما وزن اسم الهيئة من الثلاثي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "فَعلة بفتح الفاء"
+    },
+    {
+     "k": "ب",
+     "t": "مِفعال"
+    },
+    {
+     "k": "ج",
+     "t": "فِعلة بكسر الفاء"
+    },
+    {
+     "k": "د",
+     "t": "فعيل"
+    }
+   ],
+   "answer": "ج",
+   "explanation": "مثل جلسة ومشية.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المرة والهيئة"
+  },
+  {
+   "id": "AR-SIM-2-12-020",
+   "question": "أي مما يلي مصدر صناعي؟",
+   "options": [
+    {
+     "k": "أ",
+     "t": "منفعة"
+    },
+    {
+     "k": "ب",
+     "t": "ضربة"
+    },
+    {
+     "k": "ج",
+     "t": "مدخل"
+    },
+    {
+     "k": "د",
+     "t": "الحرية"
+    }
+   ],
+   "answer": "د",
+   "explanation": "المصدر الصناعي بزيادة ياء مشددة وتاء مربوطة.",
+   "figure": "",
+   "diff": "medium",
+   "diff_source": "generated",
+   "off_syllabus": false,
+   "idea_id": null,
+   "source": {
+    "type": "sim",
+    "category": "محاكاة ثانوية عامة",
+    "group": "محاكاة",
+    "parts": [
+     {
+      "category": "محاكاة ثانوية عامة",
+      "year": null,
+      "label": "محاكاة ثانوية عامة",
+      "url": null
+     }
+    ]
+   },
+   "diff_reason": "المصدر الصناعي"
+  }
+ ],
+ "section": "ext"
+}
