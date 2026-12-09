@@ -164,8 +164,12 @@ def build(lesson, title, chapter, qs, secname, essay_only=False):
 <link rel="stylesheet" href="../../vendor/katex/katex.min.css">
 <style>{CSS}</style></head><body>'''
     n = len(mcq) + len(ess)
-    what = 'كل سؤال اختيار من متعدد بأربعة خيارات' if not ess else (
-        'أسئلة اختيار من متعدد + أسئلة مقالية بمساحة إجابة' if mcq else 'أسئلة مقالية بمساحة إجابة كاملة')
+    if not ess:
+        what = 'كل سؤال اختيار من متعدد بأربعة خيارات'
+    elif mcq:
+        what = ar(len(mcq)) + ' اختيار من متعدد + ' + ar(len(ess)) + ' مقالي بمساحة إجابة'
+    else:
+        what = 'أسئلة مقالية بمساحة إجابة كاملة'
     p1 = [head, '<div class="sheet">',
           '<div class="top"><div class="brand">ASCEND<small>من تطوير محمد حموده · الثانوية العامة ٢٠٢٧</small></div>',
           f'<div class="who"><div>المادة: <b>الفيزياء</b></div><div>الباب: <b>{ar(chapter)}</b></div><div>الدرس: <b>{ltr(ar(esc(lesson)))}</b></div><div>القسم: <b>{esc(secname)}</b></div></div></div>',

@@ -108,7 +108,11 @@
         var yrAr = yr.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
         if (gen) return 'مولّد';
         if (!lab) return 'بنك الدرس';
-        if (yr && (lab.indexOf(yr) >= 0 || lab.indexOf(yrAr) >= 0)) yr = '';
+        if (yr) {
+          var y2 = yr.slice(-2), y2Ar = y2.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+          if (lab.indexOf(yr) >= 0 || lab.indexOf(yrAr) >= 0 ||
+              (y2 && (new RegExp('(^|\\D)' + y2 + '(\\D|$)').test(lab)) || lab.indexOf(y2Ar) >= 0)) yr = '';
+        }
         return [lab, yr].filter(function (z) { return z !== ''; }).join(' ');
       })()
     };
@@ -295,6 +299,9 @@
     return take.easy.concat(take.medium, take.hard);
   }
   var DIFFS = [['easy', 'سهل'], ['medium', 'متوسط'], ['hard', 'صعب'], ['graded', 'متدرّج']];
+  /* اسم المادة في العنوان والتبويب: من subject الصفحة مش مثبت على الفيزياء */
+  var SUBJ_AR = { ph: 'الفيزياء', chem: 'الكيمياء', ar: 'اللغة العربية', en: 'اللغة الإنجليزية', bi: 'الأحياء', geo: 'الجيولوجيا' };
+  function subjName() { return SUBJ_AR[S.subject] || 'الفيزياء'; }
   function diffPool(all, d) { return d === 'graded' ? graded(all) : all.filter(function (x) { return x.q.diff === d; }); }
 
   function lessonExams(all, b) {
@@ -320,12 +327,12 @@
     if (S.tick) { clearInterval(S.tick); S.tick = null; }
     var type = pre.type || 'lesson';
     app.innerHTML = '';
-    app.appendChild(el('div', 'hd', '<div><h1>امتحانات الفيزياء</h1>' +
+    app.appendChild(el('div', 'hd', '<div><h1>امتحانات ' + esc(subjName()) + '</h1>' +
       '<div class="sub">ASCEND · درس · باب · شامل بأربع صعوبات · تصحيح فوري · ورقة A4</div></div>'));
 
     var card = el('div', 'card');
     var tabs = el('div', 'tabs');
-    [['lesson', 'امتحان درس'], ['chapter', 'امتحان باب'], ['full', 'شامل على الفيزياء']].forEach(function (t) {
+    [['lesson', 'امتحان درس'], ['chapter', 'امتحان باب'], ['full', 'شامل على ' + subjName()]].forEach(function (t) {
       var b = el('div', 'tab' + (type === t[0] ? ' on' : ''), t[1]);
       b.onclick = function () { pre.type = t[0]; screenStart(pre); };
       tabs.appendChild(b);
@@ -745,7 +752,7 @@
       '<div class="top"><div class="brand">ASCEND<small>من تطوير محمد حموده · الثانوية العامة</small></div>' +
       '<div class="who"><div>التاريخ: <b><bdi>' + today() + '</bdi></b></div>' +
       '<div>نوع الامتحان: <b>' + esc(res.label) + '</b></div></div></div>' +
-      '<h2>ورقة نتيجة امتحان الفيزياء</h2>' +
+      '<h2>ورقة نتيجة امتحان ' + esc(subjName()) + '</h2>' +
       '<div class="meta">الطالب: <b>' + esc(res.name) + '</b> · المدة: ' + res.minutes + ' دقيقة · الزمن المستغرق: ' +
       Math.floor(res.elapsed / 60) + ' د ' + (res.elapsed % 60) + ' ث</div>' +
       '<div class="scorebox"><div class="bigscore" style="--p:' + pct + '"><span>' + pct + '%</span></div>' +
