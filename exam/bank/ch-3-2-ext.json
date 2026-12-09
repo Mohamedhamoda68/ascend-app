@@ -32,7 +32,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -52,7 +52,8 @@
 "t": "تقليل تركيز الحمض للنصف وزيادة مساحة سطح المغنسيوم للضعف."
 }
 ],
-"answer": "ب"
+"answer": "ب",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0052",
@@ -80,7 +81,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-g",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) بني محمر.(٢) أحمر دموي.",
@@ -112,7 +113,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -132,7 +133,8 @@
 "t": "مسحوق / $\\ce{H2SO4}$ / 20 mL / 2 M"
 }
 ],
-"answer": "د"
+"answer": "د",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0053",
@@ -160,7 +162,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) (1) : $\\ce{Fe(SCN)^{2+}(aq)}$ ، (2) : $\\ce{Fe^{3+}(aq)}$ ، (3) : $\\ce{SCN^{-}(aq)}$\n(٢) تزداد درجة اللون الأحمر.",
@@ -193,7 +195,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "options": [
 {
@@ -213,7 +215,8 @@
 "t": "يقل معدل التفاعل وتنتج كمية أقل."
 }
 ],
-"answer": "أ"
+"answer": "أ",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0054",
@@ -241,7 +244,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-f",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) التفاعل في حالة اتزان لثبات تركيز كل من المتفاعلات والنواتج.(٢) (X) : $\\ce{SO3(g)}$ ، (Y) : $\\ce{SO2(g)}$ لأن زيادة $\\ce{[O2]}$ تجعل النظام ينشط في اتجاه تكوين $\\ce{SO3}$ باستهلاك المزيد من $\\ce{SO2}$",
@@ -274,7 +277,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "options": [
 {
@@ -295,7 +298,8 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/concentration_effect/01.png"
+"figure": "figs/ch/concentration_effect/01.png",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0055",
@@ -323,7 +327,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-d",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "Kc = [B]² / [A] = (0.06)² / (0.07) = 0.05",
@@ -356,7 +360,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
@@ -377,7 +381,8 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/concentration_effect/02.png"
+"figure": "figs/ch/concentration_effect/02.png",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0056",
@@ -405,7 +410,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-d",
 "diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
 "type": "essay",
 "answer": "(١) عدد مولات $\\ce{H2}$ = عدد مولات $\\ce{I2}$ ، وحجم الوعاء 1 L∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ في بداية التفاعل.∴ $\\ce{[I2]}$ = $\\ce{[H2]}$ = 0.107 M عند الاتزان لتساوي عدد مولاتهما في المعادلة الموزونة.(٢) Kc = $\\ce{[HI]^{2}}$ / $\\ce{([H2][I2])}$∴ $\\ce{[HI]}$ = √(54.3 × 0.107 × 0.107) = 0.788 M",
@@ -437,7 +442,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
@@ -458,7 +463,8 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/concentration_effect/03.png"
+"figure": "figs/ch/concentration_effect/03.png",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0057",
@@ -486,7 +492,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-h",
 "diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (7) ثم إجابة مقالية مفتوحة",
 "type": "essay",
 "answer": "(١) Kc = $\\ce{[NOCl]^{2}}$ / $\\ce{([Cl2][NO]^{2})}$\n(٢) (أ) تفاعل الاتحاد المباشر (التفاعل الطردي) هو السائد / لأن قيمة Kc له أكبر من واحد.(ب) تفاعل الاتحاد المباشر (التفاعل العكسي) هو السائد / لأن قيمة Kc لتفاعل الانحلال أقل من واحد.",
@@ -518,7 +524,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "خطوتان، الشكل لازم يتقري الأول",
 "options": [
 {
@@ -539,7 +545,8 @@
 }
 ],
 "answer": "د",
-"figure": "figs/ch/concentration_effect/04.png"
+"figure": "figs/ch/concentration_effect/04.png",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0058",
@@ -567,12 +574,13 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-b",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "الشكل (١) يعبر عن معدل التفاعل : $\\ce{2 SO2 + O2 -> 2 SO3}$ ، بينما الشكل (٢) يعبر عن معدل التفاعل : $\\ce{2SO3}$ → $\\ce{2SO2}$ + $\\ce{O2}$\n(١) الشكل (١) تمثل فيه المتفاعلات بالمنحنيين (2) ، (3) لأن تركيزهما يكون أكبر ما يمكن في بداية التفاعل.∵ عدد مولات $\\ce{SO2}$ ضعف عدد مولات $\\ce{O2}$ ∴ $\\ce{[O2]}$ يعبر عنه بالمنحنيين (3) ، (6).(٢) ∵ $\\ce{SO3}$ في الشكل (١) يعبر عن المادة الناتجة وفي الشكل (٢) يعبر عن المادة المتفاعلة ∴ $\\ce{[SO3]}$ يعبر عنه بالمنحنيين (4) ، (1).",
 "figure": "figs/ch/concentration_effect/10.png",
-"answer_model": "الشكل (١) يعبر عن معدل التفاعل : $\\ce{2 SO2 + O2 -> 2 SO3}$ ، بينما الشكل (٢) يعبر عن معدل التفاعل : $\\ce{2SO3}$ → $\\ce{2SO2}$ + $\\ce{O2}$\n(١) الشكل (١) تمثل فيه المتفاعلات بالمنحنيين (2) ، (3) لأن تركيزهما يكون أكبر ما يمكن في بداية التفاعل.∵ عدد مولات $\\ce{SO2}$ ضعف عدد مولات $\\ce{O2}$ ∴ $\\ce{[O2]}$ يعبر عنه بالمنحنيين (3) ، (6).(٢) ∵ $\\ce{SO3}$ في الشكل (١) يعبر عن المادة الناتجة وفي الشكل (٢) يعبر عن المادة المتفاعلة ∴ $\\ce{[SO3]}$ يعبر عنه بالمنحنيين (4) ، (1)."
+"answer_model": "الشكل (١) يعبر عن معدل التفاعل : $\\ce{2 SO2 + O2 -> 2 SO3}$ ، بينما الشكل (٢) يعبر عن معدل التفاعل : $\\ce{2SO3}$ → $\\ce{2SO2}$ + $\\ce{O2}$\n(١) الشكل (١) تمثل فيه المتفاعلات بالمنحنيين (2) ، (3) لأن تركيزهما يكون أكبر ما يمكن في بداية التفاعل.∵ عدد مولات $\\ce{SO2}$ ضعف عدد مولات $\\ce{O2}$ ∴ $\\ce{[O2]}$ يعبر عنه بالمنحنيين (3) ، (6).(٢) ∵ $\\ce{SO3}$ في الشكل (١) يعبر عن المادة الناتجة وفي الشكل (٢) يعبر عن المادة المتفاعلة ∴ $\\ce{[SO3]}$ يعبر عنه بالمنحنيين (4) ، (1).",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0008",
@@ -600,7 +608,7 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم حساب كمى بالأرقام",
 "options": [
 {
@@ -621,7 +629,8 @@
 }
 ],
 "answer": "أ",
-"figure": "figs/ch/concentration_effect/05.png"
+"figure": "figs/ch/concentration_effect/05.png",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0059",
@@ -649,11 +658,12 @@
 "mapping_rule": "1:1",
 "diff": "hard",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-1-g",
 "diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
 "type": "essay",
 "answer": "(١) معدل التفاعل الحادث يقل بمرور الزمن، ∴ يقل معدل التصادمات بين جزيئات المتفاعلات بمرور الزمن.(٢) استهلاك كل حمض $\\ce{HCl}$",
-"answer_model": "(١) معدل التفاعل الحادث يقل بمرور الزمن، ∴ يقل معدل التصادمات بين جزيئات المتفاعلات بمرور الزمن.(٢) استهلاك كل حمض $\\ce{HCl}$"
+"answer_model": "(١) معدل التفاعل الحادث يقل بمرور الزمن، ∴ يقل معدل التصادمات بين جزيئات المتفاعلات بمرور الزمن.(٢) استهلاك كل حمض $\\ce{HCl}$",
+"idea_from": "ch-3-1"
 },
 {
 "id": "CH-L09-0009",
@@ -681,7 +691,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-c",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -729,7 +739,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -777,7 +787,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-b",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -825,7 +835,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -873,7 +883,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-h",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -921,7 +931,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-h",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -969,7 +979,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-e",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1017,7 +1027,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-d",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1065,7 +1075,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-d",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1113,7 +1123,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-e",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1161,7 +1171,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-i",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1209,7 +1219,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-i",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1257,7 +1267,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-e",
 "diff_reason": "خطوتان، حساب كمى بالأرقام",
 "options": [
 {
@@ -1305,7 +1315,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-g",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1353,7 +1363,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-f",
 "diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -1401,7 +1411,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-f",
 "diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
 "options": [
 {
@@ -1449,7 +1459,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-f",
 "diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
 "options": [
 {
@@ -1497,7 +1507,7 @@
 "mapping_rule": "1:1",
 "diff": "medium",
 "diff_source": "idea_review",
-"idea_id": null,
+"idea_id": "ch-3-2-f",
 "diff_reason": "خطوتان، الشكل لازم يتقري الأول",
 "options": [
 {
