@@ -180,15 +180,16 @@
       .catch(function () { LMAP = {}; return LMAP; });
   }
   function getIdeas(lesson) {
-    if (IDEAS[lesson]) return Promise.resolve(IDEAS[lesson]);
-    return fetch('ideas/ph-' + lesson + '.json', { cache: 'force-cache' })
+    var sid = S.subject || 'ph', key = sid + '|' + lesson;
+    if (IDEAS[key]) return Promise.resolve(IDEAS[key]);
+    return fetch('ideas/' + sid + '-' + lesson + '.json', { cache: 'force-cache' })
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (arr) {
         var m = {};
         (arr || []).forEach(function (x) { if (x && x.idea_id) m[x.idea_id] = x; });
-        IDEAS[lesson] = m; return m;
+        IDEAS[key] = m; return m;
       })
-      .catch(function () { IDEAS[lesson] = {}; return {}; });
+      .catch(function () { IDEAS[key] = {}; return {}; });
   }
   function ensureIdeas(qs) {
     var ls = {};
@@ -197,7 +198,7 @@
       .then(function () { return getLessonMap(); });
   }
   function ideaHtml(lesson, ideaId, cls) {
-    var m = IDEAS[lesson] || {}, it = ideaId ? m[ideaId] : null;
+    var m = IDEAS[(S.subject || 'ph') + '|' + lesson] || {}, it = ideaId ? m[ideaId] : null;
     if (!it) {
       /* احتياطي: مفيش فكرة متطابقة → زرار يفتح بداية شرح الدرس */
       var lm0 = LMAP && LMAP[lesson];
