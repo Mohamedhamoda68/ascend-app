@@ -476,3 +476,28 @@
     try{ V2.skin(); }catch(e){ console.error('v2skin',e); }
   };
 })();
+
+/* عدد أسئلة الدرس على كارت الدرس في شاشة الباب (يعمل مع أي طريقة رسم) */
+(function(){
+  function ar(n){ return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); }
+  function badge(){
+    try{
+      var s=(typeof st!=='undefined'&&st&&st.s)||null; if(!s) return;
+      var B=window.V2BANK||{};
+      [].forEach.call(document.querySelectorAll('.u3c .u3chips'),function(g){
+        if(g.querySelector('.v2qcnt')) return;
+        var card=g.closest('.u3c'); if(!card) return;
+        var oc=card.getAttribute('onclick')||'';
+        var mi=/st\.i=(\d+)/.exec(oc), ml=/st\.l=(\d+)/.exec(oc);
+        if(!mi||!ml) return;
+        var n=(B[s+'|'+mi[1]+'|'+ml[1]]||[]).length; if(!n) return;
+        var sp=[].find.call(g.querySelectorAll('span'),function(e){return e.textContent.trim()==='أسئلة'});
+        if(!sp) return;
+        sp.insertAdjacentHTML('afterend','<span class="v2qcnt">'+ar(n)+' سؤال</span>');
+      });
+    }catch(e){}
+  }
+  window.V2QCNT=badge;
+  document.addEventListener('DOMContentLoaded',badge);
+  try{ new MutationObserver(badge).observe(document.getElementById('main')||document.body,{childList:true,subtree:true}); }catch(e){}
+})();
