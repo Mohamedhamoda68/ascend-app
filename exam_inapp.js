@@ -119,7 +119,6 @@
       '<span class="exhead"><span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18.5" cy="18" r="2.5"/></svg></span>' +
       '<b>أسئلة وأفكار خارجية</b></span><span class="exsub">بنك الدرس وأسئلة من برّه الامتحانات · امتحان إلكتروني وملف PDF لكل درس</span>' +
       '<span class="exgo" id="exgoE">ادخل</span></button></div>' +
-      '<div class="expicklab">الأفكار</div>' +
       '<button class="excard" onclick="st={s:\'' + s.id + '\',pane:\'ideas\',ch:1};R()">' +
       '<span class="exhead"><span class="exic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.5.4.8 1 .8 1.6V17h5.4v-1.5c0-.6.3-1.2.8-1.6A6 6 0 0 0 12 3z"/></svg></span>' +
       '<b>الأفكار</b></span><span class="exsub">كل فكرة في الدرس وتحتها أسئلتها · من بنك الثانوية العامة</span>' +
@@ -425,7 +424,7 @@
             var n = L.cnt[x.idea_id] || 0;
             html += '<div class="exrow"><div class="exrb"><b>' + ESC(x.title || '') + '</b>' +
               '<span class="mut">' + num(n) + ' سؤال' + (x.page ? ' · الشرح صفحة ' + num(x.page) : '') + '</span></div>' +
-              '<div class="exacts"><button class="exbtn" onclick="EXI.ideaRun(\'' + sid + '\',\'' + ESC(L.lesson) + '\',\'' + ESC(x.idea_id) + '\')">افتح الأسئلة</button></div></div>';
+              '<div class="exacts"><button class="exbtn" onclick="EXI.ideaRun(\'' + sid + '\',\'' + ESC(L.lesson) + '\',\'' + ESC(x.idea_id) + '\',\'' + ESC(String(x.title || '').replace(/'/g, ' ')) + '\')">افتح الأسئلة</button></div></div>';
           });
         });
         var body = document.getElementById('exbody');
@@ -435,7 +434,7 @@
       });
     });
   };
-  EXI.ideaRun = function (sid, lesson, ideaId) {
+  EXI.ideaRun = function (sid, lesson, ideaId, title) {
     var ch = 1; try { ch = (typeof st !== 'undefined' && st && st.ch) || 1; } catch (e) { }
     loadIndex().then(function (d) {
       var rows = (d.idx || []).filter(function (x) { return String(x.file || '').indexOf(sid + '-' + lesson + '-') === 0; });
@@ -448,7 +447,7 @@
         var m2 = mainEl();
         if (!qs.length) { if (m2) m2.innerHTML = '<div class="warn">مفيش أسئلة على الفكرة دي.</div>'; return; }
         ensureIdeasInapp(qs.map(function (q) { return { idea: q.idea_id, lessonKey: lesson }; })).then(function () {
-          EXI.start(sid, lesson, { k: 'idea', d: 'all', label: ideaId, part: 1, parts: 1, n: qs.length, qs: qs }, ch);
+          EXI.start(sid, lesson, { k: 'idea', d: 'all', label: (title || ideaId), part: 1, parts: 1, n: qs.length, qs: qs }, ch);
         });
       });
     });
