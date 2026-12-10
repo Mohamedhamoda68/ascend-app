@@ -81,3 +81,20 @@ html body #main .wbars.asczero > div { height: auto; }
 html body #main .wbars.asczero > div > i { height: 4px !important; min-height: 4px; opacity: .4; box-shadow: none; }
 html body #main .wbars.asczero > div > b { color: #59627A; }
 html body #main .asczerolbl { margin: 0 0 4px; font-size: 13px; color: #59627A; }
+
+/* ===== لا سكرول أفقي على أي مقاس شاشة =====
+   سبب المشكلة: صور قسم الوسائط كانت بتترسم بمقاسها الأصلي (1600px و1920px)
+   لأن ملف media.css ما كانش متحمّل في index.html، فالصفحة كلها اتزحزحت
+   وبقى فيه فراغ أبيض على الشمال والمحتوى مضغوط على اليمين. */
+html, body { max-width: 100%; overflow-x: clip; }
+body { position: relative; }
+.app { max-width: 100%; }
+#main { max-width: 100%; }
+img, video, iframe, canvas, table, pre, svg { max-width: 100%; }
+img, video { height: auto; }
+#main figure, #main .med, #main .med-g, #main .med-f, #main .card, #main .v2fc, #main .v2hero { min-width: 0; max-width: 100%; }
+#main .med-f img, #main .med-f video { width: 100%; max-width: 100%; height: auto; display: block; }
+#main .med-f figcaption { overflow-wrap: anywhere; }
+.v2nav { max-width: calc(100vw - 28px); }
+/* جدول أو كود أوسع من الشاشة يتسكرول جواه بدل ما يمدد الصفحة */
+#main table { display: block; overflow-x: auto; }

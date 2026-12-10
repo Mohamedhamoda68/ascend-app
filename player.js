@@ -166,6 +166,8 @@ function tick(){
       '<button class="v2fp" style="background:#161A26;color:#F4C65B" type="button">شاهد</button>';
     rowEl.querySelector('.v2fp').onclick=function(){ NBPLAY.open(curSrc,curTitle); };
     files.insertBefore(rowEl,files.firstChild);
+    /* العدّاد في الهيدر وفي سطر الدرس يزيد واحد مع صف الفيديو، فالرقمين يفضلوا متساويين */
+    try { if (window.V2 && V2.setExtra) V2.setExtra(1); } catch(e) {}
     (function(){
       var t=document.createElement('video'); t.preload='metadata'; t.src=curSrc;
       t.addEventListener('loadedmetadata',function(){

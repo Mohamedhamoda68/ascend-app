@@ -1,6 +1,14 @@
 /* ASCEND v2 — lesson page + question page skin. Additive: wraps R(), never replaces existing screens. */
 (function(){
   var V2 = window.V2 = {};
+  /* رقم واحد لعناصر محتوى الدرس: الملفات + صف الفيديو لو ظهر. السطر فوق والهيدر لازم يقولوا نفس الرقم. */
+  V2.setExtra = function (extra) {
+    var els = document.querySelectorAll('#main .v2nf, #main .v2nfs');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i], base = +el.getAttribute('data-n') || 0, n = base + (+extra || 0);
+      el.textContent = arNum(n) + ' ملفات' + (extra ? ' + فيديو' : '');
+    }
+  };
   function arNum(x){return String(x==null?'':x).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]});}
   var ESC=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 
@@ -300,10 +308,10 @@
         '<div class="v2hs">'+ESC(subjName())+' · '+ESC(unitName())+' · ثالثة ثانوي</div>'+
         '<div class="v2hrow"><div class="v2bar"><i style="width:'+pct+'%"></i></div><button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
-      '<div class="v2note">'+(files.length?('الدرس فيه <b>'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+Q.list.length+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
+      '<div class="v2note">'+(files.length?('الدرس فيه <b class="v2nf" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+arNum(Q.list.length)+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
       (Q.list.length?('<button class="v2drill v2drilltop" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'')+
       vidBlock()+
-      '<div class="v2sec"><h3>محتوى الدرس</h3><span>'+files.length+' ملفات</span></div>'+
+      '<div class="v2sec"><h3>محتوى الدرس</h3><span class="v2nfs" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</span></div>'+
       '<div id="v2exbar" class="v2exbar"></div>'+
       '<div class="v2files">'+cards+'</div>'+
       (Q.list.length?('<button class="v2drill" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'');
