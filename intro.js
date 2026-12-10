@@ -12,7 +12,7 @@
   if (window.__ASCEND_INTRO) return;
   window.__ASCEND_INTRO = 1;
 
-  var SRC = 'assets/intro2.mp4';           // الفيديو النهائي (720×1280، ١٠ ثواني، بدون صوت)
+  var SRC = 'assets/intro2.mp4';           // الفيديو النهائي (1080×1920، ١٠ ثواني، بدون صوت)
   var POSTER = 'assets/intro2_poster.jpg'; // صورة الباب — تظهر فورًا قبل الفيديو
   var FADE = 320;                         // تلاشي الخروج
   var START_TIMEOUT = 3500;               // لو الفيديو مابدأش خلال ده، نعرض زر «ابدأ»
@@ -34,7 +34,15 @@
       'color:#ffe9bd;font:700 16px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.02em;' +
       'box-shadow:0 10px 30px rgba(0,0,0,.45);}' +
       '#ascSplash.asc-ready .asc-go{display:flex;animation:ascIn .35s ease both;}' +
-      '@keyframes ascIn{from{opacity:0;transform:translateX(-50%) translateY(8px)}to{opacity:1;transform:translateX(-50%)}}';
+      '@keyframes ascIn{from{opacity:0;transform:translateX(-50%) translateY(8px)}to{opacity:1;transform:translateX(-50%)}}'+
+      '#ascSplash .asc-lbl{position:absolute;top:9%;max-width:38%;padding:6px 12px;border-radius:999px;'+
+      'background:rgba(6,10,18,.62);border:1px solid rgba(244,215,155,.45);color:#f7e3b5;'+
+      'font:700 14px "Cairo","Tajawal",system-ui,-apple-system,sans-serif;direction:rtl;text-align:center;'+
+      'opacity:0;transition:opacity 450ms ease;pointer-events:none;backdrop-filter:blur(4px);'+
+      'text-shadow:0 1px 6px rgba(0,0,0,.75);white-space:nowrap;}'+
+      '#ascSplash .asc-lbl.r{right:12%;}'+
+      '#ascSplash .asc-lbl.l{left:12%;}'+
+      '#ascSplash.asc-lbls .asc-lbl{opacity:1;}';
   }
 
   function start() {
@@ -49,6 +57,8 @@
     box.innerHTML =
       '<img class="asc-poster" src="' + POSTER + '" alt="">' +
       '<video playsinline muted autoplay preload="auto" disablepictureinpicture poster="' + POSTER + '" src="' + SRC + '"></video>' +
+      '<div class="asc-lbl r">لم المتراكم</div>' +
+      '<div class="asc-lbl l">متراكم</div>' +
       '<button class="asc-go" type="button">ابدأ</button>';
     document.body.appendChild(box);
 
@@ -84,6 +94,15 @@
     function bind() { evs.forEach(function (ev) { window.addEventListener(ev, onTap, { capture: true, passive: false }) }) }
     function unbind() { evs.forEach(function (ev) { window.removeEventListener(ev, onTap, true) }) }
     bind();
+
+    // تسمية البابين: تظهر ٤.١ ث وتختفي ٥.٧ ث (overlay على الفيديو، مش جزء منه)
+    function syncLabels() {
+      var t = video.currentTime;
+      if (t >= 4.1 && t <= 5.7) box.classList.add('asc-lbls');
+      else box.classList.remove('asc-lbls');
+    }
+    video.addEventListener('timeupdate', syncLabels);
+    video.addEventListener('seeked', syncLabels);
 
     video.addEventListener('playing', function () {
       started = true;
