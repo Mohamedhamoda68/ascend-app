@@ -487,6 +487,8 @@
     if(st && st.v2q){ V2.quiz(); return; }
     _R(p);
     try{ V2.skin(); }catch(e){ console.error('v2skin',e); }
+    /* شريط لعبة/كروت الدرس: v2 بترسم الدرس بنفسها فمش بتعدي على الراوتر القديم */
+    try{ if(window.PLAY && !(window.st&&window.st.play)) setTimeout(function(){try{PLAY.skin()}catch(e){}},0); }catch(e){}
   };
 })();
 
