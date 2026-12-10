@@ -159,3 +159,11 @@
 #spSplash .sp-fig{width:min(34vw,150px);bottom:31%}
 #spSplash .sp-arch{top:9%;width:min(70vw,300px)}
 #spSplash .sp-hi{margin-top:10px}
+
+
+/* السيلويت: وقفة طبيعية + هالة ضوء على الحدود */
+#spSplash .sp-fig{width:min(38vw,168px);bottom:29%;animation:spSway 7s ease-in-out infinite;transform-origin:50% 100%}
+#spSplash .sp-fig svg{filter:drop-shadow(0 0 18px rgba(56,189,248,.45))}
+#spSplash .sp-rim{position:absolute;inset:-6% -10%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(58% 48% at 50% 42%, rgba(120,200,255,.22), transparent 72%);mix-blend-mode:screen}
+@keyframes spSway{0%,100%{transform:translateX(-50%) rotate(-.6deg)}50%{transform:translateX(-50%) rotate(.6deg)}}
