@@ -6,7 +6,7 @@
   if (window.__ASCEND_INTRO) return;
   window.__ASCEND_INTRO = 1;
 
-  var DUR = 7000;
+  var DUR = 7200;
   var reduce = false;
   try { reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) {}
 
@@ -49,8 +49,8 @@
         sp: (Math.random() < 0.5 ? -1 : 1) * (0.25 + Math.random() * 0.7),
         rot: Math.random() * Math.PI,
         vr: (Math.random() - 0.5) * 1.6,
-        w: 14 + Math.random() * 26,
-        h: 18 + Math.random() * 30,
+        w: 20 + Math.random() * 30,
+        h: 26 + Math.random() * 32,
         kind: Math.random() < 0.45 ? 'book' : (Math.random() < 0.5 ? 'exam' : 'sheet'),
         d: 0.55 + Math.random() * 0.9,           // عمق: تأثير المنظور
         delay: Math.random() * 900
@@ -85,16 +85,16 @@
       var gap = dw * 0.06 + dw * 0.5 * open;         // فتحة النور
       // هالة النور
       var lg = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(dw, dh) * (0.55 + open * 0.7));
-      lg.addColorStop(0, 'rgba(255,226,160,' + (0.55 * open) + ')');
-      lg.addColorStop(0.35, 'rgba(226,193,120,' + (0.18 * open) + ')');
+      lg.addColorStop(0, 'rgba(255,236,186,' + (0.85 * open) + ')');
+      lg.addColorStop(0.35, 'rgba(240,205,135,' + (0.42 * open) + ')');
       lg.addColorStop(1, 'rgba(226,193,120,0)');
       ctx.fillStyle = lg; ctx.fillRect(0, 0, W, H);
       // فتحة الباب
       ctx.save();
       ctx.beginPath(); ctx.rect(cx - gap / 2, cy - dh / 2, gap, dh); ctx.clip();
       var ig = ctx.createLinearGradient(cx, cy - dh / 2, cx, cy + dh / 2);
-      ig.addColorStop(0, 'rgba(255,244,214,' + (0.9 * open) + ')');
-      ig.addColorStop(1, 'rgba(255,214,130,' + (0.35 * open) + ')');
+      ig.addColorStop(0, 'rgba(255,252,238,' + (1 * open) + ')');
+      ig.addColorStop(1, 'rgba(255,222,150,' + (0.9 * open) + ')');
       ctx.fillStyle = ig; ctx.fillRect(cx - gap / 2, cy - dh / 2, gap, dh);
       ctx.restore();
       // دفتا الباب
@@ -127,7 +127,7 @@
       var rad = it.r * Math.min(W, H) * 0.55;
       var x = W / 2 + Math.cos(ang) * rad;
       var y = H * 0.5 + Math.sin(ang) * rad * 0.72;
-      var s = scale * (0.6 + it.d * 0.6);
+      var s = scale * (0.85 + it.d * 0.8);
       ctx.save();
       ctx.globalAlpha = alpha;
       ctx.translate(x, y);
@@ -135,21 +135,21 @@
       ctx.scale(s, s);
       var w = it.w, h = it.h;
       if (it.kind === 'book') {
-        ctx.fillStyle = 'rgba(226,193,120,.20)';
-        ctx.strokeStyle = 'rgba(226,193,120,.55)';
+        ctx.fillStyle = 'rgba(226,193,120,.34)';
+        ctx.strokeStyle = 'rgba(240,210,140,.85)';
       } else if (it.kind === 'exam') {
-        ctx.fillStyle = 'rgba(226,236,255,.16)';
-        ctx.strokeStyle = 'rgba(200,220,255,.42)';
+        ctx.fillStyle = 'rgba(226,236,255,.30)';
+        ctx.strokeStyle = 'rgba(210,228,255,.80)';
       } else {
-        ctx.fillStyle = 'rgba(120,180,255,.13)';
-        ctx.strokeStyle = 'rgba(150,200,255,.38)';
+        ctx.fillStyle = 'rgba(130,185,255,.26)';
+        ctx.strokeStyle = 'rgba(160,205,255,.75)';
       }
       ctx.lineWidth = 1;
       ctx.beginPath();
       if (ctx.roundRect) ctx.roundRect(-w / 2, -h / 2, w, h, 3); else ctx.rect(-w / 2, -h / 2, w, h);
       ctx.fill(); ctx.stroke();
       // سطور
-      ctx.strokeStyle = 'rgba(230,240,255,.22)';
+      ctx.strokeStyle = 'rgba(235,244,255,.42)';
       var lines = it.kind === 'book' ? 0 : 3;
       for (var k = 0; k < lines; k++) {
         ctx.beginPath();
@@ -188,7 +188,7 @@
       ctx.lineWidth = 2; ctx.stroke();
       ctx.restore();
       // النص
-      var size = Math.min(W * 0.115, 44);
+      var size = Math.min(W * 0.135, 52);
       ctx.save();
       ctx.globalAlpha = a;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -222,11 +222,11 @@
       if (t > 1000 && t < 1100 && frames > 6 && (slow / frames) > 40) { finish(); return }
 
       bg(t);
-      var ph1 = clamp01(t / 1400);            // 0-1.4s باب ونور
-      var ph2 = clamp01((t - 1200) / 1600);   // 1.2-2.8s دخول الكاميرا
-      var ph3 = clamp01((t - 2600) / 1600);   // 2.6-4.2s الأوراق بتلف
-      var ph4 = clamp01((t - 4200) / 1500);   // 4.2-5.7s التجمع
-      var ph5 = clamp01((t - 5600) / 1400);   // 5.6-7s اللوجو
+      var ph1 = clamp01(t / 1200);            // 0-1.2s باب ونور
+      var ph2 = clamp01((t - 1100) / 1500);   // 1.1-2.6s دخول الكاميرا
+      var ph3 = clamp01((t - 2300) / 1500);   // 2.3-3.8s الأوراق بتلف
+      var ph4 = clamp01((t - 4300) / 1400);   // 4.3-5.7s التجمع
+      var ph5 = clamp01((t - 5300) / 1100);   // 5.3-6.4s اللوجو (وثبات لـ7.2)
 
       // الباب: يظهر ثم يزحف للخارج مع دخول الكاميرا
       if (ph1 > 0) {
@@ -244,7 +244,7 @@
         var alphaIn = ease(ph3);
         var conv = ease(ph4);
         items.forEach(function (it) {
-          if (t < 2600 + it.delay) return;
+          if (t < 2300 + it.delay) return;
           var a = alphaIn;
           var sc = 1;
           if (conv > 0) {
@@ -258,8 +258,8 @@
             ctx.save(); ctx.globalAlpha = a * (1 - k * 0.55);
             ctx.translate(x, y); ctx.rotate(it.rot + t * 0.00035 * it.vr); ctx.scale(s, s);
             var w = it.w, h = it.h;
-            ctx.fillStyle = it.kind === 'book' ? 'rgba(226,193,120,.22)' : 'rgba(226,236,255,.16)';
-            ctx.strokeStyle = it.kind === 'book' ? 'rgba(226,193,120,.6)' : 'rgba(200,220,255,.45)';
+            ctx.fillStyle = it.kind === 'book' ? 'rgba(226,193,120,.34)' : 'rgba(226,236,255,.30)';
+            ctx.strokeStyle = it.kind === 'book' ? 'rgba(240,210,140,.85)' : 'rgba(210,228,255,.8)';
             ctx.lineWidth = 1;
             ctx.beginPath();
             if (ctx.roundRect) ctx.roundRect(-w / 2, -h / 2, w, h, 3); else ctx.rect(-w / 2, -h / 2, w, h);
