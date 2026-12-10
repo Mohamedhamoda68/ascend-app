@@ -78,3 +78,15 @@
 
 
 })();
+
+/* رقم النسخة في شاشة الإعدادات (من بصمة ascend-boot.js) */
+(function(){
+  function tag(){
+    var m=document.getElementById('main'); if(!m||!window.st||window.st.tool!=='settings')return;
+    if(document.getElementById('spBuild'))return;
+    var s=document.querySelector('script[src*="ascend-boot.js"]'); var v=s&&(s.src.match(/v=(\w+)/)||[])[1]||'?';
+    var d=document.createElement('div'); d.id='spBuild'; d.style.cssText='margin:14px 4px;font-size:12px;opacity:.65;text-align:center';
+    d.textContent='رقم النسخة: '+v; m.appendChild(d);
+  }
+  setInterval(tag,1200);
+})();
