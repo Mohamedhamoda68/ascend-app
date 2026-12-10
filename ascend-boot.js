@@ -74,7 +74,7 @@
   var SIZES = {
     'b_core.js?v=6115579e': 14, 'b_skel.js?v=e1c3d6e4': 368, 'b_app.js?v=7a108ae6': 278, 'b_geo.js?v=1d9a1589': 86, 'app-main.js?v=bba339ef': 210
   };
-  var PHASE_A = ['b_core.js?v=6115579e', 'b_skel.js?v=e1c3d6e4', 'b_app.js?v=7a108ae6', 'b_geo.js?v=1d9a1589', 'app-main.js?v=bba339ef', 'v2_math.js?v=334900de', 'v2.js?v=ff4e0d70'];
+  var PHASE_A = ['b_core.js?v=6115579e', 'b_skel.js?v=e1c3d6e4', 'b_app.js?v=7a108ae6', 'b_geo.js?v=1d9a1589', 'app-main.js?v=bba339ef', 'v2_math.js?v=334900de', 'v2.js?v=37954416'];
   var PHASE_B = ['exam/vendor/katex/katex.min.js', 'exam/vendor/katex/mhchem.min.js', 'media.js?v=f6c5af90', 'player.js?v=d2b2940e', 'youtube.js?v=c540c3ee', 'ytplayer.js?v=db8b13e6', 'yt_lesson_en.js?v=cf985376', 'yt_lesson_ar.js?v=2b689312',
     'plan.js', 'shuffle_opts.js', 'exam_inapp.js?v=23bcb79e', 'v2_bank.js?v=5c35616a', 'b_geo.js?v=1d9a1589',
     'bank/physics_ch1.js?v=5a19658f', 'bank/physics_ch2.js?v=8569a6c1', 'bank/physics_ch3.js?v=ccf6d101', 'bank/physics_ch4.js?v=d3caf491',

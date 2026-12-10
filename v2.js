@@ -314,13 +314,12 @@
         '<div class="v2hs">'+ESC(subjName())+' · '+ESC(unitName())+' · ثالثة ثانوي</div>'+
         '<div class="v2hrow">'+(pct>0?('<div class="v2bar"><i style="width:'+pct+'%"></i></div><div class="v2hp">'+arNum(pct)+'٪</div>'):'')+'<button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
-      '<div class="v2note">'+(files.length?('الدرس فيه <b class="v2nf" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+arNum(Q.list.length)+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
+      '<div class="v2note">'+(files.length?('الدرس فيه <b class="v2nf" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+arNum(Q.list.length)+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس ليس له ملفات.')+'</div>'+
       (Q.list.length?('<button class="v2drill v2drilltop" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'')+
       vidBlock()+
       '<div class="v2sec"><h3>محتوى الدرس</h3><span class="v2nfs" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</span></div>'+
       '<div id="v2exbar" class="v2exbar"></div>'+
-      '<div class="v2files">'+cards+'</div>'+
-      (Q.list.length?('<button class="v2drill" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'');
+      '<div class="v2files">'+cards+'</div>';
     try{ examBar(); }catch(e){}
     window.scrollTo(0,0);
   };
