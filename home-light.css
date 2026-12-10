@@ -207,3 +207,64 @@ body.home-light .foot{padding-bottom:104px!important}
 body.home-light .top{background:rgba(238,244,255,.94)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:18px!important;padding:8px 10px!important}
 /* لما مفيش نشاط: اخفي الأعمدة الصفرية */
 body.home-light .wbars:has(+ .hl-empty){display:none}
+
+/* ================= الرئيسية الجديدة: بانر + خطة اليوم كـchecklist ================= */
+
+/* ---------- البانر ---------- */
+body.home-light .hero .card.welcome{
+  border-radius:28px!important;
+  padding:24px 22px 20px!important;
+  background:
+    radial-gradient(120% 90% at 12% 0%, rgba(255,255,255,.28), transparent 58%),
+    linear-gradient(135deg,#1D5BFF 0%,#2E7BFF 48%,#12307A 100%)!important;
+  box-shadow:0 22px 48px rgba(29,91,255,.28)!important;
+}
+body.home-light .hero .card.welcome:before{
+  content:"";position:absolute;inset:0;border-radius:28px;pointer-events:none;
+  background:
+    radial-gradient(180px 180px at 88% 118%, rgba(255,211,107,.30), transparent 70%),
+    radial-gradient(140px 140px at 4% 92%, rgba(56,189,248,.35), transparent 72%);
+}
+body.home-light .hero .card.welcome:after{
+  content:"";position:absolute;left:-30px;top:-40px;width:210px;height:210px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.16);box-shadow:0 0 0 26px rgba(255,255,255,.05);
+  pointer-events:none;
+}
+body.home-light .hero .card.welcome h2{font-size:26px;letter-spacing:-.2px}
+body.home-light .hero .card.welcome .mut{font-size:13px;line-height:1.75}
+
+/* ---------- خطة اليوم كـ checklist ---------- */
+body.home-light .card:has(.task){padding:16px 14px!important}
+body.home-light .task{
+  position:relative;background:#fff!important;
+  border:1px solid #E6EEFB!important;border-inline-start:4px solid var(--c,#1D5BFF)!important;
+  border-radius:14px!important;padding:12px 12px 12px 10px!important;
+  margin-bottom:9px!important;box-shadow:0 4px 14px rgba(23,60,140,.05);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+body.home-light .task:active{transform:scale(.99)}
+body.home-light .task b{
+  color:var(--c,#1D5BFF)!important;font-size:14px!important;font-weight:800!important;
+  display:inline-flex;align-items:center;gap:7px;
+}
+body.home-light .task b:before{
+  content:"";width:9px;height:9px;border-radius:50%;background:var(--c,#1D5BFF);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--c,#1D5BFF) 18%,#fff);flex:none;
+}
+body.home-light .task .tm{
+  background:color-mix(in srgb,var(--c,#1D5BFF) 12%,#fff)!important;
+  color:var(--c,#1D5BFF)!important;border-radius:9px!important;
+  font-weight:800!important;font-size:11.5px!important;padding:4px 8px!important;
+}
+body.home-light .task .mut{font-size:12px!important;color:#66748F!important}
+body.home-light .task .chk{
+  width:30px!important;height:30px!important;border-radius:50%!important;
+  border:2px solid color-mix(in srgb,var(--c,#1D5BFF) 40%,#fff)!important;background:#fff!important;
+}
+body.home-light .task .chk.on{
+  background:var(--c,#1D5BFF)!important;border-color:var(--c,#1D5BFF)!important;
+  box-shadow:0 6px 14px color-mix(in srgb,var(--c,#1D5BFF) 34%,transparent)!important;
+}
+body.home-light .task:has(.chk.on){opacity:.62}
+body.home-light .task:has(.chk.on) .tm,
+body.home-light .task:has(.chk.on) div>div{text-decoration:line-through;text-decoration-thickness:1px}
