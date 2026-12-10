@@ -5,8 +5,8 @@
   V2.setExtra = function (extra) {
     var els = document.querySelectorAll('#main .v2nf, #main .v2nfs');
     for (var i = 0; i < els.length; i++) {
-      var el = els[i], base = +el.getAttribute('data-n') || 0, n = base + (+extra || 0);
-      el.textContent = arNum(n) + ' ملفات' + (extra ? ' + فيديو' : '');
+      var el = els[i], base = +el.getAttribute('data-n') || 0;
+      el.textContent = arNum(base) + ' ملفات' + (extra ? ' + فيديو' : '');
     }
   };
   function arNum(x){return String(x==null?'':x).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]});}
