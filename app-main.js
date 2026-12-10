@@ -96,7 +96,7 @@ function bank(subj){const out=[];SUBS().filter(s=>!subj||s.id==subj).forEach(s=>
 (s.foundation||[]).forEach((L,i)=>add(L,'تأسيس','f',i,0));(s.units||[]).forEach((u,ui)=>u.lessons.forEach((L,li)=>add(L,u.t,'u',ui,li)))});return out}
 const openL=q=>q&&q.sid&&q.sec?`<button class="btn sm" onclick="st={s:'${q.sid}',sec:'${q.sec}',i:${q.ui},l:${q.li}};R()">فتح الدرس</button>`:'';
 const T=window.TOOLS={};T.bank=bank;
-try{window.AD={bank:bank,SUBS:SUBS,state:function(){return window.st||{}}}}catch(e){}
+try{window.AD={bank:bank,SUBS:SUBS,state:function(){try{return st||{}}catch(e){return window.st||{}}}}}catch(e){}
 // ---------------- exam ----------------
 T.examHome=function(){const subs=SUBS(),t=ST(),res=t.results.slice(-5).reverse(),lastO=T._opt||{};const total=bank('').length;
 $('#main').innerHTML=head('exam','الامتحان','أسئلة التدريب السريع وبنك الأسئلة المتدرج داخل الدروس. جميعها من إعداد التطبيق وليست أسئلة وزارة أو امتحانات رسمية. مؤقت، علامة مراجعة، حفظ تلقائي، وتحليل النتيجة.')+

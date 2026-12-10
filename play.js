@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 var $=function(s){return document.querySelector(s)};
-function AD(){return window.AD||{bank:function(s){try{return window.TOOLS.bank(s)}catch(e){return[]}},SUBS:function(){return[]},state:function(){return window.st||{}}}}
+function AD(){return window.AD||{bank:function(s){try{return window.TOOLS.bank(s)}catch(e){return[]}},SUBS:function(){return[]},state:function(){try{return st}catch(e){return window.st||{}}}}}
 function qbank(sid){try{var B=AD().bank(sid)||[];return B.filter(function(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'})}catch(e){return[]}}
 function subs(){try{var L=AD().SUBS()||[];if(L.length)return L;var seen={},out=[];(AD().bank()||[]).forEach(function(x){if(x&&x.sid&&!seen[x.sid]){seen[x.sid]=1;out.push({id:x.sid,name:x.subj,units:[]})}});return out}catch(e){return[]}}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
