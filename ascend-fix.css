@@ -55,3 +55,17 @@ body.v2navon .app { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 /* scene: the headline and the tap hint must not share a line */
 #boot .sc-line { bottom: 12%; }
 #boot .sc-hint { bottom: 4%; }
+
+/* scene headline in its own layer on <body>, outside the door's animated tree */
+#ascSceneLine {
+  position: fixed; inset-inline: 24px; bottom: 12%; z-index: 9100; text-align: center;
+  font-family: "Cairo", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+  opacity: 0; animation: ascLineIn .8s ease 1.2s both; pointer-events: none;
+}
+#ascSceneLine h2 {
+  margin: 0 0 8px; font-size: clamp(20px, 6vw, 26px); font-weight: 800; color: #fff;
+  line-height: 1.45; letter-spacing: normal; text-shadow: 0 0 26px rgba(var(--cyrgb), .55);
+}
+#ascSceneLine h2 b { color: var(--cy); }
+#ascSceneLine p { margin: 0; color: #c8d8f0; font-size: 14.5px; line-height: 1.7; letter-spacing: normal; }
+@keyframes ascLineIn { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }

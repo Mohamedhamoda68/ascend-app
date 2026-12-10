@@ -329,7 +329,7 @@
       '<button class="sc-skip" id="scSkip" type="button">تخطي</button>' +
       '<div class="frame"><div class="glow"></div><div class="panel"><span class="knob"></span></div><div class="seam"></div>' +
       '<div class="dust">' + dust + '</div></div>' +
-      '<div class="sc-line"><h2>أهلاً بيك في <b>ASCEND</b></h2></div>' +
+      '' +
       '<div class="sc-hint" id="scHint">المس الباب للدخول</div>' +
       '</div>';
     pane('scene');
@@ -341,12 +341,19 @@
       sceneOpen = true;
       ensureCtx(); doorSound();
       wrap.classList.add('open');
+      try {
+        var sl = document.createElement('div');
+        sl.id = 'ascSceneLine';
+        sl.innerHTML = '<h2>أهلاً بيك في <b>ASCEND</b></h2><p>عالم المذاكرة الحقيقي</p>';
+        document.body.appendChild(sl);
+      } catch (e) {}
       sceneTimer = setTimeout(finish, 4200);
     }
     function finish() {
       if (done) return;
       done = true;
       clearTimeout(sceneTimer);
+      try { var sl = document.getElementById('ascSceneLine'); if (sl) sl.parentNode.removeChild(sl); } catch (e) {}
       try { sessionStorage.setItem(K_SCENE, '1'); } catch (e) {}
       reveal();
     }
