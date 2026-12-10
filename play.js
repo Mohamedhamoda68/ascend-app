@@ -8,6 +8,19 @@ var GLB={ph:'SUBJ_PH',ch:'SUBJ_CH',bi:'SUBJ_BI',ar:'SUBJ_AR',en:'SUBJ_EN',geo:'S
 function okQ(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'}
 /* بنقرا المادة من الـglobal نفسه مش من ALL المحفوظ وقت الإقلاع — عشان الفيزياء
    والكيمياء أسئلتهم بتوصل بعد الإقلاع (V2BANK وملفات ch_q*) */
+/* الفيزياء بتيجي من مصدرين: دروس المادة (٧ أبواب: الأول، الثالث، الرابع…) وV2BANK
+   (٨ أبواب بترتيب ١..٨). بنوحّد الترقيم على رقم الباب نفسه عشان العنوان والأسئلة يتطابقوا */
+var ORD=['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن'];
+function ordIndex(t){t=String(t||'');for(var i=0;i<ORD.length;i++){if(t.indexOf('الباب '+ORD[i])>=0||t.indexOf(' '+ORD[i])>=0)return i}return -1}
+/* بنحفظ عناوين الأبواب الثمانية وقت تحميل الملف قبل ما محتوى المادة يستبدل المادة */
+var PH_T0=(function(){try{return ((window.SUBJ_PH&&window.SUBJ_PH.units)||[]).map(function(u){return u.t||''})}catch(e){return[]}})();
+function phTitle(ui){var s=window.SUBJ_PH||{},us=s.units||[];
+  if(PH_T0[ui]&&ordIndex(PH_T0[ui])===ui)return PH_T0[ui];
+  var u=us[ui];
+  if(u&&ordIndex(u.t)===ui)return u.t;
+  for(var i=0;i<us.length;i++){if(ordIndex(us[i].t)===ui)return us[i].t}
+  return 'الباب '+(ORD[ui]||Number(ui)+1);
+}
 function ownBank(sid){
   var s=window[GLB[sid]]; if(!s)return [];
   var out=[],name=s.name||sid;
@@ -17,7 +30,11 @@ function ownBank(sid){
     (L.qb||[]).forEach(function(q,i){out.push({id:sid+'|'+sec+'|'+ui+'|'+li+'|b'+i,kind:'qb',subj:name,sid:sid,q:q.q,o:q.o,a:q.a,why:q.why||'',sec:sec,ui:ui,li:li})});
   }
   (s.foundation||[]).forEach(function(L,i){add(L,'f',i,0)});
-  (s.units||[]).forEach(function(u,ui){(u.lessons||[]).forEach(function(L,li){add(L,'u',ui,li)})});
+  (s.units||[]).forEach(function(u,ui){
+    var key=ui;
+    if(sid==='ph'){var oi=ordIndex(u.t);if(oi>=0)key=oi}
+    (u.lessons||[]).forEach(function(L,li){add(L,'u',key,li)})
+  });
   return out;
 }
 /* بنك الفيزياء التفاعلي (bank/physics_ch*.js) مخزّن في V2BANK بمفاتيح sid|باب|درس */
@@ -60,7 +77,7 @@ function setBest(k,v){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');if(v
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 
 /* ---------- تجميع الأسئلة ---------- */
-function unitTitle(s,ui){try{if(ui==='f')return 'تأسيسي';var u=(s.units||[])[ui];return u&&u.t?u.t:'باب '+(Number(ui)+1)}catch(e){return 'باب'}}
+function unitTitle(s,ui){try{if(ui==='f')return 'تأسيسي';if(s.id==='ph')return phTitle(Number(ui));var u=(s.units||[])[ui];return u&&u.t?u.t:'باب '+(Number(ui)+1)}catch(e){return 'باب'}}
 function pick(sid,ui,sec){
   var all=qbank(sid);
   return all.filter(function(x){
