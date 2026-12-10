@@ -224,3 +224,23 @@ body.v2les .v2nfs,body.v2les .v2nf{color:#8ea3c7!important}
 .v2hp{font-size:11px;font-weight:800;color:#c9d6ee;flex:none;min-width:34px;text-align:center}
 html body #main{padding-bottom:calc(190px + env(safe-area-inset-bottom,0px))!important}
 html body .app{padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))!important}
+
+/* ---------- 19) شريط سفلي واحد في كل الشاشات ---------- */
+#v2nav{display:none!important}
+body.home-light nav.bnav,
+body.v2les nav.bnav,
+body.v2q nav.bnav,
+body.v2sub nav.bnav,
+body.v2chap nav.bnav,
+body.v2unit nav.bnav,
+body.v2files nav.bnav,
+body.v2tool nav.bnav,
+body.v2play nav.bnav,
+body.pl-dark nav.bnav{display:flex!important}
+
+/* ---------- 20) هيدر الدرس على 360 ---------- */
+.v2head{padding-inline:6px!important}
+.v2hi{min-width:0;overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- 21) عزل المقاطع اللاتينية جوه نص عربي ---------- */
+.pl-q bdi,.pl-o bdi,.pl-why bdi,.pl-face bdi,.pl-an bdi{unicode-bidi:isolate}

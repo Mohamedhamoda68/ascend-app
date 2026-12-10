@@ -9,6 +9,9 @@ function subs(){try{var L=AD().SUBS()||[];if(L.length)return L;var seen={},out=[
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 /* نصوص بنك الأسئلة فيها وسوم بسيطة (sub/sup/br) — نسمح بيها بس ونشيل أي حاجة تانية */
 function rich(s){return esc(s).replace(/&lt;(\/?)(sub|sup|b|i|em|strong|br)\s*\/?&gt;/gi,function(m,sl,t){return '<'+sl+t.toLowerCase()+'>'})}
+/* عزل المقاطع اللاتينية/الرقمية عشان ترتيب الوحدات ميتقلبش جوه جملة عربية */
+function bdi(t){return String(t).split(/(<[^>]+>)/).map(function(p){return p.charAt(0)==='<'?p:p.replace(/[A-Za-z0-9][A-Za-z0-9.,%°×÷+\/\-=]*/g,function(r){return '<bdi>'+r+'</bdi>'})}).join('')}
+function fmt(s){return bdi(rich(s))}
 var KEY='ascend_play_best_v1';
 function best(k){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');return o[k]||0}catch(e){return 0}}
 function setBest(k,v){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');if(v>(o[k]||0)){o[k]=v;localStorage.setItem(KEY,JSON.stringify(o))}}catch(e){}}
@@ -89,8 +92,8 @@ function game(sid,g){
     '<div class="pl-prog"><i id="plP" style="width:'+Math.round(100*i/list.length)+'%"></i></div>'}
   function q(){
     var x=list[i]; lock=false;
-    var h=head()+'<div class="pl-q">'+rich(x.q)+'</div><div class="pl-opts">'+
-      x.o.map(function(o,j){return '<button class="pl-o" data-j="'+j+'" onclick="PLAY._ans('+j+')">'+rich(o)+'</button>'}).join('')+
+    var h=head()+'<div class="pl-q">'+fmt(x.q)+'</div><div class="pl-opts">'+
+      x.o.map(function(o,j){return '<button class="pl-o" data-j="'+j+'" onclick="PLAY._ans('+j+')">'+fmt(o)+'</button>'}).join('')+
       '</div><div class="pl-why" id="plWhy" hidden></div>'+
       '<div class="pl-foot"><span class="pl-tm" id="plTm">٢٥</span><button class="pl-next" id="plNext" onclick="PLAY._next()" hidden>التالي</button></div>';
     ov(h);
@@ -107,7 +110,7 @@ function game(sid,g){
       else if(idx===j)b.classList.add('bad');
       b.disabled=true;
     });
-    var w=document.getElementById('plWhy'); if(w){w.hidden=false; w.innerHTML=(ok?'<b class="ok">صح ✔</b> ':'<b class="bad">غلط ✘</b> ')+rich(window._plWhy)}
+    var w=document.getElementById('plWhy'); if(w){w.hidden=false; w.innerHTML=(ok?'<b class="ok">صح ✔</b> ':'<b class="bad">غلط ✘</b> ')+fmt(window._plWhy)}
     if(ok)score++; else hearts--;
     var hp=document.querySelector('.pl-hp'); if(hp)hp.innerHTML=Array(3).fill(0).map(function(_,k){return '<i class="'+(k<hearts?'on':'')+'">♥</i>'}).join('');
     var nx=document.getElementById('plNext'); if(nx)nx.hidden=false;
@@ -144,9 +147,9 @@ function cards(sid,g){
       '<div class="pl-tt"><b>كروت • '+esc(s.name)+'</b><span>'+esc(unitTitle(s,g))+'</span></div>'+
       '<div class="pl-cn">'+(i+1)+'/'+list.length+'</div></div>'+
       '<div class="pl-card '+(flip?'flip':'')+'" onclick="PLAY._flip()">'+
-        '<div class="pl-face front"><small>السؤال</small><div>'+rich(x.q)+'</div><span class="pl-hint">اضغط للكشف</span></div>'+
+        '<div class="pl-face front"><small>السؤال</small><div>'+fmt(x.q)+'</div><span class="pl-hint">اضغط للكشف</span></div>'+
         '<div class="pl-face back"><small>الإجابة</small><div class="pl-an">'+rich(x.o[x.a])+'</div>'+
-        '<p>'+rich(x.why||'')+'</p></div>'+
+        '<p>'+fmt(x.why||'')+'</p></div>'+
       '</div>'+
       '<div class="pl-cbar"><button class="pl-b" onclick="PLAY._prev()">السابق</button>'+
       '<button class="pl-b g" onclick="PLAY._flip()">اقلب</button>'+
@@ -179,7 +182,9 @@ function skin(){
   var d=document.createElement('div'); d.id='plLessonBar'; d.className='pl-lbar';
   d.innerHTML='<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>'+
               '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس</button>';
-  main.insertBefore(d,main.firstChild);
+  var hero=main.querySelector('.v2hero')||main.querySelector('.u3hdr');
+  if(hero&&hero.parentNode) hero.parentNode.insertBefore(d,hero.nextSibling);
+  else main.insertBefore(d,main.firstChild);
 }
 
 function gameL(){
