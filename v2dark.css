@@ -256,3 +256,5 @@ html body.v2home.home-light #main .tag{background:#EEF2F9!important;color:#0f172
 html body.v2home.home-light #main .tag.e{background:#DCFCE7!important;color:#14532D!important}
 html body.v2home.home-light #main .tag.g{background:#E0EAFF!important;color:#0B3B8C!important}
 html body.v2home.home-light{--hl-mut:#475569!important}
+html body.v2home.home-light #main .hero .card.welcome h2,html body.v2home.home-light #main .hero .card.welcome .row>div>h2{color:#fff!important}
+html body.v2home.home-light #main .hero .card.welcome .mut{color:#DCE9FF!important}
