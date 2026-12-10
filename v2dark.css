@@ -219,3 +219,8 @@ html body.v2home #main .hero .stat b{color:#eef4ff!important}
 .v2vin{color:#a5f3fc!important}
 .v2vid .v2vb:active{transform:scale(.995)}
 body.v2les .v2nfs,body.v2les .v2nf{color:#8ea3c7!important}
+
+/* ---------- 18) مساحة أسفل كل شاشة عشان الشريط السفلي ---------- */
+.v2hp{font-size:11px;font-weight:800;color:#c9d6ee;flex:none;min-width:34px;text-align:center}
+html body #main{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))!important}
+html body .app{padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))!important}

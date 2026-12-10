@@ -312,7 +312,7 @@
         '<div class="v2chip">'+chip+'</div>'+
         '<h1 class="v2ht">'+ESC(ttl)+'</h1>'+
         '<div class="v2hs">'+ESC(subjName())+' · '+ESC(unitName())+' · ثالثة ثانوي</div>'+
-        '<div class="v2hrow"><div class="v2bar"><i style="width:'+pct+'%"></i></div><button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
+        '<div class="v2hrow">'+(pct>0?('<div class="v2bar"><i style="width:'+pct+'%"></i></div><div class="v2hp">'+arNum(pct)+'٪</div>'):'')+'<button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
       '<div class="v2note">'+(files.length?('الدرس فيه <b class="v2nf" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+arNum(Q.list.length)+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس لسه من غير ملفات.')+'</div>'+
       (Q.list.length?('<button class="v2drill v2drilltop" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'')+
