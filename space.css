@@ -1,0 +1,222 @@
+/* ==========================================================================
+   ASCEND — نظام التصميم (غامق نيون / فضاء)
+   ملف واحد لكل التوكنز + إعادة تلوين الشاشات على الثيم الغامق.
+   البنية زي ما هي — الشكل بس.
+   ========================================================================== */
+:root{
+  /* ألوان الأساس */
+  --sp-bg:#0A0E27;
+  --sp-bg-2:#070A1C;
+  --sp-card:rgba(255,255,255,.045);
+  --sp-card-2:rgba(255,255,255,.07);
+  --sp-line:rgba(255,255,255,.10);
+  --sp-line-2:rgba(255,255,255,.16);
+
+  --sp-blue:#2E7BFF;
+  --sp-sky:#38BDF8;
+  --sp-violet:#7C3AED;
+  --sp-green:#22C55E;
+  --sp-amber:#F59E0B;
+  --sp-gold:#F5B942;
+  --sp-red:#F43F5E;
+
+  --sp-text:#FFFFFF;
+  --sp-muted:#8FA3C8;
+  --sp-dim:#6B7FA8;
+
+  /* مسافات وحواف وظلال */
+  --sp-1:6px; --sp-2:10px; --sp-3:14px; --sp-4:18px; --sp-5:24px; --sp-6:32px;
+  --sp-r-sm:12px; --sp-r:18px; --sp-r-lg:24px; --sp-r-pill:999px;
+  --sp-glow-blue:0 10px 30px rgba(46,123,255,.22);
+  --sp-glow-violet:0 10px 30px rgba(124,58,237,.20);
+  --sp-glow-gold:0 8px 26px rgba(245,185,66,.28);
+  --sp-shadow:0 12px 34px rgba(0,0,0,.38);
+
+  --sp-grad-blue:linear-gradient(135deg,#2E7BFF 0%,#38BDF8 100%);
+  --sp-grad-violet:linear-gradient(135deg,#7C3AED 0%,#2E7BFF 100%);
+  --sp-grad-gold:linear-gradient(135deg,#F5B942 0%,#F59E0B 100%);
+  --sp-grad-green:linear-gradient(135deg,#22C55E 0%,#38BDF8 100%);
+
+  --sp-font:"Cairo","Tajawal","Segoe UI",system-ui,-apple-system,"Noto Kufi Arabic",sans-serif;
+}
+
+/* ---------- الخلفية: كحلي + سديم + نجوم ---------- */
+html,body{
+  background:var(--sp-bg)!important;
+  color:var(--sp-text)!important;
+  font-family:var(--sp-font);
+}
+body{
+  background-image:
+    radial-gradient(900px 520px at 85% -8%, rgba(124,58,237,.28), transparent 60%),
+    radial-gradient(800px 480px at 8% 4%, rgba(46,123,255,.26), transparent 62%),
+    radial-gradient(700px 500px at 50% 108%, rgba(56,189,248,.16), transparent 60%),
+    radial-gradient(1.4px 1.4px at 12% 18%, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(1.2px 1.2px at 78% 12%, rgba(255,255,255,.42), transparent 60%),
+    radial-gradient(1.6px 1.6px at 62% 42%, rgba(255,255,255,.32), transparent 60%),
+    radial-gradient(1.2px 1.2px at 28% 66%, rgba(255,255,255,.34), transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 78%, rgba(255,255,255,.30), transparent 60%),
+    linear-gradient(180deg,#0A0E27 0%,#080B20 55%,#06091A 100%)!important;
+  background-attachment:fixed!important;
+}
+/* أي بقايا خلفيات فاتحة تتشال */
+#main,.app,.wrap,.v2wrap,.page,section{background:transparent!important}
+.card,.v2card,.v2head,.hero,.two>*,.sgrid>*, .row, .short>*{
+  background:var(--sp-card)!important;
+  border:1px solid var(--sp-line)!important;
+  border-radius:var(--sp-r)!important;
+  box-shadow:var(--sp-shadow)!important;
+  color:var(--sp-text)!important;
+  backdrop-filter:blur(10px);
+}
+/* ---------- النصوص ---------- */
+h1,h2,h3,h4,b,strong,label,summary{color:var(--sp-text)!important}
+p,span,li,div{color:inherit}
+.mut,.muted,.v2note,.v2muted{color:var(--sp-muted)!important}
+a{color:var(--sp-sky)}
+/* ---------- الهيدر ---------- */
+.v2head{
+  background:linear-gradient(135deg,rgba(46,123,255,.16),rgba(124,58,237,.14))!important;
+  border:1px solid var(--sp-line)!important;
+  border-radius:var(--sp-r)!important;
+  box-shadow:var(--sp-glow-blue)!important;
+}
+.v2head b,.v2head h1,.v2head h2{color:#fff!important}
+/* ---------- الهيرو ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(124,58,237,.42), transparent 58%),
+    radial-gradient(110% 90% at 0% 100%, rgba(46,123,255,.42), transparent 60%),
+    linear-gradient(160deg,rgba(20,28,66,.96),rgba(10,14,39,.96))!important;
+  border:1px solid var(--sp-line-2)!important;
+  border-radius:var(--sp-r-lg)!important;
+  box-shadow:0 18px 46px rgba(46,123,255,.18), inset 0 1px 0 rgba(255,255,255,.07)!important;
+}
+.hero:before{
+  content:"";position:absolute;inset:-40% -20% auto auto;width:70%;height:70%;
+  background:radial-gradient(circle at 50% 50%, rgba(56,189,248,.35), transparent 65%);
+  filter:blur(6px);pointer-events:none;
+}
+.hero *{color:#fff!important}
+.hero .mut,.hero .v2note{color:#B9C9E8!important}
+/* ---------- الأزرار ---------- */
+button,.btn,.v2btn,.v2vb,a.btn{
+  font-family:var(--sp-font)!important;
+  border-radius:var(--sp-r-pill)!important;
+  border:1px solid var(--sp-line-2)!important;
+  background:var(--sp-card-2)!important;
+  color:#fff!important;
+  box-shadow:none;
+}
+.btn.primary,.v2btn.pri,button.primary,.v2g-go{
+  background:var(--sp-grad-blue)!important;border-color:transparent!important;
+  color:#04122B!important;font-weight:800!important;box-shadow:var(--sp-glow-blue)!important;
+}
+/* زر ذهبي */
+.sp-gold,.v2cta,.hero .btn{background:var(--sp-grad-gold)!important;border-color:transparent!important;color:#1B1200!important;font-weight:900!important;box-shadow:var(--sp-glow-gold)!important}
+/* ---------- الشرائح ---------- */
+.chips>*,.v2chips>*,.chip{
+  background:rgba(255,255,255,.06)!important;border:1px solid var(--sp-line)!important;
+  color:#DCE7FB!important;border-radius:var(--sp-r-pill)!important;
+}
+.chips>.on,.chips>[aria-selected="true"],.chip.on{
+  background:var(--sp-grad-blue)!important;color:#04122B!important;border-color:transparent!important;font-weight:800
+}
+/* ---------- الأقسام ---------- */
+.sec,h3.sec{color:#fff!important;font-weight:800}
+/* ---------- شبكة المواد ---------- */
+.sgrid>*{
+  background:linear-gradient(160deg,rgba(46,123,255,.20),rgba(124,58,237,.16))!important;
+  border:1px solid var(--sp-line-2)!important;
+  border-radius:var(--sp-r)!important;
+}
+.sgrid b{color:#fff!important}
+/* ---------- كارت «كمّل من حيث توقفت» ---------- */
+.card.cont{
+  background:linear-gradient(135deg,rgba(56,189,248,.20),rgba(124,58,237,.22))!important;
+  border:1px solid rgba(56,189,248,.35)!important;
+  box-shadow:0 12px 30px rgba(56,189,248,.18)!important;
+}
+/* ---------- الشريط السفلي ---------- */
+.v2nav,.bnav{
+  background:linear-gradient(180deg,rgba(12,17,42,.92),rgba(8,11,28,.98))!important;
+  border:1px solid var(--sp-line-2)!important;
+  box-shadow:0 -8px 30px rgba(0,0,0,.5), 0 0 24px rgba(46,123,255,.14)!important;
+  backdrop-filter:blur(14px);
+}
+.v2nav a,.v2nav button,.bnav a,.bnav button{color:#93A6C9!important;background:transparent!important;border:0!important}
+.v2nav .on,.v2nav [aria-current="page"],.bnav .on,.bnav [aria-current="page"]{
+  color:#fff!important;
+  background:radial-gradient(circle at 50% 120%, rgba(245,185,66,.35), transparent 70%)!important;
+  text-shadow:0 0 14px rgba(245,185,66,.55);
+}
+/* ---------- الحقول ---------- */
+input,select,textarea{
+  background:rgba(255,255,255,.05)!important;color:#fff!important;
+  border:1px solid var(--sp-line)!important;border-radius:var(--sp-r-sm)!important;
+}
+input::placeholder,textarea::placeholder{color:var(--sp-dim)!important}
+option{background:#101735;color:#fff}
+/* ---------- الجداول ---------- */
+table{background:transparent!important;color:#DCE7FB!important}
+th,td{border-color:var(--sp-line)!important}
+/* ---------- الحلقة/أشرطة التقدم ---------- */
+progress{accent-color:var(--sp-sky)}
+/* ---------- عناصر أيقونات المواد ---------- */
+.sp-ic{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:14px;font-size:22px;
+  background:var(--sp-card-2);border:1px solid var(--sp-line-2);
+}
+
+/* ==========================================================================
+   السبلاش السينمائي
+   ========================================================================== */
+#spSplash{
+  position:fixed;inset:0;z-index:99999;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:var(--sp-3);padding:32px 22px calc(28px + env(safe-area-inset-bottom));
+  text-align:center;color:#fff;font-family:var(--sp-font);
+  background:
+    radial-gradient(700px 480px at 50% -6%, rgba(46,123,255,.42), transparent 62%),
+    radial-gradient(600px 420px at 50% 108%, rgba(245,185,66,.18), transparent 60%),
+    radial-gradient(2px 2px at 18% 22%, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1.6px 1.6px at 76% 16%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1.8px 1.8px at 64% 58%, rgba(255,255,255,.35), transparent 60%),
+    radial-gradient(1.6px 1.6px at 26% 74%, rgba(255,255,255,.4), transparent 60%),
+    linear-gradient(180deg,#0B1030 0%,#080B20 60%,#05081A 100%);
+  transition:opacity .45s ease, visibility .45s ease;
+}
+#spSplash.sp-hide{opacity:0;visibility:hidden;pointer-events:none}
+.sp-mark{
+  width:104px;height:104px;border-radius:26px;display:grid;place-items:center;
+  font-weight:900;font-size:56px;letter-spacing:-2px;color:#fff;
+  background:linear-gradient(160deg,rgba(46,123,255,.35),rgba(124,58,237,.28));
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 0 0 1px rgba(56,189,248,.25) inset, 0 18px 50px rgba(46,123,255,.45), 0 0 70px rgba(124,58,237,.35);
+}
+.sp-brand{font-weight:900;font-size:26px;letter-spacing:3px;line-height:1}
+.sp-tag{font-size:11px;letter-spacing:5px;color:#9FB4DA;margin-top:6px;text-transform:uppercase}
+.sp-hi{font-weight:800;font-size:22px;margin-top:18px;line-height:1.5}
+.sp-sub{font-size:14px;color:#9FB4DA;margin-top:2px}
+.sp-cta{
+  margin-top:22px;min-width:220px;padding:15px 26px;border:0;cursor:pointer;
+  border-radius:var(--sp-r-pill);font-family:var(--sp-font);font-size:16.5px;font-weight:900;
+  color:#1B1200;background:var(--sp-grad-gold);
+  box-shadow:var(--sp-glow-gold), inset 0 1px 0 rgba(255,255,255,.45);
+}
+.sp-cta:active{transform:translateY(1px)}
+.sp-bar{
+  width:min(320px,78vw);height:6px;border-radius:999px;overflow:hidden;margin-top:16px;
+  background:rgba(255,255,255,.10);
+}
+.sp-bar>i{display:block;height:100%;width:36%;border-radius:999px;background:var(--sp-grad-blue);
+  animation:spBar 1.5s ease-in-out infinite}
+@keyframes spBar{0%{width:12%}50%{width:82%}100%{width:12%}}
+.sp-loading{font-size:12px;color:#8FA3C8;margin-top:8px;letter-spacing:.5px}
+.sp-skip{
+  position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline-start:16px;
+  background:rgba(255,255,255,.08);border:1px solid var(--sp-line-2);color:#C7D6F2;
+  border-radius:var(--sp-r-pill);padding:7px 14px;font-size:12.5px;font-weight:700;font-family:var(--sp-font);cursor:pointer;
+}
