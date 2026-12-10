@@ -4,7 +4,49 @@
 'use strict';
 var $=function(s){return document.querySelector(s)};
 function AD(){return window.AD||{bank:function(s){try{return window.TOOLS.bank(s)}catch(e){return[]}},SUBS:function(){return[]},state:function(){try{return st}catch(e){return window.st||{}}}}}
-function qbank(sid){try{var B=AD().bank(sid)||[];return B.filter(function(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'})}catch(e){return[]}}
+var GLB={ph:'SUBJ_PH',ch:'SUBJ_CH',bi:'SUBJ_BI',ar:'SUBJ_AR',en:'SUBJ_EN',geo:'SUBJ_GEO'};
+function okQ(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'}
+/* بنقرا المادة من الـglobal نفسه مش من ALL المحفوظ وقت الإقلاع — عشان الفيزياء
+   والكيمياء أسئلتهم بتوصل بعد الإقلاع (V2BANK وملفات ch_q*) */
+function ownBank(sid){
+  var s=window[GLB[sid]]; if(!s)return [];
+  var out=[],name=s.name||sid;
+  function add(L,sec,ui,li){
+    if(!L)return;
+    (L.q||[]).forEach(function(q,i){out.push({id:sid+'|'+sec+'|'+ui+'|'+li+'|q'+i,kind:'q',subj:name,sid:sid,q:q.q,o:q.o,a:q.a,why:q.why||'',sec:sec,ui:ui,li:li})});
+    (L.qb||[]).forEach(function(q,i){out.push({id:sid+'|'+sec+'|'+ui+'|'+li+'|b'+i,kind:'qb',subj:name,sid:sid,q:q.q,o:q.o,a:q.a,why:q.why||'',sec:sec,ui:ui,li:li})});
+  }
+  (s.foundation||[]).forEach(function(L,i){add(L,'f',i,0)});
+  (s.units||[]).forEach(function(u,ui){(u.lessons||[]).forEach(function(L,li){add(L,'u',ui,li)})});
+  return out;
+}
+/* بنك الفيزياء التفاعلي (bank/physics_ch*.js) مخزّن في V2BANK بمفاتيح sid|باب|درس */
+function v2Bank(sid){
+  var V=window.V2BANK||{},out=[],s=window[GLB[sid]]||{},name=s.name||sid;
+  Object.keys(V).forEach(function(k){
+    var p=k.split('|'); if(p[0]!==sid)return;
+    (V[k]||[]).forEach(function(x,i){out.push({id:'v2|'+k+'|'+i,kind:'v2',subj:name,sid:sid,q:x.q,o:x.o,a:x.a,why:x.why||'',sec:p[2]==='f'?'f':'u',ui:p[1],li:p[2]})});
+  });
+  return out;
+}
+function qbank(sid){
+  var out=ownBank(sid).concat(v2Bank(sid));
+  return out.filter(okQ);
+}
+/* تحميل بنوك الفيزياء والكيمياء مرة واحدة عند فتح تبويب «العب» */
+var PHB=['bank/physics_ch1.js','bank/physics_ch2.js','bank/physics_ch3.js','bank/physics_ch4.js','bank/physics_ch5.js','bank/physics_ch6.js','bank/physics_ch7.js','bank/physics_ch8.js'];
+var CHB=['ch_q1.js','ch_q2.js','ch_q3.js','ch_q4.js','ch_q5a.js','ch_q5b.js'];
+function oneScript(src){return new Promise(function(res){var s=document.createElement('script');s.src=src;s.async=false;s.onload=function(){res(1)};s.onerror=function(){res(0)};(document.body||document.documentElement).appendChild(s)})}
+function loadGroup(files,flag){if(window[flag])return Promise.resolve(1);return Promise.all(files.map(oneScript)).then(function(rs){var ok=rs.every(function(x){return x===1});if(ok)window[flag]=1;return ok})}
+var banksReady=null,banksTried=false;
+function ensureBanks(){
+  if(banksReady)return banksReady;
+  banksReady=Promise.all([loadGroup(PHB,'__PL_PH'),loadGroup(CHB,'__PL_CH')]).then(function(rs){
+    if(!(rs[0]&&rs[1])){banksReady=null}
+    return rs;
+  });
+  return banksReady;
+}
 function subs(){try{var L=AD().SUBS()||[];if(L.length)return L;var seen={},out=[];(AD().bank()||[]).forEach(function(x){if(x&&x.sid&&!seen[x.sid]){seen[x.sid]=1;out.push({id:x.sid,name:x.subj,units:[]})}});return out}catch(e){return[]}}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 /* نصوص بنك الأسئلة فيها وسوم بسيطة (sub/sup/br) — نسمح بيها بس ونشيل أي حاجة تانية */
@@ -41,6 +83,19 @@ function screen(){
       var S0=AD().state(); if(S0&&S0.play)screen();
     });
     return;
+  }
+  if(!window.__PL_PH||!window.__PL_CH){
+    if(banksTried){
+      /* فشل تحميل البنوك — نعرض المتاح بدل ما نلفّ في حلقة */
+    }else{
+      banksTried=true;
+      main.innerHTML='<div class="pl-load"><div class="pl-spin"></div><b>بنجهّز الألعاب…</b><span>بنحمّل بنك أسئلة الفيزياء والكيمياء أول مرة. ثواني.</span></div>';
+      var pc=(window.AD_LOAD_CONTENT?window.AD_LOAD_CONTENT():Promise.resolve(true));
+      pc.then(function(){return ensureBanks()}).then(function(){
+        var S1=AD().state(); if(S1&&S1.play)screen();
+      });
+      return;
+    }
   }
   var S=subs(),rows='',tot=0,chap=0;
   S.forEach(function(s){
