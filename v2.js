@@ -59,9 +59,9 @@
   function vidBlock(){
     var c=cur(); var V=vids(c); if(!V.length) return '';
     return '<div class="v2vid">'+V.map(function(v){
-      return '<a class="v2vb" href="https://www.youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener">'+
+      return '<button type="button" class="v2vb" data-yt="'+v.id+'" data-tt="'+ESC(v.title||'')+'" data-tc="'+ESC(v.teacher||'')+'" aria-label="شاهد الشرح جوه التطبيق">'+
         '<span class="v2vth"><img src="https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg" alt="" loading="lazy"><i class="v2vpl"><svg width="13" height="13" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></i></span>'+
-        '<span class="v2vt"><b>'+ESC(v.title||'شاهد الشرح')+'</b>'+(v.teacher?'<i>'+ESC(v.teacher)+'</i>':'')+'</span></a>';
+        '<span class="v2vt"><b>'+ESC(v.title||'شاهد الشرح')+'</b>'+(v.teacher?'<i>'+ESC(v.teacher)+'</i>':'')+'<span class="v2vin">▶ يشتغل جوه التطبيق</span></span></button>';
     }).join('')+'</div>';
   }
   function lessonFiles(){
