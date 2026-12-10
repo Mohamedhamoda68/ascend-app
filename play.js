@@ -3,8 +3,9 @@
 (function(){
 'use strict';
 var $=function(s){return document.querySelector(s)};
-function qbank(sid){try{return (typeof bank==='function')?bank(sid).filter(function(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'}):[]}catch(e){return[]}}
-function subs(){try{return (typeof SUBS==='function')?SUBS():[]}catch(e){return[]}}
+function AD(){return window.AD||{bank:function(s){try{return window.TOOLS.bank(s)}catch(e){return[]}},SUBS:function(){return[]},state:function(){return window.st||{}}}}
+function qbank(sid){try{var B=AD().bank(sid)||[];return B.filter(function(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'})}catch(e){return[]}}
+function subs(){try{var L=AD().SUBS()||[];if(L.length)return L;var seen={},out=[];(AD().bank()||[]).forEach(function(x){if(x&&x.sid&&!seen[x.sid]){seen[x.sid]=1;out.push({id:x.sid,name:x.subj,units:[]})}});return out}catch(e){return[]}}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var KEY='ascend_play_best_v1';
 function best(k){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');return o[k]||0}catch(e){return 0}}
@@ -149,11 +150,12 @@ function cards(sid,g){
 /* ---------- أزرار الدرس ---------- */
 function skin(){
   var bar=document.getElementById('plLessonBar');
-  var onLesson=window.st&&st.s&&st.sec!=null&&!st.tool&&!st.subjects&&!st.files&&!st.videos&&!st.myfiles&&!st.backlog&&!st.play;
+  var ST=AD().state();
+  var onLesson=ST&&ST.s&&ST.sec!=null&&!ST.tool&&!st.subjects&&!st.files&&!st.videos&&!ST.myfiles&&!ST.backlog&&!ST.play;
   var main=$('#main');
   if(!onLesson||!main){if(bar)bar.remove();return}
   if(bar)return;
-  var n=lessonQs(st.s,st.sec,st.i,st.l).length;
+  var n=lessonQs(ST.s,ST.sec,ST.i,ST.l).length;
   if(n<3)return;
   var d=document.createElement('div'); d.id='plLessonBar'; d.className='pl-lbar';
   d.innerHTML='<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>'+
@@ -162,17 +164,17 @@ function skin(){
 }
 
 function gameL(){
-  var list=lessonQs(st.s,st.sec,st.i,st.l); if(list.length<3)return;
-  var s=subs().filter(function(x){return x.id===st.s})[0]||{name:st.s};
-  var fake={id:st.s,name:s.name}; var g=(st.sec==='f')?'f':String(st.i);
+  var ST=AD().state(); var list=lessonQs(ST.s,ST.sec,ST.i,ST.l); if(list.length<3)return;
+  var s=subs().filter(function(x){return x.id===ST.s})[0]||{name:ST.s};
+  var g=(ST.sec==='f')?'f':String(ST.i);
   // لعبة على أسئلة الدرس بس
   var saved=pick;
-  pick=function(sid,gg){return lessonQs(st.s,st.sec,st.i,st.l)};
-  try{game(st.s,g)}finally{pick=saved}
+  pick=function(){return lessonQs(ST.s,ST.sec,ST.i,ST.l)};
+  try{game(ST.s,g)}finally{pick=saved}
 }
 function cardsL(){
-  var list=lessonQs(st.s,st.sec,st.i,st.l); if(!list.length)return;
-  var s=subs().filter(function(x){return x.id===st.s})[0]||{name:st.s};
+  var ST=AD().state(); var list=lessonQs(ST.s,ST.sec,ST.i,ST.l); if(!list.length)return;
+  var s=subs().filter(function(x){return x.id===ST.s})[0]||{name:ST.s};
   var g=(st.sec==='f')?'f':String(st.i);
   var saved=pick; pick=function(){return lessonQs(st.s,st.sec,st.i,st.l)};
   try{cards(st.s,g)}finally{pick=saved}
