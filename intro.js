@@ -1,6 +1,6 @@
-/* ASCEND · مشهد الافتتاح — Canvas خالص، بدون أي ملف فيديو.
-   ١٠ ثواني، حركة مستمرة من أول فريم لآخره:
-   باب قديم ونور ← دخول الكاميرا ← أوراق وكتب بتلف ← دوامة وتجمّع ← لوجو ASCEND.
+/* ASCEND · مشهد الافتتاح — Canvas خالص على ٤ خامات مصوّرة (parallax + ضوء + جزيئات).
+   ١٠ ثواني: الزقاق ← الباب ← الدوامة ← لوجو ASCEND.
+   استبدال أي خامة = حطّ الملف بنفس الاسم في intro/ (نفس المقاس مش شرط).
    أي دوسة/لمسة/سكرول تعدّيه. الجهاز البطيء بيتخطاه لوحده. لا يعطّل تحميل التطبيق. */
 (function () {
   'use strict';
@@ -8,8 +8,26 @@
   window.__ASCEND_INTRO = 1;
 
   var DUR = 10000;
+  var XFADE = 520;          // مدة التلاشي بين مشهدين
+  var SRC = [
+    { src: 'intro/alley.jpg', label: 'الزقاق' },
+    { src: 'intro/door.jpg', label: 'الباب' },
+    { src: 'intro/vortex.jpg', label: 'الدوامة' },
+    { src: 'intro/logo.jpg', label: 'اللوجو' }
+  ];
+
   var reduce = false;
   try { reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) {}
+
+  function loadOne(o) {
+    return new Promise(function (res) {
+      var im = new Image();
+      im.onload = function () { res({ im: im, label: o.label }) };
+      im.onerror = function () { res(null) };
+      im.decoding = 'async';
+      im.src = o.src;
+    });
+  }
 
   function start() {
     if (reduce) { window.__INTRO_DONE = 1; return }
@@ -36,185 +54,114 @@
     window.addEventListener('resize', size);
 
     var t0 = performance.now(), raf = 0, done = false, frames = 0, acc = 0, last = 0;
-    var small = Math.min(window.innerWidth, window.innerHeight);
+    var small = Math.min(W, H);
+    var shots = [], ready = false;
 
-    /* ---------- عناصر ---------- */
-    var items = [];
-    var N = window.innerWidth < 420 ? 30 : 44;
-    for (var i = 0; i < N; i++) {
-      items.push({
-        a: Math.random() * Math.PI * 2,
-        r: 0.34 + Math.random() * 0.62,
-        sp: (Math.random() < 0.5 ? -1 : 1) * (0.4 + Math.random() * 0.9),
-        rot: Math.random() * Math.PI,
-        vr: (Math.random() - 0.5) * 2.4,
-        w: 18 + Math.random() * 30,
-        h: 24 + Math.random() * 34,
-        kind: Math.random() < 0.4 ? 'book' : (Math.random() < 0.5 ? 'exam' : 'sheet'),
-        d: 0.5 + Math.random() * 1.1,
-        in: 2200 + Math.random() * 2200        // وقت الدخول
-      });
+    // جزيئات غبار/ضوء
+    var parts = [];
+    for (var i = 0; i < 44; i++) {
+      parts.push({ x: Math.random(), y: Math.random(), r: 0.7 + Math.random() * 2.2, v: 0.06 + Math.random() * 0.5, ph: Math.random() * 6.28 });
     }
-    var dust = [];
-    for (var j = 0; j < 46; j++) {
-      dust.push({ x: Math.random(), y: Math.random(), s: 0.6 + Math.random() * 1.8, v: 0.1 + Math.random() * 0.5, ph: Math.random() * 6.28 });
-    }
+
+    Promise.all(SRC.map(loadOne)).then(function (res) {
+      shots = res.filter(Boolean);
+      ready = true;
+      if (!shots.length) { finish(); return }
+      if (!raf) raf = requestAnimationFrame(frame);
+    });
 
     function clamp01(x) { return x < 0 ? 0 : x > 1 ? 1 : x }
     function ease(x) { x = clamp01(x); return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2 }
-    function lerp(a, b, t) { return a + (b - a) * t }
+    function easeOut(x) { return 1 - Math.pow(1 - clamp01(x), 2) }
 
-    function bg(t, glow) {
-      var g = ctx.createRadialGradient(W * 0.5, H * 0.52, 0, W * 0.5, H * 0.52, Math.max(W, H) * 0.8);
-      g.addColorStop(0, 'rgba(' + (22 + 60 * glow) + ',' + (38 + 40 * glow) + ',' + (68 + 10 * glow) + ',1)');
-      g.addColorStop(0.6, 'rgba(10,18,34,1)');
-      g.addColorStop(1, 'rgba(3,6,12,1)');
-      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-      // نجوم
-      for (var k = 0; k < 30; k++) {
-        var x = (k * 137.5 % W), y = (k * 89.3 % H);
-        var tw = 0.3 + 0.7 * Math.abs(Math.sin(t / 900 + k));
-        ctx.fillStyle = 'rgba(232,206,150,' + (0.16 * tw) + ')';
-        ctx.fillRect(x, y, 1.8, 1.8);
-      }
-    }
-
-    function dustLayer(t, alpha) {
-      if (alpha <= 0) return;
-      ctx.save();
-      for (var i = 0; i < dust.length; i++) {
-        var d = dust[i];
-        var y = ((d.y + t * 0.00003 * d.v) % 1);
-        var x = (d.x + Math.sin(t / 1400 + d.ph) * 0.012 + 1) % 1;
-        ctx.globalAlpha = alpha * (0.25 + 0.35 * Math.abs(Math.sin(t / 700 + d.ph)));
-        ctx.fillStyle = '#f0d79a';
-        ctx.beginPath(); ctx.arc(x * W, y * H, d.s, 0, 6.283); ctx.fill();
-      }
-      ctx.restore();
-    }
-
-    /* ---------- الباب ---------- */
-    function door(t, p, zoom) {
-      var open = ease(clamp01(p));
-      ctx.save();
-      ctx.translate(W / 2, H / 2); ctx.scale(zoom, zoom); ctx.translate(-W / 2, -H / 2);
-      var cx = W / 2, cy = H / 2;
-      var dw = Math.min(W * 0.5, 340), dh = Math.min(H * 0.66, 500);
-      var gap = dw * 0.05 + dw * 0.62 * open;
-      // نور الباب
-      var lg = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(dw, dh) * (0.6 + open * 1.1));
-      lg.addColorStop(0, 'rgba(255,240,200,' + (0.95 * open) + ')');
-      lg.addColorStop(0.3, 'rgba(255,214,130,' + (0.55 * open) + ')');
-      lg.addColorStop(1, 'rgba(255,200,110,0)');
-      ctx.fillStyle = lg; ctx.fillRect(0, 0, W, H);
-      // فتحة النور نفسها
-      ctx.save();
-      ctx.beginPath(); ctx.rect(cx - gap / 2, cy - dh / 2, gap, dh); ctx.clip();
-      var ig = ctx.createLinearGradient(cx - gap / 2, 0, cx + gap / 2, 0);
-      ig.addColorStop(0, 'rgba(255,224,160,' + open + ')');
-      ig.addColorStop(0.5, 'rgba(255,252,240,' + open + ')');
-      ig.addColorStop(1, 'rgba(255,224,160,' + open + ')');
-      ctx.fillStyle = ig; ctx.fillRect(cx - gap / 2, cy - dh / 2, gap, dh);
-      ctx.restore();
-      // الدفتان
-      var lw = (dw / 2) - gap / 2;
-      [0, 1].forEach(function (side) {
-        var x = side ? cx + gap / 2 : cx - gap / 2 - lw;
-        var gg = ctx.createLinearGradient(x, 0, x + lw, 0);
-        gg.addColorStop(0, side ? '#182234' : '#22304a');
-        gg.addColorStop(1, side ? '#0b1220' : '#141e30');
-        ctx.fillStyle = gg; ctx.fillRect(x, cy - dh / 2, lw, dh);
-        ctx.strokeStyle = 'rgba(232,206,150,' + (0.35 + 0.55 * open) + ')';
-        ctx.lineWidth = 2.5;
-        ctx.strokeRect(x + 1.5, cy - dh / 2 + 1.5, lw - 3, dh - 3);
-        ctx.beginPath();
-        ctx.arc(side ? x + 11 : x + lw - 11, cy, 3.4, 0, 6.283);
-        ctx.fillStyle = 'rgba(255,226,160,' + (0.6 + 0.4 * open) + ')'; ctx.fill();
-      });
-      // ضوء على الأرضية
-      var fg = ctx.createLinearGradient(0, cy + dh / 2, 0, H);
-      fg.addColorStop(0, 'rgba(255,214,130,' + (0.3 * open) + ')');
-      fg.addColorStop(1, 'rgba(255,214,130,0)');
-      ctx.fillStyle = fg; ctx.fillRect(cx - dw, cy + dh / 2, dw * 2, H - (cy + dh / 2));
-      ctx.restore();
-    }
-
-    /* ---------- الأوراق ---------- */
-    function paper(it, x, y, rot, sc, alpha) {
+    // رسم صورة بتغطية كاملة مع زووم وتحريك (parallax)
+    function drawShot(shot, k, alpha, dir) {
+      var im = shot.im;
+      var iw = im.naturalWidth || im.width, ih = im.naturalHeight || im.height;
+      var zoom = 1.06 + 0.20 * ease(k);                 // تقريب مستمر
+      var panX = (0.5 - 0.5 * easeOut(k)) * dir * 0.10; // انزلاق أفقي بسيط
+      var panY = -0.02 - 0.05 * ease(k);                // لفوق شوية
+      var scale = Math.max(W / iw, H / ih) * zoom;
+      var dw = iw * scale, dh = ih * scale;
+      var x = (W - dw) / 2 + panX * dw;
+      var y = (H - dh) / 2 + panY * dh;
       ctx.save();
       ctx.globalAlpha = alpha;
-      ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc);
-      var w = it.w, h = it.h;
-      if (it.kind === 'book') {
-        ctx.fillStyle = 'rgba(232,206,150,.30)'; ctx.strokeStyle = 'rgba(246,220,160,.95)';
-      } else if (it.kind === 'exam') {
-        ctx.fillStyle = 'rgba(226,238,255,.26)'; ctx.strokeStyle = 'rgba(214,232,255,.9)';
-      } else {
-        ctx.fillStyle = 'rgba(130,186,255,.22)'; ctx.strokeStyle = 'rgba(166,208,255,.85)';
-      }
-      ctx.lineWidth = 1.2;
-      ctx.beginPath();
-      if (ctx.roundRect) ctx.roundRect(-w / 2, -h / 2, w, h, 3); else ctx.rect(-w / 2, -h / 2, w, h);
-      ctx.fill(); ctx.stroke();
-      ctx.strokeStyle = 'rgba(236,244,255,.5)';
-      var lines = it.kind === 'book' ? 0 : 3;
-      for (var k = 0; k < lines; k++) {
-        ctx.beginPath();
-        ctx.moveTo(-w / 2 + 3.5, -h / 2 + 6 + k * (h / 4.4));
-        ctx.lineTo(w / 2 - 3.5, -h / 2 + 6 + k * (h / 4.4));
-        ctx.stroke();
-      }
-      if (it.kind === 'book') {
-        ctx.beginPath(); ctx.moveTo(0, -h / 2); ctx.lineTo(0, h / 2);
-        ctx.strokeStyle = 'rgba(246,220,160,.6)'; ctx.stroke();
+      ctx.drawImage(im, x, y, dw, dh);
+      ctx.restore();
+      return { x: x, y: y, dw: dw, dh: dh };
+    }
+
+    function lightLayer(t, k, alpha, warm) {
+      // ضوء متحرك + هالة مركزية بتكبر مع الوقت
+      var cx = W * 0.5 + Math.sin(t / 1800) * W * 0.03;
+      var cy = H * 0.5 + Math.cos(t / 2100) * H * 0.02;
+      var R = small * (0.45 + 0.5 * ease(k));
+      var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R);
+      var a = (0.18 + 0.30 * k) * alpha;
+      g.addColorStop(0, warm ? 'rgba(255,232,180,' + a + ')' : 'rgba(190,220,255,' + (a * 0.8) + ')');
+      g.addColorStop(0.45, warm ? 'rgba(255,208,130,' + (a * 0.45) + ')' : 'rgba(140,190,255,' + (a * 0.35) + ')');
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    }
+
+    function particles(t, alpha) {
+      if (alpha <= 0.02) return;
+      ctx.save();
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        var y = ((p.y - t * 0.00004 * p.v) % 1 + 1) % 1;
+        var x = (p.x + Math.sin(t / 1600 + p.ph) * 0.015 + 1) % 1;
+        ctx.globalAlpha = alpha * (0.18 + 0.5 * Math.abs(Math.sin(t / 800 + p.ph)));
+        ctx.fillStyle = i % 3 ? 'rgba(255,232,180,.9)' : 'rgba(190,220,255,.9)';
+        ctx.beginPath(); ctx.arc(x * W, y * H, p.r, 0, 6.283); ctx.fill();
       }
       ctx.restore();
     }
 
-    /* ---------- اللوجو ---------- */
-    function logo(t, p) {
+    function vignette(strength) {
+      var g = ctx.createRadialGradient(W / 2, H / 2, small * 0.25, W / 2, H / 2, Math.max(W, H) * 0.78);
+      g.addColorStop(0, 'rgba(0,0,0,0)');
+      g.addColorStop(1, 'rgba(0,0,0,' + strength + ')');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    }
+
+    function grain(n) {
+      ctx.save();
+      ctx.globalAlpha = 0.05;
+      ctx.fillStyle = '#ffffff';
+      for (var i = 0; i < n; i++) {
+        ctx.fillRect(Math.random() * W, Math.random() * H, 1, 1);
+      }
+      ctx.restore();
+    }
+
+    function logoPop(p) {
       var a = ease(p);
       if (a <= 0) return;
-      var cx = W / 2, cy = H / 2;
-      var pulse = 0.85 + 0.15 * Math.sin(t / 320);
-      var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, small * 0.52);
-      g.addColorStop(0, 'rgba(255,226,160,' + (0.42 * a * pulse) + ')');
-      g.addColorStop(0.45, 'rgba(232,206,150,' + (0.14 * a) + ')');
-      g.addColorStop(1, 'rgba(232,206,150,0)');
+      var cx = W / 2, cy = H * 0.5;
+      var pulse = 0.85 + 0.15 * Math.sin(performance.now() / 300);
+      var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, small * 0.6);
+      g.addColorStop(0, 'rgba(255,236,190,' + (0.30 * a * pulse) + ')');
+      g.addColorStop(1, 'rgba(255,220,150,0)');
       ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-      // حلقة سداسية بتلف ببطء
-      ctx.save();
-      ctx.translate(cx, cy); ctx.rotate(-Math.PI / 2 + t / 5200);
-      ctx.beginPath();
-      var R = small * (0.19 + 0.012 * pulse);
-      for (var i = 0; i < 6; i++) {
-        var ang = i * Math.PI / 3;
-        var x = Math.cos(ang) * R, y = Math.sin(ang) * R;
-        i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
-      }
-      ctx.closePath();
-      ctx.strokeStyle = 'rgba(246,220,160,' + (0.75 * a) + ')';
-      ctx.lineWidth = 2.4; ctx.stroke();
-      ctx.restore();
-      // النص
-      var size = Math.min(W * 0.145, 56);
+      var size = Math.min(W * 0.14, 54);
       ctx.save();
       ctx.globalAlpha = a;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.font = '800 ' + size + 'px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
       var grad = ctx.createLinearGradient(cx - size * 2, cy, cx + size * 2, cy);
-      grad.addColorStop(0, '#f7e3b0'); grad.addColorStop(0.5, '#ffffff'); grad.addColorStop(1, '#e8c987');
+      grad.addColorStop(0, '#f8e6b8'); grad.addColorStop(0.5, '#ffffff'); grad.addColorStop(1, '#eccb8b');
       ctx.fillStyle = grad;
-      ctx.shadowColor = 'rgba(246,220,160,.85)'; ctx.shadowBlur = 26 * pulse;
-      var sc = 0.9 + 0.1 * a;
-      ctx.translate(cx, cy); ctx.scale(sc, sc);
+      ctx.shadowColor = 'rgba(255,228,160,.9)'; ctx.shadowBlur = 24 * pulse;
+      ctx.translate(cx, cy); ctx.scale(0.92 + 0.08 * a, 0.92 + 0.08 * a);
       ctx.fillText('ASCEND', 0, 0);
       ctx.restore();
       ctx.save();
-      ctx.globalAlpha = a * 0.85;
+      ctx.globalAlpha = a * 0.9;
       ctx.textAlign = 'center';
-      ctx.font = '400 ' + Math.max(12, size * 0.29) + 'px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-      ctx.fillStyle = '#d6e6ff';
+      ctx.font = '400 ' + Math.max(12, size * 0.28) + 'px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+      ctx.fillStyle = '#dbe9ff';
       ctx.fillText('رحلتك تبدأ من هنا', cx, cy + size * 0.95);
       ctx.restore();
     }
@@ -223,59 +170,59 @@
       if (done) return;
       var t = now - t0;
 
-      // جهاز بطيء: متوسط الفريم أكبر من 55ms خلال أول ثانية ونص → تخطي
       frames++;
       if (last) acc += (now - last);
       last = now;
-      if (t > 1500 && t < 1700 && frames > 8 && (acc / frames) > 55) { finish(); return }
+      if (t > 1600 && t < 1800 && frames > 8 && (acc / frames) > 60) { finish(); return }
 
-      // مراحل متداخلة، كلها متحركة
-      var phDoor = clamp01(t / 1600);
-      var phIn = clamp01((t - 1400) / 2000);
-      var phPapers = clamp01((t - 2400) / 2000);
-      var phVortex = clamp01((t - 5200) / 2200);
-      var phLogo = clamp01((t - 7200) / 1400);
+      if (!ready) { ctx.fillStyle = '#05080f'; ctx.fillRect(0, 0, W, H); raf = requestAnimationFrame(frame); return }
 
-      var glow = Math.max(phDoor * 0.8, phVortex * 0.9, phLogo * 0.7);
-      bg(t, glow);
-      dustLayer(t, 0.5 + 0.5 * phIn);
+      var n = shots.length;
+      var span = DUR / n;
+      var idx = Math.min(n - 1, Math.floor(t / span));
+      var local = t - idx * span;
 
-      // الباب مع زووم مستمر
-      if (phDoor > 0 && phIn < 1) {
-        var zoom = 1 + ease(phIn) * 1.6 + t * 0.00002;
+      ctx.fillStyle = '#05080f'; ctx.fillRect(0, 0, W, H);
+
+      // المشهد الحالي
+      var cur = shots[idx];
+      var k = clamp01(local / span);
+      var warm = idx >= Math.max(1, n - 2);
+      drawShot(cur, k, 1, idx % 2 ? -1 : 1);
+      lightLayer(t, k, 1, warm);
+      particles(t, 0.75);
+      vignette(0.55);
+      grain(60);
+
+      // المشهد اللي بعده بيدخل بتلاشي قبل نهاية الحالي
+      if (idx < n - 1 && local > span - XFADE) {
+        var f = ease((local - (span - XFADE)) / XFADE);
         ctx.save();
-        ctx.globalAlpha = 1 - ease(clamp01((phIn - 0.35) / 0.65));
-        door(t, phDoor, zoom);
+        ctx.globalAlpha = 1;
+        drawShot(shots[idx + 1], 0.04 * f, f, (idx + 1) % 2 ? -1 : 1);
         ctx.restore();
+        lightLayer(t, 1, f * 0.9, true);
+        particles(t, 0.9 * f);
+        vignette(0.55 * (1 - f * 0.3));
       }
 
-      // الأوراق: دوران مستمر ثم دوامة للتجميع
-      if (phPapers > 0) {
-        var alphaIn = ease(phPapers);
-        var v = ease(phVortex);
-        for (var i = 0; i < items.length; i++) {
-          var it = items[i];
-          if (t < it.in) continue;
-          var ang = it.a + t * 0.00028 * it.sp * (1 + v * 2.6);
-          var rad = it.r * small * 0.62 * (1 - v * 0.94);
-          var x = W / 2 + Math.cos(ang) * rad;
-          var y = H * 0.5 + Math.sin(ang) * rad * 0.74 - v * v * 26;
-          var sc = (0.7 + it.d * 0.6) * (1 - v * 0.85);
-          var al = alphaIn * (1 - v * 0.45);
-          if (al <= 0.02) continue;
-          paper(it, x, y, it.rot + t * 0.0006 * it.vr, sc, al);
-        }
-        // وميض التجميع
-        if (phVortex > 0.6) {
-          var fl = Math.sin(clamp01((phVortex - 0.6) / 0.4) * Math.PI);
-          var g2 = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, small * 0.42);
-          g2.addColorStop(0, 'rgba(255,250,232,' + (0.75 * fl) + ')');
-          g2.addColorStop(1, 'rgba(255,214,130,0)');
-          ctx.fillStyle = g2; ctx.fillRect(0, 0, W, H);
-        }
+      // وميض انفجار الضوء عند الانتقال للّوجو
+      if (idx === n - 1 && local < 700) {
+        var fl = Math.sin(clamp01(local / 700) * Math.PI);
+        var g2 = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, small * 0.7);
+        g2.addColorStop(0, 'rgba(255,248,225,' + (0.75 * fl) + ')');
+        g2.addColorStop(1, 'rgba(255,220,150,0)');
+        ctx.fillStyle = g2; ctx.fillRect(0, 0, W, H);
       }
 
-      logo(t, phLogo);
+      // اللوجو بيظهر فوق آخر مشهد
+      if (idx === n - 1) logoPop(clamp01((local - 500) / 1400));
+
+      // تلاشي الخروج في آخر ٤٠٠ مللي
+      if (t > DUR - 400) {
+        ctx.fillStyle = 'rgba(5,8,15,' + (0.85 * clamp01((t - (DUR - 400)) / 400)) + ')';
+        ctx.fillRect(0, 0, W, H);
+      }
 
       if (t >= DUR) { finish(); return }
       raf = requestAnimationFrame(frame);
@@ -304,13 +251,10 @@
     ['pointerdown', 'touchstart', 'keydown', 'wheel'].forEach(function (ev) {
       window.addEventListener(ev, onTap, { capture: true, passive: false });
     });
-
     document.addEventListener('visibilitychange', function () {
       if (document.hidden && (performance.now() - t0) > 2500) finish();
     });
-
-    raf = requestAnimationFrame(frame);
-    setTimeout(finish, DUR + 3000);
+    setTimeout(finish, DUR + 4000);
   }
 
   if (document.readyState === 'loading') {
