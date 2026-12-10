@@ -562,13 +562,34 @@
       }
     }
   }
+
+  function markZeroWeek() {
+    try {
+      var ws = document.querySelectorAll('#main .wbars');
+      for (var i = 0; i < ws.length; i++) {
+        var w = ws[i], bs = w.querySelectorAll('b'), zero = bs.length > 0;
+        for (var j = 0; j < bs.length; j++) { var v = (bs[j].textContent || '').trim(); if (v !== '0' && v !== '') { zero = false; break; } }
+        w.classList.toggle('asczero', zero);
+        var card = w.parentNode, lbl = card && card.querySelector('.asczerolbl');
+        if (zero) {
+          if (!lbl && card) {
+            lbl = document.createElement('div');
+            lbl.className = 'asczerolbl';
+            lbl.textContent = 'لسه مفيش نشاط مسجّل هذا الأسبوع';
+            card.insertBefore(lbl, w);
+          }
+        } else if (lbl) { lbl.remove(); }
+      }
+    } catch (e) {}
+  }
   ASCEND.__afterReveal = function () {
     regTool();
+    markZeroWeek();
     // keep the header shortcut in sync after every render
     if (typeof window.R === 'function' && !window.__ascRwrapped) {
       window.__ascRwrapped = 1;
       var origR = window.R;
-      window.R = function () { var out = origR.apply(this, arguments); try { regTool(); } catch (e) {} return out; };
+      window.R = function () { var out = origR.apply(this, arguments); try { regTool(); markZeroWeek(); } catch (e) {} return out; };
     }
   };
 })();

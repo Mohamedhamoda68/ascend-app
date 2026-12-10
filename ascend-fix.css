@@ -48,7 +48,12 @@ html body.v2home #main .hero .stat b { color: #1B2436; }
 .v2hi { line-height: 1.3; }
 
 /* ---- 4. clear the tab bar ---- */
-body.v2navon #main { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+html body.v2home #main,
+html body.v2sub #main,
+html body.v2chap #main,
+html body.v2files #main,
+html body.v2unit #main,
+html body.v2navon #main { padding-bottom: calc(140px + env(safe-area-inset-bottom)) !important; }
 body.v2navon .app { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 .v2nav { padding-bottom: env(safe-area-inset-bottom); }
 
@@ -69,3 +74,10 @@ body.v2navon .app { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 #ascSceneLine h2 b { color: var(--cy); }
 #ascSceneLine p { margin: 0; color: #c8d8f0; font-size: 14.5px; line-height: 1.7; letter-spacing: normal; }
 @keyframes ascLineIn { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+
+/* zero-activity week chart: no tall empty box when every day is 0 */
+html body #main .wbars.asczero { height: auto !important; min-height: 0; margin: 6px 0 2px; align-items: flex-end; }
+html body #main .wbars.asczero > div { height: auto; }
+html body #main .wbars.asczero > div > i { height: 4px !important; min-height: 4px; opacity: .4; box-shadow: none; }
+html body #main .wbars.asczero > div > b { color: #59627A; }
+html body #main .asczerolbl { margin: 0 0 4px; font-size: 13px; color: #59627A; }
