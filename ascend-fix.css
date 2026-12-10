@@ -1,0 +1,57 @@
+/* ===== ASCEND fix pass =====
+   1) cinematic line: Arabic must never carry tracking, and the text has to sit
+      outside the door's 3D/animated layer so it is rasterised like normal text.
+   2) readable muted text on the light v2 surfaces (was #8A8FA3 = 3.0:1).
+   3) header rhythm: title and the icon row never share a line box.
+   4) content always clears the bottom tab bar. */
+
+/* ---- 1. cinematic line ---- */
+#scWrap.scene { perspective: none; }
+#scWrap .frame { perspective: 1200px; }
+#boot[data-pane="scene"] .pane-scene { animation: none; transform: none; }
+#boot .sc-line h2, #boot .sc-line p, #boot .sc-hint, #boot .sc-skip,
+#boot .btitle, #boot .bsub, #boot .bw-hi, #boot .bw-num, #boot .bl-stat,
+#boot .field span, #boot .field input {
+  letter-spacing: normal; word-spacing: normal;
+}
+#boot .sc-line h2 { letter-spacing: normal; }
+
+/* ---- 2. contrast on the light v2 surfaces ---- */
+html .v2hi,
+html .v2sec span,
+html .v2fm,
+html .v2qcount,
+html .v2rhs,
+html .v2rbody,
+html body.v2home .v2hi,
+html body.v2home #main .mut,
+html body.v2sub #main .mut,
+html body.v2files #main .mut,
+html body.v2unit #main .mut,
+html body.v2chap #main .u3pl,
+html body.v2chap #main .u3pp,
+html body.v2les .mut,
+html body.v2les .src,
+html body.v2les .u5d,
+html body.v2home #main .hero .stat span { color: #59627A !important; }
+
+/* the cream card labels keep their own, slightly softer grey */
+html body.v2home #main .hero .stat b { color: #1B2436; }
+
+/* ---- 3. header rhythm ---- */
+.top { align-items: center; gap: 12px; padding: 6px 2px 14px; }
+.top .brand { min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px; }
+.top .brand h1 { white-space: nowrap; line-height: 1.25; margin: 0; }
+.top .brand small { display: block; margin-top: 2px; }
+.top > .row { flex: 0 0 auto; gap: 6px; align-items: center; }
+.v2head { gap: 10px; padding: 8px 2px 10px; }
+.v2hi { line-height: 1.3; }
+
+/* ---- 4. clear the tab bar ---- */
+body.v2navon #main { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+body.v2navon .app { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+.v2nav { padding-bottom: env(safe-area-inset-bottom); }
+
+/* scene: the headline and the tap hint must not share a line */
+#boot .sc-line { bottom: 12%; }
+#boot .sc-hint { bottom: 4%; }
