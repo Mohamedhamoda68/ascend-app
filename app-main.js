@@ -447,10 +447,10 @@ const maxb=Math.max(1,...wb.cnt);
 $('#main').innerHTML=`<div class="v3home-wrap">
 <div class="v3hero"><div class="v3hero-art"></div><div class="v3hero-txt"><div class="v3hi">مرحباً بك في</div><div class="v3brand">ASCEND</div><div class="v3tag">رحلتك نحو التفوق تبدأ من هنا ..</div><button class="v3cta" onclick="${startGo}">${ic('play')} ابدأ الرحلة</button></div></div>
 <div class="v3stats">
-<div class="v3ring" style="--p:${pc}"><i><b>${pc}%</b></i><span>نسبة التقدم</span></div>
-<div class="v3st">${ic('exam')}<b>${T.results.length?best+'%':'—'}</b><span>أفضل امتحان</span></div>
-<div class="v3st">${ic('trophy')}<b>${A.length}</b><span>إنجازات</span></div>
 <div class="v3st">${ic('check')}<b>${dn}</b><span>درس مكتمل</span></div>
+<div class="v3st">${ic('trophy')}<b>${A.length}</b><span>إنجازات</span></div>
+<div class="v3st">${ic('exam')}<b>${T.results.length?best+'%':'—'}</b><span>أفضل امتحان</span></div>
+<div class="v3ring" style="--p:${pc}"><i><b>${pc}%</b></i><span>نسبة التقدم</span></div>
 </div>
 ${cont}
 <div class="v3plan"><div class="v3plan-h"><b>خطة اليوم (${todayName()})</b><span class="v3badge">${si.today.filter(x=>x.done).length}/${si.today.length}</span></div>${plan}${si.overdue.length?`<div class="v3empty" style="padding:0 14px 12px">مهام متأخرة: ${si.overdue.length} <a href="#" onclick="st={tool:'sched'};R();return false">افتح الجدول</a></div>`:''}</div>
@@ -786,12 +786,12 @@ function nbxEnsureDrawer(){
  document.querySelectorAll('.nbx-nav button').forEach(b=>b.classList.toggle('active',b.dataset.nbx===route));
 }
 function topbar(){
- $('#top').innerHTML=`<button class="brand" onclick="st={};R()" aria-label="الرئيسية"><div class="logo">${ic('grad')}</div><div><h1>ASCEND <span>2027</span></h1><small class="devname">من تطوير <b>محمد حموده</b></small></div></button><div class="row" style="flex-wrap:nowrap;align-items:center"><button class="ibtn" onclick="st={tool:'search'};R()" aria-label="بحث">${ic('search')}</button><button class="ibtn" onclick="st={tool:'settings'};R()" aria-label="الإعدادات">${ic('gear')}</button><button class="nbx-menu-trigger" onclick="nbxToggleMenu()" aria-label="فتح القائمة" aria-expanded="false"><span class="nbx-burger"><i></i><i></i><i></i></span></button></div>`;
+ $('#top').innerHTML=`<button class="brand" onclick="st={};R()" aria-label="الرئيسية"><div class="logo"><img class="v3logo" src="assets/logo.svg" alt="ASCEND"></div><div><h1>ASCEND <span>2027</span></h1><small class="devname">من تطوير <b>محمد حموده</b></small></div></button><div class="row" style="flex-wrap:nowrap;align-items:center"><button class="ibtn" onclick="st={tool:'search'};R()" aria-label="بحث">${ic('search')}</button><button class="ibtn" onclick="st={tool:'settings'};R()" aria-label="الإعدادات">${ic('gear')}</button><button class="nbx-menu-trigger" onclick="nbxToggleMenu()" aria-label="فتح القائمة" aria-expanded="false"><span class="nbx-burger"><i></i><i></i><i></i></span></button></div>`;
  nbxEnsureDrawer();
 }
 function bnav(){
- const cur=st.play?'play':st.tool==='examHome'||st.tool==='run'?'exam':st.tool==='mistakes'?'bug':st.tool==='sched'?'cal':st.subjects||st.s?'book':!st.tool&&!st.files&&!st.videos&&!st.myfiles&&!st.backlog?'home':'';
- $('#bnav').innerHTML=[['home','الرئيسية','st={}'],['book','المواد','st={subjects:1}'],['play','العب',"st={play:1}"],['exam','امتحان',"st={tool:'examHome'}"],['bug','الأخطاء',"st={tool:'mistakes'}"],['cal','الجدول',"st={tool:'sched'}"]].map(x=>`<button class="${x[0]===cur?'on':''}" ${x[0]===cur?'aria-current="page"':''} onclick="${x[2]};R()">${ic(x[0])}${x[1]}</button>`).join('');
+ const cur=st.play?'play':st.tool==='mistakes'?'bug':st.tool==='settings'?'me':st.subjects||st.s||st.tool==='examHome'||st.tool==='run'||st.tool==='sched'?'book':!st.tool&&!st.files&&!st.videos&&!st.myfiles&&!st.backlog?'home':'';
+ $('#bnav').innerHTML=[['home','الرئيسية','st={}'],['book','المواد','st={subjects:1}'],['play','العب',"st={play:1}"],['bug','أخطائي',"st={tool:'mistakes'}"],['me','حسابي',"st={tool:'settings'}"]].map(x=>`<button class="${x[0]===cur?'on':''}" ${x[0]===cur?'aria-current="page"':''} onclick="${x[2]};R()">${ic(x[0])}${x[1]}</button>`).join('');
 }
 
 R();try{history.replaceState({st:JSON.parse(sig())},'')}catch(e){}
