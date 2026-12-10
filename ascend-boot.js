@@ -344,7 +344,7 @@
       try {
         var sl = document.createElement('div');
         sl.id = 'ascSceneLine';
-        sl.innerHTML = '<h2>أهلاً بيك في <b>ASCEND</b></h2><p>عالم المذاكرة الحقيقي</p>';
+        sl.innerHTML = '<h2>أهلاً بيك في <b>ASCEND</b></h2><p>عالم المذاكرة الحقيقية</p>';
         document.body.appendChild(sl);
       } catch (e) {}
       sceneTimer = setTimeout(finish, 4200);
