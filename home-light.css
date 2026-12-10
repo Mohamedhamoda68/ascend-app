@@ -265,7 +265,11 @@ body.home-light .task .chk.on{
   background:var(--c,#1D5BFF)!important;border-color:var(--c,#1D5BFF)!important;
   box-shadow:0 6px 14px color-mix(in srgb,var(--c,#1D5BFF) 34%,transparent)!important;
 }
-body.home-light .task:has(.chk.on){opacity:.62}
+body.home-light .task:has(.chk.on){opacity:1!important;background:#F7FAFF!important;border-color:#DCE7F7!important}
+body.home-light .task:has(.chk.on) b{color:#41506B!important}
+body.home-light .task:has(.chk.on) b:before{background:#41506B!important;box-shadow:0 0 0 3px rgba(65,80,107,.14)!important}
+body.home-light .task:has(.chk.on) .tm{background:#E9EFF9!important;color:#41506B!important}
+body.home-light .task:has(.chk.on) .mut{color:#55637F!important}
 body.home-light .task:has(.chk.on) .tm,
 body.home-light .task:has(.chk.on) div>div{text-decoration:line-through;text-decoration-thickness:1px}
 
@@ -275,3 +279,10 @@ body.home-light #v2blobs{display:none!important}
 body.home-light #main{background:transparent!important}
 body.home-light .task .chk{background:#fff!important}
 body.home-light .task:has(.chk.on) .tm{text-decoration:none}
+
+/* البانر: النص يبعد عن دايرة النسبة */
+body.home-light .hero .card.welcome .ring{width:88px!important;height:88px!important}
+body.home-light .hero .card.welcome .ring b{font-size:21px!important}
+body.home-light .hero .card.welcome .row{gap:20px!important;align-items:center!important}
+body.home-light .hero .card.welcome .row>div:last-child{min-width:0;flex:1 1 auto}
+body.home-light .hero .card.welcome .mut{font-size:12.5px!important;line-height:1.9!important}

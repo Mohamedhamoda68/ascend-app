@@ -388,7 +388,7 @@ const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SU
  window.addEventListener('load',function(){run();setTimeout(run,300);setTimeout(run,900);setTimeout(run,1800)});
 })();
 const PENDING=[['bi','الأحياء'],['ar','اللغة العربية']].filter(p=>!ALL.find(s=>s.id==p[0]));
-const SC={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA'};
+const SC={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA',geo:'#8FA3B8'};
 // content status per subject (honest, not derived from progress)
 const STAT={ph:['full','كل دروس المنهج فيها ملفات'],ch:['full','كل دروس المنهج فيها ملفات — بقي قسم التأسيس'],en:['full','كل دروس المنهج فيها ملفات (مع ثغرات مذكورة داخل الدروس)']};
 const stOf=s=>STAT[s.id]||['partial','جزئي'];
