@@ -244,3 +244,15 @@ body.pl-dark nav.bnav{display:flex!important}
 
 /* ---------- 21) عزل المقاطع اللاتينية جوه نص عربي ---------- */
 .pl-q bdi,.pl-o bdi,.pl-why bdi,.pl-face bdi,.pl-an bdi{unicode-bidi:isolate}
+
+/* ===== الرئيسية الفاتحة: تباين مقروء (نص أساسي #0f172a، ثانوي #475569) ===== */
+html body.v2home.home-light #main,html body.v2home.home-light .v2hi{color:#0f172a!important}
+html body.v2home.home-light #main .mut,html body.v2home.home-light #main small,html body.v2home.home-light #main .v2nfs,html body.v2home.home-light #main .v2hs,html body.v2home.home-light #main .v2sub,html body.v2home.home-light #main .hl-empty span,html body.v2home.home-light #main .hl-empty{color:#475569!important}
+html body.v2home.home-light #main .stats .stat span,html body.v2home.home-light #main .stats .stat.e span,html body.v2home.home-light #main .stat span{color:#475569!important}
+html body.v2home.home-light #main .stats .stat b,html body.v2home.home-light #main .stat b{color:#0f172a!important}
+html body.v2home.home-light #main h2,html body.v2home.home-light #main h3,html body.v2home.home-light #main b,html body.v2home.home-light #main strong{color:#0f172a!important}
+html body.v2home.home-light #main a{color:#1D4ED8!important}
+html body.v2home.home-light #main .tag{background:#EEF2F9!important;color:#0f172a!important;border-color:#DCE6F5!important}
+html body.v2home.home-light #main .tag.e{background:#DCFCE7!important;color:#14532D!important}
+html body.v2home.home-light #main .tag.g{background:#E0EAFF!important;color:#0B3B8C!important}
+html body.v2home.home-light{--hl-mut:#475569!important}
