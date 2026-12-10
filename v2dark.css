@@ -1,0 +1,191 @@
+/* ASCEND · الطبقة الغامقة النيون لشاشات v2 (المواد / الباب / الدرس / السؤال / الملفات / الأدوات)
+   بتحمّل بعد v2.css عشان تلغي ألوان الكريمي والأبيض. مفيش أي تغيير في المحتوى، ألوان فقط. */
+
+/* ---------- 1) الخلفيات ---------- */
+body.v2les,body.v2q,body.v2sub,body.v2chap,body.v2files,body.v2unit,body.v2play,body.v2tool{
+  background:radial-gradient(900px 520px at 85% -8%,rgba(34,211,238,.14),transparent 60%),
+             radial-gradient(700px 460px at 0% 30%,rgba(139,92,246,.14),transparent 62%),
+             linear-gradient(180deg,#0d1b38 0,#081326 42%,#050a1a 100%)!important;
+  color:#e8eefb!important;
+}
+body.v2les .app,body.v2q .app,body.v2sub .app,body.v2chap .app,body.v2files .app,body.v2unit .app,body.v2play .app,body.v2tool .app{background:transparent!important}
+.v2blob.a{background:rgba(34,211,238,.16)!important}
+.v2blob.b{background:rgba(139,92,246,.18)!important}
+.v2blob.c{background:rgba(56,189,248,.12)!important}
+.v2blob.d{background:rgba(251,191,36,.10)!important}
+
+/* ---------- 2) الهيدر ---------- */
+.v2head .hi,.v2hi{color:#8ea3c7!important}
+.v2head .nm,.v2ht,.v2h1{color:#eef4ff!important}
+.v2streak{background:rgba(245,160,44,.16)!important;color:#f7c877!important;border:1px solid rgba(245,160,44,.3)!important}
+.v2menu{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:none!important}
+.v2menu svg{stroke:#c9d6ee!important}
+.v2back{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.12)!important}
+.v2back svg{stroke:#c9d6ee!important}
+
+/* ---------- 3) هيرو الباب/الدرس ---------- */
+body.v2les .u3hdr,body.v2chap #main .u3hdr,body.v2unit #main .u3hdr,.v2hero{
+  background:linear-gradient(135deg,#1E1B4B 0%,#3B1D78 55%,#5B21B6 100%)!important;
+  box-shadow:0 18px 40px -20px rgba(91,33,182,.8)!important;
+  color:#fff!important;border:1px solid rgba(167,139,250,.28)!important;
+}
+body.v2les .u3hdr .u3bc,body.v2chap #main .u3hdr .u3bc{background:rgba(255,255,255,.14)!important;color:#e9dcff!important}
+body.v2les .u3hdr .u3nm{color:#fff!important}
+body.v2les .u3hdr .u3sub{color:rgba(233,220,255,.78)!important}
+body.v2les .u3hdr .u3bar,body.v2les .u3hdr .bar,.v2bar{background:rgba(255,255,255,.18)!important}
+body.v2les .u3hdr .bar i,.v2bar i{background:linear-gradient(90deg,#fbbf24,#f59e0b)!important}
+.v2chip{background:rgba(255,255,255,.14)!important;color:#efe7ff!important}
+.v2hs{color:rgba(233,220,255,.8)!important}
+
+/* ---------- 4) الكروت ---------- */
+body.v2les .u5card,body.v2les .card,body.v2les .sum,body.v2les .nbs-hero,
+body.v2les .nbx-fr,body.v2chap #main .u3c,body.v2chap #main .u3note,
+body.v2unit #main .u3c,body.v2unit #main .u4bank,body.v2unit #main .u4full,
+body.v2files #main .card,body.v2play #main .card,body.v2tool #main .card,
+body.v2sub #main .sgrid>*,body.v2home #main .card,.v2fc,.v2rcard,.v2q .v2qx,.v2qx{
+  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03))!important;
+  border:1px solid rgba(255,255,255,.10)!important;
+  box-shadow:0 14px 34px -26px rgba(0,0,0,.9)!important;
+  color:#dbe6ff!important;
+}
+body.v2les .u5ic,body.v2chap #main .u3num,body.v2unit #main .u3num,body.v2sub #main .sgrid .sic,
+body.v2les .nbx-fr .nbx-k,body.v2files #main .tag,body.v2tool #main .tag{
+  background:rgba(139,92,246,.20)!important;color:#c4b5fd!important;border:0!important;
+}
+body.v2les .u5open,body.v2les .nbx-fr button{
+  background:rgba(34,211,238,.14)!important;color:#a5f3fc!important;border:1px solid rgba(34,211,238,.28)!important;
+}
+body.v2les .u5open.on{background:linear-gradient(135deg,#22d3ee,#38bdf8)!important;color:#04121f!important;border:0!important}
+body.v2les .chip,body.v2les .btn,body.v2play #main .row button,.v2fchip{
+  background:rgba(255,255,255,.07)!important;color:#c9d6ee!important;border:1px solid rgba(255,255,255,.12)!important;
+}
+body.v2les .chip.on,body.v2les .btn.pri,.v2fchip.on{
+  background:linear-gradient(135deg,#8b5cf6,#6d28d9)!important;color:#fff!important;border:0!important;
+}
+
+/* ---------- 5) النصوص ---------- */
+body.v2les .card h3,body.v2les .card b,body.v2les .sum b,body.v2les .u5t,
+body.v2les h3.sec,body.v2les .nbx-fr .nbx-t,body.v2chap #main .u3t,body.v2unit #main .u3t,
+body.v2chap #main .u3sec,body.v2unit #main .u3sec,body.v2sub #main .sgrid b,
+body.v2home #main b,body.v2files #main .card b,body.v2play #main b,body.v2play #main strong,
+body.v2tool #main h1,body.v2tool #main h2,body.v2tool #main h3,body.v2tool #main b,body.v2tool #main strong,
+.v2sec h3,.v2qt,.v2rtitle,.v2ft,.v2rhi{
+  color:#eef4ff!important;
+}
+body.v2les .mut,body.v2les .src,body.v2les .u5d,body.v2les .nbx-fr .nbx-d,body.v2les .nbx-fr small,
+body.v2sub #main .mut,body.v2files #main .mut,body.v2play #main .mut,body.v2tool #main .mut,
+.v2sec span,.v2qcount,.v2rhs,.v2rbody,.v2fm,.v2fm,.v2why p{
+  color:#8ea3c7!important;
+}
+body.v2chap #main .u3pl,body.v2chap #main .u3pp,body.v2chap #main .u3note{color:#8ea3c7!important}
+body.v2les h3.sec{font-size:15px;margin:18px 2px 10px;color:#cfe0ff!important}
+body.v2les h3.sec:after,body.v2les .v2sec h3:after{background:linear-gradient(#22d3ee,#38bdf8)!important}
+body.v2les hr{border-color:rgba(255,255,255,.10)!important}
+
+/* ---------- 6) الشرائح/الأوسمة ---------- */
+body.v2chap #main .u3chips span,body.v2unit #main .u3chips span,body.v2unit #main .u4chips span,
+body.v2chap #main .u3chips>span:not(.miss),body.v2unit #main .u3chips>span:not(.miss),
+body.v2chap #main .u4chips>span:not(.miss),body.v2unit #main .u4chips>span:not(.miss){
+  background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.12)!important;color:#c9d6ee!important;
+}
+body.v2chap #main .u3chips>span.v2qcnt,body.v2unit #main .u3chips>span.v2qcnt,#main .v2qcnt{
+  background:rgba(52,211,153,.16)!important;border:1px solid rgba(52,211,153,.34)!important;color:#6ee7b7!important;
+}
+body.v2chap #main .u3pb,body.v2sub #main .bar,body.v2home #main .bar{background:rgba(255,255,255,.10)!important}
+body.v2chap #main .u3pb span,body.v2sub #main .bar i,body.v2home #main .bar i{background:linear-gradient(90deg,#8b5cf6,#22d3ee)!important}
+body.v2chap #main .u3pb span.q{background:linear-gradient(90deg,#34d399,#22d3ee)!important}
+body.v2chap #main .u3pb span.d{background:linear-gradient(90deg,#fbbf24,#f59e0b)!important}
+body.v2chap #main .v2full{background:rgba(52,211,153,.16)!important;color:#6ee7b7!important;border:1px solid rgba(52,211,153,.32)!important}
+
+/* ---------- 7) التبويبات ---------- */
+body.v2les .u2tab{
+  background:rgba(255,255,255,.06)!important;color:#9db2d6!important;
+  border:1px solid rgba(255,255,255,.10)!important;box-shadow:none!important;
+}
+body.v2les .u2tab.on{background:linear-gradient(135deg,#22d3ee,#38bdf8)!important;color:#04121f!important;border:0!important}
+
+/* ---------- 8) الأزرار ---------- */
+.v2cta,body.v2home #main .v2namebtn{background:linear-gradient(135deg,#fbbf24,#f59e0b)!important;color:#2a1c00!important;border:0!important}
+.v2ghost{background:rgba(255,255,255,.14)!important;color:#fff!important}
+.v2drill{background:linear-gradient(135deg,#8b5cf6,#6d28d9)!important;color:#fff!important;border:0!important}
+body.v2les .btn.pri{background:linear-gradient(135deg,#22d3ee,#38bdf8)!important;color:#04121f!important}
+
+/* ---------- 9) التنقل ---------- */
+body.v2les nav.bnav,body.v2q nav.bnav{
+  background:rgba(8,16,34,.94)!important;border:1px solid rgba(255,255,255,.10)!important;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+}
+body.v2les nav.bnav button,body.v2q nav.bnav button{color:#7f93b8!important}
+body.v2les nav.bnav button.on,body.v2q nav.bnav button.on{color:#22d3ee!important}
+.v2nav{background:rgba(8,16,34,.94)!important;border:1px solid rgba(255,255,255,.10)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.v2nb{color:#7f93b8!important}
+.v2nb.on{color:#22d3ee!important}
+.v2badge{background:#fb7185!important;color:#1a0410!important}
+
+/* ---------- 10) صفحة السؤال ---------- */
+.v2qbar{background:rgba(255,255,255,.10)!important}
+.v2qbar i{background:linear-gradient(90deg,#22d3ee,#38bdf8)!important}
+.v2qx{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.10)!important}
+.v2qt{color:#eef4ff!important}
+.v2opt{background:rgba(255,255,255,.055)!important;border:1.5px solid rgba(255,255,255,.12)!important;color:#dbe6ff!important}
+.v2opt .rd{border:2px solid rgba(255,255,255,.28)!important}
+.v2opt.ok{background:rgba(52,211,153,.16)!important;border-color:rgba(52,211,153,.55)!important;color:#a7f3d0!important}
+.v2opt.ok .rd{background:#34d399!important;border-color:#34d399!important}
+.v2opt.no{background:rgba(251,113,133,.14)!important;border-color:rgba(251,113,133,.5)!important;color:#fecdd3!important}
+.v2opt.no .rd{background:#fb7185!important;border-color:#fb7185!important}
+.v2why{background:rgba(255,255,255,.05)!important;border:1px solid rgba(52,211,153,.28)!important}
+.v2why h3{color:#6ee7b7!important}
+.v2why h3.bad{color:#fb7185!important}
+.v2why p{color:#c9d6ee!important}
+.v2src{background:rgba(245,160,44,.12)!important;color:#f7c877!important}
+.v2ask{background:rgba(139,92,246,.16)!important}
+.v2ask .ic{background:rgba(255,255,255,.10)!important}
+.v2ask .tx{color:#ddd0ff!important}
+.v2next{background:linear-gradient(135deg,#22d3ee,#38bdf8)!important;color:#04121f!important;border:0!important}
+.v2next[disabled]{background:rgba(255,255,255,.10)!important;color:#5f7295!important}
+
+/* ---------- 11) الملفات والمعاينة ---------- */
+.v2fl{background:rgba(255,255,255,.07)!important}
+.v2fc{background:rgba(255,255,255,.055)!important}
+body.v2files #main .lrow,body.v2play #main .lrow{background:rgba(255,255,255,.05)!important;color:#dbe6ff!important;border:1px solid rgba(255,255,255,.08)!important}
+.nbpv{background:#050a1a!important}
+.nbpv-h{background:#0b1730!important;color:#eef4ff!important}
+.nbpv-h b{color:#eef4ff!important}
+.nbpv-x{background:rgba(255,255,255,.08)!important;color:#c9d6ee!important}
+.nbpv-d{background:linear-gradient(135deg,#fbbf24,#f59e0b)!important;color:#2a1c00!important}
+.nbpv-n,.nbpv-m{color:#8ea3c7!important}
+.nbpv-b{background:#081326!important}
+
+/* ---------- 12) تنبيهات ---------- */
+body.v2home #main .warn,body.v2files #main .warn{
+  background:rgba(245,160,44,.12)!important;color:#f7c877!important;border:1px solid rgba(245,160,44,.28)!important;
+}
+.v2note{background:rgba(245,160,44,.12)!important;color:#f0d9b0!important;border:1px solid rgba(245,160,44,.26)!important}
+.v2note b{color:#fbbf24!important}
+body.v2home #main .tag,body.v2sub #main .tag{background:rgba(139,92,246,.18)!important;color:#c4b5fd!important}
+
+/* ---------- 13) الأدوات ---------- */
+body.v2tool #main input,body.v2tool #main select,body.v2tool #main textarea,body.v2tool #main .sbox input{
+  background:rgba(255,255,255,.06)!important;color:#e8eefb!important;border:1px solid rgba(255,255,255,.14)!important;
+}
+body.v2tool #main .btn,body.v2tool #main button.btn{background:linear-gradient(135deg,#22d3ee,#38bdf8)!important;color:#04121f!important;border:0!important}
+body.v2tool #main .stat{background:rgba(255,255,255,.055)!important;border:1px solid rgba(255,255,255,.10)!important}
+body.v2tool #main .stat b{color:#eef4ff!important}
+body.v2tool #main .stat span{color:#8ea3c7!important}
+body.v2tool #main .chip,body.v2tool #main button.chip{background:rgba(255,255,255,.07)!important;color:#c9d6ee!important;border:1px solid rgba(255,255,255,.14)!important}
+body.v2tool #main .chip.on,body.v2tool #main button.chip.on,body.v2tool #main .chip[aria-pressed="true"],body.v2tool #main button.chip[aria-pressed="true"]{background:rgba(34,211,238,.18)!important;color:#a5f3fc!important;border-color:rgba(34,211,238,.42)!important}
+body.v2tool .foot,body.v2tool .foot .devc{color:#7f93b8!important}
+body.v2tool #main .sbox{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.12)!important}
+
+/* ---------- 14) البطاقات المرجعية القديمة (v2play) ---------- */
+.v2rsum{color:#c9d6ee!important}
+.v2rreveal{background:linear-gradient(135deg,#8b5cf6,#6d28d9)!important;color:#fff!important;border:0!important}
+.v2rbtn.no{background:rgba(251,113,133,.16)!important;color:#fecdd3!important}
+.v2rbtn.mid{background:rgba(245,160,44,.16)!important;color:#f7c877!important}
+.v2rbtn.ok{background:rgba(52,211,153,.16)!important;color:#a7f3d0!important}
+
+/* ---------- 15) بطاقة المطاردة ---------- */
+.v2game{background:linear-gradient(135deg,#4c1d95 0%,#1e1b4b 100%)!important;color:#fff!important}
+.v2game .v2g-ic,.v2game .v2g-go{background:linear-gradient(135deg,#fbbf24,#f59e0b)!important;color:#2a1c00!important}
+.v2game .v2g-tx b{color:#fff!important}
+.v2game .v2g-tx span{color:rgba(233,220,255,.82)!important}

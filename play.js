@@ -7,6 +7,8 @@ function AD(){return window.AD||{bank:function(s){try{return window.TOOLS.bank(s
 function qbank(sid){try{var B=AD().bank(sid)||[];return B.filter(function(x){return x&&x.q&&x.o&&x.o.length>1&&typeof x.a==='number'})}catch(e){return[]}}
 function subs(){try{var L=AD().SUBS()||[];if(L.length)return L;var seen={},out=[];(AD().bank()||[]).forEach(function(x){if(x&&x.sid&&!seen[x.sid]){seen[x.sid]=1;out.push({id:x.sid,name:x.subj,units:[]})}});return out}catch(e){return[]}}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+/* نصوص بنك الأسئلة فيها وسوم بسيطة (sub/sup/br) — نسمح بيها بس ونشيل أي حاجة تانية */
+function rich(s){return esc(s).replace(/&lt;(\/?)(sub|sup|b|i|em|strong|br)\s*\/?&gt;/gi,function(m,sl,t){return '<'+sl+t.toLowerCase()+'>'})}
 var KEY='ascend_play_best_v1';
 function best(k){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');return o[k]||0}catch(e){return 0}}
 function setBest(k,v){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');if(v>(o[k]||0)){o[k]=v;localStorage.setItem(KEY,JSON.stringify(o))}}catch(e){}}
@@ -29,6 +31,7 @@ function lessonQs(sid,sec,ui,li){
 function screen(){
   var main=$('#main'); if(!main)return;
   document.body.classList.add('pl-dark');
+  document.body.classList.remove('v2les','v2home','v2sub','v2chap','v2files','v2unit','v2tool');
   if(window.AD_CONTENT_READY&&!window.AD_CONTENT_READY()){
     main.innerHTML='<div class="pl-load"><div class="pl-spin"></div><b>بنجهّز الأسئلة…</b><span>بنحمّل بنك أسئلة المواد أول مرة. ثواني.</span></div>';
     (window.AD_LOAD_CONTENT?window.AD_LOAD_CONTENT():Promise.resolve()).then(function(){
@@ -86,8 +89,8 @@ function game(sid,g){
     '<div class="pl-prog"><i id="plP" style="width:'+Math.round(100*i/list.length)+'%"></i></div>'}
   function q(){
     var x=list[i]; lock=false;
-    var h=head()+'<div class="pl-q">'+esc(x.q)+'</div><div class="pl-opts">'+
-      x.o.map(function(o,j){return '<button class="pl-o" data-j="'+j+'" onclick="PLAY._ans('+j+')">'+esc(o)+'</button>'}).join('')+
+    var h=head()+'<div class="pl-q">'+rich(x.q)+'</div><div class="pl-opts">'+
+      x.o.map(function(o,j){return '<button class="pl-o" data-j="'+j+'" onclick="PLAY._ans('+j+')">'+rich(o)+'</button>'}).join('')+
       '</div><div class="pl-why" id="plWhy" hidden></div>'+
       '<div class="pl-foot"><span class="pl-tm" id="plTm">٢٥</span><button class="pl-next" id="plNext" onclick="PLAY._next()" hidden>التالي</button></div>';
     ov(h);
@@ -104,7 +107,7 @@ function game(sid,g){
       else if(idx===j)b.classList.add('bad');
       b.disabled=true;
     });
-    var w=document.getElementById('plWhy'); if(w){w.hidden=false; w.innerHTML=(ok?'<b class="ok">صح ✔</b> ':'<b class="bad">غلط ✘</b> ')+esc(window._plWhy)}
+    var w=document.getElementById('plWhy'); if(w){w.hidden=false; w.innerHTML=(ok?'<b class="ok">صح ✔</b> ':'<b class="bad">غلط ✘</b> ')+rich(window._plWhy)}
     if(ok)score++; else hearts--;
     var hp=document.querySelector('.pl-hp'); if(hp)hp.innerHTML=Array(3).fill(0).map(function(_,k){return '<i class="'+(k<hearts?'on':'')+'">♥</i>'}).join('');
     var nx=document.getElementById('plNext'); if(nx)nx.hidden=false;
@@ -141,9 +144,9 @@ function cards(sid,g){
       '<div class="pl-tt"><b>كروت • '+esc(s.name)+'</b><span>'+esc(unitTitle(s,g))+'</span></div>'+
       '<div class="pl-cn">'+(i+1)+'/'+list.length+'</div></div>'+
       '<div class="pl-card '+(flip?'flip':'')+'" onclick="PLAY._flip()">'+
-        '<div class="pl-face front"><small>السؤال</small><div>'+esc(x.q)+'</div><span class="pl-hint">اضغط للكشف</span></div>'+
-        '<div class="pl-face back"><small>الإجابة</small><div class="pl-an">'+esc(x.o[x.a])+'</div>'+
-        '<p>'+esc(x.why||'')+'</p></div>'+
+        '<div class="pl-face front"><small>السؤال</small><div>'+rich(x.q)+'</div><span class="pl-hint">اضغط للكشف</span></div>'+
+        '<div class="pl-face back"><small>الإجابة</small><div class="pl-an">'+rich(x.o[x.a])+'</div>'+
+        '<p>'+rich(x.why||'')+'</p></div>'+
       '</div>'+
       '<div class="pl-cbar"><button class="pl-b" onclick="PLAY._prev()">السابق</button>'+
       '<button class="pl-b g" onclick="PLAY._flip()">اقلب</button>'+

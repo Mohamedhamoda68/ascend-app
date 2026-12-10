@@ -22,12 +22,13 @@
   function name(){ try{ var s=NBx.settings(); return (s&&s.name)||''; }catch(e){ return ''; } }
   function streak(){
     try{ var T=NBx.tools()||{}; var days=(T.streak&&T.streak.days)||0; if(days>0) return days+' أيام ورا بعض'; }catch(e){}
-    return 'يلا نبدأ';
+    return '';
   }
   function headHTML(){
     var nm=name()||'محمد';
+    var stk=streak();
     return '<div class="v2head" id="v2head"><div class="v2hi">أهلًا يا '+ESC(nm)+'</div>'+
-      '<div class="v2hr"><div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(streak())+'</div>'+
+      '<div class="v2hr">'+(stk?'<div class="v2streak"><svg width="13" height="13" viewBox="0 0 24 24" fill="#E08A2E"><path d="M12 2c.6 3.2-1.8 4.4-3.2 6.2C7.3 10 6 11.7 6 14a6 6 0 0 0 12 0c0-2.6-1.4-4.4-2.9-6-.6-.7-1.2-1.4-1.6-2.1-1 1.3-1.5 2.6-1.5 4 0 .8-.6 1.3-1.2 1.1-.8-.2-1.3-1-1.3-1.9C9.5 7.3 10.6 4.4 12 2z"/></svg>'+ESC(stk)+'</div>':'')+
       '<button class="v2menu" aria-label="القائمة" onclick="nbxToggleMenu()"><svg width="16" height="16" viewBox="0 0 24 24" stroke="#5A5F70" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>';
   }
   function barHTML(title,back){
@@ -183,6 +184,11 @@
     var main=document.getElementById('main'); if(!main) return;
     wirePdfs();
     document.body.classList.remove('v2tool');
+    if(st && st.play){
+      document.body.classList.remove('v2les','v2home','v2sub','v2chap','v2files','v2unit');
+      blobs(); V2.nav();
+      return;
+    }
     var isLesson = !!(st && st.s && st.sec!=null && !st.tool && !st.subjects && !st.files && !st.videos && !st.myfiles && !st.backlog);
     if(st && st.tool==='cards' && !document.getElementById('v2gamecard')){
       main.insertAdjacentHTML('afterbegin', '<a class="v2game" id="v2gamecard" href="https://mohamedhamoda68.github.io/ascend-app/game.html?v=1"><div class="v2g-ic">\u25b6</div><div class="v2g-tx"><b>\u0645\u0637\u0627\u0631\u062f\u0629 \u0627\u0644\u062a\u064a\u0627\u0631</b><span>\u0627\u062c\u0631\u0650 \u0641\u064a \u0627\u0644\u0645\u0633\u0627\u0631\u0627\u062a\u060c \u062c\u0627\u0648\u0628 \u0635\u062d\u060c \u0648\u0627\u0647\u0632\u0645 \u0627\u0644\u0648\u062d\u0634</span></div><div class="v2g-go">\u0627\u0644\u0639\u0628</div></a>');
@@ -415,8 +421,8 @@
   V2.nav=function(){
     var old=document.getElementById('v2nav'); if(old) old.remove();
     var bad=0; try{ bad=Object.keys((NBx.tools()||{}).mistakes||{}).length; }catch(e){}
-    var items=[['الرئيسية','st={}'],['المواد','st={subjects:1}'],['العب',"st={tool:'cards'}"],['أخطائي',"st={tool:'mistakes'}"],['حسابي',"st={tool:'settings'}"]];
-    var cur0 = !st.s&&!st.tool?'الرئيسية':st.subjects?'المواد':st.tool==='cards'?'العب':st.tool==='mistakes'?'أخطائي':st.tool==='settings'?'حسابي':'';
+    var items=[['الرئيسية','st={}'],['المواد','st={subjects:1}'],['العب',"st={play:1}"],['أخطائي',"st={tool:'mistakes'}"],['حسابي',"st={tool:'settings'}"]];
+    var cur0 = st.play?'العب':!st.s&&!st.tool?'الرئيسية':st.subjects?'المواد':st.tool==='mistakes'?'أخطائي':st.tool==='settings'?'حسابي':'';
     var ic=['<path d="M4 11 12 4l8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5V11z"/>',
             '<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
             '<rect x="3" y="8" width="18" height="9" rx="4.5"/><path d="M7.5 12h2M15.5 12h.01"/>',
