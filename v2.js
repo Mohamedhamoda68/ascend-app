@@ -54,7 +54,7 @@
     try{
       var L=(c&&c.lesson)||{};
       if(isBundleLesson(L.t)) return out;
-      var arr=(L.yt&&L.yt.length)?L.yt:((window.YT_LESSON||{})[c.s]||{})[L.t];
+      var arr=(L.yt&&L.yt.length)?L.yt:((((window.YT_LESSON||{})[c.s]||{})[L.t])||((window.YT_FILL||{})[c.s]||{})[L.t]);
       if(!arr||!arr.length) return out;
       for(var i=0;i<arr.length;i++){
         var v=arr[i]||{};
