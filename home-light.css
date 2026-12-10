@@ -268,3 +268,10 @@ body.home-light .task .chk.on{
 body.home-light .task:has(.chk.on){opacity:.62}
 body.home-light .task:has(.chk.on) .tm,
 body.home-light .task:has(.chk.on) div>div{text-decoration:line-through;text-decoration-thickness:1px}
+
+/* الرئيسية الفاتحة: من غير هيدر v2 المكرر ولا البلوبس البنفسجي */
+body.home-light #v2head{display:none!important}
+body.home-light #v2blobs{display:none!important}
+body.home-light #main{background:transparent!important}
+body.home-light .task .chk{background:#fff!important}
+body.home-light .task:has(.chk.on) .tm{text-decoration:none}
