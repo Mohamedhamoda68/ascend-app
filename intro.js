@@ -9,7 +9,8 @@
   if (window.__ASCEND_INTRO) return;
   window.__ASCEND_INTRO = 1;
 
-  var SRC = 'assets/intro.mp4';   // ← مكان الملف لما يوصل
+  var SRC = 'assets/intro.mp4';          // ← الفيديو النهائي (720×1280، ١٠ ثواني، بدون صوت)
+  var POSTER = 'assets/intro_poster.jpg'; // أول إطار — يظهر فورًا قبل ما الفيديو يبدأ
   var FADE = 320;                 // تلاشي الخروج
   var START_TIMEOUT = 3500;       // لو الفيديو مابدأش خلال ده، نعرض البديل
   var MAX_WAIT = 15000;           // سقف أمان لأي حالة
@@ -42,7 +43,7 @@
     box.id = 'ascSplash';
     box.setAttribute('aria-hidden', 'true');
     box.innerHTML =
-      '<video playsinline muted preload="auto" autoplay disablepictureinpicture src="' + SRC + '"></video>' +
+      '<video playsinline muted autoplay preload="auto" disablepictureinpicture poster="' + POSTER + '" src="' + SRC + '"></video>' +
       '<div class="asc-fb"><div class="lg">ASCEND</div><div class="ring"></div><div class="sub">بنجهّز رحلتك…</div></div>';
     document.body.appendChild(box);
 

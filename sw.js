@@ -1,5 +1,5 @@
 // ASCEND service worker: small shell cached after first visit, PDFs cached only when opened.
-const V='ascend-v6-0';
+const V='ascend-v7-0';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{
   e.waitUntil((async()=>{
@@ -15,9 +15,17 @@ self.addEventListener('activate',e=>{
 });
 self.addEventListener('fetch',e=>{
   const r=e.request;
-  if(r.method!=='GET'||r.headers.has('range'))return;
+  if(r.method!=='GET')return;
   const u=new URL(r.url);
   if(u.origin!==location.origin)return;
+  // فيديو الافتتاحية: يتكاش مرة واحدة ويشتغل أوفلاين بعد كده (بيتطلب بـRange، فبنتجاهل الهيدر ونجيب الملف كامل)
+  if(/\/assets\/intro\.mp4$/i.test(u.pathname)){
+    e.respondWith(caches.open(V).then(c=>c.match(u.pathname).then(h=>h||
+      fetch(u.pathname,{cache:'reload'}).then(x=>{if(x.ok&&x.status===200)c.put(u.pathname,x.clone());return x})
+    )));
+    return;
+  }
+  if(r.headers.has('range'))return;
   const pdf=/\.pdf$/i.test(u.pathname);
   // page navigations and html: network first, so a new build shows on the first open
   const page=r.mode==='navigate'||/\.html?$/i.test(u.pathname);
