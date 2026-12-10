@@ -12,8 +12,8 @@
   if (window.__ASCEND_INTRO) return;
   window.__ASCEND_INTRO = 1;
 
-  var SRC = 'assets/intro.mp4';           // الفيديو النهائي (720×1280، ١٠ ثواني، بدون صوت)
-  var POSTER = 'assets/intro_poster.jpg'; // صورة الباب — تظهر فورًا قبل الفيديو
+  var SRC = 'assets/intro2.mp4';           // الفيديو النهائي (720×1280، ١٠ ثواني، بدون صوت)
+  var POSTER = 'assets/intro2_poster.jpg'; // صورة الباب — تظهر فورًا قبل الفيديو
   var FADE = 320;                         // تلاشي الخروج
   var START_TIMEOUT = 3500;               // لو الفيديو مابدأش خلال ده، نعرض زر «ابدأ»
   var READY_AUTO = 5000;                  // وبعدها نعدّي لوحدنا لو محدش داس

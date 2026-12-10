@@ -1,5 +1,5 @@
 // ASCEND service worker: small shell cached after first visit, PDFs cached only when opened.
-const V='ascend-v7-0';
+const V='ascend-v8-0';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{
   e.waitUntil((async()=>{
@@ -19,7 +19,7 @@ self.addEventListener('fetch',e=>{
   const u=new URL(r.url);
   if(u.origin!==location.origin)return;
   // فيديو الافتتاحية: يتكاش مرة واحدة ويشتغل أوفلاين بعد كده (بيتطلب بـRange، فبنتجاهل الهيدر ونجيب الملف كامل)
-  if(/\/assets\/intro\.mp4$/i.test(u.pathname)){
+  if(/\/assets\/intro\d*\.mp4$/i.test(u.pathname)){
     e.respondWith(caches.open(V).then(c=>c.match(u.pathname).then(h=>h||
       fetch(u.pathname,{cache:'reload'}).then(x=>{if(x.ok&&x.status===200)c.put(u.pathname,x.clone());return x})
     )));
