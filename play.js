@@ -168,7 +168,14 @@ function skin(){
   if(!onLesson||!main){if(bar)bar.remove();return}
   if(bar)return;
   var n=lessonQs(ST.s,ST.sec,ST.i,ST.l).length;
-  if(n<3)return;
+  if(n<3){
+    try{
+      if(window.AD_CONTENT_READY&&!window.AD_CONTENT_READY()&&window.AD_LOAD_CONTENT){
+        window.AD_LOAD_CONTENT().then(function(){setTimeout(function(){try{skin()}catch(e){}},200)});
+      }
+    }catch(e){}
+    return;
+  }
   var d=document.createElement('div'); d.id='plLessonBar'; d.className='pl-lbar';
   d.innerHTML='<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>'+
               '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس</button>';
