@@ -98,3 +98,7 @@ img, video { height: auto; }
 .v2nav { max-width: calc(100vw - 28px); }
 /* جدول أو كود أوسع من الشاشة يتسكرول جواه بدل ما يمدد الصفحة */
 #main table { display: block; overflow-x: auto; }
+
+/* ===== الشريط السفلي ما يغطّيش آخر زرار في الصفحة ===== */
+html body.v2navon #main, html body.v2tool #main{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
+html body.v2navon .v2wrap, html body.v2tool .v2wrap{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
