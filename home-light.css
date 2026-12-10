@@ -187,3 +187,18 @@ body.home-light .top{background:transparent!important;box-shadow:none!important;
 body.home-light .top .brand h1{color:#0E1B33!important}
 body.home-light .top .ibtn{background:#fff!important;border:1px solid #E1EAF9!important;color:#2A3A57!important}
 body.home-light #crumb,body.home-light .crumb{background:transparent!important;color:#66748F!important}
+
+/* خلفية الصفحة كلها فاتحة (مش كريمي) + شيل إطار الفوكس الذهبي */
+html:has(body.home-light){background:#EEF4FF!important}
+#main:focus,#main:focus-visible{outline:0!important}
+body.home-light .app{background:transparent!important}
+/* هيرو: padding داخلي محترم */
+body.home-light .hero .card.welcome{padding:26px 22px!important}
+body.home-light .hero .card.welcome .row{gap:18px!important}
+/* الحالة الفاضية لكارت الأسبوع */
+body.home-light .hl-empty{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;padding:22px 10px;margin-top:10px;background:#F4F8FF;border:1px dashed #CFE0FA;border-radius:16px}
+body.home-light .hl-empty b{color:#20304F!important;font-size:14px}
+body.home-light .hl-empty span{color:#66748F!important;font-size:12.5px;line-height:1.7}
+body.home-light .hl-empty+.mut{display:none}
+/* سطر التطوير ما يتقطعش تحت الشريط */
+body.home-light .foot{padding-bottom:104px!important}

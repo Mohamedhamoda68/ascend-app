@@ -345,6 +345,31 @@ let S=NBx.prog();const save=()=>NBx.saveProg(S);
 const esc=NBx.esc,ATTR=NBx.attr;
 window.ALL_SUBJ=()=>{try{if(window.SUBJ_GEO&&!ALL.some(s=>s.id==='geo'))ALL.push(window.SUBJ_GEO);}catch(e){}return ALL;};
 const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN,window.SUBJ_GEO].filter(Boolean);
+/* ===== تحميل محتوى المواد الكامل (أسئلة/شرح) بعد أول رسم ثم إعادة بناء ALL =====
+   الملفات دي بتتأخر عن الإقلاع عشان الحجم، وبعض الدروس بتوصل من غير qb/q.
+   هنا بنحمّلها مرة واحدة عند الحاجة وبنعيد بناء ALL عليها. */
+(function(){
+  var FILES={ph:'b_phch.js?v=2',en:'b_en.js',bi:'b_bi.js?v=5',ar:'b_ar.js?v=37'};
+  var GLB={ph:'SUBJ_PH',en:'SUBJ_EN',bi:'SUBJ_BI',ar:'SUBJ_AR'};
+  function full(id){var s=window[GLB[id]];if(!s||!s.units)return false;
+    for(var i=0;i<s.units.length;i++){var ls=s.units[i].lessons||[];for(var j=0;j<ls.length;j++){var L=ls[j];if(L&&((L.qb&&L.qb.length)||(L.q&&L.q.length)))return true}}
+    return false}
+  function one(src){return new Promise(function(res){var s=document.createElement('script');s.src=src;s.async=false;s.onload=function(){res(1)};s.onerror=function(){res(0)};(document.body||document.documentElement).appendChild(s)})}
+  function rebuild(){try{ALL.splice(0,ALL.length,...[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN,window.SUBJ_GEO].filter(Boolean))}catch(e){}}
+  var busy=null,done=false;
+  window.AD_LOAD_CONTENT=function(){
+    if(done)return Promise.resolve(true);
+    if(busy)return busy;
+    var ids=Object.keys(FILES).filter(function(k){return !full(k)});
+    if(!ids.length){done=true;return Promise.resolve(true)}
+    busy=ids.reduce(function(p,k){return p.then(function(){return one(FILES[k])})},Promise.resolve())
+      .then(function(){rebuild();done=true;busy=null;return true})
+      .catch(function(){busy=null;return false});
+    return busy;
+  };
+  window.AD_CONTENT_READY=function(){return done||Object.keys(FILES).every(full)};
+})();
+
 // >>> reconcile type claims with the real file list
 (function(){
  var LX='شرح هذا الدرس في ملف PDF داخل قسم «ملفات الدرس» بالأسفل (معاينة داخل التطبيق وتنزيل).';
@@ -422,7 +447,7 @@ $('#main').innerHTML=`<div class="hero"><div class="card welcome"><div class="ro
 <div class="stats" style="align-content:stretch"><div class="stat e">${ic('check')}<b>${dn}</b><span>درس مكتمل</span></div><div class="stat g">${ic('trophy')}<b>${A.length}</b><span>إنجازات</span></div><div class="stat c">${ic('exam')}<b>${T.results.length?best+'%':'—'}</b><span>أفضل امتحان</span></div><div class="stat g">${ic('bug')}<b>${due}</b><span>أخطاء للمراجعة</span></div></div></div>
 ${cta}
 <div class="two"><div class="card"><div class="row spread"><b>${icm('cal','vertical-align:-5px;color:var(--cy)')} خطة اليوم (${todayName()})</b><span class="tag e">${si.today.filter(x=>x.done).length}/${si.today.length}</span></div><div style="margin-top:10px">${today}</div>${si.overdue.length?`<div class="warn" style="margin-top:10px"><b>مهام متأخرة </b>${si.overdue.map(x=>`<div class="mut">${x.d} ${esc(x.t||'')} — ${esc(x.s)}</div>`).join('')}<button class="btn" style="margin-top:8px" onclick="st={tool:'sched'};R()">افتح الجدول</button></div>`:''}</div>
-<div class="card"><b>${icm('flame','vertical-align:-5px;color:var(--gold)')} تقدمك هذا الأسبوع</b><div class="wbars" aria-label="الدروس المكتملة يوميًا">${wb.cnt.map((n,i)=>`<div><i style="height:${Math.round(100*n/maxb)}%"></i><b>${n}</b><span>${DAYS[i].replace('ال','')}</span></div>`).join('')}</div><div class="mut">${wb.total} درس و${wb.exams} امتحان منذ السبت. تُحسب فقط الدروس التي علّمتها منتهية بعد هذا التحديث.</div></div></div>
+<div class="card"><b>${icm('flame','vertical-align:-5px;color:var(--gold)')} تقدمك هذا الأسبوع</b><div class="wbars" aria-label="الدروس المكتملة يوميًا">${wb.cnt.map((n,i)=>`<div><i style="height:${Math.round(100*n/maxb)}%"></i><b>${n}</b><span>${DAYS[i].replace('ال','')}</span></div>`).join('')}</div>${(wb.total+wb.exams)===0?'<div class="hl-empty"><b>لسه مفيش نشاط الأسبوع ده</b><span>أول ما تعلّم درس منتهي أو تخلّص امتحان، هيظهر هنا يوم بيوم.</span></div>':''}<div class="mut">${wb.total} درس و${wb.exams} امتحان منذ السبت. تُحسب فقط الدروس التي علّمتها منتهية بعد هذا التحديث.</div></div></div>
 ${recent?`<h3 class="sec">آخر الدروس المفتوحة</h3><div class="card chap">${recent}</div>`:''}
 <div class="two"><div class="card"><b>${icm('exam','vertical-align:-5px;color:var(--cy)')} أداء الامتحانات والتدريب</b><div class="mut" style="margin-top:7px">إجابات التدريب داخل الدروس: <b>${T.practice&&T.practice.seen||0}</b> • الصحيحة: <b>${T.practice&&T.practice.correct||0}</b> • الدقة: <b>${T.practice&&T.practice.seen?Math.round(100*(T.practice.correct||0)/T.practice.seen):0}%</b></div>${T.results.length?`<div class="stats" style="margin-top:10px"><div class="stat c"><b>${T.results.length}</b><span>امتحانات</span></div><div class="stat g"><b>${avg}%</b><span>المتوسط</span></div><div class="stat e"><b>${best}%</b><span>الأفضل</span></div></div>`:'<div class="mut" style="margin-top:8px">لم تخض امتحانًا بعد.</div>'}<div class="row spread" style="margin-top:10px"><span class="mut">أخطاء مستحقة للمراجعة: <b>${due}</b></span><button class="btn" onclick="st={tool:'${due?'mistakes':'examHome'}'};R()">${due?'راجع الآن':'امتحان جديد'}</button></div></div>
 <div class="card"><b>${icm('book','vertical-align:-5px;color:var(--cy)')} مواد تحتاج استكمالًا</b>${need||'<div class="mut">أنهيت كل الدروس المبنية </div>'}</div></div>
@@ -700,7 +725,7 @@ function setTheme(v){const s=NBx.settings();s.theme=['dark','light','system'].in
 function resetAll(){NBx.dialog({title:'مسح كل البيانات؟',body:'سيُحذف التقدم والأخطاء والامتحانات والجدول والإعدادات من هذا الجهاز. صدّر نسخة احتياطية أولًا إن أردت الرجوع.',okText:'نعم، امسح كل شيء',danger:true,ok:()=>{['mh27','nib_tools','nib_sched','nib_settings'].forEach(k=>localStorage.removeItem(k));location.reload()}})}
 // ---------- router ----------
 function sig(){return JSON.stringify(st)}
-function R(push){document.body.classList.remove('home-light');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
+function R(push){document.body.classList.remove('home-light');document.body.classList.remove('pl-dark');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
 if(push!==false&&sg!==_last&&_last!==''){try{history.pushState({st:JSON.parse(sg)},'')}catch(e){}}_last=sg;
 try{if(st.tool){if(!window.TOOLS||!TOOLS[st.tool]){st={};return R()}TOOLS[st.tool]()}else if(st.files)files();else if(st.videos&&window.NBV)NBV.screen();else if(st.myfiles&&window.NBF)NBF.screen();else if(st.backlog&&window.NBL)NBL.screen();else if(st.play&&window.PLAY){PLAY.screen()}else if(st.subjects)subjects();else if(!st.s)home();else if(st.sec)lesson();else subj()}catch(e){$('#main').innerHTML='<div class="warn">حدث خطأ أثناء عرض هذه الشاشة. <button class="btn" onclick="st={};R()">الرئيسية</button></div>';console.error(e)}
 try{if(window.PLAY&&!st.play)PLAY.skin()}catch(_){}

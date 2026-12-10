@@ -76,3 +76,26 @@
 /* ستة تبويبات: تصغير بسيط عشان الكلمات تدخل */
 nav.bnav button{font-size:10.5px;padding:6px 1px;gap:1px}
 nav.bnav button svg{width:20px;height:20px}
+
+/* الشاشة الغامقة زي باقي التطبيق */
+html:has(body.pl-dark){background:#050a1a!important}
+body.pl-dark{background:radial-gradient(900px 520px at 85% -8%,rgba(34,211,238,.16),transparent 60%),linear-gradient(180deg,#102B50 0,#0B1830 38%,#081326 100%)!important;color:#e8eefb!important}
+body.pl-dark .app{background:transparent!important}
+body.pl-dark .foot,body.pl-dark .foot b{color:#8ea3c7!important;padding-bottom:104px}
+body.pl-dark .mut{color:#8ea3c7!important}
+body.pl-dark .sec{color:#e8eefb!important}
+body.pl-dark .sec:before{background:linear-gradient(#22d3ee,#38bdf8)!important}
+
+/* سبينر التحميل */
+.pl-load{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:70px 20px;text-align:center}
+.pl-load b{font-size:17px;color:#eef4ff}
+.pl-load span{font-size:13px;color:#8ea3c7}
+.pl-spin{width:44px;height:44px;border-radius:50%;border:3px solid rgba(255,255,255,.14);border-top-color:#22d3ee;animation:plSpin .8s linear infinite}
+@keyframes plSpin{to{transform:rotate(360deg)}}
+
+/* زر الكروت يبان كزر حقيقي */
+.pl-b.c{background:linear-gradient(135deg,#fbbf24,#f59e0b)!important;color:#2a1c00!important;border:0!important;box-shadow:0 8px 20px rgba(245,158,11,.28)}
+/* أزرار الدرس على خلفية فاتحة */
+.pl-lbar .pl-b{background:#fff!important;border:1px solid #DCE7FB!important;color:#1D3E7A!important;box-shadow:0 6px 16px rgba(23,60,140,.08)}
+.pl-lbar .pl-b.g{background:linear-gradient(135deg,#1D5BFF,#38BDF8)!important;color:#fff!important;border:0!important}
+.pl-lbar .pl-b.c{background:linear-gradient(135deg,#FFD36B,#F5A623)!important;color:#2A1A00!important;border:0!important}
