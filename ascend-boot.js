@@ -161,7 +161,7 @@
       '<div class="setrow"><span>حجم الخط</span><div class="fstep">' +
       '<button data-role="fsm" aria-label="تصغير الخط">A−</button><b data-role="fsv">' + s.fs + '%</b>' +
       '<button data-role="fsp" aria-label="تكبير الخط">A+</button></div></div>' +
-      '<div class="preview" data-role="prev">عالم المذاكرة الحقيقي — اقرأ بالحجم اللي يريحك.</div>' +
+      '<div class="preview" data-role="prev">عالم المذاكرة الحقيقية — اقرأ بالحجم اللي يريحك.</div>' +
       '</div>';
   }
   function bindThemeCard(root) {
@@ -277,7 +277,7 @@
     auth.innerHTML =
       '<div class="bcard">' +
       '<h1 class="btitle">أهلاً بيك في <span style="color:var(--cy)">ASCEND</span></h1>' +
-      '<p class="bsub">اكتب اسمك ورقم تليفونك، وهندخل مع بعض عالم المذاكرة الحقيقي.</p>' +
+      '<p class="bsub">اكتب اسمك ورقم تليفونك، وهندخل مع بعض عالم المذاكرة الحقيقية.</p>' +
       '<form id="authForm" novalidate>' +
       '<label class="field"><span>الاسم</span><input id="auName" type="text" autocomplete="name" maxlength="30" placeholder="مثلاً: محمد" value="' + esc(s.name || '') + '"></label>' +
       '<label class="field"><span>رقم التليفون</span><input id="auPhone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="20" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:left"></label>' +
