@@ -46,9 +46,19 @@ function v2Bank(sid){
   });
   return out;
 }
+/* الأسئلة بتتجمّع من أكتر من مصدر (دروس المادة + بنك اللعبة)، ونفس السؤال ممكن
+   ييجي من الاتنين. بنشيل المكرر بمفتاح = نص السؤال + خياراته مرتبة، عشان الرقم
+   اللي على الشاشة يبقى عدد أسئلة فريدة فعلًا */
+function normQ(t){return String(t||'').replace(/<[^>]*>/g,'').replace(/[\s\u064B-\u0652\u200f\u200e]+/g,' ').trim()}
+function qKey(x){return normQ(x.q)+'||'+(x.o||[]).map(normQ).sort().join('|')}
 function qbank(sid){
-  var out=ownBank(sid).concat(v2Bank(sid));
-  return out.filter(okQ);
+  var out=ownBank(sid).concat(v2Bank(sid)),seen={},uniq=[];
+  for(var i=0;i<out.length;i++){
+    var x=out[i]; if(!okQ(x))continue;
+    var k=qKey(x); if(seen[k])continue;
+    seen[k]=1; uniq.push(x);
+  }
+  return uniq;
 }
 /* تحميل بنوك الفيزياء والكيمياء مرة واحدة عند فتح تبويب «العب» */
 var PHB=['bank/physics_ch1.js','bank/physics_ch2.js','bank/physics_ch3.js','bank/physics_ch4.js','bank/physics_ch5.js','bank/physics_ch6.js','bank/physics_ch7.js','bank/physics_ch8.js'];
