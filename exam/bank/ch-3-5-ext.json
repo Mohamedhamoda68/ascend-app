@@ -1,0 +1,731 @@
+{
+"lesson": "3-5",
+"title": "المحاليل الإلكتروليتية",
+"chapter": 3,
+"section": "ext",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0001",
+"question": "كل مما يأتي يعد صحيحًا، عدا ..........",
+"explanation": "كلوريد الهيدروجين مركب تساهمي لا يتأين في البنزين. وبالتالي لا يعد إلكتروليتًا قويًا فيه.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "مصهور كلوريد البوتاسيوم إلكتروليت قوي."
+},
+{
+"k": "ب",
+"t": "كلوريد الهيدروجين في البنزين إلكتروليت قوي."
+},
+{
+"k": "ج",
+"t": "محلول حمض الأسيتيك في الماء إلكتروليت ضعيف."
+},
+{
+"k": "د",
+"t": "محلول الأمونيا في الماء إلكتروليت ضعيف."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0141",
+"question": "خليط مكون من ثلاثة محاليل متساوية الحجم والتركيز من :• حمض الكبريتيك. • هيدروكسيد الصوديوم. • هيدروكسيد البوتاسيوم. تنبأ بقيمة pH للخليط الناتج، مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 1,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "pH = 7 التفسير : لأن الخليط يكون متعادلاً بسبب تساوي عدد مولات $\\ce{H^{+}}$ من حمض الكبريتيك مع عدد مولات $\\ce{OH^{-}}$ من محلولي هيدروكسيد الصوديوم وهيدروكسيد البوتاسيوم.",
+"answer_model": "pH = 7 التفسير : لأن الخليط يكون متعادلاً بسبب تساوي عدد مولات $\\ce{H^{+}}$ من حمض الكبريتيك مع عدد مولات $\\ce{OH^{-}}$ من محلولي هيدروكسيد الصوديوم وهيدروكسيد البوتاسيوم."
+},
+{
+"id": "CH-L11-0002",
+"question": "أي محاليل المركبات الآتية لا يحدث فيها اتزان أيوني ؟",
+"explanation": "$\\ce{KCl}$ ملح يتفكك كليًا في الماء. لذلك لا يحدث فيه اتزان أيوني.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3COOH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NH4OH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{H2CO3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{KCl}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0142",
+"question": "يتأين حمض الفوسفوريك على ثلاث خطوات متتالية :(١) اكتب صيغة ثابت التأين Ka للخطوة الأولى.(٢) هل تتوقع أن تكون قيمة Ka ($6.9×10^{-3}$) أم ($1.7×10^{5}$) ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) $\\ce{H3PO4(aq)}$ ⇌ $\\ce{H^{+}(aq)}$ + H₂PO₄⁻(aq)Ka = $\\ce{[H^{+}][H2PO4^{-}]}$ / $\\ce{[H3PO4](}$ ٢) قيمة Ka = $6.9×10^{-3}$ ، وذلك لأن حمض الفوسفوريك حمض ضعيف غير تام التأين ، فيكون حاصل ضرب تركيز الأيونات الناتجة أقل من تركيز جزيئات الحمض غير المتأينة.",
+"answer_model": "(١) $\\ce{H3PO4(aq)}$ ⇌ $\\ce{H^{+}(aq)}$ + H₂PO₄⁻(aq)Ka = $\\ce{[H^{+}][H2PO4^{-}]}$ / $\\ce{[H3PO4](}$ ٢) قيمة Ka = $6.9×10^{-3}$ ، وذلك لأن حمض الفوسفوريك حمض ضعيف غير تام التأين ، فيكون حاصل ضرب تركيز الأيونات الناتجة أقل من تركيز جزيئات الحمض غير المتأينة."
+},
+{
+"id": "CH-L11-0003",
+"question": "من محاليل الإلكتروليتات القوية ..........",
+"explanation": "$\\ce{HCl}$ و $\\ce{NaNO3}$ و $\\ce{KOH}$ كلها تتأين كليًا في الماء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl}$ ، $\\ce{NH3}$ ، $\\ce{NaCl}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl}$ ، $\\ce{NaNO3}$ ، $\\ce{KOH}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HCl}$ ، $\\ce{NaCl}$ ، $\\ce{CH3COOH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{HCl}$ ، $\\ce{NH3}$ ، $\\ce{CH3COOH}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0004",
+"question": "أي المحاليل المائية التالية (متساوية التركيز) يكون أقل توصيلًا للكهرباء ؟",
+"explanation": "$\\ce{H2S}$ حمض ضعيف فتأينه جزئي. فيكون أقل توصيلًا للكهرباء.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2SO4}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{H2S}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NaOH}$"
+},
+{
+"k": "د",
+"t": "$\\ce{NaNO3}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0005",
+"question": "ما المعادلة المعبرة عن عملية تأين $\\ce{HSO3^{-}}$ في الماء ؟",
+"explanation": "$\\ce{HSO3^{-}}$ يفقد بروتونًا للماء. ينتج $\\ce{SO3^{2-}}$ و $\\ce{H3O^{+}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-d",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HSO3^{-} + H2O <=> H2SO4 + H^{+}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HSO3^{-} + H2O <=> SO3^{2-} + H3O^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HSO3^{-} + H2O <=> H2SO3 + OH^{-}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{HSO3^{-}}$ + $\\ce{H2O}$ ⇌ $\\ce{H2SO4}$ + ½$\\ce{H2}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0006",
+"question": "أي مما يلي يُعبر عن ذوبان حمض الأسيتيك في الماء ؟",
+"explanation": "حمض الأسيتيك ضعيف فيتأين جزئيًا. لذلك تُكتب المعادلة بسهمين (⇌) وينتج $\\ce{H3O^{+}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-d",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3COOH + H2O -> CH3COO^{-} + OH^{-}}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3COOH + H2O -> CH3COO^{-} + H3O^{+}}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{CH3COOH + H2O <=> CH3COO^{-} + H3O^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3COOH + H2O <=> CH3COO^{-} + OH^{-}}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0007",
+"question": "أي المحاليل المائية التالية (متساوية التركيز) يكون توصيله للكهرباء هو الأعلى ؟",
+"explanation": "$\\ce{HCl}$ إلكتروليت قوي يتأين كليًا. فيكون محلوله الأعلى توصيلًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{H3BO3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{NH3}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CH3COOH}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0008",
+"question": "أي من هذه الأحماض يكون ثابت تأينه هو الأقل ؟",
+"explanation": "$\\ce{HNO2}$ حمض ضعيف له ثابت تأين صغير. أما $\\ce{HCl}$ و $\\ce{HBr}$ و $\\ce{HNO3}$ فأحماض قوية ثابت تأينها كبير.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{HCl}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HBr}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HNO2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{HNO3}$"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0010",
+"question": "أي مما يلي يتضمن العدد الأكبر من مولات الأيونات ؟",
+"explanation": "$\\ce{NaOH}$ قوي: 0.1 × 0.5 = 0.05 mol من $\\ce{OH^{-}HCl}$: 0.2 × 0.2 = 0.04 mol من $\\ce{H^{+}}$ الحمض الضعيف والقاعدة الضعيفة يعطيان عددًا أقل من الأيونات.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "أيونات $\\ce{H^{+}(aq)}$ في 0.1 L من حمض الخليك تركيزه 0.5 M"
+},
+{
+"k": "ب",
+"t": "أيونات $\\ce{OH^{-}(aq)}$ في 0.5 L من محلول هيدروكسيد الصوديوم تركيزه 0.1 M"
+},
+{
+"k": "ج",
+"t": "أيونات $\\ce{H^{+}(aq)}$ في 0.2 L من حمض الهيدروكلوريك تركيزه 0.2 M"
+},
+{
+"k": "د",
+"t": "أيونات $\\ce{OH^{-}(aq)}$ في 0.4 L من محلول هيدروكسيد الأمونيوم تركيزه 1 M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0011",
+"question": "كل مما يأتي يعبر عن الكاتيون المتكون من ذوبان غاز كلوريد الهيدروجين في الماء، عدا إنه ..........",
+"explanation": "$\\ce{HCl}$ يتأين كليًا بنسبة 1 : 1 فيتساوى تركيز $\\ce{H3O^{+}}$ مع تركيز $\\ce{Cl^{-}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-d",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يحول لون صبغة عباد الشمس إلى اللون الأحمر."
+},
+{
+"k": "ب",
+"t": "يحتوي على رابطة تناسقية."
+},
+{
+"k": "ج",
+"t": "يختلف تركيزه عن تركيز أيونات الكلوريد."
+},
+{
+"k": "د",
+"t": "عبارة عن بروتون مماه."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0012",
+"question": "المحلول الذي تركيزه 0.1 M ويحتوي على أعلى تركيز من أيونات الهيدرونيوم هو ..........",
+"explanation": "حمض الأسيتيك يعطي $\\ce{H3O^{+}}$ بتركيز يقارب $1.3×10^{-3}$ MNaCl متعادل $\\ce{([H3O^{+}]}$ = $10^{-7}$ M).Ba(OH)₂ و $\\ce{Na2CO3}$ قاعديان فيقل $\\ce{[H3O^{+}]}$ فيهما.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3COOH}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{NaCl}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Ba(OH)2}$"
+},
+{
+"k": "د",
+"t": "$\\ce{Na2CO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0156",
+"question": "الأشكال التالية توضح ثلاثة محاليل (A , B , C) لحمض الهيدروفلوريك عند درجة حرارة الغرفة : المحلول (A) : M = 0.4 M ، Ka = $6.7×10^{-4}$ ، المحلول (B) : M = 0.28 M ، المحلول (C) : M = 0.02 M ادرس الأشكال ، ثم أجب :(١) أي المحاليل له أعلى قيمة pH ؟(٢) أي المحاليل به أعلى تركيز لأيونات الفلوريد السالبة ؟(٣) ما هي قيمة Ka للمحلول (B) ؟(٤) أي المحاليل تكون نسبة تفكك الحمض فيها 4.9 % ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-f",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
+"type": "essay",
+"answer": "(١) المحلول (C)\n(٢) المحلول (A)\n(٣) Ka = $6.7×10^{-4}$ (لأن Ka ثابت لنفس الحمض عند نفس درجة الحرارة)\n(٤) المحلول (B)",
+"figure": "figs/ch/ionic_equilibrium/03.png",
+"answer_model": "(١) المحلول (C)\n(٢) المحلول (A)\n(٣) Ka = $6.7×10^{-4}$ (لأن Ka ثابت لنفس الحمض عند نفس درجة الحرارة)\n(٤) المحلول (B)"
+},
+{
+"id": "CH-L11-0024",
+"question": "الجدول المقابل : يوضح قيمتي Ka لحمض الفورميك $\\ce{HCOOH}$ ولحمض الأسيتيك $\\ce{CH3COOH}$ تركيزهما 0.1 MKa للحمض $\\ce{HCOOH}$ = $1.8×10^{-4}$ ، Ka للحمض $\\ce{CH3COOH}$ = $1.8×10^{-5}$ أي مما يلي يوجد بأعلى تركيز ؟",
+"explanation": "Ka لحمض الأسيتيك صغير فتأينه ضعيف. فيبقى معظمه غير متأين، وهو الأعلى تركيزًا.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CH3COOH}$ في محلول حمض الأسيتيك."
+},
+{
+"k": "ب",
+"t": "$\\ce{CH3COO^{-}}$ في محلول حمض الأسيتيك."
+},
+{
+"k": "ج",
+"t": "$\\ce{HCOOH}$ في محلول حمض الفورميك."
+},
+{
+"k": "د",
+"t": "$\\ce{HCOO^{-}}$ في محلول حمض الفورميك."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0026",
+"question": "يتفاعل 25 mL من الحمض (X) تركيزه 0.75 M تمامًا مع 15 mL من محلول $\\ce{NaOH}$ تركيزه 2.5 M أي مما يلي يعبر عن الحمض (X) ، ومقدار ثابت تأينه ؟",
+"explanation": "mol $\\ce{NaOH}$ = 0.015 × 2.5 = 0.0375 molmol الحمض = 0.025 × 0.75 = 0.01875 mol النسبة 2 : 1 فالحمض ثنائي البروتون.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض الأسيتيك ، (Ka = $1.8×10^{-5}$)."
+},
+{
+"k": "ب",
+"t": "حمض الكبريتيك ، (Ka = $1.8×10^{-4}$)."
+},
+{
+"k": "ج",
+"t": "حمض النيتروز ، (Ka = $4.5×10^{-4}$)."
+},
+{
+"k": "د",
+"t": "حمض الكبريتوز ، (Ka = $1.7×10^{-2}$)."
+}
+],
+"answer": "د"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}

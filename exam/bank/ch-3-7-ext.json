@@ -1,0 +1,1148 @@
+{
+"lesson": "3-7",
+"title": "تأين الماء",
+"chapter": 3,
+"section": "ext",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0143",
+"question": "ما أثر إضافة قطرات من $\\ce{NaOH}$ إلى الماء المقطر على :(١) تركيز أيونات الهيدرونيوم.(٢) قيمة pH",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-d",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "$\\ce{H2O(l)}$ ⇌ $\\ce{H3O^{+}(aq)}$ + OH⁻(aq)NaOH(aq) → $\\ce{Na^{+}(aq)}$ + $\\ce{OH^{-}(aq)}$\n(١) يقل تركيز أيونات $\\ce{H3O^{+}}$ لزيادة تركيز أيونات $\\ce{OH^{-}(}$ ٢) تزداد قيمة pH لزيادة تركيز أيونات $\\ce{OH^{-}}$",
+"answer_model": "$\\ce{H2O(l)}$ ⇌ $\\ce{H3O^{+}(aq)}$ + OH⁻(aq)NaOH(aq) → $\\ce{Na^{+}(aq)}$ + $\\ce{OH^{-}(aq)}$\n(١) يقل تركيز أيونات $\\ce{H3O^{+}}$ لزيادة تركيز أيونات $\\ce{OH^{-}(}$ ٢) تزداد قيمة pH لزيادة تركيز أيونات $\\ce{OH^{-}}$"
+},
+{
+"id": "CH-L11-0145",
+"question": "ما نوع المحلول (X) الذي تركيز أيونات $\\ce{H3O^{+}}$ فيه $2×10^{-3}$ M ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 5,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "نوع المحلول (X) : حامضيلأن قيمة pH للمحلول = –log ($2×10^{-3}$) = 2.69 (أقل من 7).",
+"answer_model": "نوع المحلول (X) : حامضيلأن قيمة pH للمحلول = –log ($2×10^{-3}$) = 2.69 (أقل من 7)."
+},
+{
+"id": "CH-L11-0146",
+"question": "يتفاعل حمض الهيدروكلوريك مع المادة (X) لتكوين محلول يعطي لون أخضر مع دليل أزرق بروموثيمول :(١) اقترح اسم المادة (X)، مع التفسير.(٢) ما قيمة pOH للمحلول الناتج ؟",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) محلول $\\ce{NaOH}$ (أو أي قاعدة قوية) ، لأن دليل أزرق بروموثيمول يعطي لونًا أخضر مع المحلول المتعادل الناتج من معايرة حمض الهيدروكلوريك القوي مع أي قاعدة قوية.(٢) pOH = 7",
+"answer_model": "(١) محلول $\\ce{NaOH}$ (أو أي قاعدة قوية) ، لأن دليل أزرق بروموثيمول يعطي لونًا أخضر مع المحلول المتعادل الناتج من معايرة حمض الهيدروكلوريك القوي مع أي قاعدة قوية.(٢) pOH = 7"
+},
+{
+"id": "CH-L11-0147",
+"question": "رتب المحاليل التالية متساوية التركيز (0.1 M) تصاعديًا حسب قيمة pH لها، مع التفسير :$\\ce{(HCl}$ ، $\\ce{NaOH}$ ، $\\ce{H3BO3}$ ، $\\ce{NH4OH)}$",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
+"type": "essay",
+"answer": "$\\ce{HCl}$ : حمض قوي ، $\\ce{H3BO3}$ : حمض ضعيف ، $\\ce{NH4OH}$ : قاعدة ضعيفة ، $\\ce{NaOH}$ : قاعدة قوية. الترتيب تصاعديًا حسب pH : $\\ce{HCl}$ < $\\ce{H3BO3}$ < $\\ce{NH4OH}$ < $\\ce{NaOH}$",
+"answer_model": "$\\ce{HCl}$ : حمض قوي ، $\\ce{H3BO3}$ : حمض ضعيف ، $\\ce{NH4OH}$ : قاعدة ضعيفة ، $\\ce{NaOH}$ : قاعدة قوية. الترتيب تصاعديًا حسب pH : $\\ce{HCl}$ < $\\ce{H3BO3}$ < $\\ce{NH4OH}$ < $\\ce{NaOH}$"
+},
+{
+"id": "CH-L11-0148",
+"question": "تتأثر قيمة pH للمحلول المائي بارتفاع درجة حرارته عن 25°C حدد عاملين آخرين يؤثرا في قيمة pH للأحماض.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "تركيز الحمض. قوة الحمض. عدد مولات $\\ce{H^{+}}$ في مول من الحمض.(يُختار أي نقطتين من هذه العوامل)",
+"answer_model": "تركيز الحمض. قوة الحمض. عدد مولات $\\ce{H^{+}}$ في مول من الحمض.(يُختار أي نقطتين من هذه العوامل)"
+},
+{
+"id": "CH-L11-0009",
+"question": "$\\ce{[H^{+}]}$ يكون أكبر ما يمكن في المحلول المكون من إذابة ..........",
+"explanation": "0.2 mol $\\ce{HCl}$ في 50 mL يعطي تركيز 4 M.HCl حمض قوي يتأين كليًا فيكون $\\ce{[H^{+}]}$ هو الأكبر.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.3 mol من $\\ce{CO2}$ في 200 mL ماء."
+},
+{
+"k": "ب",
+"t": "0.8 mol من $\\ce{CH3COOH}$ في 200 mL ماء."
+},
+{
+"k": "ج",
+"t": "1 mol من $\\ce{CH3COOH}$ في 200 mL ماء."
+},
+{
+"k": "د",
+"t": "0.2 mol من $\\ce{HCl}$ في 50 mL ماء."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0149",
+"question": "الجدول التالي يوضح قيم pH لعدة محاليل متساوية التركيز :pH للمحلول (A) = 11 ، (B) = 3 ، (C) = 7 ، (D) = 5 ، (E) = 13 ، (F) = 9 ، (G) = 1 حدد رمز :(١) أضعف حمض، مع التفسير.(٢) المحلول الأكثر توصيلًا للكهرباء من المحاليل (B) ، (F) ، (G) ، مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 9,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) الحمض (D) ، لأن قيمة pH له أكبر من 0 وتقترب من 7 بقليل ، وبالتالي يكون $\\ce{[H^{+}]}$ في محلوله المائي منخفضًا.(٢) المحلول (G) ، لأنه يعتبر حمضًا أقوى من (B) ، والمحلول (F) يمثل قاعدة ضعيفة.",
+"answer_model": "(١) الحمض (D) ، لأن قيمة pH له أكبر من 0 وتقترب من 7 بقليل ، وبالتالي يكون $\\ce{[H^{+}]}$ في محلوله المائي منخفضًا.(٢) المحلول (G) ، لأنه يعتبر حمضًا أقوى من (B) ، والمحلول (F) يمثل قاعدة ضعيفة."
+},
+{
+"id": "CH-L11-0150",
+"question": "هل المحور (X) في الشكل البياني المقابل يُعبر عن pOH أم pH ؟ مع التفسير.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 10,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-f",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "المحور (X) يمثل قيمة pOH ، لأن الزيادة في $\\ce{[H^{+}]}$ يتبعها نقص في قيمة pH ، وبالتالي زيادة في قيمة pOH لنفس المحلول.",
+"figure": "figs/ch/ionic_equilibrium/02.png",
+"answer_model": "المحور (X) يمثل قيمة pOH ، لأن الزيادة في $\\ce{[H^{+}]}$ يتبعها نقص في قيمة pH ، وبالتالي زيادة في قيمة pOH لنفس المحلول."
+},
+{
+"id": "CH-L11-0151",
+"question": "100 mL من حمض هيدروكلوريك قيمة pH له 3 ، أُضيف إليه 100 mL من الماء المقطر. احسب قيمة pH للحمض بعد التخفيف.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 11,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "$\\ce{[H^{+}]}$ = $10^{-}$ᵖᴴ = $10^{-3}$ M عدد مولات $\\ce{H^{+}}$ في 100 mL من الحمض = (100 / 1000) × $10^{-3}$ = $1×10^{-4}$ mol حجم الحمض بعد إضافة الماء = 100 + 100 = 200 mL[H⁺] بعد التخفيف = $10^{-4}$ / 0.2 = $5×10^{-4}$ MpH = –log ($5×10^{-4}$) = 3.3",
+"answer_model": "$\\ce{[H^{+}]}$ = $10^{-}$ᵖᴴ = $10^{-3}$ M عدد مولات $\\ce{H^{+}}$ في 100 mL من الحمض = (100 / 1000) × $10^{-3}$ = $1×10^{-4}$ mol حجم الحمض بعد إضافة الماء = 100 + 100 = 200 mL[H⁺] بعد التخفيف = $10^{-4}$ / 0.2 = $5×10^{-4}$ MpH = –log ($5×10^{-4}$) = 3.3"
+},
+{
+"id": "CH-L11-0152",
+"question": "احسب قيمتي $\\ce{[OH^{-}]}$ ، pOH لحمض البنزويك، علمًا بأن تركيزه 0.2 M وثابت تأينه Ka يساوي $6.5×10^{-5}$",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 12,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "$\\ce{[H3O^{+}]}$ = √(Ca × Ka) = √(0.2 × $6.5×10^{-5}$) = 0.0036 M[H⁺][OH⁻] = 1 × $\\ce{10^{-14}[OH^{-}]}$ = ($1×10^{-14}$) / 0.0036 = $2.78×10^{-12}$ MpOH = –log ($2.78×10^{-12}$) = 11.56",
+"answer_model": "$\\ce{[H3O^{+}]}$ = √(Ca × Ka) = √(0.2 × $6.5×10^{-5}$) = 0.0036 M[H⁺][OH⁻] = 1 × $\\ce{10^{-14}[OH^{-}]}$ = ($1×10^{-14}$) / 0.0036 = $2.78×10^{-12}$ MpOH = –log ($2.78×10^{-12}$) = 11.56"
+},
+{
+"id": "CH-L11-0153",
+"question": "الجدول التالي يوضح قيم pH لعدة محاليل متساوية التركيز :pH للمحلول (A) = 11 ، (B) = 3 ، (C) = 7 ، (D) = 5 ، (E) = 13 ، (F) = 9 ، (G) = 1 حدد رمز المحلول الذي :(١) يكون تركيز $\\ce{OH^{-}}$ فيه أكبر ما يمكن، مع التفسير.(٢) قد يمثل محلول كلوريد الصوديوم.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (2)",
+"type": "essay",
+"answer": "(١) المحلول (E) ، لارتفاع قيمة pH له.(٢) المحلول (C) ، لأنه محلول متعادل قيمة pH له تساوي 7",
+"answer_model": "(١) المحلول (E) ، لارتفاع قيمة pH له.(٢) المحلول (C) ، لأنه محلول متعادل قيمة pH له تساوي 7"
+},
+{
+"id": "CH-L11-0028",
+"question": "ما تركيز أيونات $\\ce{OH^{-}}$ في حجم معلوم من حمض $\\ce{H2SO4}$ تركيزه 0.015 M ؟",
+"explanation": "$\\ce{[H^{+}]}$ = 2 × 0.015 = 0.03 M[OH⁻] = $10^{-14}$ / 0.03 = $3.3×10^{-13}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-f",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$5×10^{-12}$ M"
+},
+{
+"k": "ب",
+"t": "$3.3×10^{-13}$ M"
+},
+{
+"k": "ج",
+"t": "$6.7×10^{-13}$ M"
+},
+{
+"k": "د",
+"t": "$2×10^{-9}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0029",
+"question": "ما تركيز أيونات $\\ce{H3O^{+}}$ في المحلول المتكون من إضافة 60 mL من الماء إلى 40 mL من محلول $\\ce{KOH}$ تركيزه 0.04 M ؟",
+"explanation": "mol $\\ce{OH^{-}}$ = 0.04 × 0.04 = $1.6×10^{-3}$ mol الحجم الكلي = 0.1 L[OH⁻] = 0.016 M[H₃O⁺] = $10^{-14}$ / 0.016 = $6.25×10^{-13}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 29,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$6.25×10^{-5}$ M"
+},
+{
+"k": "ب",
+"t": "$6.25×10^{-8}$ M"
+},
+{
+"k": "ج",
+"t": "$6.25×10^{-11}$ M"
+},
+{
+"k": "د",
+"t": "$6.25×10^{-13}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0030",
+"question": "Kw للماء النقي (at 100°C) تساوي $51.3×10^{-14}$ أي مما يلي يُعبر عن الماء عند هذه الدرجة ؟",
+"explanation": "الماء النقي متعادل عند أي درجة حرارة.$\\ce{[H^{+}]}$ = $\\ce{[OH^{-}]}$ = √($51.3×10^{-14}$) = $7.16×10^{-7}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 30,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-b",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "متعادل ، $\\ce{[H3O^{+}]}$ = $7.16×10^{-7}$ M"
+},
+{
+"k": "ب",
+"t": "حامضي ، $\\ce{[H3O^{+}]}$ = $7.16×10^{-7}$ M"
+},
+{
+"k": "ج",
+"t": "قاعدي ، $\\ce{[OH^{-}]}$ = $10^{-7}$ M"
+},
+{
+"k": "د",
+"t": "متعادل ، $\\ce{[OH^{-}]}$ = $10^{-7}$ M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0031",
+"question": "أي المواد التالية تعتبر أكثر حامضية ؟",
+"explanation": "أكثر حامضية = أقل pH وأقل قيمة هي pH = 1",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الجريب فروت ، قيمة pH له 3"
+},
+{
+"k": "ب",
+"t": "المنظف الصناعي ، قيمة pH له 10.5"
+},
+{
+"k": "ج",
+"t": "العصير المعدي ، قيمة pH له 1"
+},
+{
+"k": "د",
+"t": "ماء البحر ، قيمة pH له 8.5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0032",
+"question": "ما قيمة pH لمحلول حمض $\\ce{H3BO3}$ تركيزه 0.4 M وثابت تأينه $7.3×10^{-10}$ ؟",
+"explanation": "$\\ce{[H^{+}]}$ = √(Ka × C)= √($7.3×10^{-10}$ × 0.4) = $1.7×10^{-5}$ MpH = 4.77",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 32,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.7"
+},
+{
+"k": "ب",
+"t": "4.77"
+},
+{
+"k": "ج",
+"t": "6.12"
+},
+{
+"k": "د",
+"t": "8.22"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0033",
+"question": "إذا كان لديك محلول قلوي ضعيف تركيزه 0.2 M وقيمة ثابت الاتزان Kb له $3.6×10^{-4}$ فإن قيمة pOH للمحلول تساوي ..........",
+"explanation": "$\\ce{[OH^{-}]}$ = √(Kb × C) = √($3.6×10^{-4}$ × 0.2) = $8.5×10^{-3}$ MpOH = 2.07",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 33,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "1.70"
+},
+{
+"k": "ب",
+"t": "4.07"
+},
+{
+"k": "ج",
+"t": "3.02"
+},
+{
+"k": "د",
+"t": "2.07"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0034",
+"question": "إذا كان ثابت تأين محلول حمض $\\ce{HCN}$ يساوي $4.9×10^{-10}$ فإن قيمة Kb للمحلول تساوي ..........",
+"explanation": "Ka × Kb = KwKb = $10^{-14}$ / $4.9×10^{-10}$ = $2×10^{-5}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 34,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2×10^{-6}$"
+},
+{
+"k": "ب",
+"t": "$2×10^{-5}$"
+},
+{
+"k": "ج",
+"t": "$2×10^{5}$"
+},
+{
+"k": "د",
+"t": "$2×10^{6}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0035",
+"question": "pH لحمض $\\ce{H2SO4}$ تركيزه 0.1 M (at 25°C) ..........",
+"explanation": "$\\ce{H2SO4}$ ثنائي البروتون يتأين كليًا.$\\ce{[H^{+}]}$ = 0.2 MpH = 0.7 وهي أقل من 1",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أقل من 1"
+},
+{
+"k": "ب",
+"t": "تساوي 1"
+},
+{
+"k": "ج",
+"t": "تساوي 2"
+},
+{
+"k": "د",
+"t": "تساوي 3"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0036",
+"question": "أُذيب 4 g من هيدروكسيد الصوديوم لتكوين محلول حجمه 500 mL [Na = 23 , O = 16 , H = 1]ما قيمة (pH) للمحلول ؟",
+"explanation": "mol = 4 / 40 = 0.1 molC = 0.1 / 0.5 = 0.2 MpOH = 0.7 ومنه pH = 13.3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.7"
+},
+{
+"k": "ب",
+"t": "0.2"
+},
+{
+"k": "ج",
+"t": "13.3"
+},
+{
+"k": "د",
+"t": "13.8"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0037",
+"question": "ما قيمة pOH لمحلول $\\ce{HCl}$ تركيزه 0.05 M ؟",
+"explanation": "$\\ce{[H^{+}]}$ = 0.05 MpH = 1.3pOH = 14 – 1.3 = 12.7",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.3"
+},
+{
+"k": "ب",
+"t": "1.3"
+},
+{
+"k": "ج",
+"t": "12.7"
+},
+{
+"k": "د",
+"t": "13.7"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0038",
+"question": "ما قيمة الرقم الهيدروجيني لمحلول نشادر تركيزه 0.1 M وقيمة ثابت تأينه $4×10^{-5}$ ؟",
+"explanation": "$\\ce{[OH^{-}]}$ = √(Kb × C) = √($4×10^{-5}$ × 0.1) = $2×10^{-3}$ MpOH = 2.7pH = 11.3",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "9"
+},
+{
+"k": "ب",
+"t": "11.3"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "2.7"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0039",
+"question": "يحتوي كل 100 mL من الخل على 5 g من حمض الأسيتيك، فإذا علمت أن الكتلة المولية من هذا الحمض تساوي 60 g/mol وثابت تأينه $1.8×10^{-5}$ ما قيمة pH للمحلول ؟",
+"explanation": "mol = 5 / 60 = 0.083 molC = 0.083 / 0.1 = 0.83 M[H⁺] = √($1.8×10^{-5}$ × 0.83) = $3.9×10^{-3}$ MpH = 2.41",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2.41"
+},
+{
+"k": "ب",
+"t": "2.92"
+},
+{
+"k": "ج",
+"t": "5.85"
+},
+{
+"k": "د",
+"t": "6.73"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0040",
+"question": "محلول من حمض $\\ce{H2CO3}$ تركيزه 0.01 M وتركيز أيونات الهيدرونيوم فيه $6.557×10^{-5}$ M ما قيمة كل من Ka ، Kb لهذا المحلول ؟",
+"explanation": "Ka = $\\ce{[H^{+}]^{2}}$ / C = ($6.557×10^{-5}$)² / 0.01 = $4.3×10^{-7}$Kb = Kw / Ka = $2.3×10^{-8}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 40,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Ka : $4.3×10^{-7}$ ، Kb : $2.3×10^{-8}$"
+},
+{
+"k": "ب",
+"t": "Ka : $4.3×10^{-7}$ ، Kb : $0.23×10^{-5}$"
+},
+{
+"k": "ج",
+"t": "Ka : $0.23×10^{-5}$ ، Kb : $4.3×10^{-9}$"
+},
+{
+"k": "د",
+"t": "Ka : $2.3×10^{-8}$ ، Kb : $4.3×10^{-7}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0041",
+"question": "إضافة 0.01 mol من $\\ce{HCl}$ إلى 1 L من الماء النقي يتسبب في تغيير قيمة pH للماء النقي بمقدار ..........",
+"explanation": "pH الماء النقي = $\\ce{7[H^{+}]}$ = 0.01 M فتصبح pH = 2 التغير = 7 – 2 = 5",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-d",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.01"
+},
+{
+"k": "ب",
+"t": "2"
+},
+{
+"k": "ج",
+"t": "5"
+},
+{
+"k": "د",
+"t": "7"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0042",
+"question": "ما عدد أيونات $\\ce{H^{+}}$ الموجودة في 1 mL من محلول قيمة pOH له 10 (at 25°C) ؟",
+"explanation": "pH = 14 – 10 = $\\ce{4[H^{+}]}$ = $10^{-4}$ M عدد المولات في 1 mL = $10^{-4}$ × $10^{-3}$ = $10^{-7}$ mol عدد الأيونات = $10^{-7}$ × $6.02×10^{23}$ = $6.02×10^{16}$ ion",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-f",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$6.02×10^{10}$ ion"
+},
+{
+"k": "ب",
+"t": "$6.02×10^{16}$ ion"
+},
+{
+"k": "ج",
+"t": "$6.02×10^{13}$ ion"
+},
+{
+"k": "د",
+"t": "$10^{13}$ ion"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0043",
+"question": "الشكل المقابل : يوضح عملية التقطير لمحلول هيدروكسيد الصوديوم (A). أي مما يلي يوضح قيمة pH للسائل (B) الناتج من عملية التقطير مقارنةً بقيمة pH للمحلول (A) وكذلك تركيز المحلول (A) بعد دقائق من عملية التقطير على الترتيب ؟",
+"explanation": "التقطير يفصل الماء النقي (B) عن المحلول.pH الماء النقي أقل من pH محلول $\\ce{NaOH}$. وبنقص الماء في (A) يزداد تركيزه.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
+"options": [
+{
+"k": "أ",
+"t": "أكبر ، يزداد."
+},
+{
+"k": "ب",
+"t": "أكبر ، يقل."
+},
+{
+"k": "ج",
+"t": "أقل ، يزداد."
+},
+{
+"k": "د",
+"t": "أقل ، يقل."
+}
+],
+"answer": "ج",
+"figure": "figs/ch/ionic_equilibrium/01.png"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}

@@ -1,0 +1,618 @@
+{
+"lesson": "3-6",
+"title": "قانون أستوالد للتخفيف",
+"chapter": 3,
+"section": "ext",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0144",
+"question": "الجدول المقابل يوضح قيم Kb لثلاث قواعد ضعيفة : (A) : $1.4×10^{-9}$ ، (B) : $4.7×10^{-4}$ ، (C) : $1.1×10^{-8}$ رتب محاليل هذه القواعد متساوية التركيز تصاعديًا حسب قيم pH لها.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-i",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم حساب كمى بالأرقام",
+"type": "essay",
+"answer": "كلما زادت قيمة Kb زادت قوة القاعدة وزادت قيمة pH لمحلولها. الترتيب تصاعديًا حسب pH : A < C < B",
+"answer_model": "كلما زادت قيمة Kb زادت قوة القاعدة وزادت قيمة pH لمحلولها. الترتيب تصاعديًا حسب pH : A < C < B"
+},
+{
+"id": "CH-L11-0014",
+"question": "العلاقة : α = √(Ka V) في استنتاج قانون استفالد تُعبر عن درجة تأين ..........",
+"explanation": "العلاقة α = √(Ka / C)عند وجود 1 mol في حجم V يكون C = 1 / V فتصبح α = √(Ka V)",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-b",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض ضعيف حجمه V يحتوي على كتلة معلومة من المذاب."
+},
+{
+"k": "ب",
+"t": "قاعدة ضعيفة حجمها V تحتوي على كتلة معلومة من المذاب."
+},
+{
+"k": "ج",
+"t": "قاعدة ضعيفة حجمها V تحتوي على 1 mol من المذاب."
+},
+{
+"k": "د",
+"t": "حمض ضعيف حجمه V يحتوي على 1 mol من المذاب."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0015",
+"question": "ماذا يحدث للحمض الضعيف عند تخفيفه بالماء ؟",
+"explanation": "Ka ثابت لا يتغير إلا بتغير درجة الحرارة. بالتخفيف تزداد درجة التأين.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-d",
+"diff_reason": "خطوتان، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
+"options": [
+{
+"k": "أ",
+"t": "تقل قيمة Ka له وتزداد درجة تأينه."
+},
+{
+"k": "ب",
+"t": "تقل قيمة Ka له وتقل درجة تأينه."
+},
+{
+"k": "ج",
+"t": "لا تتغير قيمة Ka له وتزداد درجة تأينه."
+},
+{
+"k": "د",
+"t": "لا تتغير قيمة Ka له وتقل درجة تأينه."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0016",
+"question": "من الجدول : Ka (at 25°C) للحمض $\\ce{CH3COOH}$ = $1.8×10^{-5}$ ، وللحمض $\\ce{HCN}$ = $0.2×10^{-10}$ أي المحاليل الآتية يكون درجة تأين المذاب فيه هي الأقل ؟",
+"explanation": "α = √(Ka / C)أقل درجة تأين لأضعف حمض $\\ce{(HCN)}$ وأعلى تركيز (0.1 M).",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول $\\ce{HCN}$ تركيزه 0.1 M"
+},
+{
+"k": "ب",
+"t": "محلول $\\ce{HCN}$ تركيزه 0.01 M"
+},
+{
+"k": "ج",
+"t": "محلول $\\ce{CH3COOH}$ تركيزه 0.01 M"
+},
+{
+"k": "د",
+"t": "محلول $\\ce{CH3COOH}$ تركيزه 0.001 M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0017",
+"question": "حمض عضوي ثابت تأينه $1×10^{-5}$ ما درجة تأين الحمض عندما يكون تركيزه 0.1 M ؟",
+"explanation": "α = √(Ka / C) = √($10^{-5}$ / 0.1) = $10^{-2}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$10^{-2}$"
+},
+{
+"k": "ب",
+"t": "$10^{-3}$"
+},
+{
+"k": "ج",
+"t": "$10^{-4}$"
+},
+{
+"k": "د",
+"t": "$10^{-5}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0018",
+"question": "حمض عضوي ضعيف أحادي البروتون درجة تأينه 3.72% (at 25°C) وثابت تأينه $6.88×10^{-5}$ ما قيمة التركيز المولاري للحمض ؟",
+"explanation": "C = Ka / α²C = $6.88×10^{-5}$ / (0.0372)² = 0.05 M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 18,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$5×10^{-2}$ M"
+},
+{
+"k": "ب",
+"t": "$1×10^{-1}$ M"
+},
+{
+"k": "ج",
+"t": "$2×10^{-2}$ M"
+},
+{
+"k": "د",
+"t": "$5×10^{-1}$ M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0019",
+"question": "محلول قاعدي درجة تأينه $3.873×10^{-6}$ عندما يكون تركيزه 0.001 M ما قيمة ثابت تأينه ؟",
+"explanation": "Kb = C α²Kb = 0.001 × ($3.873×10^{-6}$)² = $1.5×10^{-14}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 19,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-i",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$4.4×10^{-4}$"
+},
+{
+"k": "ب",
+"t": "$1.1×10^{-8}$"
+},
+{
+"k": "ج",
+"t": "$1.4×10^{-9}$"
+},
+{
+"k": "د",
+"t": "$1.5×10^{-14}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0020",
+"question": "ما درجة تأين محلول حجمه 250 mL يحتوي على 0.5 g من حمض الهيدروفلوريك، علمًا بأن ثابت تأين الحمض $6.7×10^{-4}$ ؟ [F = 19 , H = 1]",
+"explanation": "mol = 0.5 / 20 = 0.025 molC = 0.025 / 0.25 = 0.1 Mα = √($6.7×10^{-4}$ / 0.1) = 0.082",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.82"
+},
+{
+"k": "ب",
+"t": "0.41"
+},
+{
+"k": "ج",
+"t": "0.041"
+},
+{
+"k": "د",
+"t": "0.082"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0021",
+"question": "ما النسبة غير المتأينة من حمض النيتروز تركيزه 0.5 M وحجمه 1 L وثابت تأينه $7.1×10^{-4}$ ؟",
+"explanation": "α = √(Ka / C) = √($7.1×10^{-4}$ / 0.5) = 0.0377 نسبة المتأين = 3.77 % غير المتأين = 100 – 3.77 = 96.2 %",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 21,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "1.9%"
+},
+{
+"k": "ب",
+"t": "3.8%"
+},
+{
+"k": "ج",
+"t": "96.2%"
+},
+{
+"k": "د",
+"t": "98.1%"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0022",
+"question": "إذا كان ثابت تأين حمض البنزويك $\\ce{C6H5COOH}$ يساوي $6.5×10^{-5}$ ما $\\ce{[H3O^{+}]}$ في محلول من هذا الحمض عندما يكون تركيزه 0.55 M ؟",
+"explanation": "$\\ce{[H3O^{+}]}$ = √(Ka × C)= √($6.5×10^{-5}$ × 0.55) = $6×10^{-3}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$3.575×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "$3.575×10^{-3}$ M"
+},
+{
+"k": "ج",
+"t": "$6×10^{-4}$ M"
+},
+{
+"k": "د",
+"t": "$6×10^{-3}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0023",
+"question": "تركيز أيونات الأسيتات في محلول تركيزه 0.18 M من حمض الأسيتيك Ka = $1.76×10^{-5}$ يساوي ..........",
+"explanation": "$\\ce{[CH3COO^{-}]}$ = $\\ce{[H^{+}]}$ = √(Ka × C)= √($1.76×10^{-5}$ × 0.18) = $1.8×10^{-3}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 23,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.18 M"
+},
+{
+"k": "ب",
+"t": "$1.8×10^{-3}$ M"
+},
+{
+"k": "ج",
+"t": "$3.17×10^{-6}$ M"
+},
+{
+"k": "د",
+"t": "$4.2×10^{-3}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0025",
+"question": "محلول قاعدة ضعيفة تركيزه 0.35 M وتركيز أيونات الهيدروكسيد فيه $1.5×10^{-5}$ M ما قيمة (Kb) ؟",
+"explanation": "Kb = $\\ce{[OH^{-}]^{2}}$ / C= ($1.5×10^{-5}$)² / 0.35 = $6.43×10^{-10}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-i",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$6.16×10^{-3}$"
+},
+{
+"k": "ب",
+"t": "$6.43×10^{-10}$"
+},
+{
+"k": "ج",
+"t": "$1.5×10^{-6}$"
+},
+{
+"k": "د",
+"t": "$4.28×10^{-4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0027",
+"question": "إذا كان ثابت تأين حمض ضعيف أحادي البروتون $7.2×10^{-10}$ ودرجة تفككه $8.5×10^{-5}$ ما $\\ce{[H3O^{+}]}$ في محلول هذا الحمض ؟",
+"explanation": "C = Ka / α² = $7.2×10^{-10}$ / ($8.5×10^{-5}$)² = 0.1 M[H₃O⁺] = C α = 0.1 × $8.5×10^{-5}$ = $8.47×10^{-6}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-6-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$8.47×10^{-6}$ M"
+},
+{
+"k": "ب",
+"t": "$84.7×10^{-6}$ M"
+},
+{
+"k": "ج",
+"t": "$9.9×10^{-3}$ M"
+},
+{
+"k": "د",
+"t": "$0.099×10^{-3}$ M"
+}
+],
+"answer": "أ"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}

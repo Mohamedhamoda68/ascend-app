@@ -1,0 +1,682 @@
+{
+"lesson": "3-7",
+"title": "تأين الماء",
+"chapter": 3,
+"section": "past",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0066",
+"question": "أُضيفت قطرات من محلول (X) إلى كمية من الماء المقطر فلوحظ انخفاض قيمة pOH للماء. أي مما يلي يُعبر عن المحلول (X) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "انخفاض pOH يعني زيادة $\\ce{[OH^{-}]}$. فالمحلول (X) قاعدة، وقاعدة pH لها 8 تقل pOH الماء.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 3,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "قاعدة ، pOH لها 8"
+},
+{
+"k": "ب",
+"t": "حمض ، pOH له 5"
+},
+{
+"k": "ج",
+"t": "قاعدة ، pH لها 8"
+},
+{
+"k": "د",
+"t": "حمض ، pH له 5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0069",
+"question": "محلول (X) تركيز أيونات الهيدروجين $\\ce{[H^{+}]}$ فيه $1.0×10^{-9}$ M عند درجة 25°C أي مما يلي يُعبر عن المحلول (X) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "pH = 9 أكبر من 7 فالمحلول لقاعدة.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 6,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول لقاعدة pOH لها 9"
+},
+{
+"k": "ب",
+"t": "محلول لحمض pOH له 5"
+},
+{
+"k": "ج",
+"t": "محلول لقاعدة pH لها 9"
+},
+{
+"k": "د",
+"t": "محلول لحمض pH له 5"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0076",
+"question": "محلول هيدروكسيد الصوديوم $\\ce{NaOH}$ حجمه 500 mL ، قيمة pH له تساوي 12.0 [Na = 23 , O = 16 , H = 1]فإن كتلة هيدروكسيد الصوديوم $\\ce{(NaOH)}$ الذائبة في هذا المحلول تساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "pOH = 14 – 12 = $\\ce{2[OH^{-}]}$ = 0.01 Mmol = 0.01 × 0.5 = 0.005 mol الكتلة = 0.005 × 40 = 0.2 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 13,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2.0 g"
+},
+{
+"k": "ب",
+"t": "0.2 g"
+},
+{
+"k": "ج",
+"t": "0.4 g"
+},
+{
+"k": "د",
+"t": "4.0 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0087",
+"question": "الحاصل الأيوني للماء (Kw) يزداد بزيادة درجة الحرارة. أي مما يلي يحدث عند رفع درجة حرارة الماء ؟ (استرشادي ٢٠٢٦)",
+"explanation": "بالتسخين يزداد Kw فيزداد $\\ce{[H^{+}]}$ و $\\ce{[OH^{-}]}$ بالتساوي. يقل pH و pOH ويبقى الماء متعادلًا.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 24,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-b",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز أيونات الهيدروجين وتزداد قيمة pH للماء ويصبح تأثيره حامضي على محلول عباد الشمس."
+},
+{
+"k": "ب",
+"t": "يزداد تركيز أيونات الهيدروكسيد وتقل قيمة pOH للماء ويصبح تأثيره قلوي على محلول عباد الشمس."
+},
+{
+"k": "ج",
+"t": "يزداد تركيز أيونات الهيدروكسيد وتقل قيمة pOH للماء ويظل تأثيره متعادل على محلول عباد الشمس."
+},
+{
+"k": "د",
+"t": "يزداد تركيز أيونات الهيدروجين وتزداد قيمة pH للماء ويظل تأثيره متعادل على محلول عباد الشمس."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0091",
+"question": "أي مما يلي يُعبر عن كتلة $\\ce{Ba(OH)2}$ المذابة في 1.5 L من الماء النقي اللازمة لتكوين محلول pH له تساوي 12.3 ؟ $\\ce{[Ba(OH)2}$ = 171 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "pOH = 14 – 12.3 = 1.7 ومنه $\\ce{[OH^{-}]}$ = 0.02 M[Ba(OH)₂] = 0.01 Mmol = 0.01 × 1.5 = 0.015 mol الكتلة = 0.015 × 171 = 2.56 g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 28,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "2.56 g"
+},
+{
+"k": "ب",
+"t": "5.12 g"
+},
+{
+"k": "ج",
+"t": "43.605 g"
+},
+{
+"k": "د",
+"t": "0.513 g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0100",
+"question": "أي الاختيارات التالية يُعبر عن ناتج قسمة pH لمحلول كربونات الصوديوم على pH لمحلول كلوريد البوتاسيوم ؟ (دور ثان ٢٠٢٤)",
+"explanation": "$\\ce{Na2CO3}$ ملح قاعدي فتكون pH له أكبر من $\\ce{7KCl}$ متعادل و pH له 7 فالناتج أكبر من الواحد.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 37,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-d",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "أكبر من الواحد."
+},
+{
+"k": "ب",
+"t": "تساوي 7"
+},
+{
+"k": "ج",
+"t": "تساوي واحد."
+},
+{
+"k": "د",
+"t": "أقل من الواحد."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0101",
+"question": "عند إضافة قطرات من حمض إلى الماء النقي. أي الاختيارات التالية صحيح ؟ (دور ثان ٢٠٢٤)",
+"explanation": "إضافة حمض يزيد $\\ce{[H^{+}]}$ فيقل pH ويزداد pOHKw ثابت لا يتغير إلا بالحرارة.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 38,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-d",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز أيون الهيدروجين الموجب وتزداد قيمة Kw"
+},
+{
+"k": "ب",
+"t": "تزداد قيمة pOH وتظل قيمة Kw ثابتة."
+},
+{
+"k": "ج",
+"t": "يقل تركيز أيون الهيدروكسيد السالب وتزداد قيمة Kw"
+},
+{
+"k": "د",
+"t": "تزداد قيمة pH وتظل قيمة Kw ثابتة."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0112",
+"question": "إذا علمت أن الحاصل الأيوني للماء يتغير بتغير درجة الحرارة وفي ظروف معينة من الحرارة وجد أن قيمة Kw = $0.49×10^{-13}$ فإن قيمة pOH للماء في هذه الحالة هي ............ (دور ثان ٢٠٢٣)",
+"explanation": "$\\ce{[H^{+}]}$ = $\\ce{[OH^{-}]}$ = √($0.49×10^{-13}$) = $2.2×10^{-7}$ MpOH = 6.65",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-b",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "5.65"
+},
+{
+"k": "ب",
+"t": "7"
+},
+{
+"k": "ج",
+"t": "7.13"
+},
+{
+"k": "د",
+"t": "6.65"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0114",
+"question": "أضيف محلول قيمة pOH له تساوي 11 إلى دليلين (X) ، (Y) كلٍ على حدة ، فلوحظ الآتي :",
+"explanation": "pOH = 11 ومنه pH = 3 (محلول حمضي). الفينولفثالين عديم اللون في الحمض. الميثيل البرتقالي أحمر في الحمض.",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(X) : الفينولفثالين ، (Y) : الميثيل البرتقالي."
+},
+{
+"k": "ب",
+"t": "(X) : الفينولفثالين ، (Y) : البروموثيمول."
+},
+{
+"k": "ج",
+"t": "(X) : الميثيل البرتقالي ، (Y) : عباد الشمس."
+},
+{
+"k": "د",
+"t": "(X) : عباد الشمس ، (Y) : البروموثيمول."
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0115",
+"question": "يتميز المحلول المائي لكلوريد البوتاسيوم عن المحلول المائي لكربونات الصوديوم المساوي له في التركيز والحجم بأن .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "كربونات الصوديوم ملح قاعدي ومحلوله pH أكبر من 7 أما $\\ce{KCl}$ فمتعادل pH له 7 فقيمة pH لمحلول $\\ce{KCl}$ أقل.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-c",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "قيمة $\\ce{[OH^{-}]}$ في محلول كلوريد البوتاسيوم أكبر."
+},
+{
+"k": "ب",
+"t": "قيمة pH لمحلول كربونات الصوديوم أقل."
+},
+{
+"k": "ج",
+"t": "قيمة pH لمحلول كلوريد البوتاسيوم أقل."
+},
+{
+"k": "د",
+"t": "قيمة $\\ce{[H3O^{+}]}$ في محلول كربونات الصوديوم أكبر."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0116",
+"question": "قيمة pH لمحلول ملح أكبر من 7 فإن أنيون وكاتيون هذا الملح هما .......... (دور أول ٢٠٢٤)",
+"explanation": "ناتج التحلل المائي قاعدي : كاتيون قاعدة قوية مع أنيون حمض ضعيف. وهذا هو $\\ce{K^{+}}$ مع $\\ce{CO3^{2-}}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-d",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "الأنيون : $\\ce{NO3^{-}}$ ، الكاتيون : $\\ce{Na^{+}}$"
+},
+{
+"k": "ب",
+"t": "الأنيون : $\\ce{SO4^{2-}}$ ، الكاتيون : $\\ce{Na^{+}}$"
+},
+{
+"k": "ج",
+"t": "الأنيون : $\\ce{Cl^{-}}$ ، الكاتيون : $\\ce{K^{+}}$"
+},
+{
+"k": "د",
+"t": "الأنيون : $\\ce{CO3^{2-}}$ ، الكاتيون : $\\ce{K^{+}}$"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0121",
+"question": "إذا كانت قيمة pH لمحلول مائي تساوي 3.7 فإن تركيز أيون الهيدروكسيل $\\ce{[OH^{-}]}$ لهذا المحلول هو .......... (تجريبي / مايو ٢٠٢١)",
+"explanation": "pOH = 14 – 3.7 = $\\ce{10.3[OH^{-}]}$ = $10^{-10}$·³ = $5.01×10^{-11}$ M",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.99×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "10.3 M"
+},
+{
+"k": "ج",
+"t": "$5.01×10^{-11}$ M"
+},
+{
+"k": "د",
+"t": "7.3 M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0122",
+"question": "عند إضافة 300 mL من الماء إلى 200 mL من محلول $\\ce{NaOH}$ قيمة pH له = 12 ، أي مما يلي صحيح ؟ (دور أول ٢٠٢٤)",
+"explanation": "عند إضافة الماء يزداد الحجم 2.5 مرة.$\\ce{[OH^{-}]}$ = 0.01 / 2.5 = 0.004 MpOH = 2.4 و pH = 11.6",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد تركيز $\\ce{[H^{+}]}$ وتصبح pH له تساوي 11.6"
+},
+{
+"k": "ب",
+"t": "يزداد تركيز $\\ce{[H^{+}]}$ وتصبح pH له تساوي 10.6"
+},
+{
+"k": "ج",
+"t": "يقل تركيز $\\ce{[OH^{-}]}$ وتصبح pOH له تساوي 3.4"
+},
+{
+"k": "د",
+"t": "يقل تركيز $\\ce{[OH^{-}]}$ وتصبح pOH له تساوي 4.4"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0136",
+"question": "100 mL من محلول يحتوي على 0.001 mol حمض هيدروكلوريك أضيفت إلى 100 mL من الماء النقي. أيٌّ مما يلي يعد صحيحًا؟ (دور أول ٢٦)",
+"explanation": "$\\ce{[H^{+}]}$ = 0.001 ÷ 0.2 = $5×10^{-3}$ M ، pH = 2.3 ، pOH = 11.7 كان pOH للماء النقي 7 ، فيزداد بمقدار 11.7 − 7 = 4.7",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 73,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-7-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يزداد pH للماء بمقدار 5"
+},
+{
+"k": "ب",
+"t": "يقل pH للماء بمقدار 5"
+},
+{
+"k": "ج",
+"t": "يقل pOH للماء بمقدار 4.7"
+},
+{
+"k": "د",
+"t": "يزداد pOH للماء بمقدار 4.7"
+}
+],
+"answer": "د"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}

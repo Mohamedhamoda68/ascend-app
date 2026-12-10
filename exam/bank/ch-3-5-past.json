@@ -1,0 +1,523 @@
+{
+"lesson": "3-5",
+"title": "المحاليل الإلكتروليتية",
+"chapter": 3,
+"section": "past",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0071",
+"question": "جميع المحاليل التالية درجة تفككها (α ≃ 1) ، ماعدا .............. (استرشادي ٢٠٢٦)",
+"explanation": "حمض البوريك حمض ضعيف يتأين جزئيًا فتكون درجة تفككه أقل كثيرًا من 1 ، أما $\\ce{HCl}$ و $\\ce{HNO3}$ (أحماض قوية) و $\\ce{NaOH}$ (قاعدة قوية) فتتأين تأينًا تامًا (α ≃ 1).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 8,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "حمض الهيدروكلوريك (1 M)."
+},
+{
+"k": "ب",
+"t": "هيدروكسيد الصوديوم (1 M)."
+},
+{
+"k": "ج",
+"t": "حمض النيتريك (1 M)."
+},
+{
+"k": "د",
+"t": "حمض البوريك (1 M)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0078",
+"question": "محلولان لحمضين مختلفين كلاهما ضعيف (HA) و $\\ce{(HB)}$ ، قيمة pH = 3 لكل منهما.• الحمض HA تركيزه 0.1 M• الحمض $\\ce{HB}$ تركيزه 0.01 M أي مما يُعد صحيحًا بالنسبة للحمضين HA ، $\\ce{HB}$ ؟ (استرشادي ٢٠٢٦)",
+"explanation": "HA : Ka = ($10^{-3}$)² / 0.1 = $\\ce{10^{-5}HB}$ : Ka = ($10^{-3}$)² / 0.01 = $10^{-4}$ فقيمة Ka للحمض $\\ce{HB}$ هي الأكبر.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يختلفان في تركيز أيون $\\ce{OH^{-}}$"
+},
+{
+"k": "ب",
+"t": "لهما نفس قيمة Ka"
+},
+{
+"k": "ج",
+"t": "قيمة Ka للحمض $\\ce{HB}$ هي الأكبر."
+},
+{
+"k": "د",
+"t": "قيمة Ka للحمض HA هي الأكبر."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0079",
+"question": "أربعة محاليل لها نفس التركيز : (1) محلول $\\ce{HCl}$ ، (2) محلول $\\ce{NaOH}$ ، (3) محلول $\\ce{CH3COOH}$ ، (4) محلول $\\ce{NH4OH}$ أي الاختيارات التالية يعبر عن الترتيب الصحيح لهذه المحاليل تبعًا لتركيز أيون الهيدرونيوم ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{NaOH}$ أقل $\\ce{[H3O^{+}]}$ ثم $\\ce{NH4OH}$. ثم $\\ce{CH3COOH}$ وأعلاها $\\ce{HCl}$.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 16,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "ثلاث خطوات، حساب كمى بالأرقام ثم السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "2 < 4 < 3 < 1"
+},
+{
+"k": "ب",
+"t": "1 < 3 < 4 < 2"
+},
+{
+"k": "ج",
+"t": "4 < 3 < 2 < 1"
+},
+{
+"k": "د",
+"t": "4 < 2 < 3 < 1"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0083",
+"question": "الجدول التالي يوضح قيمة الرقم الهيدروجيني (pH) لثلاثة محاليل لأحماض مختلفة لها نفس التركيز : المحلول A : pH = 1 ، المحلول B : pH = 6 ، المحلول C : pH = 3 فإن الترتيب الصحيح لهذه المحاليل حسب ثابت تأين الحمض Ka لها .............. (استرشادي ٢٠٢٦)",
+"explanation": "كلما قل pH زادت قوة الحمض وزاد Ka.pH : A = 1 ، C = 3 ، B = 6 فالترتيب A > C > B",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 20,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "B > A > C"
+},
+{
+"k": "ب",
+"t": "A > B > C"
+},
+{
+"k": "ج",
+"t": "C > B > A"
+},
+{
+"k": "د",
+"t": "A > C > B"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0089",
+"question": "محلولان لحمضين مختلفين (X) ، (Y) كل منهما أحادي البروتون :",
+"explanation": "Ka للحمض (Y) أكبر فهو أقوى. يوصل التيار بدرجة أكبر ويكون pH له أقل.",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 26,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "محلول الحمض (X) يوصل التيار الكهربي بدرجة أكبر وقيمة pH له أقل من محلول الحمض (Y)."
+},
+{
+"k": "ب",
+"t": "محلول الحمض (Y) يوصل التيار الكهربي بدرجة أكبر وقيمة pH له أعلى من محلول الحمض (X)."
+},
+{
+"k": "ج",
+"t": "محلول الحمض (X) يوصل التيار الكهربي بدرجة أقل وقيمة pH له أقل من محلول الحمض (Y)."
+},
+{
+"k": "د",
+"t": "محلول الحمض (Y) يوصل التيار الكهربي بدرجة أكبر وقيمة pH له أقل من محلول الحمض (X)."
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0099",
+"question": "من المعادلات التالية :(1) $\\ce{CH3COOH(aq)}$ ⇌ $\\ce{CH3COO^{-}(aq)}$ + $\\ce{H^{+}(aq)}$ (2) $\\ce{HNO3(aq)}$ → $\\ce{H^{+}(aq)}$ + $\\ce{NO3^{-}(aq)}$\n(3) $\\ce{HCl(aq)}$ → $\\ce{H^{+}(aq)}$ + $\\ce{Cl^{-}(aq)}$ (4) $\\ce{H2CO3(aq)}$ ⇌ $\\ce{2H^{+}(aq)}$ + $\\ce{CO3^{2-}(aq)}$\nأي الاختيارات التالية يُعبر عن أرقام المعادلات التي تتضمن اتزانًا أيونيًا ؟ (دور ثان ٢٠٢٤)",
+"explanation": "الاتزان الأيوني خاص بالإلكتروليتات الضعيفة.$\\ce{CH3COOH}$ و $\\ce{H2CO3}$ ضعيفان، أما $\\ce{HNO3}$ و $\\ce{HCl}$ فقويان.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 36,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "(1) ، (4)"
+},
+{
+"k": "ب",
+"t": "(1) ، (2)"
+},
+{
+"k": "ج",
+"t": "(1) ، (2) ، (3)"
+},
+{
+"k": "د",
+"t": "(2) ، (3) ، (4)"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0104",
+"question": "المحلول المائي من حمض الكبريتوز يحتوي على .............. (دور أول ٢٠٢٢)",
+"explanation": "حمض الكبريتوز ثنائي البروتون ضعيف. يوجد في محلوله $\\ce{H2SO3}$ و $\\ce{HSO3^{-}}$ و $\\ce{SO3^{2-}}$ و $\\ce{H3O^{+}}$ و $\\ce{OH^{-}}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 41,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-d",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{OH^{-}}$, $\\ce{HSO3^{-}}$, $\\ce{SO3^{2-}}$, $\\ce{H3O^{+}}$, $\\ce{H2SO3}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{OH^{-}}$, $\\ce{H3O^{+}}$, $\\ce{H2SO3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{OH^{-}}$, $\\ce{HSO3^{-}}$, $\\ce{H3O^{+}}$"
+},
+{
+"k": "د",
+"t": "$\\ce{OH^{-}}$, $\\ce{HSO3^{-}}$, $\\ce{SO3}$, $\\ce{H3O^{+}}$, $\\ce{H2SO3}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0105",
+"question": "يمكن تطبيق قانون فعل الكتلة على كل مما يلي ، ماعدا .............. (دور ثان ٢٠٢١)",
+"explanation": "$\\ce{HCl}$ حمض قوي يتأين كليًا. فلا يطبق عليه قانون فعل الكتلة.",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 42,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-c",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{H2SO3(aq)}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{HCl(aq)}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{HF(aq)}$"
+},
+{
+"k": "د",
+"t": "$\\ce{H2CO3(aq)}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0106",
+"question": "في الشكل المقابل : أنبوبة (A) بها محلول مائي لحمض ضعيف ، وأنبوبة (B) بها محلول مائي لحمض قوي. أي مما يأتي يُعبر عن التغير الحادث في قيمة درجة التأين (α) بعد إضافة كمية متساوية من الماء لكل أنبوبة ؟ (تجريبي / مايو ٢٠٢١)",
+"explanation": "تخفيف الحمض الضعيف يزيد درجة تأينه. الحمض القوي تأينه تام فلا تتأثر α.",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2021,
+"label": "تجريبي / مايو ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 43,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-e",
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "الأنبوبة (A) : تزداد / الأنبوبة (B) : لا تتأثر"
+},
+{
+"k": "ب",
+"t": "الأنبوبة (A) : لا تتأثر / الأنبوبة (B) : تقل"
+},
+{
+"k": "ج",
+"t": "الأنبوبة (A) : تقل / الأنبوبة (B) : تزداد"
+},
+{
+"k": "د",
+"t": "الأنبوبة (A) : تزداد / الأنبوبة (B) : تقل"
+}
+],
+"answer": "أ",
+"figure": "figs/ch/ionic_equilibrium/05.png"
+},
+{
+"id": "CH-L11-0108",
+"question": "الجدول التالي يوضح ثوابت التأين لبعض الأحماض :(A) : $1.7×10^{-3}$ (B) : $1.8×10^{-5}$ (C) : $4.4×10^{-7}$ (D) : $1.2×10^{-2}$ أي مما يُعد صحيحًا ؟ (دور ثان ٢٠٢٢)",
+"explanation": "Ka الأكبر يدل على حمض أقوى : D > A > B > C فالحمض (D) أقوى من (C) و (B)",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "(B) أضعف من (C) ، وأقوى من (A)."
+},
+{
+"k": "ب",
+"t": "(C) أضعف من (B) ، وأقوى من (D)."
+},
+{
+"k": "ج",
+"t": "(D) أقوى من (C) ، (B)."
+},
+{
+"k": "د",
+"t": "(A) أقوى من (B) ، (D)."
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0139",
+"question": "الأشكال التالية توضح ثلاثة محاليل (A ، B ، C) لحمض الهيدروفلوريك عند درجة حرارة الغرفة : (استرشادي ٢٠٢٦)ادرس الأشكال، ثم أجب :(١) أي المحاليل له أعلى قيمة pH ؟(٢) أي المحاليل به أعلى تركيز لأيونات الفلوريد السالبة ؟(٣) ما هي قيمة Ka للمحلول (B) ؟(٤) أي المحاليل تكون نسبة تفكك الحمض فيها 4.9% ؟",
+"explanation": "",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 76,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-5-f",
+"diff_reason": "ثلاث خطوات، الشكل لازم يتقري الأول ثم مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج)",
+"type": "essay",
+"answer": "(١) المحلول (C) : لأنه الأقل تركيزًا فيكون تركيز أيونات $\\ce{H3O^{+}}$ فيه أقل ما يمكن : $\\ce{[H3O^{+}]}$ = √(Ka × Ca)\n(٢) المحلول (A) : لأنه الأعلى تركيزًا، وتركيز أيونات $\\ce{F^{-}}$ يساوي تركيز أيونات $\\ce{H3O^{+}(}$ ٣) Ka = $6.7×10^{-4}$ ، لأن المحاليل الثلاثة لنفس الحمض عند نفس درجة الحرارة فلها نفس ثابت التأين.(٤) المحلول (B) : α = √(Ka / Ca) = √($6.7×10^{-4}$ / 0.28) = 0.049 أي 4.9%",
+"figure": "figs/ch/ionic_equilibrium/06.png"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}

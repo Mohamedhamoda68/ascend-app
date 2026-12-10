@@ -1,0 +1,1018 @@
+{
+"lesson": "3-8",
+"title": "حاصل الإذابة",
+"chapter": 3,
+"section": "ext",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0154",
+"question": "يتفاعل محلول كبريتيد البوتاسيوم مع محلول أسيتات الكوبلت $\\ce{(II)}$ مكونًا ملحين أحدهما شحيح الذوبان في الماء. اكتب الصيغة الكيميائية للملح الناتج الذي تكون :(١) درجة ذوبانه في الماء هي الأكبر.(٢) له قيمة Ksp",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-c",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (2) ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "(١) $\\ce{CH3COOK}$\n(٢) $\\ce{CoS}$",
+"answer_model": "(١) $\\ce{CH3COOK}$\n(٢) $\\ce{CoS}$"
+},
+{
+"id": "CH-L11-0155",
+"question": "محلولين مشبعين عند درجة حرارة 25°C من $\\ce{Ag2CO3}$ ، $\\ce{AgCl}$ وضح بالحسابات الكيميائية أي هذين المحلولين يحتوي على $\\ce{[Ag^{+}]}$ الأعلى، علمًا بأن :• حاصل إذابة ملح كلوريد الفضة يساوي $1.8×10^{-10}$• حاصل إذابة ملح كربونات الفضة يساوي $8.5×10^{-12}$",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 15,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "$\\ce{AgCl(s)}$ ⇌ $\\ce{Ag^{+}(aq)}$ + Cl⁻(aq)Ksp = $\\ce{[Ag^{+}][Cl^{-}]}$ = $\\ce{[Ag^{+}]^{2}[Ag^{+}]}$ = √Ksp = √($1.8×10^{-10}$) = $1.3×10^{-5}$ MAg₂CO₃(s) ⇌ $\\ce{2Ag^{+}(aq)}$ + CO₃²⁻(aq)Ksp = $\\ce{[Ag^{+}]^{2}}$ $\\ce{[CO3^{2-}]8.5}$ × $10^{-12}$ = (2x)² (x) = 4x³x = ∛($8.5×10^{-12}$ / 4) = $1.3×10^{-4}$ M[Ag⁺] = 2 × $1.3×10^{-4}$ = $2.6×10^{-4}$ M إذًا $\\ce{[Ag^{+}]}$ في المحلول المشبع من $\\ce{Ag2CO3}$ أكبر مما في المحلول المشبع من $\\ce{AgCl}$",
+"answer_model": "$\\ce{AgCl(s)}$ ⇌ $\\ce{Ag^{+}(aq)}$ + Cl⁻(aq)Ksp = $\\ce{[Ag^{+}][Cl^{-}]}$ = $\\ce{[Ag^{+}]^{2}[Ag^{+}]}$ = √Ksp = √($1.8×10^{-10}$) = $1.3×10^{-5}$ MAg₂CO₃(s) ⇌ $\\ce{2Ag^{+}(aq)}$ + CO₃²⁻(aq)Ksp = $\\ce{[Ag^{+}]^{2}}$ $\\ce{[CO3^{2-}]8.5}$ × $10^{-12}$ = (2x)² (x) = 4x³x = ∛($8.5×10^{-12}$ / 4) = $1.3×10^{-4}$ M[Ag⁺] = 2 × $1.3×10^{-4}$ = $2.6×10^{-4}$ M إذًا $\\ce{[Ag^{+}]}$ في المحلول المشبع من $\\ce{Ag2CO3}$ أكبر مما في المحلول المشبع من $\\ce{AgCl}$"
+},
+{
+"id": "CH-L11-0157",
+"question": "مركب قاعدي ثنائي الهيدروكسيد شحيح الذوبان في الماء ، فإذا كانت قيمة pH لهذا المركب تساوي 8 استنتج قيمة Ksp له.",
+"explanation": "",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "أسئلة مقالية",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_essay.json",
+"group": "أسئلة مقالية",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "pOH = 14 – pH = 14 – 8 = $\\ce{6[OH^{-}]}$ = $10^{-}$ᵖᴼᴴ = $1×10^{-6}$ MY(OH)₂(s) ⇌ $\\ce{Y^{2+}(aq)}$ + 2OH⁻(aq)[OH⁻] = 2x = $1×10^{-6}$ ومنه x = $5×10^{-7}$ MKsp = $\\ce{[Y^{2+}][OH^{-}]^{2}}$ = (x)(2x)² = 4x³ = 4 × ($5×10^{-7}$)³ = $5×10^{-19}$",
+"answer_model": "pOH = 14 – pH = 14 – 8 = $\\ce{6[OH^{-}]}$ = $10^{-}$ᵖᴼᴴ = $1×10^{-6}$ MY(OH)₂(s) ⇌ $\\ce{Y^{2+}(aq)}$ + 2OH⁻(aq)[OH⁻] = 2x = $1×10^{-6}$ ومنه x = $5×10^{-7}$ MKsp = $\\ce{[Y^{2+}][OH^{-}]^{2}}$ = (x)(2x)² = 4x³ = 4 × ($5×10^{-7}$)³ = $5×10^{-19}$"
+},
+{
+"id": "CH-L11-0044",
+"question": "إذا كانت درجة ذوبان ملح $\\ce{MnS}$ (at 25°C) $4.8×10^{-7}$ M تساويما حاصل إذابة هذا الملح ؟",
+"explanation": "$\\ce{MnS}$ : Ksp = s² = ($4.8×10^{-7}$)² = $2.3×10^{-13}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 44,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2.3×10^{-13}$"
+},
+{
+"k": "ب",
+"t": "$4.8×10^{-7}$"
+},
+{
+"k": "ج",
+"t": "$9.6×10^{-7}$"
+},
+{
+"k": "د",
+"t": "$6.9×10^{-14}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0045",
+"question": "ما قيمة حاصل الإذابة لملح $\\ce{Ag2SO4}$ علمًا بأن درجة ذوبانه في الماء عند درجة حرارة معينة تساوي $1.4×10^{-2}$ ؟",
+"explanation": "$\\ce{Ag2SO4}$ : Ksp = 4 s³= 4 × ($1.4×10^{-2}$)³ = $1.0976×10^{-5}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 45,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.0976×10^{-5}$"
+},
+{
+"k": "ب",
+"t": "$10.976×10^{-5}$"
+},
+{
+"k": "ج",
+"t": "$1.96×10^{-4}$"
+},
+{
+"k": "د",
+"t": "$19.6×10^{-4}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0046",
+"question": "المحلول المشبع من فوسفات الكالسيوم يكون $\\ce{[PO4^{3-}]}$ فيه $3.3×10^{-7}$ M ما قيمة Ksp لملح فوسفات الكالسيوم ؟",
+"explanation": "$\\ce{[PO4^{3-}]}$ = 2s ومنه s = $1.65×10^{-7}$ MCa₃(PO₄)₂ : Ksp = 108 s⁵ = $1.32×10^{-32}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 46,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.32×10^{-31}$"
+},
+{
+"k": "ب",
+"t": "$1.32×10^{-32}$"
+},
+{
+"k": "ج",
+"t": "$1.32×10^{-33}$"
+},
+{
+"k": "د",
+"t": "$1.32×10^{-35}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0047",
+"question": "أي مما يأتي يُعبر عن حاصل إذابة ملح فوسفات الخارصين ؟",
+"explanation": "$\\ce{Zn3(PO4)2}$ ⇌ $\\ce{3Zn^{2+}}$ + 2PO₄³⁻Ksp = $\\ce{[Zn^{2+}]^{3}}$ $\\ce{[PO4^{3-}]^{2}}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 47,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-c",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "Ksp = $\\ce{[Zn^{2+}]}$ $\\ce{[PO4^{3-}]}$"
+},
+{
+"k": "ب",
+"t": "Ksp = $\\ce{[Zn^{2+}]^{3}}$ $\\ce{[PO4^{3-}]^{2}}$"
+},
+{
+"k": "ج",
+"t": "Ksp = $\\ce{[Zn^{2+}]}$ $\\ce{[2PO4^{3-}]}$"
+},
+{
+"k": "د",
+"t": "Ksp = $\\ce{[3Zn^{2+}]^{3}}$ $\\ce{[2PO4^{3-}]^{2}}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0048",
+"question": "إذا كانت درجة ذوبان ملح يودات النحاس $\\ce{(II)}$ $\\ce{Cu(IO3)2}$ هي $3.3×10^{-3}$ M عند درجة حرارة معينة. فما قيمة Ksp له ؟",
+"explanation": "$\\ce{Cu(IO3)2}$ : Ksp = 4 s³= 4 × ($3.3×10^{-3}$)³ = $1.4×10^{-7}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 48,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.4×10^{-7}$"
+},
+{
+"k": "ب",
+"t": "$1.1×10^{-5}$"
+},
+{
+"k": "ج",
+"t": "$3.3×10^{-3}$"
+},
+{
+"k": "د",
+"t": "$5.1×10^{-1}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0049",
+"question": "درجة ذوبان ملح أكسالات الباريوم في الماء تساوي $4.8×10^{-4}$ M ما قيمة Ksp لهذا الملح ؟",
+"explanation": "$\\ce{BaC2O4}$ : Ksp = s²= ($4.8×10^{-4}$)² = $2.3×10^{-7}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 49,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2.3×10^{-7}$"
+},
+{
+"k": "ب",
+"t": "$3.9×10^{-6}$"
+},
+{
+"k": "ج",
+"t": "$2.4×10^{-4}$"
+},
+{
+"k": "د",
+"t": "$2.2×10^{-2}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0050",
+"question": "إذا كان $\\ce{[Ba^{2+}]}$ في محلول مشبع من $\\ce{BaF2}$ يساوي $3.6×10^{-3}$ M ما قيمة Ksp لهذا الملح ؟",
+"explanation": "$\\ce{[F^{-}]}$ = 2 × $3.6×10^{-3}$ = $7.2×10^{-3}$ MKsp = $\\ce{[Ba^{2+}][F^{-}]^{2}}$ = $3.6×10^{-3}$ × ($7.2×10^{-3}$)² = $1.86×10^{-7}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 50,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$12.96×10^{-6}$"
+},
+{
+"k": "ب",
+"t": "$1.86×10^{-7}$"
+},
+{
+"k": "ج",
+"t": "$12.96×10^{-7}$"
+},
+{
+"k": "د",
+"t": "$1.86×10^{-6}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0051",
+"question": "ما تركيز [X⁺] في محلول مشبع لملح (XY) إذا كانت قيمة Ksp = $1.8×10^{-10}$ ؟",
+"explanation": "XY : Ksp = s²s = √($1.8×10^{-10}$) = $13.4×10^{-6}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 51,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$13.4×10^{-6}$ M"
+},
+{
+"k": "ب",
+"t": "$13.4×10^{-3}$ M"
+},
+{
+"k": "ج",
+"t": "$26.8×10^{-7}$ M"
+},
+{
+"k": "د",
+"t": "$18×10^{-5}$ M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0052",
+"question": "ملح $\\ce{AgBrO3}$ حاصل إذابته يساوي $5.5×10^{-5}$ ما قيمة درجة إذابة هذا الملح ؟",
+"explanation": "$\\ce{AgBrO3}$ : s = √Ksp= √($5.5×10^{-5}$) = $7.4×10^{-3}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 52,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2.8×10^{-9}$ M"
+},
+{
+"k": "ب",
+"t": "$5.3×10^{-5}$ M"
+},
+{
+"k": "ج",
+"t": "$1.1×10^{-4}$ M"
+},
+{
+"k": "د",
+"t": "$7.4×10^{-3}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0053",
+"question": "حاصل إذابة $\\ce{SrF2}$ يساوي $4.3×10^{-9}$ ، وبالتالي فإن درجة إذابته ..........",
+"explanation": "$\\ce{SrF2}$ : Ksp = 4 s³s = ∛($4.3×10^{-9}$ / 4) = $1×10^{-3}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 53,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$3.2×10^{-25}$ M"
+},
+{
+"k": "ب",
+"t": "$1.8×10^{-17}$ M"
+},
+{
+"k": "ج",
+"t": "$4.3×10^{-9}$ M"
+},
+{
+"k": "د",
+"t": "$1×10^{-3}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0054",
+"question": "إذا كان حاصل إذابة A₂B₃ يساوي $1.08×10^{-23}$ فإن درجة ذوبانه تساوي ..........",
+"explanation": "A₂B₃ : Ksp = 108 s⁵s = ⁵√($1.08×10^{-23}$ / 108) = $1×10^{-5}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 54,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1×10^{-3}$ M"
+},
+{
+"k": "ب",
+"t": "$1×10^{-4}$ M"
+},
+{
+"k": "ج",
+"t": "$1×10^{-5}$ M"
+},
+{
+"k": "د",
+"t": "$1×10^{-6}$ M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0055",
+"question": "من الجدول المقابل : Ksp للمحاليل : $\\ce{ZnS}$ = $2×10^{-25}$ ، $\\ce{CuS}$ = $6×10^{-37}$ ، $\\ce{PbS}$ = $2.5×10^{-27}$ ، $\\ce{CoS}$ = $4×10^{-21}$ أي المحاليل المشبعة التالية يحتوي على أقل تركيز من أيونات $\\ce{S^{2-}}$ ؟",
+"explanation": "أقل Ksp يعطي أقل تركيز من $\\ce{S^{2-}}$ وأقل قيمة هي $\\ce{CuS}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 55,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{ZnS}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{CuS}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{PbS}$"
+},
+{
+"k": "د",
+"t": "$\\ce{CoS}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0056",
+"question": "ما تركيز أيونات $\\ce{OH^{-}}$ في المحلول المشبع من $\\ce{Mg(OH)2}$ ؟ [Ksp $\\ce{(Mg(OH)2)}$ = $5.6×10^{-12}$]",
+"explanation": "$\\ce{Mg(OH)2}$ : Ksp = 4 s³s = ∛($5.6×10^{-12}$ / 4) = $1.1×10^{-4}$ M[OH⁻] = 2 s = $2.2×10^{-4}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 56,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.1×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "$2.2×10^{-4}$ M"
+},
+{
+"k": "ج",
+"t": "$1.4×10^{-12}$ M"
+},
+{
+"k": "د",
+"t": "$2.8×10^{-6}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0057",
+"question": "إذا كان مدى ذوبانية $\\ce{Pb(OH)2}$ يساوي 0.0155 g/100 g $\\ce{H2O}$ [Pb = 207 , O = 16 , H = 1]ما تركيز أيوني هذا المركب في المحلول المشبع منه ؟",
+"explanation": "mol في 100 mL = 0.0155 / 241 = $6.43×10^{-5}$ mol[Pb²⁺] = $6.43×10^{-4}$ M[OH⁻] = 2 × $6.43×10^{-4}$ = $1.29×10^{-3}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 57,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{[Pb^{2+}]}$ : 0.155 g/L ، $\\ce{[OH^{-}]}$ : 0.155 g/L"
+},
+{
+"k": "ب",
+"t": "$\\ce{[Pb^{2+}]}$ : 0.052 g/L ، $\\ce{[OH^{-}]}$ : 0.103 g/L"
+},
+{
+"k": "ج",
+"t": "$\\ce{[Pb^{2+}]}$ : $6.43×10^{-4}$ M ، $\\ce{[OH^{-}]}$ : $1.29×10^{-3}$ M"
+},
+{
+"k": "د",
+"t": "$\\ce{[Pb^{2+}]}$ : $6.43×10^{-4}$ M ، $\\ce{[OH^{-}]}$ : $6.43×10^{-3}$ M"
+}
+],
+"answer": "ج"
+},
+{
+"id": "CH-L11-0058",
+"question": "محلول من هيدروكسيد الماغنسيوم قيمة pH له 10.45 ، فتكون قيمة حاصل إذابته ..........",
+"explanation": "$\\ce{[H^{+}]}$ = $10^{-10}$·⁴⁵ = $3.548×10^{-11}$ M[OH⁻] = $2.82×10^{-4}$ M[Mg²⁺] = $1.41×10^{-4}$ MKsp = $1.41×10^{-4}$ × ($2.82×10^{-4}$)² = $1.12×10^{-11}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 58,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$2.24×10^{-4}$"
+},
+{
+"k": "ب",
+"t": "$1.12×10^{-11}$"
+},
+{
+"k": "ج",
+"t": "$3.36×10^{-11}$"
+},
+{
+"k": "د",
+"t": "$5.6×10^{-12}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0059",
+"question": "أُضيف 25 mL من محلول $\\ce{AgNO3}$ تركيزه 0.15 M إلى 15 mL من محلول $\\ce{NaCl}$ تركيزه 0.2 M [Ksp $\\ce{(AgCl)}$ = $1.8×10^{-10}$]أي مما يلي يعد صحيحًا ؟",
+"explanation": "mol $\\ce{Ag^{+}}$ = 0.025 × 0.15 = $3.75×10^{-3}$ ومنه $\\ce{[Ag^{+}]}$ = 0.094 Mmol $\\ce{Cl^{-}}$ = 0.015 × 0.2 = $3×10^{-3}$ ومنه $\\ce{[Cl^{-}]}$ = 0.075 M الحاصل = $7×10^{-3}$ وهو أكبر من Ksp فيتكون راسب.",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 59,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "يتكون راسب، لأن $\\ce{[Ag^{+}]}$ $\\ce{[Cl^{-}]}$ > Ksp"
+},
+{
+"k": "ب",
+"t": "لا يتكون راسب، لأن $\\ce{[Ag^{+}]}$ $\\ce{[Cl^{-}]}$ < Ksp"
+},
+{
+"k": "ج",
+"t": "يتكون راسب، لأن $\\ce{[Ag^{+}]}$ $\\ce{[Cl^{-}]}$ < Ksp"
+},
+{
+"k": "د",
+"t": "لا يتكون راسب، لأن $\\ce{[Ag^{+}]}$ $\\ce{[Cl^{-}]}$ > Ksp"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0060",
+"question": "عند تبخير 200 mL من محلول مشبع من ملح $\\ce{SrCrO4}$ أمكن الحصول على $1.2×10^{-3}$ mol من الملح الجاف. ما درجة إذابة هذا الملح ؟",
+"explanation": "S = mol / V = $1.2×10^{-3}$ / 0.2 = $6×10^{-3}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 60,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.4×10^{-6}$ M"
+},
+{
+"k": "ب",
+"t": "$3.6×10^{-5}$ M"
+},
+{
+"k": "ج",
+"t": "$2.4×10^{-4}$ M"
+},
+{
+"k": "د",
+"t": "$6×10^{-3}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0061",
+"question": "ما أقل $\\ce{[CO3^{2-}]}$ يلزم إضافته إلى محلول $\\ce{AgNO3}$ تركيزه $1.3×10^{-4}$ M ليتكون راسب ؟ [Ksp $\\ce{(Ag2CO3)}$ = $8.5×10^{-12}$]",
+"explanation": "Ksp = $\\ce{[Ag^{+}]^{2}}$ $\\ce{[CO3^{2-}][CO3^{2-}]}$ = $8.5×10^{-12}$ / ($1.3×10^{-4}$)² = $5×10^{-4}$ M",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 61,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "easy",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-h",
+"diff_reason": "خطوة واحدة، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$5×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "$6.5×10^{-10}$ M"
+},
+{
+"k": "ج",
+"t": "$5×10^{-10}$ M"
+},
+{
+"k": "د",
+"t": "$6.5×10^{-4}$ M"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0062",
+"question": "من الجدول المقابل : Ksp للملح $\\ce{AgBr}$ = $5.4×10^{-13}$ ، $\\ce{Bi2S3}$ = $2×10^{-78}$ ، $\\ce{CuS}$ = $6×10^{-37}$ أي مما يلي يُعبر عن الترتيب الصحيح لذوبانية الأملاح في الماء (at 25°C) ؟",
+"explanation": "$\\ce{S(CuS)}$ = √($6×10^{-37}$) = 7.7 × $\\ce{10^{-19}S(Bi2S3)}$ = 1.13 × $\\ce{10^{-16}S(AgBr)}$ = $7.3×10^{-7}$",
+"source": {
+"category": "بنك أسئلة الدرس",
+"group": "بنك الدرس",
+"parts": [
+{
+"category": "بنك أسئلة الدرس",
+"year": null,
+"label": "بنك أسئلة الدرس",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium.json",
+"group": "بنك الدرس",
+"position": 62,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$\\ce{CuS}$ < $\\ce{Bi2S3}$ < $\\ce{AgBr}$"
+},
+{
+"k": "ب",
+"t": "$\\ce{AgBr}$ < $\\ce{CuS}$ < $\\ce{Bi2S3}$"
+},
+{
+"k": "ج",
+"t": "$\\ce{Bi2S3}$ < $\\ce{CuS}$ < $\\ce{AgBr}$"
+},
+{
+"k": "د",
+"t": "$\\ce{AgBr}$ < $\\ce{Bi2S3}$ < $\\ce{CuS}$"
+}
+],
+"answer": "أ"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}

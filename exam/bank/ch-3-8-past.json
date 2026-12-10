@@ -1,0 +1,954 @@
+{
+"lesson": "3-8",
+"title": "حاصل الإذابة",
+"chapter": 3,
+"section": "past",
+"subject": "chem",
+"questions": [
+{
+"id": "CH-L11-0065",
+"question": "أنبوبتي اختبار (A) و (B) كل منهما يحتوي على محلول مشبع من كربونات الكالسيوم : $\\ce{CaCO3(s)}$ ⇌ $\\ce{Ca^{2+}(aq)}$ + $\\ce{CO3^{2-}(aq)}$",
+"explanation": "$\\ce{HCl}$ يستهلك $\\ce{CO3^{2-}}$ فيذوب المزيد من الراسب في (A).CaCl₂ يزيد $\\ce{Ca^{2+}}$ (أيون مشترك) فيزداد الراسب في (B).",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 2,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-h",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "تزداد كمية الراسب تدريجيًا في (A) ، وتقل تدريجيًا في (B)."
+},
+{
+"k": "ب",
+"t": "تقل كمية الراسب تدريجيًا في (A) ، وتزداد تدريجيًا في (B)."
+},
+{
+"k": "ج",
+"t": "تزداد كمية الراسب تدريجيًا في الأنبوبتين."
+},
+{
+"k": "د",
+"t": "تقل كمية الراسب تدريجيًا في الأنبوبتين."
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0067",
+"question": "تم تبريد محلول مشبع من كبريتيد الخارصين $\\ce{(ZnS)}$ حجمه 5 L من درجة حرارة 60°C إلى 25°C فترسبت كتلة قدرها $1.53×10^{-5}$ g من الملح. إذا علمت أن حاصل الإذابة Ksp للملح عند 25°C يساوي $1×10^{-21}$ $\\ce{[ZnS}$ = 97 g/mol]أي مما يلي يُعبر عن قيمة حاصل الإذابة (Ksp) للملح $\\ce{ZnS}$ عند 60°C ؟ (استرشادي ٢٠٢٦)",
+"explanation": "s عند 25°C = √($10^{-21}$) = $3.16×10^{-11}$ M الراسب = $1.53×10^{-5}$ / 97 / 5 = $3.16×10^{-8}$ Ms عند 60°C ≈ $3.16×10^{-8}$ MKsp = s² = $1×10^{-15}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 4,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1×10^{-15}$"
+},
+{
+"k": "ب",
+"t": "$1×10^{-21}$"
+},
+{
+"k": "ج",
+"t": "$3.16×10^{-8}$"
+},
+{
+"k": "د",
+"t": "$3.16×10^{-11}$"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0070",
+"question": "من الشكل الذي أمامك وجد أن كل 50 mL من المحلول تحتوي على $2×10^{-4}$ mol من المذاب. أي مما يلي يُعبر عن قيمة Ksp لملح $\\ce{Mg(OH)2}$ ؟ (استرشادي ٢٠٢٦)",
+"explanation": "S = $2×10^{-4}$ / 0.05 = $4×10^{-3}$ MMg(OH)₂ : Ksp = 4 s³ = $2.56×10^{-7}$ ≈ $2.5×10^{-7}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 7,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، الشكل لازم يتقري الأول",
+"options": [
+{
+"k": "أ",
+"t": "$4×10^{-6}$"
+},
+{
+"k": "ب",
+"t": "$2.5×10^{-7}$"
+},
+{
+"k": "ج",
+"t": "$1.6×10^{-8}$"
+},
+{
+"k": "د",
+"t": "$8×10^{-5}$"
+}
+],
+"answer": "ب",
+"figure": "figs/ch/ionic_equilibrium/04.png"
+},
+{
+"id": "CH-L11-0077",
+"question": "أربعة محاليل مشبعة لأملاح شحيحة الذوبان عند 25°C :(1) $\\ce{AgCl}$ ، Ksp = $1.0×10^{-10}$ ، (2) $\\ce{PbI2}$ ، Ksp = $4.0×10^{-12}$(3) $\\ce{AgBr}$ ، Ksp = $1.0×10^{-8}$ ، (4) $\\ce{BiI3}$ ، Ksp = $2.7×10^{-15}$ أي مما يلي يُعبر عن ترتيب هذه المحاليل حسب قدرتها على التوصيل الكهربي ؟ (استرشادي ٢٠٢٦)",
+"explanation": "$\\ce{PbI2}$ : s = $10^{-4}$ ومجموع الأيونات 3 × $\\ce{10^{-4}AgBr}$ : s = $10^{-4}$ ومجموع الأيونات 2 × $\\ce{10^{-4}BiI3}$ : s = $10^{-4}$ ومجموع الأيونات 4 × $\\ce{10^{-4}AgCl}$ : s = $10^{-5}$ ومجموع الأيونات $2×10^{-5}$ التوصيل يزداد بزيادة تركيز الأيونات : 4 > 2 > 3 > 1",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 14,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (4)",
+"options": [
+{
+"k": "أ",
+"t": "4 > 3 > 2 > 1"
+},
+{
+"k": "ب",
+"t": "4 > 2 > 3 > 1"
+},
+{
+"k": "ج",
+"t": "3 > 1 > 2 > 4"
+},
+{
+"k": "د",
+"t": "1 > 3 > 2 > 4"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0080",
+"question": "إذا علمت أن حاصل الإذابة للملح كلوريد الرصاص $\\ce{(II)}$ شحيح الذوبان في الماء (Ksp = $1.2×10^{-5}$) عند درجة حرارة 25°C $\\ce{[PbCl2}$ = 278 g/mol]أي مما يلي يُعبر عن حجم المحلول المشبع الذي يحتوي على 0.1 g من الملح عند نفس درجة الحرارة ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Ksp = 4 s³ ومنه s = ∛($1.2×10^{-5}$ / 4) = 0.0144 M الذوبانية = 0.0144 × 278 = 4 g/L الحجم = 0.1 / 4 = 0.025 L = 25 mL",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 17,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "25 mL"
+},
+{
+"k": "ب",
+"t": "50 mL"
+},
+{
+"k": "ج",
+"t": "100 mL"
+},
+{
+"k": "د",
+"t": "150 mL"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0085",
+"question": "إذا كانت ذوبانية كربونات الماغنسيوم $\\ce{MgCO3}$ في الماء عند درجة حرارة 25°C تساوي [$4.4×10^{-5}$ mol/100 mL $\\ce{H2O]}$ فإن قيمة حاصل الإذابة (Ksp) لهذا الملح تساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "S = $4.4×10^{-5}$ mol / 0.1 L = $4.4×10^{-4}$ MKsp = s² = $1.9×10^{-7}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 22,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$4.16×10^{-11}$"
+},
+{
+"k": "ب",
+"t": "$1.9×10^{-7}$"
+},
+{
+"k": "ج",
+"t": "$19.36×10^{-10}$"
+},
+{
+"k": "د",
+"t": "$6.44×10^{-4}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0088",
+"question": "محلول مشبع لملح (A) شحيح الذوبان في الماء تركيزه $1×10^{-4}$ mol/L ، إذا علمت أن حاصل الإذابة لهذا الملح يساوي $1.08×10^{-18}$ أي مما يلي يُعبر عن الصيغة الكيميائية للملح (A) ؟ (استرشادي ٢٠٢٦)",
+"explanation": "Ksp = 108 s⁵ لملح X₂Y₃108 × ($10^{-4}$)⁵ = $1.08×10^{-18}$",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 25,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "X₂Y₃"
+},
+{
+"k": "ب",
+"t": "XY₃"
+},
+{
+"k": "ج",
+"t": "X₂Y"
+},
+{
+"k": "د",
+"t": "XY₂"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0090",
+"question": "إذا كانت قيمة Ksp لملح $\\ce{AgCl}$ تساوي $1.6×10^{-10}$ فإن تركيز الأيونات المذابة في محلوله المشبع يساوي .............. (استرشادي ٢٠٢٦)",
+"explanation": "s = √($1.6×10^{-10}$) = $1.26×10^{-5}$ M مجموع الأيونات = 2 × $1.26×10^{-5}$ = $2.53×10^{-5}$ M",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 27,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$1.26×10^{-5}$ M"
+},
+{
+"k": "ب",
+"t": "$2.53×10^{-5}$ M"
+},
+{
+"k": "ج",
+"t": "$6.32×10^{-6}$ M"
+},
+{
+"k": "د",
+"t": "$1.6×10^{-10}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0094",
+"question": "إذا كانت قيمة Ksp لملح $\\ce{AgCl}$ تساوي $1.6×10^{-10}$ ، فإن كتلة الملح المذابة في 50 mL من الماء تساوي .............. $\\ce{[AgCl}$ = 143.5 g/mol] (استرشادي ٢٠٢٦)",
+"explanation": "s = √($1.6×10^{-10}$) = $1.26×10^{-5}$ M الكتلة = $1.26×10^{-5}$ × 143.5 × 0.05 = $0.905×10^{-4}$ g",
+"source": {
+"category": "استرشادي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "استرشادي",
+"year": 2026,
+"label": "استرشادي ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 31,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1.6×10^{-10}$ g"
+},
+{
+"k": "ب",
+"t": "$0.905×10^{-4}$ g"
+},
+{
+"k": "ج",
+"t": "$1.26×10^{-5}$ g"
+},
+{
+"k": "د",
+"t": "$1.81×10^{-4}$ g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0098",
+"question": "إذا كان (Ksp = $8.75×10^{-11}$) للملح X₂Y عند درجة حرارة 25°C [X₂Y = 248 g/mol]فأي مما يلي يمثل كتلة الملح الذائبة في 100 mL من محلوله المشبع عند نفس درجة الحرارة ؟ (دور أول ٢٠٢٥)",
+"explanation": "X₂Y : Ksp = 4 s³s = ∛($8.75×10^{-11}$ / 4) = $2.8×10^{-4}$ M الكتلة = $2.8×10^{-4}$ × 248 × 0.1 = 0.007 g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 35,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.003 g"
+},
+{
+"k": "ب",
+"t": "0.007 g"
+},
+{
+"k": "ج",
+"t": "0.005 g"
+},
+{
+"k": "د",
+"t": "0.009 g"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0102",
+"question": "محلول مشبع من المادة X(OH)₂ قيمة pOH له تساوي 4 ، فإن حاصل الإذابة له يساوي .............. (دور ثان ٢٠٢٤)",
+"explanation": "pOH = 4 ومنه $\\ce{[OH^{-}]}$ = $10^{-4}$ Ms = $5×10^{-5}$ MKsp = 4 s³ = $5×10^{-13}$",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2024,
+"label": "دور ثان ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 39,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$5×10^{-5}$"
+},
+{
+"k": "ب",
+"t": "$5×10^{-13}$"
+},
+{
+"k": "ج",
+"t": "$1×10^{-4}$"
+},
+{
+"k": "د",
+"t": "$4×10^{-12}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0128",
+"question": "إذا علمت أن درجة الذوبانية لكرومات الفضة $\\ce{(Ag2CrO4)}$ تساوي $6.62×10^{-5}$ M ، فإن حاصل الإذابة له يساوي .......... (دور أول ٢٠٢١)",
+"explanation": "$\\ce{Ag2CrO4}$ : Ksp = 4 s³= 4 × ($6.62×10^{-5}$)³ = $1.16×10^{-12}$",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2021,
+"label": "دور أول ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 65,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$0.58×10^{-12}$"
+},
+{
+"k": "ب",
+"t": "$1.16×10^{-12}$"
+},
+{
+"k": "ج",
+"t": "$2.32×10^{-12}$"
+},
+{
+"k": "د",
+"t": "$3.48×10^{-12}$"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0129",
+"question": "إذا علمت أن حاصل الإذابة لهيدروكسيد الرصاص $\\ce{Pb(OH)2}$ هو $2.5×10^{-6}$ ، فإن درجة الإذابة له تساوي .......... (دور ثان ٢٠٢٢)",
+"explanation": "$\\ce{Pb(OH)2}$ : Ksp = 4 s³s = ∛($2.5×10^{-6}$ / 4) = $8.54×10^{-3}$ M",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2022,
+"label": "دور ثان ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 66,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "0.27 M"
+},
+{
+"k": "ب",
+"t": "0.0135 M"
+},
+{
+"k": "ج",
+"t": "$4.27×10^{-3}$ M"
+},
+{
+"k": "د",
+"t": "$8.54×10^{-3}$ M"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0130",
+"question": "إذا كان حاصل الإذابة للملح XY₂ يساوي $1.6×10^{-10}$ ، فإن تركيز $\\ce{[Y^{-}]}$ يساوي .......... (دور أول ٢٠٢٢)",
+"explanation": "XY₂ : Ksp = 4 s³s = ∛($1.6×10^{-10}$ / 4) = $3.42×10^{-4}$ M[Y⁻] = 2 s = $6.84×10^{-4}$ M",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2022,
+"label": "دور أول ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 67,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "خطوتان، تطبيق مباشر على المفهوم",
+"options": [
+{
+"k": "أ",
+"t": "$3.41×10^{-4}$ M"
+},
+{
+"k": "ب",
+"t": "$6.84×10^{-4}$ M"
+},
+{
+"k": "ج",
+"t": "$2.36×10^{-5}$ M"
+},
+{
+"k": "د",
+"t": "$2.14×10^{-5}$ M"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0131",
+"question": "إذا علمت أن Ksp للملح XY₂ هو $1.6×10^{-10}$ فإن عدد مولات الملح اللازم إذابتها في الماء لعمل محلول مشبع حجمه 2 L عند 25°C تساوي .......... (دور ثان ٢٠٢٣)",
+"explanation": "s = $3.42×10^{-4}$ Mmol = $3.42×10^{-4}$ × 2 = $6.84×10^{-4}$ mol",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2023,
+"label": "دور ثان ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 68,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$5.2×10^{-5}$ mol"
+},
+{
+"k": "ب",
+"t": "$6.84×10^{-4}$ mol"
+},
+{
+"k": "ج",
+"t": "$2.5×10^{-5}$ mol"
+},
+{
+"k": "د",
+"t": "$3.42×10^{-4}$ mol"
+}
+],
+"answer": "ب"
+},
+{
+"id": "CH-L11-0132",
+"question": "إذا علمت أن حاصل الإذابة لكبريتيد الخارصين Ksp = $1×10^{-21}$ والكتلة المولية له 97 g/mol عند درجة حرارة 25°C فإن كتلة كبريتيد الخارصين التي تذوب في 100 g من الماء النقي هي .......... (دور أول ٢٠٢٣)",
+"explanation": "s = √($10^{-21}$) = $3.16×10^{-11}$ M كتلة الذائب في 0.1 L = $3.16×10^{-11}$ × 0.1 × 97 = $3.07×10^{-10}$ g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2023,
+"label": "دور أول ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 69,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-f",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$6.034×10^{-10}$ g"
+},
+{
+"k": "ب",
+"t": "$31.6×10^{-12}$ g"
+},
+{
+"k": "ج",
+"t": "$2×10^{-21}$ g"
+},
+{
+"k": "د",
+"t": "$3.067×10^{-10}$ g"
+}
+],
+"answer": "د"
+},
+{
+"id": "CH-L11-0133",
+"question": "إذا علمت أن حاصل الإذابة للملح كلوريد الفضة في محلول مشبع حجمه 0.1 L عند درجة حرارة معينة يساوي $2.56×10^{-6}$ ، فإن كتلة كلوريد الفضة الذائبة في المحلول تساوي .......... [Ag = 108 , Cl = 35.5] (دور ثان ٢٠٢١)",
+"explanation": "s = √($2.56×10^{-6}$) = $1.6×10^{-3}$ M الكتلة = $1.6×10^{-3}$ × 143.5 × 0.1 = 0.023 g",
+"source": {
+"category": "دور ثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور ثاني",
+"year": 2021,
+"label": "دور ثان ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 70,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "0.023 g"
+},
+{
+"k": "ب",
+"t": "0.0115 g"
+},
+{
+"k": "ج",
+"t": "$2.3×10^{-6}$ g"
+},
+{
+"k": "د",
+"t": "$1.15×10^{-6}$ g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0134",
+"question": "محلول حجمه 5 L من كبريتيد الخارصين $\\ce{ZnS}$ شحيح الذوبان في الماء ، وحاصل الإذابة له عند 60°C يساوي $1×10^{-15}$ ، وعند تبريده إلى 25°C أصبح حاصل الإذابة له يساوي $1×10^{-21}$ [علمًا بأن : $\\ce{ZnS}$ = 97 g/mol]فإن كتلة كبريتيد الخارصين المترسبة تساوي .......... (دور أول ٢٠٢٤)",
+"explanation": "s عند 60°C = √($10^{-15}$) = $3.16×10^{-8}$ Ms عند 25°C = $3.16×10^{-11}$ M (مهملة)الكتلة المترسبة = $3.16×10^{-8}$ × 5 × 97 = $1.53×10^{-5}$ g",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2024,
+"label": "دور أول ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 71,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "medium",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-h",
+"diff_reason": "خطوتان، حساب كمى بالأرقام",
+"options": [
+{
+"k": "أ",
+"t": "$1.53×10^{-5}$ g"
+},
+{
+"k": "ب",
+"t": "$3.16×10^{-11}$ g"
+},
+{
+"k": "ج",
+"t": "$1.53×10^{-8}$ g"
+},
+{
+"k": "د",
+"t": "$3.16×10^{-8}$ g"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0137",
+"question": "ثلاثة حجوم متساوية من محاليل مشبعة لأملاح شحيحة الذوبان في الماء عند 25°C\n(1) $\\ce{AgCl}$ ، Ksp = $1.0×10^{-10}$(2) $\\ce{PbI2}$ ، Ksp = $4.0×10^{-12}$(3) $\\ce{Ag2SO4}$ ، Ksp = $1.0976×10^{-5}$ أيٌّ مما يلي يعبر عن ترتيب هذه المحاليل حسب قدرتها على التوصيل الكهربي؟ (دور أول ٢٦)",
+"explanation": "$\\ce{AgCl}$ : s = √($10^{-10}$) = $1×10^{-5}$ M ، $\\ce{PbI2}$ : s = ∛($4×10^{-12}$ / 4) = $1×10^{-4}$ MAg₂SO₄ : s = ∛($1.0976×10^{-5}$ / 4) = $1.4×10^{-2}$ M كلما زاد تركيز الأيونات زاد التوصيل: 3 > 2 > 1",
+"source": {
+"category": "دور أول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "دور أول",
+"year": 2026,
+"label": "دور أول ٢٦",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 74,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-g",
+"diff_reason": "ثلاث خطوات، السؤال متعدد الأجزاء (3)",
+"options": [
+{
+"k": "أ",
+"t": "3 > 2 > 1"
+},
+{
+"k": "ب",
+"t": "3 > 1 > 2"
+},
+{
+"k": "ج",
+"t": "1 > 2 > 3"
+},
+{
+"k": "د",
+"t": "2 > 1 > 3"
+}
+],
+"answer": "أ"
+},
+{
+"id": "CH-L11-0140",
+"question": "مركب قاعدي ثنائي الهيدروكسيد شحيح الذوبان في الماء، فإذا كانت قيمة pH لهذا المركب تساوي 8 استنتج قيمة Ksp له. (تجريبي / مارس ٢٠٢٣)",
+"explanation": "",
+"source": {
+"category": "تجريبي",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي",
+"year": 2023,
+"label": "تجريبي / مارس ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
+]
+},
+"archive": {
+"lesson": "الاتزان الأيوني",
+"file": "./questions/chem/ionic_equilibrium_past.json",
+"group": "أسئلة السنين السابقة",
+"position": 77,
+"lesson_url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+},
+"mapping_rule": "1:1",
+"diff": "hard",
+"diff_source": "idea_review",
+"idea_id": "ch-3-8-e",
+"diff_reason": "ثلاث خطوات، مسار السؤال فيه أكتر من خطوة (مخطط/مقارنة/استنتاج) ثم إجابة مقالية مفتوحة",
+"type": "essay",
+"answer": "pOH = 14 − 8 = 6 ، $\\ce{[OH^{-}]}$ = $10^{-6}$ MX(OH)₂ ⇌ X²⁺ + $\\ce{2OH^{-}}$ ، [X²⁺] = ½$\\ce{[OH^{-}]}$ = $5×10^{-7}$ MKsp = [X²⁺][OH⁻]² = $5×10^{-7}$ × ($10^{-6}$)² = $5×10^{-19}$"
+}
+],
+"url": "https://thanawiya-archive.com/solve/chem/chemical-equilibrium/ionic-equilibrium/"
+}
