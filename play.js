@@ -95,6 +95,16 @@ function pick(sid,ui,sec){
     return x.sec!=='f'&&String(x.ui)===String(ui);
   });
 }
+/* باب أسئلته قليلة: نكمّل من باقي أسئلة المادة عشان كل باب يبقى فيه لعبة وكروت */
+var noPool=false; /* جوّه لعبة/كروت الدرس مفيش سحب من برّه الدرس */
+function poolFor(sid,g){
+  var own=pick(sid,g);
+  if(own.length>=3||noPool)return{list:own,own:own.length,pooled:0};
+  var seen={}; own.forEach(function(x){seen[qKey(x)]=1});
+  var rest=shuf(qbank(sid).filter(function(x){return !seen[qKey(x)]}));
+  var add=rest.slice(0,Math.max(3-own.length,0));
+  return{list:own.concat(add),own:own.length,pooled:add.length};
+}
 function lessonQs(sid,sec,ui,li){
   return qbank(sid).filter(function(x){return x.sec===sec&&String(x.ui)===String(ui)&&String(x.li)===String(li)});
 }
@@ -131,11 +141,13 @@ function screen(){
     items.forEach(function(x){var g=x.sec==='f'?'f':String(x.ui);(groups[g]=groups[g]||[]).push(x)});
     var cards='';
     Object.keys(groups).forEach(function(g){
-      var list=groups[g]; if(list.length<3)return;
+      var list=groups[g]; if(!list.length)return;
+      var pf=poolFor(s.id,g);
       chap++; tot+=list.length;
       var k=s.id+'|'+g, b=best(k);
+      var qline=pf.pooled?('<b>'+list.length+'</b> سؤال في الباب + <b>'+pf.pooled+'</b> من باقي المادة'):(list.length+' سؤال');
       cards+='<div class="pl-chap">'+
-        '<div class="pl-ct"><b>'+esc(unitTitle(s,g))+'</b><span>'+list.length+' سؤال'+(b?' • أفضل نتيجة '+b+'%':'')+'</span></div>'+
+        '<div class="pl-ct"><b>'+esc(unitTitle(s,g))+'</b><span>'+qline+(b?' • أفضل نتيجة '+b+'%':'')+'</span></div>'+
         '<div class="pl-ca">'+
           '<button class="pl-b g" onclick="PLAY.game(\''+s.id+'\',\''+g+'\')"><span class="pl-bi">▶</span> العب</button>'+
           '<button class="pl-b c" onclick="PLAY.cards(\''+s.id+'\',\''+g+'\')"><span class="pl-bi">▤</span> كروت</button>'+
@@ -165,7 +177,7 @@ var T=null,ST=null;
 /* ---------- اللعبة ---------- */
 function game(sid,g){
   var s=subs().filter(function(x){return x.id===sid})[0]||{name:sid};
-  var all=pick(sid,g); if(all.length<3){alert('الأسئلة مش كفاية في الباب ده');return}
+  var all=poolFor(sid,g).list; if(all.length<3){alert('الأسئلة مش كفاية في الباب ده');return}
   var list=shuf(all).slice(0,10);
   var key=sid+'|'+g, i=0, score=0, hearts=3, lock=false;
   function head(){return '<div class="pl-top"><button class="pl-x" onclick="PLAY.close()" aria-label="إغلاق">✕</button>'+
@@ -221,7 +233,7 @@ function game(sid,g){
 /* ---------- الكروت ---------- */
 function cards(sid,g){
   var s=subs().filter(function(x){return x.id===sid})[0]||{name:sid};
-  var list=shuf(pick(sid,g)); if(!list.length){alert('مفيش أسئلة للباب ده');return}
+  var list=shuf(poolFor(sid,g).list); if(!list.length){alert('مفيش أسئلة للباب ده');return}
   var i=0,flip=false;
   function draw(){
     var x=list[i];
@@ -253,7 +265,7 @@ function skin(){
   if(!onLesson||!main){if(bar)bar.remove();return}
   if(bar)return;
   var n=lessonQs(ST.s,ST.sec,ST.i,ST.l).length;
-  if(n<3){
+  if(n<1){
     try{
       if(window.AD_CONTENT_READY&&!window.AD_CONTENT_READY()&&window.AD_LOAD_CONTENT){
         window.AD_LOAD_CONTENT().then(function(){setTimeout(function(){try{skin()}catch(e){}},200)});
@@ -262,8 +274,8 @@ function skin(){
     return;
   }
   var d=document.createElement('div'); d.id='plLessonBar'; d.className='pl-lbar';
-  d.innerHTML='<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>'+
-              '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس</button>';
+  d.innerHTML=(n>=3?'<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>':'')+
+              '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس ('+n+')</button>';
   var hero=main.querySelector('.v2hero')||main.querySelector('.u3hdr');
   if(hero&&hero.parentNode) hero.parentNode.insertBefore(d,hero.nextSibling);
   else main.insertBefore(d,main.firstChild);
@@ -275,15 +287,15 @@ function gameL(){
   var g=(ST.sec==='f')?'f':String(ST.i);
   // لعبة على أسئلة الدرس بس
   var saved=pick;
-  pick=function(){return lessonQs(ST.s,ST.sec,ST.i,ST.l)};
-  try{game(ST.s,g)}finally{pick=saved}
+  pick=function(){return lessonQs(ST.s,ST.sec,ST.i,ST.l)};noPool=true;
+  try{game(ST.s,g)}finally{pick=saved;noPool=false}
 }
 function cardsL(){
   var ST=AD().state(); var list=lessonQs(ST.s,ST.sec,ST.i,ST.l); if(!list.length)return;
   var s=subs().filter(function(x){return x.id===ST.s})[0]||{name:ST.s};
   var g=(st.sec==='f')?'f':String(st.i);
-  var saved=pick; pick=function(){return lessonQs(st.s,st.sec,st.i,st.l)};
-  try{cards(st.s,g)}finally{pick=saved}
+  var saved=pick; pick=function(){return lessonQs(st.s,st.sec,st.i,st.l)};noPool=true;
+  try{cards(st.s,g)}finally{pick=saved;noPool=false}
 }
 
 window.PLAY={screen:screen,game:game,cards:cards,close:close,skin:skin,gameL:gameL,cardsL:cardsL,_ans:null,_next:null,_flip:null,_prev:null,_nextc:null};
