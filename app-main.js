@@ -1,4 +1,4 @@
-(function(){var S=[["PH","b_phch.js"],["EN","b_en.js"],["BI","b_bi.js?v=5"],["AR","b_ar.js?v=37"],["GEO","b_geo.js?v=3"]];var A=["new_extra.js?v=3","ar_why.js","q_why.js","b_tools.js?v=2","b_rich.js","b_lib.js","ph_old_explain.js?v=4-3","ch_old_explain.js?v=3-3"];function one(src,del){return new Promise(function(res){if(del){try{delete window["SUBJ_"+del]}catch(e){}}var s=document.createElement("script");s.src=src;s.async=false;s.onload=function(){res()};s.onerror=function(){res()};(document.body||document.documentElement).appendChild(s)})}function run(i,j){if(i<S.length){one(S[i][1],S[i][0]).then(function(){run(i+1,0)});return}if(j<A.length){one(A[j]).then(function(){run(i,j+1)});return}try{if(typeof R==="function")R()}catch(e){}}function start(){var go=function(){run(0,0)};if(window.ASCEND&&window.ASCEND.ready)window.ASCEND.ready(go);else setTimeout(go,2000)}if(document.readyState==="complete")setTimeout(start,200);else window.addEventListener("load",function(){setTimeout(start,200)});})();
+(function(){var S=[["PH","b_phch.js"],["EN","b_en.js"],["BI","b_bi.js?v=1f979af5"],["AR","b_ar.js?v=215f11a7"],["GEO","b_geo.js?v=1d9a1589"]];var A=["new_extra.js?v=c52ed6f8","ar_why.js","q_why.js","b_tools.js?v=5fa0e1b4","b_rich.js","b_lib.js","ph_old_explain.js?v=7154f1c1","ch_old_explain.js?v=b3b63976"];function one(src,del){return new Promise(function(res){if(del){try{delete window["SUBJ_"+del]}catch(e){}}var s=document.createElement("script");s.src=src;s.async=false;s.onload=function(){res()};s.onerror=function(){res()};(document.body||document.documentElement).appendChild(s)})}function run(i,j){if(i<S.length){one(S[i][1],S[i][0]).then(function(){run(i+1,0)});return}if(j<A.length){one(A[j]).then(function(){run(i,j+1)});return}try{if(typeof R==="function")R()}catch(e){}}function start(){var go=function(){run(0,0)};if(window.ASCEND&&window.ASCEND.ready)window.ASCEND.ready(go);else setTimeout(go,2000)}if(document.readyState==="complete")setTimeout(start,200);else window.addEventListener("load",function(){setTimeout(start,200)});})();
 ;
 // ASCEND 2027 core: safe storage, settings, migration, dialogs, toast, helpers.
 (function(){
@@ -349,7 +349,7 @@ const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SU
    الملفات دي بتتأخر عن الإقلاع عشان الحجم، وبعض الدروس بتوصل من غير qb/q.
    هنا بنحمّلها مرة واحدة عند الحاجة وبنعيد بناء ALL عليها. */
 (function(){
-  var FILES={ph:'b_phch.js?v=2',en:'b_en.js',bi:'b_bi.js?v=5',ar:'b_ar.js?v=37'};
+  var FILES={ph:'b_phch.js?v=b5f3f81b',en:'b_en.js',bi:'b_bi.js?v=1f979af5',ar:'b_ar.js?v=215f11a7'};
   var GLB={ph:'SUBJ_PH',en:'SUBJ_EN',bi:'SUBJ_BI',ar:'SUBJ_AR'};
   function full(id){var s=window[GLB[id]];if(!s||!s.units)return false;
     for(var i=0;i<s.units.length;i++){var ls=s.units[i].lessons||[];for(var j=0;j<ls.length;j++){var L=ls[j];if(L&&((L.qb&&L.qb.length)||(L.q&&L.q.length)))return true}}
