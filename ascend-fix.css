@@ -100,5 +100,20 @@ img, video { height: auto; }
 #main table { display: block; overflow-x: auto; }
 
 /* ===== الشريط السفلي ما يغطّيش آخر زرار في الصفحة ===== */
-html body.v2navon #main, html body.v2tool #main{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
-html body.v2navon .v2wrap, html body.v2tool .v2wrap{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
+html body.v2navon #main, html body.v2tool #main{padding-bottom:calc(186px + env(safe-area-inset-bottom,0px))!important}
+html body.v2navon .v2wrap, html body.v2tool .v2wrap{padding-bottom:calc(186px + env(safe-area-inset-bottom,0px))!important}
+
+/* شرائح المواد في سطر واحد بيتسكرول بدل ما تنزل سطرين */
+html body .chips{display:flex;flex-wrap:nowrap!important;overflow-x:auto;gap:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+html body .chips::-webkit-scrollbar{display:none}
+html body .chips>*{flex:0 0 auto;white-space:nowrap}
+
+/* كارت فيديو بصورة مصغرة بدل المستطيل الأسود */
+html body .ytc{display:flex;gap:12px;align-items:center;width:100%;text-align:start;background:#fff;border:1px solid rgba(15,23,42,.10);border-radius:16px;padding:10px;margin-top:10px;cursor:pointer;box-shadow:0 1px 2px rgba(15,23,42,.06);font:inherit;color:inherit}
+html body .ytth{position:relative;flex:0 0 132px;width:132px;aspect-ratio:16/9;border-radius:11px;overflow:hidden;background:#111827}
+html body .ytth img{width:100%;height:100%;object-fit:cover;display:block}
+html body .ytpl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+html body .yttx{display:flex;flex-direction:column;gap:4px;min-width:0}
+html body .yttx b{font-size:14px;line-height:1.45;font-weight:800}
+html body .ytmu{font-size:12px;opacity:.7}
+html body .ytlb{font-size:11.5px;font-weight:800;color:#7c3aed}
