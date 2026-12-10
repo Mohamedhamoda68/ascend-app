@@ -1,36 +1,36 @@
 {
 "lesson": "5-4",
-"title": "الأحماض النووية وتخليق البروتين",
+"title": "DNA في بدائيات وحقيقيات النواة والمحتوى الجيني",
 "chapter": 5,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past",
 "questions": [
 {
-"id": "2021-first-session-biology-042",
-"question": "بعد الاطلاع على جدول الشفرات المقابل، إذا كان مضاد الكودون لأحد الأحماض الأمينية هو (GCA)، حدد اسم الحمض الأمينى المنقول .......... (دور أول ٢١)",
+"id": "2021-first-session-biology-038",
+"question": "أمامك صورة أحد الصبغيات فى الطور الاستوائى أثناء انقسام الخلية، ما نوع البروتينات التى لها دور فى وجود هذا الصبغى بهذا الشكل ؟ (دور أول ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "أرجينين"
+"t": "هستونية وغير هستونية تنظيمية"
 },
 {
 "k": "ب",
-"t": "آلانين"
+"t": "هستونية وغير هستونية تركيبية"
 },
 {
 "k": "ج",
-"t": "ڤالين"
+"t": "هستونية"
 },
 {
 "k": "د",
-"t": "برولين"
+"t": "غير هستونية تركيبية"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=34",
-"explanation": "مضاد الكودون GCA يقابل الكودون CGU والكودون CGU فى الجدول يشفر للأرجينين.",
-"figure": "figs/bi/2021-first-session-biology/q42.png",
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=3",
+"explanation": "الصبغى فى الطور الاستوائى شديد التكثف، ويتم ذلك بالبروتينات الهستونية (تكوين النيوكليوسومات) وغير الهستونية التركيبية (هيكل الكروموسوم).",
+"figure": "figs/bi/2021-first-session-biology/q38.png",
 "source": {
 "category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
@@ -47,2853 +47,1189 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول (أحياء) ٢٠٢١",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 34,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=34"
-},
-"idea_id": "bi-5-4-i"
-},
-{
-"id": "2021-first-session-biology-043",
-"question": "الرسم الذى أمامك يوضح مجموعة من العمليات الحيوية التى تتم داخل إحدى الخلايا، ولكى يقوم الحمض النووى بإنتاج التركيب (س) فإنه يحتاج للقيام بعمليتين متتاليتين، استنتج العمليتين على الترتيب .......... (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "التضاعف / النسخ"
-},
-{
-"k": "ب",
-"t": "التضاعف / الترجمة"
-},
-{
-"k": "ج",
-"t": "النسخ / الترجمة"
-},
-{
-"k": "د",
-"t": "النسخ / التضاعف"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=42",
-"explanation": "DNA ينسخ إلى mRNA (النسخ) ثم يترجم إلى البروتين (س) على الريبوسومات (الترجمة).",
-"figure": "figs/bi/2021-first-session-biology/q43.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 43,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 42,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=42"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2021-second-session-biology-043",
-"question": "أى البروتينات الآتية يدخل فى تركيب الحراشيف فى الزواحف والقشور فى الأسماك ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "الميوسين"
-},
-{
-"k": "ب",
-"t": "الأكتين"
-},
-{
-"k": "ج",
-"t": "الكيراتين"
-},
-{
-"k": "د",
-"t": "الكولاچين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=1",
-"explanation": "الكيراتين بروتين تركيبى يدخل فى تركيب الحراشيف والقشور والشعر والأظافر.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 43,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 1,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=1"
-},
-"idea_id": "bi-5-4-a"
-},
-{
-"id": "2021-second-session-biology-044",
-"question": "ما التشابه بين كودونات (AUG) ، (UAA) على شريط mRNA ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "لهما مضادات للكودون"
-},
-{
-"k": "ب",
-"t": "يترجمان لأحماض أمينية"
-},
-{
-"k": "ج",
-"t": "لهما دور فى أى عملية ترجمة"
-},
-{
-"k": "د",
-"t": "يتكرران فى نفس جزىء mRNA المطلوب ترجمته"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=35",
-"explanation": "AUG كودون البدء و UAA كودون الوقف، ولكل منهما دور فى أى عملية ترجمة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 44,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 35,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=35"
-},
-"idea_id": "bi-5-4-j"
-},
-{
-"id": "2021-second-session-biology-045",
-"question": "ادرس شريط mRNA الذى أمامك، ثم حدد :\nأى الأجزاء التالية ترتبط مع مضاد الكودون فى tRNA أثناء عملية الترجمة ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "ص ، ع"
-},
-{
-"k": "ب",
-"t": "ع ، ل"
-},
-{
-"k": "ج",
-"t": "ل ، م"
-},
-{
-"k": "د",
-"t": "س ، ص"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=43",
-"explanation": "(ص) كودون البدء AUG و (ع) كودونات الأحماض الأمينية، وترتبط بمضادات الكودون. (ل) كودون الوقف UAA لا يقابله tRNA",
-"figure": "figs/bi/2021-second-session-biology/q45.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 45,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 43,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=43"
-},
-"idea_id": "bi-5-4-i"
-},
-{
-"id": "2021-trial-june-biology-037",
-"question": "ادرس الشكل المقابل الذى يوضح شريط لحمض نووى، ثم حدد ما الذى يشير إليه الرمزين (س) ، (ص) على الترتيب ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "مجموعة فوسفات / جوانين"
-},
-{
-"k": "ب",
-"t": "مجموعة هيدروكسيل / ثايمين"
-},
-{
-"k": "ج",
-"t": "مجموعة فوسفات / يوراسيل"
-},
-{
-"k": "د",
-"t": "مجموعة هيدروكسيل / سيتوزين"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=6",
-"explanation": "السكر ريبوز فالحمض النووى RNA ولا يحتوى على الثايمين. (س) فى طرف السلسلة عند ذرة الكربون 3′ وهى مجموعة هيدروكسيل، و (ص) قاعدة نيتروچينية مثل السيتوزين.",
-"figure": "figs/bi/2021-trial-june-biology/q37.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 6,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=6"
-},
-"idea_id": "bi-5-4-c"
-},
-{
-"id": "2021-trial-june-biology-038",
-"question": "ما العمليات الضرورية التى تحدث فى الخلية لإتمام بناء تحت وحدتى الريبوسوم ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "نسخ mRNA فى النواة وترجمته فى السيتوبلازم إلى ٧٠ نوع من عديد الببتيد"
-},
-{
-"k": "ب",
-"t": "نسخ rRNA فى النوية واتحاده مع ٧٠ نوع من عديد الببتيد فى السيتوبلازم"
-},
-{
-"k": "ج",
-"t": "نسخ rRNA فى النوية وترجمة mRNA فى السيتوبلازم إلى ٧٠ نوع من عديد الببتيد"
-},
-{
-"k": "د",
-"t": "نسخ rRNA فى النواة واتحاده مع ٧٠ نوع من عديد الببتيد فى السيتوبلازم"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=7",
-"explanation": "تحت وحدتى الريبوسوم تتكونان من rRNA الذى ينسخ فى النوية و ٧٠ نوع من عديد الببتيد تترجم من mRNA فى السيتوبلازم.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
 "position": 38,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 7,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=7"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2021-trial-june-biology-039",
-"question": "التتابع المقابل يوضح ترتيب الأحماض الأمينية فى جزء من عديد الببتيد من اليسار لليمين، أى قطع DNA التالية تعبر عن الچين الذى يُكوّن تتابع الأحماض الأمينية الموضحة فى الجدول ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "5′...ACCGCCTCACAATTTATT...3′ / 3′...TGGCGGAGTGTTAAATAA...5′"
-},
-{
-"k": "ب",
-"t": "3′...ACCGCCTCACAATTTATT...5′ / 5′...TGGCGGAGTGTTAAATAA...3′"
-},
-{
-"k": "ج",
-"t": "3′...ACTACCGCCTCACAATTT...5′ / 5′...TGATGGCGGAGTGTTAAA...3′"
-},
-{
-"k": "د",
-"t": "5′...TTTCAATCAGCCACCACT...3′ / 3′...AAAGTTAGTCGGTGGTGA...5′"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=38",
-"explanation": "الكودونات UGG CGG AGU GUU AAA تنسخ من الشريط 3′...ACCGCCTCACAATTT...5′ وبعدها كودون وقف، فالقطعة الصحيحة (ب).",
-"figure": "figs/bi/2021-trial-june-biology/q39.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 38,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=38"
-},
-"idea_id": "bi-5-4-i"
-},
-{
-"id": "2021-trial-june-biology-040",
-"question": "فى إحدى خلايا كائن حى حدث تغير فى DNA وبعد نسخ mRNA من أحد الشريطين بدأت عملية الترجمة ثم توقفت عند منتصف جزىء mRNA، ما تفسيرك لحدوث هذه الحالة ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "فقدت قواعد مختلفة فى أوقات مختلفة من DNA"
-},
-{
-"k": "ب",
-"t": "فقدت قاعدة بيورينية من أحد شريطى DNA"
-},
-{
-"k": "ج",
-"t": "فقدت قاعدتين متقابلتين فى نفس الوقت فى شريطى DNA"
-},
-{
-"k": "د",
-"t": "فقدت قاعدتين متقابلتين فى أوقات مختلفة فى شريطى DNA"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=39",
-"explanation": "توقف الترجمة فى المنتصف يعنى ظهور كودون وقف، وتغير الشريطين معًا يجعل التغير ثابتًا فى DNA",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 39,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=39"
-},
-"idea_id": "bi-5-4-l"
-},
-{
-"id": "2021-trial-june-biology-041",
-"question": "الجدول المقابل يوضح الشفرة الوراثية لبعض الأحماض الأمينية المختلفة، وإذا كان تتابع النيوكليوتيدات على أحد أشرطة DNA :\n3′...TACTCTGTTAGAATC...5′\nوأثناء نسخ mRNA حدث استبدال للقاعدة (T) (المشار إليها بالسهم) بالقاعدة (C)، ما النتيجة المترتبة على ذلك ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "تغيير نوع البروتين"
-},
-{
-"k": "ب",
-"t": "تكوين نفس البروتين"
-},
-{
-"k": "ج",
-"t": "تتوقف عمليات الترجمة"
-},
-{
-"k": "د",
-"t": "يتوقف نسخ mRNA"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=40",
-"explanation": "mRNA الأصلى : AUG AGA CAA UCU UAG الاستبدال يغير AGA إلى AGG وكلاهما أرجينين، فيتكون نفس البروتين.",
-"figure": "figs/bi/2021-trial-june-biology/q41.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 40,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=40"
-},
-"idea_id": "bi-5-4-e"
-},
-{
-"id": "2021-trial-june-biology-042",
-"question": "ادرس الرسم البيانى المقابل، ثم حدد ما الرمز الذى يشير إلى بوليمر mRNA أثناء الترجمة ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "س"
-},
-{
-"k": "ب",
-"t": "ص"
-},
-{
-"k": "ج",
-"t": "ع"
-},
-{
-"k": "د",
-"t": "ل"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=41",
-"explanation": "mRNA شريط مفرد لا يرتبط بنفسه بروابط هيدروچينية، فعدد روابطه أقل ما يمكن.",
-"figure": "figs/bi/2021-trial-june-biology/q42.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 41,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=41"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2022-first-session-biology-041",
-"question": "ما تتابع النيوكليوتيدات فى الچين اللازم لنسخ آخر تسع نيوكليوتيدات فى جزىء tRNA ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "TACGATTTC"
-},
-{
-"k": "ب",
-"t": "CCATACGAT"
-},
-{
-"k": "ج",
-"t": "TACGATCCA"
-},
-{
-"k": "د",
-"t": "GATCTTGGT"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=8",
-"explanation": "ينتهى الطرف 3′ لجزىء tRNA بالتتابع CCA فالچين الذى ينسخه ينتهى بالتتابع المكمل GGT كما فى (د).",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 8,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=8"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2022-first-session-biology-042",
-"question": "عملية الترجمة فى خلايا أوليات النواة قد تحدث أثناء عملية النسخ، ما الذى يمكن استنتاجه بالنسبة لأوليات النواة أثناء عملية الترجمة ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "يكون شريطا DNA مزدوجين فى جميع المناطق"
-},
-{
-"k": "ب",
-"t": "يكون شريطا DNA منفصلين فى بعض المناطق"
-},
-{
-"k": "ج",
-"t": "يكون DNA ملتفًا حول البروتينات الهستونية"
-},
-{
-"k": "د",
-"t": "يكون DNA مرتبطًا بالبروتينات غير الهستونية التركيبية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=9",
-"explanation": "الترجمة تحدث أثناء النسخ، والنسخ يحتاج لفصل شريطى DNA فى منطقة الچين، فيكون الشريطان منفصلين فى بعض المناطق.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 9,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=9"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2022-first-session-biology-043",
-"question": "ما التشابه بين tRNA و DNA فى أوليات النواة ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "ارتباط الأدينين مع الثايمين"
-},
-{
-"k": "ب",
-"t": "تلتف أجزاء من الجزىء لتكون حلقات"
-},
-{
-"k": "ج",
-"t": "وجود نهاية 3′ ، 5′"
-},
-{
-"k": "د",
-"t": "ارتباط الجوانين مع السيتوزين"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=10",
-"explanation": "فى tRNA ترتبط بعض قواعده ببعضها، وفى DNA يرتبط الجوانين مع السيتوزين فى الحالتين. أما DNA أوليات النواة فحلقى لا نهايات له، و tRNA لا يحتوى على الثايمين.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 43,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 10,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=10"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2022-second-session-biology-041",
-"question": "ما الذى يميز mRNA عن tRNA ، rRNA ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "يحتوى على سكر الريبوز"
-},
-{
-"k": "ب",
-"t": "يُنسخ من DNA بواسطة RNA بوليميريز"
-},
-{
-"k": "ج",
-"t": "إمكانية ترجمته"
-},
-{
-"k": "د",
-"t": "يُنسخ من أحد أشرطة DNA"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=11",
-"explanation": "mRNA هو النوع الوحيد الذى يترجم إلى بروتين.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=11"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2022-second-session-biology-042",
-"question": "ادرس الشكل المقابل، ثم حدد ما الذى يمثله الشكل ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "mRNA عديد الريبوسوم (بوليسوم)"
-},
-{
-"k": "ب",
-"t": "إنهاء الترجمة"
-},
-{
-"k": "ج",
-"t": "ذيل عديد الأدينين"
-},
-{
-"k": "د",
-"t": "بدء الترجمة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=44",
-"explanation": "عدة ريبوسومات تترجم جزىء mRNA واحد فى نفس الوقت : عديد الريبوسوم (بوليسوم).",
-"figure": "figs/bi/2022-second-session-biology/q42.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 44,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=44"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2022-second-session-biology-043",
-"question": "الرسم البيانى المقابل يوضح كمية كل من DNA ، RNA فى إحدى الخلايا خلال أوقات مختلفة، ما الحقيقة التى يوضحها الرسم ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "كمية DNA أكبر من RNA مرتين"
-},
-{
-"k": "ب",
-"t": "الخلية فى مرحلة الانقسام"
-},
-{
-"k": "ج",
-"t": "تحدث عملية تضاعف DNA أثناء عملية النسخ"
-},
-{
-"k": "د",
-"t": "قامت الخلية بإنتاج البروتين ثلاث مرات"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=45",
-"explanation": "كمية DNA ثابتة، وارتفاع كمية RNA ثلاث مرات يدل على نسخه لبناء البروتين ثلاث مرات.",
-"figure": "figs/bi/2022-second-session-biology/q43.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 43,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 45,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=45"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2023-first-session-biology-036",
-"question": "إذا كانت نسبة الأدينين فى جزىء rRNA هى ١٥٪، فما نسبة البيريميدينات فى هذا الجزىء ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "١٥٪"
-},
-{
-"k": "ب",
-"t": "٣٥٪"
-},
-{
-"k": "ج",
-"t": "٥٠٪"
-},
-{
-"k": "د",
-"t": "يجب اختبارها كيميائيًا"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14",
-"explanation": "rRNA شريط مفرد فلا تتساوى فيه نسب القواعد المتكاملة، فلا يمكن حساب البيريميدينات إلا بالتحليل الكيميائى.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14"
-},
-"idea_id": "bi-5-4-c"
-},
-{
-"id": "2023-first-session-biology-037",
-"question": "ما وجه الشبه بين عمليتى النسخ والترجمة فى خلايا أوليات النواة ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "نواتج العمليتين"
-},
-{
-"k": "ب",
-"t": "الوحدات البنائية المستخدمة فى كل منهما"
-},
-{
-"k": "ج",
-"t": "موقع حدوث كل من العمليتين"
-},
-{
-"k": "د",
-"t": "نوع الإنزيمات المستخدمة فى كل منهما"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=15",
-"explanation": "فى أوليات النواة لا توجد نواة، فيحدث النسخ والترجمة فى السيتوبلازم.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 15,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=15"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2023-first-session-biology-038",
-"question": "ما النتيجة المترتبة على وجود أكثر من كودون لأغلب الأحماض الأمينية فى الشفرة الوراثية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تقليل الآثار السلبية للطفرات الچينية"
-},
-{
-"k": "ب",
-"t": "زيادة تنوع البروتينات"
-},
-{
-"k": "ج",
-"t": "تقليل الآثار السلبية للطفرات الصبغية"
-},
-{
-"k": "د",
-"t": "ترجمة نفس الكودون لأكثر من حمض أمينى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36",
-"explanation": "إذا تغيرت قاعدة فى الكودون قد يشفر الكودون الجديد لنفس الحمض الأمينى، فتقل الآثار السلبية للطفرات الچينية.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 36,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36"
-},
-"idea_id": "bi-5-4-f"
-},
-{
-"id": "2023-first-session-biology-039",
-"question": "ادرس الشكل المقابل الذى يوضح تركيب أحد أنواع الأحماض النووية، ثم استنتج : (دور أول ٢٣ ، استرشادى ٢٥)\n(١) كم عدد الروابط الهيدروچينية الموجودة داخل الدائرة المشار إليها بالحرف (X) ؟\n(٢) ما المركب العضوى المشار إليه بالحرف (A) ؟",
-"options": [],
-"answer": "(١) صفر.(٢) هيكل سكر فوسفات للحمض النووى الريبوزى الناقل (tRNA).",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54",
-"explanation": null,
-"figure": "figs/bi/2023-first-session-biology/q39.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 54,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54"
-},
-"type": "essay",
-"idea_id": "bi-5-4-c"
-},
-{
-"id": "2023-second-session-biology-035",
-"question": "أى نوع / أنواع من جزيئات RNA يعد مستقرًا كيميائيًا رغم أنه أحادى الشريط ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "mRNA فقط"
-},
-{
-"k": "ب",
-"t": "tRNA فقط"
-},
-{
-"k": "ج",
-"t": "tRNA ، rRNA"
-},
-{
-"k": "د",
-"t": "mRNA ، tRNA"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=16",
-"explanation": "tRNA تلتف أجزاء منه وترتبط قواعدها بروابط هيدروچينية، فيكون مستقرًا رغم أنه أحادى الشريط.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 16,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=16"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2023-second-session-biology-036",
-"question": "حدث خلل فى أحد چينات rRNA فى خلية ما نتج عنه تكوين ٣ أنواع بدلًا من ٤ أنواع من rRNA، ما النتيجة المترتبة على ذلك ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "تتوقف عمليات ترجمة البروتينات فى هذه الخلية"
-},
-{
-"k": "ب",
-"t": "تكوين ٦٩ نوعًا فقط من عديد الببتيد اللازم لبناء الريبوسومات"
-},
-{
-"k": "ج",
-"t": "يتكون تحت وحدتى الريبوسوم بشكل صحيح"
-},
-{
-"k": "د",
-"t": "mRNA لا يحمل شفرة بناء ٧٠ نوعًا من عديد الببتيد إلى السيتوبلازم"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=17",
-"explanation": "الريبوسوم يحتاج إلى ٤ أنواع من rRNA، فلا تتكون الريبوسومات وتتوقف ترجمة البروتينات.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=17"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2023-second-session-biology-037",
-"question": "أى الچينات التالية يعد مشتركًا بين جميع حقيقيات النواة ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "چينات mRNA فقط"
-},
-{
-"k": "ب",
-"t": "چينات tRNA فقط"
-},
-{
-"k": "ج",
-"t": "چينات mRNA ، چينات tRNA"
-},
-{
-"k": "د",
-"t": "چينات tRNA ، چينات rRNA"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=18",
-"explanation": "جميع حقيقيات النواة تحتاج إلى tRNA و rRNA لترجمة البروتينات، فچيناتهما مشتركة. أما چينات mRNA فتختلف حسب البروتينات التى ينتجها كل كائن.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 18,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=18"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2023-second-session-biology-038",
-"question": "إذا كان جزىء الهيموجلوبين يتكون من ٤ سلاسل عديد الببتيد، سلسلتان تعرفان بسلاسل ألفا وسلسلتان تُعرفان بسلاسل بيتا، كم عدد أنواع الريبوسومات، وعدد أنواع الچينات المطلوبة لبناء جزىء الهيموجلوبين على الترتيب ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "١ / ٢"
-},
-{
-"k": "ب",
-"t": "١ / ٤"
-},
-{
-"k": "ج",
-"t": "٤ / ١"
-},
-{
-"k": "د",
-"t": "٤ / ٤"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=46",
-"explanation": "نوع واحد من الريبوسومات يبنى كل البروتينات، والسلاسل نوعان (ألفا وبيتا) فتحتاج نوعين من الچينات.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 46,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=46"
-},
-"idea_id": "bi-5-4-b"
-},
-{
-"id": "2023-second-session-biology-039",
-"question": "ادرس الجدول التالى الذى يوضح مكونات الأحماض النووية، ثم استنتج : (دور ثانٍ ٢٣)\n(١) ما الأرقام التى تشير إلى المكونات التى يمكن أن ترتبط بروابط هيدروچينية ثنائية ؟\n(٢) ما نوع الروابط التى تتكون بين المكون (٦) وكل من المكونين (٢) ، (٧) ؟",
-"options": [],
-"answer": "(١) (١) مع (٢) ، (٤) مع (٢).(٢) بين (٦) و (٢) رابطة تساهمية ، بين (٦) و (٧) رابطة تساهمية.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=56",
-"explanation": null,
-"figure": "figs/bi/2023-second-session-biology/q39.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 56,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=56"
-},
-"type": "essay",
-"idea_id": "bi-5-4-c"
-},
-{
-"id": "2023-trial-biology-041",
-"question": "أى الخلايا التالية لا يمكنها إنتاج البروتينات ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "خلايا الدم الحمراء"
-},
-{
-"k": "ب",
-"t": "الخلايا العصبية"
-},
-{
-"k": "ج",
-"t": "خلايا الدم البيضاء"
-},
-{
-"k": "د",
-"t": "الخلايا الصارية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=12",
-"explanation": "خلايا الدم الحمراء الناضجة ليس بها نواة ولا ريبوسومات فلا تنتج البروتينات.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=12"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2023-trial-biology-042",
-"question": "أى الخصائص التالية تميز rRNA عن كل من tRNA و mRNA فى حقيقيات النواة ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "غياب قاعدة الثايمين"
-},
-{
-"k": "ب",
-"t": "وجود عديد النسخ من چيناته"
-},
-{
-"k": "ج",
-"t": "موقع أداء وظيفته"
-},
-{
-"k": "د",
-"t": "وحدات بنائه"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=13",
-"explanation": "يوجد من چينات rRNA عديد النسخ فى DNA لحاجة الخلية لأعداد كبيرة من الريبوسومات.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=13"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2023-trial-biology-043",
-"question": "ادرس الشكل التالى الذى يوضح عمليتان تحدثان داخل خلايا الكائنات الحية، ثم استنتج : (تجريبى ٢٣)\nأين تحدث العمليتان (١) ، (٢) المبينتان بالشكل داخل خلايا الكائنات الحية ؟",
-"options": [],
-"answer": "فى خلايا حقيقيات النواة : تتم العملية (١) «تضاعف DNA» والعملية (٢) «نسخ RNA» داخل النواة حيث يتم نسخ mRNA ، tRNA داخل النواة بينما يتم نسخ rRNA داخل النوية.فى خلايا أوليات النواة : تتم العملية (١) «تضاعف DNA» والعملية (٢) «نسخ RNA» فى السيتوبلازم.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=55",
-"explanation": null,
-"figure": "figs/bi/2023-trial-biology/q43.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 43,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 55,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=55"
-},
-"type": "essay",
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2024-first-session-biology-038",
-"question": "أين يتم بناء rRNA فى الخلية النباتية ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "النوية"
-},
-{
-"k": "ب",
-"t": "النواة"
-},
-{
-"k": "ج",
-"t": "السيتوبلازم"
-},
-{
-"k": "د",
-"t": "الريبوسومات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=19",
-"explanation": "rRNA ينسخ داخل النوية.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 19,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=19"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2024-first-session-biology-039",
-"question": "أى مما يلى لا يوجد عند الطرف (5′) من تركيب جزىء mRNA ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "موقع الارتباط بالريبوسوم"
-},
-{
-"k": "ب",
-"t": "تحت وحدة ريبوسوم صغيرة"
-},
-{
-"k": "ج",
-"t": "كودون البدء"
-},
-{
-"k": "د",
-"t": "مجموعة فوسفات حرة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=47",
-"explanation": "عند الطرف 5′ لـ mRNA موقع الارتباط بالريبوسوم وكودون البدء ومجموعة فوسفات حرة. أما تحت وحدة الريبوسوم الصغيرة فليست من تركيبه.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 47,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=47"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2024-first-session-biology-040",
-"question": "الشكل المقابل يمثل إحدى خطوات تخليق البروتين، ادرسه ثم استنتج أين يوجد جزىء tRNA الذى يحمل سلسلة عديد الببتيد فى الشكل ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "مقابلًا لكودون البدء"
-},
-{
-"k": "ب",
-"t": "مقابلًا للكودون الذى يلى كودون البدء"
-},
-{
-"k": "ج",
-"t": "عند الموقع (A) من تحت وحدة الريبوسوم الكبيرة"
-},
-{
-"k": "د",
-"t": "عند الموقع (P) من تحت وحدة الريبوسوم الكبيرة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=48",
-"explanation": "جزىء tRNA الذى يحمل سلسلة عديد الببتيد يكون عند الموقع (P).",
-"figure": "figs/bi/2024-first-session-biology/q40.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=48"
-},
-"idea_id": "bi-5-4-k"
-},
-{
-"id": "2024-first-session-biology-041",
-"question": "ادرس الشكل التخطيطى التالى ثم استنتج :\nأين يتم تخليق الهرمون المشار إليه بالحرف (X) فى جسم الإنسان ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "عند ريبوسومات خلايا تحت المهاد"
-},
-{
-"k": "ب",
-"t": "عند ريبوسومات خلايا الفص الخلفى للغدة النخامية"
-},
-{
-"k": "ج",
-"t": "داخل أنوية خلايا الفص الخلفى للغدة النخامية"
-},
-{
-"k": "د",
-"t": "داخل أنوية خلايا تحت المهاد"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=49",
-"explanation": "الهرمون (X) هو المضاد لإدرار البول، يُخلق على ريبوسومات خلايا تحت المهاد ثم يخزن فى الفص الخلفى للنخامية.",
-"figure": "figs/bi/2024-first-session-biology/q41.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 49,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=49"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2024-second-session-biology-037",
-"question": "ما الذى يميز الطرف (3′) فى الحمض النووى الريبوزى الرسول ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "يحتوى على ثلاث كودونات وقف"
-},
-{
-"k": "ب",
-"t": "يتصل به الريبوسوم عند بدء الترجمة"
-},
-{
-"k": "ج",
-"t": "لديه نسبة أكبر من قواعد الأدينين"
-},
-{
-"k": "د",
-"t": "ينسخ أولًا بواسطة RNA بوليميريز"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=20",
-"explanation": "يضاف إلى الطرف 3′ من mRNA ذيل عديد الأدينين، فنسبة قواعد الأدينين فيه أكبر.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=20"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2024-second-session-biology-038",
-"question": "أى مما يلى يصف تتابع المحفز ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "يُنسخ إلى تتابع مكمل من النيوكليوتيدات على شريط mRNA"
-},
-{
-"k": "ب",
-"t": "تتابع من النيوكليوتيدات لا يحمل شفرة"
-},
-{
-"k": "ج",
-"t": "تتابع يبدأ عنده تضاعف شريط DNA"
-},
-{
-"k": "د",
-"t": "يوجد منه أكثر من نسخة لكل چين"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=21",
-"explanation": "المحفز تتابع يرتبط به إنزيم بلمرة RNA ليبدأ النسخ، ولا يحمل شفرة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=21"
-},
-"idea_id": "bi-5-4-g"
-},
-{
-"id": "2024-second-session-biology-039",
-"question": "ادرس الشكل المقابل، ثم استنتج كم عدد الإنزيمات المشاركة فى العملية الموضحة بالشكل ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "ثلاثة"
-},
-{
-"k": "ب",
-"t": "اثنان"
-},
-{
-"k": "ج",
-"t": "واحد"
-},
-{
-"k": "د",
-"t": "لا يمكن تحديده من الشكل"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=22",
-"explanation": "الشكل يوضح النسخ، ويقوم به إنزيم واحد هو إنزيم بلمرة RNA الذى يفصل الشريطين ويبنى mRNA",
-"figure": "figs/bi/2024-second-session-biology/q39.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 22,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=22"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2024-second-session-biology-040",
-"question": "أين يتم ارتباط الحمض الأمينى بجزىء tRNA ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "فى النواة"
-},
-{
-"k": "ب",
-"t": "فى السيتوبلازم"
-},
-{
-"k": "ج",
-"t": "عند موقع الأمينو أسيل"
-},
-{
-"k": "د",
-"t": "عند موقع الببتيديل"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=50",
-"explanation": "يرتبط الحمض الأمينى بجزىء tRNA فى السيتوبلازم.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 50,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=50"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2025-first-session-029",
-"question": "كم عدد القواعد النيتروچينية التى تميز جزيئات tRNA فى التركيب عن بعضها البعض ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "صفر"
-},
-{
-"k": "ب",
-"t": "٣"
-},
-{
-"k": "ج",
-"t": "٦"
-},
-{
-"k": "د",
-"t": "عدد غير محدد"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=27",
-"explanation": "تتشابه جزيئات tRNA فى التركيب وتختلف فى ثلاث قواعد هى مضاد الكودون.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=27"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2025-first-session-030",
-"question": "أى الإنزيمات التالية يقوم بفصل شريطى جزىء DNA أثناء نسخ جزىء tRNA فى حقيقيات النواة ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "إنزيمات اللولب"
-},
-{
-"k": "ب",
-"t": "إنزيم بلمرة DNA"
-},
-{
-"k": "ج",
-"t": "إنزيم بلمرة tRNA"
-},
-{
-"k": "د",
-"t": "إنزيم بلمرة mRNA"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=28",
-"explanation": "إنزيم بلمرة RNA الخاص بنسخ tRNA هو الذى يفصل شريطى DNA ويبنى الجزىء.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=28"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2025-first-session-031",
-"question": "أى العبارات التالية صحيحة عن الكيراتين والثيروكسين ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "يُبنى كلاهما عند نفس النوع من الريبوسومات"
-},
-{
-"k": "ب",
-"t": "يتكون كلاهما من نفس تتابع الأحماض الأمينية"
-},
-{
-"k": "ج",
-"t": "يُبنى كلاهما عند ريبوسومات نفس النوع من الخلايا"
-},
-{
-"k": "د",
-"t": "يُبنى كلاهما من نفس الچين فى الچينوم البشرى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=53",
-"explanation": "الكيراتين والثيروكسين يبنيان على نفس النوع من الريبوسومات، فكل الخلايا بها نوع واحد منها.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 53,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=53"
-},
-"idea_id": "bi-5-4-a"
-},
-{
-"id": "2025-first-session-032",
-"question": "إذا كان الجزىء الواحد من هرمون النمو يتكون من ١٩١ حمض أمينى، فما هو الحد الأقصى لكل من عدد الريبوسومات وعدد جزيئات tRNA، والحد الأدنى لجزيئات mRNA المطلوب لبناء ١٠ جزيئات من هرمون النمو ؟ (دور أول ٢٥)\nفسر إجابتك فيما يتعلق بعدد الريبوسومات.",
-"options": [],
-"answer": "الحد الأقصى لعدد الريبوسومات = ١٠ ريبوسومات / لأن كل ريبوسوم سوف يستخدم لبناء جزىء واحد من البروتينات (جزىء واحد من هرمون النمو).الحد الأقصى لعدد جزيئات tRNA = ١٩١ × ١٠ = ١٩١٠ جزىء.الحد الأدنى لعدد جزيئات mRNA = جزىء واحد يتم ترجمته ١٠ مرات لبناء ١٠ جزيئات من هرمون النمو.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=57",
-"explanation": null,
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 57,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=57"
-},
-"type": "essay",
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2025-sample-exams-099",
-"question": "أى مما يلى يعبر عن الجزيئات الثلاثة المختلفة (A ، B ، C) ؟ (استرشادى / دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "وحدات بناء بروتين"
-},
-{
-"k": "ب",
-"t": "بروتينات تركيبية"
-},
-{
-"k": "ج",
-"t": "بروتينات تنظيمية"
-},
-{
-"k": "د",
-"t": "مجموعات ألكيل (R)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=2",
-"explanation": "الجزيئات الثلاثة أحماض أمينية (مجموعة أمين ومجموعة كربوكسيل ومجموعة R)، وهى وحدات بناء البروتين.",
-"figure": "figs/bi/2025-sample-exams/q99.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 99,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=2"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2025-sample-exams-100",
-"question": "إذا كانت نسبة الأدينين فى جزىء rRNA هى ١٥٪، فما نسبة البيريميدينات فى هذا الجزىء ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "١٥٪"
-},
-{
-"k": "ب",
-"t": "٣٥٪"
-},
-{
-"k": "ج",
-"t": "٥٠٪"
-},
-{
-"k": "د",
-"t": "يجب اختبارها كيميائيًا"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14",
-"explanation": "rRNA شريط مفرد فلا تتساوى فيه نسب القواعد المتكاملة، فلا يمكن حساب البيريميدينات إلا بالتحليل الكيميائى.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 100,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14"
-},
-"idea_id": "bi-5-4-c"
-},
-{
-"id": "2025-sample-exams-101",
-"question": "ريفامبيسين «Rifampicin» هو مضاد حيوى يستخدم لعلاج مرض السل ويعمل عن طريق تثبيط إنزيم بلمرة RNA الريبوسومى فى البكتيريا، أى العمليات التالية يتم تثبيطها بشكل مباشر بواسطة هذا المضاد الحيوى ؟ (استرشادى ٢٥)\n(١) تضاعف الحمض النووى DNA ، (٢) النسخ ، (٣) تخليق ATP",
-"options": [
-{
-"k": "أ",
-"t": "(١) و (٢) و (٣)"
-},
-{
-"k": "ب",
-"t": "(١) و (٢) فقط"
-},
-{
-"k": "ج",
-"t": "(١) و (٣) فقط"
-},
-{
-"k": "د",
-"t": "(٢) فقط"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=23",
-"explanation": "تثبيط إنزيم بلمرة RNA يوقف عملية النسخ مباشرة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 101,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=23"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2025-sample-exams-102",
-"question": "من المحتمل أن يحتوى الكروموسوم البشرى رقم (١) على ٢٠٠٠ چينًا توفر التعليمات اللازمة لبناء عدد من البروتينات، كم عدد المحفزات الموجودة فى هذا الكروموسوم ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "واحد"
-},
-{
-"k": "ب",
-"t": "١٠٠٠"
-},
-{
-"k": "ج",
-"t": "٢٠٠٠"
-},
-{
-"k": "د",
-"t": "٤٠٠٠"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=24",
-"explanation": "لكل چين محفز واحد، فعدد المحفزات = عدد الچينات = ٢٠٠٠",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 102,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 24,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=24"
-},
-"idea_id": "bi-5-4-g"
-},
-{
-"id": "2025-sample-exams-103",
-"question": "من خلال دراسة الأشكال الموضحة :\nاستنتج ما الذى يمكن أن يميز الإنزيم (X) عن الإنزيم (Z) ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "وحدات البناء المستخدمة لبناء الشريط النامى"
-},
-{
-"k": "ب",
-"t": "نوع القواعد أحادية الحلقة فى النيوكليوتيدات المضافة فى الشريط الجديد"
-},
-{
-"k": "ج",
-"t": "نوع القواعد ثنائية الحلقة فى النيوكليوتيدات المضافة فى الشريط الجديد"
-},
-{
-"k": "د",
-"t": "اتجاه إضافة النيوكليوتيدات فى الشريط النامى الجديد"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=25",
-"explanation": "(X) إنزيم بلمرة RNA يضيف اليوراسيل، و (Z) إنزيم بلمرة DNA يضيف الثايمين. فيختلفان فى نوع القواعد أحادية الحلقة المضافة.",
-"figure": "figs/bi/2025-sample-exams/q103.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 103,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=25"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2025-sample-exams-104",
-"question": "أين يتم بناء كل من التركيبين المشار إليهما بالحرفين (A) و (D) على الترتيب ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "النواة / النوية"
-},
-{
-"k": "ب",
-"t": "النواة / السيتوبلازم"
-},
-{
-"k": "ج",
-"t": "السيتوبلازم / النوية"
-},
-{
-"k": "د",
-"t": "النوية / النواة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=26",
-"explanation": "(A) هو mRNA ينسخ فى النواة، و (D) تحت وحدة الريبوسوم الكبيرة تبنى فى النوية.",
-"figure": "figs/bi/2025-sample-exams/q104.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 104,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=26"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2025-sample-exams-105",
-"question": "ما النتيجة المترتبة على وجود أكثر من كودون لأغلب الأحماض الأمينية فى الشفرة الوراثية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تقليل الآثار السلبية للطفرات الچينية"
-},
-{
-"k": "ب",
-"t": "زيادة تنوع البروتينات"
-},
-{
-"k": "ج",
-"t": "تقليل الآثار السلبية للطفرات الصبغية"
-},
-{
-"k": "د",
-"t": "ترجمة نفس الكودون لأكثر من حمض أمينى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36",
-"explanation": "إذا تغيرت قاعدة فى الكودون قد يشفر الكودون الجديد لنفس الحمض الأمينى، فتقل الآثار السلبية للطفرات الچينية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 105,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 36,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36"
-},
-"idea_id": "bi-5-4-f"
-},
-{
-"id": "2025-sample-exams-106",
-"question": "يتم تحديد كل حمض أمينى فى البروتين بواسطة .......... (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "العديد من الچينات"
-},
-{
-"k": "ب",
-"t": "النيوكليوتيدة"
-},
-{
-"k": "ج",
-"t": "جزىء mRNA"
-},
-{
-"k": "د",
-"t": "الكودون"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=37",
-"explanation": "كل حمض أمينى يحدده كودون (ثلاث قواعد) على mRNA",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 106,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 37,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=37"
-},
-"idea_id": "bi-5-4-e"
-},
-{
-"id": "2025-sample-exams-107",
-"question": "يتم إنتاج بروتين الهيموجلوبين بواسطة خلايا الدم الحمراء غير الناضجة، ولكن خلايا الكبد لنفس الكائن لا تنتج بروتين الهيموجلوبين، لماذا ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الچين المسئول عن الهيموجلوبين مفقود فى خلايا الكبد"
-},
-{
-"k": "ب",
-"t": "يتم إيقاف چين الهيموجلوبين فى خلايا الكبد"
-},
-{
-"k": "ج",
-"t": "حدوث طفرة فى چين الهيموجلوبين فى خلايا الكبد"
-},
-{
-"k": "د",
-"t": "يتم تنشيط چين الهيموجلوبين فى خلايا الكبد"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=51",
-"explanation": "چين الهيموجلوبين موجود فى جميع الخلايا، لكنه يتم إيقافه فى خلايا الكبد.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 107,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 51,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=51"
-},
-"idea_id": "bi-5-4-g"
-},
-{
-"id": "2025-sample-exams-108",
-"question": "ما التتابع الموجود على DNA الذى ينسخ منه mRNA ولا يترجم إلى أحماض أمينية ؟ (استرشادى ٢٥)\n(علمًا بأن السهم يشير إلى اتجاه عملية الترجمة).",
-"options": [
-{
-"k": "أ",
-"t": "أ"
-},
-{
-"k": "ب",
-"t": "ب"
-},
-{
-"k": "ج",
-"t": "ج"
-},
-{
-"k": "د",
-"t": "د"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=52",
-"explanation": "التتابع الذى ينسخ ولا يترجم هو الذى تعطى كل شفراته كودونات توقف. ACT ينسخ إلى UGA ، ATC إلى UAG ، ATT إلى UAA، وكلها كودونات توقف.",
-"figure": "figs/bi/2025-sample-exams/q108.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 108,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 52,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=52"
-},
-"idea_id": "bi-5-4-g"
-},
-{
-"id": "2025-sample-exams-109",
-"question": "ادرس الشكل المقابل الذى يوضح تركيب أحد أنواع الأحماض النووية، ثم استنتج : (دور أول ٢٣ ، استرشادى ٢٥)\n(١) كم عدد الروابط الهيدروچينية الموجودة داخل الدائرة المشار إليها بالحرف (X) ؟\n(٢) ما المركب العضوى المشار إليه بالحرف (A) ؟",
-"options": [],
-"answer": "(١) صفر.(٢) هيكل سكر فوسفات للحمض النووى الريبوزى الناقل (tRNA).",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54",
-"explanation": null,
-"figure": "figs/bi/2025-sample-exams/q109.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 109,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 54,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54"
-},
-"type": "essay",
-"idea_id": "bi-5-4-c"
-},
-{
-"id": "2025-second-session-030",
-"question": "ما الدور الرئيسى للحمض النووى الريبوسومى rRNA ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "ينقل المعلومات الچينية من النواة إلى السيتوبلازم"
-},
-{
-"k": "ب",
-"t": "يبنى سلاسل عديد الببتيد المكونة للبروتينات"
-},
-{
-"k": "ج",
-"t": "يرتبط بكودونات الأحماض الأمينية"
-},
-{
-"k": "د",
-"t": "يعدل تركيب الأحماض النووية الريبوزية الأخرى"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=29",
-"explanation": "rRNA يدخل فى تركيب الريبوسومات التى تبنى سلاسل عديد الببتيد.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 29,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=29"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2025-second-session-031",
-"question": "أى مما يلى يعد تشابهًا بين تضاعف DNA ونسخ RNA ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "نوع الإنزيمات المستخدمة فى العمليتين"
-},
-{
-"k": "ب",
-"t": "عدد الإنزيمات المستخدمة فى العمليتين"
-},
-{
-"k": "ج",
-"t": "الطرف الذى يتم عنده إضافة النيوكليوتيدات إلى الشريط الجديد"
-},
-{
-"k": "د",
-"t": "أنواع وحدات البناء المستخدمة فى العمليتين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=30",
-"explanation": "فى التضاعف والنسخ تضاف النيوكليوتيدات إلى الطرف 3′ للشريط الجديد.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 30,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=30"
-},
-"idea_id": "bi-5-4-m"
-},
-{
-"id": "2025-second-session-032",
-"question": "الشكل المقابل يوضح إحدى خطوات بناء البروتين، ما اسم ونوع التفاعل الذى يشير إليه السهم الذى يرمز له بالحرف (X) ؟ وما النتيجة المترتبة على ذلك التفاعل ؟ (دور ثانٍ ٢٥)",
-"options": [],
-"answer": "التفاعل (X) : تفاعل نقل الببتيديل، وهو تفاعل تكوين رابطة ببتيدية (تكاثف) ينشطه إنزيم فى تحت وحدة الريبوسوم الكبيرة.النتيجة : تنتقل سلسلة عديد الببتيد من tRNA الموجود فى الموقع (P) لترتبط بالحمض الأمينى (Val) المحمول على tRNA فى الموقع (A)، فتزداد السلسلة حمضًا أمينيًا، ويتحرر tRNA الفارغ من الريبوسوم.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=58",
-"explanation": null,
-"figure": "figs/bi/2025-second-session/q32.png",
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 58,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=58"
-},
-"type": "essay",
-"idea_id": "bi-5-4-k"
-},
-{
-"id": "2026-first-session-033",
-"question": "أمامك جزء من أحد أشرطة DNA :\nيتميز الكودون الناتج عن نسخ التتابع (X) بـ .......... (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "الحمض الأمينى الناتج عن ترجمته يتواجد دائمًا فى نهاية سلسلة عديد الببتيد"
-},
-{
-"k": "ب",
-"t": "الحمض الأمينى الناتج عن ترجمته يتواجد دائمًا فى بداية سلسلة عديد الببتيد"
-},
-{
-"k": "ج",
-"t": "الارتباط بعامل الإطلاق"
-},
-{
-"k": "د",
-"t": "لا يرتبط بعامل الإطلاق"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=60",
-"explanation": "الكودون الناتج عن نسخ (X) ليس من كودونات التوقف (UAA ، UAG ، UGA)، لذا لا يرتبط بعامل الإطلاق.",
-"figure": "figs/bi/2026-first-session/q33.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 60,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=60"
-},
-"idea_id": "bi-5-4-e"
-},
-{
-"id": "2026-first-session-034",
-"question": "فى خلايا حقيقيات النواة، اذكر نوع ودور الأحماض النووية الريبوزية التى تتميز بالآتى : (دور أول ٢٦)\n(أ) وجود روابط هيدروچينية.\n(ب) يتم تكوينه فى النوية.",
-"options": [],
-"answer": "(أ) tRNA : توجد به روابط هيدروچينية داخلية بين بعض قواعده، ويقوم بنقل الأحماض الأمينية إلى الريبوسوم أثناء الترجمة.(ب) rRNA : يتكون فى النوية، ويرتبط ٤ أنواع منه مع ٧٠ نوعًا من عديدات الببتيد لتكوين الريبوسوم (المسئول عن تخليق البروتين).",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=61",
-"explanation": null,
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 61,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=61"
-},
-"type": "essay",
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2026-sample-exams-069",
-"question": "من الشكلين المقابلين، أى العبارات التالية تعد صحيحًا عن البروتينات المشار إليها بالأحرف (A) ، (B) ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "كلاهما بروتينات تنظيمية تدخل فى تفاعلات محددة"
-},
-{
-"k": "ب",
-"t": "كلاهما بروتينات تركيبية تدخل فى بناء الكائن الحى"
-},
-{
-"k": "ج",
-"t": "بروتين (A) تركيبى وبروتين (B) تنظيمى"
-},
-{
-"k": "د",
-"t": "بروتين (A) تنظيمى وبروتين (B) تركيبى"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=3",
-"explanation": "(A) غلاف الفيروس البروتينى بروتين تركيبى. (B) الجسم المضاد بروتين تنظيمى (دفاعى).",
-"figure": "figs/bi/2026-sample-exams/q69.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 69,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
 "q": 3,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=3"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=3"
 },
-"idea_id": "bi-5-4-b"
+"idea_id": "5-4-b"
 },
 {
-"id": "2026-sample-exams-070",
-"question": "أى مما يلى صحيح عن الجسم المضاد فى الإنسان ؟ (استرشادى ٢٦)",
+"id": "2021-first-session-biology-039",
+"question": "عند حساب النسبة المئوية لكل من الفوسفور والكبريت فى عينة من المادة الوراثية لأربعة كائنات حية مختلفة ظهرت النسب كما بالجدول المقابل، ما الرقم الذى يعبر عن البكتيريا ؟ (دور أول ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "ينتمى للبروتينات غير الهستونية"
+"t": "(١)"
 },
 {
 "k": "ب",
-"t": "يتكون دائمًا من نوعين من السلاسل الببتيدية"
+"t": "(٢)"
 },
 {
 "k": "ج",
-"t": "يدخل فى بناء تراكيب خلوية محددة"
+"t": "(٣)"
 },
 {
 "k": "د",
-"t": "توجد چيناته فى الخلايا البائية فقط"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=4",
-"explanation": "الجسم المضاد يتكون من سلسلتين ثقيلتين وسلسلتين خفيفتين، أى نوعين من السلاسل الببتيدية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 70,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 4,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=4"
-},
-"idea_id": "bi-5-4-a"
-},
-{
-"id": "2026-sample-exams-071",
-"question": "ما الذى يميز هرمون الأنسولين عن الهستونات ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "ينتج من نسخ وترجمة mRNA"
-},
-{
-"k": "ب",
-"t": "ينظم الوضع الداخلى للجسم"
-},
-{
-"k": "ج",
-"t": "يحتوى على روابط ببتيدية"
-},
-{
-"k": "د",
-"t": "يدعم ويحمى الخلايا"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=5",
-"explanation": "الأنسولين هرمون ينظم مستوى السكر فى الدم، أما الهستونات فبروتينات تركيبية يلتف حولها DNA",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 71,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 5,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=5"
-},
-"idea_id": "bi-5-4-a"
-},
-{
-"id": "2026-sample-exams-072",
-"question": "إذا افترضنا أن خلية فقدت القدرة على إنتاج اليوراسيل، ولكنها تستطيع إنتاج الثايمين بشكل طبيعى، فأى العمليات الحيوية التالية ستتأثر بشكل مباشر ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "تضاعف DNA"
-},
-{
-"k": "ب",
-"t": "النسخ"
-},
-{
-"k": "ج",
-"t": "الترجمة"
-},
-{
-"k": "د",
-"t": "إصلاح الطفرات الچينية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=31",
-"explanation": "اليوراسيل يدخل فى تركيب RNA فقط، فتتأثر عملية النسخ مباشرة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 72,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 31,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=31"
-},
-"idea_id": "bi-5-4-d"
-},
-{
-"id": "2026-sample-exams-073",
-"question": "كيف يختلف rRNA عن الأنواع الأخرى من RNA ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "يمكن أن ترتبط بعض أجزائه ببعضها بروابط هيدروچينية"
-},
-{
-"k": "ب",
-"t": "يحمل شفرة بناء سلاسل عديد الببتيد"
-},
-{
-"k": "ج",
-"t": "لا يرتبط بالأنواع الأخرى من RNA بروابط هيدروچينية"
-},
-{
-"k": "د",
-"t": "يرتبط بالحمض الأمينى أثناء عملية الترجمة"
+"t": "(٤)"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=32",
-"explanation": "mRNA يرتبط بـ tRNA بروابط هيدروچينية بين الكودون ومضاد الكودون، أما rRNA فلا يرتبط بالأنواع الأخرى بهذه الروابط.",
-"figure": null,
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=4",
+"explanation": "المادة الوراثية للبكتيريا DNA يحتوى على الفوسفور ولا يحتوى على الكبريت، فنسبة الفوسفور ١٠٠٪ والكبريت صفر.",
+"figure": "figs/bi/2021-first-session-biology/q39.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+"category": "الدور الأول (أحياء)",
+"year": 2021,
+"label": "دور أول (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 73,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 32,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=32"
+"exam": "دور أول (أحياء) ٢٠٢١",
+"position": 39,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 4,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=4"
 },
-"idea_id": "bi-5-4-d"
+"idea_id": "5-4-a"
 },
 {
-"id": "2026-sample-exams-074",
-"question": "أى مما يلى يعتبر سببًا فى وجود أكثر من نوع من RNA داخل الخلية ؟ (استرشادى ٢٦)",
+"id": "2021-second-session-biology-040",
+"question": "الرسم البيانى المقابل يوضح النسبة بين كمية DNA وكمية البروتين التى تنتجها أربع خلايا لكائنات حية مختلفة، ما الذى يمكن استنتاجه بالنسبة للكائن (A) ؟ (دور ثانٍ ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "يتم نسخهم من چينات مختلفة على DNA"
+"t": "يعتبر من أوليات النواة"
 },
 {
 "k": "ب",
-"t": "يختلف ترتيب القواعد النيتروچينية فى كل منهم"
+"t": "يعتبر من حقيقيات النواة"
 },
 {
 "k": "ج",
-"t": "يحمل أحدهم الشفرة الوراثية بشكل دائم"
+"t": "صاحب أكبر محتوى چينى"
 },
 {
 "k": "د",
-"t": "يقوم كل منهم بدور مختلف فى بناء البروتين"
+"t": "كمية DNA التى تمثل الشفرة أقل من ٥٠٪"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=5",
+"explanation": "الكائن (A) كمية DNA فيه قليلة ومعظمها يترجم إلى بروتين (النسبة متقاربة)، فهو من أوليات النواة.",
+"figure": "figs/bi/2021-second-session-biology/q40.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
+"position": 40,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 5,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=5"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2021-second-session-biology-041",
+"question": "ما العملية التى يُستخدم فيها التركيب الموضح بالشكل المقابل ؟ (دور ثانٍ ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "تضاعف DNA فى الخلية البكتيرية"
+},
+{
+"k": "ب",
+"t": "انقسام الخلية البشرية"
+},
+{
+"k": "ج",
+"t": "انقسام الخلية البكتيرية"
+},
+{
+"k": "د",
+"t": "تضاعف DNA فى الخلية البشرية"
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=33",
-"explanation": "وجود أكثر من نوع من RNA لأن لكل منها دورًا مختلفًا فى بناء البروتين.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=6",
+"explanation": "الشكل يوضح DNA ملتفًا حول الهستونات (نيوكليوسومات)، وهو تركيب DNA فى الخلية البشرية ويستخدم فى تضاعفه.",
+"figure": "figs/bi/2021-second-session-biology/q41.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
+"position": 41,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 6,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=6"
+},
+"idea_id": "5-4-c"
+},
+{
+"id": "2021-trial-june-biology-033",
+"question": "أى الخواص التالية تدل على درجة تعقيد الكائن الحى ودرجة تطوره ؟ (تجريبى / يونيو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "كمية DNA التى توجد فى خلاياه"
+},
+{
+"k": "ب",
+"t": "كمية البروتين المتكونة فى خلاياه"
+},
+{
+"k": "ج",
+"t": "عدد أنواع الأحماض الأمينية فى خلاياه"
+},
+{
+"k": "د",
+"t": "تعدد أنواع الأحماض الريبوزية RNA"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=1",
+"explanation": "كمية DNA لا ترتبط بدرجة تعقيد الكائن، أما البروتينات المتكونة فتعكس درجة تعقيده وتطوره.",
+"figure": null,
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 33,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 1,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=1"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2021-trial-june-biology-034",
+"question": "ما الذى يميز DNA فى حقيقيات النواة عن DNA فى أوليات النواة ؟ (تجريبى / يونيو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "يحمل شفرة بناء RNA بأنواعه الثلاثة"
+},
+{
+"k": "ب",
+"t": "يوجد على شكل نيوكليوسومات"
+},
+{
+"k": "ج",
+"t": "يتضاعف قبل انقسام الخلية"
+},
+{
+"k": "د",
+"t": "يمكن قطعه بواسطة إنزيمات القصر"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=2",
+"explanation": "DNA فى حقيقيات النواة يلتف حول بروتينات الهستونات مكونًا النيوكليوسومات، ولا يحدث ذلك فى أوليات النواة.",
+"figure": null,
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 34,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 2,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=2"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2021-trial-june-biology-035",
+"question": "ادرس الشكل التخطيطى المقابل الذى يوضح مجموعة من الچينات على زوج من الكروموسومات المتماثلة أثناء تكوين الأمشاج، ثم استنتج ما النتيجة المترتبة على هذه الحالة ؟ (تجريبى / يونيو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "طفرة صبغية ويزداد تأثير الچين (A)"
+},
+{
+"k": "ب",
+"t": "طفرة چينية ويتغير ترتيب القواعد النيتروچينية"
+},
+{
+"k": "ج",
+"t": "طفرة چينية ويتغير نوع البروتين"
+},
+{
+"k": "د",
+"t": "طفرة صبغية ولا يتغير تأثير الچين (A)"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=28",
+"explanation": "تكرر الچين (A) على الكروموسوم : طفرة صبغية (زيادة جزء)، فيزداد تأثير الچين.",
+"figure": "figs/bi/2021-trial-june-biology/q35.png",
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 35,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 28,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=28"
+},
+"idea_id": "5-4-d"
+},
+{
+"id": "2022-first-session-biology-037",
+"question": "ادرس الشكل المقابل الذى يوضح إحدى صور DNA، ما الذى يمكن استنتاجه حول نوع الكائن الحى الذى يحتوى على هذا الشكل ؟ (دور أول ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "أحد الفيروسات"
+},
+{
+"k": "ب",
+"t": "أحد حقيقيات النواة"
+},
+{
+"k": "ج",
+"t": "أحد أوليات النواة"
+},
+{
+"k": "د",
+"t": "قد يكون أحد أوليات النواة أو أحد حقيقيات النواة"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=7",
+"explanation": "DNA الحلقى يوجد فى أوليات النواة، ويوجد أيضًا فى الميتوكوندريا والبلاستيدات فى حقيقيات النواة.",
+"figure": "figs/bi/2022-first-session-biology/q37.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 7,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=7"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2022-first-session-biology-038",
+"question": "أى مما يأتى يعتبر صحيحًا بالنسبة للمحتوى الچينى للخلية البشرية ؟ (دور أول ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "يُنسخ بالكامل"
+},
+{
+"k": "ب",
+"t": "يتضاعف بالكامل"
+},
+{
+"k": "ج",
+"t": "يُنسخ معظمه"
+},
+{
+"k": "د",
+"t": "يتم إصلاح كل التلف الذى يحدث له"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=8",
+"explanation": "قبل انقسام الخلية يتضاعف المحتوى الچينى بالكامل، بينما ينسخ جزء صغير منه فقط.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 8,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=8"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2022-second-session-biology-038",
+"question": "ما النسبة بين المحتوى الچينى لخلية جلد نوع من السلمندر وخلية جلد الإنسان على الترتيب ؟ (دور ثانٍ ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "١٥ إلى ٢"
+},
+{
+"k": "ب",
+"t": "١٥ إلى ١"
+},
+{
+"k": "ج",
+"t": "٣٠ إلى ١"
+},
+{
+"k": "د",
+"t": "١ إلى ٣٠"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=9",
+"explanation": "المحتوى الچينى لخلية السلمندر حوالى ٣٠ ضعف المحتوى الچينى لخلية الإنسان، فالنسبة ٣٠ إلى ١",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 9,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=9"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2023-first-session-biology-033",
+"question": "ادرس الجدول التالى ثم استنتج :\nما الحرف الذى يشير إلى أحد الفطريات ؟ (دور أول ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "O"
+},
+{
+"k": "ب",
+"t": "L"
+},
+{
+"k": "ج",
+"t": "M"
+},
+{
+"k": "د",
+"t": "N"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=10",
+"explanation": "الفطريات حقيقية النواة بها كروموسومات و DNA لأوليات النواة (فى الميتوكوندريا)، والخميرة بها بلازميدات، وهى غير ذاتية التغذية : الكائن N",
+"figure": "figs/bi/2023-first-session-biology/q33.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 33,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 10,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=10"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2023-second-session-biology-031",
+"question": "ما وصف DNA المتكرر فى خلايا الكائن الحى ؟ (دور ثانٍ ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "نسخ متكررة لكل المحتوى الچينى وتوجد فى جميع خلايا الجسم"
+},
+{
+"k": "ب",
+"t": "نيوكليوتيدات تستخدم أكثر من مرة فى جزيئات DNA"
+},
+{
+"k": "ج",
+"t": "تتابعات من DNA لها عدة نسخ فى المحتوى الچينى"
+},
+{
+"k": "د",
+"t": "تتابعات من النيوكليوتيدات لا تنسخ ولا تترجم إلى بروتين"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=12",
+"explanation": "DNA المتكرر هو تتابعات من DNA توجد منها نسخ عديدة فى المحتوى الچينى.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 31,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 12,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=12"
+},
+"idea_id": "5-4-d"
+},
+{
+"id": "2023-second-session-biology-032",
+"question": "ادرس الجدول المقابل، ثم استنتج أين يوجد DNA لأوليات النواة فى الكائن المشار إليه بالحرف (A) ؟ (دور ثانٍ ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "البلاستيدات فقط"
+},
+{
+"k": "ب",
+"t": "الميتوكوندريا فقط"
+},
+{
+"k": "ج",
+"t": "البلاستيدات والميتوكوندريا"
+},
+{
+"k": "د",
+"t": "البلاستيدات والميتوكوندريا والنواة"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=13",
+"explanation": "الكائن (A) به كروموسومات وصبغ الكلوروفيل، فهو نبات حقيقى النواة. DNA أوليات النواة يوجد فيه داخل البلاستيدات والميتوكوندريا، أما DNA النواة فيوجد فى الكروموسومات.",
+"figure": "figs/bi/2023-second-session-biology/q32.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 32,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 13,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=13"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2024-first-session-biology-035",
+"question": "أى العبارات الآتية تصف DNA الذى لا يحمل شفرة ؟ (دور أول ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "لا يتواجد ضمن المحتوى الچينى للكائن الحى"
+},
+{
+"k": "ب",
+"t": "قطع من DNA لا تنسخ ولا تترجم إلى بروتين"
+},
+{
+"k": "ج",
+"t": "لا يمكن عزله من خلايا حقيقيات النواة"
+},
+{
+"k": "د",
+"t": "موجود فقط على بعض كروموسومات حقيقيات النواة"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=14",
+"explanation": "DNA الذى لا يحمل شفرة هو قطع لا تنسخ ولا تترجم إلى بروتين.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 35,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 14,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=14"
+},
+"idea_id": "5-4-d"
+},
+{
+"id": "2024-second-session-biology-032",
+"question": "ما الفرق بين جزيئات DNA الموجودة داخل الميتوكوندريا وداخل البلاستيدة الخضراء لخلية نباتية ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "الشكل النهائى لجزيئات DNA فى كليهما"
+},
+{
+"k": "ب",
+"t": "نوع وعدد البروتينات الذى يقوم كل منهما بإنتاجه"
+},
+{
+"k": "ج",
+"t": "ارتباط طرفى كل جزىء منهما بروابط تساهمية"
+},
+{
+"k": "د",
+"t": "طريقة نسخ كل منهما إلى mRNA"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=15",
+"explanation": "DNA الميتوكوندريا والبلاستيدات كلاهما حلقى، لكن كلًا منهما يحمل شفرة بروتينات مختلفة فى النوع والعدد.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 32,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 15,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=15"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2024-second-session-biology-033",
+"question": "أى مما يلى يصف الچينوم فى حقيقيات النواة ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "نسبة الأجزاء التى تحمل شفرة فيها أقل من نسبتها فى أوليات النواة"
+},
+{
+"k": "ب",
+"t": "هناك علاقة طردية بين كمية الچينوم وتعقيد الكائن الحى"
+},
+{
+"k": "ج",
+"t": "هناك دائمًا نسخ عديدة من چين يحمل شفرة بناء بروتين"
+},
+{
+"k": "د",
+"t": "يتواجد DNA المتكرر فقط عند أطراف الكروموسومات"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=16",
+"explanation": "معظم DNA حقيقيات النواة لا يحمل شفرة، فنسبة الأجزاء المشفرة فيها أقل من أوليات النواة.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 33,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 16,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=16"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2025-first-session-026",
+"question": "إذا علمت أن نواة فطر الخميرة تحتوى على 16 كروموسوم وبلازميد واحد، فكم عدد جزيئات الحمض النووى DNA التى سيتم تضاعفها قبل انقسام الخلية ؟ (دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "16"
+},
+{
+"k": "ب",
+"t": "17"
+},
+{
+"k": "ج",
+"t": "32"
+},
+{
+"k": "د",
+"t": "34"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=20",
+"explanation": "١٦ كروموسومًا = ١٦ جزىء DNA، بالإضافة إلى البلازميد، فالعدد = ١٧",
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 26,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 20,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=20"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2025-first-session-027",
+"question": "الشكل المقابل يمثل خلية بكتيرية ومادتها الوراثية،\n(١) أى الأجزاء المشار إليها بالحروف يمثل چينوم الخلية ؟ (دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "(A) فقط"
+},
+{
+"k": "ب",
+"t": "(B) فقط"
+},
+{
+"k": "ج",
+"t": "(B) و (C)"
+},
+{
+"k": "د",
+"t": "(A) و (B) و (C)"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=21",
+"explanation": "چينوم الخلية البكتيرية يشمل DNA الكروموسومى (B) والبلازميدات (C).",
+"figure": "figs/bi/2025-first-session/q27.png",
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 21,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=21"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2025-sample-exams-091",
+"question": "أى مما يلى يعبر عن چينوم الأميبا ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "تتابعات النيوكليوتيدات التى تبنى البروتينات"
+},
+{
+"k": "ب",
+"t": "تتابعات النيوكليوتيدات التى تساهم فى بناء الريبوسومات"
+},
+{
+"k": "ج",
+"t": "تتابعات النيوكليوتيدات الموجودة على الكروموسومات"
+},
+{
+"k": "د",
+"t": "تتابعات النيوكليوتيدات التى تبنى mRNA"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=17",
+"explanation": "الچينوم هو كل المحتوى الچينى، أى كل تتابعات النيوكليوتيدات الموجودة على الكروموسومات.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 91,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 17,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=17"
+},
+"idea_id": "5-4-e"
+},
+{
+"id": "2025-sample-exams-092",
+"question": "أى أجزاء الحيوان المنوى يحتوى على DNA تلتحم نهاياته ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "الرأس"
+},
+{
+"k": "ب",
+"t": "العنق"
+},
+{
+"k": "ج",
+"t": "القطعة الوسطى"
+},
+{
+"k": "د",
+"t": "الذيل"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=18",
+"explanation": "القطعة الوسطى بها الميتوكوندريا التى تحتوى DNA حلقيًا (تلتحم نهاياته).",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 92,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 18,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=18"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2025-sample-exams-093",
+"question": "الرسم التالى يوضح مراحل تكثيف الحمض النووى DNA فى حقيقيات النواة، أى من المراحل الخمس الموضحة بالرسم تمثل مرحلة تكوين الكروماتين ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "B"
+},
+{
+"k": "ب",
+"t": "C"
+},
+{
+"k": "ج",
+"t": "D"
+},
+{
+"k": "د",
+"t": "E"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=19",
+"explanation": "الكروماتين يتكون من التفاف DNA حول الهستونات وتكثفه فى ألياف، وهى المرحلة C",
+"figure": "figs/bi/2025-sample-exams/q93.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 93,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 19,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=19"
+},
+"idea_id": "5-4-c"
+},
+{
+"id": "2025-second-session-027",
+"question": "الشكل المقابل يمثل خلية بكتيرية ومادتها الوراثية،\n(٢) أى مما يلى صحيح عن جزيئات الحمض النووى الموضحة بالشكل ؟ (دور ثانٍ ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "جزىء واحد مفرد الشريط"
+},
+{
+"k": "ب",
+"t": "جزىء واحد مزدوج الشريط"
+},
+{
+"k": "ج",
+"t": "جزىء واحد مزدوج الشريط وثلاثة جزيئات مفردة الشريط"
+},
+{
+"k": "د",
+"t": "أربعة جزيئات مزدوجة الشريط"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=22",
+"explanation": "الكروموسوم البكتيرى (B) جزىء DNA مزدوج حلقى، والبلازميدات الثلاثة (C) جزيئات DNA مزدوجة أيضًا، فالعدد ٤",
+"figure": "figs/bi/2025-second-session/q27.png",
+"source": {
+"category": "الدور الثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني",
+"year": 2025,
+"label": "دور ثانٍ ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ ٢٠٢٥",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 22,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=22"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2025-second-session-028",
+"question": "أى العبارات التالية لا تعد صحيحة عن البلازميدات ؟ (دور ثانٍ ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "جزيئات حلقية من DNA"
+},
+{
+"k": "ب",
+"t": "تتواجد داخل الميتوكوندريا والبلاستيدات"
+},
+{
+"k": "ج",
+"t": "تتضاعف بنفس إنزيمات تضاعف DNA فى حقيقيات النواة"
+},
+{
+"k": "د",
+"t": "تعد جزءًا من المحتوى الچينى للخميرة"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=23",
+"explanation": "البلازميدات توجد فى البكتيريا والخميرة، ولا توجد داخل الميتوكوندريا والبلاستيدات.",
+"figure": null,
+"source": {
+"category": "الدور الثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني",
+"year": 2025,
+"label": "دور ثانٍ ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ ٢٠٢٥",
+"position": 28,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 23,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=23"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2026-first-session-030",
+"question": "أى مما يلى صحيح بالنسبة للحمض النووى DNA فى أوليات النواة ؟ (دور أول ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "دائرى ومعقد بالبروتين"
+},
+{
+"k": "ب",
+"t": "شريط مفرد متصل بغشاء الخلية"
+},
+{
+"k": "ج",
+"t": "على هيئة كروموسومات"
+},
+{
+"k": "د",
+"t": "غير مرتبط بالبروتينات"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=54",
+"explanation": "DNA فى أوليات النواة جزيء دائرى مزدوج حر غير مرتبط بالبروتينات.",
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2026,
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٦",
+"position": 30,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 54,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=54"
+},
+"idea_id": "5-4-a"
+},
+{
+"id": "2026-first-session-031",
+"question": "ادرس الشكل المقابل، ثم حدد نوع البروتين المكون له : (دور أول ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "تنظيمى وغير هيستونى"
+},
+{
+"k": "ب",
+"t": "تركيبى هيستونى"
+},
+{
+"k": "ج",
+"t": "تركيبى"
+},
+{
+"k": "د",
+"t": "تنظيمى"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=55",
+"explanation": "الشكل جسم مضاد، وهو بروتين تنظيمى. أما البروتينات الهيستونية وغير الهيستونية فهى بروتينات الكروموسومات المرتبطة بـ DNA.",
+"figure": "figs/bi/2026-first-session/q31.png",
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2026,
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٦",
+"position": 31,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 55,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=55"
+},
+"idea_id": "5-4-b"
+},
+{
+"id": "2026-sample-exams-064",
+"question": "البلازميدات فى البكتيريا تشبه DNA فى حقيقيات النواة من ناحية .......... (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "شكلها الخطى وارتباطها بالهستونات"
+},
+{
+"k": "ب",
+"t": "احتواؤها على نسبة عالية من الچينات غير المشفرة"
+},
+{
+"k": "ج",
+"t": "احاطتها بغشاء نووى"
+},
+{
+"k": "د",
+"t": "قدرتها على التضاعف فى نفس الوقت مع جزىء DNA الرئيسى"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=24",
+"explanation": "البلازميدات تتضاعف بنفس توقيت تضاعف الكروموسوم البكتيرى، وهى صفة تشبه تضاعف DNA قبل الانقسام فى حقيقيات النواة.",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -2911,20 +1247,37 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 74,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 33,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=33"
+"position": 64,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 24,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=24"
 },
-"idea_id": "bi-5-4-d"
+"idea_id": "5-4-a"
 },
 {
-"id": "2026-sample-exams-075",
-"question": "أيهما أكثر خطورة على حياة الكائن الحى : (استرشادى ٢٦)\nحدوث خطأ أثناء تضاعف DNA أم حدوث خطأ أثناء عملية الترجمة ؟ فسر إجابتك.",
-"options": [],
-"answer": "حدوث خطأ أثناء تضاعف DNA أكثر خطورة، لأنه يسبب تغيرًا دائمًا فى المعلومات الوراثية (طفرة) ينتقل إلى الخلايا الناتجة من الانقسام وقد يورث للأجيال التالية، ويظهر فى كل البروتينات الناتجة من هذا الچين.أما خطأ الترجمة فيؤثر على جزىء بروتين واحد فقط ولا يورث.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=59",
-"explanation": null,
+"id": "2026-sample-exams-065",
+"question": "أى مما يلى يفسر تطابق نسب القواعد فى جزيئات DNA لنسيجين مختلفين فى نفس الكائن الحى ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "جميع الخلايا الجسدية للكائن الواحد تحمل نفس المحتوى الچينى"
+},
+{
+"k": "ب",
+"t": "كل نسيج له الچينوم الخاص به"
+},
+{
+"k": "ج",
+"t": "يتغير تركيب DNA حسب نوع الخلية"
+},
+{
+"k": "د",
+"t": "يختلف ترتيب القواعد من نسيج إلى آخر"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=25",
+"explanation": "جميع الخلايا الجسدية للكائن الواحد تحمل نفس المحتوى الچينى، فتتطابق نسب القواعد.",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -2942,13 +1295,108 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 75,
-"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
-"q": 59,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=59"
+"position": 65,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 25,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=25"
 },
-"type": "essay",
-"idea_id": "bi-5-4-h"
+"idea_id": "5-4-e"
+},
+{
+"id": "2026-sample-exams-066",
+"question": "قام عالم بتحليل عينة DNA، وجد أنها تحتوى على بروتينات هستونية وعدد من الچينات بها تسلسلات مشفرة وغير مشفرة، أى الكائنات التالية لديه هذه العينة ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "البكتيريا"
+},
+{
+"k": "ب",
+"t": "فيروس شلل الأطفال"
+},
+{
+"k": "ج",
+"t": "فطر الخميرة"
+},
+{
+"k": "د",
+"t": "البكتيريوفاج"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=26",
+"explanation": "البروتينات الهستونية والتسلسلات المشفرة وغير المشفرة صفات DNA حقيقيات النواة، مثل فطر الخميرة.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 66,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 26,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=26"
+},
+"idea_id": "5-4-d"
+},
+{
+"id": "2026-sample-exams-067",
+"question": "ما أهمية وجود غشاء نووى حول DNA فى حقيقيات النواة ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "حماية المادة الوراثية وإجراء عمليات النسخ بدقة"
+},
+{
+"k": "ب",
+"t": "تسهيل انتقال الچينات إلى الخلايا المجاورة"
+},
+{
+"k": "ج",
+"t": "زيادة عدد الكروموسومات بشكل عشوائى"
+},
+{
+"k": "د",
+"t": "زيادة التعقيد بارتباط DNA بالبروتينات الهستونية"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=27",
+"explanation": "الغشاء النووى يحمى المادة الوراثية وينظم عمليات النسخ بدقة.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 67,
+"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"q": 27,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=27"
+},
+"idea_id": "5-4-e"
 }
 ]
 }

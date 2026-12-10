@@ -1,84 +1,1060 @@
 {
 "lesson": "6-1",
-"title": "علم الجيولوجيا",
+"title": "البروتينات والأحماض النووية الريبوزية RNA",
 "chapter": 6,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past",
 "questions": [
 {
-"id": "2025-first-session-034",
-"question": "أثبتت دراسة مصرية أسترالية لجبال النوبة بالصحراء الشرقية أن صخور هذه المنطقة تحتوى على كميات اقتصادية من الذهب، ما فرع علم الجيولوجيا المسئول عن تلك الدراسة ؟ (استرشادى ، دور أول ٢٥)",
+"id": "2021-first-session-biology-043",
+"question": "الرسم الذى أمامك يوضح مجموعة من العمليات الحيوية التى تتم داخل إحدى الخلايا، ولكى يقوم الحمض النووى بإنتاج التركيب (س) فإنه يحتاج للقيام بعمليتين متتاليتين، استنتج العمليتين على الترتيب .......... (دور أول ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "علم المعادن"
+"t": "التضاعف / النسخ"
 },
 {
 "k": "ب",
-"t": "علم الجيولوجيا التركيبية"
+"t": "التضاعف / الترجمة"
 },
 {
 "k": "ج",
-"t": "علم الجيوكيمياء"
+"t": "النسخ / الترجمة"
 },
 {
 "k": "د",
-"t": "علم الطبقات"
+"t": "النسخ / التضاعف"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=10",
-"explanation": "معرفة نسبة الذهب فى صخور المنطقة دراسة للتركيب الكيميائى للصخور، وهو مجال الجيوكيمياء.",
-"figure": null,
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=42",
+"explanation": "DNA ينسخ إلى mRNA (النسخ) ثم يترجم إلى البروتين (س) على الريبوسومات (الترجمة).",
+"figure": "figs/bi/2021-first-session-biology/q43.png",
 "source": {
-"category": "الدور الأول",
+"category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+"category": "الدور الأول (أحياء)",
+"year": 2021,
+"label": "دور أول (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 34,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 10,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=10"
+"exam": "دور أول (أحياء) ٢٠٢١",
+"position": 43,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 42,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=42"
 },
-"idea_id": "bi-6-1-a"
+"idea_id": "6-1-d"
 },
 {
-"id": "2025-first-session-035",
-"question": "ادرس الشكل المقابل الذى يوضح مكونات كوكب الأرض الرئيسية، أى الرسومات البيانية التالية صحيح عن مكونات كوكب الأرض الرئيسية ؟ (دور أول ٢٥)",
+"id": "2021-second-session-biology-043",
+"question": "أى البروتينات الآتية يدخل فى تركيب الحراشيف فى الزواحف والقشور فى الأسماك ؟ (دور ثانٍ ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "أ"
+"t": "الميوسين"
 },
 {
 "k": "ب",
-"t": "ب"
+"t": "الأكتين"
 },
 {
 "k": "ج",
-"t": "ج"
+"t": "الكيراتين"
 },
 {
 "k": "د",
-"t": "د"
+"t": "الكولاچين"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=1",
+"explanation": "الكيراتين بروتين تركيبى يدخل فى تركيب الحراشيف والقشور والشعر والأظافر.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
+"position": 43,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 1,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=1"
+},
+"idea_id": "6-1-a"
+},
+{
+"id": "2021-trial-june-biology-037",
+"question": "ادرس الشكل المقابل الذى يوضح شريط لحمض نووى، ثم حدد ما الذى يشير إليه الرمزين (س) ، (ص) على الترتيب ؟ (تجريبى / يونيو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "مجموعة فوسفات / جوانين"
+},
+{
+"k": "ب",
+"t": "مجموعة هيدروكسيل / ثايمين"
+},
+{
+"k": "ج",
+"t": "مجموعة فوسفات / يوراسيل"
+},
+{
+"k": "د",
+"t": "مجموعة هيدروكسيل / سيتوزين"
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=20",
-"explanation": "القطاع يمر بمركز الأرض : (A) ، (E) القشرة و (B) ، (D) الوشاح و (C) اللُب. الكثافة تزداد نحو المركز ثم تقل بعده، فيكون المنحنى قمته عند (C).",
-"figure": "figs/bi/2025-first-session/q35.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=6",
+"explanation": "السكر ريبوز فالحمض النووى RNA ولا يحتوى على الثايمين. (س) فى طرف السلسلة عند ذرة الكربون 3′ وهى مجموعة هيدروكسيل، و (ص) قاعدة نيتروچينية مثل السيتوزين.",
+"figure": "figs/bi/2021-trial-june-biology/q37.png",
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 6,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=6"
+},
+"idea_id": "6-1-c"
+},
+{
+"id": "2021-trial-june-biology-038",
+"question": "ما العمليات الضرورية التى تحدث فى الخلية لإتمام بناء تحت وحدتى الريبوسوم ؟ (تجريبى / يونيو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "نسخ mRNA فى النواة وترجمته فى السيتوبلازم إلى ٧٠ نوع من عديد الببتيد"
+},
+{
+"k": "ب",
+"t": "نسخ rRNA فى النوية واتحاده مع ٧٠ نوع من عديد الببتيد فى السيتوبلازم"
+},
+{
+"k": "ج",
+"t": "نسخ rRNA فى النوية وترجمة mRNA فى السيتوبلازم إلى ٧٠ نوع من عديد الببتيد"
+},
+{
+"k": "د",
+"t": "نسخ rRNA فى النواة واتحاده مع ٧٠ نوع من عديد الببتيد فى السيتوبلازم"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=7",
+"explanation": "تحت وحدتى الريبوسوم تتكونان من rRNA الذى ينسخ فى النوية و ٧٠ نوع من عديد الببتيد تترجم من mRNA فى السيتوبلازم.",
+"figure": null,
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 7,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=7"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2021-trial-june-biology-042",
+"question": "ادرس الرسم البيانى المقابل، ثم حدد ما الرمز الذى يشير إلى بوليمر mRNA أثناء الترجمة ؟ (تجريبى / يونيو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "س"
+},
+{
+"k": "ب",
+"t": "ص"
+},
+{
+"k": "ج",
+"t": "ع"
+},
+{
+"k": "د",
+"t": "ل"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=41",
+"explanation": "mRNA شريط مفرد لا يرتبط بنفسه بروابط هيدروچينية، فعدد روابطه أقل ما يمكن.",
+"figure": "figs/bi/2021-trial-june-biology/q42.png",
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 42,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 41,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=41"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2022-first-session-biology-041",
+"question": "ما تتابع النيوكليوتيدات فى الچين اللازم لنسخ آخر تسع نيوكليوتيدات فى جزىء tRNA ؟ (دور أول ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "TACGATTTC"
+},
+{
+"k": "ب",
+"t": "CCATACGAT"
+},
+{
+"k": "ج",
+"t": "TACGATCCA"
+},
+{
+"k": "د",
+"t": "GATCTTGGT"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=8",
+"explanation": "ينتهى الطرف 3′ لجزىء tRNA بالتتابع CCA فالچين الذى ينسخه ينتهى بالتتابع المكمل GGT كما فى (د).",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 41,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 8,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=8"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2022-first-session-biology-043",
+"question": "ما التشابه بين tRNA و DNA فى أوليات النواة ؟ (دور أول ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "ارتباط الأدينين مع الثايمين"
+},
+{
+"k": "ب",
+"t": "تلتف أجزاء من الجزىء لتكون حلقات"
+},
+{
+"k": "ج",
+"t": "وجود نهاية 3′ ، 5′"
+},
+{
+"k": "د",
+"t": "ارتباط الجوانين مع السيتوزين"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=10",
+"explanation": "فى tRNA ترتبط بعض قواعده ببعضها، وفى DNA يرتبط الجوانين مع السيتوزين فى الحالتين. أما DNA أوليات النواة فحلقى لا نهايات له، و tRNA لا يحتوى على الثايمين.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 43,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 10,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=10"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2022-second-session-biology-041",
+"question": "ما الذى يميز mRNA عن tRNA ، rRNA ؟ (دور ثانٍ ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "يحتوى على سكر الريبوز"
+},
+{
+"k": "ب",
+"t": "يُنسخ من DNA بواسطة RNA بوليميريز"
+},
+{
+"k": "ج",
+"t": "إمكانية ترجمته"
+},
+{
+"k": "د",
+"t": "يُنسخ من أحد أشرطة DNA"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=11",
+"explanation": "mRNA هو النوع الوحيد الذى يترجم إلى بروتين.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 41,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 11,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=11"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2022-second-session-biology-042",
+"question": "ادرس الشكل المقابل، ثم حدد ما الذى يمثله الشكل ؟ (دور ثانٍ ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "mRNA عديد الريبوسوم (بوليسوم)"
+},
+{
+"k": "ب",
+"t": "إنهاء الترجمة"
+},
+{
+"k": "ج",
+"t": "ذيل عديد الأدينين"
+},
+{
+"k": "د",
+"t": "بدء الترجمة"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=44",
+"explanation": "عدة ريبوسومات تترجم جزىء mRNA واحد فى نفس الوقت : عديد الريبوسوم (بوليسوم).",
+"figure": "figs/bi/2022-second-session-biology/q42.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 42,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 44,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=44"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2023-first-session-biology-036",
+"question": "إذا كانت نسبة الأدينين فى جزىء rRNA هى ١٥٪، فما نسبة البيريميدينات فى هذا الجزىء ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "١٥٪"
+},
+{
+"k": "ب",
+"t": "٣٥٪"
+},
+{
+"k": "ج",
+"t": "٥٠٪"
+},
+{
+"k": "د",
+"t": "يجب اختبارها كيميائيًا"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14",
+"explanation": "rRNA شريط مفرد فلا تتساوى فيه نسب القواعد المتكاملة، فلا يمكن حساب البيريميدينات إلا بالتحليل الكيميائى.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 36,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 14,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14"
+},
+"idea_id": "6-1-c"
+},
+{
+"id": "2023-first-session-biology-039",
+"question": "ادرس الشكل المقابل الذى يوضح تركيب أحد أنواع الأحماض النووية، ثم استنتج : (دور أول ٢٣ ، استرشادى ٢٥)\n(١) كم عدد الروابط الهيدروچينية الموجودة داخل الدائرة المشار إليها بالحرف (X) ؟\n(٢) ما المركب العضوى المشار إليه بالحرف (A) ؟",
+"options": [],
+"answer": "(١) صفر.(٢) هيكل سكر فوسفات للحمض النووى الريبوزى الناقل (tRNA).",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54",
+"explanation": null,
+"figure": "figs/bi/2023-first-session-biology/q39.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 39,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 54,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54"
+},
+"type": "essay",
+"idea_id": "6-1-c"
+},
+{
+"id": "2023-second-session-biology-035",
+"question": "أى نوع / أنواع من جزيئات RNA يعد مستقرًا كيميائيًا رغم أنه أحادى الشريط ؟ (دور ثانٍ ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "mRNA فقط"
+},
+{
+"k": "ب",
+"t": "tRNA فقط"
+},
+{
+"k": "ج",
+"t": "tRNA ، rRNA"
+},
+{
+"k": "د",
+"t": "mRNA ، tRNA"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=16",
+"explanation": "tRNA تلتف أجزاء منه وترتبط قواعدها بروابط هيدروچينية، فيكون مستقرًا رغم أنه أحادى الشريط.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 35,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 16,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=16"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2023-second-session-biology-036",
+"question": "حدث خلل فى أحد چينات rRNA فى خلية ما نتج عنه تكوين ٣ أنواع بدلًا من ٤ أنواع من rRNA، ما النتيجة المترتبة على ذلك ؟ (دور ثانٍ ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "تتوقف عمليات ترجمة البروتينات فى هذه الخلية"
+},
+{
+"k": "ب",
+"t": "تكوين ٦٩ نوعًا فقط من عديد الببتيد اللازم لبناء الريبوسومات"
+},
+{
+"k": "ج",
+"t": "يتكون تحت وحدتى الريبوسوم بشكل صحيح"
+},
+{
+"k": "د",
+"t": "mRNA لا يحمل شفرة بناء ٧٠ نوعًا من عديد الببتيد إلى السيتوبلازم"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=17",
+"explanation": "الريبوسوم يحتاج إلى ٤ أنواع من rRNA، فلا تتكون الريبوسومات وتتوقف ترجمة البروتينات.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 36,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 17,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=17"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2023-second-session-biology-037",
+"question": "أى الچينات التالية يعد مشتركًا بين جميع حقيقيات النواة ؟ (دور ثانٍ ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "چينات mRNA فقط"
+},
+{
+"k": "ب",
+"t": "چينات tRNA فقط"
+},
+{
+"k": "ج",
+"t": "چينات mRNA ، چينات tRNA"
+},
+{
+"k": "د",
+"t": "چينات tRNA ، چينات rRNA"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=18",
+"explanation": "جميع حقيقيات النواة تحتاج إلى tRNA و rRNA لترجمة البروتينات، فچيناتهما مشتركة. أما چينات mRNA فتختلف حسب البروتينات التى ينتجها كل كائن.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 18,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=18"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2023-second-session-biology-038",
+"question": "إذا كان جزىء الهيموجلوبين يتكون من ٤ سلاسل عديد الببتيد، سلسلتان تعرفان بسلاسل ألفا وسلسلتان تُعرفان بسلاسل بيتا، كم عدد أنواع الريبوسومات، وعدد أنواع الچينات المطلوبة لبناء جزىء الهيموجلوبين على الترتيب ؟ (دور ثانٍ ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "١ / ٢"
+},
+{
+"k": "ب",
+"t": "١ / ٤"
+},
+{
+"k": "ج",
+"t": "٤ / ١"
+},
+{
+"k": "د",
+"t": "٤ / ٤"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=46",
+"explanation": "نوع واحد من الريبوسومات يبنى كل البروتينات، والسلاسل نوعان (ألفا وبيتا) فتحتاج نوعين من الچينات.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 46,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=46"
+},
+"idea_id": "6-1-b"
+},
+{
+"id": "2023-second-session-biology-039",
+"question": "ادرس الجدول التالى الذى يوضح مكونات الأحماض النووية، ثم استنتج : (دور ثانٍ ٢٣)\n(١) ما الأرقام التى تشير إلى المكونات التى يمكن أن ترتبط بروابط هيدروچينية ثنائية ؟\n(٢) ما نوع الروابط التى تتكون بين المكون (٦) وكل من المكونين (٢) ، (٧) ؟",
+"options": [],
+"answer": "(١) (١) مع (٢) ، (٤) مع (٢).(٢) بين (٦) و (٢) رابطة تساهمية ، بين (٦) و (٧) رابطة تساهمية.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=56",
+"explanation": null,
+"figure": "figs/bi/2023-second-session-biology/q39.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 39,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 56,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=56"
+},
+"type": "essay",
+"idea_id": "6-1-c"
+},
+{
+"id": "2023-trial-biology-041",
+"question": "أى الخلايا التالية لا يمكنها إنتاج البروتينات ؟ (تجريبى ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "خلايا الدم الحمراء"
+},
+{
+"k": "ب",
+"t": "الخلايا العصبية"
+},
+{
+"k": "ج",
+"t": "خلايا الدم البيضاء"
+},
+{
+"k": "د",
+"t": "الخلايا الصارية"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=12",
+"explanation": "خلايا الدم الحمراء الناضجة ليس بها نواة ولا ريبوسومات فلا تنتج البروتينات.",
+"figure": null,
+"source": {
+"category": "تجريبي (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 41,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 12,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=12"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2023-trial-biology-042",
+"question": "أى الخصائص التالية تميز rRNA عن كل من tRNA و mRNA فى حقيقيات النواة ؟ (تجريبى ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "غياب قاعدة الثايمين"
+},
+{
+"k": "ب",
+"t": "وجود عديد النسخ من چيناته"
+},
+{
+"k": "ج",
+"t": "موقع أداء وظيفته"
+},
+{
+"k": "د",
+"t": "وحدات بنائه"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=13",
+"explanation": "يوجد من چينات rRNA عديد النسخ فى DNA لحاجة الخلية لأعداد كبيرة من الريبوسومات.",
+"figure": null,
+"source": {
+"category": "تجريبي (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 42,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 13,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=13"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2024-first-session-biology-038",
+"question": "أين يتم بناء rRNA فى الخلية النباتية ؟ (دور أول ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "النوية"
+},
+{
+"k": "ب",
+"t": "النواة"
+},
+{
+"k": "ج",
+"t": "السيتوبلازم"
+},
+{
+"k": "د",
+"t": "الريبوسومات"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=19",
+"explanation": "rRNA ينسخ داخل النوية.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 19,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=19"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2024-first-session-biology-039",
+"question": "أى مما يلى لا يوجد عند الطرف (5′) من تركيب جزىء mRNA ؟ (دور أول ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "موقع الارتباط بالريبوسوم"
+},
+{
+"k": "ب",
+"t": "تحت وحدة ريبوسوم صغيرة"
+},
+{
+"k": "ج",
+"t": "كودون البدء"
+},
+{
+"k": "د",
+"t": "مجموعة فوسفات حرة"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=47",
+"explanation": "عند الطرف 5′ لـ mRNA موقع الارتباط بالريبوسوم وكودون البدء ومجموعة فوسفات حرة. أما تحت وحدة الريبوسوم الصغيرة فليست من تركيبه.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 39,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 47,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=47"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2024-second-session-biology-037",
+"question": "ما الذى يميز الطرف (3′) فى الحمض النووى الريبوزى الرسول ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "يحتوى على ثلاث كودونات وقف"
+},
+{
+"k": "ب",
+"t": "يتصل به الريبوسوم عند بدء الترجمة"
+},
+{
+"k": "ج",
+"t": "لديه نسبة أكبر من قواعد الأدينين"
+},
+{
+"k": "د",
+"t": "ينسخ أولًا بواسطة RNA بوليميريز"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=20",
+"explanation": "يضاف إلى الطرف 3′ من mRNA ذيل عديد الأدينين، فنسبة قواعد الأدينين فيه أكبر.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 20,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=20"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2024-second-session-biology-040",
+"question": "أين يتم ارتباط الحمض الأمينى بجزىء tRNA ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "فى النواة"
+},
+{
+"k": "ب",
+"t": "فى السيتوبلازم"
+},
+{
+"k": "ج",
+"t": "عند موقع الأمينو أسيل"
+},
+{
+"k": "د",
+"t": "عند موقع الببتيديل"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=50",
+"explanation": "يرتبط الحمض الأمينى بجزىء tRNA فى السيتوبلازم.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 40,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 50,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=50"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2025-first-session-029",
+"question": "كم عدد القواعد النيتروچينية التى تميز جزيئات tRNA فى التركيب عن بعضها البعض ؟ (دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "صفر"
+},
+{
+"k": "ب",
+"t": "٣"
+},
+{
+"k": "ج",
+"t": "٦"
+},
+{
+"k": "د",
+"t": "عدد غير محدد"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=27",
+"explanation": "تتشابه جزيئات tRNA فى التركيب وتختلف فى ثلاث قواعد هى مضاد الكودون.",
+"figure": null,
 "source": {
 "category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
@@ -95,38 +1071,86 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول ٢٠٢٥",
-"position": 35,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=20"
+"position": 29,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 27,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=27"
 },
-"idea_id": "bi-6-1-c"
+"idea_id": "6-1-d"
 },
 {
-"id": "2025-sample-exams-113",
-"question": "كل مما يلى يغير شكل سطح الأرض ماعدا .......... (تجريبى / يونيو ٢١ ، استرشادى ٢٥)",
+"id": "2025-first-session-031",
+"question": "أى العبارات التالية صحيحة عن الكيراتين والثيروكسين ؟ (دور أول ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "دوران اللُب الخارجى حول اللُب الداخلى"
+"t": "يُبنى كلاهما عند نفس النوع من الريبوسومات"
 },
 {
 "k": "ب",
-"t": "درجة الحرارة والضغط تحت الأرض"
+"t": "يتكون كلاهما من نفس تتابع الأحماض الأمينية"
 },
 {
 "k": "ج",
-"t": "الرياح والسيول"
+"t": "يُبنى كلاهما عند ريبوسومات نفس النوع من الخلايا"
 },
 {
 "k": "د",
-"t": "الأنهار والبحيرات"
+"t": "يُبنى كلاهما من نفس الچين فى الچينوم البشرى"
 }
 ],
 "answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=2",
-"explanation": "الحرارة والضغط تحت الأرض (قوى داخلية) والرياح والسيول والأنهار (قوى خارجية) تغير شكل سطح الأرض. أما دوران اللُب الخارجى حول الداخلى فينشأ عنه المجال المغناطيسى للأرض.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=53",
+"explanation": "الكيراتين والثيروكسين يبنيان على نفس النوع من الريبوسومات، فكل الخلايا بها نوع واحد منها.",
 "figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 31,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 53,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=53"
+},
+"idea_id": "6-1-a"
+},
+{
+"id": "2025-sample-exams-099",
+"question": "أى مما يلى يعبر عن الجزيئات الثلاثة المختلفة (A ، B ، C) ؟ (استرشادى / دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "وحدات بناء بروتين"
+},
+{
+"k": "ب",
+"t": "بروتينات تركيبية"
+},
+{
+"k": "ج",
+"t": "بروتينات تنظيمية"
+},
+{
+"k": "د",
+"t": "مجموعات ألكيل (R)"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=2",
+"explanation": "الجزيئات الثلاثة أحماض أمينية (مجموعة أمين ومجموعة كربوكسيل ومجموعة R)، وهى وحدات بناء البروتين.",
+"figure": "figs/bi/2025-sample-exams/q99.png",
 "source": {
 "category": "النماذج الاسترشادية",
 "group": "أسئلة السنين السابقة",
@@ -143,37 +1167,37 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 113,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
+"position": 99,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
 "q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=2"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=2"
 },
-"idea_id": "bi-6-1-a"
+"idea_id": "6-1-d"
 },
 {
-"id": "2025-sample-exams-114",
-"question": "ما هو فرع الجيولوجيا الذى له تأثير كبير فى مجال الصناعة عن طريق تحليل الخامات الأولية لبعض الصناعات ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
+"id": "2025-sample-exams-100",
+"question": "إذا كانت نسبة الأدينين فى جزىء rRNA هى ١٥٪، فما نسبة البيريميدينات فى هذا الجزىء ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "جيولوجيا البترول"
+"t": "١٥٪"
 },
 {
 "k": "ب",
-"t": "الجيوفيزياء"
+"t": "٣٥٪"
 },
 {
 "k": "ج",
-"t": "الجيوكيمياء"
+"t": "٥٠٪"
 },
 {
 "k": "د",
-"t": "الجيولوجيا التركيبية"
+"t": "يجب اختبارها كيميائيًا"
 }
 ],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=6",
-"explanation": "الجيوكيمياء تدرس التركيب الكيميائى للصخور والمعادن، فتحلل الخامات الأولية للصناعة.",
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14",
+"explanation": "rRNA شريط مفرد فلا تتساوى فيه نسب القواعد المتكاملة، فلا يمكن حساب البيريميدينات إلا بالتحليل الكيميائى.",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -191,277 +1215,117 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 114,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 6,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=6"
+"position": 100,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 14,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=14"
 },
-"idea_id": "bi-6-1-a"
+"idea_id": "6-1-c"
 },
 {
-"id": "2025-sample-exams-115",
-"question": "مكونان من المكونات الرئيسية للأرض يتصرفان تصرف الموائع ويتشاركان بوجود الحديد بهما ولكن بالأول تيارات حمل والثانى ضغط مرتفع جدًا، فما هما على الترتيب ؟ «علمًا بأن الموائع هى السوائل والغازات» (استرشادى ٢٥)",
+"id": "2025-sample-exams-104",
+"question": "أين يتم بناء كل من التركيبين المشار إليهما بالحرفين (A) و (D) على الترتيب ؟ (استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "القشرة القارية / اللُب الداخلى"
+"t": "النواة / النوية"
 },
 {
 "k": "ب",
-"t": "الأسينوسفير / اللُب الخارجى"
+"t": "النواة / السيتوبلازم"
 },
 {
 "k": "ج",
-"t": "القشرة المحيطية / اللُب الخارجى"
+"t": "السيتوبلازم / النوية"
 },
 {
 "k": "د",
-"t": "الأسينوسفير / اللُب الداخلى"
+"t": "النوية / النواة"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=26",
+"explanation": "(A) هو mRNA ينسخ فى النواة، و (D) تحت وحدة الريبوسوم الكبيرة تبنى فى النوية.",
+"figure": "figs/bi/2025-sample-exams/q104.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 104,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 26,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=26"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2025-sample-exams-109",
+"question": "ادرس الشكل المقابل الذى يوضح تركيب أحد أنواع الأحماض النووية، ثم استنتج : (دور أول ٢٣ ، استرشادى ٢٥)\n(١) كم عدد الروابط الهيدروچينية الموجودة داخل الدائرة المشار إليها بالحرف (X) ؟\n(٢) ما المركب العضوى المشار إليه بالحرف (A) ؟",
+"options": [],
+"answer": "(١) صفر.(٢) هيكل سكر فوسفات للحمض النووى الريبوزى الناقل (tRNA).",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54",
+"explanation": null,
+"figure": "figs/bi/2025-sample-exams/q109.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 109,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 54,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=54"
+},
+"type": "essay",
+"idea_id": "6-1-c"
+},
+{
+"id": "2025-second-session-030",
+"question": "ما الدور الرئيسى للحمض النووى الريبوسومى rRNA ؟ (دور ثانٍ ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "ينقل المعلومات الچينية من النواة إلى السيتوبلازم"
+},
+{
+"k": "ب",
+"t": "يبنى سلاسل عديد الببتيد المكونة للبروتينات"
+},
+{
+"k": "ج",
+"t": "يرتبط بكودونات الأحماض الأمينية"
+},
+{
+"k": "د",
+"t": "يعدل تركيب الأحماض النووية الريبوزية الأخرى"
 }
 ],
 "answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=15",
-"explanation": "الأسينوسفير مادة صخرية لدنة تتصرف كالموائع وبها تيارات حمل تحرك القارات. اللُب الخارجى سائل من مصهور الحديد والنيكل تحت ضغط مرتفع جدًا.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 115,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 15,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=15"
-},
-"idea_id": "bi-6-1-c"
-},
-{
-"id": "2025-sample-exams-116",
-"question": "فى أى نطاقين من نطاقات الأرض تعتبر السيليكا أكثر المكونات وفرة من حيث نسبة تواجدها ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "القشرة الأرضية والغلاف الصخرى"
-},
-{
-"k": "ب",
-"t": "الوشاح السفلى واللُب الخارجى"
-},
-{
-"k": "ج",
-"t": "اللُب الداخلى والقشرة المحيطية"
-},
-{
-"k": "د",
-"t": "اللُب الداخلى والأسينوسفير"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=16",
-"explanation": "السيليكا (SiO₂) أكثر المكونات وفرة فى القشرة الأرضية والغلاف الصخرى (الليثوسفير).",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 116,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 16,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=16"
-},
-"idea_id": "bi-6-1-c"
-},
-{
-"id": "2025-sample-exams-117",
-"question": "فى المجسم التالى، النطاقات (A) ، (B) ، (C) ، (D) تمثل أجزاء من القشرة الأرضية والوشاح : (استرشادى ٢٥)\nأى العبارات التالية تعبر بشكل صحيح عن النطاقات (A) ، (B) ، (C) ، (D) ؟",
-"options": [
-{
-"k": "أ",
-"t": "النطاق (B) يتكون من صخور السيما البازلتية، والنطاق (C) يمثل صخور الليثوسفير الصلبة"
-},
-{
-"k": "ب",
-"t": "النطاقان (A) ، (B) يمثلان القشرة الأرضية، والنطاقان (C) ، (D) يمثلان الجزء العلوى من الوشاح"
-},
-{
-"k": "ج",
-"t": "النطاق (A) يتكون من صخور السيال الجرانيتية، والنطاق (D) يمثل جزء مائع من سيليكات الحديد والماغنسيوم"
-},
-{
-"k": "د",
-"t": "النطاقان (A) ، (B) يتكونان من صخور صلبة أكبر كثافة من صخور النطاقان (C) ، (D) المائعة اللدنة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=17",
-"explanation": "(A) قشرة قارية من صخور السيال الجرانيتية، و (C) قشرة محيطية. (D) الأسينوسفير، جزء لدن مائع من الوشاح يتكون من سيليكات الحديد والماغنسيوم.",
-"figure": "figs/bi/2025-sample-exams/q117.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 117,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=17"
-},
-"idea_id": "bi-6-1-c"
-},
-{
-"id": "2025-sample-exams-118",
-"question": "إذا علمت أن كتلة نواة الأرض هى (س)، فإن كتلة القشرة الأرضية والوشاح معًا تساوى .......... (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "١/٢ س"
-},
-{
-"k": "ب",
-"t": "٢ س"
-},
-{
-"k": "ج",
-"t": "٣ س"
-},
-{
-"k": "د",
-"t": "١/٦ س"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=18",
-"explanation": "كتلة اللُب تساوى تقريبًا ثلث كتلة الأرض، فكتلة القشرة والوشاح معًا ثلثا كتلة الأرض. أى ضعف كتلة اللُب = ٢ س",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 118,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 18,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=18"
-},
-"idea_id": "bi-6-1-d"
-},
-{
-"id": "2025-sample-exams-119",
-"question": "الشكلان المقابلان يوضحان أجزاء من نطاقات الأرض، (L) مسئول عن حركة القارات و (M) مسئول عن نشأة المجال المغناطيسى، أى الاختيارات التالية صحيح ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "(X) ، (Y) لهما نفس الحالة الفيزيائية"
-},
-{
-"k": "ب",
-"t": "(X) ، (Y) لهما نفس الكثافة"
-},
-{
-"k": "ج",
-"t": "(Z) ، (Y) يدخل فى تركيبهما النيكل"
-},
-{
-"k": "د",
-"t": "(Z) ، (Y) لهما نفس درجة الحرارة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=19",
-"explanation": "(X) القشرة و (L) الأسينوسفير و (Z) الوشاح السفلى، و (M) اللُب الخارجى و (Y) اللُب الداخلى. القشرة واللُب الداخلى كلاهما صلب.",
-"figure": "figs/bi/2025-sample-exams/q119.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 119,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 19,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=19"
-},
-"idea_id": "bi-6-1-c"
-},
-{
-"id": "2025-second-session-034",
-"question": "ما السبب فى زيادة الكثافة تدريجيًا داخل اللُب الخارجى مع زيادة العمق فى باطن الأرض ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "زيادة الضغط المؤثر على مكوناته"
-},
-{
-"k": "ب",
-"t": "زيادة درجة الحرارة تدريجيًا"
-},
-{
-"k": "ج",
-"t": "تغير التركيب الكيميائى"
-},
-{
-"k": "د",
-"t": "وجود المجال المغناطيسى للأرض"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=21",
-"explanation": "يزداد الضغط مع العمق فتنضغط مكونات اللُب الخارجى وتزداد كثافتها.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=29",
+"explanation": "rRNA يدخل فى تركيب الريبوسومات التى تبنى سلاسل عديد الببتيد.",
 "figure": null,
 "source": {
 "category": "الدور الثاني",
@@ -479,325 +1343,117 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور ثانٍ ٢٠٢٥",
-"position": 34,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=21"
+"position": 30,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 29,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=29"
 },
-"idea_id": "bi-6-1-c"
-},
-{
-"id": "2026-first-session-036",
-"question": "عند دراسة مجموعة طبقات غنية بالمواد الأولية اللازمة للصناعات الكيميائية فإننا نعتمد على علماء متخصصين فى .......... (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "الجيوفيزياء لتحديد نسبة الكبريت"
+"idea_id": "6-1-d"
 },
 {
-"k": "ب",
-"t": "الجيولوجيا التركيبية لاكتشاف الصوديوم"
-},
-{
-"k": "ج",
-"t": "علم المعادن والبلورات لاكتشاف الكلور"
-},
-{
-"k": "د",
-"t": "الجيوكيمياء لتحديد نسبة الكبريت"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=25",
-"explanation": "الجيوكيمياء تدرس التركيب الكيميائى للصخور ونسب العناصر فيها مثل الكبريت.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 36,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=25"
-},
-"idea_id": "bi-6-1-a"
-},
-{
-"id": "2026-first-session-037",
-"question": "فسر العلماء حالة اللب الخارجى الفيزيائية من خلال تحليل : (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "صور الأقمار الصناعية لمركز الأرض"
-},
-{
-"k": "ب",
-"t": "مسار الموجات الزلزالية"
-},
-{
-"k": "ج",
-"t": "الحمم المنطلقة من ثورات البراكين"
-},
-{
-"k": "د",
-"t": "عينات الصخور النارية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=26",
-"explanation": "الموجات الزلزالية الثانوية لا تنفذ خلال اللب الخارجى، مما يدل على أنه سائل.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 37,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=26"
-},
-"idea_id": "bi-6-1-b"
-},
-{
-"id": "2026-sample-exams-080",
-"question": "اشترك ٣ علماء مختلفين كل منهم متخصص فى أحد فروع علم الجيولوجيا الآتية (الجيوفيزياء - الجيوكيمياء - علم المعادن والبلورات) للقيام بـ .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "البحث عن الفحم فى الصحراء الشرقية"
-},
-{
-"k": "ب",
-"t": "البحث عن معدن البلاتين قرب الحدود الجنوبية"
-},
-{
-"k": "ج",
-"t": "بناء منشأة صناعية قرب منخفض القطارة"
-},
-{
-"k": "د",
-"t": "حفر آبار للمياه الجوفية قرب الوادى الجديد"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=11",
-"explanation": "الجيوفيزياء والجيوكيمياء وعلم المعادن تتكامل فى البحث عن الخامات المعدنية مثل البلاتين.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 80,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=11"
-},
-"idea_id": "bi-6-1-a"
-},
-{
-"id": "2026-sample-exams-081",
-"question": "وادى الحيتان بمحافظة الفيوم به هياكل لحيتان قديمة، أى أفرع الجيولوجيا الذى لا يعتمد عليه لحماية هذه الهياكل ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "الجيولوجيا الطبيعية"
-},
-{
-"k": "ب",
-"t": "علم الأحافير"
-},
-{
-"k": "ج",
-"t": "الجيولوجيا التركيبية"
-},
-{
-"k": "د",
-"t": "علم المعادن والبلورات"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=12",
-"explanation": "حماية الهياكل تعتمد على علم الأحافير لدراستها، والجيولوجيا الطبيعية والتركيبية لدراسة العوامل والقوى المؤثرة على الصخور الحاوية لها. أما علم المعادن والبلورات فلا يرتبط بذلك.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 81,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=12"
-},
-"idea_id": "bi-6-1-a"
-},
-{
-"id": "2026-sample-exams-082",
-"question": "للكثير من العلماء والمهندسين المصريين دور كبير فى حرب أكتوبر المجيدة عام ١٩٧٣م ومنهم الجيولوجيين الذين ساهموا بشكل كبير بعلومهم فى كل المجالات الآتية ماعدا .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "الجيولوجيا الطبيعية ودورها فى دراسة أرض المعركة والتأثيرات المناخية"
-},
-{
-"k": "ب",
-"t": "جيولوجيا المياه الجوفية لحفر آبار يستفاد منها الجنود وإقامة المعسكرات بجوارها"
-},
-{
-"k": "ج",
-"t": "الجيولوجيا الهندسية لإقامة أنفاق يختبئ فيها الجنود"
-},
-{
-"k": "د",
-"t": "الجيوفيزياء لدراسة تسارع المركبات على الرمال واتجاه الرياح"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=13",
-"explanation": "الجيوفيزياء تدرس الخواص الفيزيائية للأرض وليس تسارع المركبات واتجاه الرياح.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 82,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=13"
-},
-"idea_id": "bi-6-1-a"
-},
-{
-"id": "2026-sample-exams-083",
-"question": "أى مما يلى لا يعد من أهمية علم الجيولوجيا ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "استكشاف الموارد الطبيعية مثل النفط والمعادن"
-},
-{
-"k": "ب",
-"t": "فهم تاريخ الأرض والعمليات الجيولوجية التى حدثت فيها"
-},
-{
-"k": "ج",
-"t": "الاستفادة من المياه الجوفية فى الزراعة"
-},
-{
-"k": "د",
-"t": "التنبؤ بالكوارث الطبيعية مثل الزلازل والبراكين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=14",
+"id": "2026-first-session-034",
+"question": "فى خلايا حقيقيات النواة، اذكر نوع ودور الأحماض النووية الريبوزية التى تتميز بالآتى : (دور أول ٢٦)\n(أ) وجود روابط هيدروچينية.\n(ب) يتم تكوينه فى النوية.",
+"options": [],
+"answer": "(أ) tRNA : توجد به روابط هيدروچينية داخلية بين بعض قواعده، ويقوم بنقل الأحماض الأمينية إلى الريبوسوم أثناء الترجمة.(ب) rRNA : يتكون فى النوية، ويرتبط ٤ أنواع منه مع ٧٠ نوعًا من عديدات الببتيد لتكوين الريبوسوم (المسئول عن تخليق البروتين).",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=61",
 "explanation": null,
 "figure": null,
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
+"category": "الدور الأول",
 "year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 83,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=14"
+"exam": "دور أول ٢٠٢٦",
+"position": 34,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 61,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=61"
 },
-"idea_id": "bi-6-1-a"
+"type": "essay",
+"idea_id": "6-1-d"
 },
 {
-"id": "2026-sample-exams-084",
-"question": "أى طبقات الأرض التالية تتكون من مواد صخرية بالرغم من أن درجات الحرارة والضغط المرتفعين للغاية يجعلاها تتميز بحالة فيزيائية لدنة تسمح بالتدفق البطىء ؟ (استرشادى ٢٦)",
+"id": "2026-sample-exams-069",
+"question": "من الشكلين المقابلين، أى العبارات التالية تعد صحيحًا عن البروتينات المشار إليها بالأحرف (A) ، (B) ؟ (استرشادى ٢٦)",
 "options": [
 {
 "k": "أ",
-"t": "الليثوسفير"
+"t": "كلاهما بروتينات تنظيمية تدخل فى تفاعلات محددة"
 },
 {
 "k": "ب",
-"t": "اللُب الخارجى"
+"t": "كلاهما بروتينات تركيبية تدخل فى بناء الكائن الحى"
 },
 {
 "k": "ج",
-"t": "الأسينوسفير"
+"t": "بروتين (A) تركيبى وبروتين (B) تنظيمى"
 },
 {
 "k": "د",
-"t": "القشرة المحيطية"
+"t": "بروتين (A) تنظيمى وبروتين (B) تركيبى"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=22",
-"explanation": "الأسينوسفير مادة صخرية لدنة تتدفق ببطء بسبب الحرارة والضغط المرتفعين.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=3",
+"explanation": "(A) غلاف الفيروس البروتينى بروتين تركيبى. (B) الجسم المضاد بروتين تنظيمى (دفاعى).",
+"figure": "figs/bi/2026-sample-exams/q69.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 69,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 3,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=3"
+},
+"idea_id": "6-1-b"
+},
+{
+"id": "2026-sample-exams-070",
+"question": "أى مما يلى صحيح عن الجسم المضاد فى الإنسان ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "ينتمى للبروتينات غير الهستونية"
+},
+{
+"k": "ب",
+"t": "يتكون دائمًا من نوعين من السلاسل الببتيدية"
+},
+{
+"k": "ج",
+"t": "يدخل فى بناء تراكيب خلوية محددة"
+},
+{
+"k": "د",
+"t": "توجد چيناته فى الخلايا البائية فقط"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=4",
+"explanation": "الجسم المضاد يتكون من سلسلتين ثقيلتين وسلسلتين خفيفتين، أى نوعين من السلاسل الببتيدية.",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -815,37 +1471,181 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 84,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 22,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=22"
+"position": 70,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 4,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=4"
 },
-"idea_id": "bi-6-1-c"
+"idea_id": "6-1-a"
 },
 {
-"id": "2026-sample-exams-085",
-"question": "أى نطاقات الأرض التالية مسئولة بشكل رئيسى عن توليد المجال المغناطيسى للأرض ؟ (استرشادى ٢٦)",
+"id": "2026-sample-exams-071",
+"question": "ما الذى يميز هرمون الأنسولين عن الهستونات ؟ (استرشادى ٢٦)",
 "options": [
 {
 "k": "أ",
-"t": "القشرة القارية والوشاح"
+"t": "ينتج من نسخ وترجمة mRNA"
 },
 {
 "k": "ب",
-"t": "الوشاح والقشرة المحيطية"
+"t": "ينظم الوضع الداخلى للجسم"
 },
 {
 "k": "ج",
-"t": "اللُب الخارجى والوشاح"
+"t": "يحتوى على روابط ببتيدية"
 },
 {
 "k": "د",
-"t": "اللُب الداخلى واللُب الخارجى"
+"t": "يدعم ويحمى الخلايا"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=5",
+"explanation": "الأنسولين هرمون ينظم مستوى السكر فى الدم، أما الهستونات فبروتينات تركيبية يلتف حولها DNA",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 71,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 5,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=5"
+},
+"idea_id": "6-1-a"
+},
+{
+"id": "2026-sample-exams-072",
+"question": "إذا افترضنا أن خلية فقدت القدرة على إنتاج اليوراسيل، ولكنها تستطيع إنتاج الثايمين بشكل طبيعى، فأى العمليات الحيوية التالية ستتأثر بشكل مباشر ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "تضاعف DNA"
+},
+{
+"k": "ب",
+"t": "النسخ"
+},
+{
+"k": "ج",
+"t": "الترجمة"
+},
+{
+"k": "د",
+"t": "إصلاح الطفرات الچينية"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=31",
+"explanation": "اليوراسيل يدخل فى تركيب RNA فقط، فتتأثر عملية النسخ مباشرة.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 72,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 31,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=31"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2026-sample-exams-073",
+"question": "كيف يختلف rRNA عن الأنواع الأخرى من RNA ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "يمكن أن ترتبط بعض أجزائه ببعضها بروابط هيدروچينية"
+},
+{
+"k": "ب",
+"t": "يحمل شفرة بناء سلاسل عديد الببتيد"
+},
+{
+"k": "ج",
+"t": "لا يرتبط بالأنواع الأخرى من RNA بروابط هيدروچينية"
+},
+{
+"k": "د",
+"t": "يرتبط بالحمض الأمينى أثناء عملية الترجمة"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=32",
+"explanation": "mRNA يرتبط بـ tRNA بروابط هيدروچينية بين الكودون ومضاد الكودون، أما rRNA فلا يرتبط بالأنواع الأخرى بهذه الروابط.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 73,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 32,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=32"
+},
+"idea_id": "6-1-d"
+},
+{
+"id": "2026-sample-exams-074",
+"question": "أى مما يلى يعتبر سببًا فى وجود أكثر من نوع من RNA داخل الخلية ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "يتم نسخهم من چينات مختلفة على DNA"
+},
+{
+"k": "ب",
+"t": "يختلف ترتيب القواعد النيتروچينية فى كل منهم"
+},
+{
+"k": "ج",
+"t": "يحمل أحدهم الشفرة الوراثية بشكل دائم"
+},
+{
+"k": "د",
+"t": "يقوم كل منهم بدور مختلف فى بناء البروتين"
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=23",
-"explanation": "دوران اللُب الخارجى السائل حول اللُب الداخلى الصلب يولد المجال المغناطيسى للأرض.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=33",
+"explanation": "وجود أكثر من نوع من RNA لأن لكل منها دورًا مختلفًا فى بناء البروتين.",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -863,60 +1663,12 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 85,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=23"
+"position": 74,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 33,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=33"
 },
-"idea_id": "bi-6-1-c"
-},
-{
-"id": "2026-sample-exams-086",
-"question": "عند الانتقال من الوشاح السفلى إلى اللُب الداخلى مرورًا باللُب الخارجى، فإن الحالة الفيزيائية للمادة تتحول من .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "صلبة إلى سائلة إلى صلبة"
-},
-{
-"k": "ب",
-"t": "سائلة إلى صلبة إلى سائلة"
-},
-{
-"k": "ج",
-"t": "صلبة إلى أشد صلابة إلى سائلة"
-},
-{
-"k": "د",
-"t": "لدنة إلى سائلة إلى صلبة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=24",
-"explanation": "الوشاح السفلى صلب، واللُب الخارجى سائل، واللُب الداخلى صلب.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 86,
-"lesson": "geo_3rd_sec_ar_science_of_geology_past",
-"q": 24,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_science_of_geology_past&q=24"
-},
-"idea_id": "bi-6-1-c"
+"idea_id": "6-1-d"
 }
 ]
 }

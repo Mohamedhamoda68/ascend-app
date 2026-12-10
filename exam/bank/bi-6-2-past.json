@@ -1,83 +1,179 @@
 {
 "lesson": "6-2",
-"title": "المعادن",
+"title": "الشفرة الوراثية",
 "chapter": 6,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past",
 "questions": [
 {
-"id": "2025-sample-exams-128",
-"question": "من المعادن التى يستخدمها الإنسان فى صناعة مواد البناء .......... (تجريبى / يونيو ٢١ ، استرشادى ٢٥)",
+"id": "2021-trial-june-biology-041",
+"question": "الجدول المقابل يوضح الشفرة الوراثية لبعض الأحماض الأمينية المختلفة، وإذا كان تتابع النيوكليوتيدات على أحد أشرطة DNA :\n3′...TACTCTGTTAGAATC...5′\nوأثناء نسخ mRNA حدث استبدال للقاعدة (T) (المشار إليها بالسهم) بالقاعدة (C)، ما النتيجة المترتبة على ذلك ؟ (تجريبى / يونيو ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "الأوليفين"
+"t": "تغيير نوع البروتين"
 },
 {
 "k": "ب",
-"t": "الكالسيت"
+"t": "تكوين نفس البروتين"
 },
 {
 "k": "ج",
-"t": "الجرانيت"
+"t": "تتوقف عمليات الترجمة"
 },
 {
 "k": "د",
-"t": "السفاليرايت"
+"t": "يتوقف نسخ mRNA"
 }
 ],
 "answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=1",
-"explanation": "الكالسيت المكون الأساسى للحجر الجيرى ويدخل فى صناعة الأسمنت ومواد البناء. الجرانيت صخر وليس معدنًا.",
-"figure": null,
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=40",
+"explanation": "mRNA الأصلى : AUG AGA CAA UCU UAG الاستبدال يغير AGA إلى AGG وكلاهما أرجينين، فيتكون نفس البروتين.",
+"figure": "figs/bi/2021-trial-june-biology/q41.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "تجريبي يونيو (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 128,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 1,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=1"
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 41,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 40,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=40"
 },
-"idea_id": "bi-6-2-c"
+"idea_id": "6-2-a"
 },
 {
-"id": "2025-sample-exams-129",
-"question": "تكونت مادة صلبة غير عضوية أثناء القيام بإحدى التجارب معمليًا، لا تعتبر المادة معدنًا لأنها .......... (تجريبى / يونيو ٢١ ، استرشادى ٢٥)",
+"id": "2023-first-session-biology-038",
+"question": "ما النتيجة المترتبة على وجود أكثر من كودون لأغلب الأحماض الأمينية فى الشفرة الوراثية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "غير عضوية"
+"t": "تقليل الآثار السلبية للطفرات الچينية"
 },
 {
 "k": "ب",
-"t": "متبلرة"
+"t": "زيادة تنوع البروتينات"
 },
 {
 "k": "ج",
-"t": "لم تتكون طبيعيًا"
+"t": "تقليل الآثار السلبية للطفرات الصبغية"
 },
 {
 "k": "د",
-"t": "مادة صلبة"
+"t": "ترجمة نفس الكودون لأكثر من حمض أمينى"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36",
+"explanation": "إذا تغيرت قاعدة فى الكودون قد يشفر الكودون الجديد لنفس الحمض الأمينى، فتقل الآثار السلبية للطفرات الچينية.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 36,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36"
+},
+"idea_id": "6-2-b"
+},
+{
+"id": "2024-second-session-biology-038",
+"question": "أى مما يلى يصف تتابع المحفز ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "يُنسخ إلى تتابع مكمل من النيوكليوتيدات على شريط mRNA"
+},
+{
+"k": "ب",
+"t": "تتابع من النيوكليوتيدات لا يحمل شفرة"
+},
+{
+"k": "ج",
+"t": "تتابع يبدأ عنده تضاعف شريط DNA"
+},
+{
+"k": "د",
+"t": "يوجد منه أكثر من نسخة لكل چين"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=21",
+"explanation": "المحفز تتابع يرتبط به إنزيم بلمرة RNA ليبدأ النسخ، ولا يحمل شفرة.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 21,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=21"
+},
+"idea_id": "6-2-c"
+},
+{
+"id": "2025-sample-exams-102",
+"question": "من المحتمل أن يحتوى الكروموسوم البشرى رقم (١) على ٢٠٠٠ چينًا توفر التعليمات اللازمة لبناء عدد من البروتينات، كم عدد المحفزات الموجودة فى هذا الكروموسوم ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "واحد"
+},
+{
+"k": "ب",
+"t": "١٠٠٠"
+},
+{
+"k": "ج",
+"t": "٢٠٠٠"
+},
+{
+"k": "د",
+"t": "٤٠٠٠"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=2",
-"explanation": "من شروط المعدن أن يتكون طبيعيًا، والمادة حُضرت معمليًا.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=24",
+"explanation": "لكل چين محفز واحد، فعدد المحفزات = عدد الچينات = ٢٠٠٠",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -95,37 +191,37 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 129,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=2"
+"position": 102,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 24,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=24"
 },
-"idea_id": "bi-6-2-a"
+"idea_id": "6-2-c"
 },
 {
-"id": "2025-sample-exams-130",
-"question": "أى مما يلى يصف بلورات السكر ؟ (استرشادى ٢٥)",
+"id": "2025-sample-exams-105",
+"question": "ما النتيجة المترتبة على وجود أكثر من كودون لأغلب الأحماض الأمينية فى الشفرة الوراثية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "تعتبر معدنًا لأن لها شكل بلورى مميز"
+"t": "تقليل الآثار السلبية للطفرات الچينية"
 },
 {
 "k": "ب",
-"t": "تعتبر معدنًا لأن لها تركيب كيميائى محدد"
+"t": "زيادة تنوع البروتينات"
 },
 {
 "k": "ج",
-"t": "لا تعتبر معدنًا لأنها مُصنعة"
+"t": "تقليل الآثار السلبية للطفرات الصبغية"
 },
 {
 "k": "د",
-"t": "لا تعتبر معدنًا لأنها صلبة"
+"t": "ترجمة نفس الكودون لأكثر من حمض أمينى"
 }
 ],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=12",
-"explanation": "السكر مادة مصنعة (ومن أصل عضوى)، فلا يعد معدنًا.",
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36",
+"explanation": "إذا تغيرت قاعدة فى الكودون قد يشفر الكودون الجديد لنفس الحمض الأمينى، فتقل الآثار السلبية للطفرات الچينية.",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -143,85 +239,37 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 130,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=12"
+"position": 105,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 36,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=36"
 },
-"idea_id": "bi-6-2-a"
+"idea_id": "6-2-b"
 },
 {
-"id": "2025-sample-exams-131",
-"question": "الصورة المقابلة لحصوات كلوية لبلورات أوكسالات الكالسيوم، هل تُعد هذه الحصوات معدنًا ؟ (استرشادى / دور ثانٍ ٢٥)",
+"id": "2025-sample-exams-106",
+"question": "يتم تحديد كل حمض أمينى فى البروتين بواسطة .......... (استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "تُعد معدنًا لأن لها شكل بلورى مميز"
+"t": "العديد من الچينات"
 },
 {
 "k": "ب",
-"t": "تُعد معدنًا لأن لها تركيب كيميائى محدد"
+"t": "النيوكليوتيدة"
 },
 {
 "k": "ج",
-"t": "لا تُعد معدنًا لأنها مُصنعة"
+"t": "جزىء mRNA"
 },
 {
 "k": "د",
-"t": "لا تُعد معدنًا لأنها عضوية"
+"t": "الكودون"
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=13",
-"explanation": "حصوات الكلى تتكون داخل جسم كائن حى فهى عضوية، ومن شروط المعدن أن يكون غير عضوى.",
-"figure": "figs/bi/2025-sample-exams/q131.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 131,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=13"
-},
-"idea_id": "bi-6-2-a"
-},
-{
-"id": "2025-sample-exams-132",
-"question": "إذا علمت أن طول المحور (c) ضعف طول كل من المحورين (a) ، (b) وجميع المحاور متعامدة، ما النظام البلورى الذى تنتمى إليه هذه البلورة ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "سداسى"
-},
-{
-"k": "ب",
-"t": "مكعبى"
-},
-{
-"k": "ج",
-"t": "رباعى"
-},
-{
-"k": "د",
-"t": "أحادى الميل"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=21",
-"explanation": "المحاور متعامدة، و a = b والمحور c مختلف : النظام الرباعى.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=37",
+"explanation": "كل حمض أمينى يحدده كودون (ثلاث قواعد) على mRNA",
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -239,86 +287,134 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 132,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=21"
+"position": 106,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 37,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=37"
 },
-"idea_id": "bi-6-2-b"
+"idea_id": "6-2-a"
 },
 {
-"id": "2025-sample-exams-133",
-"question": "بلورة تشتمل ثلاثة محاور مختلفة الطول وغير متعامدة وليس لها أى مستويات تماثل، هى بلورة تمثل النظام .......... (استرشادى ٢٥)",
+"id": "2025-sample-exams-107",
+"question": "يتم إنتاج بروتين الهيموجلوبين بواسطة خلايا الدم الحمراء غير الناضجة، ولكن خلايا الكبد لنفس الكائن لا تنتج بروتين الهيموجلوبين، لماذا ؟ (استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "ثلاثى الميل"
+"t": "الچين المسئول عن الهيموجلوبين مفقود فى خلايا الكبد"
 },
 {
 "k": "ب",
-"t": "أحادى الميل"
+"t": "يتم إيقاف چين الهيموجلوبين فى خلايا الكبد"
 },
 {
 "k": "ج",
-"t": "الرباعى"
+"t": "حدوث طفرة فى چين الهيموجلوبين فى خلايا الكبد"
 },
 {
 "k": "د",
-"t": "المكعبى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=25",
-"explanation": "ثلاثة محاور مختلفة الطول وغير متعامدة ولا مستويات تماثل : ثلاثى الميل.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 133,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=25"
-},
-"idea_id": "bi-6-2-b"
-},
-{
-"id": "2026-first-session-041",
-"question": "«الماس» -جيولوجيًا- معدن لجميع ما يلى ماعدا .......... (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "طبيعى وغير عضوى"
-},
-{
-"k": "ب",
-"t": "قادر على عرض الألوان"
-},
-{
-"k": "ج",
-"t": "بناؤه الذرى ثابت"
-},
-{
-"k": "د",
-"t": "تركيبه الكيميائى محدد"
+"t": "يتم تنشيط چين الهيموجلوبين فى خلايا الكبد"
 }
 ],
 "answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=27",
-"explanation": "شروط المعدن : طبيعى غير عضوى، له تركيب كيميائى محدد وبناء ذرى ثابت، أما عرض الألوان فليس من شروطه.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=51",
+"explanation": "چين الهيموجلوبين موجود فى جميع الخلايا، لكنه يتم إيقافه فى خلايا الكبد.",
 "figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 107,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 51,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=51"
+},
+"idea_id": "6-2-c"
+},
+{
+"id": "2025-sample-exams-108",
+"question": "ما التتابع الموجود على DNA الذى ينسخ منه mRNA ولا يترجم إلى أحماض أمينية ؟ (استرشادى ٢٥)\n(علمًا بأن السهم يشير إلى اتجاه عملية الترجمة).",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=52",
+"explanation": "التتابع الذى ينسخ ولا يترجم هو الذى تعطى كل شفراته كودونات توقف. ACT ينسخ إلى UGA ، ATC إلى UAG ، ATT إلى UAA، وكلها كودونات توقف.",
+"figure": "figs/bi/2025-sample-exams/q108.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 108,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 52,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=52"
+},
+"idea_id": "6-2-c"
+},
+{
+"id": "2026-first-session-033",
+"question": "أمامك جزء من أحد أشرطة DNA :\nيتميز الكودون الناتج عن نسخ التتابع (X) بـ .......... (دور أول ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "الحمض الأمينى الناتج عن ترجمته يتواجد دائمًا فى نهاية سلسلة عديد الببتيد"
+},
+{
+"k": "ب",
+"t": "الحمض الأمينى الناتج عن ترجمته يتواجد دائمًا فى بداية سلسلة عديد الببتيد"
+},
+{
+"k": "ج",
+"t": "الارتباط بعامل الإطلاق"
+},
+{
+"k": "د",
+"t": "لا يرتبط بعامل الإطلاق"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=60",
+"explanation": "الكودون الناتج عن نسخ (X) ليس من كودونات التوقف (UAA ، UAG ، UGA)، لذا لا يرتبط بعامل الإطلاق.",
+"figure": "figs/bi/2026-first-session/q33.png",
 "source": {
 "category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
@@ -335,85 +431,20 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول ٢٠٢٦",
-"position": 41,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=27"
+"position": 33,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 60,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=60"
 },
-"idea_id": "bi-6-2-a"
-},
-{
-"id": "2026-first-session-042",
-"question": "أى مما يلى يميز بلورات فصيلة أحادى الميل عن بلورات فصيلة ثلاثى الميل ؟ (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "الزاوية ألفا تساوى الزاوية جاما"
+"idea_id": "6-2-a"
 },
 {
-"k": "ب",
-"t": "الزاوية جاما لا تساوى الزاوية بيتا"
-},
-{
-"k": "ج",
-"t": "الزاوية بيتا لا تساوى الزاوية ألفا"
-},
-{
-"k": "د",
-"t": "المحاور الأفقية غير متساوية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=28",
-"explanation": "فى أحادى الميل $\\alpha = \\gamma = 90^\\circ$ و $\\beta \\neq 90^\\circ$، أما فى ثلاثى الميل فالزوايا الثلاث غير متساوية.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 42,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=28"
-},
-"idea_id": "bi-6-2-b"
-},
-{
-"id": "2026-sample-exams-091",
-"question": "أى من المعادن التالية يصنف كمعدن عنصرى ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "الكالسيت"
-},
-{
-"k": "ب",
-"t": "الجرافيت"
-},
-{
-"k": "ج",
-"t": "الفحم"
-},
-{
-"k": "د",
-"t": "الكوارتز"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=14",
-"explanation": "المعدن العنصرى يتكون من عنصر واحد، والجرافيت يتكون من الكربون فقط.",
+"id": "2026-sample-exams-075",
+"question": "أيهما أكثر خطورة على حياة الكائن الحى : (استرشادى ٢٦)\nحدوث خطأ أثناء تضاعف DNA أم حدوث خطأ أثناء عملية الترجمة ؟ فسر إجابتك.",
+"options": [],
+"answer": "حدوث خطأ أثناء تضاعف DNA أكثر خطورة، لأنه يسبب تغيرًا دائمًا فى المعلومات الوراثية (طفرة) ينتقل إلى الخلايا الناتجة من الانقسام وقد يورث للأجيال التالية، ويظهر فى كل البروتينات الناتجة من هذا الچين.أما خطأ الترجمة فيؤثر على جزىء بروتين واحد فقط ولا يورث.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=59",
+"explanation": null,
 "figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
@@ -431,60 +462,13 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 91,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=14"
+"position": 75,
+"lesson": "biology_3rd_sec_ar_rna_protein_synthesis_past",
+"q": 59,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_rna_protein_synthesis_past&q=59"
 },
-"idea_id": "bi-6-2-a"
-},
-{
-"id": "2026-sample-exams-092",
-"question": "أى مما يلى نظام بلورى فيه الزاوية (β) لا تساوى الزاوية (α) ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "أحادى الميل وثلاثى الميل"
-},
-{
-"k": "ب",
-"t": "المكعبى والرباعى"
-},
-{
-"k": "ج",
-"t": "المعينى والرباعى"
-},
-{
-"k": "د",
-"t": "المكعبى والمعينى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=26",
-"explanation": "فى أحادى الميل β ≠ α = γ = 90°، وفى ثلاثى الميل كل الزوايا مختلفة. أما المكعبى والرباعى والمعينى فكل زواياها 90°",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 92,
-"lesson": "geo_3rd_sec_ar_minerals_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=geo_3rd_sec_ar_minerals_past&q=26"
-},
-"idea_id": "bi-6-2-b"
+"type": "essay",
+"idea_id": "6-2-d"
 }
 ]
 }

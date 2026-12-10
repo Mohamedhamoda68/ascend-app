@@ -1,36 +1,36 @@
 {
 "lesson": "5-3",
-"title": "الطفرات والجينوم",
+"title": "تضاعف DNA وإصلاح العيوب",
 "chapter": 5,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past",
 "questions": [
 {
-"id": "2021-first-session-biology-038",
-"question": "أمامك صورة أحد الصبغيات فى الطور الاستوائى أثناء انقسام الخلية، ما نوع البروتينات التى لها دور فى وجود هذا الصبغى بهذا الشكل ؟ (دور أول ٢١)",
+"id": "2021-first-session-biology-036",
+"question": "إذا علمت أن الكروموسوم يتكون من كروماتيد واحد قبل حدوث تضاعف DNA، وبعد التضاعف يصبح الكروموسوم مكونًا من ٢ كروماتيد، الشكل المقابل يوضح إحدى الخلايا فى بداية مرحلة الانقسام، ما الذى يمكن استنتاجه منه ؟ (دور أول ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "هستونية وغير هستونية تنظيمية"
+"t": "تحتوى الخليتان الناتجتان على نفس كمية DNA"
 },
 {
 "k": "ب",
-"t": "هستونية وغير هستونية تركيبية"
+"t": "تحتوى الخليتان الناتجتان على نفس عدد الكروموسومات"
 },
 {
 "k": "ج",
-"t": "هستونية"
+"t": "حدوث تضاعف للمحتوى الچينى قبل الانقسام"
 },
 {
 "k": "د",
-"t": "غير هستونية تركيبية"
+"t": "حدوث خلل فى عملية تضاعف DNA"
 }
 ],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=3",
-"explanation": "الصبغى فى الطور الاستوائى شديد التكثف، ويتم ذلك بالبروتينات الهستونية (تكوين النيوكليوسومات) وغير الهستونية التركيبية (هيكل الكروموسوم).",
-"figure": "figs/bi/2021-first-session-biology/q38.png",
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=18",
+"explanation": "أحد الكروموسومات فى الشكل يتكون من كروماتيد واحد رغم بدء الانقسام، فحدث خلل فى تضاعف DNA",
+"figure": "figs/bi/2021-first-session-biology/q36.png",
 "source": {
 "category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
@@ -47,112 +47,160 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول (أحياء) ٢٠٢١",
+"position": 36,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 18,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=18"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2021-first-session-biology-037",
+"question": "ادرس الرسم المقابل الذى يوضح الانشطار الثنائى فى الأميبا وانقسام خلايا الكبد فى الإنسان، ما العملية التى تقوم بها هذه الخلايا لإنتاج خلايا تشبه الأصل تمامًا فى جميع المعلومات الوراثية ؟ (دور أول ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "تضاعف DNA قبل انقسام النواة"
+},
+{
+"k": "ب",
+"t": "نسخ mRNA لإنتاج نفس البروتينات"
+},
+{
+"k": "ج",
+"t": "نشاط إنزيمات الربط لإصلاح عيوب DNA"
+},
+{
+"k": "د",
+"t": "نسخ rRNA لتكوين الريبوسومات"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=19",
+"explanation": "لإنتاج خلايا مطابقة للأصل يتضاعف DNA قبل انقسام النواة فتحصل كل خلية على نسخة كاملة.",
+"figure": "figs/bi/2021-first-session-biology/q37.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2021,
+"label": "دور أول (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢١",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 19,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=19"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2021-second-session-biology-037",
+"question": "ادرس الشكل المقابل الذى يوضح فقد القواعد المشار إليها أثناء تضاعف DNA فى نفس الوقت، بفرض أنه تم إصلاح هذا التلف بإضافة نيوكليوتيدتين بدلًا من التالفتين، ما النسبة المئوية لإصلاح هذا العيب من القواعد التالفة لتعود إلى التركيب الأصلى ؟ (دور ثانٍ ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "٧٥٪"
+},
+{
+"k": "ب",
+"t": "١٠٠٪"
+},
+{
+"k": "ج",
+"t": "٢٥٪"
+},
+{
+"k": "د",
+"t": "صفر٪"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=20",
+"explanation": "فقد القاعدتين المتقابلتين معًا يُفقد القالب، فتضاف أى نيوكليوتيدة من الأربعة ومعها مكملتها. احتمال أن تكون هى القاعدة الأصلية = ١ من ٤ = ٢٥٪",
+"figure": "figs/bi/2021-second-session-biology/q37.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 20,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=20"
+},
+"idea_id": "5-3-d"
+},
+{
+"id": "2021-second-session-biology-038",
+"question": "الرسم البيانى المقابل يوضح كمية DNA داخل إحدى الخلايا النباتية خلال الفترتين (س) ، (ص)، ما عدد الخلايا التى سوف تتكون فى نهاية الفترة (ص) ؟ (دور ثانٍ ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "خلية واحدة بها ٣ أمثال المادة الوراثية بالخلية الأصلية"
+},
+{
+"k": "ب",
+"t": "خلية واحدة بها ٤ أمثال المادة الوراثية بالخلية الأصلية"
+},
+{
+"k": "ج",
+"t": "٨ خلايا بكل خلية ٤ أمثال المادة الوراثية بالخلية الأصلية"
+},
+{
+"k": "د",
+"t": "٨ خلايا بكل منها نفس كمية المادة الوراثية بالخلية الأصلية"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=21",
+"explanation": "فى الفترة (ص) زادت كمية DNA من ٢ إلى ٦ دون انقسام (لا يقل المنحنى). فتبقى خلية واحدة بها ٣ أمثال المادة الوراثية الأصلية.",
+"figure": "figs/bi/2021-second-session-biology/q38.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
 "position": 38,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 3,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=3"
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 21,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=21"
 },
-"idea_id": "bi-5-3-b"
-},
-{
-"id": "2021-first-session-biology-039",
-"question": "عند حساب النسبة المئوية لكل من الفوسفور والكبريت فى عينة من المادة الوراثية لأربعة كائنات حية مختلفة ظهرت النسب كما بالجدول المقابل، ما الرقم الذى يعبر عن البكتيريا ؟ (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "(١)"
+"idea_id": "5-3-a"
 },
 {
-"k": "ب",
-"t": "(٢)"
-},
-{
-"k": "ج",
-"t": "(٣)"
-},
-{
-"k": "د",
-"t": "(٤)"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=4",
-"explanation": "المادة الوراثية للبكتيريا DNA يحتوى على الفوسفور ولا يحتوى على الكبريت، فنسبة الفوسفور ١٠٠٪ والكبريت صفر.",
-"figure": "figs/bi/2021-first-session-biology/q39.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 4,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=4"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2021-first-session-biology-040",
-"question": "لاحظ مزارع نمو بعض ثمار الفاكهة أكبر من الحجم الطبيعى، ما السبب المحتمل لهذه الحالة ؟ (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "فقد جزء من أحد الصبغيات"
-},
-{
-"k": "ب",
-"t": "نقص فى عدد الصبغيات"
-},
-{
-"k": "ج",
-"t": "حدوث تكرار للچينات"
-},
-{
-"k": "د",
-"t": "تحول الچين السائد إلى المتنحى"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=30",
-"explanation": "كبر حجم الثمار يرجع إلى التضاعف الصبغى، فتتكرر الچينات.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 30,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=30"
-},
-"idea_id": "bi-5-3-f"
-},
-{
-"id": "2021-first-session-biology-041",
-"question": "ادرس الشكل التالى الذى يوضح قطاعًا فى أحد الچينات (DNA) ويوضح أماكن تحمل شفرة تسمى (إكسون) وأماكن لا تحمل شفرة تسمى (إنترون) :\nما الشكل الذى يعبر عن حدوث عيب فى DNA يغير البروتين الناتج عن هذا الچين ؟ (دور أول ٢١)",
+"id": "2021-second-session-biology-039",
+"question": "الشكل المقابل يوضح عملية تضاعف DNA، بفرض أن إنزيم اللولب يقوم بفصل شريطى DNA بدايةً من (A) حتى (D)، ما الترتيب الصحيح لاتجاه عمل إنزيم البلمرة على شريط DNA القالب (3′ ← 5′) أثناء عملية التضاعف ؟ (دور ثانٍ ٢١)",
 "options": [
 {
 "k": "أ",
@@ -171,58 +219,10 @@
 "t": "د"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=31",
-"explanation": "العيب الذى يغير البروتين هو الذى يحدث فى منطقة تحمل شفرة (إكسون) ويغير القاعدة المتزاوجة، وهو الشكل (أ).",
-"figure": "figs/bi/2021-first-session-biology/q41.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 31,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=31"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2021-second-session-biology-040",
-"question": "الرسم البيانى المقابل يوضح النسبة بين كمية DNA وكمية البروتين التى تنتجها أربع خلايا لكائنات حية مختلفة، ما الذى يمكن استنتاجه بالنسبة للكائن (A) ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "يعتبر من أوليات النواة"
-},
-{
-"k": "ب",
-"t": "يعتبر من حقيقيات النواة"
-},
-{
-"k": "ج",
-"t": "صاحب أكبر محتوى چينى"
-},
-{
-"k": "د",
-"t": "كمية DNA التى تمثل الشفرة أقل من ٥٠٪"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=5",
-"explanation": "الكائن (A) كمية DNA فيه قليلة ومعظمها يترجم إلى بروتين (النسبة متقاربة)، فهو من أوليات النواة.",
-"figure": "figs/bi/2021-second-session-biology/q40.png",
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=22",
+"explanation": "يعمل إنزيم البلمرة على الشريط القالب (′3 ← ′5) بشكل مستمر فى نفس اتجاه فتح اللولب : من A إلى B ثم B إلى C ثم C إلى D",
+"figure": "figs/bi/2021-second-session-biology/q39.png",
 "source": {
 "category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
@@ -239,2534 +239,902 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 5,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=5"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2021-second-session-biology-041",
-"question": "ما العملية التى يُستخدم فيها التركيب الموضح بالشكل المقابل ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "تضاعف DNA فى الخلية البكتيرية"
-},
-{
-"k": "ب",
-"t": "انقسام الخلية البشرية"
-},
-{
-"k": "ج",
-"t": "انقسام الخلية البكتيرية"
-},
-{
-"k": "د",
-"t": "تضاعف DNA فى الخلية البشرية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=6",
-"explanation": "الشكل يوضح DNA ملتفًا حول الهستونات (نيوكليوسومات)، وهو تركيب DNA فى الخلية البشرية ويستخدم فى تضاعفه.",
-"figure": "figs/bi/2021-second-session-biology/q41.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 6,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=6"
-},
-"idea_id": "bi-5-3-c"
-},
-{
-"id": "2021-second-session-biology-042",
-"question": "الشكل المقابل يعبر عن ساق نبات تمت معالجته بحمض النيتروز، حدد أى المناطق قد يحدث بها عدم تكوين غشاء فاصل بين الخلايا الناتجة من الانقسام ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "A و B"
-},
-{
-"k": "ب",
-"t": "A"
-},
-{
-"k": "ج",
-"t": "B و C"
-},
-{
-"k": "د",
-"t": "B"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=32",
-"explanation": "المنطقة (B) منطقة الخلايا المنقسمة، فقد يحدث بها انقسام النواة دون تكوين غشاء فاصل.",
-"figure": "figs/bi/2021-second-session-biology/q42.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 32,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=32"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2021-trial-june-biology-033",
-"question": "أى الخواص التالية تدل على درجة تعقيد الكائن الحى ودرجة تطوره ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "كمية DNA التى توجد فى خلاياه"
-},
-{
-"k": "ب",
-"t": "كمية البروتين المتكونة فى خلاياه"
-},
-{
-"k": "ج",
-"t": "عدد أنواع الأحماض الأمينية فى خلاياه"
-},
-{
-"k": "د",
-"t": "تعدد أنواع الأحماض الريبوزية RNA"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=1",
-"explanation": "كمية DNA لا ترتبط بدرجة تعقيد الكائن، أما البروتينات المتكونة فتعكس درجة تعقيده وتطوره.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 1,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=1"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2021-trial-june-biology-034",
-"question": "ما الذى يميز DNA فى حقيقيات النواة عن DNA فى أوليات النواة ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "يحمل شفرة بناء RNA بأنواعه الثلاثة"
-},
-{
-"k": "ب",
-"t": "يوجد على شكل نيوكليوسومات"
-},
-{
-"k": "ج",
-"t": "يتضاعف قبل انقسام الخلية"
-},
-{
-"k": "د",
-"t": "يمكن قطعه بواسطة إنزيمات القصر"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=2",
-"explanation": "DNA فى حقيقيات النواة يلتف حول بروتينات الهستونات مكونًا النيوكليوسومات، ولا يحدث ذلك فى أوليات النواة.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=2"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2021-trial-june-biology-035",
-"question": "ادرس الشكل التخطيطى المقابل الذى يوضح مجموعة من الچينات على زوج من الكروموسومات المتماثلة أثناء تكوين الأمشاج، ثم استنتج ما النتيجة المترتبة على هذه الحالة ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة صبغية ويزداد تأثير الچين (A)"
-},
-{
-"k": "ب",
-"t": "طفرة چينية ويتغير ترتيب القواعد النيتروچينية"
-},
-{
-"k": "ج",
-"t": "طفرة چينية ويتغير نوع البروتين"
-},
-{
-"k": "د",
-"t": "طفرة صبغية ولا يتغير تأثير الچين (A)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=28",
-"explanation": "تكرر الچين (A) على الكروموسوم : طفرة صبغية (زيادة جزء)، فيزداد تأثير الچين.",
-"figure": "figs/bi/2021-trial-june-biology/q35.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=28"
-},
-"idea_id": "bi-5-3-d"
-},
-{
-"id": "2021-trial-june-biology-036",
-"question": "ما النتيجة المترتبة على استخدام الإنسان لمواد مشعة أو مركبات كيميائية فى معالجة خلايا النباتات والفطريات لإنتاج كميات أكبر من البروتين ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "تكرار الچين الواحد عدة مرات على نفس الكروموسوم"
-},
-{
-"k": "ب",
-"t": "تكرار الچينات بسبب تضاعف عدد الكروموسومات"
-},
-{
-"k": "ج",
-"t": "تكرار القواعد النيتروچينية فى نفس الچين"
-},
-{
-"k": "د",
-"t": "تغيير نوع البروتين الناتج عن الترجمة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=29",
-"explanation": "المعالجة بالإشعاع أو الكيماويات تسبب تضاعف عدد الكروموسومات، فتتكرر الچينات وتزيد كمية البروتين.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 29,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=29"
-},
-"idea_id": "bi-5-3-h"
-},
-{
-"id": "2022-first-session-biology-037",
-"question": "ادرس الشكل المقابل الذى يوضح إحدى صور DNA، ما الذى يمكن استنتاجه حول نوع الكائن الحى الذى يحتوى على هذا الشكل ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "أحد الفيروسات"
-},
-{
-"k": "ب",
-"t": "أحد حقيقيات النواة"
-},
-{
-"k": "ج",
-"t": "أحد أوليات النواة"
-},
-{
-"k": "د",
-"t": "قد يكون أحد أوليات النواة أو أحد حقيقيات النواة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=7",
-"explanation": "DNA الحلقى يوجد فى أوليات النواة، ويوجد أيضًا فى الميتوكوندريا والبلاستيدات فى حقيقيات النواة.",
-"figure": "figs/bi/2022-first-session-biology/q37.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 7,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=7"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2022-first-session-biology-038",
-"question": "أى مما يأتى يعتبر صحيحًا بالنسبة للمحتوى الچينى للخلية البشرية ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "يُنسخ بالكامل"
-},
-{
-"k": "ب",
-"t": "يتضاعف بالكامل"
-},
-{
-"k": "ج",
-"t": "يُنسخ معظمه"
-},
-{
-"k": "د",
-"t": "يتم إصلاح كل التلف الذى يحدث له"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=8",
-"explanation": "قبل انقسام الخلية يتضاعف المحتوى الچينى بالكامل، بينما ينسخ جزء صغير منه فقط.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 8,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=8"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2022-first-session-biology-039",
-"question": "ادرس الشكل المقابل الذى يمثل قمة نامية لأحد النباتات تم معاملتها بمادة الكولشيسين، ثم حدد أى المناطق لن تنجح خلاياها فى النمو لإنتاج ثمار كبيرة الحجم ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "(١)"
-},
-{
-"k": "ب",
-"t": "(٢)"
-},
-{
-"k": "ج",
-"t": "(٣)"
-},
-{
-"k": "د",
-"t": "(٤)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=33",
-"explanation": "الكولشيسين يؤثر على الخلايا المنقسمة، والمنطقة (١) الخارجية لم تتأثر به فلن تنتج ثمارًا كبيرة الحجم.",
-"figure": "figs/bi/2022-first-session-biology/q39.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
 "position": 39,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 33,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=33"
-},
-"idea_id": "bi-5-3-h"
-},
-{
-"id": "2022-first-session-biology-040",
-"question": "أى مما يلى يصف الفرق بين الطفرة فى سلالة أنكن فى الأغنام والطفرة فى فطر البنسليوم ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الأهمية"
-},
-{
-"k": "ب",
-"t": "إمكانية التوريث"
-},
-{
-"k": "ج",
-"t": "المنشأ والأهمية"
-},
-{
-"k": "د",
-"t": "المنشأ ومكان الحدوث"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=34",
-"explanation": "طفرة أنكن تلقائية فى خلايا مشيجية، وطفرة البنسليوم مستحدثة فى خلايا جسدية، فالفرق فى المنشأ ومكان الحدوث.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 34,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=34"
-},
-"idea_id": "bi-5-3-g"
-},
-{
-"id": "2022-second-session-biology-038",
-"question": "ما النسبة بين المحتوى الچينى لخلية جلد نوع من السلمندر وخلية جلد الإنسان على الترتيب ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "١٥ إلى ٢"
-},
-{
-"k": "ب",
-"t": "١٥ إلى ١"
-},
-{
-"k": "ج",
-"t": "٣٠ إلى ١"
-},
-{
-"k": "د",
-"t": "١ إلى ٣٠"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=9",
-"explanation": "المحتوى الچينى لخلية السلمندر حوالى ٣٠ ضعف المحتوى الچينى لخلية الإنسان، فالنسبة ٣٠ إلى ١",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 9,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=9"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2022-second-session-biology-039",
-"question": "ادرس الرسم الذى أمامك، ثم حدد ما النتيجة المترتبة على هذا التغير ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة صبغية"
-},
-{
-"k": "ب",
-"t": "طفرة مشيجية"
-},
-{
-"k": "ج",
-"t": "طفرة حقيقية"
-},
-{
-"k": "د",
-"t": "طفرة چينية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=35",
-"explanation": "تغير ترتيب القواعد النيتروچينية فى الچين : طفرة چينية.",
-"figure": "figs/bi/2022-second-session-biology/q39.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 35,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=35"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2022-second-session-biology-040",
-"question": "ما سبب حدوث طفرة أدت إلى ظهور صفة متنحية فى ذكور نحل العسل ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة چينية فى الحيوانات المنوية"
-},
-{
-"k": "ب",
-"t": "طفرة صبغية فى البويضات"
-},
-{
-"k": "ج",
-"t": "طفرة چينية فى كل من البويضات والحيوانات المنوية"
-},
-{
-"k": "د",
-"t": "طفرة چينية فى البويضات"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=36",
-"explanation": "ذكور النحل تنتج من بويضات غير مخصبة، فظهور الصفة المتنحية بها يرجع إلى طفرة چينية فى البويضات.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 36,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=36"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2023-first-session-biology-033",
-"question": "ادرس الجدول التالى ثم استنتج :\nما الحرف الذى يشير إلى أحد الفطريات ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "O"
-},
-{
-"k": "ب",
-"t": "L"
-},
-{
-"k": "ج",
-"t": "M"
-},
-{
-"k": "د",
-"t": "N"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=10",
-"explanation": "الفطريات حقيقية النواة بها كروموسومات و DNA لأوليات النواة (فى الميتوكوندريا)، والخميرة بها بلازميدات، وهى غير ذاتية التغذية : الكائن N",
-"figure": "figs/bi/2023-first-session-biology/q33.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 10,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=10"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2023-first-session-biology-034",
-"question": "ادرس الشكل الذى أمامك، ثم استنتج ما الحالة التى تتطلب التحول من (١) إلى (٢) فى جزىء DNA ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تكوين اللاقحة الجرثومية فى الأسبيروجيرا"
-},
-{
-"k": "ب",
-"t": "تكوين الخلايا المنوية الأولية"
-},
-{
-"k": "ج",
-"t": "الانشطار الثنائى فى البكتيريا"
-},
-{
-"k": "د",
-"t": "التبرعم فى الهيدرا"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=11",
-"explanation": "فك تكثف DNA (من ١ إلى ٢) يتطلب نشاط الخلية للتضاعف والانقسام الميتوزى كما فى التبرعم فى الهيدرا.",
-"figure": "figs/bi/2023-first-session-biology/q34.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=11"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2023-first-session-biology-035",
-"question": "الشكل المقابل يوضح انقسام إحدى الخلايا ميتوزيًا، ادرسه ثم استنتج، أى مما يلى لا يعد سببًا لحدوث التغير من (١) إلى (٢) ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "الوسط المائى داخل الخلية"
-},
-{
-"k": "ب",
-"t": "المواد الكيميائية والإشعاع"
-},
-{
-"k": "ج",
-"t": "خلل فى انقسام السيتوبلازم"
-},
-{
-"k": "د",
-"t": "خلل فى تكوين خيوط المغزل"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=39",
-"explanation": "التضاعف الصبغى سببه خلل فى خيوط المغزل أو انقسام السيتوبلازم أو المواد الكيميائية والإشعاع، وليس الوسط المائى.",
-"figure": "figs/bi/2023-first-session-biology/q35.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 39,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=39"
-},
-"idea_id": "bi-5-3-f"
-},
-{
-"id": "2023-second-session-biology-031",
-"question": "ما وصف DNA المتكرر فى خلايا الكائن الحى ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "نسخ متكررة لكل المحتوى الچينى وتوجد فى جميع خلايا الجسم"
-},
-{
-"k": "ب",
-"t": "نيوكليوتيدات تستخدم أكثر من مرة فى جزيئات DNA"
-},
-{
-"k": "ج",
-"t": "تتابعات من DNA لها عدة نسخ فى المحتوى الچينى"
-},
-{
-"k": "د",
-"t": "تتابعات من النيوكليوتيدات لا تنسخ ولا تترجم إلى بروتين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=12",
-"explanation": "DNA المتكرر هو تتابعات من DNA توجد منها نسخ عديدة فى المحتوى الچينى.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=12"
-},
-"idea_id": "bi-5-3-d"
-},
-{
-"id": "2023-second-session-biology-032",
-"question": "ادرس الجدول المقابل، ثم استنتج أين يوجد DNA لأوليات النواة فى الكائن المشار إليه بالحرف (A) ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "البلاستيدات فقط"
-},
-{
-"k": "ب",
-"t": "الميتوكوندريا فقط"
-},
-{
-"k": "ج",
-"t": "البلاستيدات والميتوكوندريا"
-},
-{
-"k": "د",
-"t": "البلاستيدات والميتوكوندريا والنواة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=13",
-"explanation": "الكائن (A) به كروموسومات وصبغ الكلوروفيل، فهو نبات حقيقى النواة. DNA أوليات النواة يوجد فيه داخل البلاستيدات والميتوكوندريا، أما DNA النواة فيوجد فى الكروموسومات.",
-"figure": "figs/bi/2023-second-session-biology/q32.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=13"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2023-second-session-biology-033",
-"question": "تعرض بعض الأشخاص لمستويات عالية من الإشعاع فى إحدى محطات الطاقة النووية أدى إلى إصابة هؤلاء الأشخاص بالسرطان، ما السبب فى إصابة هؤلاء الأشخاص بالسرطان ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "حدوث تغير فى DNA للخلايا المشيجية"
-},
-{
-"k": "ب",
-"t": "حدوث تغير فى DNA للخلايا الجسدية"
-},
-{
-"k": "ج",
-"t": "حدوث تغير فى عدد الكروموسومات للخلايا الجسدية"
-},
-{
-"k": "د",
-"t": "حدوث تضاعف الكروموسومات فى الخلايا المشيجية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=40",
-"explanation": "الإشعاع غير DNA فى الخلايا الجسدية فأصيبت بالسرطان.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 40,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=40"
-},
-"idea_id": "bi-5-3-h"
-},
-{
-"id": "2023-second-session-biology-034",
-"question": "ادرس المخطط التالى الذى يوضح التغير الذى حدث أثناء تكوين إحدى سلاسل عديد الببتيد، ثم استنتج :\nما نوع الطفرة التى حدثت وأدت إلى هذا التغير ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة چينية تحول فيها الچين من السائد إلى المتنحى"
-},
-{
-"k": "ب",
-"t": "طفرة چينية نتج عنها تكوين بروتين جديد"
-},
-{
-"k": "ج",
-"t": "طفرة صبغية نتج عنها تكرار تكوين البروتين"
-},
-{
-"k": "د",
-"t": "طفرة صبغية نتج عنها تغير ترتيب الچينات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=41",
-"explanation": "تغير حمض أمينى واحد فى السلسلة : طفرة چينية نتج عنها بروتين جديد.",
-"figure": "figs/bi/2023-second-session-biology/q34.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 41,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=41"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2023-trial-biology-039",
-"question": "حدث تلقيح ذاتى لنبات فراولة صغير الثمار فأنتج نباتات كبيرة الثمار، ما سبب حدوث هذه الحالة ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "انعزال الچينات فى الانقسام الميوزى"
-},
-{
-"k": "ب",
-"t": "حدوث تغيير فى مكان چين الحجم على الكروموسوم"
-},
-{
-"k": "ج",
-"t": "انعزال الچينات فى الانقسام الميتوزى"
-},
-{
-"k": "د",
-"t": "عدم انفصال الكروماتيدات بعد انقسام السنترومير"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=37",
-"explanation": "كبر حجم الثمار ينتج عن تضاعف عدد المجموعات الكروموسومية. ويحدث ذلك عند عدم انفصال الكروماتيدات بعد انقسام السنترومير.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 37,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=37"
-},
-"idea_id": "bi-5-3-f"
-},
-{
-"id": "2023-trial-biology-040",
-"question": "أمامك قطعة من جزىء DNA، أى الاستبدالات الآتية يؤدى لحدوث طفرة ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "النيوكليوتيدة (٤) بدلًا من (٢)"
-},
-{
-"k": "ب",
-"t": "النيوكليوتيدة (٢) بدلًا من (١١)"
-},
-{
-"k": "ج",
-"t": "النيوكليوتيدة (١١) بدلًا من (٨)"
-},
-{
-"k": "د",
-"t": "النيوكليوتيدة (٨) بدلًا من (٧)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=38",
-"explanation": "الاستبدال بنيوكليوتيدة تحمل قاعدة مختلفة يغير التتابع، وهو ما يحدث فى (أ).",
-"figure": "figs/bi/2023-trial-biology/q40.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 38,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=38"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2024-first-session-biology-035",
-"question": "أى العبارات الآتية تصف DNA الذى لا يحمل شفرة ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "لا يتواجد ضمن المحتوى الچينى للكائن الحى"
-},
-{
-"k": "ب",
-"t": "قطع من DNA لا تنسخ ولا تترجم إلى بروتين"
-},
-{
-"k": "ج",
-"t": "لا يمكن عزله من خلايا حقيقيات النواة"
-},
-{
-"k": "د",
-"t": "موجود فقط على بعض كروموسومات حقيقيات النواة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=14",
-"explanation": "DNA الذى لا يحمل شفرة هو قطع لا تنسخ ولا تترجم إلى بروتين.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=14"
-},
-"idea_id": "bi-5-3-d"
-},
-{
-"id": "2024-first-session-biology-036",
-"question": "ادرس الأشكال التالية التى توضح بعض أنواع الطفرات فى خلايا الكائن الحى، ثم استنتج :\nما الذى يميز الطفرة فى الحالة (س) عن الطفرة فى الحالة (ص) ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "عند حدوثها فى النباتات نحصل على نباتات أكبر حجمًا"
-},
-{
-"k": "ب",
-"t": "يمكن إصلاحها بواسطة إنزيمات الربط"
-},
-{
-"k": "ج",
-"t": "يستحثها الإنسان باستخدام مادة الكولشيسين"
-},
-{
-"k": "د",
-"t": "عند حدوثها يتغير فيها تركيب الكروموسومات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=42",
-"explanation": "الحالة (س) طفرة چينية (تغير فى القواعد) يمكن إصلاحها بإنزيمات الربط، و (ص) طفرة صبغية لا تصلح.",
-"figure": "figs/bi/2024-first-session-biology/q36.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 42,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=42"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2024-first-session-biology-037",
-"question": "ادرس الشكل التالى ثم استنتج :\nما سبب الطفرة الحادثة فى الحالة (B) ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "إدخال نيوكليوتيدة إلى الچين"
-},
-{
-"k": "ب",
-"t": "إبدال نيوكليوتيدة محل أخرى فى الچين"
-},
-{
-"k": "ج",
-"t": "حذف نيوكليوتيدة من الچين"
-},
-{
-"k": "د",
-"t": "إدخال كودون إلى الچين"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=43",
-"explanation": "فى (B) دخلت نيوكليوتيدة إضافية (C) إلى الچين فتغيرت قراءة الكودونات بعدها.",
-"figure": "figs/bi/2024-first-session-biology/q37.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 43,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=43"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2024-second-session-biology-032",
-"question": "ما الفرق بين جزيئات DNA الموجودة داخل الميتوكوندريا وداخل البلاستيدة الخضراء لخلية نباتية ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الشكل النهائى لجزيئات DNA فى كليهما"
-},
-{
-"k": "ب",
-"t": "نوع وعدد البروتينات الذى يقوم كل منهما بإنتاجه"
-},
-{
-"k": "ج",
-"t": "ارتباط طرفى كل جزىء منهما بروابط تساهمية"
-},
-{
-"k": "د",
-"t": "طريقة نسخ كل منهما إلى mRNA"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=15",
-"explanation": "DNA الميتوكوندريا والبلاستيدات كلاهما حلقى، لكن كلًا منهما يحمل شفرة بروتينات مختلفة فى النوع والعدد.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 15,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=15"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2024-second-session-biology-033",
-"question": "أى مما يلى يصف الچينوم فى حقيقيات النواة ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "نسبة الأجزاء التى تحمل شفرة فيها أقل من نسبتها فى أوليات النواة"
-},
-{
-"k": "ب",
-"t": "هناك علاقة طردية بين كمية الچينوم وتعقيد الكائن الحى"
-},
-{
-"k": "ج",
-"t": "هناك دائمًا نسخ عديدة من چين يحمل شفرة بناء بروتين"
-},
-{
-"k": "د",
-"t": "يتواجد DNA المتكرر فقط عند أطراف الكروموسومات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=16",
-"explanation": "معظم DNA حقيقيات النواة لا يحمل شفرة، فنسبة الأجزاء المشفرة فيها أقل من أوليات النواة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 16,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=16"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2024-second-session-biology-034",
-"question": "ما الروابط الأكثر عرضة للكسر فى تركيب DNA عند تواجده فى البيئة المائية للخلية ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الرابطتان الهيدروچينيتان"
-},
-{
-"k": "ب",
-"t": "الثلاث روابط الهيدروچينية"
-},
-{
-"k": "ج",
-"t": "الروابط التساهمية"
-},
-{
-"k": "د",
-"t": "كل من الروابط الهيدروچينية والتساهمية بنفس المقدار"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=44",
-"explanation": "الرابطتان الهيدروچينيتان بين A و T أضعف من الثلاث روابط بين G و C، فهى الأكثر عرضة للكسر.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 44,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=44"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2024-second-session-biology-035",
-"question": "ادرس الشكل الذى أمامك، ثم استنتج ما نوع الطفرة التى حدثت وأدت إلى هذا التغير ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "چينية"
-},
-{
-"k": "ب",
-"t": "كروموسومية"
-},
-{
-"k": "ج",
-"t": "جسدية"
-},
-{
-"k": "د",
-"t": "تلقائية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=45",
-"explanation": "انقلاب جزء من الكروموسوم وإعادة التحامه : طفرة كروموسومية.",
-"figure": "figs/bi/2024-second-session-biology/q35.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 45,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=45"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2024-second-session-biology-036",
-"question": "ما نوع الطفرة التى تستخدم فى الإنتاج الصناعى لإنتاج ثمار خالية من البذور باستخدام مادة الكولشيسين ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "جسدية فقط"
-},
-{
-"k": "ب",
-"t": "مشيجية فقط"
-},
-{
-"k": "ج",
-"t": "چينية وكروموسومية"
-},
-{
-"k": "د",
-"t": "كروموسومية وجسدية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=46",
-"explanation": "الكولشيسين يسبب تضاعف الكروموسومات (طفرة كروموسومية) فى خلايا جسدية.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 46,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=46"
-},
-"idea_id": "bi-5-3-h"
-},
-{
-"id": "2025-first-session-026",
-"question": "إذا علمت أن نواة فطر الخميرة تحتوى على 16 كروموسوم وبلازميد واحد، فكم عدد جزيئات الحمض النووى DNA التى سيتم تضاعفها قبل انقسام الخلية ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "16"
-},
-{
-"k": "ب",
-"t": "17"
-},
-{
-"k": "ج",
-"t": "32"
-},
-{
-"k": "د",
-"t": "34"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=20",
-"explanation": "١٦ كروموسومًا = ١٦ جزىء DNA، بالإضافة إلى البلازميد، فالعدد = ١٧",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 26,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=20"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2025-first-session-027",
-"question": "الشكل المقابل يمثل خلية بكتيرية ومادتها الوراثية،\n(١) أى الأجزاء المشار إليها بالحروف يمثل چينوم الخلية ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "(A) فقط"
-},
-{
-"k": "ب",
-"t": "(B) فقط"
-},
-{
-"k": "ج",
-"t": "(B) و (C)"
-},
-{
-"k": "د",
-"t": "(A) و (B) و (C)"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=21",
-"explanation": "چينوم الخلية البكتيرية يشمل DNA الكروموسومى (B) والبلازميدات (C).",
-"figure": "figs/bi/2025-first-session/q27.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=21"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2025-first-session-028",
-"question": "تُورث الطفرات فى الإنسان إذا كانت طفرات .......... (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "چينية"
-},
-{
-"k": "ب",
-"t": "كروموسومية"
-},
-{
-"k": "ج",
-"t": "مشيجية"
-},
-{
-"k": "د",
-"t": "تلقائية"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=51",
-"explanation": "الطفرات المشيجية فقط هى التى تورث.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 51,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=51"
-},
-"idea_id": "bi-5-3-g"
-},
-{
-"id": "2025-sample-exams-090",
-"question": "ادرس الشكل الذى أمامك، ثم استنتج ما الحالة التى تتطلب التحول من (١) إلى (٢) فى جزىء DNA ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تكوين اللاقحة الجرثومية فى الأسبيروجيرا"
-},
-{
-"k": "ب",
-"t": "تكوين الخلايا المنوية الأولية"
-},
-{
-"k": "ج",
-"t": "الانشطار الثنائى فى البكتيريا"
-},
-{
-"k": "د",
-"t": "التبرعم فى الهيدرا"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=11",
-"explanation": "فك تكثف DNA (من ١ إلى ٢) يتطلب نشاط الخلية للتضاعف والانقسام الميتوزى كما فى التبرعم فى الهيدرا.",
-"figure": "figs/bi/2025-sample-exams/q90.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 90,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=11"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2025-sample-exams-091",
-"question": "أى مما يلى يعبر عن چينوم الأميبا ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تتابعات النيوكليوتيدات التى تبنى البروتينات"
-},
-{
-"k": "ب",
-"t": "تتابعات النيوكليوتيدات التى تساهم فى بناء الريبوسومات"
-},
-{
-"k": "ج",
-"t": "تتابعات النيوكليوتيدات الموجودة على الكروموسومات"
-},
-{
-"k": "د",
-"t": "تتابعات النيوكليوتيدات التى تبنى mRNA"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=17",
-"explanation": "الچينوم هو كل المحتوى الچينى، أى كل تتابعات النيوكليوتيدات الموجودة على الكروموسومات.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 91,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=17"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2025-sample-exams-092",
-"question": "أى أجزاء الحيوان المنوى يحتوى على DNA تلتحم نهاياته ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الرأس"
-},
-{
-"k": "ب",
-"t": "العنق"
-},
-{
-"k": "ج",
-"t": "القطعة الوسطى"
-},
-{
-"k": "د",
-"t": "الذيل"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=18",
-"explanation": "القطعة الوسطى بها الميتوكوندريا التى تحتوى DNA حلقيًا (تلتحم نهاياته).",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 92,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 18,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=18"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2025-sample-exams-093",
-"question": "الرسم التالى يوضح مراحل تكثيف الحمض النووى DNA فى حقيقيات النواة، أى من المراحل الخمس الموضحة بالرسم تمثل مرحلة تكوين الكروماتين ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "B"
-},
-{
-"k": "ب",
-"t": "C"
-},
-{
-"k": "ج",
-"t": "D"
-},
-{
-"k": "د",
-"t": "E"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=19",
-"explanation": "الكروماتين يتكون من التفاف DNA حول الهستونات وتكثفه فى ألياف، وهى المرحلة C",
-"figure": "figs/bi/2025-sample-exams/q93.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 93,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 19,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=19"
-},
-"idea_id": "bi-5-3-c"
-},
-{
-"id": "2025-sample-exams-094",
-"question": "أمامك قطعة من جزىء DNA، أى الاستبدالات الآتية يؤدى لحدوث طفرة ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "النيوكليوتيدة (٤) بدلًا من (٢)"
-},
-{
-"k": "ب",
-"t": "النيوكليوتيدة (٢) بدلًا من (١١)"
-},
-{
-"k": "ج",
-"t": "النيوكليوتيدة (١١) بدلًا من (٨)"
-},
-{
-"k": "د",
-"t": "النيوكليوتيدة (٨) بدلًا من (٧)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=38",
-"explanation": "الاستبدال بنيوكليوتيدة تحمل قاعدة مختلفة يغير التتابع، وهو ما يحدث فى (أ).",
-"figure": "figs/bi/2025-sample-exams/q94.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 94,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 38,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=38"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2025-sample-exams-095",
-"question": "المخطط المقابل يمثل سجل النسب لإحدى العائلات، الأفراد المظللة بالمخطط تعرضت لحدوث طفرة، ما النوع المحتمل لهذه الطفرة ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة چينية حقيقية"
-},
-{
-"k": "ب",
-"t": "طفرة صبغية غير حقيقية"
-},
-{
-"k": "ج",
-"t": "طفرة جسدية حقيقية"
-},
-{
-"k": "د",
-"t": "طفرة چينية غير حقيقية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=47",
-"explanation": "الطفرة تنتقل عبر الأجيال (موروثة) فهى طفرة چينية حقيقية.",
-"figure": "figs/bi/2025-sample-exams/q95.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 95,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 47,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=47"
-},
-"idea_id": "bi-5-3-g"
-},
-{
-"id": "2025-sample-exams-096",
-"question": "أى أنواع الطفرات التالية تلعب دورًا فى حدوث التطور ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "مستحدثة ، صبغية ، جسدية"
-},
-{
-"k": "ب",
-"t": "مستحدثة ، چينية ، جسدية"
-},
-{
-"k": "ج",
-"t": "تلقائية ، صبغية ، جسدية"
-},
-{
-"k": "د",
-"t": "تلقائية ، چينية ، مشيجية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=48",
-"explanation": "الطفرات التى تلعب دورًا فى التطور هى التلقائية الچينية المشيجية لأنها تورث.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 96,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=48"
-},
-"idea_id": "bi-5-3-h"
-},
-{
-"id": "2025-sample-exams-097",
-"question": "ما نوع الطفرة التى أدت إلى إنتاج فطر البنسليوم كميات أكبر من البنسلين ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة جسمية مستحدثة"
-},
-{
-"k": "ب",
-"t": "طفرة جسمية تلقائية"
-},
-{
-"k": "ج",
-"t": "طفرة مشيجية مستحدثة"
-},
-{
-"k": "د",
-"t": "طفرة مشيجية تلقائية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=49",
-"explanation": "طفرة البنسليوم استحدثها الإنسان بالإشعاع فى خلايا جسمية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 97,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 49,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=49"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2025-sample-exams-098",
-"question": "ما النتيجة المترتبة على عدم انفصال السنترومير أثناء انقسام الخلية فى ساق العنب ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "طفرة چينية مشيجية"
-},
-{
-"k": "ب",
-"t": "طفرة صبغية مشيجية"
-},
-{
-"k": "ج",
-"t": "طفرة صبغية جسدية"
-},
-{
-"k": "د",
-"t": "طفرة چينية جسدية"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=50",
-"explanation": "عدم انفصال السنترومير يضاعف الكروموسومات (طفرة صبغية) فى خلايا الساق الجسدية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 98,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 50,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=50"
-},
-"idea_id": "bi-5-3-f"
-},
-{
-"id": "2025-second-session-027",
-"question": "الشكل المقابل يمثل خلية بكتيرية ومادتها الوراثية،\n(٢) أى مما يلى صحيح عن جزيئات الحمض النووى الموضحة بالشكل ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "جزىء واحد مفرد الشريط"
-},
-{
-"k": "ب",
-"t": "جزىء واحد مزدوج الشريط"
-},
-{
-"k": "ج",
-"t": "جزىء واحد مزدوج الشريط وثلاثة جزيئات مفردة الشريط"
-},
-{
-"k": "د",
-"t": "أربعة جزيئات مزدوجة الشريط"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=22",
-"explanation": "الكروموسوم البكتيرى (B) جزىء DNA مزدوج حلقى، والبلازميدات الثلاثة (C) جزيئات DNA مزدوجة أيضًا، فالعدد ٤",
-"figure": "figs/bi/2025-second-session/q27.png",
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
 "q": 22,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=22"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=22"
 },
-"idea_id": "bi-5-3-a"
+"idea_id": "5-3-b"
 },
 {
-"id": "2025-second-session-028",
-"question": "أى العبارات التالية لا تعد صحيحة عن البلازميدات ؟ (دور ثانٍ ٢٥)",
+"id": "2022-first-session-biology-036",
+"question": "أى الحالات الآتية لا يسبقها عملية تضاعف DNA ؟ (دور أول ٢٢)",
 "options": [
 {
 "k": "أ",
-"t": "جزيئات حلقية من DNA"
+"t": "تعويض خلايا الجلد التالفة"
 },
 {
 "k": "ب",
-"t": "تتواجد داخل الميتوكوندريا والبلاستيدات"
+"t": "تكوين أمهات المَنى"
 },
 {
 "k": "ج",
-"t": "تتضاعف بنفس إنزيمات تضاعف DNA فى حقيقيات النواة"
+"t": "تكوين الخلايا المنوية الأولية"
 },
 {
 "k": "د",
-"t": "تعد جزءًا من المحتوى الچينى للخميرة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=23",
-"explanation": "البلازميدات توجد فى البكتيريا والخميرة، ولا توجد داخل الميتوكوندريا والبلاستيدات.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=23"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2025-second-session-029",
-"question": "ما طبيعة الطفرة التى تسببت فى زيادة إنتاج فطر البنسليوم من المضاد الحيوى ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تغير فى ترتيب القواعد النيتروچينية لچين البنسلين"
-},
-{
-"k": "ب",
-"t": "تغير فى مكان چين البنسلين على الكروموسوم الحامل له"
-},
-{
-"k": "ج",
-"t": "زيادة عدد الكروموسومات الحاملة لچين البنسلين"
-},
-{
-"k": "د",
-"t": "زيادة عدد چينات البنسلين على الكروموسوم الحامل لها"
+"t": "تعويض خلايا الدم الحمراء فى نخاع العظام"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=52",
-"explanation": "زيادة إنتاج البنسلين نتجت عن تضاعف عدد الكروموسومات الحاملة لچين البنسلين.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=24",
+"explanation": "الخلايا المنوية الأولية تتكون بنمو أمهات المَنى دون انقسام، فلا يسبقها تضاعف DNA",
 "figure": null,
 "source": {
-"category": "الدور الثاني",
+"category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 52,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=52"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2026-first-session-030",
-"question": "أى مما يلى صحيح بالنسبة للحمض النووى DNA فى أوليات النواة ؟ (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "دائرى ومعقد بالبروتين"
-},
-{
-"k": "ب",
-"t": "شريط مفرد متصل بغشاء الخلية"
-},
-{
-"k": "ج",
-"t": "على هيئة كروموسومات"
-},
-{
-"k": "د",
-"t": "غير مرتبط بالبروتينات"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=54",
-"explanation": "DNA فى أوليات النواة جزيء دائرى مزدوج حر غير مرتبط بالبروتينات.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 54,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=54"
-},
-"idea_id": "bi-5-3-a"
-},
-{
-"id": "2026-first-session-031",
-"question": "ادرس الشكل المقابل، ثم حدد نوع البروتين المكون له : (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "تنظيمى وغير هيستونى"
-},
-{
-"k": "ب",
-"t": "تركيبى هيستونى"
-},
-{
-"k": "ج",
-"t": "تركيبى"
-},
-{
-"k": "د",
-"t": "تنظيمى"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=55",
-"explanation": "الشكل جسم مضاد، وهو بروتين تنظيمى. أما البروتينات الهيستونية وغير الهيستونية فهى بروتينات الكروموسومات المرتبطة بـ DNA.",
-"figure": "figs/bi/2026-first-session/q31.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 55,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=55"
-},
-"idea_id": "bi-5-3-b"
-},
-{
-"id": "2026-first-session-032",
-"question": "الشكل التالى يوضح طفرة حدثت أثناء التكوين الجنينى أدت إلى إنتاج نوع معين من البروتينات المسئولة عن تكوين الأطراف. ما نوع الطفرة ؟ (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "چينية تلقائية"
-},
-{
-"k": "ب",
-"t": "چينية مستحدثة"
-},
-{
-"k": "ج",
-"t": "صبغية تركيبية"
-},
-{
-"k": "د",
-"t": "صبغية عددية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=56",
-"explanation": "التغير أصاب چينًا مسئولًا عن تكوين الأطراف فهى طفرة چينية، ولم يُذكر عامل مطفر فهى تلقائية.",
-"figure": "figs/bi/2026-first-session/q32.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 56,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=56"
-},
-"idea_id": "bi-5-3-e"
-},
-{
-"id": "2026-sample-exams-064",
-"question": "البلازميدات فى البكتيريا تشبه DNA فى حقيقيات النواة من ناحية .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "شكلها الخطى وارتباطها بالهستونات"
-},
-{
-"k": "ب",
-"t": "احتواؤها على نسبة عالية من الچينات غير المشفرة"
-},
-{
-"k": "ج",
-"t": "احاطتها بغشاء نووى"
-},
-{
-"k": "د",
-"t": "قدرتها على التضاعف فى نفس الوقت مع جزىء DNA الرئيسى"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=24",
-"explanation": "البلازميدات تتضاعف بنفس توقيت تضاعف الكروموسوم البكتيرى، وهى صفة تشبه تضاعف DNA قبل الانقسام فى حقيقيات النواة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 64,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 36,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
 "q": 24,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=24"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=24"
 },
-"idea_id": "bi-5-3-a"
+"idea_id": "5-3-a"
 },
 {
-"id": "2026-sample-exams-065",
-"question": "أى مما يلى يفسر تطابق نسب القواعد فى جزيئات DNA لنسيجين مختلفين فى نفس الكائن الحى ؟ (استرشادى ٢٦)",
+"id": "2022-second-session-biology-037",
+"question": "الشكل المقابل يوضح الدورة الخلوية لإحدى الخلايا خلال ٢٤ ساعة، ما النسبة بين كمية DNA فى المرحلتين (G₁) ، (G₂) على الترتيب ؟ (دور ثانٍ ٢٢)",
 "options": [
 {
 "k": "أ",
-"t": "جميع الخلايا الجسدية للكائن الواحد تحمل نفس المحتوى الچينى"
+"t": "٢ إلى ١"
 },
 {
 "k": "ب",
-"t": "كل نسيج له الچينوم الخاص به"
+"t": "١ إلى ١"
 },
 {
 "k": "ج",
-"t": "يتغير تركيب DNA حسب نوع الخلية"
+"t": "١ إلى ٤"
 },
 {
 "k": "د",
-"t": "يختلف ترتيب القواعد من نسيج إلى آخر"
+"t": "١ إلى ٢"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=25",
-"explanation": "جميع الخلايا الجسدية للكائن الواحد تحمل نفس المحتوى الچينى، فتتطابق نسب القواعد.",
-"figure": null,
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=25",
+"explanation": "فى (G₁) كمية DNA طبيعية، وتتضاعف فى (S)، فتكون فى (G₂) ضعفها. النسبة (G₁) : (G₂) = ١ إلى ٢",
+"figure": "figs/bi/2022-second-session-biology/q37.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 65,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
 "q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=25"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=25"
 },
-"idea_id": "bi-5-3-i"
+"idea_id": "5-3-a"
 },
 {
-"id": "2026-sample-exams-066",
-"question": "قام عالم بتحليل عينة DNA، وجد أنها تحتوى على بروتينات هستونية وعدد من الچينات بها تسلسلات مشفرة وغير مشفرة، أى الكائنات التالية لديه هذه العينة ؟ (استرشادى ٢٦)",
+"id": "2023-first-session-biology-032",
+"question": "ما سبب عدم إصلاح خلل المادة الوراثية لفيروس شلل الأطفال داخل خلية العائل ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "البكتيريا"
+"t": "لغياب إنزيمات الربط داخل خلية العائل"
 },
 {
 "k": "ب",
-"t": "فيروس شلل الأطفال"
+"t": "لأن المادة الوراثية للفيروس تتكون من شريط مفرد"
 },
 {
 "k": "ج",
-"t": "فطر الخميرة"
+"t": "لأن إنزيمات الربط متخصصة لإصلاح عيوب المادة الوراثية للعائل فقط"
 },
 {
 "k": "د",
-"t": "البكتيريوفاج"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=26",
-"explanation": "البروتينات الهستونية والتسلسلات المشفرة وغير المشفرة صفات DNA حقيقيات النواة، مثل فطر الخميرة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 66,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=26"
-},
-"idea_id": "bi-5-3-d"
-},
-{
-"id": "2026-sample-exams-067",
-"question": "ما أهمية وجود غشاء نووى حول DNA فى حقيقيات النواة ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "حماية المادة الوراثية وإجراء عمليات النسخ بدقة"
-},
-{
-"k": "ب",
-"t": "تسهيل انتقال الچينات إلى الخلايا المجاورة"
-},
-{
-"k": "ج",
-"t": "زيادة عدد الكروموسومات بشكل عشوائى"
-},
-{
-"k": "د",
-"t": "زيادة التعقيد بارتباط DNA بالبروتينات الهستونية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=27",
-"explanation": "الغشاء النووى يحمى المادة الوراثية وينظم عمليات النسخ بدقة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 67,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=27"
-},
-"idea_id": "bi-5-3-i"
-},
-{
-"id": "2026-sample-exams-068",
-"question": "الشكل المقابل يوضح أحد أنواع الطفرات والتى تعرف بكروموسوم فيلادلفيا، ما سبب حدوث هذه الطفرة ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "انفصال قطعة من الكروموسوم ثم التحامها بعد دورانها 180°"
-},
-{
-"k": "ب",
-"t": "تبادل أجزاء بين الكروموسومات غير المتماثلة"
-},
-{
-"k": "ج",
-"t": "إضافة جزء إلى الكروموسوم"
-},
-{
-"k": "د",
-"t": "فقد جزء من الكروموسوم"
+"t": "لأن المادة الوراثية للفيروس لا تخترق نواة خلية العائل"
 }
 ],
 "answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=53",
-"explanation": "كروموسوم فيلادلفيا ينتج عن تبادل أجزاء بين كروموسومين غير متماثلين (٩ ، ٢٢).",
-"figure": "figs/bi/2026-sample-exams/q68.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=29",
+"explanation": "مادة فيروس شلل الأطفال شريط مفرد (RNA)، فلا يوجد شريط مكمل يستخدم كقالب للإصلاح.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 32,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 29,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=29"
+},
+"idea_id": "5-3-d"
+},
+{
+"id": "2023-trial-biology-036",
+"question": "أى المراحل التالية من النمو الجنينى للإنسان يحدث خلالها أكبر معدل لتضاعف DNA فى خلايا الجنين ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=26",
+"explanation": "فى المراحل المبكرة من النمو الجنينى تنقسم الخلايا بأكبر معدل، فيكون تضاعف DNA أكبر ما يمكن.",
+"figure": "figs/bi/2023-trial-biology/q36.png",
+"source": {
+"category": "تجريبي (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 36,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 26,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=26"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2023-trial-biology-037",
+"question": "ما التلف الذى يمكن إصلاحه باستخدام إنزيمات إصلاح عيوب DNA ؟ (تجريبى ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "تلف قاعدة بيورينية فى أحد درجات سلم DNA"
+},
+{
+"k": "ب",
+"t": "إزالة أحد درجات سلم DNA"
+},
+{
+"k": "ج",
+"t": "تلف فى أحد چينات فيروس الأنفلونزا"
+},
+{
+"k": "د",
+"t": "تكسير الروابط الهيدروچينية بين أزواج القواعد النيتروچينية"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=27",
+"explanation": "إنزيمات الإصلاح تصلح تلف قاعدة فى شريط واحد بالاستعانة بالشريط المكمل. ولا تصلح إزالة درجة كاملة أو چينات فيروس RNA",
+"figure": null,
+"source": {
+"category": "تجريبي (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 37,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 27,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=27"
+},
+"idea_id": "5-3-d"
+},
+{
+"id": "2023-trial-biology-038",
+"question": "ادرس الشكلين المقابلين اللذان يوضحان صورتان من جزيئات DNA (١) ، (٢) والأسهم تشير إلى مناطق حدوث نفس العملية الحيوية، ثم استنتج ما الفرق بين العملية فى كل من الشكلين (١) ، (٢) ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "الناتج النهائى للعملية"
+},
+{
+"k": "ب",
+"t": "نوع الإنزيمات المستخدمة"
+},
+{
+"k": "ج",
+"t": "الغرض من العملية"
+},
+{
+"k": "د",
+"t": "نقطة بدء العملية"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=28",
+"explanation": "فى (١) جزىء خطى له نقاط بدء متعددة، وفى (٢) جزىء حلقى له نقطة بدء واحدة، فالفرق فى نقطة بدء العملية.",
+"figure": "figs/bi/2023-trial-biology/q38.png",
+"source": {
+"category": "تجريبي (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 38,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 28,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=28"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2024-first-session-biology-032",
+"question": "أى من شريطى DNA يتم بناؤه فى الاتجاه الموضح بالشكل أثناء تضاعف DNA ؟ (دور أول ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=30",
+"explanation": "يُبنى كل شريط جديد فى الاتجاه ′5 إلى ′3، وهذا ينطبق على كلا الشريطين المكملين.",
+"figure": "figs/bi/2024-first-session-biology/q32.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 32,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 30,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=30"
+},
+"idea_id": "5-3-b"
+},
+{
+"id": "2024-second-session-biology-031",
+"question": "أى مما يلى لا يصف عمل إنزيم البلمرة ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "يكون روابط تساهمية بين النيوكليوتيدتين المتجاورتين فى الشريط الجديد"
+},
+{
+"k": "ب",
+"t": "يضيف الطرف ′5 للنيوكليوتيدة الجديدة للطرف ′3 للنيوكليوتيدة السابقة"
+},
+{
+"k": "ج",
+"t": "يضيف مجموعة هيدروكسيل للنيوكليوتيدة الجديدة لمجموعة الفوسفات السابقة"
+},
+{
+"k": "د",
+"t": "يضيف نيوكليوتيدات للطرف ′3 للأشرطة الجديدة"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=33",
+"explanation": "إنزيم البلمرة يربط فوسفات النيوكليوتيدة الجديدة بمجموعة الهيدروكسيل عند الطرف ′3 للسابقة، وليس العكس.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 31,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 33,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=33"
+},
+"idea_id": "5-3-c"
+},
+{
+"id": "2025-first-session-025",
+"question": "أى الأطراف (النهايات) التالية يبدأ عنده عمل إنزيم البرايميز أثناء عملية تضاعف DNA ؟ (دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "الطرف (′5) من الشريط القالب"
+},
+{
+"k": "ب",
+"t": "الطرف (′5) من الشريط الجديد"
+},
+{
+"k": "ج",
+"t": "الطرف (′3) من الشريط القالب"
+},
+{
+"k": "د",
+"t": "الطرف (′3) من الشريط الجديد"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=35",
+"explanation": "إنزيم البرايميز يضع البادئ عند بداية الشريط الجديد أى عند طرفه ′5",
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 25,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 35,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=35"
+},
+"idea_id": "5-3-b"
+},
+{
+"id": "2025-sample-exams-085",
+"question": "أى المراحل التالية من النمو الجنينى للإنسان يحدث خلالها أكبر معدل لتضاعف DNA فى خلايا الجنين ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=26",
+"explanation": "فى المراحل المبكرة من النمو الجنينى تنقسم الخلايا بأكبر معدل، فيكون تضاعف DNA أكبر ما يمكن.",
+"figure": "figs/bi/2025-sample-exams/q85.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 85,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 26,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=26"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2025-sample-exams-086",
+"question": "ادرس الشكلين المقابلين اللذان يوضحان صورتان من جزيئات DNA (١) ، (٢) والأسهم تشير إلى مناطق حدوث نفس العملية الحيوية، ثم استنتج ما الفرق بين العملية فى كل من الشكلين (١) ، (٢) ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "الناتج النهائى للعملية"
+},
+{
+"k": "ب",
+"t": "نوع الإنزيمات المستخدمة"
+},
+{
+"k": "ج",
+"t": "الغرض من العملية"
+},
+{
+"k": "د",
+"t": "نقطة بدء العملية"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=28",
+"explanation": "فى (١) جزىء خطى له نقاط بدء متعددة، وفى (٢) جزىء حلقى له نقطة بدء واحدة، فالفرق فى نقطة بدء العملية.",
+"figure": "figs/bi/2025-sample-exams/q86.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 86,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 28,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=28"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2025-sample-exams-087",
+"question": "ما سبب عدم إصلاح خلل المادة الوراثية لفيروس شلل الأطفال داخل خلية العائل ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "لغياب إنزيمات الربط داخل خلية العائل"
+},
+{
+"k": "ب",
+"t": "لأن المادة الوراثية للفيروس تتكون من شريط مفرد"
+},
+{
+"k": "ج",
+"t": "لأن إنزيمات الربط متخصصة لإصلاح عيوب المادة الوراثية للعائل فقط"
+},
+{
+"k": "د",
+"t": "لأن المادة الوراثية للفيروس لا تخترق نواة خلية العائل"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=29",
+"explanation": "مادة فيروس شلل الأطفال شريط مفرد (RNA)، فلا يوجد شريط مكمل يستخدم كقالب للإصلاح.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 87,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 29,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=29"
+},
+"idea_id": "5-3-d"
+},
+{
+"id": "2025-sample-exams-088",
+"question": "يُسمح لجزىء DNA يحتوى كلا الشريطين فيه على ثايمين مشع بالتضاعف فى بيئة تحتوى على ثايمين غير مشع، ما العدد الصحيح لجزيئات DNA التى تحتوى على بعض الثايمين المشع بعد ثلاث عمليات تضاعف ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "جزىء واحد"
+},
+{
+"k": "ب",
+"t": "جزيئين"
+},
+{
+"k": "ج",
+"t": "٤ جزيئات"
+},
+{
+"k": "د",
+"t": "٨ جزيئات"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=34",
+"explanation": "بعد كل تضاعف يتوزع الشريطان المشعان الأصليان على جزيئين فقط. فبعد ثلاث عمليات يظل عدد الجزيئات المحتوية على ثايمين مشع = ٢",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 88,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 34,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=34"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2025-second-session-025",
+"question": "إذا احتوت الخلية على ٤ أزواج متماثلة من الكروموسومات، فكم عدد جزيئات الحمض النووى DNA التى تشكل هذه الكروموسومات والتى سيتم تضاعفها قبل انقسام الخلية ؟ (دور ثانٍ ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "٤ جزيئات من الحمض النووى"
+},
+{
+"k": "ب",
+"t": "٨ جزيئات من الحمض النووى"
+},
+{
+"k": "ج",
+"t": "أجزاء مختارة من ٤ جزيئات من الحمض النووى"
+},
+{
+"k": "د",
+"t": "أجزاء مختارة من ٨ جزيئات من الحمض النووى"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=36",
+"explanation": "٤ أزواج = ٨ كروموسومات، وكل كروموسوم جزىء DNA واحد، فيتم تضاعف ٨ جزيئات.",
+"figure": null,
+"source": {
+"category": "الدور الثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني",
+"year": 2025,
+"label": "دور ثانٍ ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ ٢٠٢٥",
+"position": 25,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 36,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=36"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2025-second-session-026",
+"question": "من الشكل المقابل، أى القطع المشار إليها بالحروف من (A) : (D) يتم بناؤها (بلمرتها) بنوع واحد من الإنزيمات ؟ (دور ثانٍ ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "(D) فقط"
+},
+{
+"k": "ب",
+"t": "(A) و (D)"
+},
+{
+"k": "ج",
+"t": "(A) و (B) و (C)"
+},
+{
+"k": "د",
+"t": "(A) و (B) و (C) و (D)"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=37",
+"explanation": "القطع (A) ، (B) ، (C) على الشريط المتأخر والقطعة (D) على الشريط القائد، وكلها يبنيها إنزيم البلمرة.",
+"figure": "figs/bi/2025-second-session/q26.png",
+"source": {
+"category": "الدور الثاني",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني",
+"year": 2025,
+"label": "دور ثانٍ ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ ٢٠٢٥",
+"position": 26,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 37,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=37"
+},
+"idea_id": "5-3-c"
+},
+{
+"id": "2026-first-session-027",
+"question": "الشكل الذى أمامك يوضح دور إنزيمات الخلية فى إصلاح تلف DNA، وفقًا لما درست : ما الإنزيمات المسئولة عن ذلك ؟ وكم عدد الروابط التى تكونها ؟ (دور أول ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "إنزيمات البلمرة - (٦) روابط هيدروچينية"
+},
+{
+"k": "ب",
+"t": "إنزيمات البلمرة - (٥) روابط تساهمية"
+},
+{
+"k": "ج",
+"t": "إنزيمات الربط - (٦) روابط تساهمية"
+},
+{
+"k": "د",
+"t": "إنزيمات الربط - (٥) روابط هيدروچينية"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=43",
+"explanation": "إنزيمات الربط تصلح التلف بربط النيوكليوتيدات بالشريط بروابط تساهمية (فوسفاتية). الفجوة بها ٥ نيوكليوتيدات، وربطها ببعضها وبطرفى الشريط يحتاج ٥ + ١ = ٦ روابط تساهمية.",
+"figure": "figs/bi/2026-first-session/q27.png",
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2026,
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٦",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 43,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=43"
+},
+"idea_id": "5-3-d"
+},
+{
+"id": "2026-first-session-028",
+"question": "ماذا يحدث عند إضافة إنزيم بلمرة DNA إلى خليط من شرائط RNA ؟ (دور أول ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "يتم نسخ شريط mRNA"
+},
+{
+"k": "ب",
+"t": "قد يتضاعف شريط RNA"
+},
+{
+"k": "ج",
+"t": "لن يحدث نسخ أو تضاعف"
+},
+{
+"k": "د",
+"t": "تكوين جزيء DNA هجين"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=44",
+"explanation": "إنزيم بلمرة DNA يحتاج إلى قالب من DNA ليبنى شريطًا جديدًا، فلا يعمل على شرائط RNA.",
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2026,
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٦",
+"position": 28,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 44,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=44"
+},
+"idea_id": "5-3-c"
+},
+{
+"id": "2026-first-session-029",
+"question": "الرسم التالى يوضح إحدى العمليات الحيوية فى خلايا الكائنات الحية.\nأى الخلايا التالية يسبق إنتاجها مباشرة حدوث هذه العملية ؟ (دور أول ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "خلايا بيضية أولية"
+},
+{
+"k": "ب",
+"t": "بويضة"
+},
+{
+"k": "ج",
+"t": "أمهات المنى"
+},
+{
+"k": "د",
+"t": "طلائع منوية"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=45",
+"explanation": "الشكل يوضح تضاعف DNA الذى يسبق الانقسام مباشرة، وأمهات المنى تنتج بالانقسام الميتوزى المسبوق بتضاعف DNA.",
+"figure": "figs/bi/2026-first-session/q29.png",
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2026,
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٦",
+"position": 29,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 45,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=45"
+},
+"idea_id": "5-3-a"
+},
+{
+"id": "2026-sample-exams-061",
+"question": "كم عدد البوادئ المستخدمة أثناء تكوين شريط DNA المتأخر ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "واحد"
+},
+{
+"k": "ب",
+"t": "عدد يساوى عدد الچينات"
+},
+{
+"k": "ج",
+"t": "عدد يساوى عدد قطع أوكازاكى"
+},
+{
+"k": "د",
+"t": "عدد غير محدد"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=38",
+"explanation": "كل قطعة أوكازاكى تبدأ ببادئ، فعدد البوادئ = عدد قطع أوكازاكى.",
+"figure": null,
 "source": {
 "category": "النماذج الاسترشادية",
 "group": "أسئلة السنين السابقة",
@@ -2783,12 +1151,108 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 68,
-"lesson": "biology_3rd_sec_ar_dna_mutations_genome_past",
-"q": 53,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_mutations_genome_past&q=53"
+"position": 61,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 38,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=38"
 },
-"idea_id": "bi-5-3-f"
+"idea_id": "5-3-c"
+},
+{
+"id": "2026-sample-exams-062",
+"question": "يتميز الشريط المتأخر عن الشريط القائد بوجود قطع أوكازاكى، ما السبب فى تكوين هذه القطع أثناء تضاعف DNA ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "لأن إنزيم البلمرة يعمل فقط فى اتجاه ′5 إلى ′3 على الشريط الجديد"
+},
+{
+"k": "ب",
+"t": "لأن إنزيم البلمرة لا يمكنه بدء تصنيع شريط جديد دون بادئ"
+},
+{
+"k": "ج",
+"t": "لأن الشريطين القالبين يكون أحدهما فى وضع معاكس للآخر"
+},
+{
+"k": "د",
+"t": "لأن إنزيم اللولب يعمل على فصل شريطى جزىء DNA فى اتجاه واحد فقط"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=39",
+"explanation": "الشريطان القالبان متعاكسان، والبلمرة تتم فى اتجاه واحد (′5 إلى ′3) فيُبنى أحد الشريطين فى صورة قطع.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 62,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 39,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=39"
+},
+"idea_id": "5-3-c"
+},
+{
+"id": "2026-sample-exams-063",
+"question": "إذا تمت معالجة خلية بمركب كيميائى يثبط إنزيم الربط، فأى مما يلى هو الأكثر احتمالًا فى الخلايا الناتجة عن الانقسام ؟ (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "تكوين قطع أوكازاكى أقصر وأكثر من المعتاد"
+},
+{
+"k": "ب",
+"t": "تراكم قطع أوكازاكى غير مرتبطة على الشريط المتأخر"
+},
+{
+"k": "ج",
+"t": "زيادة معدل الطفرات فى الخلية"
+},
+{
+"k": "د",
+"t": "استطالة الشريط المتأخر بصورة أبطأ مقارنةً بالشريط القائد"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=40",
+"explanation": "إنزيم الربط يصل قطع أوكازاكى، فبتثبيطه تتراكم القطع غير مرتبطة على الشريط المتأخر.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 63,
+"lesson": "biology_3rd_sec_ar_dna_structure_past",
+"q": 40,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_dna_structure_past&q=40"
+},
+"idea_id": "5-3-c"
 }
 ]
 }
