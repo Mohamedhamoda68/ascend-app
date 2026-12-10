@@ -189,3 +189,33 @@ body.v2tool #main .sbox{background:rgba(255,255,255,.05)!important;border:1px so
 .v2game .v2g-ic,.v2game .v2g-go{background:linear-gradient(135deg,#fbbf24,#f59e0b)!important;color:#2a1c00!important}
 .v2game .v2g-tx b{color:#fff!important}
 .v2game .v2g-tx span{color:rgba(233,220,255,.82)!important}
+
+/* ---------- 16) تغليب على ألوان ascend-fix الفاتحة ---------- */
+html .v2hi,
+html .v2sec span,
+html .v2fm,
+html .v2qcount,
+html .v2rhs,
+html .v2rbody,
+html body.v2home .v2hi,
+html body.v2home #main .mut,
+html body.v2sub #main .mut,
+html body.v2files #main .mut,
+html body.v2unit #main .mut,
+html body.v2chap #main .u3pl,
+html body.v2chap #main .u3pp,
+html body.v2les .mut,
+html body.v2les .src,
+html body.v2les .u5d,
+html body.v2home #main .hero .stat span{color:#9db2d6!important}
+html body.v2home #main .hero .stat b{color:#eef4ff!important}
+
+/* ---------- 17) كروت الفيديو ---------- */
+.v2vb{background:rgba(255,255,255,.055)!important;border:1px solid rgba(255,255,255,.10)!important;color:#e8eefb!important;box-shadow:0 12px 28px -24px rgba(0,0,0,.9)!important}
+.v2vb:hover,.v2vb:focus-visible{border-color:rgba(34,211,238,.45)!important}
+.v2vth{background:rgba(255,255,255,.06)!important}
+.v2vt b{color:#eef4ff!important}
+.v2vt i{color:#8ea3c7!important}
+.v2vin{color:#a5f3fc!important}
+.v2vid .v2vb:active{transform:scale(.995)}
+body.v2les .v2nfs,body.v2les .v2nf{color:#8ea3c7!important}

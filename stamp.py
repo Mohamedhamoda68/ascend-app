@@ -5,7 +5,7 @@ import re,hashlib,os
 ROOT=os.path.dirname(os.path.abspath(__file__))
 def h(p):
     return hashlib.md5(open(p,'rb').read()).hexdigest()[:8]
-PAT=re.compile(r'''((?:[A-Za-z0-9_\-./]+)\.(?:js|css))\?v=[A-Za-z0-9._\-]+''')
+PAT=re.compile(r'''((?:[A-Za-z0-9_\-./]+)\.(?:js|css|svg))\?v=[A-Za-z0-9._\-]+''')
 def stamp(f):
     p=os.path.join(ROOT,f); s=open(p,encoding='utf-8').read()
     def rep(m):
@@ -17,5 +17,5 @@ def stamp(f):
     if n!=s: open(p,'w',encoding='utf-8').write(n)
     return n!=s
 # المحمّلات الداخلية الأول، بعدين boot، بعدين index (لأن بصمة كل واحد بتدخل في اللي فوقه)
-for f in ['app-main.js','app.js','ascend-boot.js','index.html']:
+for f in ['app-main.js','app.js','space.js','v2.js','play.js','ascend-boot.js','index.html']:
     print(f, 'updated' if stamp(f) else 'same')

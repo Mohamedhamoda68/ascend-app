@@ -20,7 +20,7 @@
 .pl-bi{font-size:11px}
 
 /* أوفرلاي */
-.pl-ov{position:fixed;inset:0;z-index:80;background:rgba(4,9,22,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:flex-end;justify-content:center;padding:0}
+.pl-ov{position:fixed;inset:0;z-index:200;background:rgba(4,9,22,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:flex-end;justify-content:center;padding:0}
 .pl-box{width:min(560px,100%);max-height:92vh;overflow:auto;background:linear-gradient(180deg,#0d1c3a,#081326);border:1px solid rgba(255,255,255,.12);border-radius:26px 26px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px rgba(0,0,0,.6);animation:plUp .26s ease both}
 @keyframes plUp{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}
 .pl-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}

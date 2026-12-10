@@ -155,14 +155,15 @@
 #spSplash .sp-brandwrap{position:absolute;top:calc(22px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);margin:0;gap:10px}
 #spSplash .sp-mark{width:52px;height:52px;border-radius:15px;font-size:28px}
 #spSplash .sp-brand{font-size:19px;letter-spacing:3px}
-#spSplash .sp-tag{font-size:9px;letter-spacing:4px;margin-top:3px}
+#spSplash .sp-tag{font-size:8.5px;letter-spacing:2.2px;margin-top:3px;white-space:nowrap}
 #spSplash .sp-fig{width:min(34vw,150px);bottom:31%}
 #spSplash .sp-arch{top:9%;width:min(70vw,300px)}
 #spSplash .sp-hi{margin-top:10px}
 
 
 /* السيلويت: وقفة طبيعية + هالة ضوء على الحدود */
-#spSplash .sp-fig{width:min(38vw,168px);bottom:29%;animation:spSway 7s ease-in-out infinite;transform-origin:50% 100%}
+#spSplash .sp-fig{width:auto;height:min(36vh,300px);bottom:29%;animation:spSway 7s ease-in-out infinite;transform-origin:50% 100%}
+#spSplash .sp-figimg{display:block;height:100%;width:auto;filter:drop-shadow(0 0 20px rgba(56,189,248,.40)) drop-shadow(0 6px 18px rgba(0,0,0,.55))}
 #spSplash .sp-fig svg{filter:drop-shadow(0 0 18px rgba(56,189,248,.45))}
 #spSplash .sp-rim{position:absolute;inset:-6% -10%;border-radius:50%;pointer-events:none;
   background:radial-gradient(58% 48% at 50% 42%, rgba(120,200,255,.22), transparent 72%);mix-blend-mode:screen}
