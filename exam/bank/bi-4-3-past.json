@@ -1,36 +1,36 @@
 {
 "lesson": "4-3",
-"title": "المناعة الخلطية",
+"title": "المواد المساعدة والأجسام المضادة",
 "chapter": 4,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past",
 "questions": [
 {
-"id": "2021-first-session-biology-030",
-"question": "عند تناول شخص أطعمة ملوثة ببكتيريا السالمونيلا، ما الوسائل الدفاعية التى تستجيب على الترتيب ؟ (دور أول ٢١)",
+"id": "2021-first-session-biology-029",
+"question": "لاحظ الشكل المقابل الذى يوضح تركيب أحد شقى الجسم المضاد فى دم الإنسان، تعرف على التراكيب (س) ، (ص) ، (ع) ، (ل)، ثم حدد ما رمز الجزء التركيبى الذى يميز هذا النوع من الأجسام المضادة عن بقية الجلوبيولينات الأخرى ؟ (دور أول ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "المخاط / إفرازات المعدة"
+"t": "(س)"
 },
 {
 "k": "ب",
-"t": "اللعاب / بقع باير"
+"t": "(ص)"
 },
 {
 "k": "ج",
-"t": "اللعاب / إفرازات المعدة"
+"t": "(ع)"
 },
 {
 "k": "د",
-"t": "بقع باير / المخاط"
+"t": "(ل)"
 }
 ],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=2",
-"explanation": "اللعاب فى الفم أول ما يقابل البكتيريا، ثم إفرازات المعدة الحمضية.",
-"figure": null,
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=33",
+"explanation": "(س) المنطقة المتغيرة فى طرف الجسم المضاد، ويختلف تركيبها من جسم مضاد لآخر فتميزه عن غيره.",
+"figure": "figs/bi/2021-first-session-biology/q29.png",
 "source": {
 "category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
@@ -47,2516 +47,580 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول (أحياء) ٢٠٢١",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=2"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2021-first-session-biology-031",
-"question": "من الشكل المقابل، أى مما يلى يوجد فى مستوى المناعة (C) فقط ؟ (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "الإنترفيرونات"
-},
-{
-"k": "ب",
-"t": "الأجسام المضادة"
-},
-{
-"k": "ج",
-"t": "الهيستامين"
-},
-{
-"k": "د",
-"t": "الليمفوكينات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=15",
-"explanation": "(A) الخط الأول و (B) الخط الثانى و (C) الخط الثالث. الأجسام المضادة توجد فى خط الدفاع الثالث فقط.",
-"figure": "figs/bi/2021-first-session-biology/q31.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 15,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=15"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2021-first-session-biology-032",
-"question": "الشكل المقابل يوضح إحدى مراحل المناعة المكتسبة، ما المادة (أ) ؟ (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "سيتوكينات"
-},
-{
-"k": "ب",
-"t": "بيرفورين"
-},
-{
-"k": "ج",
-"t": "ليمفوكينات"
-},
-{
-"k": "د",
-"t": "سموم ليمفاوية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=16",
-"explanation": "الخلية التائية السامة ترتبط بالخلية المصابة وتفرز السموم الليمفاوية التى تنشط چينات فى نواتها تؤدى إلى تدميرها.",
-"figure": "figs/bi/2021-first-session-biology/q32.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 16,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=16"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2021-second-session-biology-032",
-"question": "أصيب شخص بميكروب ما وعند إجراء التحاليل الطبية تبين وجود ارتفاع فى نسبة الأجسام المضادة والبروتينات المنشطة مثل السيتوكينات، ما الخلايا المناعية التى لها دور مشترك فى زيادة كل من السيتوكينات والأجسام المضادة ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "البائية"
-},
-{
-"k": "ب",
-"t": "التائية القاتلة"
-},
-{
-"k": "ج",
-"t": "القاتلة الطبيعية"
-},
-{
-"k": "د",
-"t": "البلعمية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=17",
-"explanation": "الخلايا البلعمية تعرض الأنتيچين على الخلايا التائية المساعدة فتنشطها لتفرز السيتوكينات وتنشط الخلايا البائية لإنتاج الأجسام المضادة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=17"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2021-second-session-biology-033",
-"question": "ادرس المخطط التالى الذى يوضح العلاقة بين بعض خلايا الجهاز المناعى فى الإنسان :\nما أسماء الخلايا (X) و (Y) و (Z) على الترتيب ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "بائية / بائية بلازمية / بائية ذاكرة"
-},
-{
-"k": "ب",
-"t": "بائية / بائية ذاكرة / بائية بلازمية"
-},
-{
-"k": "ج",
-"t": "بائية بلازمية / بائية / بائية ذاكرة"
-},
-{
-"k": "د",
-"t": "بائية بلازمية / بائية ذاكرة / بائية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=18",
-"explanation": "(X) الخلايا البائية تنشطها التائية المساعدة فتتمايز إلى بائية ذاكرة (Y) وبائية بلازمية (Z) تنتج الأجسام المضادة.",
-"figure": "figs/bi/2021-second-session-biology/q33.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 18,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=18"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2021-second-session-biology-034",
-"question": "الرسم البيانى المقابل يعبر عن معدل الاستجابة المناعية لدى شخص أصيب بفيروس الحصبة، ما الخلايا التى يزداد عددها فى الفترة من (أ) إلى (ب) ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "التائية المثبطة"
-},
-{
-"k": "ب",
-"t": "البائية الذاكرة"
-},
-{
-"k": "ج",
-"t": "التائية السامة"
-},
-{
-"k": "د",
-"t": "البلعمية الكبيرة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=55",
-"explanation": "فى الفترة من (أ) إلى (ب) تزداد الاستجابة المناعية ضد الفيروس فيزداد عدد الخلايا التائية السامة.",
-"figure": "figs/bi/2021-second-session-biology/q34.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 55,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=55"
-},
-"idea_id": "bi-4-3-e"
-},
-{
-"id": "2021-trial-june-biology-029",
-"question": "أى مما يلى يتم أثناء حدوث الاستجابة بالالتهاب ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "إفراز مواد تقلل الإمداد الدموى فى منطقة الإصابة"
-},
-{
-"k": "ب",
-"t": "زيادة نشاط الخلايا البلعمية"
-},
-{
-"k": "ج",
-"t": "زيادة إنتاج خلايا الدم البيضاء فى نخاع العظام"
-},
-{
-"k": "د",
-"t": "إفراز الإنترفيرونات من الخلايا الصارية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=1",
-"explanation": "فى الاستجابة بالالتهاب يزداد الإمداد الدموى لمنطقة الإصابة ويزداد نشاط الخلايا البلعمية لابتلاع الميكروبات.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
 "position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 1,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=1"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2021-trial-june-biology-030",
-"question": "ادرس الجدول التالى الذى يوضح نتيجة تحليل الدم لأحد الأشخاص، ثم حدد ما نوع المناعة النشطة فى هذا الشخص ؟ (تجريبى / يونيو ٢١)\nTH : النتيجة ٥٠ (المستوى الطبيعى من ٢٠ إلى ٣٠).\nTC : النتيجة ٣٠ (المستوى الطبيعى من ٣٠ إلى ٤٠).\nB : النتيجة ٢٠ (المستوى الطبيعى من ٥ إلى ١٠).\nNK : النتيجة ٢ (المستوى الطبيعى من ١ إلى ٣).",
-"options": [
-{
-"k": "أ",
-"t": "خلطية"
-},
-{
-"k": "ب",
-"t": "خلوية"
-},
-{
-"k": "ج",
-"t": "غير متخصصة"
-},
-{
-"k": "د",
-"t": "موروثة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=13",
-"explanation": "عدد الخلايا البائية (٢٠) أعلى من المستوى الطبيعى، والتائية المساعدة مرتفعة لتنشيطها، فالمناعة النشطة خلطية.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=13"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2021-trial-june-biology-031",
-"question": "ما المادة التى يعتبر إفرازها دليل على التكامل بين المناعة الخلطية والخلوية معًا ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "السيتوكينات"
-},
-{
-"k": "ب",
-"t": "الليمفوكينات"
-},
-{
-"k": "ج",
-"t": "الإنترفيرونات"
-},
-{
-"k": "د",
-"t": "الهيستامين"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=14",
-"explanation": "السيتوكينات تفرزها خلايا المناعة الخلطية والخلوية معًا، فهى دليل على التكامل بينهما.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=14"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2022-first-session-biology-028",
-"question": "أثناء الاختراق المباشر لأحد الميكروبات حدث انتفاخ لجدار الخلية النباتية، ما الوسيلة المناعية التى تشبه هذا التغير فى الإنسان ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الجلد"
-},
-{
-"k": "ب",
-"t": "الدموع"
-},
-{
-"k": "ج",
-"t": "الالتهاب"
-},
-{
-"k": "د",
-"t": "الصملاخ"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=3",
-"explanation": "انتفاخ جدار الخلية النباتية استجابة موضعية بعد الاختراق، ويقابلها فى الإنسان الاستجابة بالالتهاب.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 3,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=3"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2022-first-session-biology-029",
-"question": "أى مما يلى لا يتأثر عند حدوث خلل فى الچين المكون لهرمون التيموسين ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "البيرفورين"
-},
-{
-"k": "ب",
-"t": "الأجسام المضادة"
-},
-{
-"k": "ج",
-"t": "الإنترفيرونات"
-},
-{
-"k": "د",
-"t": "الليمفوكينات"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=19",
-"explanation": "التيموسين يلزم لنضج الخلايا التائية، فيتأثر البيرفورين والليمفوكينات والأجسام المضادة (تنشيط البائية). أما الإنترفيرونات فتفرزها الخلايا المصابة بالفيروسات فلا تتأثر.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 19,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=19"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2022-first-session-biology-030",
-"question": "أى مما يلى يدل على زيادة الاستجابة المناعية لشخص خضع لعملية زراعة كُلى ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "السيتوكينات"
-},
-{
-"k": "ب",
-"t": "الإنترلوكينات"
-},
-{
-"k": "ج",
-"t": "الإنترفيرونات"
-},
-{
-"k": "د",
-"t": "البيرفورين"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=20",
-"explanation": "زيادة الاستجابة المناعية ضد الكلى المزروعة تصاحبها زيادة إفراز السيتوكينات.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=20"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2022-first-session-biology-031",
-"question": "ادرس الرسم الذى أمامك ثم حدد :\nما المادتان (س) ، (ص) على الترتيب ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الإنترلوكينات / البيرفورين"
-},
-{
-"k": "ب",
-"t": "السيتوكينات / الليمفوكينات"
-},
-{
-"k": "ج",
-"t": "الإنترلوكينات / السيتوكينات"
-},
-{
-"k": "د",
-"t": "البيرفورين / السموم الليمفاوية"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=21",
-"explanation": "الخلية البلعمية تفرز الإنترلوكينات (س) التى تنشط الخلية التائية المساعدة (١). والتائية المساعدة تفرز السيتوكينات (ص) التى تنشط الخلية (٢) لمهاجمة الخلايا غير الطبيعية.",
-"figure": "figs/bi/2022-first-session-biology/q31.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=21"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2022-first-session-biology-032",
-"question": "عندما يصاب الإنسان بنفس نوع البكتيريا مرتين، ما الفرق بين الأجسام المضادة فى الإصابة الأولى عن الأجسام المضادة فى الإصابة الثانية ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "نوع الأجسام المضادة"
-},
-{
-"k": "ب",
-"t": "تركيب المنطقة المتغيرة"
-},
-{
-"k": "ج",
-"t": "كمية الأجسام المضادة"
-},
-{
-"k": "د",
-"t": "تركيب المنطقة الثابتة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=56",
-"explanation": "فى الإصابة الثانية تنتج خلايا الذاكرة كمية أكبر من نفس الأجسام المضادة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 56,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=56"
-},
-"idea_id": "bi-4-3-e"
-},
-{
-"id": "2022-first-session-biology-033",
-"question": "أُصيب شخص بأحد أنواع البكتيريا ثم أُصيب مرة أخرى ببكتيريا ولكن من سلالة أخرى، أى مما يلى المسئول عن الاستجابة المناعية لمقاومة هذه البكتيريا عند وصولها إلى الدم ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الخلايا وحيدة النواة"
-},
-{
-"k": "ب",
-"t": "الأجسام المضادة التى تنتجها خلايا (B) الذاكرة"
-},
-{
-"k": "ج",
-"t": "الأجسام المضادة التى تنتجها الخلايا البلازمية"
-},
-{
-"k": "د",
-"t": "خلايا الدم البيضاء الحامضية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=57",
-"explanation": "السلالة الجديدة لا تتعرف عليها خلايا الذاكرة، فتقاومها خلايا المناعة الطبيعية (الحامضية) عند وصولها إلى الدم.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 57,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=57"
-},
-"idea_id": "bi-4-3-e"
-},
-{
-"id": "2022-second-session-biology-032",
-"question": "ادرس الجدول التالى الذى يوضح النسب المئوية لبعض خلايا الدم البيضاء عند إجراء تحليل دم لأحد الأشخاص، ثم استنتج ما المادة الكيميائية التى تزداد فى جسم هذا الشخص ؟ (دور ثانٍ ٢٢)\nمتعادلة : النتيجة ٧٠ (المعدل الطبيعى من ٤٠ إلى ٦٠).\nوحيدة النواة : النتيجة ١٠ (المعدل الطبيعى من ٢ إلى ٨).\nليمفاوية : النتيجة ٢٥ (المعدل الطبيعى من ٢٠ إلى ٣٠).",
-"options": [
-{
-"k": "أ",
-"t": "البيرفورين"
-},
-{
-"k": "ب",
-"t": "الليمفوكينات"
-},
-{
-"k": "ج",
-"t": "المتممات"
-},
-{
-"k": "د",
-"t": "الهيستامين"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=4",
-"explanation": "ارتفاع نسبة الخلايا المتعادلة ووحيدة النواة يدل على حدوث التهاب، فيزداد الهيستامين.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 4,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=4"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2022-second-session-biology-033",
-"question": "أى مما يلى لا يُعد من الوظائف التى يقوم بها الجسم المضاد ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "تنشيط الاستجابة بالالتهاب"
-},
-{
-"k": "ب",
-"t": "تحويل الأنتيچينات الذائبة إلى غير ذائبة"
-},
-{
-"k": "ج",
-"t": "منع ارتباط السموم بالخلايا"
-},
-{
-"k": "د",
-"t": "منع أغلفة الفيروسات من الالتصاق بأغشية الخلية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=5",
-"explanation": "الأجسام المضادة تحول الأنتيچينات الذائبة لغير ذائبة وتمنع ارتباط السموم والفيروسات بالخلايا. ولا تنشط الاستجابة بالالتهاب التى ينشطها الهيستامين.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 5,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=5"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2022-second-session-biology-034",
-"question": "ما النتيجة المترتبة على حدوث طفرة چينية أدت إلى نقص عدد خلايا التركيب (س) لدى طفل ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "نقص فى إنتاج الخلايا الليمفاوية الجذعية"
-},
-{
-"k": "ب",
-"t": "زيادة تمايز الخلايا التائية إلى أنواعها المختلفة"
-},
-{
-"k": "ج",
-"t": "نقص حاد فى المناعة المكتسبة"
-},
-{
-"k": "د",
-"t": "زيادة عدد الخلايا البائية البلازمية"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=22",
-"explanation": "(س) الغدة التيموسية، ونقص خلاياها يقلل نضج الخلايا التائية فيحدث نقص حاد فى المناعة المكتسبة.",
-"figure": "figs/bi/2022-second-session-biology/q34.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 22,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=22"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2023-first-session-biology-027",
-"question": "ما الخلايا المناعية التى لها القدرة على توليد الالتهاب وبلعمة البكتيريا فى منطقة الإصابة ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "الخلايا المتعادلة"
-},
-{
-"k": "ب",
-"t": "الخلايا وحيدة النواة"
-},
-{
-"k": "ج",
-"t": "الخلايا البلعمية الكبيرة"
-},
-{
-"k": "د",
-"t": "الخلايا القاعدية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=7",
-"explanation": "حسب الكتاب : الخلايا القاعدية تولد الالتهاب وتشارك فى بلعمة البكتيريا.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 7,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=7"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2023-first-session-biology-028",
-"question": "ما المادة التى تفرزها الخلايا القاتلة الطبيعية ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "بيرفورين"
-},
-{
-"k": "ب",
-"t": "هيستامين"
-},
-{
-"k": "ج",
-"t": "ليمفوكينات"
-},
-{
-"k": "د",
-"t": "سيتوكينات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=27",
-"explanation": "الخلايا القاتلة الطبيعية تفرز البيرفورين الذى يثقب غشاء الخلية المصابة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=27"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2023-first-session-biology-029",
-"question": "ما الترتيب الصحيح لعمل كل من المناعة الخلطية والمناعة الخلوية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "متزامنتان"
-},
-{
-"k": "ب",
-"t": "متتاليتان"
-},
-{
-"k": "ج",
-"t": "منفصلتان"
-},
-{
-"k": "د",
-"t": "تُوقف إحداهما الأخرى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=28",
-"explanation": "المناعة الخلطية والخلوية تعملان فى نفس الوقت (متزامنتان).",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=28"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2023-first-session-biology-030",
-"question": "ما الذى يميز الخلايا البائية عن الخلايا البائية البلازمية ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "قدرتها على إنتاج أجسام مضادة"
-},
-{
-"k": "ب",
-"t": "خط الدفاع المشاركة فيه"
-},
-{
-"k": "ج",
-"t": "وجود مستقبلات على سطحها"
-},
-{
-"k": "د",
-"t": "قدرتها على إفراز السيتوكينات"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=29",
-"explanation": "الخلايا البائية لها مستقبلات على سطحها تتعرف بها على الأنتيچين، أما البلازمية فتنتج الأجسام المضادة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 29,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=29"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2023-second-session-biology-026",
-"question": "ادرس الشكل المقابل، ثم استنتج ما الحرف الذى يشير إلى الخلية / العضو الذى تستهدفه إفرازات الخلية (B) ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "A"
-},
-{
-"k": "ب",
-"t": "F"
-},
-{
-"k": "ج",
-"t": "E"
-},
-{
-"k": "د",
-"t": "D"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=6",
-"explanation": "الخلية (B) خلية صارية تفرز الهيستامين الذى يستهدف الأوعية الدموية (F) فيوسعها ويزيد نفاذيتها.",
-"figure": "figs/bi/2023-second-session-biology/q26.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 26,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 6,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=6"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2023-second-session-biology-027",
-"question": "ادرس الشكل التخطيطى المقابل لإحدى آليات المناعة فى الإنسان، ثم استنتج ما الخلايا المشار إليها بالحروف (X) و (Y) على الترتيب ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "تائية مساعدة منشطة / قاتلة طبيعية"
-},
-{
-"k": "ب",
-"t": "تائية مساعدة منشطة / تائية سامة"
-},
-{
-"k": "ج",
-"t": "تائية مساعدة منشطة / تائية مثبطة"
-},
-{
-"k": "د",
-"t": "تائية مساعدة منشطة / بائية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=30",
-"explanation": "الخلية البلعمية تنشط TH فتصبح تائية مساعدة منشطة (X) تفرز المواد التى تنشط الخلايا البائية (Y) والتائية السامة (Z).",
-"figure": "figs/bi/2023-second-session-biology/q27.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 30,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=30"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2023-second-session-biology-028",
-"question": "ما المادة التى تعمل كوسيط بين الخلايا المناعية والخلايا الجسدية ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "إنترفيرونات"
-},
-{
-"k": "ب",
-"t": "سيتوكينات"
-},
-{
-"k": "ج",
-"t": "ليمفوكينات"
-},
-{
-"k": "د",
-"t": "سموم ليمفاوية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=31",
-"explanation": "حسب الكتاب : السموم الليمفاوية تفرزها الخلايا التائية السامة وتؤثر فى الخلايا الجسدية المصابة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 31,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=31"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2023-second-session-biology-029",
-"question": "لماذا تعد كل من الخلايا البائية والتائية المساعدة خلايا متخصصة ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "لأنهما ينتميان معًا للمناعة الخلوية"
-},
-{
-"k": "ب",
-"t": "لأنهما ينتميان معًا للمناعة الخلطية"
-},
-{
-"k": "ج",
-"t": "لقدرتهما على التعرف على أكثر من نوع من الفيروسات"
-},
-{
-"k": "د",
-"t": "لوجود نوع واحد من المستقبلات على أغشيتها"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=32",
-"explanation": "كل خلية بائية أو تائية مساعدة لها نوع واحد من المستقبلات يتعرف على أنتيچين محدد، فهى متخصصة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 32,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=32"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2023-second-session-biology-030",
-"question": "ما الاستجابة المناعية فى الإنسان التى تعادل الحساسية المفرطة فى النبات ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "اللعاب والدموع"
-},
-{
-"k": "ب",
-"t": "الاستجابة بالالتهاب"
-},
-{
-"k": "ج",
-"t": "المناعة الخلطية"
-},
-{
-"k": "د",
-"t": "المناعة الخلوية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=33",
-"explanation": "الحساسية المفرطة فى النبات تتخلص من الخلايا المصابة، ويقابلها فى الإنسان المناعة الخلوية التى تدمر الخلايا المصابة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 33,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=33"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=33"
 },
-"idea_id": "bi-4-3-a"
+"idea_id": "4-3-a"
 },
 {
-"id": "2023-trial-biology-031",
-"question": "ادرس الشكل المقابل الذى يوضح دور نوعين من الخلايا الليمفاوية، ما المواد التى تم إنتاجها فى (١) ، (٢) على الترتيب ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
+"id": "2021-second-session-biology-030",
+"question": "ادرس الشكل الذى أمامك، ثم حدد أى المواقع تساعد فى تحليل أنتيچينات المركب (١) ؟ (دور ثانٍ ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "متممات / إنترلوكينات"
+"t": "(٤) فقط"
 },
 {
 "k": "ب",
-"t": "سموم ليمفاوية / ليمفوكينات"
+"t": "(٢) فقط"
 },
 {
 "k": "ج",
-"t": "إنترلوكينات / متممات"
+"t": "(٢) ، (٣)"
 },
 {
 "k": "د",
-"t": "بيرفورين / سيتوكينات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=23",
-"explanation": "(١) الخلية التائية السامة تفرز السموم الليمفاوية فتموت الخلية المصابة. (٢) الخلية التائية المثبطة تفرز الليمفوكينات فيتوقف عمل الخلايا الليمفاوية.",
-"figure": "figs/bi/2023-trial-biology/q31.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=23"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2023-trial-biology-032",
-"question": "أى المواد التالية لا تلعب دورًا فى شفاء خلايا الكبد من فيروس (C) ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "الإنترفيرونات"
-},
-{
-"k": "ب",
-"t": "الهيستامين"
-},
-{
-"k": "ج",
-"t": "السموم الليمفاوية"
-},
-{
-"k": "د",
-"t": "الأجسام المضادة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=24",
-"explanation": "الهيستامين يسبب الالتهاب ولا يلعب دورًا فى القضاء على الفيروس. أما الإنترفيرونات والسموم الليمفاوية والأجسام المضادة فتقاوم الفيروس.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 24,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=24"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2023-trial-biology-033",
-"question": "عند إجراء تحليل دم لشخص ما تبين وجود نوع من البكتيريا فى عينة الدم، أى الخلايا المناعية مسئولة عن حماية هذا الشخص ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الخلايا القاتلة الطبيعية"
-},
-{
-"k": "ب",
-"t": "الخلايا البائية البلازمية"
-},
-{
-"k": "ج",
-"t": "الخلايا التائية الذاكرة"
-},
-{
-"k": "د",
-"t": "الخلايا التائية السامة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=25",
-"explanation": "البكتيريا فى الدم يقضى عليها بالأجسام المضادة التى تنتجها الخلايا البائية البلازمية.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=25"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2023-trial-biology-034",
-"question": "أى المواد الآتية لا تعتبر من مكونات خط الدفاع الثالث فى جسم الإنسان ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "السيتوكينات"
-},
-{
-"k": "ب",
-"t": "الإنترلوكينات"
-},
-{
-"k": "ج",
-"t": "الإنترفيرونات"
-},
-{
-"k": "د",
-"t": "الليمفوكينات"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=26",
-"explanation": "الإنترفيرونات تفرزها الخلايا المصابة بالفيروسات وهى من خط الدفاع الثانى.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=26"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2024-first-session-biology-028",
-"question": "أى الوسائل المناعية التالية يُعد حاجزًا فيزيائيًا وليس كيميائيًا ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "المخاط واللعاب"
-},
-{
-"k": "ب",
-"t": "الطبقة القرنية والأهداب"
-},
-{
-"k": "ج",
-"t": "الدموع والعرق"
-},
-{
-"k": "د",
-"t": "HCl والصملاخ"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=8",
-"explanation": "الطبقة القرنية للجلد والأهداب حواجز فيزيائية. أما المخاط واللعاب والدموع والعرق و HCl والصملاخ فحواجز كيميائية.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 8,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=8"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2024-first-session-biology-029",
-"question": "ما الذى يميز الخلايا القاتلة الطبيعية عن الخلايا التائية السامة ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "استجابتها المناعية تنتمى إلى خط الدفاع الثالث فقط"
-},
-{
-"k": "ب",
-"t": "استجابتها المناعية أبطأ عند مهاجمة الخلايا المصابة"
-},
-{
-"k": "ج",
-"t": "استجابتها المناعية متخصصة لميكروب معين"
-},
-{
-"k": "د",
-"t": "استجابتها المناعية أسرع عند مهاجمة الخلايا المصابة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=50",
-"explanation": "الخلايا القاتلة الطبيعية تهاجم الخلايا المصابة أسرع لأنها لا تحتاج إلى تنشيط.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 50,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=50"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2024-first-session-biology-030",
-"question": "أى خلايا الخطوط الدفاعية التالية تُنشط الأخرى ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "كل من خلايا الخطين الدفاعيين الثانى والثالث تُنشط الأخرى"
-},
-{
-"k": "ب",
-"t": "خلايا الخط الدفاعى الثانى تُنشط خلايا الخط الدفاعى الثالث فقط"
-},
-{
-"k": "ج",
-"t": "خلايا الخط الدفاعى الثالث تُنشط خلايا الخط الدفاعى الثانى فقط"
-},
-{
-"k": "د",
-"t": "ليس هناك علاقة تنشيط تبادلية بين خلايا الخطين الدفاعيين الثانى والثالث"
+"t": "(٣) ، (٥)"
 }
 ],
 "answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=51",
-"explanation": "الخلايا البلعمية (الخط الثانى) تنشط الخلايا التائية المساعدة، والتائية المساعدة تنشط الخلايا البلعمية.",
-"figure": null,
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=34",
+"explanation": "الموقع (٤) موقع الارتباط بالمتممات التى تحلل الأنتيچينات.",
+"figure": "figs/bi/2021-second-session-biology/q30.png",
 "source": {
-"category": "الدور الأول (أحياء)",
+"category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
 "position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 51,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=51"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2024-second-session-biology-026",
-"question": "ما سبب احمرار وألم وتورم الأنسجة فى موضع الالتهاب ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "تجمع السائل المتسرب فى الدم"
-},
-{
-"k": "ب",
-"t": "تجمع الإنترفيرونات فى موضع الالتهاب"
-},
-{
-"k": "ج",
-"t": "ابتلاع الخلايا البلعمية للميكروب"
-},
-{
-"k": "د",
-"t": "تهتك الأنسجة الناتج من جرح قطعى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=9",
-"explanation": "تسرب السائل من الدم إلى الأنسجة يسبب التورم والاحمرار والألم.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 26,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 9,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=9"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2024-second-session-biology-027",
-"question": "ما الخلايا التى تلعب أدوارًا مناعية فى كل من خطى الدفاع الثانى والثالث ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "بلعمية كبيرة وقاتلة طبيعية"
-},
-{
-"k": "ب",
-"t": "بائية وتائية"
-},
-{
-"k": "ج",
-"t": "قاعدية وصارية"
-},
-{
-"k": "د",
-"t": "بلعمية وبائية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=52",
-"explanation": "الخلايا البلعمية الكبيرة والقاتلة الطبيعية تعملان فى خط الدفاع الثانى، وتشاركان فى خط الدفاع الثالث.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 52,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=52"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2024-second-session-biology-028",
-"question": "ما الخاصية التى تميز الخلايا البائية عن الخلايا البلعمية الكبيرة ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "تحتوى على بروتين MHC"
-},
-{
-"k": "ب",
-"t": "تتعرف على الكائن الممرض"
-},
-{
-"k": "ج",
-"t": "تستطيع عرض الأنتيچين على سطحها"
-},
-{
-"k": "د",
-"t": "ترتبط بالخلايا TH من خلال مستقبلاتها"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=53",
-"explanation": "الخلايا البائية تتعرف على الكائن الممرض بشكل متخصص من خلال مستقبلاتها.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 53,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=53"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2024-second-session-biology-029",
-"question": "ما الذى يميز آلية عمل الخلايا البائية الذاكرة عن الخلايا البائية ضد نفس الميكروب ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "لا تحتاج إلى الانقسام والتمايز إلى خلايا بلازمية"
-},
-{
-"k": "ب",
-"t": "لا تحتاج إلى التنشيط من خلايا TH"
-},
-{
-"k": "ج",
-"t": "لا تحتاج إلى التعرف مرة أخرى على الأنتيچين"
-},
-{
-"k": "د",
-"t": "لا يوجد فرق بين آلية عملهما"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=58",
-"explanation": "الخلايا البائية الذاكرة لا تحتاج إلى التنشيط من خلايا TH.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 58,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=58"
-},
-"idea_id": "bi-4-3-e"
-},
-{
-"id": "2025-first-session-022",
-"question": "ما الصفة المشتركة بين السموم الليمفاوية والإنترفيرونات ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "كلاهما يدمر خلايا الجسم المصابة بالفيروسات"
-},
-{
-"k": "ب",
-"t": "كلاهما يمنع الفيروس من دخول خلايا الجسم"
-},
-{
-"k": "ج",
-"t": "كلاهما تفرزه الخلايا المناعية"
-},
-{
-"k": "د",
-"t": "كلاهما ينشط چينات معينة فى خلايا الجسم"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=39",
-"explanation": "السموم الليمفاوية تنشط چينات تدمر الخلية المصابة، والإنترفيرونات تنشط چينات تنتج إنزيمات تمنع تكاثر الفيروس.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 22,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 39,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=39"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2025-first-session-023",
-"question": "ما الخلايا التى لا تتأثر بالليمفوكينات ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "البائية البلازمية"
-},
-{
-"k": "ب",
-"t": "التائية المساعدة"
-},
-{
-"k": "ج",
-"t": "البائية الذاكرة"
-},
-{
-"k": "د",
-"t": "التائية السامة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=54",
-"explanation": "الليمفوكينات تفرزها الخلايا التائية المثبطة لتوقف نشاط الخلايا المناعية، ولا تتأثر بها الخلايا البائية الذاكرة.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 23,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 54,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=54"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2025-sample-exams-067",
-"question": "أى مما يلى صحيح عن الخلية ووظيفتها ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الخلايا الحامضية - تنتج الأجسام المضادة"
-},
-{
-"k": "ب",
-"t": "الخلايا الليمفاوية البائية - تهاجم الخلايا الغريبة بشكل مباشر"
-},
-{
-"k": "ج",
-"t": "الخلايا القاعدية - تفرز الهيستامين"
-},
-{
-"k": "د",
-"t": "الخلايا التائية الليمفاوية - تلتهم البكتيريا"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=10",
-"explanation": "الخلايا القاعدية تفرز الهيستامين.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 67,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 10,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=10"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2025-sample-exams-068",
-"question": "ما الخلايا التى تتأثر مباشرةً بمادة الهيستامين ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "خلايا قاعدية"
-},
-{
-"k": "ب",
-"t": "خلايا بلعمية كبيرة"
-},
-{
-"k": "ج",
-"t": "خلايا صارية"
-},
-{
-"k": "د",
-"t": "خلايا جسدية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=11",
-"explanation": "الهيستامين يؤثر على الخلايا الجسدية لجدر الأوعية الدموية فيوسعها ويزيد نفاذيتها.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 68,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=11"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2025-sample-exams-069",
-"question": "ما العملية التى توضحها الخلية (أ) ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "إطلاق الهيستامين"
-},
-{
-"k": "ب",
-"t": "البلعمة"
-},
-{
-"k": "ج",
-"t": "تورم الأنسجة"
-},
-{
-"k": "د",
-"t": "نفاذ الإنترفيرونات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=12",
-"explanation": "الخلية (أ) خارج الوعاء الدموى تبتلع البكتيريا الداخلة من الجرح : البلعمة.",
-"figure": "figs/bi/2025-sample-exams/q69.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 69,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=12"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2025-sample-exams-070",
-"question": "ادرس الشكل المقابل الذى يوضح دور نوعين من الخلايا الليمفاوية، ما المواد التى تم إنتاجها فى (١) ، (٢) على الترتيب ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "متممات / إنترلوكينات"
-},
-{
-"k": "ب",
-"t": "سموم ليمفاوية / ليمفوكينات"
-},
-{
-"k": "ج",
-"t": "إنترلوكينات / متممات"
-},
-{
-"k": "د",
-"t": "بيرفورين / سيتوكينات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=23",
-"explanation": "(١) الخلية التائية السامة تفرز السموم الليمفاوية فتموت الخلية المصابة. (٢) الخلية التائية المثبطة تفرز الليمفوكينات فيتوقف عمل الخلايا الليمفاوية.",
-"figure": "figs/bi/2025-sample-exams/q70.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 70,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=23"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2025-sample-exams-071",
-"question": "عند إجراء تحليل دم لشخص ما تبين وجود نوع من البكتيريا فى عينة الدم، أى الخلايا المناعية مسئولة عن حماية هذا الشخص ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الخلايا القاتلة الطبيعية"
-},
-{
-"k": "ب",
-"t": "الخلايا البائية البلازمية"
-},
-{
-"k": "ج",
-"t": "الخلايا التائية الذاكرة"
-},
-{
-"k": "د",
-"t": "الخلايا التائية السامة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=25",
-"explanation": "البكتيريا فى الدم يقضى عليها بالأجسام المضادة التى تنتجها الخلايا البائية البلازمية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 71,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=25"
-},
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2025-sample-exams-072",
-"question": "ما الترتيب الصحيح لعمل كل من المناعة الخلطية والمناعة الخلوية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "متزامنتان"
-},
-{
-"k": "ب",
-"t": "متتاليتان"
-},
-{
-"k": "ج",
-"t": "منفصلتان"
-},
-{
-"k": "د",
-"t": "تُوقف إحداهما الأخرى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=28",
-"explanation": "المناعة الخلطية والخلوية تعملان فى نفس الوقت (متزامنتان).",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 72,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=28"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2025-sample-exams-073",
-"question": "افترض أنه تم اكتشاف مرض جديد يثبط الجهاز المناعى، أى مما يلى يشير إلى أن المرض يؤثر على الخلايا البائية على وجه التحديد وليس الخلايا التائية المساعدة أو الخلايا التائية السامة ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "انخفاض فى إنتاج الإنترلوكين"
-},
-{
-"k": "ب",
-"t": "انخفاض فى إنتاج الإنترفيرون"
-},
-{
-"k": "ج",
-"t": "انخفاض عدد الخلايا البلازمية"
-},
-{
-"k": "د",
-"t": "انخفاض فى إنتاج الكيموكينات"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=34",
-"explanation": "الخلايا البائية تتمايز إلى خلايا بلازمية، فانخفاض عدد الخلايا البلازمية يدل على تأثر الخلايا البائية تحديدًا.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 73,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 34,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=34"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=34"
 },
-"idea_id": "bi-4-3-c"
+"idea_id": "4-3-b"
 },
 {
-"id": "2025-sample-exams-074",
-"question": "أى مما يلى ليس سمة مشتركة بين الخلايا البلعمية الكبيرة والخلايا الليمفاوية البائية ؟ (استرشادى ٢٥)",
+"id": "2021-second-session-biology-031",
+"question": "الشكل المقابل يوضح تركيب أحد الأجسام المضادة، استنتج ما الآليات التى لا يمكن أن تكتمل باستخدام هذا الجسم المضاد ؟ (دور ثانٍ ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "كلاهما يقدم الأنتيچين إلى الخلايا التائية المساعدة"
+"t": "التلازن والتعادل"
 },
 {
 "k": "ب",
-"t": "كلاهما يحتوى على بروتين التوافق النسيجى فى سيتوبلازمه"
+"t": "التعادل والترسيب"
 },
 {
 "k": "ج",
-"t": "كلاهما يحلل الكائن الممرض إلى أنتيچينات"
+"t": "التحلل وإبطال مفعول السموم"
 },
 {
 "k": "د",
-"t": "كلاهما يحتوى على مستقبلات محددة لنوع واحد من الأنتيچينات"
+"t": "التلازن والترسيب"
 }
 ],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=35",
-"explanation": "الخلايا البلعمية الكبيرة غير متخصصة فليس لها مستقبلات محددة لنوع واحد من الأنتيچينات.",
-"figure": null,
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=35",
+"explanation": "الجسم المضاد فى الشكل ليس به موقع ارتباط بالمتممات، فلا تكتمل به آلية التحلل. وتغطى الجسم بالكامل يجعل إبطال السموم لا يكتمل.",
+"figure": "figs/bi/2021-second-session-biology/q31.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+"category": "الدور الثاني (أحياء)",
+"year": 2021,
+"label": "دور ثانٍ (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 74,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"exam": "دور ثانٍ (أحياء) ٢٠٢١",
+"position": 31,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 35,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=35"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=35"
 },
-"idea_id": "bi-4-3-c"
+"idea_id": "4-3-b"
 },
 {
-"id": "2025-sample-exams-075",
-"question": "ما الخلايا الليمفاوية التى تتشابه فى آلية عملها للقضاء على الكائن الممرض ؟ (استرشادى ٢٥)",
+"id": "2021-trial-june-biology-027",
+"question": "المراحل التالية توضح إحدى آليات عمل الأجسام المضادة :\nما أهم ما يميز هذه الآلية عن غيرها من آليات عمل الأجسام المضادة ؟ (تجريبى / يونيو ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "القاتلة الطبيعية والتائية السامة"
+"t": "تحتاج وجود المتممات"
 },
 {
 "k": "ب",
-"t": "البلعمية والتائية المساعدة"
+"t": "يقتصر حدوثها على نوع واحد من الأجسام المضادة"
 },
 {
 "k": "ج",
-"t": "البائية والبلعمية"
+"t": "لا تحتاج لعمل الخلايا البلعمية الكبيرة"
 },
 {
 "k": "د",
-"t": "القاتلة الطبيعية والبائية"
+"t": "يعتمد حدوثها على طبيعة الأنتيچين"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=36",
-"explanation": "القاتلة الطبيعية والتائية السامة كلاهما يدمر الخلايا المصابة بإفراز مواد تثقبها أو تدمرها.",
-"figure": null,
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=31",
+"explanation": "الآلية هى الترسيب وتحدث عندما تكون الأنتيچينات ذائبة، فحدوثها يعتمد على طبيعة الأنتيچين.",
+"figure": "figs/bi/2021-trial-june-biology/q27.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "تجريبي يونيو (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 75,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 31,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=31"
+},
+"idea_id": "4-3-b"
+},
+{
+"id": "2021-trial-may-biology-027",
+"question": "الشكل الذى أمامك يوضح تركيب أحد مكونات الجهاز المناعى، ما الشكل الذى يصف المنطقتين (A) ، (B) ؟ (تجريبى / مايو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "أ"
+},
+{
+"k": "ب",
+"t": "ب"
+},
+{
+"k": "ج",
+"t": "ج"
+},
+{
+"k": "د",
+"t": "د"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=29",
+"explanation": "المنطقتان (A) ، (B) موقعا الارتباط بالأنتيچين، وهما متماثلان ويطابقان شكل الأنتيچين.",
+"figure": "figs/bi/2021-trial-may-biology/q27.png",
+"source": {
+"category": "تجريبي مايو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي مايو (أحياء)",
+"year": 2021,
+"label": "تجريبي مايو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي مايو (أحياء) ٢٠٢١",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 29,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=29"
+},
+"idea_id": "4-3-a"
+},
+{
+"id": "2021-trial-may-biology-028",
+"question": "الشكل المقابل يوضح تركيب أحد مكونات الجهاز المناعى، ما النتيجة المترتبة على استبدال حمض أمينى بآخر فى المنطقة (A) ؟ (تجريبى / مايو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "تصبح غير مناسبة للأنتيچين الخاص بها"
+},
+{
+"k": "ب",
+"t": "يمكنها الارتباط بالأنتيچين الخاص بها"
+},
+{
+"k": "ج",
+"t": "عدم حدوث أى تغير بها"
+},
+{
+"k": "د",
+"t": "حدوث تغير فى الأنتيچين الخاص بها"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=30",
+"explanation": "المنطقة (A) موقع الارتباط بالأنتيچين، وتغير أحماضها الأمينية يجعلها غير مناسبة للأنتيچين الخاص بها.",
+"figure": "figs/bi/2021-trial-may-biology/q28.png",
+"source": {
+"category": "تجريبي مايو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي مايو (أحياء)",
+"year": 2021,
+"label": "تجريبي مايو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي مايو (أحياء) ٢٠٢١",
+"position": 28,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 30,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=30"
+},
+"idea_id": "4-3-a"
+},
+{
+"id": "2022-first-session-biology-027",
+"question": "أمامك أربعة أجسام مضادة مختلفة، إذا علمت أن الأجزاء المظللة باللون الأسود حدث بها تغير فى تتابع السلسلة :\nأى مما يلى يعبر عن الجسم المضاد الذى يؤدى عمله بكفاءة ؟ (دور أول ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "(س)"
+},
+{
+"k": "ب",
+"t": "(ص)"
+},
+{
+"k": "ج",
+"t": "(ع)"
+},
+{
+"k": "د",
+"t": "(ل)"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=36",
+"explanation": "التغير فى الجسم المضاد (ع) لم يشمل المنطقة المتغيرة (موقع الارتباط بالأنتيچين) ولا موقع ارتباط المتممات، فيؤدى عمله بكفاءة.",
+"figure": "figs/bi/2022-first-session-biology/q27.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 36,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=36"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=36"
 },
-"idea_id": "bi-4-3-d"
+"idea_id": "4-3-a"
 },
 {
-"id": "2025-sample-exams-076",
-"question": "ما الخلايا التى ترتبط بها الخلايا Ts بعد التخلص من الميكروب ؟ (استرشادى ٢٥)",
+"id": "2022-second-session-biology-029",
+"question": "لاحظ الشكل المقابل الذى يوضح تركيب أحد أنواع الأجسام المضادة فى دم الإنسان تعرف عليه، ثم استنتج :\n(١) ما نوع السلاسل التى يتكون منها الموقع (س) ؟ (دور ثانٍ ٢٢)",
 "options": [
 {
 "k": "أ",
-"t": "البائية البلازمية ، السرطانية"
+"t": "الطويلة الثابتة"
 },
 {
 "k": "ب",
-"t": "التائية المساعدة ، البائية ، القاتلة الطبيعية"
+"t": "القصيرة والطويلة الثابتة"
 },
 {
 "k": "ج",
-"t": "البلعمية الكبيرة ، التائية السامة"
+"t": "القصيرة والطويلة المتغيرة"
 },
 {
 "k": "د",
-"t": "التائية المساعدة ، البائية البلازمية ، التائية السامة"
+"t": "الطويلة المتغيرة"
 }
 ],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=37",
-"explanation": "الخلايا التائية المثبطة ترتبط بالخلايا التائية المساعدة والبائية البلازمية والتائية السامة فتوقف نشاطها بعد القضاء على الميكروب.",
-"figure": null,
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=37",
+"explanation": "الموقع (س) موقع الارتباط بالأنتيچين، ويتكون من الأجزاء المتغيرة للسلسلتين القصيرة والطويلة.",
+"figure": "figs/bi/2022-second-session-biology/q29.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 76,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 29,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 37,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=37"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=37"
 },
-"idea_id": "bi-4-3-d"
+"idea_id": "4-3-a"
 },
 {
-"id": "2025-sample-exams-077",
-"question": "كم عدد أنواع المستقبلات الموجودة فى أغشية كل من الخلايا البائية والخلايا التائية المساعدة التى تهاجم فيروس الحصبة عند مهاجمته لجسم الإنسان ؟ (استرشادى ٢٥)",
+"id": "2022-second-session-biology-030",
+"question": "الشكل المقابل يوضح مراحل تكاثر أحد الفيروسات داخل إحدى خلايا جسم الإنسان، فى أى مرحلة يمكن للجسم المضاد أن يعمل خلالها ؟ (دور ثانٍ ٢٢)",
 "options": [
 {
 "k": "أ",
-"t": "نوع واحد"
+"t": "(١)"
 },
 {
 "k": "ب",
-"t": "نوعان مختلفان"
+"t": "(٢)"
 },
 {
 "k": "ج",
-"t": "نوع واحد وبروتين توافق نسيجى"
+"t": "(٣)"
 },
 {
 "k": "د",
-"t": "نوعان وبروتينان توافق نسيجى"
+"t": "(٤)"
 }
 ],
 "answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=38",
-"explanation": "كل خلية بائية أو تائية مساعدة تحمل نوعًا واحدًا من المستقبلات خاصًا بأنتيچين فيروس الحصبة.",
-"figure": null,
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=39",
+"explanation": "الجسم المضاد يعمل خارج الخلية، فيرتبط بالفيروس فى المرحلة (١) قبل دخوله الخلية.",
+"figure": "figs/bi/2022-second-session-biology/q30.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 77,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 30,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 39,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=39"
+},
+"idea_id": "4-3-b"
+},
+{
+"id": "2022-second-session-biology-031",
+"question": "ادرس الأشكال التالية ثم حدد :\nأى الأجسام المضادة السابقة يساعد فى تحطيم السموم الناتجة عن الإصابة بأحد أنواع البكتيريا ؟ (دور ثانٍ ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "(١)"
+},
+{
+"k": "ب",
+"t": "(٢)"
+},
+{
+"k": "ج",
+"t": "(٣)"
+},
+{
+"k": "د",
+"t": "(٤)"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=40",
+"explanation": "الجسم المضاد (٣) كامل التركيب (به موقع ارتباط الأنتيچين وموقع ارتباط المتممات) فيساعد فى تحطيم السموم.",
+"figure": "figs/bi/2022-second-session-biology/q31.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 31,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 40,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=40"
+},
+"idea_id": "4-3-b"
+},
+{
+"id": "2023-first-session-biology-026",
+"question": "ادرس الشكل المقابل، ثم استنتج ما التركيب الذى لا يمثله الحرف (A) ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "موقع الارتباط بالأنتيچين"
+},
+{
+"k": "ب",
+"t": "الأنتيچين"
+},
+{
+"k": "ج",
+"t": "موقع الارتباط بالأجسام المضادة"
+},
+{
+"k": "د",
+"t": "بروتين على سطح الكائن الممرض"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41",
+"explanation": "(A) بروتين على سطح البكتيريا (أنتيچين) يرتبط به الجسم المضاد (B)، فلا يمثل موقع الارتباط بالأنتيچين.",
+"figure": "figs/bi/2023-first-session-biology/q26.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 26,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 41,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41"
+},
+"idea_id": "4-3-a"
+},
+{
+"id": "2023-trial-biology-029",
+"question": "لاحظ الشكل المقابل الذى يوضح تركيب أحد أنواع الأجسام المضادة فى دم الإنسان تعرف عليه، ثم استنتج :\n(٢) ما التركيب الكيميائى للمادة التى يتكون منها (ص) ؟ (تجريبى ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "كبريت"
+},
+{
+"k": "ب",
+"t": "سكريات"
+},
+{
+"k": "ج",
+"t": "بروتينات"
+},
+{
+"k": "د",
+"t": "ستيرويدات"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=38",
+"explanation": "(ص) موقع الارتباط بالمتممات وهو جزء من السلسلة الطويلة، فيتكون من البروتينات.",
+"figure": "figs/bi/2023-trial-biology/q29.png",
+"source": {
+"category": "تجريبي (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 29,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 38,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=38"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=38"
 },
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2025-sample-exams-078",
-"question": "تعرض شخص للإصابة بميكروب (A) وعمره ٥ سنوات ثم شفى منه ثم تعرض للإصابة بميكروب (B) وعمره ٧ سنوات وشفى منه ثم تعرض للإصابة بميكروب (A) وهو فى سن ٣٠ سنة ولم تظهر عليه أعراض المرض، ما عدد مرات المناعة الأولية والثانوية للجهاز المناعى لهذا الشخص على الترتيب ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الأولية ٢ ، الثانوية ١"
+"idea_id": "4-3-b"
 },
 {
-"k": "ب",
-"t": "الأولية ١ ، الثانوية ١"
-},
-{
-"k": "ج",
-"t": "الأولية ١ ، الثانوية ٢"
-},
-{
-"k": "د",
-"t": "الأولية ٢ ، الثانوية ٢"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=59",
-"explanation": "الإصابة بـ (A) ثم (B) لأول مرة : استجابتان أوليتان، والإصابة بـ (A) مرة ثانية : استجابة ثانوية.",
-"figure": null,
+"id": "2023-trial-biology-030",
+"question": "ادرس الشكل المقابل ثم استنتج : (تجريبى ٢٣)\n(١) ما الروابط الكيميائية الموجودة فى المنطقة (VH) ؟\n(٢) ما نوع وحدات البناء التى تشارك فى تكوين الروابط الكبريتيدية الثنائية بين السلسلتين الثقيلتين من الجزىء ؟",
+"options": [],
+"answer": "(١) روابط ببتيدية.(٢) الأحماض الأمينية.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=48",
+"explanation": null,
+"figure": "figs/bi/2023-trial-biology/q30.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "تجريبي (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 78,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 59,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=59"
+"exam": "تجريبي (أحياء) ٢٠٢٣",
+"position": 30,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 48,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=48"
 },
-"idea_id": "bi-4-3-e"
+"type": "essay",
+"idea_id": "4-3-a"
 },
 {
-"id": "2025-sample-exams-079",
-"question": "الجدول التالى يوضح ثلاث آليات مناعية : (استرشادى ٢٥)\nالآلية (A) : وحيدة النواة ، البلعمية ، القاعدية ، الصارية.\nالآلية (B) : التائية المساعدة ، البائية ، القاتلة الطبيعية ، التائية القاتلة.\nالآلية (C) : التائية الذاكرة ، البائية الذاكرة ، البلعمية ، التائية القاتلة.\nما الحرف / الحروف الذى يشير إلى الآلية التى لا يصاحبها ظهور أعراض المرض ؟",
+"id": "2024-first-session-biology-026",
+"question": "أى الخلايا المناعية التالية سوف تعمل مع المتممات لتحلل الميكروبات وابتلاعها ؟ (دور أول ٢٤)",
 "options": [
 {
 "k": "أ",
-"t": "(A) و (B)"
-},
-{
-"k": "ب",
-"t": "(A) و (C)"
-},
-{
-"k": "ج",
-"t": "(A) فقط"
-},
-{
-"k": "د",
-"t": "(C) فقط"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=60",
-"explanation": "الآلية (C) تعتمد على خلايا الذاكرة فتقضى على الميكروب سريعًا دون ظهور أعراض المرض.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 79,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 60,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=60"
-},
-"idea_id": "bi-4-3-e"
-},
-{
-"id": "2025-second-session-022",
-"question": "ما أنواع الخلايا المناعية التى تحتوى على بروتين التوافق النسيجى (MHC) ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "البائية والبلعمية الكبيرة"
+"t": "الخلايا البائية البلازمية فقط"
 },
 {
 "k": "ب",
@@ -2564,112 +628,320 @@
 },
 {
 "k": "ج",
-"t": "الخلايا البائية فقط"
+"t": "الخلايا البائية البلازمية والبلعمية الكبيرة"
 },
 {
 "k": "د",
-"t": "البائية والبائية البلازمية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=40",
-"explanation": "الخلايا البائية والبلعمية الكبيرة تحتوى على بروتين MHC لعرض الأنتيچين على الخلايا التائية المساعدة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 22,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 40,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=40"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2025-second-session-023",
-"question": "أى خطوط الدفاع التالية يتم تنشيط خلاياه بالإنترلوكينات ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "خط الدفاع الثانى"
-},
-{
-"k": "ب",
-"t": "خط الدفاع الثالث"
-},
-{
-"k": "ج",
-"t": "خطوط الدفاع الثانى والثالث"
-},
-{
-"k": "د",
-"t": "جميع خطوط الدفاع"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=41",
-"explanation": "الإنترلوكينات تنشط الخلايا التائية المساعدة، وهى من خط الدفاع الثالث.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 23,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 41,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=41"
-},
-"idea_id": "bi-4-3-d"
-},
-{
-"id": "2025-second-session-024",
-"question": "كل من المواد التالية يعمل كأداة اتصال بين أنواع مختلفة من الخلايا المناعية ماعدا .......... (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "السيتوكينات"
-},
-{
-"k": "ب",
-"t": "الليمفوكينات"
-},
-{
-"k": "ج",
-"t": "السموم الليمفاوية"
-},
-{
-"k": "د",
-"t": "الإنترلوكينات"
+"t": "الخلايا البائية البلازمية والتائية السامة والبلعمية الكبيرة"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=42",
-"explanation": "السموم الليمفاوية تؤثر فى الخلايا المصابة ولا تعمل كأداة اتصال بين الخلايا المناعية.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=42",
+"explanation": "المتممات تعمل مع الأجسام المضادة التى تنتجها الخلايا البائية البلازمية، وتسهل ابتلاع الميكروبات بالخلايا البلعمية الكبيرة.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 26,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 42,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=42"
+},
+"idea_id": "4-3-b"
+},
+{
+"id": "2024-first-session-biology-027",
+"question": "ادرس الشكل التالى الذى يوضح نوعين مختلفين من الأجسام المضادة، ثم أجب : (دور أول ٢٤)\n(١) ما الاختلاف الكيميائى بين المنطقة (X) والمنطقة (Y) ؟\n(٢) كم عدد أنواع الخلايا البائية البلازمية التى أنتجت هذه الأجسام المضادة ؟",
+"options": [],
+"answer": "(١) عدد وأنواع وترتيب الأحماض الأمينية الذى يدخل فى كلتا المنطقتين.(٢) نوعين من الخلايا البائية البلازمية.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=49",
+"explanation": null,
+"figure": "figs/bi/2024-first-session-biology/q27.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 27,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 49,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=49"
+},
+"type": "essay",
+"idea_id": "4-3-a"
+},
+{
+"id": "2024-second-session-biology-025",
+"question": "ادرس الشكل المقابل الذى يوضح إحدى آليات عمل الأجسام المضادة، ثم استنتج : (دور ثانٍ ٢٤)\n(١) ما نوع الكائن الممرض الذى يمكن التخلص منه باستخدام هذه الآلية ؟\n(٢) ما الذى يشير إليه الرمز (Z) ؟",
+"options": [],
+"answer": "(١) فيروس.(٢) أنتيچين.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=50",
+"explanation": null,
+"figure": "figs/bi/2024-second-session-biology/q25.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 25,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 50,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=50"
+},
+"type": "essay",
+"idea_id": "4-3-b"
+},
+{
+"id": "2025-first-session-020",
+"question": "أى مكونات الجهاز المناعى تعد المتممات مكملًا لعملها ؟ (دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "جميع أنواع الخلايا البلعمية"
+},
+{
+"k": "ب",
+"t": "المواد الكيميائية المساعدة"
+},
+{
+"k": "ج",
+"t": "الخلايا البائية والتائية"
+},
+{
+"k": "د",
+"t": "الأجسام المضادة"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=28",
+"explanation": "المتممات تكمل عمل الأجسام المضادة.",
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 20,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 28,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=28"
+},
+"idea_id": "4-3-b"
+},
+{
+"id": "2025-first-session-021",
+"question": "أى طرق العمل التالية للأجسام المضادة تشترك فيها المتممات ؟ (دور أول ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "التعادل والتحلل"
+},
+{
+"k": "ب",
+"t": "التحلل وإبطال مفعول السموم"
+},
+{
+"k": "ج",
+"t": "التعادل والترسيب"
+},
+{
+"k": "د",
+"t": "الترسيب والتلازن"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=44",
+"explanation": "المتممات تشترك فى آلية التحلل.",
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 21,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 44,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=44"
+},
+"idea_id": "4-3-b"
+},
+{
+"id": "2025-sample-exams-065",
+"question": "ادرس الشكل المقابل، ثم استنتج ما التركيب الذى لا يمثله الحرف (A) ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "موقع الارتباط بالأنتيچين"
+},
+{
+"k": "ب",
+"t": "الأنتيچين"
+},
+{
+"k": "ج",
+"t": "موقع الارتباط بالأجسام المضادة"
+},
+{
+"k": "د",
+"t": "بروتين على سطح الكائن الممرض"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41",
+"explanation": "(A) بروتين على سطح البكتيريا (أنتيچين) يرتبط به الجسم المضاد (B)، فلا يمثل موقع الارتباط بالأنتيچين.",
+"figure": "figs/bi/2025-sample-exams/q65.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 65,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 41,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41"
+},
+"idea_id": "4-3-a"
+},
+{
+"id": "2025-sample-exams-066",
+"question": "للأجسام المضادة نفس التركيب الكيميائى لمستقبلات الخلايا .......... (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "البلازمية"
+},
+{
+"k": "ب",
+"t": "البائية"
+},
+{
+"k": "ج",
+"t": "التائية المساعدة"
+},
+{
+"k": "د",
+"t": "التائية والبائية"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=43",
+"explanation": "الأجسام المضادة لها نفس تركيب المستقبلات الموجودة على سطح الخلايا البائية.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 66,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 43,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=43"
+},
+"idea_id": "4-3-a"
+},
+{
+"id": "2025-second-session-021",
+"question": "أى مما يلى لا يعد من مكونات الجسم المضاد ؟ (دور ثانٍ ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "موقع الارتباط بالمتممات"
+},
+{
+"k": "ب",
+"t": "الأنتيچين"
+},
+{
+"k": "ج",
+"t": "موقع التعرف على الأنتيچين"
+},
+{
+"k": "د",
+"t": "المناطق المفصلية"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=45",
+"explanation": "الأنتيچين ليس من مكونات الجسم المضاد، بل يرتبط به.",
 "figure": null,
 "source": {
 "category": "الدور الثاني",
@@ -2687,38 +959,38 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور ثانٍ ٢٠٢٥",
-"position": 24,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 42,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=42"
+"position": 21,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 45,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=45"
 },
-"idea_id": "bi-4-3-d"
+"idea_id": "4-3-a"
 },
 {
-"id": "2026-first-session-025",
-"question": "أى الخلايا التالية يزداد نشاطها أولًا عند مهاجمة بكتيريا لبطانة المعدة أدت إلى تورم وألم فى تلك البطانة ؟ (دور أول ٢٦)",
+"id": "2026-first-session-023",
+"question": "استنتج آلية الجسم المضاد التى يوضحها الشكل ويشارك فيها المتممات : (دور أول ٢٦)",
 "options": [
 {
 "k": "أ",
-"t": "البلعمية"
+"t": "التعادل"
 },
 {
 "k": "ب",
-"t": "القاعدية"
+"t": "إبطال مفعول السموم"
 },
 {
 "k": "ج",
-"t": "تائية مساعدة"
+"t": "التحلل"
 },
 {
 "k": "د",
-"t": "قاتلة طبيعية"
+"t": "التلازن"
 }
 ],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=62",
-"explanation": "الخلايا القاعدية تفرز الهستامين الذى يسبب الالتهاب (تورم واحمرار وألم)، فهى أول ما ينشط عند الالتهاب.",
-"figure": null,
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=53",
+"explanation": "ارتباط الأجسام المضادة بالبكتيريا ينشط المتممات التى تثقب غشاءها فتتحلل الخلية البكتيرية.",
+"figure": "figs/bi/2026-first-session/q23.png",
 "source": {
 "category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
@@ -2735,182 +1007,86 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول ٢٠٢٦",
-"position": 25,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 62,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=62"
+"position": 23,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 53,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=53"
 },
-"idea_id": "bi-4-3-a"
+"idea_id": "4-3-b"
 },
 {
-"id": "2026-sample-exams-051",
-"question": "أى الأعضاء الليمفاوية التالية يلعب دورًا أساسيًا فى نضج خلايا المناعة المكتسبة ؟ (استرشادى ٢٦)",
+"id": "2026-first-session-024",
+"question": "كل العبارات الآتية صحيحة عن الشكل المقابل ماعدا .......... (دور أول ٢٦)",
 "options": [
 {
 "k": "أ",
-"t": "اللوزتان"
+"t": "(Z) وحدة بنائه الأحماض الأمينية"
 },
 {
 "k": "ب",
-"t": "بقع باير"
+"t": "(L) يحتوى على روابط ببتيدية"
 },
 {
 "k": "ج",
-"t": "الغدة التيموسية"
+"t": "(X) يحتوى على روابط كبريتيدية ثنائية"
 },
 {
 "k": "د",
-"t": "الطحال"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=43",
-"explanation": "الغدة التيموسية ينضج فيها الخلايا التائية من خلايا المناعة المكتسبة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 51,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 43,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=43"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2026-sample-exams-052",
-"question": "ما أول نوع من خلايا الدم البيضاء يهاجم مسببات الأمراض عند غزوها للجسم ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "البلعمية الكبيرة فقط"
-},
-{
-"k": "ب",
-"t": "الليمفاوية البائية فقط"
-},
-{
-"k": "ج",
-"t": "البلعمية الكبيرة والليمفاوية البائية"
-},
-{
-"k": "د",
-"t": "البلعمية الكبيرة والتائية المساعدة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=44",
-"explanation": "الخلايا البلعمية الكبيرة أول من يهاجم مسببات الأمراض (خط الدفاع الثانى).",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 52,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 44,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=44"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2026-sample-exams-053",
-"question": "يتكون المركب الناتج من ارتباط الأنتيچين مع بروتين التوافق النسيجى .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "على غشاء الخلية البلعمية الكبيرة فقط"
-},
-{
-"k": "ب",
-"t": "داخل سيتوبلازم الخلايا البائية فقط"
-},
-{
-"k": "ج",
-"t": "على غشاء الخلية البلعمية الكبيرة وغشاء الخلايا البائية"
-},
-{
-"k": "د",
-"t": "فى سيتوبلازم الخلايا البائية وسيتوبلازم الخلية البلعمية الكبيرة"
+"t": "(Y) يتكون من زوج من السلاسل الببتيدية"
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=45",
-"explanation": "الأنتيچين يرتبط ببروتين التوافق النسيجى داخل سيتوبلازم الخلية البائية والبلعمية الكبيرة ثم يعرض المركب على سطحها.",
-"figure": null,
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=54",
+"explanation": "الجسم المضاد (Y) يتكون من زوجين من السلاسل الببتيدية (سلسلتان ثقيلتان وسلسلتان خفيفتان)، فالعبارة (د) غير صحيحة.",
+"figure": "figs/bi/2026-first-session/q24.png",
 "source": {
-"category": "النماذج الاسترشادية",
+"category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "النماذج الاسترشادية",
+"category": "الدور الأول",
 "year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 53,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 45,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=45"
+"exam": "دور أول ٢٠٢٦",
+"position": 24,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 54,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=54"
 },
-"idea_id": "bi-4-3-b"
+"idea_id": "4-3-a"
 },
 {
-"id": "2026-sample-exams-054",
-"question": "الشكل المقابل يوضح بعض خطوات المناعة الخلطية، أى مما يلى صحيح بالنسبة لـ (س) و (ص) و (ع) ؟ (استرشادى ٢٦)",
+"id": "2026-sample-exams-049",
+"question": "الشكل المقابل يمثل جسم مضاد، أى مما يلى ثابت فى التركيب والشكل فى جميع الأجسام المضادة ؟ (استرشادى ٢٦)",
 "options": [
 {
 "k": "أ",
-"t": "لهم نفس التركيب الكيميائى"
+"t": "(س)"
 },
 {
 "k": "ب",
-"t": "متخصصون لأنتيچينات مختلفة"
+"t": "(ص)"
 },
 {
 "k": "ج",
-"t": "يتم إنتاجهم فى وقت واحد"
+"t": "(ع)"
 },
 {
 "k": "د",
-"t": "لهم مواقع ارتباط بالأنتيچين مختلفة"
+"t": "(ل)"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=46",
-"explanation": "(س) مستقبلات الخلية البائية و (ص) ، (ع) أجسام مضادة، وكلها بروتينات لها نفس التركيب الكيميائى.",
-"figure": "figs/bi/2026-sample-exams/q54.png",
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=46",
+"explanation": "(ل) المنطقة الثابتة من السلسلة الطويلة، وهى ثابتة فى التركيب والشكل.",
+"figure": "figs/bi/2026-sample-exams/q49.png",
 "source": {
 "category": "النماذج الاسترشادية",
 "group": "أسئلة السنين السابقة",
@@ -2927,112 +1103,16 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 54,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
+"position": 49,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
 "q": 46,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=46"
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=46"
 },
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2026-sample-exams-055",
-"question": "أى أنظمة المناعة التالية فى الإنسان سينشط عند دخول البكتيريا مع هواء الشهيق ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "المناعة الفطرية"
+"idea_id": "4-3-a"
 },
 {
-"k": "ب",
-"t": "المناعة المكتسبة"
-},
-{
-"k": "ج",
-"t": "المناعة المكتسبة بعد نجاح عمل المناعة الفطرية"
-},
-{
-"k": "د",
-"t": "الفطرية والمكتسبة فى نفس الوقت"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=47",
-"explanation": "دخول البكتيريا مع هواء الشهيق ينشط المناعة الفطرية (المخاط والأهداب) أولًا.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 55,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 47,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=47"
-},
-"idea_id": "bi-4-3-a"
-},
-{
-"id": "2026-sample-exams-056",
-"question": "فى الشكل المقابل، قد تكون الخلية رقم (١) .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "بائية ناضجة"
-},
-{
-"k": "ب",
-"t": "تائية مساعدة"
-},
-{
-"k": "ج",
-"t": "بائية بلازمية"
-},
-{
-"k": "د",
-"t": "بلعمية كبيرة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=48",
-"explanation": "الخلية (١) تبتلع الميكروب وتعرض الأنتيچين على سطحها لتنشيط الخلايا التائية : خلية بلعمية كبيرة.",
-"figure": "figs/bi/2026-sample-exams/q56.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 56,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=48"
-},
-"idea_id": "bi-4-3-b"
-},
-{
-"id": "2026-sample-exams-057",
-"question": "عادةً يدخل ڤيتامين B12 إلى المعدة ويرتبط بعامل تنتجه خلايا فى جدار المعدة، ثم ينتقل المركب (الڤيتامين + العامل) إلى الأمعاء الدقيقة ليتم امتصاصه إلى الدم، وفى مرض فقر الدم الخبيث تقوم خلايا بلازمية بإنتاج أجسام مضادة لهذا العامل فلا يتم امتصاص الڤيتامين، أى مما يلى يعبر عن المسار المتبع فى حالة الإصابة بهذا المرض ؟ (استرشادى ٢٦)",
+"id": "2026-sample-exams-050",
+"question": "الشكل المقابل يمثل جسم مضاد ثلاثى الأبعاد، أى من الأشكال التالية يمثل الأنتيچين ؟ (استرشادى ٢٦)",
 "options": [
 {
 "k": "أ",
@@ -3052,9 +1132,9 @@
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=49",
-"explanation": "الأجسام المضادة ترتبط بالعامل فلا يرتبط بالڤيتامين، فيمر الڤيتامين دون امتصاص كما فى الشكل (د).",
-"figure": "figs/bi/2026-sample-exams/q57.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=47",
+"explanation": "الأنتيچين هو الشكل الذى يرتبط بالجسم المضاد عند موقع الارتباط، وهو الشكل (د).",
+"figure": "figs/bi/2026-sample-exams/q50.png",
 "source": {
 "category": "النماذج الاسترشادية",
 "group": "أسئلة السنين السابقة",
@@ -3071,60 +1151,12 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 57,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 49,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=49"
+"position": 50,
+"lesson": "biology_3rd_sec_ar_immunity_human_past",
+"q": 47,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=47"
 },
-"idea_id": "bi-4-3-c"
-},
-{
-"id": "2026-sample-exams-058",
-"question": "أى الخلايا التالية يمكنها التعرف على نوع الأنتيچين بشكل مباشر ؟ (استرشادى ٢٦)\n(١) البائية البلازمية. (٢) التائية المساعدة. (٣) البلعمية الكبيرة. (٤) البائية. (٥) البائية الذاكرة.",
-"options": [
-{
-"k": "أ",
-"t": "(١) و (٣)"
-},
-{
-"k": "ب",
-"t": "(٢) و (٤)"
-},
-{
-"k": "ج",
-"t": "(٤) و (٥)"
-},
-{
-"k": "د",
-"t": "(٣) و (٥)"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=61",
-"explanation": null,
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 58,
-"lesson": "biology_3rd_sec_ar_immunity_humoral_past",
-"q": 61,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_humoral_past&q=61"
-},
-"idea_id": "bi-4-3-b"
+"idea_id": "4-3-a"
 }
 ]
 }

@@ -1,6 +1,6 @@
 {
 "lesson": "4-2",
-"title": "المناعة في الإنسان (خلايا الدم البيضاء والأجسام المضادة)",
+"title": "الجهاز المناعي في الإنسان: الأعضاء والخلايا",
 "chapter": 4,
 "section": "past",
 "subject": "bio",
@@ -52,7 +52,7 @@
 "q": 1,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=1"
 },
-"idea_id": "bi-4-2-b"
+"idea_id": "4-2-b"
 },
 {
 "id": "2021-first-session-biology-028",
@@ -100,55 +100,7 @@
 "q": 18,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=18"
 },
-"idea_id": "bi-4-2-b"
-},
-{
-"id": "2021-first-session-biology-029",
-"question": "لاحظ الشكل المقابل الذى يوضح تركيب أحد شقى الجسم المضاد فى دم الإنسان، تعرف على التراكيب (س) ، (ص) ، (ع) ، (ل)، ثم حدد ما رمز الجزء التركيبى الذى يميز هذا النوع من الأجسام المضادة عن بقية الجلوبيولينات الأخرى ؟ (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "(س)"
-},
-{
-"k": "ب",
-"t": "(ص)"
-},
-{
-"k": "ج",
-"t": "(ع)"
-},
-{
-"k": "د",
-"t": "(ل)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=33",
-"explanation": "(س) المنطقة المتغيرة فى طرف الجسم المضاد، ويختلف تركيبها من جسم مضاد لآخر فتميزه عن غيره.",
-"figure": "figs/bi/2021-first-session-biology/q29.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 33,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=33"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-b"
 },
 {
 "id": "2021-second-session-biology-029",
@@ -196,103 +148,7 @@
 "q": 2,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=2"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2021-second-session-biology-030",
-"question": "ادرس الشكل الذى أمامك، ثم حدد أى المواقع تساعد فى تحليل أنتيچينات المركب (١) ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "(٤) فقط"
-},
-{
-"k": "ب",
-"t": "(٢) فقط"
-},
-{
-"k": "ج",
-"t": "(٢) ، (٣)"
-},
-{
-"k": "د",
-"t": "(٣) ، (٥)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=34",
-"explanation": "الموقع (٤) موقع الارتباط بالمتممات التى تحلل الأنتيچينات.",
-"figure": "figs/bi/2021-second-session-biology/q30.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 34,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=34"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2021-second-session-biology-031",
-"question": "الشكل المقابل يوضح تركيب أحد الأجسام المضادة، استنتج ما الآليات التى لا يمكن أن تكتمل باستخدام هذا الجسم المضاد ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "التلازن والتعادل"
-},
-{
-"k": "ب",
-"t": "التعادل والترسيب"
-},
-{
-"k": "ج",
-"t": "التحلل وإبطال مفعول السموم"
-},
-{
-"k": "د",
-"t": "التلازن والترسيب"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=35",
-"explanation": "الجسم المضاد فى الشكل ليس به موقع ارتباط بالمتممات، فلا تكتمل به آلية التحلل. وتغطى الجسم بالكامل يجعل إبطال السموم لا يكتمل.",
-"figure": "figs/bi/2021-second-session-biology/q31.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 35,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=35"
-},
-"idea_id": "bi-4-2-d"
+"idea_id": "4-2-a"
 },
 {
 "id": "2021-trial-june-biology-025",
@@ -340,7 +196,7 @@
 "q": 17,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=17"
 },
-"idea_id": "bi-4-2-b"
+"idea_id": "4-2-b"
 },
 {
 "id": "2021-trial-june-biology-026",
@@ -388,103 +244,7 @@
 "q": 26,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=26"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2021-trial-june-biology-027",
-"question": "المراحل التالية توضح إحدى آليات عمل الأجسام المضادة :\nما أهم ما يميز هذه الآلية عن غيرها من آليات عمل الأجسام المضادة ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "تحتاج وجود المتممات"
-},
-{
-"k": "ب",
-"t": "يقتصر حدوثها على نوع واحد من الأجسام المضادة"
-},
-{
-"k": "ج",
-"t": "لا تحتاج لعمل الخلايا البلعمية الكبيرة"
-},
-{
-"k": "د",
-"t": "يعتمد حدوثها على طبيعة الأنتيچين"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=31",
-"explanation": "الآلية هى الترسيب وتحدث عندما تكون الأنتيچينات ذائبة، فحدوثها يعتمد على طبيعة الأنتيچين.",
-"figure": "figs/bi/2021-trial-june-biology/q27.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 31,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=31"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2021-trial-june-biology-028",
-"question": "ما الدور المناعى الذى تقوم به الخلايا المصابة بالفيروسات ذات المحتوى الجينى RNA داخل جسم الإنسان ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "إفراز إنزيمات تقتل مسببات المرض داخل الخلايا"
-},
-{
-"k": "ب",
-"t": "إنتاج مواد كيميائية سامة للكائن الممرض"
-},
-{
-"k": "ج",
-"t": "تحفز الخلايا البائية البلازمية لتكون أجسام مضادة"
-},
-{
-"k": "د",
-"t": "إفراز مواد بروتينية منبهة للخلايا السليمة المجاورة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=32",
-"explanation": "الخلايا المصابة بالفيروسات تفرز الإنترفيرونات وهى بروتينات تنبه الخلايا السليمة المجاورة.",
-"figure": null,
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 32,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=32"
-},
-"idea_id": "bi-4-2-e"
+"idea_id": "4-2-a"
 },
 {
 "id": "2021-trial-may-biology-025",
@@ -532,151 +292,7 @@
 "q": 16,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=16"
 },
-"idea_id": "bi-4-2-b"
-},
-{
-"id": "2021-trial-may-biology-026",
-"question": "ادرس الشكلين المقابلين، ثم استنتج ما المادة (س) ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "الإنترفيرونات"
-},
-{
-"k": "ب",
-"t": "الكيموكينات"
-},
-{
-"k": "ج",
-"t": "الإنترلوكينات"
-},
-{
-"k": "د",
-"t": "الهيستامين"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=25",
-"explanation": "الخلية المصابة بالفيروس تفرز الإنترفيرونات التى تحمى الخلايا السليمة المجاورة.",
-"figure": "figs/bi/2021-trial-may-biology/q26.png",
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 26,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=25"
-},
-"idea_id": "bi-4-2-e"
-},
-{
-"id": "2021-trial-may-biology-027",
-"question": "الشكل الذى أمامك يوضح تركيب أحد مكونات الجهاز المناعى، ما الشكل الذى يصف المنطقتين (A) ، (B) ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "أ"
-},
-{
-"k": "ب",
-"t": "ب"
-},
-{
-"k": "ج",
-"t": "ج"
-},
-{
-"k": "د",
-"t": "د"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=29",
-"explanation": "المنطقتان (A) ، (B) موقعا الارتباط بالأنتيچين، وهما متماثلان ويطابقان شكل الأنتيچين.",
-"figure": "figs/bi/2021-trial-may-biology/q27.png",
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 29,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=29"
-},
-"idea_id": "bi-4-2-c"
-},
-{
-"id": "2021-trial-may-biology-028",
-"question": "الشكل المقابل يوضح تركيب أحد مكونات الجهاز المناعى، ما النتيجة المترتبة على استبدال حمض أمينى بآخر فى المنطقة (A) ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "تصبح غير مناسبة للأنتيچين الخاص بها"
-},
-{
-"k": "ب",
-"t": "يمكنها الارتباط بالأنتيچين الخاص بها"
-},
-{
-"k": "ج",
-"t": "عدم حدوث أى تغير بها"
-},
-{
-"k": "د",
-"t": "حدوث تغير فى الأنتيچين الخاص بها"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=30",
-"explanation": "المنطقة (A) موقع الارتباط بالأنتيچين، وتغير أحماضها الأمينية يجعلها غير مناسبة للأنتيچين الخاص بها.",
-"figure": "figs/bi/2021-trial-may-biology/q28.png",
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 30,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=30"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-b"
 },
 {
 "id": "2022-first-session-biology-025",
@@ -724,7 +340,7 @@
 "q": 3,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=3"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2022-first-session-biology-026",
@@ -772,247 +388,7 @@
 "q": 4,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=4"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2022-first-session-biology-027",
-"question": "أمامك أربعة أجسام مضادة مختلفة، إذا علمت أن الأجزاء المظللة باللون الأسود حدث بها تغير فى تتابع السلسلة :\nأى مما يلى يعبر عن الجسم المضاد الذى يؤدى عمله بكفاءة ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "(س)"
-},
-{
-"k": "ب",
-"t": "(ص)"
-},
-{
-"k": "ج",
-"t": "(ع)"
-},
-{
-"k": "د",
-"t": "(ل)"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=36",
-"explanation": "التغير فى الجسم المضاد (ع) لم يشمل المنطقة المتغيرة (موقع الارتباط بالأنتيچين) ولا موقع ارتباط المتممات، فيؤدى عمله بكفاءة.",
-"figure": "figs/bi/2022-first-session-biology/q27.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 36,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=36"
-},
-"idea_id": "bi-4-2-c"
-},
-{
-"id": "2022-second-session-biology-028",
-"question": "ادرس الشكل المقابل الذى يعبر عن مجموعة من الخلايا قامت بإفراز مجموعة من المواد الكيميائية، ثم حدد ما المادة (س) ، (ص) على الترتيب ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الكيموكينات / الأجسام المضادة"
-},
-{
-"k": "ب",
-"t": "المتممات / الأجسام المضادة"
-},
-{
-"k": "ج",
-"t": "إنزيمات النسخ للمادة الوراثية / الإنترفيرونات"
-},
-{
-"k": "د",
-"t": "الإنترفيرونات / إنزيمات"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=27",
-"explanation": "(س) تفرزها الخلية المصابة بالفيروس : الإنترفيرونات. (ص) تفرزها الخلية السليمة استجابة لها : إنزيمات تثبط تكاثر الفيروس.",
-"figure": "figs/bi/2022-second-session-biology/q28.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 28,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=27"
-},
-"idea_id": "bi-4-2-e"
-},
-{
-"id": "2022-second-session-biology-029",
-"question": "لاحظ الشكل المقابل الذى يوضح تركيب أحد أنواع الأجسام المضادة فى دم الإنسان تعرف عليه، ثم استنتج :\n(١) ما نوع السلاسل التى يتكون منها الموقع (س) ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الطويلة الثابتة"
-},
-{
-"k": "ب",
-"t": "القصيرة والطويلة الثابتة"
-},
-{
-"k": "ج",
-"t": "القصيرة والطويلة المتغيرة"
-},
-{
-"k": "د",
-"t": "الطويلة المتغيرة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=37",
-"explanation": "الموقع (س) موقع الارتباط بالأنتيچين، ويتكون من الأجزاء المتغيرة للسلسلتين القصيرة والطويلة.",
-"figure": "figs/bi/2022-second-session-biology/q29.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 37,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=37"
-},
-"idea_id": "bi-4-2-c"
-},
-{
-"id": "2022-second-session-biology-030",
-"question": "الشكل المقابل يوضح مراحل تكاثر أحد الفيروسات داخل إحدى خلايا جسم الإنسان، فى أى مرحلة يمكن للجسم المضاد أن يعمل خلالها ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "(١)"
-},
-{
-"k": "ب",
-"t": "(٢)"
-},
-{
-"k": "ج",
-"t": "(٣)"
-},
-{
-"k": "د",
-"t": "(٤)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=39",
-"explanation": "الجسم المضاد يعمل خارج الخلية، فيرتبط بالفيروس فى المرحلة (١) قبل دخوله الخلية.",
-"figure": "figs/bi/2022-second-session-biology/q30.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 39,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=39"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2022-second-session-biology-031",
-"question": "ادرس الأشكال التالية ثم حدد :\nأى الأجسام المضادة السابقة يساعد فى تحطيم السموم الناتجة عن الإصابة بأحد أنواع البكتيريا ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "(١)"
-},
-{
-"k": "ب",
-"t": "(٢)"
-},
-{
-"k": "ج",
-"t": "(٣)"
-},
-{
-"k": "د",
-"t": "(٤)"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=40",
-"explanation": "الجسم المضاد (٣) كامل التركيب (به موقع ارتباط الأنتيچين وموقع ارتباط المتممات) فيساعد فى تحطيم السموم.",
-"figure": "figs/bi/2022-second-session-biology/q31.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 40,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=40"
-},
-"idea_id": "bi-4-2-d"
+"idea_id": "4-2-a"
 },
 {
 "id": "2023-first-session-biology-024",
@@ -1060,7 +436,7 @@
 "q": 6,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=6"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2023-first-session-biology-025",
@@ -1108,55 +484,7 @@
 "q": 19,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=19"
 },
-"idea_id": "bi-4-2-b"
-},
-{
-"id": "2023-first-session-biology-026",
-"question": "ادرس الشكل المقابل، ثم استنتج ما التركيب الذى لا يمثله الحرف (A) ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "موقع الارتباط بالأنتيچين"
-},
-{
-"k": "ب",
-"t": "الأنتيچين"
-},
-{
-"k": "ج",
-"t": "موقع الارتباط بالأجسام المضادة"
-},
-{
-"k": "د",
-"t": "بروتين على سطح الكائن الممرض"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41",
-"explanation": "(A) بروتين على سطح البكتيريا (أنتيچين) يرتبط به الجسم المضاد (B)، فلا يمثل موقع الارتباط بالأنتيچين.",
-"figure": "figs/bi/2023-first-session-biology/q26.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 26,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 41,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-b"
 },
 {
 "id": "2023-second-session-biology-024",
@@ -1204,55 +532,7 @@
 "q": 7,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=7"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2023-second-session-biology-025",
-"question": "ما الخاصية المشتركة للخلايا المناعية التى تهاجم الخلايا السرطانية ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "مكان نضجهم"
-},
-{
-"k": "ب",
-"t": "مكان تكوينهم"
-},
-{
-"k": "ج",
-"t": "وجود نفس المستقبلات على سطحهم"
-},
-{
-"k": "د",
-"t": "وجود حُبيبات فى السيتوبلازم الخاص بهم"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=20",
-"explanation": "الخلايا القاتلة الطبيعية والقاتلة السامة تهاجمان الخلايا السرطانية، وكلاهما يتكون فى نخاع العظام.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 25,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=20"
-},
-"idea_id": "bi-4-2-e"
+"idea_id": "4-2-a"
 },
 {
 "id": "2023-trial-biology-028",
@@ -1300,87 +580,7 @@
 "q": 5,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=5"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2023-trial-biology-029",
-"question": "لاحظ الشكل المقابل الذى يوضح تركيب أحد أنواع الأجسام المضادة فى دم الإنسان تعرف عليه، ثم استنتج :\n(٢) ما التركيب الكيميائى للمادة التى يتكون منها (ص) ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "كبريت"
-},
-{
-"k": "ب",
-"t": "سكريات"
-},
-{
-"k": "ج",
-"t": "بروتينات"
-},
-{
-"k": "د",
-"t": "ستيرويدات"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=38",
-"explanation": "(ص) موقع الارتباط بالمتممات وهو جزء من السلسلة الطويلة، فيتكون من البروتينات.",
-"figure": "figs/bi/2023-trial-biology/q29.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 29,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 38,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=38"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2023-trial-biology-030",
-"question": "ادرس الشكل المقابل ثم استنتج : (تجريبى ٢٣)\n(١) ما الروابط الكيميائية الموجودة فى المنطقة (VH) ؟\n(٢) ما نوع وحدات البناء التى تشارك فى تكوين الروابط الكبريتيدية الثنائية بين السلسلتين الثقيلتين من الجزىء ؟",
-"options": [],
-"answer": "(١) روابط ببتيدية.(٢) الأحماض الأمينية.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=48",
-"explanation": null,
-"figure": "figs/bi/2023-trial-biology/q30.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=48"
-},
-"type": "essay",
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-a"
 },
 {
 "id": "2024-first-session-biology-024",
@@ -1428,7 +628,7 @@
 "q": 8,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=8"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2024-first-session-biology-025",
@@ -1476,87 +676,7 @@
 "q": 9,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=9"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2024-first-session-biology-026",
-"question": "أى الخلايا المناعية التالية سوف تعمل مع المتممات لتحلل الميكروبات وابتلاعها ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الخلايا البائية البلازمية فقط"
-},
-{
-"k": "ب",
-"t": "الخلايا البلعمية الكبيرة فقط"
-},
-{
-"k": "ج",
-"t": "الخلايا البائية البلازمية والبلعمية الكبيرة"
-},
-{
-"k": "د",
-"t": "الخلايا البائية البلازمية والتائية السامة والبلعمية الكبيرة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=42",
-"explanation": "المتممات تعمل مع الأجسام المضادة التى تنتجها الخلايا البائية البلازمية، وتسهل ابتلاع الميكروبات بالخلايا البلعمية الكبيرة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 26,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 42,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=42"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2024-first-session-biology-027",
-"question": "ادرس الشكل التالى الذى يوضح نوعين مختلفين من الأجسام المضادة، ثم أجب : (دور أول ٢٤)\n(١) ما الاختلاف الكيميائى بين المنطقة (X) والمنطقة (Y) ؟\n(٢) كم عدد أنواع الخلايا البائية البلازمية التى أنتجت هذه الأجسام المضادة ؟",
-"options": [],
-"answer": "(١) عدد وأنواع وترتيب الأحماض الأمينية الذى يدخل فى كلتا المنطقتين.(٢) نوعين من الخلايا البائية البلازمية.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=49",
-"explanation": null,
-"figure": "figs/bi/2024-first-session-biology/q27.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 27,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 49,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=49"
-},
-"type": "essay",
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-a"
 },
 {
 "id": "2024-second-session-biology-023",
@@ -1604,7 +724,7 @@
 "q": 10,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=10"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2024-second-session-biology-024",
@@ -1652,39 +772,7 @@
 "q": 11,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=11"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2024-second-session-biology-025",
-"question": "ادرس الشكل المقابل الذى يوضح إحدى آليات عمل الأجسام المضادة، ثم استنتج : (دور ثانٍ ٢٤)\n(١) ما نوع الكائن الممرض الذى يمكن التخلص منه باستخدام هذه الآلية ؟\n(٢) ما الذى يشير إليه الرمز (Z) ؟",
-"options": [],
-"answer": "(١) فيروس.(٢) أنتيچين.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=50",
-"explanation": null,
-"figure": "figs/bi/2024-second-session-biology/q25.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 25,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 50,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=50"
-},
-"type": "essay",
-"idea_id": "bi-4-2-d"
+"idea_id": "4-2-a"
 },
 {
 "id": "2025-first-session-019",
@@ -1732,103 +820,7 @@
 "q": 22,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=22"
 },
-"idea_id": "bi-4-2-b"
-},
-{
-"id": "2025-first-session-020",
-"question": "أى مكونات الجهاز المناعى تعد المتممات مكملًا لعملها ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "جميع أنواع الخلايا البلعمية"
-},
-{
-"k": "ب",
-"t": "المواد الكيميائية المساعدة"
-},
-{
-"k": "ج",
-"t": "الخلايا البائية والتائية"
-},
-{
-"k": "د",
-"t": "الأجسام المضادة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=28",
-"explanation": "المتممات تكمل عمل الأجسام المضادة.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 20,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=28"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2025-first-session-021",
-"question": "أى طرق العمل التالية للأجسام المضادة تشترك فيها المتممات ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "التعادل والتحلل"
-},
-{
-"k": "ب",
-"t": "التحلل وإبطال مفعول السموم"
-},
-{
-"k": "ج",
-"t": "التعادل والترسيب"
-},
-{
-"k": "د",
-"t": "الترسيب والتلازن"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=44",
-"explanation": "المتممات تشترك فى آلية التحلل.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 21,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 44,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=44"
-},
-"idea_id": "bi-4-2-d"
+"idea_id": "4-2-b"
 },
 {
 "id": "2025-sample-exams-061",
@@ -1876,7 +868,7 @@
 "q": 5,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=5"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2025-sample-exams-062",
@@ -1924,7 +916,7 @@
 "q": 12,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=12"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2025-sample-exams-063",
@@ -1972,151 +964,7 @@
 "q": 19,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=19"
 },
-"idea_id": "bi-4-2-b"
-},
-{
-"id": "2025-sample-exams-064",
-"question": "ما سبب فشل عملية زراعة فص كبدى لشخص ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "مهاجمة الخلايا القاتلة الطبيعية للخلايا المزروعة"
-},
-{
-"k": "ب",
-"t": "مهاجمة الأجسام المضادة للخلايا المزروعة"
-},
-{
-"k": "ج",
-"t": "ابتلاع الخلايا البلعمية للخلايا المزروعة"
-},
-{
-"k": "د",
-"t": "تدمير الخلايا القاعدية للخلايا المزروعة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=21",
-"explanation": "الخلايا القاتلة الطبيعية تهاجم الخلايا الغريبة عن الجسم مثل الخلايا المزروعة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 64,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=21"
-},
-"idea_id": "bi-4-2-e"
-},
-{
-"id": "2025-sample-exams-065",
-"question": "ادرس الشكل المقابل، ثم استنتج ما التركيب الذى لا يمثله الحرف (A) ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "موقع الارتباط بالأنتيچين"
-},
-{
-"k": "ب",
-"t": "الأنتيچين"
-},
-{
-"k": "ج",
-"t": "موقع الارتباط بالأجسام المضادة"
-},
-{
-"k": "د",
-"t": "بروتين على سطح الكائن الممرض"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41",
-"explanation": "(A) بروتين على سطح البكتيريا (أنتيچين) يرتبط به الجسم المضاد (B)، فلا يمثل موقع الارتباط بالأنتيچين.",
-"figure": "figs/bi/2025-sample-exams/q65.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 65,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 41,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=41"
-},
-"idea_id": "bi-4-2-c"
-},
-{
-"id": "2025-sample-exams-066",
-"question": "للأجسام المضادة نفس التركيب الكيميائى لمستقبلات الخلايا .......... (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "البلازمية"
-},
-{
-"k": "ب",
-"t": "البائية"
-},
-{
-"k": "ج",
-"t": "التائية المساعدة"
-},
-{
-"k": "د",
-"t": "التائية والبائية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=43",
-"explanation": "الأجسام المضادة لها نفس تركيب المستقبلات الموجودة على سطح الخلايا البائية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 66,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 43,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=43"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-b"
 },
 {
 "id": "2025-second-session-020",
@@ -2164,55 +1012,7 @@
 "q": 13,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=13"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2025-second-session-021",
-"question": "أى مما يلى لا يعد من مكونات الجسم المضاد ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "موقع الارتباط بالمتممات"
-},
-{
-"k": "ب",
-"t": "الأنتيچين"
-},
-{
-"k": "ج",
-"t": "موقع التعرف على الأنتيچين"
-},
-{
-"k": "د",
-"t": "المناطق المفصلية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=45",
-"explanation": "الأنتيچين ليس من مكونات الجسم المضاد، بل يرتبط به.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 21,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 45,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=45"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-a"
 },
 {
 "id": "2026-first-session-021",
@@ -2260,7 +1060,7 @@
 "q": 51,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=51"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2026-first-session-022",
@@ -2308,103 +1108,7 @@
 "q": 52,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=52"
 },
-"idea_id": "bi-4-2-b"
-},
-{
-"id": "2026-first-session-023",
-"question": "استنتج آلية الجسم المضاد التى يوضحها الشكل ويشارك فيها المتممات : (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "التعادل"
-},
-{
-"k": "ب",
-"t": "إبطال مفعول السموم"
-},
-{
-"k": "ج",
-"t": "التحلل"
-},
-{
-"k": "د",
-"t": "التلازن"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=53",
-"explanation": "ارتباط الأجسام المضادة بالبكتيريا ينشط المتممات التى تثقب غشاءها فتتحلل الخلية البكتيرية.",
-"figure": "figs/bi/2026-first-session/q23.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 23,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 53,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=53"
-},
-"idea_id": "bi-4-2-d"
-},
-{
-"id": "2026-first-session-024",
-"question": "كل العبارات الآتية صحيحة عن الشكل المقابل ماعدا .......... (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "(Z) وحدة بنائه الأحماض الأمينية"
-},
-{
-"k": "ب",
-"t": "(L) يحتوى على روابط ببتيدية"
-},
-{
-"k": "ج",
-"t": "(X) يحتوى على روابط كبريتيدية ثنائية"
-},
-{
-"k": "د",
-"t": "(Y) يتكون من زوج من السلاسل الببتيدية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=54",
-"explanation": "الجسم المضاد (Y) يتكون من زوجين من السلاسل الببتيدية (سلسلتان ثقيلتان وسلسلتان خفيفتان)، فالعبارة (د) غير صحيحة.",
-"figure": "figs/bi/2026-first-session/q24.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 24,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 54,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=54"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-b"
 },
 {
 "id": "2026-sample-exams-045",
@@ -2452,7 +1156,7 @@
 "q": 14,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=14"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2026-sample-exams-046",
@@ -2500,7 +1204,7 @@
 "q": 15,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=15"
 },
-"idea_id": "bi-4-2-a"
+"idea_id": "4-2-a"
 },
 {
 "id": "2026-sample-exams-047",
@@ -2548,7 +1252,7 @@
 "q": 23,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=23"
 },
-"idea_id": "bi-4-2-b"
+"idea_id": "4-2-b"
 },
 {
 "id": "2026-sample-exams-048",
@@ -2596,103 +1300,7 @@
 "q": 24,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=24"
 },
-"idea_id": "bi-4-2-a"
-},
-{
-"id": "2026-sample-exams-049",
-"question": "الشكل المقابل يمثل جسم مضاد، أى مما يلى ثابت فى التركيب والشكل فى جميع الأجسام المضادة ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "(س)"
-},
-{
-"k": "ب",
-"t": "(ص)"
-},
-{
-"k": "ج",
-"t": "(ع)"
-},
-{
-"k": "د",
-"t": "(ل)"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=46",
-"explanation": "(ل) المنطقة الثابتة من السلسلة الطويلة، وهى ثابتة فى التركيب والشكل.",
-"figure": "figs/bi/2026-sample-exams/q49.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 49,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 46,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=46"
-},
-"idea_id": "bi-4-2-c"
-},
-{
-"id": "2026-sample-exams-050",
-"question": "الشكل المقابل يمثل جسم مضاد ثلاثى الأبعاد، أى من الأشكال التالية يمثل الأنتيچين ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "أ"
-},
-{
-"k": "ب",
-"t": "ب"
-},
-{
-"k": "ج",
-"t": "ج"
-},
-{
-"k": "د",
-"t": "د"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=47",
-"explanation": "الأنتيچين هو الشكل الذى يرتبط بالجسم المضاد عند موقع الارتباط، وهو الشكل (د).",
-"figure": "figs/bi/2026-sample-exams/q50.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 50,
-"lesson": "biology_3rd_sec_ar_immunity_human_past",
-"q": 47,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_immunity_human_past&q=47"
-},
-"idea_id": "bi-4-2-c"
+"idea_id": "4-2-a"
 }
 ]
 }
