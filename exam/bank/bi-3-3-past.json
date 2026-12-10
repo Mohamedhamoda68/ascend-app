@@ -1,210 +1,162 @@
 {
 "lesson": "3-3",
-"title": "التكاثر في النبات الزهري",
+"title": "تعاقب الأجيال",
 "chapter": 3,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past",
 "questions": [
 {
-"id": "2021-first-session-biology-014",
-"question": "ادرس المخطط المقابل الذى يوضح مراحل تكوين الأمشاج المذكرة فى النبات، ما الغرض من العملية (٢) ؟ (دور أول ٢١ ، ٢٢)",
+"id": "2021-trial-june-biology-014",
+"question": "ادرس المخطط المقابل الذى يعبر عن دورة حياة ديدان البلهارسيا المتطفلة، ما أهمية حدوث الظاهرة التى يعبر عنها المخطط ؟ (تجريبى / يونيو ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "إنتاج جراثيم صغيرة"
+"t": "زيادة أعداد الأفراد والتنوع الوراثى"
 },
 {
 "k": "ب",
-"t": "إنتاج أنوية حبة اللقاح"
+"t": "زيادة أعداد الأفراد والتكلفة البيولوجية"
 },
 {
 "k": "ج",
-"t": "تكوين الخلايا الجرثومية الأمية"
+"t": "ثبات الصفات الوراثية ومواجهة الظروف غير المناسبة"
 },
 {
 "k": "د",
-"t": "اختزال عدد الصبغيات"
+"t": "نقص التكلفة البيولوجية وعدم التكيف مع التغيرات البيئية"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=18",
+"explanation": "المخطط يوضح تعاقب الأجيال (جيل جنسى فى الإنسان وجيل لاجنسى فى القوقع)، فيزيد أعداد الأفراد ويحدث تنوع وراثى.",
+"figure": "figs/bi/2021-trial-june-biology/q14.png",
+"source": {
+"category": "تجريبي يونيو (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "تجريبي يونيو (أحياء)",
+"year": 2021,
+"label": "تجريبي يونيو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"position": 14,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 18,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=18"
+},
+"idea_id": "3-3-a"
+},
+{
+"id": "2021-trial-may-biology-013",
+"question": "ما المدة الزمنية التى يحتاجها طفيل بلازموديوم الملاريا لكى يتكرر ظهور الأعراض ٥ مرات متتالية على شخص مصاب ؟ (تجريبى / مايو ٢١)",
+"options": [
+{
+"k": "أ",
+"t": "شهر"
+},
+{
+"k": "ب",
+"t": "١٠ أيام"
+},
+{
+"k": "ج",
+"t": "٥ أيام"
+},
+{
+"k": "د",
+"t": "أسبوعين"
 }
 ],
 "answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=8",
-"explanation": "العملية (٢) انقسام ميتوزى لنواة الجرثومة الصغيرة لتكوين أنوية حبة اللقاح (الأنبوبية والمولدة).",
-"figure": "figs/bi/2021-first-session-biology/q14.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=17",
+"explanation": "تتكرر الأعراض كل ٤٨ ساعة، فتكرارها ٥ مرات يحتاج ١٠ أيام.",
+"figure": null,
 "source": {
-"category": "الدور الأول (أحياء)",
+"category": "تجريبي مايو (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "الدور الأول (أحياء)",
+"category": "تجريبي مايو (أحياء)",
 "year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
+"label": "تجريبي مايو (أحياء) ٢٠٢١",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 8,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=8"
+"exam": "تجريبي مايو (أحياء) ٢٠٢١",
+"position": 13,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 17,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=17"
 },
-"idea_id": "bi-3-3-b"
+"idea_id": "3-3-a"
 },
 {
-"id": "2021-first-session-biology-015",
-"question": "أى مما يلى يجب أن يتوافر فى الأزهار التى تُلقح بالرياح خلطيًا ؟ (دور أول ٢١)",
+"id": "2023-first-session-biology-015",
+"question": "ادرس الشكل المقابل الذى يوضح دورة حياة نبات الفوجير، ثم استنتج :\n(١) كم عدد الأفراد (A) الناتجة عن (G) ؟ (دور أول ٢٣)",
 "options": [
 {
 "k": "أ",
-"t": "حبوب اللقاح كثيرة العدد خفيفة الوزن"
+"t": "عدد غير محدود من الأفراد"
 },
 {
 "k": "ب",
-"t": "المياسم مغطاة بالبتلات تمامًا"
+"t": "عدد يساوى عدد التركيب (H)"
 },
 {
 "k": "ج",
-"t": "البتلات زاهية الألوان"
+"t": "فرد واحد فقط"
 },
 {
 "k": "د",
-"t": "مستوى المياسم أقل من مستوى المتك"
+"t": "عدد يساوى عدد التركيب (I)"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=21",
-"explanation": "الأزهار التى تلقح بالرياح تنتج حبوب لقاح كثيرة العدد خفيفة الوزن.",
-"figure": null,
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=22",
+"explanation": "كل بويضة مخصبة داخل أرشيجونيا (I) تعطى نباتًا جرثوميًا، فعدد الأفراد (A) يساوى عدد التركيب (I).",
+"figure": "figs/bi/2023-first-session-biology/q15.png",
 "source": {
 "category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
 "category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
+"exam": "دور أول (أحياء) ٢٠٢٣",
 "position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=21"
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 22,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=22"
 },
-"idea_id": "bi-3-3-d"
+"idea_id": "3-3-a"
 },
 {
-"id": "2021-first-session-biology-016",
-"question": "ما شكل قرون البسلة الناتجة من معاملة الأزهار بمسحوق حبوب اللقاح فى محلول الإثير ؟ (دور أول ٢١)",
+"id": "2023-second-session-biology-014",
+"question": "الجدول المقابل يوضح عدد مرات الانقسام الميتوزى والميوزى خلال دورة حياة أربعة كائنات حية مختلفة (علمًا بأن الغرض من جميع الانقسامات حدوث التكاثر)، ما الحرف الذى يشير لدورة حياة نبات الفوجير ؟ (دور ثانٍ ٢٣)\nA : ميتوزى ١ ، ميوزى ١ / B : ميتوزى ٢ ، ميوزى ١ / C : ميتوزى ٣ ، ميوزى ١ / D : ميتوزى ٢ ، ميوزى ٢",
 "options": [
 {
 "k": "أ",
-"t": "فارغة من البذور"
-},
-{
-"k": "ب",
-"t": "أكثر طولًا"
-},
-{
-"k": "ج",
-"t": "أكبر حجمًا"
-},
-{
-"k": "د",
-"t": "قليلة البذور"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=36",
-"explanation": "مسحوق حبوب اللقاح فى الإثير يحتوى على الأوكسينات فتتكون ثمار بدون إخصاب فارغة من البذور.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 36,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=36"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2021-first-session-biology-017",
-"question": "ما التشابه بين بذور الفول وحبوب الذرة ؟ (دور أول ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "كلاهما يحتوى على نُقير يمر خلاله الماء عند الإنبات"
-},
-{
-"k": "ب",
-"t": "يتغذى الجنين على الإندوسبرم عند الإنبات"
-},
-{
-"k": "ج",
-"t": "يتغذى الجنين على الغذاء المدخر فى الفلقات عند الإنبات"
-},
-{
-"k": "د",
-"t": "كلاهما بذور إندوسبرمية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=37",
-"explanation": "كل من بذور الفول وحبوب الذرة بها نقير يمر خلاله الماء عند الإنبات.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2021,
-"label": "دور أول (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢١",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 37,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=37"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2021-second-session-biology-013",
-"question": "الشكل المقابل يوضح جزءًا من مبيض ناضج :\n(١) ما الحرف الذى يعبر عن غذاء محتويات الكيس الجنينى ؟ (دور ثانٍ ٢١ ، ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "F"
+"t": "A"
 },
 {
 "k": "ب",
@@ -212,160 +164,16 @@
 },
 {
 "k": "ج",
-"t": "D"
-},
-{
-"k": "د",
 "t": "C"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=9",
-"explanation": "النيوسيلة هى النسيج الذى يغذى محتويات الكيس الجنينى.",
-"figure": "figs/bi/2021-second-session-biology/q13.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 13,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 9,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=9"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2021-second-session-biology-014",
-"question": "الرسم البيانى المقابل يوضح حجم أوراق محيطين زهريين لأربع أزهار مختلفة الأنواع، ما الرقم الذى يشير للزهرة التى تُلقح بواسطة الحشرات ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "(١)"
-},
-{
-"k": "ب",
-"t": "(٢)"
-},
-{
-"k": "ج",
-"t": "(٣)"
 },
 {
 "k": "د",
-"t": "(٤)"
+"t": "D"
 }
 ],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=22",
-"explanation": "الأزهار التى تلقح بالحشرات تكون بتلاتها كبيرة زاهية، والزهرة (٤) بتلاتها أكبر من سبلاتها بوضوح.",
-"figure": "figs/bi/2021-second-session-biology/q14.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 22,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=22"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2021-second-session-biology-015",
-"question": "لاحظ الشكل الذى أمامك، ثم وضح كيف تكونت هذه الثمرة ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "تلقيح ثم إخصاب"
-},
-{
-"k": "ب",
-"t": "نزع أسدية الزهرة"
-},
-{
-"k": "ج",
-"t": "تلقيح دون إخصاب"
-},
-{
-"k": "د",
-"t": "معالجة النبات بحمض النيتروز"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=38",
-"explanation": "البرتقال بدون بذور يتكون بالإثمار العذرى نتيجة تلقيح دون إخصاب.",
-"figure": "figs/bi/2021-second-session-biology/q15.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 38,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=38"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2021-second-session-biology-016",
-"question": "يحدث لنبات القمح نمو خضرى فقط فى شهرى فبراير ومارس، ما الوسيلة التى يمكن أن تحفز هذا النبات على تكوين الأزهار والثمار عند زراعته فى هذين الشهرين ؟ (دور ثانٍ ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "رش النبات بغاز الخردل"
-},
-{
-"k": "ب",
-"t": "رى النبات على فترات متقاربة"
-},
-{
-"k": "ج",
-"t": "استخدام الأسمدة العضوية"
-},
-{
-"k": "د",
-"t": "رش النبات بمحلول إندول حمض الخليك"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=39",
-"explanation": "رش النبات بإندول حمض الخليك (أوكسين) يحفز تكوين الأزهار والثمار.",
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=24",
+"explanation": "فى الفوجير ينقسم ميوزيًا مرة لتكوين الجراثيم، وميتوزيًا مرة لتكوين الأمشاج.",
 "figure": null,
 "source": {
 "category": "الدور الثاني (أحياء)",
@@ -373,170 +181,346 @@
 "parts": [
 {
 "category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+"year": 2023,
+"label": "دور ثانٍ (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 39,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=39"
+"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
+"position": 14,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 24,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=24"
 },
-"idea_id": "bi-3-3-g"
+"idea_id": "3-3-a"
 },
 {
-"id": "2021-second-session-biology-017",
-"question": "أمامك نوعان مختلفان من البذور (A) ، (B) فى النباتات الزهرية تعرف عليهما، ثم حدد ما أهم ما يميز البذرة (A) عن البذرة (B) ؟ (دور ثانٍ ٢١)",
+"id": "2023-trial-biology-015",
+"question": "أى الكائنات التالية ينتج أمشاجه الأنثوية بالانقسام الميتوزى ؟ (تجريبى ٢٣)",
 "options": [
 {
 "k": "أ",
-"t": "وجود النيوسيلة"
+"t": "نجم البحر وحشرة المن"
 },
 {
 "k": "ب",
-"t": "اختفاء النيوسيلة"
+"t": "الفوجير ونجم البحر"
 },
 {
 "k": "ج",
-"t": "اختفاء الإندوسبرم"
+"t": "الفوجير وطفيل الملاريا"
 },
 {
 "k": "د",
-"t": "وجود الإندوسبرم"
+"t": "ملكة النحل وحشرة المن"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=40",
-"explanation": "(A) بذرة لا إندوسبرمية (الفول) يختفى منها الإندوسبرم، و (B) بذرة إندوسبرمية.",
-"figure": "figs/bi/2021-second-session-biology/q17.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=20",
+"explanation": "الفوجير يكون أمشاجه بالانقسام الميتوزى فى الطور المشيجى (ن)، وطفيل الملاريا يكون أمشاجه بتحول الميروزويتات (ن).",
+"figure": null,
 "source": {
-"category": "الدور الثاني (أحياء)",
+"category": "تجريبي (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+"category": "تجريبي (أحياء)",
+"year": 2023,
+"label": "تجريبي (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 40,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=40"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2021-trial-june-biology-015",
-"question": "أى الأشكال المقابلة يوضح الدور الرئيسى للتركيب المشار إليه بالسهم ؟ (تجريبى / يونيو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "(٤)"
-},
-{
-"k": "ب",
-"t": "(٣)"
-},
-{
-"k": "ج",
-"t": "(٢)"
-},
-{
-"k": "د",
-"t": "(١)"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=1",
-"explanation": "السهم يشير إلى الكأس، ودوره الرئيسى حماية الأجزاء الداخلية للزهرة وهى برعم كما فى الشكل (٢).",
-"figure": "figs/bi/2021-trial-june-biology/q15.png",
-"source": {
-"category": "تجريبي يونيو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
+"exam": "تجريبي (أحياء) ٢٠٢٣",
 "position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 1,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=1"
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 20,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=20"
 },
-"idea_id": "bi-3-3-a"
+"idea_id": "3-3-a"
 },
 {
-"id": "2021-trial-june-biology-016",
-"question": "ادرس المخطط التالى الذى يعبر عن مراحل تكوين بويضة لنبات الفول : (تجريبى / يونيو ٢١)\nما الذى يعبر عنه (A) ، (B) على الترتيب ؟",
+"id": "2024-first-session-biology-015",
+"question": "ما الفرق بين الانقسام الميوزى فى دورة حياة السراخس وفى دورة حياة بلازموديوم الملاريا ؟ (دور أول ٢٤)",
 "options": [
 {
 "k": "أ",
-"t": "انقسام ميتوزى / ٤ خلايا"
+"t": "اختزال عدد الصبغيات للنصف"
 },
 {
 "k": "ب",
-"t": "انقسام ميوزى / ٤ أنوية"
+"t": "عدد الأنوية الناتجة"
 },
 {
 "k": "ج",
-"t": "انقسام ميتوزى / ٨ خلايا"
+"t": "الغرض من الانقسام"
 },
 {
 "k": "د",
-"t": "انقسام ميوزى / ٨ أنوية"
+"t": "حدوث تنوع وراثى"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=25",
+"explanation": "الانقسام الميوزى فى السراخس لتكوين الجراثيم، وفى البلازموديوم لتكوين أفراد أحادية من الزيجوت، فالغرض مختلف.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2024,
+"label": "دور أول (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٤",
+"position": 15,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 25,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=25"
+},
+"idea_id": "3-3-a"
+},
+{
+"id": "2024-second-session-biology-013",
+"question": "ادرس الجدول التالى ثم أجب : (دور ثانٍ ٢٤)\nالكائن (A) : العدد الصبغى للخلايا الجسدية N ، العدد الصبغى للجاميتات لا يوجد ، طريقة التكاثر جنسيًا ولاجنسيًا.\nالكائن (B) : العدد الصبغى للخلايا الجسدية N ، العدد الصبغى للجاميتات N ، طريقة التكاثر جنسيًا فقط.\nما اسم الكائنين المشار إليهما بالحرفين (A) و (B) على الترتيب ؟",
+"options": [
+{
+"k": "أ",
+"t": "البلازموديوم / طحلب أسبيروجيرا"
+},
+{
+"k": "ب",
+"t": "طحلب أسبيروجيرا / ذكر نحل العسل"
+},
+{
+"k": "ج",
+"t": "نجم البحر / البلازموديوم"
+},
+{
+"k": "د",
+"t": "البلازموديوم / الفوجير"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=9",
+"explanation": "(A) أحادى لا يكون جاميتات ويتكاثر جنسيًا ولاجنسيًا : طحلب الأسبيروجيرا. (B) أحادى يكون جاميتات (ن) ويتكاثر جنسيًا فقط : ذكر نحل العسل.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 13,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 9,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=9"
+},
+"idea_id": "3-3-a"
+},
+{
+"id": "2024-second-session-biology-014",
+"question": "أى الأجيال من دورة حياة طفيل الملاريا يتكرر لعدد غير محدد من المرات ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "الجنسى فى معدة البعوضة"
+},
+{
+"k": "ب",
+"t": "اللاجنسى فى جدار معدة البعوضة"
+},
+{
+"k": "ج",
+"t": "اللاجنسى فى خلايا كبد الإنسان"
+},
+{
+"k": "د",
+"t": "اللاجنسى فى خلايا الدم الحمراء للإنسان"
 }
 ],
 "answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=7",
-"explanation": "(A) انقسام ميوزى للخلية الجرثومية (٢ن) يعطى ٤ خلايا. (B) الخلية الباقية تنقسم نواتها ميتوزيًا ٣ مرات فتعطى ٨ أنوية.",
-"figure": "figs/bi/2021-trial-june-biology/q16.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=26",
+"explanation": "التكاثر اللاجنسى للطفيل داخل خلايا الدم الحمراء يتكرر لعدد غير محدد من المرات.",
+"figure": null,
 "source": {
-"category": "تجريبي يونيو (أحياء)",
+"category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+"category": "الدور الثاني (أحياء)",
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 7,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=7"
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 14,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 26,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=26"
 },
-"idea_id": "bi-3-3-c"
+"idea_id": "3-3-a"
 },
 {
-"id": "2021-trial-june-biology-017",
-"question": "ما الثمرة التى تختلف فى نوعها عن باقى الثمار ؟ (تجريبى / يونيو ٢١)",
+"id": "2025-first-session-009",
+"question": "«يحدث الانقسام الميوزى فى دورات حياة البلازموديوم وكزبرة البئر لتحقيق أغراض (أهداف) مختلفة»، اشرح هذه العبارة. (دور أول ٢٥)",
+"options": [],
+"answer": "فى البلازموديوم يحدث الانقسام الميوزى للزيجوت (٢ن) فى معدة البعوضة لتكوين أفراد أحادية (ن) تمثل بداية التكاثر اللاجنسى (الجيل اللاجنسى).فى كزبرة البئر يحدث الانقسام الميوزى للخلايا الجرثومية الأم داخل الحوافظ الجرثومية لتكوين الجراثيم (ن) التى تنمو إلى النبات المشيجى.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=33",
+"explanation": null,
+"figure": null,
+"source": {
+"category": "الدور الأول",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول ٢٠٢٥",
+"position": 9,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 33,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=33"
+},
+"type": "essay",
+"idea_id": "3-3-a"
+},
+{
+"id": "2025-sample-exams-028",
+"question": "ادرس الشكل المقابل الذى يوضح دورة حياة نبات الفوجير، ثم استنتج :\n(٢) ما النسبة بين العدد الصبغى للتركيب (A) والعدد الصبغى للتركيب (G) على الترتيب ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "١ : ٢"
+},
+{
+"k": "ب",
+"t": "٢ : ١"
+},
+{
+"k": "ج",
+"t": "١ : ١"
+},
+{
+"k": "د",
+"t": "٢ : ٣"
+}
+],
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=23",
+"explanation": "(A) النبات الجرثومى (٢ن) و (G) النبات المشيجى (ن)، فالنسبة ٢ : ١",
+"figure": "figs/bi/2025-sample-exams/q28.png",
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 28,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 23,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=23"
+},
+"idea_id": "3-3-a"
+},
+{
+"id": "2025-sample-exams-029",
+"question": "إذا احتوت حافظة جرثومية لسرخس على ١٠٠ خلية جرثومية، فما عدد الجراثيم التى ستنتجها هذه الحافظة الجرثومية ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "١٠٠"
+},
+{
+"k": "ب",
+"t": "٢٠٠"
+},
+{
+"k": "ج",
+"t": "٤٠٠"
+},
+{
+"k": "د",
+"t": "٨٠٠"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=27",
+"explanation": "كل خلية جرثومية تنقسم ميوزيًا فتعطى ٤ جراثيم، فعدد الجراثيم = ٤ × ١٠٠ = ٤٠٠",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 29,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 27,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=27"
+},
+"idea_id": "3-3-a"
+},
+{
+"id": "2025-second-session-011",
+"question": "ما الحرف الذى يدل على الخلية التى تنشأ عن التكاثر اللاجنسى لنبات الفوجير ؟ (دور ثانٍ ٢٥)",
 "options": [
 {
 "k": "أ",
@@ -555,3159 +539,119 @@
 "t": "د"
 }
 ],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=35",
-"explanation": "التفاح ثمرة كاذبة (يتشحم فيها التخت)، والباقى ثمار حقيقية.",
-"figure": "figs/bi/2021-trial-june-biology/q17.png",
+"answer": "ب",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=29",
+"explanation": "التكاثر اللاجنسى للفوجير ينتج جراثيم أحادية (N) ذات جدار سميك.",
+"figure": "figs/bi/2025-second-session/q11.png",
 "source": {
-"category": "تجريبي يونيو (أحياء)",
+"category": "الدور الثاني",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+"category": "الدور الثاني",
+"year": 2025,
+"label": "دور ثانٍ ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 35,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=35"
+"exam": "دور ثانٍ ٢٠٢٥",
+"position": 11,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 29,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=29"
 },
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2021-trial-may-biology-014",
-"question": "أى مما يلى يمثل الاختلاف بين خطوات تكوين كل من حبوب اللقاح والبويضات فى النباتات الزهرية ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "ترتيب حدوث كل من الانقسام الميوزى والميتوزى"
+"idea_id": "3-3-a"
 },
 {
-"k": "ب",
-"t": "عدد مرات الانقسام الميتوزى"
-},
-{
-"k": "ج",
-"t": "عدد مرات الانقسام الميوزى"
-},
-{
-"k": "د",
-"t": "عدد الخلايا الناتجة من الانقسام الميوزى"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=6",
-"explanation": "حبة اللقاح : انقسام ميوزى ثم ميتوزى مرة، والبويضة : انقسام ميوزى ثم ميتوزى ٣ مرات، فالاختلاف فى عدد مرات الانقسام الميتوزى.",
+"id": "2025-second-session-012",
+"question": "ما أعضاء التكاثر المستخدمة فى دورة حياة السراخس ؟ وما الجيل الذى ينتجه كل من هذه الأعضاء ؟ (دور ثانٍ ٢٥)",
+"options": [],
+"answer": "الأنثريديا (المناسل المذكرة)، الأرشيجونيا (المناسل المؤنثة).النبات الجرثومى.",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=32",
+"explanation": null,
 "figure": null,
 "source": {
-"category": "تجريبي مايو (أحياء)",
+"category": "الدور الثاني",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
+"category": "الدور الثاني",
+"year": 2025,
+"label": "دور ثانٍ ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 6,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=6"
+"exam": "دور ثانٍ ٢٠٢٥",
+"position": 12,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 32,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=32"
 },
-"idea_id": "bi-3-3-c"
+"type": "essay",
+"idea_id": "3-3-a"
 },
 {
-"id": "2021-trial-may-biology-015",
-"question": "ادرس الشكل التخطيطى المقابل الذى يوضح محيطات زهرة كاملة النضج مرتبة من الخارج للداخل، ثم استنتج ما السبب الذى يؤكد حدوث التلقيح الذاتى فى هذه الزهرة ؟ (تجريبى / مايو ٢١)",
+"id": "2026-first-session-010",
+"question": "البندول المقابل يمثل دورة حياة البلازموديوم أثناء انتقاله من عائل لآخر، حيث يمثل الجانب الأيمن أحد العوائل والأيسر العائل الآخر.\nخلال أى المراحل التالية تظهر أعراض الرعشة وارتفاع الحرارة على المريض ؟ (دور أول ٢٦)",
 "options": [
 {
 "k": "أ",
-"t": "جذب (ص) للحشرات"
-},
-{
-"k": "ب",
-"t": "نضج كل من (ع) ، (ل) فى نفس الوقت"
-},
-{
-"k": "ج",
-"t": "نضج (ل) قبل نضج (ع)"
-},
-{
-"k": "د",
-"t": "حماية (س) للمكونات الداخلية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=19",
-"explanation": "التلقيح الذاتى يحدث عند نضج عضوى التذكير (ع) والتأنيث (ل) فى نفس الوقت.",
-"figure": "figs/bi/2021-trial-may-biology/q15.png",
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 19,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=19"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2021-trial-may-biology-016",
-"question": "ادرس الرسم البيانى المقابل الذى يوضح إحدى العمليات الحيوية داخل بويضات نبات البسلة (تحتوى الخلايا الجسدية له على ١٤ كروموسوم)، ثم استنتج ما العملية الحيوية التى يعبر عنها (A) ، (B) معًا ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "الإخصاب المزدوج"
-},
-{
-"k": "ب",
-"t": "الاندماج الثلاثى"
-},
-{
-"k": "ج",
-"t": "تكوين الكيس الجنينى"
-},
-{
-"k": "د",
-"t": "تكوين الثمرة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=20",
-"explanation": "(A) : ٧ + ٧ = ١٤ تكوين الزيجوت، و (B) : ٧ + ٧ + ٧ = ٢١ الاندماج الثلاثى، ومعًا يكونان الإخصاب المزدوج.",
-"figure": "figs/bi/2021-trial-may-biology/q16.png",
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=20"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2021-trial-may-biology-017",
-"question": "أى مما يلى يصف ثمرة الباذنجان ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "حقيقية"
-},
-{
-"k": "ب",
-"t": "كاذبة"
-},
-{
-"k": "ج",
-"t": "وحيدة البذور"
-},
-{
-"k": "د",
-"t": "خالية من البذور"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=34",
-"explanation": "ثمرة الباذنجان تتكون من المبيض بعد الإخصاب، فهى ثمرة حقيقية.",
-"figure": null,
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 34,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=34"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2022-first-session-biology-013",
-"question": "ادرس المخطط المقابل الذى يوضح مراحل تكوين الأمشاج المذكرة فى النبات، ما الغرض من العملية (٢) ؟ (دور أول ٢١ ، ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "إنتاج جراثيم صغيرة"
-},
-{
-"k": "ب",
-"t": "إنتاج أنوية حبة اللقاح"
-},
-{
-"k": "ج",
-"t": "تكوين الخلايا الجرثومية الأمية"
-},
-{
-"k": "د",
-"t": "اختزال عدد الصبغيات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=8",
-"explanation": "العملية (٢) انقسام ميتوزى لنواة الجرثومة الصغيرة لتكوين أنوية حبة اللقاح (الأنبوبية والمولدة).",
-"figure": "figs/bi/2022-first-session-biology/q13.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 13,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 8,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=8"
-},
-"idea_id": "bi-3-3-b"
-},
-{
-"id": "2022-first-session-biology-014",
-"question": "أى مما يلى يحدده التركيب رقم (٢) بالشكل المقابل ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "الإخصاب"
-},
-{
-"k": "ب",
-"t": "الثمرة"
-},
-{
-"k": "ج",
-"t": "التلقيح"
-},
-{
-"k": "د",
-"t": "البذرة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=23",
-"explanation": "التركيب (٢) البتلات التى تغلف الطلع والمتاع فى زهرة البسلة فتحدد نوع التلقيح (ذاتى).",
-"figure": "figs/bi/2022-first-session-biology/q14.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=23"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2022-first-session-biology-015",
-"question": "ما التشابه بين ثمرتى الأناناس والتفاح ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "تكوينهما يرتبط بحدوث التلقيح والإخصاب"
-},
-{
-"k": "ب",
-"t": "كلتاهما تحتوى على بذور"
-},
-{
-"k": "ج",
-"t": "تنتجان عن عملية تلقيح دون إخصاب"
-},
-{
-"k": "د",
-"t": "ناتجتان عن نشاط هرمونى"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=41",
-"explanation": "تكوين الثمار يرتبط بالنشاط الهرمونى (الأوكسينات).",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 41,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=41"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2022-first-session-biology-016",
-"question": "ادرس المخطط المقابل الذى يوضح قيام الإنسان بإحدى العمليات على النبات، ما دور المادة (س) فى تكوين (ص) ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "زيادة حجم البذور"
-},
-{
-"k": "ب",
-"t": "زيادة عدد البذور"
-},
-{
-"k": "ج",
-"t": "حث النبات على مقاومة الأمراض"
-},
-{
-"k": "د",
-"t": "تنبيه الأعضاء التناسلية لتكوين الثمار"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=42",
-"explanation": "المادة (س) أوكسينات تنبه المبيض لتكوين الثمار.",
-"figure": "figs/bi/2022-first-session-biology/q16.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 42,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=42"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2022-second-session-biology-014",
-"question": "الشكل المقابل يوضح جزءًا من مبيض ناضج :\n(١) ما الحرف الذى يعبر عن غذاء محتويات الكيس الجنينى ؟ (دور ثانٍ ٢١ ، ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "F"
-},
-{
-"k": "ب",
-"t": "B"
-},
-{
-"k": "ج",
 "t": "D"
 },
 {
-"k": "د",
+"k": "ب",
 "t": "C"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=9",
-"explanation": "النيوسيلة هى النسيج الذى يغذى محتويات الكيس الجنينى.",
-"figure": "figs/bi/2022-second-session-biology/q14.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 9,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=9"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2022-second-session-biology-015",
-"question": "ادرس الشكل المقابل الذى يوضح قطاع فى إحدى كرابل زهرة ما، ما العدد المتوقع للخلايا المساعدة المتكونة فى الشكل ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "٢٠"
-},
-{
-"k": "ب",
-"t": "١٥"
 },
 {
 "k": "ج",
-"t": "٥"
+"t": "B"
 },
 {
 "k": "د",
-"t": "٨"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=11",
-"explanation": "الكربلة بها ٤ بويضات، وفى كل بويضة خليتان مساعدتان، فالعدد = ٤ × ٢ = ٨",
-"figure": "figs/bi/2022-second-session-biology/q15.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=11"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2022-second-session-biology-016",
-"question": "ادرس الشكل المقابل ثم أجب، ما الذى يميز عملية التلقيح كما تظهر بالشكل ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "خلطى للنبات"
-},
-{
-"k": "ب",
-"t": "ذاتى للنبات"
-},
-{
-"k": "ج",
-"t": "ذاتى للنبات وذاتى للزهرة"
-},
-{
-"k": "د",
-"t": "خلطى للنبات وخلطى للزهرة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=24",
-"explanation": "حبوب لقاح الأزهار المذكرة تنتقل إلى الأزهار المؤنثة على نفس النبات، فالتلقيح ذاتى للنبات.",
-"figure": "figs/bi/2022-second-session-biology/q16.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 24,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=24"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2022-second-session-biology-017",
-"question": "ما الدور الذى يقوم به الخيط فى أسدية الأزهار ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "يحدد نوع التلقيح فى الأزهار وحيدة الجنس"
-},
-{
-"k": "ب",
-"t": "يحدد نوع التلقيح فى الأزهار الخنثى"
-},
-{
-"k": "ج",
-"t": "يحمى الكرابل فى الأزهار الخنثى"
-},
-{
-"k": "د",
-"t": "يساهم فى تكوين حبوب اللقاح"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=25",
-"explanation": "طول الخيط يحدد مستوى المتك بالنسبة للميسم فيحدد نوع التلقيح فى الأزهار الخنثى.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=25"
-},
-"idea_id": "bi-3-3-b"
-},
-{
-"id": "2022-second-session-biology-018",
-"question": "ادرس الشكل المقابل ثم أجب، ما الوصف الصحيح لهذه الثمرة ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "تكونت من تشحم المبيض"
-},
-{
-"k": "ب",
-"t": "ناتجة عن حدوث إخصاب"
-},
-{
-"k": "ج",
-"t": "ناتجة عن تحفيز هرمونى"
-},
-{
-"k": "د",
-"t": "تكونت بدون إخصاب"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=43",
-"explanation": "ثمرة الكمثرى بها بذور فهى ناتجة عن حدوث إخصاب، والتخت هو الذى تشحم.",
-"figure": "figs/bi/2022-second-session-biology/q18.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 18,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 43,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=43"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2022-second-session-biology-019",
-"question": "ما النتائج المترتبة على وضع الجزء (س) على الجزء (ص) ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "تصلب أغلفة الزهرة"
-},
-{
-"k": "ب",
-"t": "تشحم خلايا المبيض"
-},
-{
-"k": "ج",
-"t": "تكون ثمرة كاذبة"
-},
-{
-"k": "د",
-"t": "ذبول الزهرة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=44",
-"explanation": "الجزء (س) معجون أوكسين يوضع على الميسم فيتشحم المبيض مكونًا ثمرة.",
-"figure": "figs/bi/2022-second-session-biology/q19.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 19,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 44,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=44"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2023-first-session-biology-016",
-"question": "ما مصدر المواد الغذائية اللازم لتغذية البويضة فى النباتات الزهرية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "النيوسيلة والنقير"
-},
-{
-"k": "ب",
-"t": "الحبل السُرى"
-},
-{
-"k": "ج",
-"t": "الإندوسبرم"
-},
-{
-"k": "د",
-"t": "جدار المبيض والنيوسيلة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=12",
-"explanation": "تتغذى البويضة على المواد الغذائية من جدار المبيض والنيوسيلة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=12"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2023-first-session-biology-017",
-"question": "من الصورة التى أمامك، ما التركيب / التراكيب الناتجة عن الإخصاب المزدوج ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "(٤) فقط"
-},
-{
-"k": "ب",
-"t": "(٣) فقط"
-},
-{
-"k": "ج",
-"t": "(٢) ، (٤)"
-},
-{
-"k": "د",
-"t": "(٣) ، (٤)"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=47",
-"explanation": "التركيب (٤) البذرة تنتج عن الإخصاب المزدوج.",
-"figure": "figs/bi/2023-first-session-biology/q17.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 47,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=47"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2023-first-session-biology-018",
-"question": "لماذا يحتفظ جنين بعض البذور بالإندوسبرم ؟ (دور أول ٢٣ ، استرشادى ٢٥ ، ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "لأن الإندوسبرم مصدر الغذاء الوحيد لإنبات جميع أنواع البذور"
-},
-{
-"k": "ب",
-"t": "لاندماج أغلفة البويضة مع جدار المبيض"
-},
-{
-"k": "ج",
-"t": "لأنه لا يستهلك كل الإندوسبرم أثناء تكوينه"
-},
-{
-"k": "د",
-"t": "لأنه يخزن الغذاء فى الفلقتين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=48",
-"explanation": "الجنين لا يستهلك كل الإندوسبرم أثناء تكوينه فيحتفظ به فى البذور الإندوسبرمية.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 18,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=48"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2023-first-session-biology-019",
-"question": "ما الثمرة التى لا يخزن فيها المبيض غذاءً بخلاف الغذاء المخزن فى البذرة ؟ (دور أول ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "البرتقال"
-},
-{
-"k": "ب",
-"t": "الذرة"
-},
-{
-"k": "ج",
-"t": "الباذنجان"
-},
-{
-"k": "د",
-"t": "الكوسة"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=49",
-"explanation": "فى الذرة يلتحم جدار المبيض مع غلاف البذرة ولا يخزن غذاء خارج البذرة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 19,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 49,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=49"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2023-second-session-biology-015",
-"question": "متى تكون أكياس حبوب اللقاح ممتلئة بالخلايا الجرثومية الأمية ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "أثناء إنتاج حبوب اللقاح"
-},
-{
-"k": "ب",
-"t": "قبل إنتاج حبوب اللقاح"
-},
-{
-"k": "ج",
-"t": "قبل وبعد إنتاج حبوب اللقاح"
-},
-{
-"k": "د",
-"t": "قبل وأثناء إنتاج حبوب اللقاح"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=13",
-"explanation": "تمتلئ أكياس حبوب اللقاح بالخلايا الجرثومية الأمية قبل إنتاج حبوب اللقاح، ثم تنقسم هذه الخلايا لتكوينها.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=13"
-},
-"idea_id": "bi-3-3-b"
-},
-{
-"id": "2023-second-session-biology-016",
-"question": "أمامك شكل تخطيطى يوضح إحدى مراحل التكاثر الجنسى فى النباتات الزهرية، حدد ما نوع الانقسام فى (١) ، (٢) على الترتيب ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "ميتوزى / ميوزى"
-},
-{
-"k": "ب",
-"t": "ميوزى / ميتوزى"
-},
-{
-"k": "ج",
-"t": "ميوزى / ميوزى"
-},
-{
-"k": "د",
-"t": "ميتوزى / ميتوزى"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=14",
-"explanation": "الخلية (ن) الناتجة من الانقسام الميوزى تنقسم نواتها ميتوزيًا (١) ثم ميتوزيًا (٢) لتكوين ٨ أنوية.",
-"figure": "figs/bi/2023-second-session-biology/q16.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=14"
-},
-"idea_id": "bi-3-3-b"
-},
-{
-"id": "2023-second-session-biology-017",
-"question": "ادرس الجدول التالى الذى يوضح التراكيب التى تظهر عند فحص كل من أكياس حبوب اللقاح ومبيض ثلاث أزهار لنباتات مختلفة، ثم استنتج : (دور ثانٍ ٢٣)\nالزهرة (١) : المتك جراثيم صغيرة ، المبيض خلية البيضة.\nالزهرة (٢) : المتك نواة مولدة ونواة أنبوبية ، المبيض خلايا جرثومية أمية.\nالزهرة (٣) : المتك نواة مولدة ونواة أنبوبية ، المبيض خلايا سمتية.\nما سبب حدوث تلقيح ذاتى فى الزهرة (٣) وعدم حدوثه فى الزهرتين (١) ، (٢) ؟",
-"options": [
-{
-"k": "أ",
-"t": "الزهرة لديها غلاف زهرى"
-},
-{
-"k": "ب",
-"t": "غياب وسائل التلقيح الخلطى"
-},
-{
-"k": "ج",
-"t": "وجود المتوك فى مستوى أعلى من المياسم"
-},
-{
-"k": "د",
-"t": "نضج الشقين الجنسيين معًا"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=27",
-"explanation": "الزهرة (٣) نضج فيها المتك (حبوب لقاح ناضجة) والمبيض (بويضة ناضجة) معًا فيحدث التلقيح الذاتى.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=27"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2023-second-session-biology-018",
-"question": "ما ناتج عملية الإخصاب المزدوج فى النباتات الزهرية ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "زيجوت ونواة إندوسبرم"
-},
-{
-"k": "ب",
-"t": "جنين ونسيج إندوسبرمى"
-},
-{
-"k": "ج",
-"t": "زيجوت ونيوسيلة"
-},
-{
-"k": "د",
-"t": "جنين وثمرة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=28",
-"explanation": "الإخصاب المزدوج ينتج عنه الزيجوت (٢ن) والنواة الإندوسبرمية (٣ن).",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 18,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=28"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2023-second-session-biology-019",
-"question": "أى البذور التالية تحصل على الطاقة اللازمة للتكوين الجنينى من الإندوسبرم ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "وحيدة الفلقة فقط"
-},
-{
-"k": "ب",
-"t": "الإندوسبرمية فقط"
-},
-{
-"k": "ج",
-"t": "اللاإندوسبرمية فقط"
-},
-{
-"k": "د",
-"t": "الإندوسبرمية واللاإندوسبرمية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=50",
-"explanation": "جميع البذور تحصل على غذاء التكوين الجنينى من الإندوسبرم.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 19,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 50,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=50"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2023-second-session-biology-020",
-"question": "أى المحيطات / الأوراق الزهرية التالية يمكن أن تتواجد معًا فى نفس الثمرة ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "الكأس والتويج"
-},
-{
-"k": "ب",
-"t": "السبلات والأسدية"
-},
-{
-"k": "ج",
-"t": "الأسدية والبتلات"
-},
-{
-"k": "د",
-"t": "البتلات والتخت"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=51",
-"explanation": "قد تبقى السبلات والأسدية مع الثمرة مثل الرمان.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 20,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 51,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=51"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2023-trial-biology-016",
-"question": "الشكل المقابل يوضح جزءًا من مبيض ناضج :\n(٢) ما الحرف الذى يعبر عن أحد نواتج الانقسام الميوزى ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
 "t": "A"
-},
-{
-"k": "ب",
-"t": "F"
-},
-{
-"k": "ج",
-"t": "C"
-},
-{
-"k": "د",
-"t": "E"
 }
 ],
 "answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=10",
-"explanation": "الكيس الجنينى ينتج من نمو الخلية الباقية من الانقسام الميوزى للخلية الجرثومية الأمية.",
-"figure": "figs/bi/2023-trial-biology/q16.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 10,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=10"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2023-trial-biology-017",
-"question": "ما وجه الاختلاف بين الزهرتين (س) ، (ص) ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "نوع التلقيح"
-},
-{
-"k": "ب",
-"t": "جنس الزهرة"
-},
-{
-"k": "ج",
-"t": "عدد أكياس اللقاح"
-},
-{
-"k": "د",
-"t": "عدد البويضات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=26",
-"explanation": "فى (س) المتوك أعلى من الميسم فالتلقيح ذاتى، وفى (ص) الميسم أعلى من المتوك فالتلقيح خلطى.",
-"figure": "figs/bi/2023-trial-biology/q17.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=26"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2023-trial-biology-018",
-"question": "ادرس الشكل المقابل الذى يبين تكوين إحدى الثمار، فإذا علمت أن (١) ناتجة من (أ)، و (٢) ناتجة من (ب)، أى مما يلى يصف الثمرة الناتجة ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "حقيقية ناتجة عن عدم حدوث إخصاب"
-},
-{
-"k": "ب",
-"t": "كاذبة ناتجة عن حدوث إخصاب"
-},
-{
-"k": "ج",
-"t": "حقيقية ناتجة عن حدوث إخصاب"
-},
-{
-"k": "د",
-"t": "كاذبة ناتجة عن عدم حدوث إخصاب"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=45",
-"explanation": "البذرة (١) ناتجة من البويضة (أ) أى حدث إخصاب، والجزء المتشحم (٢) من التخت (ب) فالثمرة كاذبة.",
-"figure": "figs/bi/2023-trial-biology/q18.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 18,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 45,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=45"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2023-trial-biology-019",
-"question": "من الصورة المقابلة، ما تأثير تثبيط الأوكسينات على هذا النبات خلال هذه المرحلة من نموه ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "تكون ثمار بدون بذور"
-},
-{
-"k": "ب",
-"t": "ذبول الثمار"
-},
-{
-"k": "ج",
-"t": "توقف النمو الخضرى"
-},
-{
-"k": "د",
-"t": "ذبول النبات وموته"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=46",
-"explanation": "تثبيط الأوكسينات فى مرحلة الإثمار يؤدى إلى توقف النمو الخضرى.",
-"figure": "figs/bi/2023-trial-biology/q19.png",
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 19,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 46,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=46"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2024-first-session-biology-016",
-"question": "ما المحيط / المحيطات الزهرية التى تقوم بوظيفة الحماية فى الزهرة ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الكأس فقط"
-},
-{
-"k": "ب",
-"t": "التويج فقط"
-},
-{
-"k": "ج",
-"t": "الكأس والتخت"
-},
-{
-"k": "د",
-"t": "الكأس والتويج"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=2",
-"explanation": "الكأس والتويج (الغلاف الزهرى) يقومان بحماية الأجزاء الداخلية للزهرة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=2"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2024-first-session-biology-017",
-"question": "ما أهمية تحلل ثلاث خلايا من الخلايا الأربع الناتجة من الانقسام الميوزى للخلية الجرثومية الأمية فى مبيض زهرة أثناء نضج البويضة ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "اختزال عدد الصبغيات وتوفير الغذاء للبويضة"
-},
-{
-"k": "ب",
-"t": "تكوين الكيس الجنينى وتكوين الحبل السُرى"
-},
-{
-"k": "ج",
-"t": "اختزال عدد الصبغيات وتكوين النقير"
-},
-{
-"k": "د",
-"t": "توفير الغذاء للبويضة وتكوين أغلفة البويضة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=15",
-"explanation": "تحلل ثلاث خلايا يجعل الخلية الباقية (ن) تتغذى عليها، فيحدث اختزال للعدد الصبغى وتوفير غذاء للبويضة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 15,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=15"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2024-first-session-biology-018",
-"question": "ما الغرض من حدوث التكاثر الجنسى فى النباتات أحادية الفلقة ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "إنتاج البذور"
-},
-{
-"k": "ب",
-"t": "إنتاج الحبوب"
-},
-{
-"k": "ج",
-"t": "إنتاج الثمار"
-},
-{
-"k": "د",
-"t": "إنتاج الأزهار"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=52",
-"explanation": "الغرض من التكاثر الجنسى فى النباتات الزهرية إنتاج البذور التى تنمو إلى نباتات جديدة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 18,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 52,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=52"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2024-first-session-biology-019",
-"question": "ما مصير المبيض فى زهرة القمح بعد إتمام عملية الإخصاب ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "يتحول إلى بذرة وحيدة الفلقة"
-},
-{
-"k": "ب",
-"t": "يتحول إلى بذرة إندوسبرمية"
-},
-{
-"k": "ج",
-"t": "يتحول إلى حبة"
-},
-{
-"k": "د",
-"t": "يتحول إلى ثمرة بدون بذور"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=53",
-"explanation": "مبيض زهرة القمح يتحول إلى حبة يلتحم فيها جدار المبيض مع غلاف البذرة.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 19,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 53,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=53"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2024-first-session-biology-020",
-"question": "ما الثمار التى يُعد المبيض جزءًا من تركيبها ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الثمار ذات المبيض المتشحم فقط"
-},
-{
-"k": "ب",
-"t": "الثمار الكاذبة فقط"
-},
-{
-"k": "ج",
-"t": "ثمار بدون بذور فقط"
-},
-{
-"k": "د",
-"t": "جميع أنواع الثمار"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=54",
-"explanation": "المبيض يدخل فى تركيب جميع أنواع الثمار.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 20,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 54,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=54"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2024-second-session-biology-015",
-"question": "ادرس الشكل الذى أمامك، ثم استنتج كم عدد أنابيب اللقاح والأنوية الذكرية التى شاركت فى إنتاج بذور هذه الثمرة على الترتيب ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "٦ / ١٢"
-},
-{
-"k": "ب",
-"t": "٦ / ٦"
-},
-{
-"k": "ج",
-"t": "١٢ / ١٢"
-},
-{
-"k": "د",
-"t": "١٢ / ٦"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=29",
-"explanation": "الثمرة بها ٦ بذور، وكل بذرة تحتاج أنبوبة لقاح واحدة بها نواتان ذكريتان، فالعدد ٦ / ١٢",
-"figure": "figs/bi/2024-second-session-biology/q15.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 29,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=29"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2024-second-session-biology-016",
-"question": "ادرس المخطط التالى الذى يوضح انقسام خلايا جرثومية أمية والناتج النهائى لهذه الانقسامات، إذا كان (A) ، (B) يُنتجان فى النباتات الزهرية، بينما (C) يُنتج فى نبات غير زهرى، (D) يُنتج فى كائن بدائى، ما الحروف التى تعبر عن إنتاج أفراد جديدة ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "A ، B"
-},
-{
-"k": "ب",
-"t": "B ، C"
-},
-{
-"k": "ج",
-"t": "C ، D"
-},
-{
-"k": "د",
-"t": "A ، C"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=30",
-"explanation": "(C) جراثيم فى نبات غير زهرى و (D) خلايا فى كائن بدائى تنتج أفرادًا جديدة. أما (A) ، (B) فتكون حبوب اللقاح والكيس الجنينى.",
-"figure": "figs/bi/2024-second-session-biology/q16.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 30,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=30"
-},
-"idea_id": "bi-3-3-b"
-},
-{
-"id": "2024-second-session-biology-017",
-"question": "أى مما يلى يُعد من خصائص زهرة البصل ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "عدم التحول إلى ثمرة بعد الإخصاب"
-},
-{
-"k": "ب",
-"t": "زهرة أحادية الجنس"
-},
-{
-"k": "ج",
-"t": "إمكانية التحول إلى بذرة بعد الإخصاب"
-},
-{
-"k": "د",
-"t": "لديها سبلات ملونة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=55",
-"explanation": "زهرة البصل خنثى، والبويضة بها يمكن أن تتحول إلى بذرة بعد الإخصاب.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 17,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 55,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=55"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2025-first-session-010",
-"question": "الشكل المقابل يوضح تركيب الزهرة فى النباتات مغطاة البذور، كم عدد الانقسامات الميوزية التى تؤدى إلى إنتاج الأمشاج الموجودة بالتركيب المشار إليه بالحرف (س) فى الشكل ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "١"
-},
-{
-"k": "ب",
-"t": "٣"
-},
-{
-"k": "ج",
-"t": "٦"
-},
-{
-"k": "د",
-"t": "١٨"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=16",
-"explanation": "المبيض (س) يحتوى على ٦ بويضات، وكل بويضة تنتج من انقسام ميوزى لخلية جرثومية أمية، فعدد الانقسامات ٦",
-"figure": "figs/bi/2025-first-session/q10.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=35",
+"explanation": "الجانب الأيمن (2N) هو البعوضة والأيسر (N) هو الإنسان. فى المرحلة (C) يتكاثر الطفيل لاجنسيًا داخل كرات الدم الحمراء فتتمزق وتظهر أعراض الرعشة وارتفاع الحرارة.",
+"figure": "figs/bi/2026-first-session/q10.png",
 "source": {
 "category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
 "category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
+"year": 2026,
+"label": "دور أول ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور أول ٢٠٢٥",
+"exam": "دور أول ٢٠٢٦",
 "position": 10,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 16,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=16"
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 35,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=35"
 },
-"idea_id": "bi-3-3-c"
+"idea_id": "3-3-a"
 },
 {
-"id": "2025-first-session-011",
-"question": "الشكل المقابل يوضح قطاعًا طوليًا فى كربلة إحدى الأزهار عند إخصاب بويضتين فى الكربلة، فإن عدد الثمار المتكونة يكون .......... (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "١"
-},
-{
-"k": "ب",
-"t": "٢"
-},
-{
-"k": "ج",
-"t": "٥"
-},
-{
-"k": "د",
-"t": "١٠"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=60",
-"explanation": "الكربلة الواحدة تكون ثمرة واحدة مهما كان عدد البويضات المخصبة.",
-"figure": "figs/bi/2025-first-session/q11.png",
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 11,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 60,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=60"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2025-first-session-012",
-"question": "أى العبارات التالية غير صحيحة عن ثمرة الموز ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تلعب الأوكسينات دورًا فى تكوينها"
-},
-{
-"k": "ب",
-"t": "لم تخصب بويضاتها"
-},
-{
-"k": "ج",
-"t": "شارك التلقيح فى تكوينها"
-},
-{
-"k": "د",
-"t": "لم يشارك المبيض فى تكوينها"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=61",
-"explanation": "ثمرة الموز تتكون من المبيض بالإثمار العذرى، فالعبارة (د) غير صحيحة.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 12,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 61,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=61"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2025-first-session-013",
-"question": "أى مما يلى يعد من خصائص بذور الخروع ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "بذور لاإندوسبرمية"
-},
-{
-"k": "ب",
-"t": "بذور إندوسبرمية"
-},
-{
-"k": "ج",
-"t": "بذور وحيدة الفلقة"
-},
-{
-"k": "د",
-"t": "تعتبر من الحبوب"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=62",
-"explanation": "بذور الخروع إندوسبرمية.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 13,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 62,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=62"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2025-sample-exams-031",
-"question": "كم عدد المحيطات الزهرية فى زهرة مذكرة يتكون فيها التويج من ٤ صفوف من البتلات ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "محيطان"
-},
-{
-"k": "ب",
-"t": "٣ محيطات"
-},
-{
-"k": "ج",
-"t": "٤ محيطات"
-},
-{
-"k": "د",
-"t": "٦ محيطات"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=3",
-"explanation": "الزهرة المذكرة بها الكأس والتويج والطلع فقط (صفوف البتلات تكون محيطًا واحدًا)، فعددها ٣ محيطات.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 3,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=3"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2025-sample-exams-032",
-"question": "يسمى طرف عنق الزهرة المنتفخ والذى يحمل جميع أجزاء الزهرة بـ .......... (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "القناية"
-},
-{
-"k": "ب",
-"t": "التخت"
-},
-{
-"k": "ج",
-"t": "الكأس"
-},
-{
-"k": "د",
-"t": "التويج"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=4",
-"explanation": "التخت هو طرف عنق الزهرة المنتفخ الذى يحمل أجزاء الزهرة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 4,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=4"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2025-sample-exams-033",
-"question": "أى المحيطات الزهرية التالية لزهرة التيوليب تجذب الحشرات لتلقيح الزهرة ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الكأس فقط"
-},
-{
-"k": "ب",
-"t": "التويج فقط"
-},
-{
-"k": "ج",
-"t": "كل من الكأس والتويج"
-},
-{
-"k": "د",
-"t": "كل من التويج والطلع"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=5",
-"explanation": "فى زهرة التيوليب الكأس والتويج كلاهما ملون ويجذب الحشرات.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 5,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=5"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2025-sample-exams-034",
-"question": "الشكل المقابل يوضح جزءًا من مبيض ناضج :\n(٢) ما الحرف الذى يعبر عن أحد نواتج الانقسام الميوزى ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "A"
-},
-{
-"k": "ب",
-"t": "F"
-},
-{
-"k": "ج",
-"t": "C"
-},
-{
-"k": "د",
-"t": "E"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=10",
-"explanation": "الكيس الجنينى ينتج من نمو الخلية الباقية من الانقسام الميوزى للخلية الجرثومية الأمية.",
-"figure": "figs/bi/2025-sample-exams/q34.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 10,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=10"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2025-sample-exams-035",
-"question": "ما مصدر المواد الغذائية اللازم لتغذية البويضة فى النباتات الزهرية ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "النيوسيلة والنقير"
-},
-{
-"k": "ب",
-"t": "الحبل السُرى"
-},
-{
-"k": "ج",
-"t": "الإندوسبرم"
-},
-{
-"k": "د",
-"t": "جدار المبيض والنيوسيلة"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=12",
-"explanation": "تتغذى البويضة على المواد الغذائية من جدار المبيض والنيوسيلة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=12"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2025-sample-exams-036",
-"question": "ما وجه الاختلاف بين الزهرتين (س) ، (ص) ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "نوع التلقيح"
-},
-{
-"k": "ب",
-"t": "جنس الزهرة"
-},
-{
-"k": "ج",
-"t": "عدد أكياس اللقاح"
-},
-{
-"k": "د",
-"t": "عدد البويضات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=26",
-"explanation": "فى (س) المتوك أعلى من الميسم فالتلقيح ذاتى، وفى (ص) الميسم أعلى من المتوك فالتلقيح خلطى.",
-"figure": "figs/bi/2025-sample-exams/q36.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=26"
-},
-"idea_id": "bi-3-3-d"
-},
-{
-"id": "2025-sample-exams-037",
-"question": "ادرس الشكل المقابل الذى يبين تكوين إحدى الثمار، فإذا علمت أن (١) ناتجة من (أ)، و (٢) ناتجة من (ب)، أى مما يلى يصف الثمرة الناتجة ؟ (تجريبى ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "حقيقية ناتجة عن عدم حدوث إخصاب"
-},
-{
-"k": "ب",
-"t": "كاذبة ناتجة عن حدوث إخصاب"
-},
-{
-"k": "ج",
-"t": "حقيقية ناتجة عن حدوث إخصاب"
-},
-{
-"k": "د",
-"t": "كاذبة ناتجة عن عدم حدوث إخصاب"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=45",
-"explanation": "البذرة (١) ناتجة من البويضة (أ) أى حدث إخصاب، والجزء المتشحم (٢) من التخت (ب) فالثمرة كاذبة.",
-"figure": "figs/bi/2025-sample-exams/q37.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 37,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 45,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=45"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2025-sample-exams-038",
-"question": "لماذا يحتفظ جنين بعض البذور بالإندوسبرم ؟ (دور أول ٢٣ ، استرشادى ٢٥ ، ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "لأن الإندوسبرم مصدر الغذاء الوحيد لإنبات جميع أنواع البذور"
-},
-{
-"k": "ب",
-"t": "لاندماج أغلفة البويضة مع جدار المبيض"
-},
-{
-"k": "ج",
-"t": "لأنه لا يستهلك كل الإندوسبرم أثناء تكوينه"
-},
-{
-"k": "د",
-"t": "لأنه يخزن الغذاء فى الفلقتين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=48",
-"explanation": "الجنين لا يستهلك كل الإندوسبرم أثناء تكوينه فيحتفظ به فى البذور الإندوسبرمية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 38,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=48"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2025-sample-exams-039",
-"question": "الصفة التى تميز ثمرة التفاح هى .......... (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تتكون من أحد أجزاء الزهرة عدا المبيض"
-},
-{
-"k": "ب",
-"t": "تنتج من تلقيح دون حدوث إخصاب"
-},
-{
-"k": "ج",
-"t": "تنتج من التحام الأغلفة البيضية مع جدار المبيض"
-},
-{
-"k": "د",
-"t": "تتكون من مبيض ازداد فى الحجم وقام بتخزين غذاء"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=56",
-"explanation": "التفاح ثمرة كاذبة تتكون من التخت المتشحم وليس من المبيض.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 39,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 56,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=56"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2025-sample-exams-040",
-"question": "أى أجزاء نبات القمح التالية تحتوى أنويتها على كم أكبر من DNA ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الساق"
-},
-{
-"k": "ب",
-"t": "الجذر"
-},
-{
-"k": "ج",
-"t": "الحبة"
-},
-{
-"k": "د",
-"t": "الورقة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=57",
-"explanation": "حبة القمح بها الإندوسبرم الثلاثى (٣ن)، فأنويتها بها كم أكبر من DNA",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 40,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 57,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=57"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2025-sample-exams-041",
-"question": "بعد الإخصاب المزدوج تتحول البويضة المخصبة إلى بذرة، أى البذور التالية بعد نضجها تكون جميع خلاياها ثنائية المجموعة الصبغية ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الفول"
-},
-{
-"k": "ب",
-"t": "القمح"
-},
-{
-"k": "ج",
-"t": "الخروع"
-},
-{
-"k": "د",
-"t": "الذرة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=58",
-"explanation": "الفول بذرة لا إندوسبرمية، فجميع خلاياها (الجنين) ثنائية المجموعة الصبغية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 41,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 58,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=58"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2025-sample-exams-042",
-"question": "أى أنواع البذور يحتوى على الغذاء اللازم لنمو الجنين عند الإنبات ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "البذور الإندوسبرمية"
-},
-{
-"k": "ب",
-"t": "البذور وحيدة الفلقة"
-},
-{
-"k": "ج",
-"t": "البذور اللاإندوسبرمية والحبوب"
-},
-{
-"k": "د",
-"t": "البذور الإندوسبرمية واللاإندوسبرمية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=59",
-"explanation": "الغذاء اللازم للإنبات يوجد فى الإندوسبرم أو الفلقات، أى فى البذور الإندوسبرمية واللاإندوسبرمية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 42,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 59,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=59"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2025-second-session-013",
-"question": "كم عدد الانتفاخات (الخلايا الجرثومية الأمية) المتصلة بجدار مبيض الزهرة فى بداية تكوين البويضات ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "واحدة"
-},
-{
-"k": "ب",
-"t": "أربعة"
-},
-{
-"k": "ج",
-"t": "واحدة أو اثنتان"
-},
-{
-"k": "د",
-"t": "واحدة أو العديد"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=17",
-"explanation": "قد يتصل بجدار المبيض انتفاخ واحد أو أكثر حسب عدد البويضات.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 13,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=17"
-},
-"idea_id": "bi-3-3-c"
-},
-{
-"id": "2025-second-session-014",
-"question": "ما ناتج عملية الاندماج الثلاثى فى إخصاب نبات البسلة ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الزيجوت"
-},
-{
-"k": "ب",
-"t": "الزيجوت ونواة الإندوسبرم"
-},
-{
-"k": "ج",
-"t": "النواة الإندوسبرمية"
-},
-{
-"k": "د",
-"t": "النسيج اللازم لإنبات البذور"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=31",
-"explanation": "الاندماج الثلاثى ينتج النواة الإندوسبرمية (٣ن).",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 31,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=31"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2025-second-session-015",
-"question": "ما المحيطات الزهرية التى لا تذبل وتبقى كجزء من ثمرة الرمان ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "جميع المحيطات عدا التويج"
-},
-{
-"k": "ب",
-"t": "الكأس والطلع"
-},
-{
-"k": "ج",
-"t": "المتاع والتويج"
-},
-{
-"k": "د",
-"t": "الكأس والتويج"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=63",
-"explanation": "فى الرمان يبقى الكأس والطلع مع الثمرة.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 63,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=63"
-},
-"idea_id": "bi-3-3-a"
-},
-{
-"id": "2025-second-session-016",
-"question": "جميع البذور الآتية تحتوى على نسيج غذائى مع انتهاء عملية نضجها ماعدا بذور .......... (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الفول"
-},
-{
-"k": "ب",
-"t": "القمح"
-},
-{
-"k": "ج",
-"t": "الخروع"
-},
-{
-"k": "د",
-"t": "الذرة"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=64",
-"explanation": "بذور الفول لا إندوسبرمية.",
-"figure": null,
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 64,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=64"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2026-first-session-011",
-"question": "عند انتقال حبوب اللقاح من متك زهرة لنبات خوخ (A) إلى ميسم زهرة لنبات خوخ (B)، وحدوث الإخصاب المزدوج فمن الممكن إنتاج نباتات : (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "تتشابه چينيًا مع (B) فقط"
-},
-{
-"k": "ب",
-"t": "تحمل بعض چينات (A) وجميع چينات (B)"
-},
-{
-"k": "ج",
-"t": "تتشابه چينيًا مع (A) فقط"
-},
-{
-"k": "د",
-"t": "تحمل چينات (A) و (B) معًا"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=68",
-"explanation": "الجنين ينتج من إخصاب بويضة النبات (B) بنواة ذكرية من حبة لقاح النبات (A)، فيحمل چينات النباتين.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 11,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 68,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=68"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2026-first-session-012",
-"question": "عدد الثمار التى تكونها زهرة يتكون متاعها من عشرة كرابل ملتحمة يساوى : (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "عشر ثمار"
-},
-{
-"k": "ب",
-"t": "عدد البويضات"
-},
-{
-"k": "ج",
-"t": "ثمرة واحدة"
-},
-{
-"k": "د",
-"t": "خمس ثمار"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=69",
-"explanation": "الكرابل الملتحمة تكوّن مبيضًا مركبًا واحدًا، يتحول إلى ثمرة واحدة.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 12,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 69,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=69"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2026-first-session-013",
-"question": "كل مما يلى يعد من أسباب تكوين ثمار وبذور البلح ماعدا : (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "إنبات حبوب اللقاح على الميسم"
-},
-{
-"k": "ب",
-"t": "تشحم التخت والمبيض"
-},
-{
-"k": "ج",
-"t": "حدوث الإخصاب المزدوج"
-},
-{
-"k": "د",
-"t": "حدوث الاندماج الثلاثى"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=70",
-"explanation": "البلح ثمرة حقيقية تتكون من المبيض فقط، ولا يشارك التخت فى تكوينها.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 13,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 70,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=70"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2026-sample-exams-030",
-"question": "تحتوى حبة اللقاح الناضجة على .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "نواة واحدة"
-},
-{
-"k": "ب",
-"t": "نواتين"
-},
-{
-"k": "ج",
-"t": "ثلاث أنوية"
-},
-{
-"k": "د",
-"t": "أربع أنوية"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=18",
-"explanation": "حبة اللقاح الناضجة بها نواتان : النواة الأنبوبية والنواة المولدة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 30,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 18,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=18"
-},
-"idea_id": "bi-3-3-b"
-},
-{
-"id": "2026-sample-exams-031",
-"question": "تلعب أنبوبة اللقاح فى النباتات الزهرية دورًا رئيسيًا فى .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "نقل الأنوية الذكرية إلى البويضة"
-},
-{
-"k": "ب",
-"t": "تحفيز المبيض لتكوين البذور"
-},
-{
-"k": "ج",
-"t": "نقل النواة الأنبوبية والنواة المولدة إلى الكيس الجنينى"
-},
-{
-"k": "د",
-"t": "توصيل حبة اللقاح إلى البويضة لإتمام عملية الإخصاب"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=32",
-"explanation": "أنبوبة اللقاح تنقل الأنوية الذكرية إلى البويضة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 31,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 32,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=32"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2026-sample-exams-032",
-"question": "كم عدد الأنوية الموجودة فى أنبوبة اللقاح أثناء مرورها خلال جدار المبيض ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "١"
-},
-{
-"k": "ب",
-"t": "٢"
-},
-{
-"k": "ج",
-"t": "٣"
-},
-{
-"k": "د",
-"t": "٤"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=33",
-"explanation": "أنبوبة اللقاح بها النواة الأنبوبية والنواتان الذكريتان، فعدد الأنوية ٣",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 32,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 33,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=33"
-},
-"idea_id": "bi-3-3-e"
-},
-{
-"id": "2026-sample-exams-033",
-"question": "لماذا يحتفظ جنين بعض البذور بالإندوسبرم ؟ (دور أول ٢٣ ، استرشادى ٢٥ ، ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "لأن الإندوسبرم مصدر الغذاء الوحيد لإنبات جميع أنواع البذور"
-},
-{
-"k": "ب",
-"t": "لاندماج أغلفة البويضة مع جدار المبيض"
-},
-{
-"k": "ج",
-"t": "لأنه لا يستهلك كل الإندوسبرم أثناء تكوينه"
-},
-{
-"k": "د",
-"t": "لأنه يخزن الغذاء فى الفلقتين"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=48",
-"explanation": "الجنين لا يستهلك كل الإندوسبرم أثناء تكوينه فيحتفظ به فى البذور الإندوسبرمية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 33,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 48,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=48"
-},
-"idea_id": "bi-3-3-f"
-},
-{
-"id": "2026-sample-exams-034",
-"question": "الجزء الذى يتحول إلى غلاف الثمرة فى البلح هو .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "جدار المبيض"
-},
-{
-"k": "ب",
-"t": "أغلفة البويضة"
-},
-{
-"k": "ج",
-"t": "جدار المبيض وأغلفة البويضة"
-},
-{
-"k": "د",
-"t": "غلاف البويضة الخارجى وجدار المبيض"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=65",
-"explanation": "جدار المبيض يتحول إلى غلاف الثمرة.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 34,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 65,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=65"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2026-sample-exams-035",
-"question": "كم عدد الثمار التى تكونها زهرة يتكون متاعها من ١٠ كرابل منفصلة ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "ثمرة واحدة"
-},
-{
-"k": "ب",
-"t": "٥ ثمار"
-},
-{
-"k": "ج",
-"t": "١٠ ثمار"
-},
-{
-"k": "د",
-"t": "عدد يساوى عدد البويضات داخل الكرابل"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=66",
-"explanation": "كل كربلة منفصلة تكون ثمرة، فعدد الثمار ١٠",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 35,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 66,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=66"
-},
-"idea_id": "bi-3-3-g"
-},
-{
-"id": "2026-sample-exams-036",
-"question": "تمر حبة اللقاح بانقسام ميتوزى مرتين فى مكانين مختلفين، حدد هذين المكانين، وأهمية هذا الانقسام فى كل منهما. (استرشادى ٢٦)",
+"id": "2026-sample-exams-029",
+"question": "من خلال دراستك لدورة حياة نبات الفوجير، ما نوع الانقسام الذى يحدث فى كل من الخلايا الموجودة فى بثرات الأوراق والخلايا الموجودة فى الطور المشيجى ؟ وما الغرض منه فى كل حالة ؟ (استرشادى ٢٦)",
 "options": [],
-"answer": "داخل كيس حبوب اللقاح : تنقسم نواة الجرثومة الصغيرة ميتوزيًا لتكوين النواة الأنبوبية والنواة المولدة.داخل أنبوبة اللقاح : تنقسم النواة المولدة ميتوزيًا لتكوين نواتين ذكريتين تقومان بالإخصاب المزدوج.",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=67",
+"answer": "الخلايا فى البثرات (داخل الحوافظ الجرثومية) : تنقسم ميوزيًا لتكوين الجراثيم (ن).الخلايا فى الطور المشيجى : تنقسم ميتوزيًا لتكوين الأمشاج (السابحات المهدبة والبويضات).",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=34",
 "explanation": null,
 "figure": null,
 "source": {
@@ -3726,13 +670,13 @@
 "diff_reason": null,
 "archive": {
 "exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 36,
-"lesson": "biology_3rd_sec_ar_reproduction_flowering_plants_past",
-"q": 67,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_flowering_plants_past&q=67"
+"position": 29,
+"lesson": "biology_3rd_sec_ar_reproduction_methods_cont_past",
+"q": 34,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_reproduction_methods_cont_past&q=34"
 },
 "type": "essay",
-"idea_id": "bi-3-3-b"
+"idea_id": "3-3-a"
 }
 ]
 }

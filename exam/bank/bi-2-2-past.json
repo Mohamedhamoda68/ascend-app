@@ -1,36 +1,36 @@
 {
 "lesson": "2-2",
-"title": "الغدد في الإنسان",
+"title": "أنواع الغدد والغدة النخامية",
 "chapter": 2,
 "section": "past",
 "subject": "bio",
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past",
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past",
 "questions": [
 {
-"id": "2021-first-session-biology-010",
-"question": "المخطط المقابل يمثل تأثير ثلاثة هرمونات (س) ، (ص) ، (ع) على أجزاء مختلفة فى جسم الإنسان، ادرسه ثم أجب :\n(١) ما الغدد التى تفرز الهرمونين (ص) ، (ع) على الترتيب ؟ (دور أول ٢١)",
+"id": "2021-first-session-biology-007",
+"question": "الجدول المقابل يبين نتيجة تحليل تم إجراؤه لأحد الأشخاص، ما الذى يمكن استنتاجه من خلال دراسة نتيجة التحليل ؟ (دور أول ٢١)\nTSH : نتيجة التحليل ١٠,٥ ، النسبة الطبيعية من ٠,١ إلى ٠,٥\nثيروكسين : نتيجة التحليل ٥٠٠ ، النسبة الطبيعية من ٥٠ إلى ١٠٠",
 "options": [
 {
 "k": "أ",
-"t": "الدرقية / البنكرياس"
+"t": "خلل فى الغدة الدرقية"
 },
 {
 "k": "ب",
-"t": "الدرقية / جارات الدرقية"
+"t": "زيادة نسبة اليود فى الغذاء"
 },
 {
 "k": "ج",
-"t": "البنكرياس / الدرقية"
+"t": "خلل فى إفراز الجزء الغدى من الغدة النخامية"
 },
 {
 "k": "د",
-"t": "جارات الدرقية / البنكرياس"
+"t": "الغدة النخامية تعمل بشكل طبيعى"
 }
 ],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=11",
-"explanation": "(ص) يؤثر على حرارة الجسم ووزنه وضربات القلب : الثيروكسين من الدرقية. (ع) يؤثر على وظائف الكبد وإنتاج ATP : الأنسولين من البنكرياس.",
-"figure": "figs/bi/2021-first-session-biology/q10.png",
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=24",
+"explanation": "زيادة TSH مع زيادة الثيروكسين معًا تعنى أن الخلل فى الجزء الغدى للنخامية الذى يفرز TSH بزيادة.",
+"figure": null,
 "source": {
 "category": "الدور الأول (أحياء)",
 "group": "أسئلة السنين السابقة",
@@ -47,38 +47,38 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور أول (أحياء) ٢٠٢١",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 11,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=11"
+"position": 7,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 24,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=24"
 },
-"idea_id": "bi-2-2-c"
+"idea_id": "2-2-a"
 },
 {
-"id": "2021-second-session-biology-009",
-"question": "المخطط المقابل يمثل تأثير ثلاثة هرمونات (س) ، (ص) ، (ع) على أجزاء مختلفة فى جسم الإنسان، ادرسه ثم أجب :\n(٢) ما الغدد التى تفرز الهرمونين (س) ، (ص) على الترتيب ؟ (دور ثانٍ ٢١)",
+"id": "2021-second-session-biology-007",
+"question": "الرسم البيانى المقابل يوضح معدل النمو الطبيعى فى الأطفال فى المنطقة بين (X) ، (Y) وتمثل الرموز (س) ، (ص) ، (ع) ، (ل) أربعة أطفال، أى منهم يعانى من نقص إفراز هرمون النمو ؟ (دور ثانٍ ٢١)",
 "options": [
 {
 "k": "أ",
-"t": "الدرقية / البنكرياس"
+"t": "س"
 },
 {
 "k": "ب",
-"t": "البنكرياس / الكظرية"
+"t": "ص"
 },
 {
 "k": "ج",
-"t": "الدرقية / الكظرية"
+"t": "ع"
 },
 {
 "k": "د",
-"t": "الكظرية / الدرقية"
+"t": "ل"
 }
 ],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=12",
-"explanation": "(س) يؤثر فى معدل التنفس وضربات القلب : الأدرينالين من الكظرية، و (ص) الثيروكسين من الدرقية.",
-"figure": "figs/bi/2021-second-session-biology/q09.png",
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=13",
+"explanation": "الطفل (س) كتلته أقل من المعدل الطبيعى (أسفل الخط Y)، فيعانى من نقص هرمون النمو.",
+"figure": "figs/bi/2021-second-session-biology/q07.png",
 "source": {
 "category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
@@ -95,108 +95,444 @@
 "diff_reason": null,
 "archive": {
 "exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 12,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=12"
+"position": 7,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 13,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=13"
 },
-"idea_id": "bi-2-2-d"
+"idea_id": "2-2-a"
 },
 {
-"id": "2021-second-session-biology-010",
-"question": "عند تناول أحد الأشخاص وجبة غنية بالمواد النشوية حدثت العمليات الموضحة بالجدول المقابل، إذا علمت أن كل عملية من العمليات الأربعة تحدث تحت تأثير هرمونات معينة، أى الهرمونات التالية لا تُفرز بصورة طبيعية ؟ (دور ثانٍ ٢١)",
+"id": "2022-first-session-biology-004",
+"question": "أى مما يلى لا يعتبر من خصائص هرمون ADH ؟ (دور أول ٢٢)",
 "options": [
 {
 "k": "أ",
-"t": "السكرتين والأنسولين"
+"t": "ينتقل عبر تيار الدم"
 },
 {
 "k": "ب",
-"t": "الأنسولين والأدرينالين"
+"t": "يحافظ على الاتزان الداخلى للجسم"
 },
 {
 "k": "ج",
-"t": "السكرتين والثيروكسين"
+"t": "يُفرز بكميات قليلة"
 },
 {
 "k": "د",
-"t": "الثيروكسين والأدرينالين"
+"t": "يُنتج بواسطة غدة صماء"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=14",
+"explanation": "هرمون ADH تنتجه خلايا عصبية فى منطقة تحت المهاد ويخزن فى الفص الخلفى للنخامية، فلا تنتجه غدة صماء.",
+"figure": null,
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2022,
+"label": "دور أول (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٢",
+"position": 4,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 14,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=14"
+},
+"idea_id": "2-2-b"
+},
+{
+"id": "2022-second-session-biology-005",
+"question": "ادرس الشكل التخطيطى المقابل الذى يوضح نشاط إحدى الغدد الصماء، ثم استنتج ما الذى يميز الخلايا (س) ؟ (دور ثانٍ ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "خلايا عصبية منتجة للهرمون"
+},
+{
+"k": "ب",
+"t": "خلايا غدية تفرز فى الدم مباشرةً"
+},
+{
+"k": "ج",
+"t": "خلايا غدية تفرز فى قنوات خاصة"
+},
+{
+"k": "د",
+"t": "خلايا عصبية مخزنة"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=15",
+"explanation": "الخلايا (س) خلايا عصبية فى منطقة تحت المهاد تنتج هرمونى ADH والأوكسيتوسين.",
+"figure": "figs/bi/2022-second-session-biology/q05.png",
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 5,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 15,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=15"
+},
+"idea_id": "2-2-b"
+},
+{
+"id": "2022-second-session-biology-006",
+"question": "أى الهرمونات التالية إذا عادت نسبته إلى المستوى الطبيعى بعد زيادة إفرازه لن يعود الشخص لحالته قبل الزيادة ؟ (دور ثانٍ ٢٢)",
+"options": [
+{
+"k": "أ",
+"t": "النمو"
+},
+{
+"k": "ب",
+"t": "الجاسترين"
+},
+{
+"k": "ج",
+"t": "الأنسولين"
+},
+{
+"k": "د",
+"t": "الجلوكاجون"
+}
+],
+"answer": "أ",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=16",
+"explanation": "زيادة هرمون النمو فى الصغر تسبب العملقة، وهى حالة لا يعود منها الشخص لطوله الطبيعى.",
+"figure": null,
+"source": {
+"category": "الدور الثاني (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الثاني (أحياء)",
+"year": 2022,
+"label": "دور ثانٍ (أحياء) ٢٠٢٢",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
+"position": 6,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 16,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=16"
+},
+"idea_id": "2-2-a"
+},
+{
+"id": "2023-first-session-biology-007",
+"question": "ادرس الشكل المقابل، ثم حدد ما التركيب المسئول عن تخزين هرمونات الجزء العصبى للغدة النخامية ؟ (دور أول ٢٣)",
+"options": [
+{
+"k": "أ",
+"t": "شعيرة دموية فى الفص الخلفى للغدة النخامية"
+},
+{
+"k": "ب",
+"t": "خلايا غدية فى الفص الخلفى للغدة النخامية"
+},
+{
+"k": "ج",
+"t": "النهاية العصبية للخلية العصبية الموجودة فى منطقة تحت المهاد"
+},
+{
+"k": "د",
+"t": "النهاية العصبية لخلية عصبية موجودة فى الفص الخلفى للغدة النخامية"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=17",
+"explanation": "هرمونات الجزء العصبى تنتجها خلايا تحت المهاد وتخزن فى نهاياتها العصبية الموجودة فى الفص الخلفى للغدة النخامية.",
+"figure": "figs/bi/2023-first-session-biology/q07.png",
+"source": {
+"category": "الدور الأول (أحياء)",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "الدور الأول (أحياء)",
+"year": 2023,
+"label": "دور أول (أحياء) ٢٠٢٣",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "دور أول (أحياء) ٢٠٢٣",
+"position": 7,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 17,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=17"
+},
+"idea_id": "2-2-b"
+},
+{
+"id": "2024-second-session-biology-006",
+"question": "ما العامل الذى يؤدى إلى إفراز هرمون ADH ؟ (دور ثانٍ ٢٤)",
+"options": [
+{
+"k": "أ",
+"t": "نقص الضغط الأسموزى للدم"
+},
+{
+"k": "ب",
+"t": "زيادة الضغط الأسموزى للبول"
+},
+{
+"k": "ج",
+"t": "زيادة الضغط الأسموزى للدم"
+},
+{
+"k": "د",
+"t": "نقص معدل إخراج البول"
 }
 ],
 "answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=29",
-"explanation": "إفراز إنزيمات البنكرياس منخفض (السكرتين)، وامتصاص الجلوكوز منخفض (الثيروكسين)، والباقى طبيعى.",
-"figure": "figs/bi/2021-second-session-biology/q10.png",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=18",
+"explanation": "زيادة الضغط الأسموزى للدم (قلة الماء) تحفز إفراز ADH لإعادة امتصاص الماء.",
+"figure": null,
 "source": {
 "category": "الدور الثاني (أحياء)",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
 "category": "الدور الثاني (أحياء)",
-"year": 2021,
-"label": "دور ثانٍ (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/second-session-biology/"
+"year": 2024,
+"label": "دور ثانٍ (أحياء) ٢٠٢٤",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢١",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 29,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=29"
+"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
+"position": 6,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 18,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=18"
 },
-"idea_id": "bi-2-2-e"
+"idea_id": "2-2-b"
 },
 {
-"id": "2021-trial-june-biology-008",
-"question": "ادرس الجدول المقابل الذى يوضح نتيجة تحليل لقياس تركيز هرمون ACTH وهرمون الألدوستيرون بالدم، ما الذى يمكن استنتاجه ؟ (تجريبى / يونيو ٢١)\nACTH : تركيز الهرمون بالدم ١٠,٥ ، المستوى الطبيعى من ٠,٥ إلى ٢,٥\nالألدوستيرون : تركيز الهرمون بالدم ٢٥ ، المستوى الطبيعى من ٥ إلى ١٠",
+"id": "2025-first-session-004",
+"question": "ما وجه الشبه بين الأسيتيل كولين وهرمون الأوكسيتوسين ؟ (دور أول ٢٥)",
 "options": [
 {
 "k": "أ",
-"t": "خلل فى قشرة الغدة الكظرية فقط"
+"t": "نوع الخلايا العصبية التى تكونهما"
 },
 {
 "k": "ب",
-"t": "الغدة النخامية تعمل بشكل طبيعى مع تورم قشرة الغدة الكظرية"
+"t": "الانتقال عبر تيار الدم"
 },
 {
 "k": "ج",
-"t": "كلتا الغدتان تعملان بشكل طبيعى"
+"t": "التأثير على نفس نوع النسيج"
 },
 {
 "k": "د",
-"t": "استجابة قشرة الغدة الكظرية لنشاط الغدة النخامية الزائدة"
+"t": "التأثير على ضغط الدم"
 }
 ],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=1",
-"explanation": "ACTH مرتفع والألدوستيرون مرتفع، فقشرة الكظرية تستجيب لزيادة نشاط الغدة النخامية.",
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=20",
+"explanation": "الأسيتيل كولين يؤثر على العضلات (انقباضها)، والأوكسيتوسين يؤثر على عضلات الرحم، فكلاهما يؤثر على النسيج العضلى.",
 "figure": null,
 "source": {
-"category": "تجريبي يونيو (أحياء)",
+"category": "الدور الأول",
 "group": "أسئلة السنين السابقة",
 "parts": [
 {
-"category": "تجريبي يونيو (أحياء)",
-"year": 2021,
-"label": "تجريبي يونيو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-june-biology/"
+"category": "الدور الأول",
+"year": 2025,
+"label": "دور أول ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
 }
 ]
 },
 "diff": null,
 "diff_reason": null,
 "archive": {
-"exam": "تجريبي يونيو (أحياء) ٢٠٢١",
-"position": 8,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 1,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=1"
+"exam": "دور أول ٢٠٢٥",
+"position": 4,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 20,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=20"
 },
-"idea_id": "bi-2-2-d"
+"idea_id": "2-2-b"
+},
+{
+"id": "2025-sample-exams-008",
+"question": "الغدة التى تحفز الغدد الثديية على إنتاج الحليب بعد الولادة هى .......... (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "المبيض"
+},
+{
+"k": "ب",
+"t": "الغدة الدرقية"
+},
+{
+"k": "ج",
+"t": "الغدة الكظرية"
+},
+{
+"k": "د",
+"t": "الغدة النخامية"
+}
+],
+"answer": "د",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=19",
+"explanation": "الغدة النخامية تفرز البرولاكتين الذى يحفز الغدد الثديية على إنتاج الحليب.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 8,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 19,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=19"
+},
+"idea_id": "2-2-a"
+},
+{
+"id": "2025-sample-exams-009",
+"question": "أى مما يلى يؤثر على قدرة خلايا العظام على الانقسام وكذلك على تحملها أوزان ثقيلة ؟ (استرشادى ٢٥)",
+"options": [
+{
+"k": "أ",
+"t": "الفص الخلفى للغدة النخامية والغدد جارات الدرقية"
+},
+{
+"k": "ب",
+"t": "الفص الأمامى للغدة النخامية وقشرة الغدة الكظرية"
+},
+{
+"k": "ج",
+"t": "الفص الأمامى للغدة النخامية والغدة الدرقية"
+},
+{
+"k": "د",
+"t": "الفص الخلفى للغدة النخامية والغدة الدرقية"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=31",
+"explanation": "هرمون النمو من الفص الأمامى للنخامية يحفز انقسام خلايا العظام، والكالسيتونين من الغدة الدرقية يزيد ترسيب الكالسيوم فيقوى العظام.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2025,
+"label": "النماذج الاسترشادية ٢٠٢٥",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٥",
+"position": 9,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 31,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=31"
+},
+"idea_id": "2-2-a"
+},
+{
+"id": "2026-sample-exams-018",
+"question": "مستقبل الهرمون ADH يوجد فى .......... (استرشادى ٢٦)",
+"options": [
+{
+"k": "أ",
+"t": "الكليتين فقط"
+},
+{
+"k": "ب",
+"t": "جدران الشرايين فقط"
+},
+{
+"k": "ج",
+"t": "الكليتين وجدران الشرايين"
+},
+{
+"k": "د",
+"t": "جميع العضلات الملساء والكليتين"
+}
+],
+"answer": "ج",
+"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=21",
+"explanation": "ADH يؤثر على أنيبيبات الكليتين لإعادة امتصاص الماء، وعلى جدران الشرايين فيرفع ضغط الدم.",
+"figure": null,
+"source": {
+"category": "النماذج الاسترشادية",
+"group": "أسئلة السنين السابقة",
+"parts": [
+{
+"category": "النماذج الاسترشادية",
+"year": 2026,
+"label": "النماذج الاسترشادية ٢٠٢٦",
+"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
+}
+]
+},
+"diff": null,
+"diff_reason": null,
+"archive": {
+"exam": "النماذج الاسترشادية ٢٠٢٦",
+"position": 18,
+"lesson": "biology_3rd_sec_ar_hormonal_coordination_past",
+"q": 21,
+"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_hormonal_coordination_past&q=21"
+},
+"idea_id": "2-2-b"
 },
 {
 "id": "2021-trial-june-biology-009",
@@ -244,103 +580,7 @@
 "q": 10,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=10"
 },
-"idea_id": "bi-2-2-a"
-},
-{
-"id": "2021-trial-may-biology-009",
-"question": "الشكل المقابل يوضح دور هرمونين يُفرزان من نفس الغدة، أى مما يلى يعتبر التأثير الصحيح للهرمونين ؟ (تجريبى / مايو ٢١)",
-"options": [
-{
-"k": "أ",
-"t": "نقص الهرمون فى المرحلة (١) يصاحبه انخفاض نسبة الجليكوچين فى الكبد"
-},
-{
-"k": "ب",
-"t": "زيادة الهرمون فى المرحلة (١) يصاحبه انخفاض نسبة الجليكوچين فى الكبد"
-},
-{
-"k": "ج",
-"t": "نقص الهرمون فى المرحلة (٣) يصاحبه ارتفاع نسبة الجلوكوز داخل الخلية"
-},
-{
-"k": "د",
-"t": "زيادة الهرمون فى المرحلة (٢) يصاحبه انخفاض نسبة الجلوكوز فى الدم"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=9",
-"explanation": "المرحلة (١) يحول فيها الأنسولين الجلوكوز إلى جليكوچين فى الكبد، فنقصه يخفض الجليكوچين.",
-"figure": "figs/bi/2021-trial-may-biology/q09.png",
-"source": {
-"category": "تجريبي مايو (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي مايو (أحياء)",
-"year": 2021,
-"label": "تجريبي مايو (أحياء) ٢٠٢١",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2021/trial-may-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي مايو (أحياء) ٢٠٢١",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 9,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=9"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2022-first-session-biology-006",
-"question": "ما الذى يؤثر على إفراز الهرمونين (A) ، (B) بالمخطط المقابل ؟ (دور أول ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "تراكم الدهون فى الكبد"
-},
-{
-"k": "ب",
-"t": "هرمونات الغدة النخامية"
-},
-{
-"k": "ج",
-"t": "نسبة الجلوكوز فى الدم"
-},
-{
-"k": "د",
-"t": "نسبة الصوديوم والبوتاسيوم فى الدم"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=13",
-"explanation": "الغدة البنكرياس تفرز الأنسولين والجلوكاجون على الكبد حسب نسبة الجلوكوز فى الدم.",
-"figure": "figs/bi/2022-first-session-biology/q06.png",
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2022,
-"label": "دور أول (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٢",
-"position": 6,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 13,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=13"
-},
-"idea_id": "bi-2-2-e"
+"idea_id": "2-2-c"
 },
 {
 "id": "2022-first-session-biology-007",
@@ -388,7 +628,7 @@
 "q": 24,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=24"
 },
-"idea_id": "bi-2-2-a"
+"idea_id": "2-2-c"
 },
 {
 "id": "2022-first-session-biology-008",
@@ -436,295 +676,7 @@
 "q": 30,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=30"
 },
-"idea_id": "bi-2-2-a"
-},
-{
-"id": "2022-second-session-biology-008",
-"question": "إذا علمت أن متلازمة «أديسون» هى تضرر الجزء الخارجى من الغدة الكظرية، أى النتائج الآتية تترتب على ذلك ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "تضخم عظام الفكين"
-},
-{
-"k": "ب",
-"t": "هشاشة فى العظام"
-},
-{
-"k": "ج",
-"t": "تضخم الجزء الأمامى من الرقبة"
-},
-{
-"k": "د",
-"t": "عدم انتظام الدورة الشهرية فى الإناث"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=2",
-"explanation": "قشرة الغدة الكظرية تفرز هرمونات جنسية، فتضررها قد يسبب عدم انتظام الدورة الشهرية فى الإناث.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 8,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 2,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=2"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2022-second-session-biology-009",
-"question": "الشكل التخطيطى المقابل يمثل أحد أعضاء جسم الإنسان، أى الرسومات البيانية التالية يمثل تأثير الهرمونين (أ) ، (ب) على تركيز المادة الموجودة بالدم ؟ (دور ثانٍ ٢٢)",
-"options": [
-{
-"k": "أ",
-"t": "أ"
-},
-{
-"k": "ب",
-"t": "ب"
-},
-{
-"k": "ج",
-"t": "ج"
-},
-{
-"k": "د",
-"t": "د"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=14",
-"explanation": "الهرمون (أ) من خلايا بيتا (الأنسولين) يخفض الجلوكوز، والهرمون (ب) من خلايا ألفا (الجلوكاجون) يرفعه.",
-"figure": "figs/bi/2022-second-session-biology/q09.png",
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2022,
-"label": "دور ثانٍ (أحياء) ٢٠٢٢",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2022/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٢",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 14,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=14"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2023-first-session-biology-009",
-"question": "ما وجه الشبه بين الهرمون القابض للأوعية الدموية وهرمون الألدوستيرون ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "خلاياهما المستهدفة"
-},
-{
-"k": "ب",
-"t": "نوع الخلايا المفرزة لهما"
-},
-{
-"k": "ج",
-"t": "المثير المسبب لإفرازهما"
-},
-{
-"k": "د",
-"t": "تركيبهما الكيميائى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=3",
-"explanation": "الهرمون القابض للأوعية (ADH) والألدوستيرون كلاهما يستهدف أنيبيبات الكلية لتنظيم الماء والأملاح.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 3,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=3"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2023-first-session-biology-010",
-"question": "ما الدور الذى يلعبه هرمون الأنسولين فى أكسدة الجلوكوز داخل خلايا الجسم ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "يحول الجلوكوز الزائد إلى جليكوچين يؤكسد عند الحاجة إليه"
-},
-{
-"k": "ب",
-"t": "ينشط الإنزيمات التنفسية داخل خلايا الكبد والعضلات"
-},
-{
-"k": "ج",
-"t": "يسمح بمرور الجلوكوز عبر أغشية خلايا الجسم"
-},
-{
-"k": "د",
-"t": "يسمح بمرور الجلوكوز عبر بطانة الأمعاء إلى الدم"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=17",
-"explanation": "الأنسولين يسمح بمرور الجلوكوز عبر أغشية الخلايا ليتأكسد داخلها.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2023,
-"label": "دور أول (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٣",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=17"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2023-second-session-biology-009",
-"question": "ما العملية التى لا يشارك فيها هرمون الأنسولين ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "إنتاج الطاقة"
-},
-{
-"k": "ب",
-"t": "تكوين الجليكوچين"
-},
-{
-"k": "ج",
-"t": "تنظيم ضغط الدم"
-},
-{
-"k": "د",
-"t": "اتزان الوضع الداخلى"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=19",
-"explanation": "الأنسولين لا يشارك فى تنظيم ضغط الدم.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 19,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=19"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2023-second-session-biology-010",
-"question": "أى العبارات التالية تصف بشكل صحيح عمل هرمون الجاسترين ؟ (دور ثانٍ ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "يحفز نفس نوع الخلايا التى أفرزته فى بطانة المعدة"
-},
-{
-"k": "ب",
-"t": "يصل مباشرةً من الخلايا المفرزة إلى الخلايا المستهدفة فى بطانة المعدة"
-},
-{
-"k": "ج",
-"t": "يحفز نوعًا آخر من الخلايا غير التى أفرزته فى بطانة المعدة"
-},
-{
-"k": "د",
-"t": "يوجد له مستقبلات فى جميع أنواع الخلايا المبطنة للمعدة"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=31",
-"explanation": "الجاسترين يفرز من خلايا بالمعدة ويحفز خلايا أخرى (المفرزة للعصارة المعدية).",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2023,
-"label": "دور ثانٍ (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٣",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 31,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=31"
-},
-"idea_id": "bi-2-2-f"
+"idea_id": "2-2-c"
 },
 {
 "id": "2023-trial-biology-009",
@@ -772,631 +724,7 @@
 "q": 15,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=15"
 },
-"idea_id": "bi-2-2-a"
-},
-{
-"id": "2023-trial-biology-010",
-"question": "يتناول شخص كميات كبيرة من المواد الكربوهيدراتية فى وجباته الغذائية، ما النتيجة المترتبة على تناوله هذه الكميات ؟ (تجريبى ٢٣)",
-"options": [
-{
-"k": "أ",
-"t": "ترسب الدهون فى خلايا الكبد"
-},
-{
-"k": "ب",
-"t": "تحويل الجليكوچين إلى جلوكوز"
-},
-{
-"k": "ج",
-"t": "إصابة الشخص بالنحافة"
-},
-{
-"k": "د",
-"t": "نقص الدهون فى خلايا العضلات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=16",
-"explanation": "الأنسولين يحول الجلوكوز الزائد إلى جليكوچين ودهون تترسب فى خلايا الكبد.",
-"figure": null,
-"source": {
-"category": "تجريبي (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "تجريبي (أحياء)",
-"year": 2023,
-"label": "تجريبي (أحياء) ٢٠٢٣",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2023/trial-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "تجريبي (أحياء) ٢٠٢٣",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 16,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=16"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2024-first-session-biology-009",
-"question": "ما الذى يميز خلايا بيتا فى البنكرياس عن خلايا الفص الخلفى فى الغدة النخامية ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "يتم تنشيطها بهرمونات أخرى"
-},
-{
-"k": "ب",
-"t": "تقوم بإنتاج هرمونات"
-},
-{
-"k": "ج",
-"t": "تصب محتوياتها فى الدم مباشرةً"
-},
-{
-"k": "د",
-"t": "تعمل إفرازاتها على زيادة مستوى الجلوكوز فى الدم"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=18",
-"explanation": "خلايا بيتا تنتج الأنسولين، أما الفص الخلفى فيخزن هرمونات تنتجها خلايا تحت المهاد.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 18,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=18"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2024-first-session-biology-010",
-"question": "ما مصدر / مصادر الهرمونات التى تؤثر فى كلٍ من الجهاز التناسلى الذكرى والخصوبة ؟ (دور أول ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الغدة النخامية فقط"
-},
-{
-"k": "ب",
-"t": "الخصيتان والغدة النخامية"
-},
-{
-"k": "ج",
-"t": "الغدة النخامية وقشرة الغدة الكظرية"
-},
-{
-"k": "د",
-"t": "الخصيتان وقشرة الغدة الكظرية والغدة النخامية"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=25",
-"explanation": "الخصيتان (التستوستيرون) وقشرة الكظرية (هرمونات جنسية) والنخامية (FSH و LH) تؤثر جميعها.",
-"figure": null,
-"source": {
-"category": "الدور الأول (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول (أحياء)",
-"year": 2024,
-"label": "دور أول (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/first-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول (أحياء) ٢٠٢٤",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 25,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=25"
-},
-"idea_id": "bi-2-2-f"
-},
-{
-"id": "2024-second-session-biology-008",
-"question": "ما الهرمون الذى يُفرَز تحت تأثير هرمون آخر وكنتيجة لتغير مستوى أحد العناصر فى الدم ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "الألدوستيرون"
-},
-{
-"k": "ب",
-"t": "الثيروكسين"
-},
-{
-"k": "ج",
-"t": "الكالسيتونين"
-},
-{
-"k": "د",
-"t": "الباراثورمون"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=4",
-"explanation": "الألدوستيرون يُفرز تحت تأثير ACTH وحسب مستوى الصوديوم والبوتاسيوم فى الدم.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 8,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 4,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=4"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2024-second-session-biology-009",
-"question": "ما التشابه بين الغدد الثديية وحويصلة جراف فى أنثى الإنسان ؟ (دور ثانٍ ٢٤)",
-"options": [
-{
-"k": "أ",
-"t": "إفرازاتهما داخلية داخل الجسم"
-},
-{
-"k": "ب",
-"t": "إفرازاتهما خارجية داخل الجسم"
-},
-{
-"k": "ج",
-"t": "تعملان تحت تأثير منبه هرمونى"
-},
-{
-"k": "د",
-"t": "تعملان تحت تأثير منبه عصبى"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=26",
-"explanation": "الغدد الثديية تتأثر بالبرولاكتين، وحويصلة جراف بهرمون FSH، فكلاهما يعمل تحت منبه هرمونى.",
-"figure": null,
-"source": {
-"category": "الدور الثاني (أحياء)",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني (أحياء)",
-"year": 2024,
-"label": "دور ثانٍ (أحياء) ٢٠٢٤",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2024/second-session-biology/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ (أحياء) ٢٠٢٤",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 26,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=26"
-},
-"idea_id": "bi-2-2-f"
-},
-{
-"id": "2025-first-session-006",
-"question": "ما السبب فى معاناة شخص من نقص مستوى أيونات الصوديوم فى الدم عن المستوى الطبيعى ؟ (دور أول ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "نقص هرمون الألدوستيرون"
-},
-{
-"k": "ب",
-"t": "زيادة هرمون الألدوستيرون"
-},
-{
-"k": "ج",
-"t": "نقص هرمون الباراثورمون"
-},
-{
-"k": "د",
-"t": "زيادة الهرمون القابض للأوعية الدموية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=6",
-"explanation": "الألدوستيرون يعيد امتصاص الصوديوم فى الكليتين، فنقصه يسبب نقص الصوديوم فى الدم.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2025,
-"label": "دور أول ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٥",
-"position": 6,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 6,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=6"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2025-sample-exams-010",
-"question": "ما وجه الشبه بين الهرمون القابض للأوعية الدموية وهرمون الألدوستيرون ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "خلاياهما المستهدفة"
-},
-{
-"k": "ب",
-"t": "نوع الخلايا المفرزة لهما"
-},
-{
-"k": "ج",
-"t": "المثير المسبب لإفرازهما"
-},
-{
-"k": "د",
-"t": "تركيبهما الكيميائى"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=3",
-"explanation": "الهرمون القابض للأوعية (ADH) والألدوستيرون كلاهما يستهدف أنيبيبات الكلية لتنظيم الماء والأملاح.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 10,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 3,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=3"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2025-sample-exams-011",
-"question": "يعمل الأدرينالين على .......... (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تحفيز الجسم على القيام بالأنشطة اللازمة أثناء الطوارئ"
-},
-{
-"k": "ب",
-"t": "تحفيز الكبد على تحويل الجلوكوز إلى جليكوچين"
-},
-{
-"k": "ج",
-"t": "ظهور الصفات الجنسية الثانوية"
-},
-{
-"k": "د",
-"t": "زيادة مقاومة الجسم للعدوى والميكروبات"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=5",
-"explanation": "الأدرينالين هرمون الطوارئ، يهيئ الجسم لمواجهة الخطر.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 11,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 5,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=5"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2025-sample-exams-012",
-"question": "ما الدور الذى يلعبه هرمون الأنسولين فى أكسدة الجلوكوز داخل خلايا الجسم ؟ (دور أول ٢٣ ، استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "يحول الجلوكوز الزائد إلى جليكوچين يؤكسد عند الحاجة إليه"
-},
-{
-"k": "ب",
-"t": "ينشط الإنزيمات التنفسية داخل خلايا الكبد والعضلات"
-},
-{
-"k": "ج",
-"t": "يسمح بمرور الجلوكوز عبر أغشية خلايا الجسم"
-},
-{
-"k": "د",
-"t": "يسمح بمرور الجلوكوز عبر بطانة الأمعاء إلى الدم"
-}
-],
-"answer": "ج",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=17",
-"explanation": "الأنسولين يسمح بمرور الجلوكوز عبر أغشية الخلايا ليتأكسد داخلها.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 12,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 17,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=17"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2025-sample-exams-013",
-"question": "أى مما يلى ليس من وظائف الأنسولين ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "تحفيز أكسدة الجلوكوز"
-},
-{
-"k": "ب",
-"t": "نقل الفركتوز عبر الأغشية الخلوية"
-},
-{
-"k": "ج",
-"t": "تحفيز تحويل الجلوكوز إلى جليكوچين"
-},
-{
-"k": "د",
-"t": "خفض مستويات السكر فى الدم"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=21",
-"explanation": "الأنسولين يسمح بمرور السكريات الأحادية ماعدا الفركتوز.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 13,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 21,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=21"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2025-sample-exams-014",
-"question": "أى من أزواج الهرمونات التالية أكثر تشابهًا فى تأثيرها على أيض الكربوهيدرات ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الأنسولين والجلوكاجون"
-},
-{
-"k": "ب",
-"t": "الجلوكاجون والأدرينالين"
-},
-{
-"k": "ج",
-"t": "الأنسولين والكورتيزون"
-},
-{
-"k": "د",
-"t": "الكورتيزون والثيروكسين"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=22",
-"explanation": "الجلوكاجون والأدرينالين كلاهما يرفع مستوى الجلوكوز فى الدم.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 14,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 22,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=22"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2025-sample-exams-015",
-"question": "أى الهرمونات التالية يرتبط إفرازه باحتياج خلايا الجسم للطاقة ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "الأدرينالين"
-},
-{
-"k": "ب",
-"t": "الثيروكسين"
-},
-{
-"k": "ج",
-"t": "الأنسولين"
-},
-{
-"k": "د",
-"t": "الجاسترين"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=23",
-"explanation": "الثيروكسين ينظم معدل الأيض وإنتاج الطاقة فى خلايا الجسم.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 15,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 23,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=23"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2025-sample-exams-016",
-"question": "تتأثر الغدد الثديية بالعديد من الهرمونات، أى مما يلى يوضح الترتيب الصحيح لتأثير هذه الهرمونات عليها ؟ (استرشادى ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "بروچسترون ثم إستروچين ثم أوكسيتوسين ثم برولاكتين"
-},
-{
-"k": "ب",
-"t": "إستروچين ثم بروچسترون ثم برولاكتين ثم أوكسيتوسين"
-},
-{
-"k": "ج",
-"t": "بروچسترون ثم إستروچين ثم برولاكتين ثم أوكسيتوسين"
-},
-{
-"k": "د",
-"t": "إستروچين ثم بروچسترون ثم أوكسيتوسين ثم برولاكتين"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=28",
-"explanation": "الإستروچين ثم البروچسترون ينميان الغدد الثديية، ثم البرولاكتين لإنتاج الحليب، ثم الأوكسيتوسين لإدراره.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2025,
-"label": "النماذج الاسترشادية ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٥",
-"position": 16,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 28,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=28"
-},
-"idea_id": "bi-2-2-f"
+"idea_id": "2-2-c"
 },
 {
 "id": "2025-second-session-008",
@@ -1444,247 +772,7 @@
 "q": 7,
 "url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=7"
 },
-"idea_id": "bi-2-2-a"
-},
-{
-"id": "2025-second-session-009",
-"question": "أى الرسومات البيانية التالية يعبر عن العلاقة بين تركيز البول (Y) وتركيز هرمون الأنسولين فى الدم (X) خلال فترة علاج مريض بول سكرى ؟ (دور ثانٍ ٢٥)",
-"options": [
-{
-"k": "أ",
-"t": "أ"
-},
-{
-"k": "ب",
-"t": "ب"
-},
-{
-"k": "ج",
-"t": "ج"
-},
-{
-"k": "د",
-"t": "د"
-}
-],
-"answer": "ب",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=20",
-"explanation": "بزيادة الأنسولين يقل فقد الماء مع السكر فى البول فيزداد تركيز البول، فالعلاقة طردية.",
-"figure": "figs/bi/2025-second-session/q09.png",
-"source": {
-"category": "الدور الثاني",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الثاني",
-"year": 2025,
-"label": "دور ثانٍ ٢٠٢٥",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2025/second-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور ثانٍ ٢٠٢٥",
-"position": 9,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 20,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=20"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2026-first-session-008",
-"question": "الإصابة بمرض البول السكرى يترتب عليها كل مما يلى ماعدا .......... (دور أول ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "زيادة السكر فى الدم"
-},
-{
-"k": "ب",
-"t": "زيادة كمية البول"
-},
-{
-"k": "ج",
-"t": "نقص تركيز البول"
-},
-{
-"k": "د",
-"t": "زيادة الجليكوچين فى الكبد"
-}
-],
-"answer": "د",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=33",
-"explanation": "نقص الأنسولين يقلل تحويل الجلوكوز إلى جليكوچين فى الكبد، فيرتفع سكر الدم وتزداد كمية البول.",
-"figure": null,
-"source": {
-"category": "الدور الأول",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "الدور الأول",
-"year": 2026,
-"label": "دور أول ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/first-session/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "دور أول ٢٠٢٦",
-"position": 8,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 33,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=33"
-},
-"idea_id": "bi-2-2-e"
-},
-{
-"id": "2026-sample-exams-020",
-"question": "عند حدوث زيادة لهرمون ACTH فى الدم ونقص الكورتيزون فإن ذلك يكون بسبب خلل فى .......... (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "قشرة الغدة الكظرية"
-},
-{
-"k": "ب",
-"t": "الجزء الغدى للغدة النخامية"
-},
-{
-"k": "ج",
-"t": "قشرة الغدة الكظرية والجزء الغدى للغدة النخامية"
-},
-{
-"k": "د",
-"t": "قشرة ونخاع الغدة الكظرية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=8",
-"explanation": "زيادة ACTH مع نقص الكورتيزون تعنى أن النخامية سليمة والخلل فى قشرة الغدة الكظرية.",
-"figure": null,
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 20,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 8,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=8"
-},
-"idea_id": "bi-2-2-d"
-},
-{
-"id": "2026-sample-exams-021",
-"question": "فى الشكل المقابل، فيما تختلف الغدة (X) عن الغدة (Y) ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "تراكيبها اللاقنوية دائمة"
-},
-{
-"k": "ب",
-"t": "تفرز هرموناتها عند البلوغ"
-},
-{
-"k": "ج",
-"t": "يتوقف نشاطها بعد عمر معين"
-},
-{
-"k": "د",
-"t": "التصنيف الكيميائى لهرموناتها"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=27",
-"explanation": "الخصية (X) تراكيبها اللاقنوية (الخلايا البينية) دائمة، أما المبيض (Y) فبه الجسم الأصفر المؤقت.",
-"figure": "figs/bi/2026-sample-exams/q21.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 21,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 27,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=27"
-},
-"idea_id": "bi-2-2-f"
-},
-{
-"id": "2026-sample-exams-022",
-"question": "من خلال الشكل المقابل، أى مما يلى صحيح عن (X) ، (Y) ؟ (استرشادى ٢٦)",
-"options": [
-{
-"k": "أ",
-"t": "هرمونات (X) تؤثر فى الكبد، وهرمونات (Y) تؤثر فى الجزء القنوى من (X)"
-},
-{
-"k": "ب",
-"t": "هرمونات (X) تؤثر فى الكبد، وهرمونات (Y) تؤثر فى الجزء اللاقنوى من (X)"
-},
-{
-"k": "ج",
-"t": "هرمونات (X) ، (Y) تحفز إفراز غدد صماء"
-},
-{
-"k": "د",
-"t": "هرمونات (X) ، (Y) تنشط إفراز غدد قنوية"
-}
-],
-"answer": "أ",
-"answer_source": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=32",
-"explanation": "(X) البنكرياس : هرموناته (الأنسولين والجلوكاجون) تؤثر فى الكبد. (Y) الاثنى عشر : هرموناته (السكرتين) تؤثر فى الجزء القنوى للبنكرياس.",
-"figure": "figs/bi/2026-sample-exams/q22.png",
-"source": {
-"category": "النماذج الاسترشادية",
-"group": "أسئلة السنين السابقة",
-"parts": [
-{
-"category": "النماذج الاسترشادية",
-"year": 2026,
-"label": "النماذج الاسترشادية ٢٠٢٦",
-"url": "https://thanawiya-archive.com/solve/bio/past-exams/2026/sample-exams/"
-}
-]
-},
-"diff": null,
-"diff_reason": null,
-"archive": {
-"exam": "النماذج الاسترشادية ٢٠٢٦",
-"position": 22,
-"lesson": "biology_3rd_sec_ar_human_glands_past",
-"q": 32,
-"url": "https://thanawiya-archive.com/solve/?lesson=biology_3rd_sec_ar_human_glands_past&q=32"
-},
-"idea_id": "bi-2-2-e"
+"idea_id": "2-2-c"
 }
 ]
 }
