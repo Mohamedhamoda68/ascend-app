@@ -216,7 +216,7 @@
       if(!document.getElementById('v2head')) main.insertAdjacentHTML('afterbegin', barHTML('\u0627\u0644\u0645\u0644\u0641\u0627\u062a \u0648\u0627\u0644\u0645\u0635\u0627\u062f\u0631'));
       return;
     }
-    document.body.classList.toggle('v2home', isHome);
+    document.body.classList.remove('v2home'); /* الرئيسية بقت بتتظبط من home-light.css — سكين v2home القديم كان بيغطي عليها ويخفي الهيدر والتابات */
     document.body.classList.toggle('v2sub', isSubs);
     document.body.classList.toggle('v2chap', isChap);
     if(isChap){
