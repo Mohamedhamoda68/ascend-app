@@ -49,7 +49,6 @@
         '<div class="sp-floor"></div>' +
       '</div>' +
       '<div class="sp-brandwrap">' +
-        '<div class="sp-mark">A</div>' +
         '<div><div class="sp-brand">ASCEND</div><div class="sp-tag">Learn · Practice · Excel</div></div>' +
       '</div>' +
       '<div class="sp-hi">أهلاً بيك في ASCEND</div>' +

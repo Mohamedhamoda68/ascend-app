@@ -1,0 +1,70 @@
+/* ==========================================================================
+   الرئيسية — النسخة الفاتحة (أزرق/أبيض + ذهبي) زي الموك
+   ========================================================================== */
+html body.v2home{
+  background:
+    radial-gradient(900px 420px at 50% -10%, #DCEAFF 0%, rgba(220,234,255,0) 60%),
+    linear-gradient(180deg,#EEF4FF 0%,#F7FAFF 46%,#FFFFFF 100%)!important;
+  color:#0F172A!important;
+}
+html body.v2home .v2head{
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  padding-inline:4px;
+}
+html body.v2home .v2head b{color:#0F172A!important;font-weight:900}
+html body.v2home .v2head span{color:#5B6B8C!important}
+
+/* الهيرو */
+html body.v2home .hero{
+  background:
+    radial-gradient(120% 100% at 12% 0%, rgba(255,255,255,.28), transparent 55%),
+    linear-gradient(135deg,#1D5BFF 0%,#2E7BFF 45%,#1B3FA8 100%)!important;
+  border:0!important;border-radius:24px!important;
+  box-shadow:0 18px 40px rgba(29,91,255,.28)!important;
+  color:#fff!important;overflow:hidden;position:relative;
+}
+html body.v2home .hero:after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(60% 100% at 50% 0%, rgba(255,255,255,.35), transparent 70%);
+  pointer-events:none;
+}
+html body.v2home .hero *{color:#fff!important}
+html body.v2home .hero .mut{color:#D6E4FF!important}
+
+/* كروت الإحصائيات */
+html body.v2home .stat,html body.v2home .card{
+  background:#fff!important;border:1px solid #E3ECFB!important;border-radius:18px!important;
+  box-shadow:0 8px 22px rgba(23,60,140,.07)!important;color:#0F172A!important;
+}
+html body.v2home .stat b,html body.v2home .stat strong{color:#1D5BFF!important;font-weight:900}
+html body.v2home .stat span,html body.v2home .stat .mut{color:#5B6B8C!important}
+
+/* كمّل من حيث توقفت */
+html body.v2home .card.cont{
+  background:linear-gradient(120deg,#FFFFFF 0%,#EFF5FF 100%)!important;
+  border:1px solid #D8E5FB!important;
+  box-shadow:0 10px 26px rgba(29,91,255,.10)!important;
+}
+
+/* خطة اليوم */
+html body.v2home .two>*{background:#fff!important;border:1px solid #E3ECFB!important;border-radius:18px!important}
+html body.v2home .sec{color:#0F172A!important;font-weight:900}
+
+/* أزرار وشيبس */
+html body.v2home .chips>*{background:#EFF4FF!important;color:#1D3E7A!important;border:1px solid #DCE7FB!important}
+html body.v2home .chips>.on{background:linear-gradient(135deg,#1D5BFF,#38BDF8)!important;color:#fff!important}
+
+/* الشريط السفلي */
+html body.v2home .v2nav{
+  background:rgba(255,255,255,.96)!important;border:1px solid #E3ECFB!important;
+  box-shadow:0 -8px 26px rgba(23,60,140,.10)!important;
+}
+html body.v2home .v2nav *{color:#7C8AA8!important}
+html body.v2home .v2nav .on,html body.v2home .v2nav .on *{
+  color:#1D5BFF!important;text-shadow:0 0 14px rgba(29,91,255,.35)
+}
+/* زر ذهبي للدعوة */
+html body.v2home .hero .btn,html body.v2home .v2cta{
+  background:linear-gradient(135deg,#FFD36B,#F5A623)!important;color:#2A1A00!important;
+  border:0!important;font-weight:900!important;box-shadow:0 10px 24px rgba(245,166,35,.35)!important;
+}

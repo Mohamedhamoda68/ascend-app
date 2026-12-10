@@ -167,3 +167,10 @@
 #spSplash .sp-rim{position:absolute;inset:-6% -10%;border-radius:50%;pointer-events:none;
   background:radial-gradient(58% 48% at 50% 42%, rgba(120,200,255,.22), transparent 72%);mix-blend-mode:screen}
 @keyframes spSway{0%,100%{transform:translateX(-50%) rotate(-.6deg)}50%{transform:translateX(-50%) rotate(.6deg)}}
+
+
+/* السبلاش: الشعار كلمة بس، وزرار التخطي في الناحية التانية */
+#spSplash .sp-skip{inset-inline-start:auto;inset-inline-end:16px}
+#spSplash .sp-brandwrap{top:calc(26px + env(safe-area-inset-top));gap:0}
+#spSplash .sp-brand{font-size:20px;letter-spacing:4px;text-shadow:0 0 18px rgba(120,200,255,.55)}
+#spSplash .sp-tag{font-size:9.5px;letter-spacing:4.5px}
