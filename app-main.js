@@ -389,6 +389,7 @@ const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SU
 })();
 const PENDING=[['bi','الأحياء'],['ar','اللغة العربية']].filter(p=>!ALL.find(s=>s.id==p[0]));
 const SC={ph:'#27C8F0',ch:'#35D69A',bi:'#81D99B',ar:'#F4C65B',en:'#A78BFA',geo:'#8FA3B8'};
+const INK={ph:'#1B6E86',ch:'#177A55',bi:'#3F7A4E',ar:'#8A6413',en:'#5B4BA8',geo:'#5A6E85'};
 // content status per subject (honest, not derived from progress)
 const STAT={ph:['full','كل دروس المنهج فيها ملفات'],ch:['full','كل دروس المنهج فيها ملفات — بقي قسم التأسيس'],en:['full','كل دروس المنهج فيها ملفات (مع ثغرات مذكورة داخل الدروس)']};
 const stOf=s=>STAT[s.id]||['partial','جزئي'];
@@ -439,7 +440,7 @@ if(tgt)cta=`<button class="card cont" onclick="${goStr(tgt.s.id,tgt.x)}"><div cl
 const best=T.results.length?Math.max(...T.results.map(r=>Math.round(100*r.c/r.n))):0;
 const avg=T.results.length?Math.round(T.results.reduce((a,r)=>a+100*r.c/r.n,0)/T.results.length):0;
 const due=Object.values(T.mistakes).filter(m=>m.due<=Date.now()).length;
-const today=si.today.length?si.today.map(x=>`<div class="task" style="--c:${SC[(ALL.find(s=>s.name==x.s)||{}).id]||'#22d3ee'}"><span class="tm">${esc(x.t||'')}</span><div style="flex:1"><b>${esc(x.s)}</b>${x.note?`<div class="mut" style="font-size:13px">${esc(x.note)}</div>`:''}<div class="mut" style="font-size:13px">${x.m} دقيقة</div></div><button class="chk ${x.done?'on':''}" onclick="TOOLS.togS(${x.i},'home')" aria-label="${x.done?'إلغاء الإنجاز':'تعليم كمنتهية'}" aria-pressed="${!!x.done}">${x.done?ic('check'):''}</button></div>`).join(''):`<div class="mut">يوم راحة اليوم. <a href="#" onclick="st={tool:'sched'};R();return false">افتح الخطة</a></div>`;
+const today=si.today.length?si.today.map(x=>`<div class="task" style="--c:${SC[(ALL.find(s=>s.name==x.s)||{}).id]||'#22d3ee'};--ci:${INK[(ALL.find(s=>s.name==x.s)||{}).id]||'#1D5BFF'}"><span class="tm">${esc(x.t||'')}</span><div style="flex:1"><b>${esc(x.s)}</b>${x.note?`<div class="mut" style="font-size:13px">${esc(x.note)}</div>`:''}<div class="mut" style="font-size:13px">${x.m} دقيقة</div></div><button class="chk ${x.done?'on':''}" onclick="TOOLS.togS(${x.i},'home')" aria-label="${x.done?'إلغاء الإنجاز':'تعليم كمنتهية'}" aria-pressed="${!!x.done}">${x.done?ic('check'):''}</button></div>`).join(''):`<div class="mut">يوم راحة اليوم. <a href="#" onclick="st={tool:'sched'};R();return false">افتح الخطة</a></div>`;
 const recent=(S.recent||[]).map(r=>{const s=ALL.find(x=>x.id==r.s),L=s&&getL(s,r.sec,r.i,r.l);return L?`<a class="lrow" href="#" onclick="${goStr(s.id,[r.sec,r.i,r.l])};return false"><span>${esc(L.t)}<br><small class="mut">${s.name}</small></span>${ic('left')}</a>`:''}).filter(Boolean).slice(0,4).join('');
 const need=ALL.map(s=>({s,p:prog(s),x:nextUndone(s)})).filter(o=>o.x).sort((a,b)=>a.p[2]-b.p[2]).map(o=>`<a class="lrow" href="#" onclick="${goStr(o.s.id,o.x)};return false"><span><b>${o.s.name}</b><br><small class="mut">لم تذاكره بعد: ${o.p[1]-o.p[0]} درس • التالي: ${esc(getL(o.s,...o.x).t)}</small></span><b style="color:var(--cy)">${o.p[2]}%</b></a>`).join('');
 const maxb=Math.max(1,...wb.cnt);

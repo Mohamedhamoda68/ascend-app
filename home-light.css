@@ -244,7 +244,7 @@ body.home-light .task{
 }
 body.home-light .task:active{transform:scale(.99)}
 body.home-light .task b{
-  color:var(--c,#1D5BFF)!important;font-size:14px!important;font-weight:800!important;
+  color:var(--ci,var(--c,#1D5BFF))!important;font-size:14px!important;font-weight:800!important;
   display:inline-flex;align-items:center;gap:7px;
 }
 body.home-light .task b:before{
@@ -253,7 +253,7 @@ body.home-light .task b:before{
 }
 body.home-light .task .tm{
   background:color-mix(in srgb,var(--c,#1D5BFF) 12%,#fff)!important;
-  color:var(--c,#1D5BFF)!important;border-radius:9px!important;
+  color:var(--ci,var(--c,#1D5BFF))!important;border-radius:9px!important;
   font-weight:800!important;font-size:11.5px!important;padding:4px 8px!important;
 }
 body.home-light .task .mut{font-size:12px!important;color:#66748F!important}
@@ -268,7 +268,7 @@ body.home-light .task .chk.on{
 body.home-light .task:has(.chk.on){opacity:1!important;background:#F7FAFF!important;border-color:#DCE7F7!important}
 body.home-light .task:has(.chk.on) b{color:#41506B!important}
 body.home-light .task:has(.chk.on) b:before{background:#41506B!important;box-shadow:0 0 0 3px rgba(65,80,107,.14)!important}
-body.home-light .task:has(.chk.on) .tm{background:#E9EFF9!important;color:#41506B!important}
+body.home-light .task:has(.chk.on) .tm{background:#DCE4F0!important;color:#34435C!important}
 body.home-light .task:has(.chk.on) .mut{color:#55637F!important}
 body.home-light .task:has(.chk.on) .tm,
 body.home-light .task:has(.chk.on) div>div{text-decoration:line-through;text-decoration-thickness:1px}
