@@ -32,7 +32,7 @@ function screen(){
   if(window.AD_CONTENT_READY&&!window.AD_CONTENT_READY()){
     main.innerHTML='<div class="pl-load"><div class="pl-spin"></div><b>بنجهّز الأسئلة…</b><span>بنحمّل بنك أسئلة المواد أول مرة. ثواني.</span></div>';
     (window.AD_LOAD_CONTENT?window.AD_LOAD_CONTENT():Promise.resolve()).then(function(){
-      if(window.st&&window.st.play)screen();
+      var S0=AD().state(); if(S0&&S0.play)screen();
     });
     return;
   }
@@ -157,7 +157,7 @@ function cards(sid,g){
 
 /* ---------- أزرار الدرس ---------- */
 function skin(){
-  if(!(window.st&&window.st.play))document.body.classList.remove('pl-dark');
+  if(!(AD().state()&&AD().state().play))document.body.classList.remove('pl-dark');
   var bar=document.getElementById('plLessonBar');
   var ST=AD().state();
   var onLesson=ST&&ST.s&&ST.sec!=null&&!ST.tool&&!st.subjects&&!st.files&&!st.videos&&!ST.myfiles&&!ST.backlog&&!ST.play;

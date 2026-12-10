@@ -202,3 +202,8 @@ body.home-light .hl-empty span{color:#66748F!important;font-size:12.5px;line-hei
 body.home-light .hl-empty+.mut{display:none}
 /* سطر التطوير ما يتقطعش تحت الشريط */
 body.home-light .foot{padding-bottom:104px!important}
+
+/* هيدر لاصق بخلفية فاتحة عشان ما يتداخلش مع المحتوى */
+body.home-light .top{background:rgba(238,244,255,.94)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:18px!important;padding:8px 10px!important}
+/* لما مفيش نشاط: اخفي الأعمدة الصفرية */
+body.home-light .wbars:has(+ .hl-empty){display:none}
