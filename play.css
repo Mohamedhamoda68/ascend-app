@@ -99,3 +99,13 @@ body.pl-dark .sec:before{background:linear-gradient(#22d3ee,#38bdf8)!important}
 .pl-lbar .pl-b{background:#fff!important;border:1px solid #DCE7FB!important;color:#1D3E7A!important;box-shadow:0 6px 16px rgba(23,60,140,.08)}
 .pl-lbar .pl-b.g{background:linear-gradient(135deg,#1D5BFF,#38BDF8)!important;color:#fff!important;border:0!important}
 .pl-lbar .pl-b.c{background:linear-gradient(135deg,#FFD36B,#F5A623)!important;color:#2A1A00!important;border:0!important}
+
+/* نصوص شاشة العب: ألوان صريحة فوق أي تسريب */
+body.pl-dark #main,body.pl-dark #main *{--ink:#e8eefb}
+body.pl-dark .pl-ct b,body.pl-dark .pl-hero b,body.pl-dark .pl-load b{color:#eef4ff!important}
+body.pl-dark .pl-ct span,body.pl-dark .pl-hero span,body.pl-dark .pl-stats span,body.pl-dark .pl-load span{color:#9db2d6!important}
+body.pl-dark .pl-stats b{color:#38bdf8!important}
+body.pl-dark h3.sec{color:#eef4ff!important}
+body.pl-dark .top .brand h1,body.pl-dark .top .brand small,body.pl-dark .top b,body.pl-dark #crumb,body.pl-dark #crumb *{color:#e8eefb!important}
+body.pl-dark .top .ibtn{background:rgba(255,255,255,.08)!important;color:#e8eefb!important;border:1px solid rgba(255,255,255,.14)!important}
+body.pl-dark nav.bnav{background:rgba(11,24,48,.92)!important}
