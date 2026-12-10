@@ -42,7 +42,7 @@ $('#crumb').innerHTML=(st.s||st.subjects||st.tool||st.files||st.videos||st.myfil
 // ---------- schedule helpers shared with home ----------
 function schedInfo(){const sc=NBx.sched(),t=todayName(),ti=DAYS.indexOf(t);const items=sc.items.map((x,i)=>({...x,i}));return{items,today:items.filter(x=>x.d==t).sort((a,b)=>(a.t||'').localeCompare(b.t||'')),overdue:items.filter(x=>!x.done&&DAYS.indexOf(x.d)>=0&&DAYS.indexOf(x.d)<ti)}}
 function weekBars(){const ws=NBx.weekStart().getTime(),cnt=Array(7).fill(0);Object.values(S.dts||{}).forEach(ts=>{if(ts>=ws&&ts<ws+7*864e5)cnt[Math.floor((ts-ws)/864e5)]++});const ex=Array(7).fill(0);tools().results.forEach(r=>{if(r.d>=ws&&r.d<ws+7*864e5)ex[Math.floor((r.d-ws)/864e5)]++});return{cnt,ex,total:cnt.reduce((a,b)=>a+b,0),exams:ex.reduce((a,b)=>a+b,0)}}
-function home(){const T=tools(),sset=NBx.settings(),tot=ALL.reduce((a,s)=>a+prog(s)[1],0),dn=ALL.reduce((a,s)=>a+prog(s)[0],0),pc=tot?Math.round(100*dn/tot):0,A=achievements(),si=schedInfo(),wb=weekBars();
+function home(){document.body.classList.add('home-light');const T=tools(),sset=NBx.settings(),tot=ALL.reduce((a,s)=>a+prog(s)[1],0),dn=ALL.reduce((a,s)=>a+prog(s)[0],0),pc=tot?Math.round(100*dn/tot):0,A=achievements(),si=schedInfo(),wb=weekBars();
 // continue / start
 let cta='',tgt=null;if(S.last){const s=ALL.find(x=>x.id==S.last.s);const L=s&&getL(s,S.last.sec,S.last.i,S.last.l);if(L)tgt={s,x:[S.last.sec,S.last.i,S.last.l],L,cont:1}}
 if(!tgt){for(const s of ALL){const x=nextUndone(s);if(x){tgt={s,x,L:getL(s,x[0],x[1],x[2])};break}}}
@@ -124,7 +124,7 @@ function setTheme(v){const s=NBx.settings();s.theme=['dark','light','system'].in
 function resetAll(){NBx.dialog({title:'مسح كل البيانات؟',body:'سيُحذف التقدم والأخطاء والامتحانات والجدول والإعدادات من هذا الجهاز. صدّر نسخة احتياطية أولًا إن أردت الرجوع.',okText:'نعم، امسح كل شيء',danger:true,ok:()=>{['mh27','nib_tools','nib_sched','nib_settings'].forEach(k=>localStorage.removeItem(k));location.reload()}})}
 // ---------- router ----------
 function sig(){return JSON.stringify(st)}
-function R(push){crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
+function R(push){document.body.classList.remove('home-light');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
 if(push!==false&&sg!==_last&&_last!==''){try{history.pushState({st:JSON.parse(sg)},'')}catch(e){}}_last=sg;
 try{if(st.tool){if(!window.TOOLS||!TOOLS[st.tool]){st={};return R()}TOOLS[st.tool]()}else if(st.files)files();else if(st.videos&&window.NBV)NBV.screen();else if(st.myfiles&&window.NBF)NBF.screen();else if(st.backlog&&window.NBL)NBL.screen();else if(st.subjects)subjects();else if(!st.s)home();else if(st.sec)lesson();else subj()}catch(e){$('#main').innerHTML='<div class="warn">حدث خطأ أثناء عرض هذه الشاشة. <button class="btn" onclick="st={};R()">الرئيسية</button></div>';console.error(e)}
 if(R._scr!==scr){window.scrollTo(0,0);const m=$('#main');m.setAttribute('tabindex','-1');try{m.focus({preventScroll:true})}catch(e){}}R._scr=scr;

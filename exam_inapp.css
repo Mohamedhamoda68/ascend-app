@@ -5,36 +5,36 @@
    المسافات على مقياس 4 / 8 / 16 / 24. */
 
 :root{
-  --ink:#101828; --ink2:#344054; --mut:#667085; --mut2:#98A2B3;
-  --line:#EAECF0; --line2:#D0D5DD; --soft:#F9FAFB;
-  --r-sm:10px; --r:14px; --r-lg:20px;
-  --sh:0 1px 2px rgba(16,24,40,.05);
-  --sh-h:0 8px 24px -8px rgba(16,24,40,.14);
+  --exink:#101828; --exink2:#344054; --exmut:#667085; --exmut2:#98A2B3;
+  --exline:#EAECF0; --exline2:#D0D5DD; --exsoft:#F9FAFB;
+  --exr-sm:10px; --r:14px; --exr-lg:20px;
+  --exsh:0 1px 2px rgba(16,24,40,.05);
+  --exshh:0 8px 24px -8px rgba(16,24,40,.14);
   --d-easy:#0F7B57; --d-easy-bg:#E7F6EE;
   --d-med:#9A6512;  --d-med-bg:#FDF3E2;
   --d-hard:#A3242B; --d-hard-bg:#FDECEC;
-  --acc:#F59E0B;
+  --exacc:#F59E0B;
 }
 
 /* ===== شاشة اختيار الواجهة: هيراركية واضحة ===== */
 .expick{display:grid;gap:16px;margin-top:8px}
-.expicklab{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--mut);
+.expicklab{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--exmut);
   margin:8px 2px -8px}
-.expicklab::after{content:"";flex:1;height:1px;background:var(--line)}
+.expicklab::after{content:"";flex:1;height:1px;background:var(--exline)}
 
 .excard{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;text-align:right;
-  background:#fff;border:1.5px solid var(--line);border-radius:var(--r-lg);padding:24px;cursor:pointer;
-  font-family:inherit;box-shadow:var(--sh);
+  background:#fff;border:1.5px solid var(--exline);border-radius:var(--exr-lg);padding:24px;cursor:pointer;
+  font-family:inherit;box-shadow:var(--exsh);
   transition:transform .14s ease,border-color .14s ease,box-shadow .14s ease}
-.excard:hover{border-color:var(--line2);box-shadow:var(--sh-h);transform:translateY(-1px)}
+.excard:hover{border-color:var(--exline2);box-shadow:var(--exshh);transform:translateY(-1px)}
 .excard:active{transform:scale(.995)}
 .exhead{display:flex;align-items:center;gap:16px;width:100%}
-.excard b{font-size:18px;color:var(--ink);font-weight:800;line-height:1.5}
-.exsub{font-size:13px;color:var(--mut);line-height:1.8}
+.excard b{font-size:18px;color:var(--exink);font-weight:800;line-height:1.5}
+.exsub{font-size:13px;color:var(--exmut);line-height:1.8}
 .exic{width:48px;height:48px;border-radius:var(--r);display:grid;place-items:center;
-  background:var(--soft);color:var(--c,#6B2D8C);border:1px solid var(--line)}
-.exgo{margin-top:4px;font-size:13px;font-weight:800;color:var(--ink2);background:var(--soft);
-  border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+  background:var(--exsoft);color:var(--c,#6B2D8C);border:1px solid var(--exline)}
+.exgo{margin-top:4px;font-size:13px;font-weight:800;color:var(--exink2);background:var(--exsoft);
+  border:1px solid var(--exline);border-radius:999px;padding:4px 12px}
 
 /* الكارت الأساسي: الشرح والملخص */
 .excard.exprimary{background:linear-gradient(180deg,color-mix(in srgb,var(--c,#6B2D8C) 8%,#fff),#fff 62%);
@@ -47,74 +47,74 @@
 .expick .expair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .expick .expair .excard{padding:16px;border-radius:var(--r);row-gap:8px;column-gap:12px}
 .expick .expair .excard b{font-size:15px}
-.expick .expair .exic{width:36px;height:36px;border-radius:var(--r-sm)}
-.expick .expair .exsub{font-size:12px;line-height:1.7;color:var(--mut)}
+.expick .expair .exic{width:36px;height:36px;border-radius:var(--exr-sm)}
+.expick .expair .exsub{font-size:12px;line-height:1.7;color:var(--exmut)}
 @media(max-width:520px){.expick .expair{grid-template-columns:1fr}}
 
 /* ===== مبدّل الواجهتين جوه القسم: المختار يبان فورًا ===== */
-.exseg{display:flex;gap:4px;background:var(--soft);border:1px solid var(--line);border-radius:999px;
+.exseg{display:flex;gap:4px;background:var(--exsoft);border:1px solid var(--exline);border-radius:999px;
   padding:4px;margin:8px 0 16px}
 .exseg button{flex:1;border:0;background:none;font-family:inherit;font-size:13px;font-weight:800;
-  color:var(--mut);padding:9px 12px;border-radius:999px;cursor:pointer;line-height:1.4;
+  color:var(--exmut);padding:9px 12px;border-radius:999px;cursor:pointer;line-height:1.4;
   transition:background .14s ease,color .14s ease,box-shadow .14s ease}
-.exseg button:hover{color:var(--ink2)}
-.exseg button.on{background:color-mix(in srgb,var(--c,#6B2D8C) 78%,#101828);color:#fff;box-shadow:var(--sh)}
+.exseg button:hover{color:var(--exink2)}
+.exseg button.on{background:color-mix(in srgb,var(--c,#6B2D8C) 78%,#101828);color:#fff;box-shadow:var(--exsh)}
 
 /* ===== شريط الملخص ===== */
-.exsum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--soft);
-  border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-size:13px;color:var(--mut)}
-.exsum b{color:var(--ink);font-size:14px;font-weight:800}
-.exsum span::before{content:"·";margin-inline-end:8px;color:var(--mut2)}
+.exsum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--exsoft);
+  border:1px solid var(--exline);border-radius:var(--r);padding:12px 16px;font-size:13px;color:var(--exmut)}
+.exsum b{color:var(--exink);font-size:14px;font-weight:800}
+.exsum span::before{content:"·";margin-inline-end:8px;color:var(--exmut2)}
 
 /* ===== صف الباب ===== */
 .exch{display:flex;align-items:center;gap:16px;width:100%;text-align:right;background:#fff;
-  border:1.5px solid var(--line);border-radius:var(--r);padding:16px;margin-top:8px;cursor:pointer;
-  font-family:inherit;box-shadow:var(--sh);transition:border-color .14s ease,box-shadow .14s ease}
-.exch:hover{border-color:var(--line2);box-shadow:var(--sh-h)}
-.exchn{width:36px;height:36px;flex:none;border-radius:var(--r-sm);display:grid;place-items:center;
-  font-weight:900;font-size:14px;background:var(--soft);color:color-mix(in srgb,var(--c,#6B2D8C) 72%,#101828);
-  border:1px solid var(--line)}
+  border:1.5px solid var(--exline);border-radius:var(--r);padding:16px;margin-top:8px;cursor:pointer;
+  font-family:inherit;box-shadow:var(--exsh);transition:border-color .14s ease,box-shadow .14s ease}
+.exch:hover{border-color:var(--exline2);box-shadow:var(--exshh)}
+.exchn{width:36px;height:36px;flex:none;border-radius:var(--exr-sm);display:grid;place-items:center;
+  font-weight:900;font-size:14px;background:var(--exsoft);color:color-mix(in srgb,var(--c,#6B2D8C) 72%,#101828);
+  border:1px solid var(--exline)}
 .exchb{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;flex:1}
-.exchb b{font-size:15px;color:var(--ink);font-weight:800;line-height:1.5}
+.exchb b{font-size:15px;color:var(--exink);font-weight:800;line-height:1.5}
 .exchb .mut{font-size:13px}
-.exchev{color:var(--mut2);flex:none}
+.exchev{color:var(--exmut2);flex:none}
 
 /* ===== صف الدرس ===== */
-.exrow{display:grid;gap:16px;background:#fff;border:1.5px solid var(--line);border-radius:var(--r);
-  padding:16px;margin-top:8px;box-shadow:var(--sh);transition:border-color .14s ease,box-shadow .14s ease}
-.exrow:hover{border-color:var(--line2)}
+.exrow{display:grid;gap:16px;background:#fff;border:1.5px solid var(--exline);border-radius:var(--r);
+  padding:16px;margin-top:8px;box-shadow:var(--exsh);transition:border-color .14s ease,box-shadow .14s ease}
+.exrow:hover{border-color:var(--exline2)}
 .exrb{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
-.exrb b{font-size:15px;color:var(--ink);font-weight:800;line-height:1.6}
-.exrb .mut{font-size:13px;color:var(--mut)}
+.exrb b{font-size:15px;color:var(--exink);font-weight:800;line-height:1.6}
+.exrb .mut{font-size:13px;color:var(--exmut)}
 .exacts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start;align-items:center}
 .exbtn{background:color-mix(in srgb,var(--c,#6B2D8C) 78%,#101828);color:#fff;border:0;border-radius:999px;
   padding:10px 16px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;
   display:inline-block;transition:filter .14s ease}
 .exbtn:hover{filter:brightness(1.08)}
 .exbtn:disabled{opacity:.5;cursor:default}
-.exghost{background:#fff;color:var(--ink2);border:1.5px solid var(--line2);border-radius:999px;
+.exghost{background:#fff;color:var(--exink2);border:1.5px solid var(--exline2);border-radius:999px;
   padding:9px 16px;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;
   display:inline-block;transition:border-color .14s ease,color .14s ease}
-.exghost:hover{border-color:var(--mut2);color:var(--ink)}
+.exghost:hover{border-color:var(--exmut2);color:var(--exink)}
 
 /* ===== الحالة الفاضية ===== */
 .exempty{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;
-  background:var(--soft);border:1.5px dashed var(--line2);border-radius:var(--r-lg);padding:24px 16px;margin-top:16px}
-.exempty b{font-size:16px;color:var(--ink)}
-.exempty p{margin:0;font-size:13px;color:var(--mut);max-width:38ch;line-height:1.8}
+  background:var(--exsoft);border:1.5px dashed var(--exline2);border-radius:var(--exr-lg);padding:24px 16px;margin-top:16px}
+.exempty b{font-size:16px;color:var(--exink)}
+.exempty p{margin:0;font-size:13px;color:var(--exmut);max-width:38ch;line-height:1.8}
 .exeic{width:48px;height:48px;border-radius:var(--r);display:grid;place-items:center;
-  background:#fff;color:color-mix(in srgb,var(--c,#6B2D8C) 72%,#101828);border:1px solid var(--line)}
+  background:#fff;color:color-mix(in srgb,var(--c,#6B2D8C) 72%,#101828);border:1px solid var(--exline)}
 
 /* ===== الصور ===== */
-.exfig{max-width:100%;max-height:280px;display:block;margin:0 0 16px;border-radius:var(--r-sm);
-  border:1px solid var(--line);background:#fff}
+.exfig{max-width:100%;max-height:280px;display:block;margin:0 0 16px;border-radius:var(--exr-sm);
+  border:1px solid var(--exline);background:#fff}
 .exfigfull{max-height:none;width:100%;margin-bottom:8px}
-.exoimg{max-width:100%;max-height:150px;display:block;border-radius:var(--r-sm);
-  border:1px solid var(--line);background:#fff}
+.exoimg{max-width:100%;max-height:150px;display:block;border-radius:var(--exr-sm);
+  border:1px solid var(--exline);background:#fff}
 .v2opt img.exoimg{margin:4px 0}
-.exsrc{font-size:12px;color:var(--mut2);margin:-4px 0 16px;font-weight:600}
-.exsrc::before{content:"· ";color:var(--line2)}
-.exhint{font-size:13px;color:var(--mut);text-align:center;margin:4px 0 16px}
+.exsrc{font-size:12px;color:var(--exmut2);margin:-4px 0 16px;font-weight:600}
+.exsrc::before{content:"· ";color:var(--exline2)}
+.exhint{font-size:13px;color:var(--exmut);text-align:center;margin:4px 0 16px}
 
 /* ===== رقائق الصعوبة: نفس اللون في الكروت والامتحان والـPDF ===== */
 .exd{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:3px 10px;
@@ -123,7 +123,7 @@
 .exd.e{color:var(--d-easy);background:var(--d-easy-bg);border-color:color-mix(in srgb,var(--d-easy) 18%,#fff)}
 .exd.m{color:var(--d-med);background:var(--d-med-bg);border-color:color-mix(in srgb,var(--d-med) 18%,#fff)}
 .exd.h{color:var(--d-hard);background:var(--d-hard-bg);border-color:color-mix(in srgb,var(--d-hard) 18%,#fff)}
-.exd.o{color:var(--mut);background:var(--soft);border-color:var(--line)}
+.exd.o{color:var(--exmut);background:var(--exsoft);border-color:var(--exline)}
 .exdbar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
 
 .exrowch{border-color:color-mix(in srgb,var(--c,#6B2D8C) 26%,#fff);background:linear-gradient(180deg,color-mix(in srgb,var(--c,#6B2D8C) 6%,#fff),#fff 70%)}
@@ -131,14 +131,14 @@
 .exrowset .exrb{flex:1;min-width:0}
 .exrowset .exacts{flex:none}
 
-.exghost.exdis{opacity:.55;pointer-events:none;border-style:dashed;background:var(--soft)}
-.exrowzero{background:var(--soft);box-shadow:none}
+.exghost.exdis{opacity:.55;pointer-events:none;border-style:dashed;background:var(--exsoft)}
+.exrowzero{background:var(--exsoft);box-shadow:none}
 
 /* ===== شاشة الامتحان: نفس لون التأكيد بدل بنفسجي v2 ===== */
-body.v2q .v2qbar i{background:color-mix(in srgb,var(--acc,#6B2D8C) 78%,#101828)!important}
+body.v2q .v2qbar i{background:color-mix(in srgb,var(--exacc,#6B2D8C) 78%,#101828)!important}
 body.v2q .v2next{background:color-mix(in srgb,var(--c,#6B2D8C) 78%,#101828)!important;color:#fff}
 body.v2q .v2next:disabled{opacity:.5}
-body.v2q .v2tag{border:1px solid var(--line)}
+body.v2q .v2tag{border:1px solid var(--exline)}
 
 /* ===== الاختيارات: حرف ثابت من اليمين + دايرة ثابتة ===== */
 body.v2q .v2opt{direction:rtl;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
