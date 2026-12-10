@@ -256,6 +256,12 @@ function cards(sid,g){
 }
 
 /* ---------- أزرار الدرس ---------- */
+function chapKey(ST){
+  if(ST.sec==='f')return 'f';
+  var s=window[GLB[ST.s]]||{};
+  if(ST.s==='ph'){var t=((s.units||[])[ST.i]||{}).t;var oi=ordIndex(t);if(oi>=0)return String(oi)}
+  return String(ST.i);
+}
 function skin(){
   if(!(AD().state()&&AD().state().play))document.body.classList.remove('pl-dark');
   var bar=document.getElementById('plLessonBar');
@@ -265,21 +271,30 @@ function skin(){
   if(!onLesson||!main){if(bar)bar.remove();return}
   if(bar)return;
   var n=lessonQs(ST.s,ST.sec,ST.i,ST.l).length;
-  if(n<1){
-    try{
-      if(window.AD_CONTENT_READY&&!window.AD_CONTENT_READY()&&window.AD_LOAD_CONTENT){
-        window.AD_LOAD_CONTENT().then(function(){setTimeout(function(){try{skin()}catch(e){}},200)});
-      }
-    }catch(e){}
+  if(n<1&&window.AD_CONTENT_READY&&!window.AD_CONTENT_READY()){
+    try{window.AD_LOAD_CONTENT&&window.AD_LOAD_CONTENT().then(function(){setTimeout(function(){try{skin()}catch(e){}},200)})}catch(e){}
     return;
   }
+  var g=chapKey(ST);
+  var left;
+  if(n>=3){
+    left='<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>'+
+         '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس ('+n+')</button>';
+  }else if(n>0){
+    left='<button class="pl-b g" onclick="PLAY.gameCh()"><span class="pl-bi">▶</span> لعبة الباب</button>'+
+         '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس ('+n+')</button>';
+  }else{
+    left='<button class="pl-b g" onclick="PLAY.gameCh()"><span class="pl-bi">▶</span> لعبة الباب</button>'+
+         '<button class="pl-b c" onclick="PLAY.cardsCh()"><span class="pl-bi">▤</span> كروت الباب</button>';
+  }
   var d=document.createElement('div'); d.id='plLessonBar'; d.className='pl-lbar';
-  d.innerHTML=(n>=3?'<button class="pl-b g" onclick="PLAY.gameL()"><span class="pl-bi">▶</span> لعبة الدرس ('+n+')</button>':'')+
-              '<button class="pl-b c" onclick="PLAY.cardsL()"><span class="pl-bi">▤</span> كروت الدرس ('+n+')</button>';
+  d.innerHTML=left;
   var hero=main.querySelector('.v2hero')||main.querySelector('.u3hdr');
   if(hero&&hero.parentNode) hero.parentNode.insertBefore(d,hero.nextSibling);
   else main.insertBefore(d,main.firstChild);
 }
+function gameCh(){var ST=AD().state();game(ST.s,chapKey(ST))}
+function cardsCh(){var ST=AD().state();cards(ST.s,chapKey(ST))}
 
 function gameL(){
   var ST=AD().state(); var list=lessonQs(ST.s,ST.sec,ST.i,ST.l); if(list.length<3)return;
@@ -298,5 +313,5 @@ function cardsL(){
   try{cards(st.s,g)}finally{pick=saved;noPool=false}
 }
 
-window.PLAY={screen:screen,game:game,cards:cards,close:close,skin:skin,gameL:gameL,cardsL:cardsL,_ans:null,_next:null,_flip:null,_prev:null,_nextc:null};
+window.PLAY={screen:screen,game:game,cards:cards,close:close,skin:skin,gameL:gameL,cardsL:cardsL,gameCh:gameCh,cardsCh:cardsCh,_ans:null,_next:null,_flip:null,_prev:null,_nextc:null};
 })();
