@@ -523,6 +523,25 @@
 
   function regTool() {
     if (window.TOOLS && !TOOLS.account) TOOLS.account = function () { accountSheet(); };
+    // the app's own settings screen also offers the new colours / light / font controls
+    if (!window.__ascSetWrapped && typeof window.settings === 'function') {
+      window.__ascSetWrapped = 1;
+      var origSet = window.settings;
+      window.settings = function () {
+        var r = origSet.apply(this, arguments);
+        try {
+          var m = document.getElementById('main');
+          if (m && !m.querySelector('.asc-theme-card')) {
+            var c = document.createElement('div');
+            c.className = 'card asc-theme-card';
+            c.innerHTML = '<h3 style="margin-top:0">الألوان والإضاءة</h3>' + themeCardHTML();
+            m.appendChild(c);
+            bindThemeCard(c);
+          }
+        } catch (e) {}
+        return r;
+      };
+    }
     updateAvatar();
     var drawer = document.getElementById('nbx-drawer');
     if (drawer && !drawer.querySelector('[data-nbx="account"]')) {
