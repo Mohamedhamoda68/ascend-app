@@ -149,3 +149,13 @@
 .sp-brand{font-size:22px}
 .sp-hi,.sp-sub,.sp-cta,.sp-bar,.sp-loading,.sp-brandwrap{position:relative;z-index:2}
 .sp-hi{font-size:23px}
+
+
+/* ضبط تركيب السبلاش: الشعار فوق، والطالب أكبر وأقرب للأرض */
+#spSplash .sp-brandwrap{position:absolute;top:calc(22px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);margin:0;gap:10px}
+#spSplash .sp-mark{width:52px;height:52px;border-radius:15px;font-size:28px}
+#spSplash .sp-brand{font-size:19px;letter-spacing:3px}
+#spSplash .sp-tag{font-size:9px;letter-spacing:4px;margin-top:3px}
+#spSplash .sp-fig{width:min(34vw,150px);bottom:31%}
+#spSplash .sp-arch{top:9%;width:min(70vw,300px)}
+#spSplash .sp-hi{margin-top:10px}
