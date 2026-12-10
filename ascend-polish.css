@@ -1,0 +1,62 @@
+/* ===== ASCEND final pass: rhythm, type scale, touch targets, transitions =====
+   Shell only. Nothing here touches lesson, question or explanation content. */
+
+/* font scale from the settings screen, applied to the whole app */
+body { font-size: calc(16px * var(--fs, 1)); }
+
+/* ambient light: warm or white, from the settings screen */
+html[data-light="warm"] body {
+  background-image:
+    radial-gradient(900px 520px at 85% -8%, rgba(var(--cyrgb), .16), transparent 60%),
+    radial-gradient(800px 600px at 5% 10%, rgba(251, 191, 36, .11), transparent 62%),
+    radial-gradient(700px 520px at 50% 110%, rgba(251, 146, 60, .10), transparent 66%);
+}
+html[data-light="white"] body {
+  background-image:
+    radial-gradient(900px 520px at 85% -8%, rgba(var(--cyrgb), .17), transparent 60%),
+    radial-gradient(800px 600px at 5% 10%, rgba(226, 240, 255, .12), transparent 62%),
+    radial-gradient(700px 520px at 50% 110%, rgba(148, 197, 255, .11), transparent 66%);
+}
+
+/* shell rhythm */
+.app { padding-inline: 15px; }
+.app > .card:first-of-type, .app > .grid:first-of-type { margin-top: 4px; }
+.top { padding: 4px 2px 12px; gap: 10px; }
+.brand h1 { font-size: 22px; letter-spacing: .1px; }
+.brand small { line-height: 1.5; }
+.crumbs { font-size: 13px; color: var(--mut); margin: 0 4px 10px; }
+h3.sec { margin: 24px 2px 12px; font-size: 17.5px; }
+.card { padding: 18px; border-radius: 20px; }
+.grid { gap: 12px; }
+
+/* comfortable touch targets */
+.bnav button { min-height: 54px; }
+.ibtn { min-width: 44px; min-height: 44px; }
+.btn { min-height: 44px; }
+
+/* motion that reads as smooth instead of jumpy */
+.card, .glass { animation-duration: .38s; }
+.btn, .ibtn, .bnav button { transition: background-color .18s ease, border-color .18s ease, transform .18s ease, color .18s ease; }
+#main { animation: asc-fade .32s ease both; }
+@keyframes asc-fade { from { opacity: .4 } to { opacity: 1 } }
+
+/* keyboard focus stays visible */
+:where(.btn, .ibtn, .bnav button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--cy); outline-offset: 2px;
+}
+
+/* 360px phones: tighter gutters, same order and content */
+@media (max-width: 380px) {
+  .app { padding-inline: 12px; }
+  .card { padding: 15px; border-radius: 18px; }
+  .brand h1 { font-size: 20px; }
+  .brand small { font-size: 11.5px; }
+  .bnav button { font-size: 11.5px; }
+  h3.sec { font-size: 16.5px; }
+}
+
+/* respect the phone's reduce-motion setting */
+@media (prefers-reduced-motion: reduce) {
+  #main, .card, .glass { animation: none; }
+  html { scroll-behavior: auto; }
+}

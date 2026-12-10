@@ -1,5 +1,5 @@
 // ASCEND service worker: small shell cached after first visit, PDFs cached only when opened.
-const V='ascend-v3-4';
+const V='ascend-v4-0';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{
   e.waitUntil((async()=>{
@@ -8,11 +8,9 @@ self.addEventListener('activate',e=>{
       await Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)));
     }catch(_){}
     try{await self.clients.claim()}catch(_){}
-    // one automatic refresh of open windows, so a new build replaces an old cached page without the user clearing data
-    try{
-      const cs=await self.clients.matchAll({type:'window'});
-      cs.forEach(c=>{try{const n=c.navigate(c.url);if(n&&n.catch)n.catch(()=>{})}catch(_){}});
-    }catch(_){}
+    // no forced reload of open windows: the shell is network-first, so a new build
+    // already shows on the next open. Auto-reloading here doubled every cold start.
+
   })());
 });
 self.addEventListener('fetch',e=>{
