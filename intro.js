@@ -9,11 +9,15 @@
 
   var DUR = 10000;
   var XFADE = 520;          // مدة التلاشي بين مشهدين
+  /* ٦ مشاهد — كل مشهد صورة واحدة. تبديل أي مشهد = استبدال الملف بنفس الاسم.
+     لو صورة مش موجودة، المشهد بيتشال من التتابع من غير أي خطأ. */
   var SRC = [
-    { src: 'intro/alley.jpg', label: 'الزقاق' },
-    { src: 'intro/door.jpg', label: 'الباب' },
-    { src: 'intro/vortex.jpg', label: 'الدوامة' },
-    { src: 'intro/logo.jpg', label: 'اللوجو' }
+    { src: 'intro/scene1_anxiety.jpg', label: 'قلق' },
+    { src: 'intro/scene2_door.jpg', label: 'الباب' },
+    { src: 'intro/scene3_vortex.jpg', label: 'الدوامة' },
+    { src: 'intro/scene4_app.jpg', label: 'شاشة التطبيق' },
+    { src: 'intro/scene5_desk.jpg', label: 'المكتب' },
+    { src: 'intro/scene6_logo.jpg', label: 'اللوجو' }
   ];
 
   var reduce = false;
