@@ -9,7 +9,7 @@
       el.textContent = arNum(base) + ' ملفات' + (extra ? ' + فيديو' : '');
     }
   };
-  function arNum(x){return String(x==null?'':x).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]});}
+  function arNum(x){return String(x==null?'':x);}
   var ESC=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 
   function blobs(){
@@ -96,7 +96,7 @@
   }
 
   /* ---------- lesson page ---------- */
-  var TYPE={'شرح':{bg:'#EAF1FB',fg:'#2E6BA8'},'ملخص':{bg:'#F1E9FA',fg:'#7A3E9D'},'أسئلة':{bg:'#E9F6EE',fg:'#1F7A4D'},'إجابات':{bg:'#EAF1FB',fg:'#2E6BA8'},'مراجعة':{bg:'#FDEFE3',fg:'#C06B22'},'بنك أسئلة':{bg:'#E9F6EE',fg:'#1F7A4D'}};
+  var TYPE={'شرح':{bg:'rgba(246,200,107,.12)',fg:'#F6C86B'},'ملخص':{bg:'rgba(246,200,107,.20)',fg:'#FFD98A'},'أسئلة':{bg:'rgba(246,200,107,.10)',fg:'#E9AE45'},'إجابات':{bg:'rgba(246,200,107,.10)',fg:'#E9AE45'},'مراجعة':{bg:'rgba(246,200,107,.16)',fg:'#FFE3A8'},'بنك أسئلة':{bg:'rgba(246,200,107,.10)',fg:'#E9AE45'}};
   function cleanTitle(t){
     t=String(t||'');
     t=t.replace(/^الدرس\s+[^:]{1,40}:\s*/,'');
@@ -494,7 +494,7 @@
 
 /* عدد أسئلة الدرس على كارت الدرس في شاشة الباب (يعمل مع أي طريقة رسم) */
 (function(){
-  function ar(n){ return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}); }
+  function ar(n){ return String(n); }
   function badge(){
     try{
       var s=(typeof st!=='undefined'&&st&&st.s)||null; if(!s) return;

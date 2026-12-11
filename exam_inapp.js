@@ -28,7 +28,7 @@
   }
   function ready() { document.body.classList.add('v2chap'); document.body.classList.remove('v2les', 'v2q', 'v2unit'); }
   function unitsOf(id) { try { var A = (window.ALL_SUBJ ? ALL_SUBJ() : (window.ALL || [])) || []; var s = A.filter(function (x) { return x.id === id; })[0]; return (s && s.units) || []; } catch (e) { return []; } }
-  function num(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function num(n) { return String(n); }
   var PL = {
     ch: { zero: 'مفيش أبواب', one: 'باب واحد', two: 'بابين', few: 'أبواب', many: 'باب' },
     ex: { zero: 'مفيش امتحانات', one: 'امتحان واحد', two: 'امتحانين', few: 'امتحانات', many: 'امتحان' },

@@ -384,11 +384,15 @@ body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:va
 #main .u3hdr .u3bc{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important}
 
 /* البانر على الشاشات الكبيرة: الصورة تملأ الكارت والنص فوقها */
+/* البانر: الصورة تملأ الكارت والنص فوقها (كل المقاسات زي الموك) */
+.v3hero{display:block;min-height:206px}
+.v3hero-art{position:absolute;inset:0;flex:none;background-position:34% 42%}
+.v3hero-art:after{background:linear-gradient(to left,rgba(8,20,38,.96) 0%,rgba(8,20,38,.86) 46%,rgba(8,20,38,.20) 88%,rgba(8,20,38,0) 100%),linear-gradient(0deg,rgba(4,11,22,.55),transparent 55%)}
+.v3hero-txt{position:relative;z-index:2;min-height:206px;max-width:74%;margin-inline-end:auto;padding:20px 18px;gap:7px}
+.v3brand{font-size:34px}
 @media (min-width:760px){
-  .v3hero{display:block;min-height:236px}
-  .v3hero-art{position:absolute;inset:0;flex:none;background-position:36% 42%}
-  .v3hero-art:after{background:linear-gradient(to left,rgba(8,20,38,.97) 0%,rgba(8,20,38,.88) 46%,rgba(8,20,38,.18) 86%,rgba(8,20,38,0) 100%)}
-  .v3hero-txt{position:relative;z-index:2;min-height:236px;max-width:60%;margin-inline-end:auto;padding:26px 28px;gap:8px}
+  .v3hero{min-height:236px}
+  .v3hero-txt{min-height:236px;max-width:60%;padding:26px 28px;gap:8px}
   .v3brand{font-size:40px}
 }
 
