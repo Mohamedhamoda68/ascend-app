@@ -60,7 +60,19 @@ def gen_links():
         p=p.strip()
         if not p.endswith('.pdf'): continue
         m=_re.match(r'units/([a-z]+)/\1_(\d+)-(\d+)_(.+)\.pdf$', p)
-        if not m: continue
+        if not m:
+            m2=_re.match(r'units/([a-z]+)/\1_c(\d+)_(.+)\.pdf$', p)
+            if m2:
+                sid,cu,rest=m2.group(1),m2.group(2),m2.group(3)
+                k=kind(rest)
+                if k:
+                    key='%s_ch%s'%(sid,cu)
+                    bucket.setdefault(key,{})
+                    rank=2 if rest.endswith('v2') else 1
+                    cur=bucket[key].get(k)
+                    if cur is None or rank>=cur[0]:
+                        bucket[key][k]=(rank,p)
+            continue
         sid,u,l,rest=m.group(1),m.group(2),m.group(3),m.group(4)
         k=kind(rest)
         if not k: continue

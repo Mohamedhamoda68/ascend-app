@@ -80,7 +80,7 @@
     /* ملفات مربوطة من الديسك (pdf_links.js) لما الدرس مالوش ملفات في بياناته */
     try{
       var LK=window.NB_PDF_LINKS||{};
-      var lk=LK[c.s+'_c'+(c.i+1)+'l'+(c.l+1)];
+      var lk=LK[c.s+'_c'+(c.i+1)+'l'+(c.l+1)]||LK[c.s+'_ch'+(c.i+1)];
       if(lk&&lk.length){
         c.lesson.pdfs=lk.map(function(x){return {k:x.k,p:x.p,t:String(c.lesson.t||'').replace(/^الدرس\s+[^:]+:\s*/,'')+' — '+x.k}});
         return withNote(c,c.lesson.pdfs);
