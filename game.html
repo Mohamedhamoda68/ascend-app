@@ -65,7 +65,7 @@
   <!-- ============ شاشة البداية ============ -->
   <div class="overlay on" id="ov-start">
     <div class="ov-card">
-      <div class="ov-chip">ASCEND · العب</div>
+      <div class="ov-chip">ASCEND · <span id="ov-subj">العب</span></div>
       <h1 class="ov-title">مطاردة التيار</h1>
       <p class="ov-sub">اجرِ في التلات مسارات. الأسئلة جاية في سكتك: جاوب صح تقوى، والوحش في الآخر محتاج قوة.</p>
 
@@ -150,5 +150,15 @@ document.write('<script src="bank/game_'+sj+'.js?v=1"><\/script>');})();
 <script src="bank/game_bank_all.js?v=1"></script>
 <script src="v2_math.js?v=1"></script>
 <script src="game.js?v=3"></script>
+<script>
+/* اسم المادة في شارة شاشة البداية — من ?subj= أو من ASCEND_RUNNER_SUBJECT، وبيرجع لـ«العب» لو مفيش باراميتر */
+(function(){
+  var m=location.search.match(/[?&]subj=([a-z]{2})/);
+  var sj=(window.ASCEND_RUNNER_SUBJECT||(m?m[1]:''))||'';
+  var N={ph:'فيزياء',ch:'كيمياء',bi:'أحياء',ar:'عربي',en:'إنجليزي',geo:'جيولوجيا'};
+  var el=document.getElementById('ov-subj');
+  if(el&&N[sj]) el.textContent=N[sj];
+})();
+</script>
 </body>
 </html>
