@@ -399,3 +399,7 @@ body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:va
 .lesson.s-ph,.lesson.s-ch,.lesson.s-en,.lesson.s-bi,.lesson.s-ar,.lesson.s-ge,.lesson.s-math,.lesson.s-fr{
   --cy:#F6C86B!important;--cy2:#E9AE45!important;--acc:#F6C86B!important;
 }
+
+/* زر لعبة الدرس في شريط الدرس: play.css كان بيحدد السماوي بخصوصية أعلى */
+body .pl-lbar .pl-b.g{background:linear-gradient(180deg,#FFE3A8,#E9AE45)!important;color:#2A1B02!important;border:1px solid rgba(255,227,168,.9)!important;box-shadow:0 8px 20px rgba(233,174,69,.30)!important}
+body .pl-lbar .pl-b.c{background:rgba(246,200,107,.14)!important;color:#F6C86B!important;border:1px solid rgba(246,200,107,.45)!important;box-shadow:none!important}
