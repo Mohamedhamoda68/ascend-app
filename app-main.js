@@ -736,7 +736,7 @@ function setTheme(v){const s=NBx.settings();s.theme=['dark','light','system'].in
 function resetAll(){NBx.dialog({title:'مسح كل البيانات؟',body:'سيُحذف التقدم والأخطاء والامتحانات والجدول والإعدادات من هذا الجهاز. صدّر نسخة احتياطية أولًا إن أردت الرجوع.',okText:'نعم، امسح كل شيء',danger:true,ok:()=>{['mh27','nib_tools','nib_sched','nib_settings'].forEach(k=>localStorage.removeItem(k));location.reload()}})}
 // ---------- router ----------
 function sig(){return JSON.stringify(st)}
-function R(push){try{annotateFiles()}catch(e){}document.body.classList.remove('home-light');document.body.classList.remove('pl-dark');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
+function R(push){try{annotateFiles()}catch(e){}try{seedPlan()}catch(e){}document.body.classList.remove('home-light');document.body.classList.remove('pl-dark');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
 if(push!==false&&sg!==_last&&_last!==''){try{history.pushState({st:JSON.parse(sg)},'')}catch(e){}}_last=sg;
 try{if(st.tool){if(!window.TOOLS||!TOOLS[st.tool]){st={};return R()}TOOLS[st.tool]()}else if(st.files)files();else if(st.videos&&window.NBV)NBV.screen();else if(st.myfiles&&window.NBF)NBF.screen();else if(st.backlog&&window.NBL)NBL.screen();else if(st.play&&window.PLAY){PLAY.screen()}else if(st.subjects)subjects();else if(!st.s)home();else if(st.sec)lesson();else subj()}catch(e){$('#main').innerHTML='<div class="warn">حدث خطأ أثناء عرض هذه الشاشة. <button class="btn" onclick="st={};R()">الرئيسية</button></div>';console.error(e)}
 try{if(window.PLAY&&!st.play)PLAY.skin()}catch(_){}
