@@ -270,3 +270,41 @@ body.v3home #v2blobs{display:none!important}
 .v3hero-art{order:2}
 .v3hero-txt{order:1;padding:18px 6px 16px 16px}
 .v3hero-art:after{background:linear-gradient(270deg,transparent 40%,rgba(10,27,51,.92) 100%),linear-gradient(0deg,rgba(4,11,22,.75),transparent 60%)}
+
+/* ---------- كروت المواد ---------- */
+body .sc{
+  background:linear-gradient(160deg,rgba(22,50,94,.96),rgba(9,22,42,.98))!important;
+  border:1px solid rgba(246,200,107,.24)!important;border-radius:22px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 12px 28px rgba(0,0,0,.32)!important;
+}
+body .sc .sic{
+  background:color-mix(in srgb,var(--c,#2F7BFF) 34%,#0B1B34)!important;
+  color:#fff!important;border:1px solid color-mix(in srgb,var(--c,#2F7BFF) 55%,transparent)!important;
+  box-shadow:0 0 16px color-mix(in srgb,var(--c,#2F7BFF) 30%,transparent)!important;
+}
+body .sc b{color:#fff!important}
+body .sc .mut{color:var(--v3-mut)!important}
+body .sc .bar{background:rgba(255,255,255,.10)!important;height:7px!important;border-radius:99px}
+body .sc .tag{border:1px solid rgba(246,200,107,.28)!important;color:var(--v3-gold2)!important;background:rgba(246,200,107,.10)!important}
+/* شريط الحالة أسفل الكارت */
+body .sc .tag.e,body .sc .tag.g{color:var(--v3-gold2)!important}
+
+/* ---------- كروت الإحصاء والأخطاء ---------- */
+body .stat{
+  background:linear-gradient(180deg,rgba(18,41,75,.92),rgba(9,22,42,.95))!important;
+  border:1px solid rgba(246,200,107,.20)!important;border-radius:18px!important;
+}
+body .stat b{color:#fff!important}
+body .stat span{color:var(--v3-mut)!important}
+/* سطور القوائم */
+body .lrow{border-bottom:1px solid rgba(246,200,107,.10)!important}
+body .lrow b{color:#fff}
+/* العناوين */
+body h3.sec,body .sec{color:var(--v3-gold2)!important}
+/* شريط v2 الداخلي */
+#v2head{
+  background:linear-gradient(180deg,rgba(9,22,42,.96),rgba(6,15,30,.9))!important;
+  border:1px solid rgba(246,200,107,.18)!important;border-radius:18px!important;
+}
+#v2head .v2hi,#v2head .v2h1{color:#fff!important}
+#v2head .v2back svg,#v2head .v2menu svg{stroke:var(--v3-gold2)!important}
