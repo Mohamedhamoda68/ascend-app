@@ -38,15 +38,18 @@ function open(path,title,dl){
  ov.innerHTML=`<div class="nbpv-h"><button class="nbpv-x" aria-label="إغلاق">✕</button><b>${E(title||'ملف PDF')}</b><span class="nbpv-n"></span><a class="nbpv-d" href="${u}" download="${E(dl||path.split('/').pop())}">تنزيل</a></div><div class="nbpv-b"><div class="nbpv-m">جارٍ فتح الملف…</div></div>`;
  document.body.appendChild(ov);ov.querySelector('.nbpv-x').onclick=close;
  const body=ov.querySelector('.nbpv-b'),msg=ov.querySelector('.nbpv-m'),cnt=ov.querySelector('.nbpv-n');
- const FB=()=>{body.innerHTML='<iframe src="'+u+'" style="width:100%;height:100%;min-height:70vh;border:0;background:#fff"></iframe>'};if(!init()){FB();return}
- pdfjsLib.getDocument({url:u,disableFontFace:true,useSystemFonts:false}).promise.then(doc=>{cur=doc;msg.remove();cnt.textContent=doc.numPages+' صفحة';
+ const FB=()=>{body.innerHTML='<iframe src="'+u+'" style="width:100%;height:100%;min-height:70vh;border:0;background:#fff"></iframe>'};
+ let done=0;const wd=setTimeout(()=>{if(!done){done=1;try{FB()}catch(e){}}},12000);
+ const ok=()=>{done=1;clearTimeout(wd)};const fail=()=>{ok();try{FB()}catch(e){}};
+ if(!init()){ok();FB();return}
+ try{pdfjsLib.getDocument({url:u,disableFontFace:true,useSystemFonts:false}).promise.then(doc=>{if(done){try{doc.destroy()}catch(e){}return}ok();cur=doc;msg.remove();cnt.textContent=doc.numPages+' صفحة';
   const W=Math.max(280,body.clientWidth-16),dpr=Math.min(2,window.devicePixelRatio||1);
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const c=en.target;if(c._d)return;c._d=1;io.unobserve(c);
     doc.getPage(c._n).then(pg=>{const v0=pg.getViewport({scale:1}),sc=(W/v0.width)*dpr,v=pg.getViewport({scale:sc});c.width=v.width;c.height=v.height;pg.render({canvasContext:c.getContext('2d'),viewport:v})})}),{root:body,rootMargin:'600px 0px'});
   doc.getPage(1).then(p1=>{const v=p1.getViewport({scale:1}),h=W*v.height/v.width;
    for(let i=1;i<=doc.numPages;i++){const c=document.createElement('canvas');c._n=i;c.className='nbpv-c';c.style.width=W+'px';c.style.height=h+'px';c.width=2;c.height=2;body.appendChild(c);io.observe(c)}
    body.querySelectorAll('canvas').forEach(c=>{c.style.height='auto'})})
- }).catch(()=>{FB()})}
+ }).catch(fail)}catch(e){fail()}}
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&ov)close()});
 const KINDS=[['notes','ملزمة الشرح','#27C8F0'],['review','مراجعة سريعة','#F4C65B'],['laws','القوانين','#A78BFA'],['defs','التعريفات','#35D69A'],['questions','أسئلة وتدريبات','#FF8A65'],['answers','إجابات','#F59E0B']];
 const EXN={ph:'الفيزياء',ch:'الكيمياء',bi:'الأحياء',ar:'العربية',en:'الإنجليزية'};
