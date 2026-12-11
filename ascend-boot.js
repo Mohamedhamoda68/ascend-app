@@ -377,7 +377,10 @@
     loadPhaseB();
   }
 
+  var phaseBStarted = false;
   function loadPhaseB() {
+    if (phaseBStarted) return;
+    phaseBStarted = true;
     var i = 0;
     function next() {
       if (i >= PHASE_B.length) {
@@ -394,6 +397,9 @@
     if ('requestIdleCallback' in window) requestIdleCallback(function () { next(); }, { timeout: 1500 });
     else setTimeout(next, 900);
   }
+
+  /* phase B must not depend on the door scene having run */
+  setTimeout(function () { try { loadPhaseB(); } catch (e) {} }, 2500);
 
   /* ---------- public api ---------- */
   var ASCEND = window.ASCEND = {
