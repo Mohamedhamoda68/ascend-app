@@ -363,3 +363,14 @@ body .pl-o.bad{background:rgba(255,99,99,.18)!important;border-color:#FF6363!imp
   border:1px solid rgba(246,200,107,.45)!important;border-radius:16px!important;
   box-shadow:0 0 18px rgba(246,200,107,.25), inset 0 1px 0 rgba(255,255,255,.12)!important;
 }
+
+/* كروت المواد: كحلي + دهبي */
+#main .card.sc{background:linear-gradient(160deg,#12305A 0%,#0A1B33 100%)!important;border:1px solid rgba(246,200,107,.30)!important;box-shadow:0 14px 30px rgba(0,0,0,.35)!important}
+#main .card.sc .sic{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important;border:1px solid rgba(246,200,107,.30)!important}
+#main .card.sc .sic svg,#main .card.sc .sic svg *{stroke:var(--v3-gold2)!important}
+#main .card.sc .bar{background:rgba(255,255,255,.10)!important}
+#main .card.sc .bar>div{background:linear-gradient(90deg,#FFE3A8,#E9AE45)!important}
+#main .card.sc .tag.e{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important;border:1px solid rgba(246,200,107,.30)!important}
+#main .card.sc .mut{color:#9DB2CE!important}
+#main .card.sc b{color:#F4F8FF!important}
+body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important}
