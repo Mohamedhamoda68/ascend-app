@@ -1,5 +1,5 @@
 // ASCEND service worker: small shell cached after first visit, PDFs cached only when opened.
-const V='ascend-v9-0';
+const V='ascend-v9-0-0bedfa5c';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{
   e.waitUntil((async()=>{
@@ -36,9 +36,8 @@ self.addEventListener('fetch',e=>{
     e.respondWith(fetch(r,{cache:'reload'}).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
       .catch(()=>caches.open(V).then(c=>c.match(r)).then(h=>h||Response.error())));
   }else{
-    e.respondWith(caches.open(V).then(c=>c.match(r).then(h=>{
-      const n=fetch(r).then(x=>{if(x.ok)c.put(r,x.clone());return x}).catch(()=>h);
-      return h||n;
-    })));
+    // شبكة أولًا لكل ملفات التطبيق: البيلد الجديد يظهر من أول فتح، والكاش احتياطي أوفلاين فقط
+    e.respondWith(fetch(r,{cache:'reload'}).then(x=>{if(x.ok){const cp=x.clone();caches.open(V).then(c=>c.put(r,cp))}return x})
+      .catch(()=>caches.open(V).then(c=>c.match(r)).then(h=>h||Response.error())));
   }
 });
