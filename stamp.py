@@ -16,6 +16,23 @@ def stamp(f):
     n=PAT.sub(rep,s)
     if n!=s: open(p,'w',encoding='utf-8').write(n)
     return n!=s
+
+# ---- بيان الملفات المفتوحة: يتولد من الملفات الموجودة فعلاً في المستودع، مش قائمة يدوية ----
+import subprocess
+def gen_manifest():
+    try:
+        out=subprocess.run(['git','ls-files','*.pdf'],capture_output=True,text=True,check=True).stdout
+    except Exception:
+        return False
+    paths=[p.strip() for p in out.split('\n') if p.strip().endswith('.pdf')]
+    body='window.NB_PDF_MANIFEST=Object.create(null);[' + ','.join('"%s"'%p.replace('\\','\\\\').replace('"','\\"') for p in paths) + '].forEach(function(p){window.NB_PDF_MANIFEST[p]=1});\n'
+    fp=os.path.join(ROOT,'pdf_manifest.js')
+    old=open(fp,encoding='utf-8').read() if os.path.isfile(fp) else ''
+    if old==body: return False
+    open(fp,'w',encoding='utf-8').write(body)
+    return True
+print('pdf_manifest.js', 'updated' if gen_manifest() else 'same')
+
 # المحمّلات الداخلية الأول، بعدين boot، بعدين index (لأن بصمة كل واحد بتدخل في اللي فوقه)
 for f in ['app-main.js','app.js','space.js','v2.js','play.js','ascend-boot.js','index.html']:
     print(f, 'updated' if stamp(f) else 'same')
