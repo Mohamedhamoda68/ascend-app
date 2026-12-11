@@ -73,17 +73,46 @@
         '<span class="v2vt"><b>'+ESC(v.title||'شاهد الشرح')+'</b>'+(v.teacher?'<i>'+ESC(v.teacher)+'</i>':'')+'<span class="v2vin">▶ يشتغل جوه التطبيق</span></span></button>';
     }).join('')+'</div>';
   }
+  /* شرائح الدرس الخمسة: نفس الخمس كلمات بنفس الترتيب في كل مادة.
+     أي ملف مش من الخمس بيتعرض في الآخر بلقبه زي ما هو — مفيش ملف بيتخفي ومفيش شريحة بتتملى بملف متكرر. */
+  var SLOT_ORDER=['شرح','ملخص','أسئلة','إجابات','مراجعة'];
+  var SLOT_KEY={'sharh':'شرح','molakhas':'ملخص','summary':'ملخص','notes':'شرح','defs':'ملخص',
+                'asela':'أسئلة','qs':'أسئلة','questions':'أسئلة','egabat':'إجابات','answers':'إجابات',
+                'moragaa':'مراجعة','review':'مراجعة'};
+  function slotOf(f){
+    if(SLOT_ORDER.indexOf(f.k)>=0) return f.k;
+    var m=/(sharh|molakhas|summary|notes|defs|asela|qs|questions|egabat|answers|moragaa|review)(?:_v\d+)?\.pdf$/i.exec(String(f.p||''));
+    return m?(SLOT_KEY[m[1].toLowerCase()]||null):null;
+  }
+  function normSlots(files){
+    var bySlot={},extra=[];
+    files.forEach(function(f){
+      var k=slotOf(f);
+      if(!k){ extra.push(f); return; }
+      var cur=bySlot[k];
+      if(!cur) bySlot[k]=f;
+      else if(!cur.pg&&f.pg) bySlot[k]=f;   /* النسخة اللي معاها عدد صفحات أوثق */
+    });
+    var out=SLOT_ORDER.filter(function(k){return bySlot[k]}).map(function(k){
+      var f=bySlot[k];
+      /* عدد الصفحات المخزّن في البيانات مابيتعرضش لملف بيتخدم من raw: الرقم بيتغيّر مع أي توليد،
+         والقارئ نفسه بيقرأ العدد الحقيقي من الملف لما يتفتح. */
+      var pg=/^https?:/i.test(String(f.p||''))?0:f.pg;
+      return {k:k,p:f.p,t:f.t,pg:pg};
+    });
+    return out.concat(extra);
+  }
   function lessonFiles(){
     var c=cur(); if(!c||!c.lesson) return [];
     var f=((c.lesson.pdfs)||[]).filter(function(x){return x&&x.p});
-    if(f.length) return withNote(c,f);
+    if(f.length) return withNote(c,normSlots(f));
     /* ملفات مربوطة من الديسك (pdf_links.js) لما الدرس مالوش ملفات في بياناته */
     try{
       var LK=window.NB_PDF_LINKS||{};
       var lk=LK[c.s+'_c'+(c.i+1)+'l'+(c.l+1)]||LK[c.s+'_ch'+(c.i+1)];
       if(lk&&lk.length){
         c.lesson.pdfs=lk.map(function(x){return {k:x.k,p:x.p,t:String(c.lesson.t||'').replace(/^الدرس\s+[^:]+:\s*/,'')+' — '+x.k}});
-        return withNote(c,c.lesson.pdfs);
+        return withNote(c,normSlots(c.lesson.pdfs));
       }
     }catch(e){}
     /* الدرس ممكن يكون نسخة من الهيكل بملفات فاضية، فنقرأ من بيانات المادة نفسها */
@@ -91,7 +120,7 @@
       var S=subjectObj(c.s); if(!S) return f;
       var u=(S.units||[])[c.sec==='f'?c.i:c.i]; if(!u) return f;
       var L=(u.lessons||[])[c.l]; if(!L) return f;
-      return withNote(c,((L.pdfs)||[]).filter(function(x){return x&&x.p}));
+      return withNote(c,normSlots(((L.pdfs)||[]).filter(function(x){return x&&x.p})));
     }catch(e){ return f; }
   }
   function qset(){
