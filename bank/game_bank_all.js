@@ -12,7 +12,7 @@
   function hasD(t){ return /[0-9\u0660-\u0669]/.test(String(t || '')); }
 
   var QS = (location.search.match(/[?&]subj=([a-z]{2})/) || [])[1] || 'ph';
-  var RX = new RegExp('^' + QS + '\\|\\d\\|\\d$');
+  var RX = new RegExp('^' + QS + '\\|\\d+\\|\\d+$');
   window.ASCEND_RUNNER_SUBJECT = QS;
   Object.keys(V).forEach(function(k){
     if(!RX.test(k)) return;
@@ -36,6 +36,23 @@
       });
     }
   });
+
+  /* بنك المادة المحوّل (exam/bank → شكل اللعبة) لو اتحمّل */
+  var G = (window.ASCEND_GAME_BANK && window.ASCEND_GAME_BANK[QS]) || null;
+  if(G){
+    Object.keys(G).forEach(function(k){
+      if(!RX.test(k)) return;
+      var arr = G[k] || [];
+      for(var i = 0; i < arr.length; i++){
+        var q = arr[i];
+        if(!q || !q.q || !q.o || q.o.length < 3 || typeof q.a !== 'number') continue;
+        var nk = norm(q.q);
+        if(seen[nk]) continue;
+        seen[nk] = 1;
+        out.push(q);
+      }
+    });
+  }
 
   var B = window.ASCEND_RUNNER_BANK || {};
   B.subject = QS;
