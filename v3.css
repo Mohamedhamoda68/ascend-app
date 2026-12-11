@@ -308,3 +308,58 @@ body h3.sec,body .sec{color:var(--v3-gold2)!important}
 }
 #v2head .v2hi,#v2head .v2h1{color:#fff!important}
 #v2head .v2back svg,#v2head .v2menu svg{stroke:var(--v3-gold2)!important}
+
+/* ================= إزالة البنفسجي من شاشات v2 وتحويله لكحلي/دهبي ================= */
+body.v2les .u3hdr,body.v2chap #main .u3hdr,body.v2unit #main .u3hdr,.v2hero{
+  background:linear-gradient(135deg,#0C2244 0%,#123561 55%,#0A1B33 100%)!important;
+  border:1px solid rgba(246,200,107,.32)!important;
+  box-shadow:0 16px 34px rgba(0,0,0,.42)!important;
+}
+.v2hero:before,.v2hero:after{background:rgba(246,200,107,.08)!important}
+body.v2les .u2tab.on,body.v2les .u5open.on,body.v2les .chip.on,body.v2les .btn.pri,
+.v2next,.v2drill,.v2game,.v2rreveal,.v2fchip.on{
+  background:linear-gradient(180deg,#FFE3A8,#E9AE45)!important;color:#2A1B02!important;
+  border:1px solid rgba(255,227,168,.9)!important;
+  box-shadow:0 10px 24px rgba(233,174,69,.28)!important;
+}
+.v2qbar{background:rgba(255,255,255,.12)!important}
+.v2qbar i{background:linear-gradient(90deg,#FFE3A8,#E9AE45)!important}
+body.v2les .u5ic,body.v2les .u5open,body.v2les .nbx-fr .nbx-k,body.v2les .nbx-fr button,
+body.v2sub #main .sgrid .sic,body.v2chap #main .u3num,body.v2unit #main .u3num,
+body.v2play #main .tag,body.v2tool #main .tag,body.v2sub #main .tag,body.v2files #main .tag,body.v2home #main .tag,
+body.v2les .tag{
+  background:rgba(246,200,107,.12)!important;color:var(--v3-gold2)!important;
+  border:1px solid rgba(246,200,107,.22)!important;
+}
+body.v2play #main .btn,body.v2play #main .card button:not(.tag),body.v2play #main .row button.btn,body.v2play #main .row button.btn.pri,
+body.v2tool #main .btn,body.v2tool #main button.btn{
+  background:linear-gradient(180deg,rgba(255,227,168,.18),rgba(246,200,107,.08))!important;
+  color:var(--v3-gold2)!important;border:1px solid rgba(246,200,107,.35)!important;
+}
+body.v2play #main .row button.on,body.v2play #main .row button[aria-pressed="true"]{
+  background:linear-gradient(180deg,#FFE3A8,#E9AE45)!important;color:#2A1B02!important;
+}
+body.v2les nav.bnav button.on,body.v2q nav.bnav button.on{color:var(--v3-gold)!important}
+.v2nb.on{color:var(--v3-gold)!important}
+.v2nb.on svg{stroke:var(--v3-gold)!important}
+body.v2tool #main input[type=checkbox]{accent-color:var(--v3-gold)!important}
+.nbpv-x{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important}
+
+/* أزرار العب: أساسي دهبي وثانوي إطار دهبي */
+body .pl-b.g{background:linear-gradient(180deg,#FFE3A8,#E9AE45)!important;color:#2A1B02!important;border:1px solid rgba(255,227,168,.9)!important}
+body .pl-b.c{background:rgba(246,200,107,.12)!important;color:var(--v3-gold2)!important;border:1px solid rgba(246,200,107,.38)!important}
+body .pl-chap{background:linear-gradient(150deg,rgba(22,50,94,.92),rgba(9,22,42,.96))!important;border:1px solid rgba(246,200,107,.22)!important}
+body .pl-hero{background:linear-gradient(135deg,#0C2244,#123561 60%,#0A1B33)!important;border:1px solid rgba(246,200,107,.32)!important}
+body .pl-stats div{background:linear-gradient(180deg,rgba(18,41,75,.92),rgba(9,22,42,.95))!important;border:1px solid rgba(246,200,107,.20)!important}
+body .pl-stats b{color:var(--v3-gold2)!important}
+body .pl-box{background:linear-gradient(180deg,#0B1B34,#071429)!important;border:1px solid rgba(246,200,107,.28)!important}
+body .pl-o{background:rgba(246,200,107,.08)!important;border:1px solid rgba(246,200,107,.25)!important;color:#EAF2FF!important}
+body .pl-o.ok{background:rgba(53,214,154,.20)!important;border-color:#35D69A!important}
+body .pl-o.bad{background:rgba(255,99,99,.18)!important;border-color:#FF6363!important}
+
+/* التاب النشط كبسولة دهبي */
+#bnav button.on{
+  background:linear-gradient(180deg,rgba(246,200,107,.26),rgba(246,200,107,.10))!important;
+  border:1px solid rgba(246,200,107,.45)!important;border-radius:16px!important;
+  box-shadow:0 0 18px rgba(246,200,107,.25), inset 0 1px 0 rgba(255,255,255,.12)!important;
+}
