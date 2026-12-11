@@ -34,7 +34,7 @@ def gen_manifest():
         else:
             url=p
         pairs.append('"%s":"%s"'%(p.replace('\\','\\\\').replace('"','\\"'), url.replace('"','\\"')))
-    body='window.NB_PDF_MANIFEST=Object.create(null);window.NB_PDF_SHA="%s";{%s}.constructor.assign(window.NB_PDF_MANIFEST,{%s});\n'%(sha,'',','.join(pairs))
+    body='window.NB_PDF_MANIFEST=Object.assign(Object.create(null),{%s});window.NB_PDF_SHA="%s";\n'%(','.join(pairs),sha)
     fp=os.path.join(ROOT,'pdf_manifest.js')
     old=open(fp,encoding='utf-8').read() if os.path.isfile(fp) else ''
     if old==body: return False
