@@ -286,7 +286,7 @@
       return;
     }
     var c=cur(); if(!c) return;
-    document.body.classList.add('v2les'); blobs(); V2.nav();
+    document.body.classList.add('v2les','v4les'); blobs(); V2.nav();
     var files=lessonFiles();
     var pct=lessonPct();
     var nm=name()||'محمد';

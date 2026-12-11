@@ -17,15 +17,24 @@ def stamp(f):
     if n!=s: open(p,'w',encoding='utf-8').write(n)
     return n!=s
 
-# ---- بيان الملفات المفتوحة: يتولد من الملفات الموجودة فعلاً في المستودع، مش قائمة يدوية ----
+# ---- بيان الملفات المفتوحة: يتولد من ملفات المستودع، وPDF بيتخدم من raw مثبت على الكوميت ----
 import subprocess
+RAW='https://raw.githubusercontent.com/Mohamedhamoda68/ascend-app/'
 def gen_manifest():
     try:
         out=subprocess.run(['git','ls-files','*.pdf'],capture_output=True,text=True,check=True).stdout
+        sha=subprocess.run(['git','rev-parse','HEAD'],capture_output=True,text=True,check=True).stdout.strip()
     except Exception:
         return False
     paths=[p.strip() for p in out.split('\n') if p.strip().endswith('.pdf')]
-    body='window.NB_PDF_MANIFEST=Object.create(null);[' + ','.join('"%s"'%p.replace('\\','\\\\').replace('"','\\"') for p in paths) + '].forEach(function(p){window.NB_PDF_MANIFEST[p]=1});\n'
+    pairs=[]
+    for p in paths:
+        if p.startswith(('files/','units/','exam/')):
+            url=RAW+sha+'/'+p
+        else:
+            url=p
+        pairs.append('"%s":"%s"'%(p.replace('\\','\\\\').replace('"','\\"'), url.replace('"','\\"')))
+    body='window.NB_PDF_MANIFEST=Object.create(null);window.NB_PDF_SHA="%s";{%s}.constructor.assign(window.NB_PDF_MANIFEST,{%s});\n'%(sha,'',','.join(pairs))
     fp=os.path.join(ROOT,'pdf_manifest.js')
     old=open(fp,encoding='utf-8').read() if os.path.isfile(fp) else ''
     if old==body: return False

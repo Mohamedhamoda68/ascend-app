@@ -1,0 +1,5 @@
+# Jekyll build for GitHub Pages.
+# The shell is published; the PDFs are not. They are served from
+# raw.githubusercontent.com pinned to a commit, so a deploy stays small.
+exclude:
+  - "**/*.pdf"

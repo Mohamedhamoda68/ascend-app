@@ -1,5 +1,5 @@
 /* ===== v4 — ASCEND cinematic language, applied to the lesson screen =====
-   Tokens taken from the reference demo: base #020817, surface #102653,
+   Tokens from the reference demo: base #020817, surface #102653,
    gold #ffd16a, sky #36d8ff. No violet anywhere.
    Scoped to body.v4les so nothing else on the app changes yet. */
 
@@ -7,114 +7,155 @@ body.v4les{
   --v4-base:#020817; --v4-surface:#102653; --v4-line:#244c86;
   --v4-gold:#ffd16a; --v4-gold-deep:#b38a4a; --v4-sky:#36d8ff;
   --v4-text:#eaf2ff; --v4-mut:#aebfdd;
-  background:radial-gradient(1200px 600px at 80% -10%,#0a2450 0%,#020817 55%,#020817 100%)!important;
+  background:
+    radial-gradient(900px 520px at 85% -8%,#0b2a58 0%,rgba(2,8,23,0) 62%),
+    radial-gradient(700px 420px at 10% 105%,#07203f 0%,rgba(2,8,23,0) 60%),
+    #020817!important;
   color:var(--v4-text);
 }
 
 /* ---- shell ---- */
-body.v4les #top{background:rgba(2,8,23,.86);border-bottom:1px solid #24446f}
-body.v4les #bnav{background:rgba(7,21,46,.96);border-top:1px solid #24446f}
+body.v4les #top{background:rgba(2,8,23,.88);border-bottom:1px solid #24446f;backdrop-filter:blur(12px)}
+body.v4les #bnav{background:rgba(7,21,46,.97);border-top:1px solid #24446f}
+body.v4les #bnav button.on{color:var(--v4-gold)}
+body.v4les #bnav button.on svg{filter:drop-shadow(0 0 10px rgba(255,209,106,.55))}
 
-/* ---- lesson header ---- */
-body.v4les .lesson>.tag{
-  background:rgba(54,216,255,.12);border:1px solid rgba(54,216,255,.4);
-  color:#bfeaff;border-radius:99px;padding:5px 12px;font-size:11.5px;font-weight:700
+/* ---- lesson header (v2 head + hero) ---- */
+body.v4les .v2head{
+  background:linear-gradient(145deg,#102653ef,#091833);
+  border:1px solid var(--v4-line);border-radius:21px;
+  box-shadow:0 12px 35px rgba(0,0,0,.35);padding:16px
 }
-body.v4les .lesson>.tag.g,
-body.v4les .lesson>.tag.e{background:rgba(255,209,106,.14);border-color:rgba(255,209,106,.45);color:#ffe3a6}
-body.v4les .lesson>h2{
-  font-size:23px;line-height:1.5;margin:12px 0 10px;font-weight:900;letter-spacing:0;
-  background:linear-gradient(100deg,#ffffff,#bfe6ff 60%,#8fd4ff);
-  -webkit-background-clip:text;background-clip:text;color:transparent
+body.v4les .v2hero{
+  background:
+    radial-gradient(420px 220px at 88% -20%,rgba(54,216,255,.16),rgba(2,8,23,0) 70%),
+    linear-gradient(145deg,#123a72,#0a1d3d);
+  border:1px solid #337ac2;border-radius:25px;
+  box-shadow:0 18px 45px rgba(0,0,0,.4);overflow:hidden;position:relative
 }
+body.v4les .v2hero:after{
+  content:"";position:absolute;width:270px;height:270px;border:1px solid rgba(54,216,255,.22);
+  border-radius:50%;left:-90px;top:-110px;box-shadow:0 0 60px rgba(54,216,255,.16)
+}
+body.v4les .v2chip{
+  background:rgba(54,216,255,.12);border:1px solid rgba(54,216,255,.42);
+  color:#bfeaff;border-radius:99px;font-weight:800;font-size:11.5px
+}
+body.v4les .v2ht{
+  font-size:24px;line-height:1.45;font-weight:900;color:#fff;margin:10px 0 8px;
+  text-shadow:0 2px 18px rgba(0,0,0,.45)
+}
+body.v4les .v2hs{color:#c4d6f3;font-size:12.5px;line-height:1.8}
+body.v4les .v2cta{
+  background:linear-gradient(100deg,#ffd77a,#e99d35);border:0;color:#1b2041;
+  border-radius:99px;font-weight:900;padding:12px 20px;
+  box-shadow:0 10px 26px rgba(233,157,53,.28)
+}
+body.v4les .v2cta:hover{filter:brightness(1.05)}
 
-/* ---- pill tabbar (the reference's .tabbar) ---- */
-body.v4les .ltools{display:block;margin:12px 0 4px}
-body.v4les .chips{
-  display:flex;gap:7px;padding:5px;margin:0 0 14px;
-  background:#07152e;border:1px solid #203f6c;border-radius:99px;
-  overflow-x:auto;scrollbar-width:none
-}
-body.v4les .chips::-webkit-scrollbar{display:none}
-body.v4les .chip{
-  flex:0 0 auto;background:transparent;border:0;color:#a9b9d5;
-  padding:10px 16px;border-radius:99px;font-size:12.5px;font-weight:700;
-  white-space:nowrap;transition:background .18s,color .18s
-}
-body.v4les .chip:hover{color:#e6f3ff}
-body.v4les .chip.on,
-body.v4les .chip[aria-current="true"]{
-  background:linear-gradient(90deg,#ffd16a,#e99d35);color:#141a2e;
-  box-shadow:0 0 18px rgba(255,209,106,.35)
-}
+/* ---- progress bar ---- */
+body.v4les .pl-lbar{background:#07152e;border:1px solid #203f6c;border-radius:99px;padding:5px}
+body.v4les .pl-b{background:transparent;color:#a9b9d5;border-radius:99px;font-weight:800;font-size:11.5px}
+body.v4les .pl-b.g,
+body.v4les .pl-b.c{background:linear-gradient(90deg,#ffd16a,#e99d35);color:#141a2e;box-shadow:0 0 16px rgba(255,209,106,.3)}
 
-/* ---- cards ---- */
+/* ---- note strip ---- */
+body.v4les .v2note{
+  background:linear-gradient(145deg,rgba(255,209,106,.10),rgba(9,24,51,.92));
+  border:1px solid rgba(255,209,106,.35);border-radius:16px;color:#f2f7ff
+}
+body.v4les .v2nf{color:var(--v4-gold)}
+
+/* ---- video cards ---- */
+body.v4les .v2vid{
+  background:linear-gradient(145deg,#102653ef,#091833);
+  border:1px solid var(--v4-line);border-radius:18px;
+  box-shadow:0 10px 28px rgba(0,0,0,.32)
+}
+body.v4les .v2vb{background:#132b58;border:1px solid #2b4d80;border-radius:14px;overflow:hidden}
+body.v4les .v2vth{color:#eaf2ff;font-weight:800}
+body.v4les .v2vpl{
+  background:linear-gradient(100deg,#ffd77a,#e99d35);color:#141a2e;
+  box-shadow:0 0 22px rgba(255,209,106,.35)
+}
+body.v4les .v2vt{color:#ffffff;font-weight:800}
+body.v4les .v2vin{color:var(--v4-mut);font-size:11.5px}
+
+/* ---- sections and file list ---- */
+body.v4les .v2sec{
+  background:linear-gradient(145deg,#102653ef,#091833);
+  border:1px solid var(--v4-line);border-radius:21px;
+  box-shadow:0 12px 35px rgba(0,0,0,.32)
+}
+body.v4les .v2sec h3,
+body.v4les .v2sec b{color:#fff}
+body.v4les .v2files{
+  background:linear-gradient(145deg,#102653ef,#091833);
+  border:1px solid var(--v4-line);border-radius:21px;
+  box-shadow:0 12px 35px rgba(0,0,0,.32)
+}
+body.v4les .v2exbar{background:rgba(255,209,106,.10);border:1px solid rgba(255,209,106,.32);border-radius:16px}
+
+/* ---- generic pieces still used inside the screen ---- */
 body.v4les .card{
   background:linear-gradient(145deg,#102653ef,#091833);
   border:1px solid var(--v4-line);border-radius:21px;
   box-shadow:0 12px 35px rgba(0,0,0,.35)
 }
-body.v4les .card>h3,
-body.v4les .card>b{color:#ffffff}
 body.v4les .mut{color:var(--v4-mut)}
-
-/* ---- summary block ---- */
-body.v4les .sum{
-  background:linear-gradient(145deg,rgba(255,209,106,.10),rgba(9,24,51,.9));
-  border:1px solid rgba(255,209,106,.35);border-radius:21px;
-  padding:16px 17px;margin-top:14px;color:var(--v4-text)
-}
-body.v4les .sum>b{color:var(--v4-gold);font-size:15px;display:block;margin-bottom:8px}
-body.v4les .sum li{color:#e6eeff}
-body.v4les .sum li::marker{color:var(--v4-gold)}
-
-/* ---- explanation boxes ---- */
-body.v4les .box{
-  background:rgba(16,38,83,.72);border:1px solid #2a4d84;border-radius:16px;
-  margin:12px 0;overflow:hidden
-}
-body.v4les .box .bh{
-  background:rgba(54,216,255,.10);border-bottom:1px solid #2a4d84;
-  color:#bfeaff;font-weight:800;font-size:12.5px;padding:8px 13px
-}
-body.v4les .box .bt{padding:11px 13px;line-height:1.9}
-body.v4les .box.law{border-color:rgba(255,209,106,.42);background:rgba(255,209,106,.06)}
-body.v4les .box.law .bh{background:rgba(255,209,106,.12);color:#ffe3a6;border-bottom-color:rgba(255,209,106,.3)}
-body.v4les .box.def{border-color:rgba(54,216,255,.4)}
-body.v4les .box.note{border-color:rgba(255,209,106,.3)}
-body.v4les .box.note .bh{background:rgba(255,209,106,.08);color:#ffe3a6}
-
-/* ---- buttons ---- */
-body.v4les .btn{
-  background:#132b58;border:1px solid #2b4d80;color:#dbe8ff;
-  border-radius:12px;font-weight:700
-}
+body.v4les .btn{background:#132b58;border:1px solid #2b4d80;color:#dbe8ff;border-radius:12px;font-weight:700}
 body.v4les .btn.pri,
 body.v4les .btn.gold{
-  background:linear-gradient(100deg,#ffd77a,#e99d35);border-color:#e99d35;
-  color:#1b2041;box-shadow:0 8px 22px rgba(233,157,53,.25)
+  background:linear-gradient(100deg,#ffd77a,#e99d35);border-color:#e99d35;color:#1b2041;
+  box-shadow:0 8px 22px rgba(233,157,53,.25)
 }
 body.v4les .ibtn{background:#132b58;border:1px solid #2b4d80;color:#dbe8ff;border-radius:12px}
-
-/* ---- file cards on the lesson ---- */
-body.v4les .u5card,
-body.v4les .nbpv-b1,
-body.v4les .u4bank,
-body.v4les .u4full{
-  background:linear-gradient(145deg,#102653ef,#091833);
-  border:1px solid var(--v4-line);border-radius:16px
+body.v4les .sum{
+  background:linear-gradient(145deg,rgba(255,209,106,.10),rgba(9,24,51,.9));
+  border:1px solid rgba(255,209,106,.35);border-radius:21px;padding:16px 17px
 }
-body.v4les .u5t{color:#fff}
-body.v4les .nbpv-b1{color:#08111f;font-weight:800}
-
-/* ---- practice / bank questions ---- */
-body.v4les .practice-q b,
-body.v4les #sec-qb b{color:#eaf2ff}
-body.v4les .opt,
-body.v4les .practice-q label{color:#dbe8ff}
-
-/* ---- tables and figures ---- */
+body.v4les .sum>b{color:var(--v4-gold)}
+body.v4les .box{background:rgba(16,38,83,.72);border:1px solid #2a4d84;border-radius:16px;overflow:hidden;margin:12px 0}
+body.v4les .box .bh{background:rgba(54,216,255,.10);border-bottom:1px solid #2a4d84;color:#bfeaff;font-weight:800}
+body.v4les .box.law{border-color:rgba(255,209,106,.42);background:rgba(255,209,106,.06)}
+body.v4les .box.law .bh{background:rgba(255,209,106,.12);color:#ffe3a6}
 body.v4les .tblw table{border-color:#2a4d84}
 body.v4les .tblw th{background:rgba(54,216,255,.10);color:#dff3ff}
 body.v4les .tblw td{border-color:#2a4d84}
 body.v4les .figw{border:1px solid #2a4d84;border-radius:16px;background:rgba(16,38,83,.6)}
+
+/* ---- video card: real cover image, no old v2 markers, gold play control ---- */
+body.v4les .v2vb{position:relative;overflow:hidden;box-shadow:inset 0 -60px 70px -30px rgba(2,8,23,.85)!important}
+body.v4les .v2vb img{width:100%;height:100%;object-fit:cover;display:block}
+body.v4les .v2vb::before,
+body.v4les .v2vb::after,
+body.v4les .v2vth::before,
+body.v4les .v2vth::after,
+body.v4les .v2vpl::before,
+body.v4les .v2vpl::after{content:none!important;display:none!important;border:0!important;background:none!important;box-shadow:none!important;outline:0!important}
+body.v4les .v2vpl{display:none!important}
+/* gold play control over the cover */
+body.v4les .v2vb::after{
+  content:"\25B6"!important;display:flex!important;align-items:center!important;justify-content:center!important;
+  position:absolute;left:27%;top:50%;transform:translate(-50%,-50%);
+  width:46px;height:46px;border-radius:50%;box-sizing:border-box;padding-right:3px;
+  color:#141a2e!important;font-size:17px!important;line-height:1!important;
+  background:linear-gradient(100deg,#ffd77a,#e99d35)!important;border:0!important;
+  box-shadow:0 10px 30px rgba(233,157,53,.55)!important;
+  pointer-events:none;z-index:4
+}
+
+/* ---- lesson pills: room for icon + label ---- */
+body.v4les .pl-lbar{gap:8px}
+body.v4les .pl-b{
+  padding:13px 18px!important;font-size:12px!important;line-height:1.2;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  white-space:nowrap
+}
+body.v4les .pl-bi{font-size:13px;line-height:1}
+
+/* the thumbnail carries its own title: drop our overlay title, keep the meta line */
+body.v4les .v2vb .v2vt{display:none!important}
+
+/* the circle was .v2hero:before in v2.css (170px, rgba(255,255,255,.10) at left:-50 top:-60) */
+body.v4les .v2hero::before{content:none!important;display:none!important;background:none!important}
