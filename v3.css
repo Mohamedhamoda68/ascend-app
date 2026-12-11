@@ -374,3 +374,11 @@ body .pl-o.bad{background:rgba(255,99,99,.18)!important;border-color:#FF6363!imp
 #main .card.sc .mut{color:#9DB2CE!important}
 #main .card.sc b{color:#F4F8FF!important}
 body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important}
+
+/* ===== توحيد اللون: إلغاء السماوي/البنفسجي من الجذور ===== */
+:root,html,body{--c:#F6C86B!important;--cy:#F6C86B!important;--cy2:#E9AE45!important}
+#main .u3hdr{background:linear-gradient(135deg,#0C2244 0%,#123561 55%,#0A1B33 100%)!important;border:1px solid rgba(246,200,107,.32)!important;box-shadow:0 16px 34px rgba(0,0,0,.42)!important}
+#main .u3hdr .u3num,#main .u3num{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important;border:1px solid rgba(246,200,107,.28)!important}
+#main .u3hdr .bar,#main .u3hdr .u3bar{background:rgba(255,255,255,.12)!important}
+#main .u3hdr .bar i,#main .u3hdr .u3bar i{background:linear-gradient(90deg,#FFE3A8,#E9AE45)!important}
+#main .u3hdr .u3bc{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important}
