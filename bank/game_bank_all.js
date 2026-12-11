@@ -11,8 +11,11 @@
   }
   function hasD(t){ return /[0-9\u0660-\u0669]/.test(String(t || '')); }
 
+  var QS = (location.search.match(/[?&]subj=([a-z]{2})/) || [])[1] || 'ph';
+  var RX = new RegExp('^' + QS + '\\|\\d\\|\\d$');
+  window.ASCEND_RUNNER_SUBJECT = QS;
   Object.keys(V).forEach(function(k){
-    if(!/^ph\|\d\|\d$/.test(k)) return;
+    if(!RX.test(k)) return;
     var arr = V[k] || [];
     for(var i = 0; i < arr.length; i++){
       var q = arr[i];
@@ -35,7 +38,8 @@
   });
 
   var B = window.ASCEND_RUNNER_BANK || {};
+  B.subject = QS;
   B.extra = (B.extra || []).concat(out);
   window.ASCEND_RUNNER_BANK = B;
-  window.ASCEND_GAME_BANK = {count: out.length, keys: Object.keys(V).filter(function(k){ return /^ph\|\d\|\d$/.test(k); })};
+  window.ASCEND_GAME_BANK = {count: out.length, subj: QS, keys: Object.keys(V).filter(function(k){ return RX.test(k); })};
 })();
