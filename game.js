@@ -8,13 +8,15 @@ var canvas = document.getElementById('game-canvas');
 if(!canvas) return;
 
 /* ==================== بنك الأسئلة ==================== */
+var SUBJ = window.ASCEND_RUNNER_SUBJECT || 'ph';
 var BANK = window.ASCEND_RUNNER_BANK || null;
-var BOOK = (BANK && BANK.book) ? BANK.book.slice() : [];
+/* كتاب game_q.js أسئلة فيزياء مكتوبة جوّه الملف — بيتستخدم للفيزياء بس */
+var BOOK = (SUBJ === 'ph' && BANK && BANK.book) ? BANK.book.slice() : [];
 var EXTRA = (BANK && BANK.extra) ? BANK.extra.slice() : [];
 
 /* بنك التطبيق (V2BANK) ليه الأولوية لو موجود، وأي بنك مصادر جديد بيتحط مكانه */
 try{
-  var vb = (window.V2BANK && window.V2BANK['ph|0|0']) || null;
+  var vb = (window.V2BANK && window.V2BANK[SUBJ + '|0|0']) || null;
   if(vb && vb.length){
     BOOK = vb.map(function(q, i){
       var old = BOOK.filter(function(b){ return b.q === q.q; })[0] || {};
@@ -116,6 +118,8 @@ function mapBankQ(raw, meta){
 
 function loadBank(){
   if(!window.fetch) return;
+  /* ملفات bank/physics_* أسئلة فيزياء — مالهاش لازمة في مادة تانية */
+  if(SUBJ !== 'ph'){ BANK_ST.done = true; return; }
   var seen = {};
   ALLQ.forEach(function(q){ seen[normKey(q.q)] = 1; });
   var got = [], done = 0;
