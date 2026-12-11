@@ -407,3 +407,15 @@ body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:va
 /* زر لعبة الدرس في شريط الدرس: play.css كان بيحدد السماوي بخصوصية أعلى */
 body .pl-lbar .pl-b.g{background:linear-gradient(180deg,#FFE3A8,#E9AE45)!important;color:#2A1B02!important;border:1px solid rgba(255,227,168,.9)!important;box-shadow:0 8px 20px rgba(233,174,69,.30)!important}
 body .pl-lbar .pl-b.c{background:rgba(246,200,107,.14)!important;color:#F6C86B!important;border:1px solid rgba(246,200,107,.45)!important;box-shadow:none!important}
+
+/* فيديو الدرس على الموبايل: الصورة فوق والنص تحتها بدل ما النص يتزنق جنب الصورة */
+@media (max-width:430px){
+  .v2vb{display:grid!important;grid-template-columns:1fr;gap:8px;align-items:stretch;padding:8px}
+  .v2vth{width:100%!important;flex:none!important;height:auto!important;aspect-ratio:16/9;border-radius:12px}
+  .v2vth::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,12,26,0) 45%,rgba(6,12,26,.55) 100%);pointer-events:none}
+  .v2vpl::before{width:42px;height:42px;background:rgba(6,12,26,.72);box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+  .v2vt{width:100%!important;text-align:right;padding:0 2px 2px}
+  .v2vt b{-webkit-line-clamp:3;font-size:13.5px;line-height:1.5}
+  .v2vt i{margin-top:4px}
+  .v2vin{display:inline-block;margin-top:6px;padding:3px 8px;border-radius:999px;background:rgba(245,183,49,.14);color:var(--gold)!important;font-size:11.5px}
+}
