@@ -75,6 +75,13 @@
   }
   /* شرائح الدرس الخمسة: نفس الخمس كلمات بنفس الترتيب في كل مادة.
      أي ملف مش من الخمس بيتعرض في الآخر بلقبه زي ما هو — مفيش ملف بيتخفي ومفيش شريحة بتتملى بملف متكرر. */
+  function nFiles(n){
+    n=+n||0;
+    if(n===1) return 'ملف واحد';
+    if(n===2) return 'ملفين';
+    if(n>=3&&n<=10) return arNum(n)+' ملفات';
+    return arNum(n)+' ملفًا';
+  }
   var SLOT_ORDER=['شرح','ملخص','أسئلة','إجابات','مراجعة'];
   var SLOT_KEY={'sharh':'شرح','molakhas':'ملخص','summary':'ملخص','notes':'شرح','defs':'ملخص',
                 'asela':'أسئلة','qs':'أسئلة','questions':'أسئلة','egabat':'إجابات','answers':'إجابات',
@@ -97,7 +104,7 @@
       var f=bySlot[k];
       /* عدد الصفحات المخزّن في البيانات مابيتعرضش لملف بيتخدم من raw: الرقم بيتغيّر مع أي توليد،
          والقارئ نفسه بيقرأ العدد الحقيقي من الملف لما يتفتح. */
-      var pg=/^(https?:|units\/)/i.test(String(f.p||''))?0:f.pg;
+      var pg=0; /* الرقم المتخزّن مابيتعرضش على الكارت: القارئ بيقرأ العدد الحقيقي من الملف */
       return {k:k,p:f.p,t:f.t,pg:pg};
     });
     return out.concat(extra);
@@ -352,7 +359,7 @@
         '<div class="v2hs">'+ESC(subjName())+' · '+ESC(unitName())+' · ثالثة ثانوي</div>'+
         '<div class="v2hrow">'+(pct>0?('<div class="v2bar"><i style="width:'+pct+'%"></i></div><div class="v2hp">'+arNum(pct)+'٪</div>'):'')+'<button class="v2cta" onclick="V2.openFile(0)">كمّل</button></div>'+
       '</div>'+
-      '<div class="v2note">'+(files.length?('الدرس فيه <b class="v2nf" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+arNum(Q.list.length)+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس ليس له ملفات.')+'</div>'+
+      '<div class="v2note">'+(files.length?('الدرس فيه <b class="v2nf" data-n="'+files.length+'">'+nFiles(files.length)+'</b>'+(pages?' · '+arNum(pages)+' صفحة':'')+(Q.list.length?' · '+arNum(Q.list.length)+' سؤال تدريب':'')+(pct>=100?' · <b>خلصته</b>':'')):'الدرس ليس له ملفات.')+'</div>'+
       (Q.list.length?('<button class="v2drill v2drilltop" onclick="V2.openQuiz()">تدرّب على الدرس · '+arNum(Q.list.length)+' سؤال<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>'):'')+
       vidBlock()+
       '<div class="v2sec"><h3>محتوى الدرس</h3><span class="v2nfs" data-n="'+files.length+'">'+arNum(files.length)+' ملفات</span></div>'+
