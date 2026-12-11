@@ -229,7 +229,7 @@
       try{
         [].forEach.call(main.querySelectorAll('.u3st'),function(t){
           var sp=t.querySelector('span');
-          if(sp && sp.textContent.trim()==='\u0645\u0643\u062a\u0645\u0644'){ sp.textContent='\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u062c\u0627\u0647\u0632'; t.classList.add('v2contentstat'); }
+          if(sp && sp.textContent.trim()==='\u0645\u0643\u062a\u0645\u0644'){ sp.textContent='\u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u0627\u062a \u0627\u0644\u0643\u0627\u0645\u0644\u0629'; t.classList.add('v2contentstat'); }
         });
         try{
           var _sj=sj; if(!_sj){ try{ _sj=(window.ALL||[]).find(function(x){return x.id==st.s}); }catch(e){} }

@@ -422,6 +422,9 @@ body .pl-lbar .pl-b.c{background:rgba(246,200,107,.14)!important;color:#F6C86B!i
 
 /* شريط «شرح» في بطاقة الفصل: دهبي بدل البنفسجي */
 body.v2chap #main .u3pb span:not(.q):not(.d){background:linear-gradient(90deg,#f5b731,#d99a1c)!important}
+body.v2chap #main .u3pb span.q{background:linear-gradient(90deg,#c9a24a,#a97f2a)!important}
+body.v2chap #main .u3pb span.d{background:linear-gradient(90deg,#9a7a33,#7a5f22)!important}
+body.v2chap #main .u3st.v2contentstat span{font-size:9.5px!important;line-height:1.25!important;white-space:normal!important;display:block!important}
 body.v2sub #main .bar i{background:linear-gradient(90deg,#f5b731,#d99a1c)!important}
 
 /* صفوف مهام الجدول على الموبايل: الوقت والعنوان في سطر، والوصف والأزرار في سطر تحته */
