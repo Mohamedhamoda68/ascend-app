@@ -1,0 +1,120 @@
+/* ===== v4 — ASCEND cinematic language, applied to the lesson screen =====
+   Tokens taken from the reference demo: base #020817, surface #102653,
+   gold #ffd16a, sky #36d8ff. No violet anywhere.
+   Scoped to body.v4les so nothing else on the app changes yet. */
+
+body.v4les{
+  --v4-base:#020817; --v4-surface:#102653; --v4-line:#244c86;
+  --v4-gold:#ffd16a; --v4-gold-deep:#b38a4a; --v4-sky:#36d8ff;
+  --v4-text:#eaf2ff; --v4-mut:#aebfdd;
+  background:radial-gradient(1200px 600px at 80% -10%,#0a2450 0%,#020817 55%,#020817 100%)!important;
+  color:var(--v4-text);
+}
+
+/* ---- shell ---- */
+body.v4les #top{background:rgba(2,8,23,.86);border-bottom:1px solid #24446f}
+body.v4les #bnav{background:rgba(7,21,46,.96);border-top:1px solid #24446f}
+
+/* ---- lesson header ---- */
+body.v4les .lesson>.tag{
+  background:rgba(54,216,255,.12);border:1px solid rgba(54,216,255,.4);
+  color:#bfeaff;border-radius:99px;padding:5px 12px;font-size:11.5px;font-weight:700
+}
+body.v4les .lesson>.tag.g,
+body.v4les .lesson>.tag.e{background:rgba(255,209,106,.14);border-color:rgba(255,209,106,.45);color:#ffe3a6}
+body.v4les .lesson>h2{
+  font-size:23px;line-height:1.5;margin:12px 0 10px;font-weight:900;letter-spacing:0;
+  background:linear-gradient(100deg,#ffffff,#bfe6ff 60%,#8fd4ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent
+}
+
+/* ---- pill tabbar (the reference's .tabbar) ---- */
+body.v4les .ltools{display:block;margin:12px 0 4px}
+body.v4les .chips{
+  display:flex;gap:7px;padding:5px;margin:0 0 14px;
+  background:#07152e;border:1px solid #203f6c;border-radius:99px;
+  overflow-x:auto;scrollbar-width:none
+}
+body.v4les .chips::-webkit-scrollbar{display:none}
+body.v4les .chip{
+  flex:0 0 auto;background:transparent;border:0;color:#a9b9d5;
+  padding:10px 16px;border-radius:99px;font-size:12.5px;font-weight:700;
+  white-space:nowrap;transition:background .18s,color .18s
+}
+body.v4les .chip:hover{color:#e6f3ff}
+body.v4les .chip.on,
+body.v4les .chip[aria-current="true"]{
+  background:linear-gradient(90deg,#ffd16a,#e99d35);color:#141a2e;
+  box-shadow:0 0 18px rgba(255,209,106,.35)
+}
+
+/* ---- cards ---- */
+body.v4les .card{
+  background:linear-gradient(145deg,#102653ef,#091833);
+  border:1px solid var(--v4-line);border-radius:21px;
+  box-shadow:0 12px 35px rgba(0,0,0,.35)
+}
+body.v4les .card>h3,
+body.v4les .card>b{color:#ffffff}
+body.v4les .mut{color:var(--v4-mut)}
+
+/* ---- summary block ---- */
+body.v4les .sum{
+  background:linear-gradient(145deg,rgba(255,209,106,.10),rgba(9,24,51,.9));
+  border:1px solid rgba(255,209,106,.35);border-radius:21px;
+  padding:16px 17px;margin-top:14px;color:var(--v4-text)
+}
+body.v4les .sum>b{color:var(--v4-gold);font-size:15px;display:block;margin-bottom:8px}
+body.v4les .sum li{color:#e6eeff}
+body.v4les .sum li::marker{color:var(--v4-gold)}
+
+/* ---- explanation boxes ---- */
+body.v4les .box{
+  background:rgba(16,38,83,.72);border:1px solid #2a4d84;border-radius:16px;
+  margin:12px 0;overflow:hidden
+}
+body.v4les .box .bh{
+  background:rgba(54,216,255,.10);border-bottom:1px solid #2a4d84;
+  color:#bfeaff;font-weight:800;font-size:12.5px;padding:8px 13px
+}
+body.v4les .box .bt{padding:11px 13px;line-height:1.9}
+body.v4les .box.law{border-color:rgba(255,209,106,.42);background:rgba(255,209,106,.06)}
+body.v4les .box.law .bh{background:rgba(255,209,106,.12);color:#ffe3a6;border-bottom-color:rgba(255,209,106,.3)}
+body.v4les .box.def{border-color:rgba(54,216,255,.4)}
+body.v4les .box.note{border-color:rgba(255,209,106,.3)}
+body.v4les .box.note .bh{background:rgba(255,209,106,.08);color:#ffe3a6}
+
+/* ---- buttons ---- */
+body.v4les .btn{
+  background:#132b58;border:1px solid #2b4d80;color:#dbe8ff;
+  border-radius:12px;font-weight:700
+}
+body.v4les .btn.pri,
+body.v4les .btn.gold{
+  background:linear-gradient(100deg,#ffd77a,#e99d35);border-color:#e99d35;
+  color:#1b2041;box-shadow:0 8px 22px rgba(233,157,53,.25)
+}
+body.v4les .ibtn{background:#132b58;border:1px solid #2b4d80;color:#dbe8ff;border-radius:12px}
+
+/* ---- file cards on the lesson ---- */
+body.v4les .u5card,
+body.v4les .nbpv-b1,
+body.v4les .u4bank,
+body.v4les .u4full{
+  background:linear-gradient(145deg,#102653ef,#091833);
+  border:1px solid var(--v4-line);border-radius:16px
+}
+body.v4les .u5t{color:#fff}
+body.v4les .nbpv-b1{color:#08111f;font-weight:800}
+
+/* ---- practice / bank questions ---- */
+body.v4les .practice-q b,
+body.v4les #sec-qb b{color:#eaf2ff}
+body.v4les .opt,
+body.v4les .practice-q label{color:#dbe8ff}
+
+/* ---- tables and figures ---- */
+body.v4les .tblw table{border-color:#2a4d84}
+body.v4les .tblw th{background:rgba(54,216,255,.10);color:#dff3ff}
+body.v4les .tblw td{border-color:#2a4d84}
+body.v4les .figw{border:1px solid #2a4d84;border-radius:16px;background:rgba(16,38,83,.6)}
