@@ -97,7 +97,7 @@
       var f=bySlot[k];
       /* عدد الصفحات المخزّن في البيانات مابيتعرضش لملف بيتخدم من raw: الرقم بيتغيّر مع أي توليد،
          والقارئ نفسه بيقرأ العدد الحقيقي من الملف لما يتفتح. */
-      var pg=/^https?:/i.test(String(f.p||''))?0:f.pg;
+      var pg=/^(https?:|units\/)/i.test(String(f.p||''))?0:f.pg;
       return {k:k,p:f.p,t:f.t,pg:pg};
     });
     return out.concat(extra);
