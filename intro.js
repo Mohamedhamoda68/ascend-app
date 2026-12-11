@@ -38,7 +38,7 @@
       '#ascSplash .asc-lbl{position:absolute;top:9%;max-width:38%;padding:6px 12px;border-radius:999px;'+
       'background:rgba(6,10,18,.62);border:1px solid rgba(244,215,155,.45);color:#f7e3b5;'+
       'font:700 14px "Cairo","Tajawal",system-ui,-apple-system,sans-serif;direction:rtl;text-align:center;'+
-      'opacity:0;transition:opacity 450ms ease;pointer-events:none;backdrop-filter:blur(4px);'+
+      'opacity:0;transition:opacity 250ms ease;pointer-events:none;backdrop-filter:blur(4px);'+
       'text-shadow:0 1px 6px rgba(0,0,0,.75);white-space:nowrap;}'+
       '#ascSplash .asc-lbl.r{right:12%;}'+
       '#ascSplash .asc-lbl.l{left:12%;}'+
@@ -98,10 +98,14 @@
     // تسمية البابين: تظهر ٤.١ ث وتختفي ٥.٧ ث (overlay على الفيديو، مش جزء منه)
     function syncLabels() {
       var t = video.currentTime;
-      if (t >= 4.1 && t <= 5.7) box.classList.add('asc-lbls');
+      if (t >= 4.1 && t <= 5.45) box.classList.add('asc-lbls');
       else box.classList.remove('asc-lbls');
     }
-    video.addEventListener('timeupdate', syncLabels);
+    var rafId = null;
+    function tick() { syncLabels(); rafId = requestAnimationFrame(tick) }
+    video.addEventListener('playing', function () { if (rafId === null) tick() });
+    video.addEventListener('pause', function () { if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null } });
+    video.addEventListener('ended', function () { if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null } });
     video.addEventListener('seeked', syncLabels);
 
     video.addEventListener('playing', function () {
