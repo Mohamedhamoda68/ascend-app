@@ -42,6 +42,49 @@ def gen_manifest():
     return True
 print('pdf_manifest.js', 'updated' if gen_manifest() else 'same')
 
+# ---- روابط الملفات لكل درس: من أسماء الملفات على الديسك، للدروس اللي مفيهاش ملفات ----
+def gen_links():
+    try:
+        out=subprocess.run(['git','ls-files','units/*/*.pdf'],capture_output=True,text=True,check=True).stdout
+        sha=subprocess.run(['git','rev-parse','HEAD'],capture_output=True,text=True,check=True).stdout.strip()
+    except Exception:
+        return False
+    import re as _re, collections
+    KIND=[('sharh','شرح'),('molakhas','ملخص'),('summary','ملخص'),('moragaa','مراجعة'),('review','مراجعة'),('asela','أسئلة'),('qs','أسئلة'),('egabat','إجابات'),('answers','إجابات')]
+    def kind(rest):
+        for k,v in KIND:
+            if rest.startswith(k): return v
+        return None
+    bucket=collections.OrderedDict()
+    for p in out.split('\n'):
+        p=p.strip()
+        if not p.endswith('.pdf'): continue
+        m=_re.match(r'units/([a-z]+)/\1_(\d+)-(\d+)_(.+)\.pdf$', p)
+        if not m: continue
+        sid,u,l,rest=m.group(1),m.group(2),m.group(3),m.group(4)
+        k=kind(rest)
+        if not k: continue
+        key='%s_c%sl%s'%(sid,u,l)
+        bucket.setdefault(key,{})
+        # أعلى نسخة تفوز: v2 قبل v1
+        rank=2 if rest.endswith('v2') else (3 if rest.endswith('v3') else 1)
+        cur=bucket[key].get(k)
+        if cur is None or rank>=cur[0]:
+            bucket[key][k]=(rank,p)
+    parts=[]
+    for key,ks in bucket.items():
+        items=[]
+        for k,(rank,p) in ks.items():
+            items.append('{"k":"%s","p":"%s","t":"%s"}'%(k, RAW+sha+'/'+p, k))
+        parts.append('"%s":[%s]'%(key,','.join(items)))
+    body='window.NB_PDF_LINKS=Object.assign(Object.create(null),{%s});\n'%(','.join(parts))
+    fp=os.path.join(ROOT,'pdf_links.js')
+    old=open(fp,encoding='utf-8').read() if os.path.isfile(fp) else ''
+    if old==body: return False
+    open(fp,'w',encoding='utf-8').write(body)
+    return True
+print('pdf_links.js', 'updated' if gen_links() else 'same')
+
 # المحمّلات الداخلية الأول، بعدين boot، بعدين index (لأن بصمة كل واحد بتدخل في اللي فوقه)
 for f in ['app-main.js','app.js','space.js','v2.js','play.js','ascend-boot.js','index.html']:
     print(f, 'updated' if stamp(f) else 'same')

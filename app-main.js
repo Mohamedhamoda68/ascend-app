@@ -403,6 +403,7 @@ const unitsOf=s=>{const L0=window['SUBJ_'+String(s.id||'').toUpperCase()];return
 const realIdx=u=>(u.lessons||[]).map((L,l)=>l).filter(l=>!isExtraRow(u.lessons[l]));
 const realLessons=u=>realIdx(u).map(l=>u.lessons[l]);
 function prog(s){let d=0,n=0;(unitsOf(s)||[]).forEach((u,i)=>realIdx(u).forEach(l=>{n++;if(S.done[key(s.id,'u',i,l)])d++}));return[d,n,n?Math.round(100*d/n):0]}
+function annotateFiles(){try{const LK=window.NB_PDF_LINKS||{};ALL.forEach(s=>{(unitsOf(s)||[]).forEach((u,ui)=>{(u.lessons||[]).forEach((L,li)=>{if(!L||((L.pdfs||[]).length))return;const f=LK[s.id+'_c'+(ui+1)+'l'+(li+1)];if(f&&f.length)L.pdfs=f.map(x=>({k:x.k,p:x.p,t:String(L.t||'').replace(/^الدرس\s+[^:]+:\s*/,'')+' — '+x.k}))})})})}catch(e){}}
 function annotateFiles(){try{const D=window.NBF_DATA||{};if(!D||window.__nbfA)return;window.__nbfA=1;ALL.forEach(s=>{(unitsOf(s)||[]).forEach((u,ui)=>{realIdx(u).forEach(li=>{const L=u.lessons[li];if(!L||((L.pdfs||[]).length))return;const f=D[s.id+'_c'+(ui+1)+'l'+(li+1)];if(!f)return;let n=0;Object.keys(f).forEach(k=>{const q=f[k];if(q&&(!window.NBPDF||!NBPDF.has||NBPDF.has(q)))n++});if(n)L._nbf=n})})})}catch(e){}}
 function built(s){let f=0,n=0;(unitsOf(s)||[]).forEach(u=>realLessons(u).forEach(L=>{n++;if(((L.pdfs||[]).length)||L._nbf)f++}));return[f,n,n?Math.round(100*f/n):0]}
 function covStats(s){const us=(unitsOf(s)||[]);let files=0,les=0,sum=0;us.forEach(u=>{try{const t=u2stats(u);files+=t.f;les+=t.n;sum+=t.done}catch(e){}});return{files:files,lessons:les,pct:us.length?Math.round(sum/us.length):0}}
