@@ -393,7 +393,7 @@ const INK={ph:'#1B6E86',ch:'#177A55',bi:'#3F7A4E',ar:'#8A6413',en:'#5B4BA8',geo:
 // content status per subject (honest, not derived from progress)
 const STAT={ph:['full','كل دروس المنهج فيها ملفات'],ch:['full','كل دروس المنهج فيها ملفات — بقي قسم التأسيس'],en:['full','كل دروس المنهج فيها ملفات (مع ثغرات مذكورة داخل الدروس)']};
 const stOf=s=>STAT[s.id]||['partial','جزئي'];
-const STAG={full:['e','مبني'],partial:['g','جزئي'],prep:['','قيد الإعداد']};
+const STAG={full:['e','المحتوى جاهز'],partial:['g','محتوى جزئي'],prep:['','قيد الإعداد']};
 let st={s:null,sec:null,i:null,l:null},LF='all',_last='';
 const key=(s,sec,i,l)=>[s,sec,i,l].join('|');
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
@@ -403,9 +403,10 @@ const unitsOf=s=>{const L0=window['SUBJ_'+String(s.id||'').toUpperCase()];return
 const realIdx=u=>(u.lessons||[]).map((L,l)=>l).filter(l=>!isExtraRow(u.lessons[l]));
 const realLessons=u=>realIdx(u).map(l=>u.lessons[l]);
 function prog(s){let d=0,n=0;(unitsOf(s)||[]).forEach((u,i)=>realIdx(u).forEach(l=>{n++;if(S.done[key(s.id,'u',i,l)])d++}));return[d,n,n?Math.round(100*d/n):0]}
-function built(s){let f=0,n=0;(unitsOf(s)||[]).forEach(u=>realLessons(u).forEach(L=>{n++;if((L.pdfs||[]).length)f++}));return[f,n,n?Math.round(100*f/n):0]}
+function annotateFiles(){try{const D=window.NBF_DATA||{};if(!D||window.__nbfA)return;window.__nbfA=1;ALL.forEach(s=>{(unitsOf(s)||[]).forEach((u,ui)=>{realIdx(u).forEach(li=>{const L=u.lessons[li];if(!L||((L.pdfs||[]).length))return;const f=D[s.id+'_c'+(ui+1)+'l'+(li+1)];if(!f)return;let n=0;Object.keys(f).forEach(k=>{const q=f[k];if(q&&(!window.NBPDF||!NBPDF.has||NBPDF.has(q)))n++});if(n)L._nbf=n})})})}catch(e){}}
+function built(s){let f=0,n=0;(unitsOf(s)||[]).forEach(u=>realLessons(u).forEach(L=>{n++;if(((L.pdfs||[]).length)||L._nbf)f++}));return[f,n,n?Math.round(100*f/n):0]}
 function uprog(s,i){const u=(unitsOf(s)||[])[i]||{};const ix=realIdx(u);const d=ix.filter(l=>S.done[key(s.id,'u',i,l)]).length;return[d,ix.length,ix.length?Math.round(100*d/ix.length):0]}
-function ubuilt(s,i){const u=(unitsOf(s)||[])[i]||{};const ls=realLessons(u);let f=0;ls.forEach(L=>{if((L.pdfs||[]).length)f++});return[f,ls.length]}
+function ubuilt(s,i){const u=(unitsOf(s)||[])[i]||{};const ls=realLessons(u);let f=0;ls.forEach(L=>{if(((L.pdfs||[]).length)||L._nbf)f++});return[f,ls.length]}
 const lessonCount=s=>(unitsOf(s)||[]).reduce((a,u)=>a+realLessons(u).length,0);
 function seq(s){const a=[];(s.foundation||[]).forEach((f,i)=>a.push(['f',i,0]));(s.units||[]).forEach((u,i)=>u.lessons.forEach((_,l)=>a.push(['u',i,l])));return a}
 const getL=(s,sec,i,l)=>sec=='f'?(s.foundation||[])[i]:((s.units||[])[i]||{lessons:[]}).lessons[l];
@@ -477,7 +478,7 @@ const U2K=['شرح','ملخص','مراجعة','أسئلة','إجابات'];
 const u2bank=t=>/بنك أسئلة/.test(t||'');
 const u2full=t=>!u2bank(t)&&/كاملًا/.test(t||'');
 function __bk(L){try{if(L.q&&L.q.length)return L.q.length;if(L.qb&&L.qb.length)return L.qb.length;var B=window.V2BANK||{};for(var k in B){var a=B[k];if(a&&a.length&&a[0]&&a[0].sr&&a[0].sr.k===L.t)return a.length;}return 0}catch(e){return 0}}
-function u2stats(u){const ALLS=u.lessons||[],L=ALLS.filter(l=>!u2bank(l.t)&&!u2full(l.t)),B=ALLS.filter(l=>u2bank(l.t));let f=0,sh=0,qa=0,have=0;L.forEach(l=>{const ks=(l.pdfs||[]).map(p=>p.k);f+=ks.length;have+=ks.length;if(ks.indexOf('شرح')>=0)sh++;if((ks.indexOf('أسئلة')>=0&&ks.indexOf('إجابات')>=0)||__bk(l)>0)qa++});let bankFiles=0;B.forEach(l=>bankFiles+=((l.pdfs||[]).length));have+=bankFiles;const n=L.length||1,exp=n*5+(B.length?2:0),pct=exp?Math.round(have*100/exp):0;return{n:L.length,f:f+bankFiles,sh:Math.round(sh*100/n),qa:Math.round(qa*100/n),done:Math.min(pct,100),exp:exp,have:have}}
+function u2stats(u){const ALLS=u.lessons||[],L=ALLS.filter(l=>!u2bank(l.t)&&!u2full(l.t)),B=ALLS.filter(l=>u2bank(l.t));let f=0,sh=0,qa=0,have=0;L.forEach(l=>{const ks=(l.pdfs||[]).map(p=>p.k);const nf=ks.length||l._nbf||0;f+=nf;have+=nf;if(ks.indexOf('شرح')>=0)sh++;if((ks.indexOf('أسئلة')>=0&&ks.indexOf('إجابات')>=0)||__bk(l)>0)qa++});let bankFiles=0;B.forEach(l=>bankFiles+=(((l.pdfs||[]).length)||l._nbf||0));have+=bankFiles;const n=L.length||1,exp=n*5+(B.length?2:0),pct=exp?Math.round(have*100/exp):0;return{n:L.length,f:f+bankFiles,sh:Math.round(sh*100/n),qa:Math.round(qa*100/n),done:Math.min(pct,100),exp:exp,have:have}}
 function u2card(u,i,c){const t=u2stats(u),d=t.done,num=String(i+1).padStart(2,'0');
 return `<button class="ch2" style="--c:${c}" onclick="st.u=${i};st.sec=null;st.i=0;st.l=0;R()"><div class="cn">${num}</div><div class="cb"><div class="ct">${esc(u.t)}</div><div class="cm"><span>${t.n} دروس</span><span>${t.f} ملف</span></div><div class="br"><span class="bl">شرح</span><span class="bt"><span class="bf" style="width:${t.sh}%;display:block"></span></span><span class="bp">${t.sh}%</span></div><div class="br"><span class="bl">أسئلة</span><span class="bt"><span class="bf q" style="width:${t.qa}%;display:block"></span></span><span class="bp">${t.qa}%</span></div><div class="cp"><span>اكتمال الباب</span><span>${d}%</span></div></div></button>`}
 function u2row(u,i,j,c,label){const L=u.lessons[j],have=(L.pdfs||[]).map(p=>p.k);if(__bk(L)>0&&have.indexOf('أسئلة')<0)have.push('أسئلة');const nm=String(L.t).replace(new RegExp('^'+label+'\\s*'),'');
@@ -735,7 +736,7 @@ function setTheme(v){const s=NBx.settings();s.theme=['dark','light','system'].in
 function resetAll(){NBx.dialog({title:'مسح كل البيانات؟',body:'سيُحذف التقدم والأخطاء والامتحانات والجدول والإعدادات من هذا الجهاز. صدّر نسخة احتياطية أولًا إن أردت الرجوع.',okText:'نعم، امسح كل شيء',danger:true,ok:()=>{['mh27','nib_tools','nib_sched','nib_settings'].forEach(k=>localStorage.removeItem(k));location.reload()}})}
 // ---------- router ----------
 function sig(){return JSON.stringify(st)}
-function R(push){document.body.classList.remove('home-light');document.body.classList.remove('pl-dark');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
+function R(push){try{annotateFiles()}catch(e){}document.body.classList.remove('home-light');document.body.classList.remove('pl-dark');crumb();const sg=sig();const scr=[st.s,st.sec==null?'':'L',st.tool,st.files,st.subjects,st.videos,st.myfiles,st.backlog,st.fsub].join();
 if(push!==false&&sg!==_last&&_last!==''){try{history.pushState({st:JSON.parse(sg)},'')}catch(e){}}_last=sg;
 try{if(st.tool){if(!window.TOOLS||!TOOLS[st.tool]){st={};return R()}TOOLS[st.tool]()}else if(st.files)files();else if(st.videos&&window.NBV)NBV.screen();else if(st.myfiles&&window.NBF)NBF.screen();else if(st.backlog&&window.NBL)NBL.screen();else if(st.play&&window.PLAY){PLAY.screen()}else if(st.subjects)subjects();else if(!st.s)home();else if(st.sec)lesson();else subj()}catch(e){$('#main').innerHTML='<div class="warn">حدث خطأ أثناء عرض هذه الشاشة. <button class="btn" onclick="st={};R()">الرئيسية</button></div>';console.error(e)}
 try{if(window.PLAY&&!st.play)PLAY.skin()}catch(_){}
