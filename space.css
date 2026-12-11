@@ -175,3 +175,4 @@
 #spSplash .sp-brandwrap{top:calc(26px + env(safe-area-inset-top));gap:0}
 #spSplash .sp-brand{font-size:20px;letter-spacing:4px;text-shadow:0 0 18px rgba(120,200,255,.55)}
 #spSplash .sp-tag{font-size:9.5px;letter-spacing:4.5px}
+.sp-logo{display:block;margin:0 auto 8px;width:64px;height:64px;filter:drop-shadow(0 6px 22px rgba(47,123,255,.55))}

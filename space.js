@@ -26,7 +26,7 @@
         '<div class="sp-floor"></div>' +
       '</div>' +
       '<div class="sp-brandwrap">' +
-        '<div><div class="sp-brand">ASCEND</div><div class="sp-tag">Learn · Practice · Excel</div></div>' +
+        '<div><img class="sp-logo" src="assets/logo.svg" alt="" width="64" height="64"><div class="sp-brand">ASCEND</div><div class="sp-tag">Learn · Practice · Excel</div></div>' +
       '</div>' +
       '<div class="sp-hi">أهلاً بيك في ASCEND</div>' +
       '<div class="sp-sub">عالم المعرفة بين يديك</div>' +
