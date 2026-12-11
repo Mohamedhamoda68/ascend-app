@@ -394,3 +394,8 @@ body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:va
 
 /* شريط التقدم في كروت المواد عنصر <i> */
 #main .bar > i,#main .card.sc .bar > i,#main .card.sc .bar i{background:linear-gradient(90deg,#FFE3A8,#E9AE45)!important}
+
+/* ألوان المواد كانت بتتحدد على .lesson فتغلبت على المتغيرات العامة */
+.lesson.s-ph,.lesson.s-ch,.lesson.s-en,.lesson.s-bi,.lesson.s-ar,.lesson.s-ge,.lesson.s-math,.lesson.s-fr{
+  --cy:#F6C86B!important;--cy2:#E9AE45!important;--acc:#F6C86B!important;
+}
