@@ -391,3 +391,6 @@ body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:va
   .v3hero-txt{position:relative;z-index:2;min-height:236px;max-width:60%;margin-inline-end:auto;padding:26px 28px;gap:8px}
   .v3brand{font-size:40px}
 }
+
+/* شريط التقدم في كروت المواد عنصر <i> */
+#main .bar > i,#main .card.sc .bar > i,#main .card.sc .bar i{background:linear-gradient(90deg,#FFE3A8,#E9AE45)!important}
