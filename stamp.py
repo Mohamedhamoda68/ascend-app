@@ -104,7 +104,7 @@ for f in ['app-main.js','app.js','space.js','v2.js','play.js','ascend-boot.js','
 # ---- معرّف البناء: بصمة ثابتة لكل بناء، تتكتب في index.html وفي اسم كاش الـ SW ----
 def build_id():
     parts=[]
-    for f in ['index.html','app-main.js','v3.css','app-core.css','ascend-boot.js','v2.css','v2dark.css','play.css']:
+    for f in ['index.html','app-main.js','v3.css','app-core.css','ascend-boot.js','v2.css','v2dark.css','play.css','nb_pdfview.js']:
         fp=os.path.join(ROOT,f)
         if not os.path.isfile(fp): continue
         if f=='index.html':
