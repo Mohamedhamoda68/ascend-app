@@ -419,3 +419,16 @@ body .pl-lbar .pl-b.c{background:rgba(246,200,107,.14)!important;color:#F6C86B!i
   .v2vt i{margin-top:4px}
   .v2vin{display:inline-block;margin-top:6px;padding:3px 8px;border-radius:999px;background:rgba(245,183,49,.14);color:var(--gold)!important;font-size:11.5px}
 }
+
+/* شريط «شرح» في بطاقة الفصل: دهبي بدل البنفسجي */
+body.v2chap #main .u3pb span:not(.q):not(.d){background:linear-gradient(90deg,#f5b731,#d99a1c)!important}
+body.v2sub #main .bar i{background:linear-gradient(90deg,#f5b731,#d99a1c)!important}
+
+/* صفوف مهام الجدول على الموبايل: الوقت والعنوان في سطر، والوصف والأزرار في سطر تحته */
+@media (max-width:430px){
+  .dayg .task{flex-wrap:wrap;gap:6px 8px;align-items:center}
+  .dayg .task .tm{order:1;flex:0 0 auto;font-weight:800}
+  .dayg .task>div{order:2;flex:1 1 auto;min-width:0}
+  .dayg .task .chk,.dayg .task .ibtn{order:3}
+  .dayg .task>div .mut{font-size:12.5px;line-height:1.6;overflow-wrap:anywhere}
+}
