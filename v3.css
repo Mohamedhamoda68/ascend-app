@@ -382,3 +382,12 @@ body.v2sub #main .sgrid .sic{background:rgba(246,200,107,.14)!important;color:va
 #main .u3hdr .bar,#main .u3hdr .u3bar{background:rgba(255,255,255,.12)!important}
 #main .u3hdr .bar i,#main .u3hdr .u3bar i{background:linear-gradient(90deg,#FFE3A8,#E9AE45)!important}
 #main .u3hdr .u3bc{background:rgba(246,200,107,.14)!important;color:var(--v3-gold2)!important}
+
+/* البانر على الشاشات الكبيرة: الصورة تملأ الكارت والنص فوقها */
+@media (min-width:760px){
+  .v3hero{display:block;min-height:236px}
+  .v3hero-art{position:absolute;inset:0;flex:none;background-position:36% 42%}
+  .v3hero-art:after{background:linear-gradient(to left,rgba(8,20,38,.97) 0%,rgba(8,20,38,.88) 46%,rgba(8,20,38,.18) 86%,rgba(8,20,38,0) 100%)}
+  .v3hero-txt{position:relative;z-index:2;min-height:236px;max-width:60%;margin-inline-end:auto;padding:26px 28px;gap:8px}
+  .v3brand{font-size:40px}
+}
