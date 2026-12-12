@@ -72,9 +72,9 @@
 
   /* ---------- script loading ---------- */
   var SIZES = {
-    'b_core.js?v=6115579e': 14, 'b_skel.js?v=ebaaf06d': 368, 'b_app.js?v=8b5de2b6': 278, 'b_geo.js?v=937fe8c6': 86, 'app-main.js?v=42e216cf': 210
+    'b_core.js?v=6115579e': 14, 'b_skel.js?v=53a00f7e': 368, 'b_app.js?v=8b5de2b6': 278, 'b_geo.js?v=937fe8c6': 86, 'app-main.js?v=42e216cf': 210
   };
-  var PHASE_A = ['b_core.js?v=6115579e', 'b_skel.js?v=ebaaf06d', 'b_app.js?v=8b5de2b6', 'b_geo.js?v=937fe8c6', 'app-main.js?v=42e216cf', 'v2_math.js?v=334900de', 'v2.js?v=a6398935'];
+  var PHASE_A = ['b_core.js?v=6115579e', 'b_skel.js?v=53a00f7e', 'b_app.js?v=8b5de2b6', 'b_geo.js?v=937fe8c6', 'app-main.js?v=42e216cf', 'v2_math.js?v=334900de', 'v2.js?v=a6398935'];
   var PHASE_B = ['exam/vendor/katex/katex.min.js', 'exam/vendor/katex/mhchem.min.js', 'media.js?v=f6c5af90', 'player.js?v=d2b2940e', 'youtube.js?v=c540c3ee', 'ytplayer.js?v=db8b13e6', 'yt_lesson_en.js?v=cf985376', 'yt_lesson_ar.js?v=2b689312', 'yt_fill.js?v=e804733f',
     'plan.js', 'shuffle_opts.js', 'exam_inapp.js?v=cd72f20a', 'v2_bank.js?v=5c35616a', 'b_geo.js?v=937fe8c6',
     'bank/physics_ch1.js?v=5a19658f', 'bank/physics_ch2.js?v=8569a6c1', 'bank/physics_ch3.js?v=ccf6d101', 'bank/physics_ch4.js?v=d3caf491',
@@ -127,7 +127,7 @@
   function stat(html) { if (statEl) statEl.innerHTML = html; }
   var STEP_TEXT = {
     'b_core.js?v=6115579e': 'بنجهّز الإعدادات والملف الشخصي',
-    'b_skel.js?v=ebaaf06d': 'بنرتّب المواد والأبواب',
+    'b_skel.js?v=53a00f7e': 'بنرتّب المواد والأبواب',
     'b_app.js?v=8b5de2b6': 'بنحمّل أدوات المذاكرة',
     'b_geo.js?v=937fe8c6': 'بنضيف الجيولوجيا',
     'app-main.js?v=42e216cf': 'بنجهّز الشاشة الرئيسية'
