@@ -1,5 +1,5 @@
 // ASCEND service worker: small shell cached after first visit, PDFs cached only when opened.
-const V='ascend-v9-0-b15f5bc5';
+const V='ascend-v9-0-e06c4c3d';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{
   e.waitUntil((async()=>{
