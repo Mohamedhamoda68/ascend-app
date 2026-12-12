@@ -343,8 +343,9 @@ summary(L,sid){const c=COL[sid]||'#22d3ee';const sumC=['#27C8F0','#F4C65B','#A78
 const $=s=>document.querySelector(s),NBx=window.NB;
 let S=NBx.prog();const save=()=>NBx.saveProg(S);
 const esc=NBx.esc,ATTR=NBx.attr;
-window.ALL_SUBJ=()=>{try{if(window.SUBJ_GEO&&!ALL.some(s=>s.id==='geo'))ALL.push(window.SUBJ_GEO);}catch(e){}return ALL;};
+window.ALL_SUBJ=()=>{try{if(window.__SYNCALL)window.__SYNCALL();if(window.SUBJ_GEO&&!ALL.some(s=>s.id==='geo'))ALL.push(window.SUBJ_GEO);}catch(e){}return ALL;};
 const ALL=[window.SUBJ_PH,window.SUBJ_CH,window.SUBJ_BI,window.SUBJ_AR,window.SUBJ_EN,window.SUBJ_GEO].filter(Boolean);
+window.__SYNCALL=function(){try{['PH','CH','BI','AR','EN','GEO'].forEach(function(k){var S=window['SUBJ_'+k];if(!S)return;var j=-1;for(var q=0;q<ALL.length;q++){if(ALL[q]&&ALL[q].id===S.id){j=q;break}}if(j>=0){if(ALL[j]!==S)ALL[j]=S}else{ALL.push(S)}})}catch(e){}};
 /* ===== تحميل محتوى المواد الكامل (أسئلة/شرح) بعد أول رسم ثم إعادة بناء ALL =====
    الملفات دي بتتأخر عن الإقلاع عشان الحجم، وبعض الدروس بتوصل من غير qb/q.
    هنا بنحمّلها مرة واحدة عند الحاجة وبنعيد بناء ALL عليها. */
@@ -586,7 +587,7 @@ function boxKind(p){const t=NBx.strip(p).slice(0,34);if(/^(القانون|الق
 const FM=/([A-Za-z0-9\u0370-\u03FF][A-Za-z0-9 ×÷=+\-−\/^()·.²³⁻⁺₀-₉⁰-⁹Ωμ°%√→⇌,\u0370-\u03FF]*[A-Za-z0-9²³)°%₀-₉\u0370-\u03FF])/g;
 function fmt(h){if(st.s=='en')return h;return String(h).split(/(<[^>]+>)/).map((x,i)=>{if(i%2||!/[A-Za-z]/.test(x))return x;const ent=[];x=x.replace(/&\w+;|&#\d+;/g,m=>{ent.push(m);return '\u0001'+(ent.length-1)+'\u0002'});x=x.replace(FM,m=>{let t='';while(m.endsWith(')')&&(m.match(/\(/g)||[]).length<(m.match(/\)/g)||[]).length){m=m.slice(0,-1);t+=')'}return '<bdi dir="ltr">'+m+'</bdi>'+t});return x.replace(/\u0001(\d+)\u0002/g,(_,n)=>ent[n])}).join('')}
 function para(p){const raw0=String(p);const raw=/^\s*<table/.test(raw0)?raw0:fmt(raw0);if(/^\s*<table/.test(raw))return `<div class="tblw" tabindex="0" role="region" aria-label="جدول">${raw}</div>`;const k=boxKind(raw0);if(!k)return `<p>${raw}</p>`;const n=LTXT.push(NBx.strip(raw0))-1;return `<div class="box ${k[0]}"><div class="bh"><span>${k[1]}</span><button class="cp" onclick="NB.copy(LTXT[${n}])" aria-label="نسخ النص">نسخ</button></div><div class="bt">${raw}</div></div>`}
-function lessonOld(){const s=ALL.find(x=>x.id==st.s),L=s&&getL(s,st.sec,st.i,st.l);if(!L){st={s:st.s};return R()}window.NB_CURRENT_LESSON={s:s.id,sec:st.sec,i:st.i,l:st.l,subject:s.name,lesson:L,unit:st.sec=='f'?'تأسيس':(s.units[st.i]||{}).t||''};const k=key(s.id,st.sec,st.i,st.l);S.last={s:s.id,sec:st.sec,i:st.i,l:st.l};S.recent=[{s:s.id,sec:st.sec,i:st.i,l:st.l,t:Date.now()}].concat((S.recent||[]).filter(r=>key(r.s,r.sec,r.i,r.l)!=k)).slice(0,6);save();LTXT.length=0;
+function lessonOld(){try{if(window.__SYNCALL)window.__SYNCALL()}catch(e){}const s=ALL.find(x=>x.id==st.s),L=s&&getL(s,st.sec,st.i,st.l);if(!L){st={s:st.s};return R()}window.NB_CURRENT_LESSON={s:s.id,sec:st.sec,i:st.i,l:st.l,subject:s.name,lesson:L,unit:st.sec=='f'?'تأسيس':(s.units[st.i]||{}).t||''};const k=key(s.id,st.sec,st.i,st.l);S.last={s:s.id,sec:st.sec,i:st.i,l:st.l};S.recent=[{s:s.id,sec:st.sec,i:st.i,l:st.l,t:Date.now()}].concat((S.recent||[]).filter(r=>key(r.s,r.sec,r.i,r.l)!=k)).slice(0,6);save();LTXT.length=0;
 const sq=seq(s),pos=sq.findIndex(x=>x[0]==st.sec&&x[1]==st.i&&x[2]==(st.sec=='f'?0:st.l)),pv=sq[pos-1],nx=sq[pos+1];
 const go=x=>`st.sec='${x[0]}';st.i=${x[1]};st.l=${x[2]};R()`;const hasQ=L.q&&L.q.length;
 const hasX=L.ext&&L.ext.length,hasB=L.qb&&L.qb.length,CK=chkOf(L,s);const toc=[['sec-exp','الشرح'],['sec-sum','الملخص']].concat(hasX?[['sec-ext','ما بعد الكتاب']]:[]).concat(L.viz?[['sec-viz','المحاكاة']]:[]).concat(hasQ?[['sec-dr','التدريب']]:[]).concat(hasB?[['sec-qb','بنك الأسئلة']]:[]).concat([['sec-chk','قائمة الاكتمال']]);
