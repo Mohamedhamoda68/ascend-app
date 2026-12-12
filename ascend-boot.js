@@ -72,10 +72,10 @@
 
   /* ---------- script loading ---------- */
   var SIZES = {
-    'b_core.js?v=6115579e': 14, 'b_skel.js?v=53b465c3': 368, 'b_app.js?v=8b5de2b6': 278, 'b_geo.js?v=937fe8c6': 86, 'app-main.js?v=42e216cf': 210
+    'b_core.js?v=6115579e': 14, 'b_skel.js?v=53b465c3': 368, 'b_app.js?v=8b5de2b6': 278, 'b_geo.js?v=937fe8c6': 86, 'app-main.js?v=2c782d9b': 210
   };
-  var PHASE_A = ['b_core.js?v=6115579e', 'b_skel.js?v=53b465c3', 'b_app.js?v=8b5de2b6', 'b_geo.js?v=937fe8c6', 'app-main.js?v=42e216cf', 'v2_math.js?v=334900de', 'v2.js?v=a6398935'];
-  var PHASE_B = ['exam/vendor/katex/katex.min.js', 'exam/vendor/katex/mhchem.min.js', 'media.js?v=f6c5af90', 'player.js?v=d2b2940e', 'youtube.js?v=c540c3ee', 'ytplayer.js?v=db8b13e6', 'yt_lesson_en.js?v=cf985376', 'yt_lesson_ar.js?v=2b689312', 'yt_fill.js?v=e804733f',
+  var PHASE_A = ['b_core.js?v=6115579e', 'b_skel.js?v=53b465c3', 'b_app.js?v=8b5de2b6', 'b_geo.js?v=937fe8c6', 'app-main.js?v=2c782d9b', 'v2_math.js?v=334900de', 'v2.js?v=a6398935'];
+  var PHASE_B = ['exam/vendor/katex/katex.min.js', 'exam/vendor/katex/mhchem.min.js', 'media.js?v=f6c5af90', 'player.js?v=d2b2940e', 'youtube.js?v=c540c3ee', 'ytplayer.js?v=db8b13e6', 'yt_lesson_en.js?v=cf985376', 'yt_lesson_ar.js?v=2b689312', 'yt_fill.js?v=9a24b601',
     'plan.js', 'shuffle_opts.js', 'exam_inapp.js?v=cd72f20a', 'v2_bank.js?v=5c35616a', 'b_geo.js?v=937fe8c6',
     'bank/physics_ch1.js?v=5a19658f', 'bank/physics_ch2.js?v=8569a6c1', 'bank/physics_ch3.js?v=ccf6d101', 'bank/physics_ch4.js?v=d3caf491',
     'bank/physics_ch5.js?v=e89a1eb5', 'bank/physics_ch6.js?v=b35b259d', 'bank/physics_ch7.js?v=25c01a42', 'bank/physics_ch8.js?v=9752cbb5',
@@ -130,7 +130,7 @@
     'b_skel.js?v=53b465c3': 'بنرتّب المواد والأبواب',
     'b_app.js?v=8b5de2b6': 'بنحمّل أدوات المذاكرة',
     'b_geo.js?v=937fe8c6': 'بنضيف الجيولوجيا',
-    'app-main.js?v=42e216cf': 'بنجهّز الشاشة الرئيسية'
+    'app-main.js?v=2c782d9b': 'بنجهّز الشاشة الرئيسية'
   };
 
   function loadPhaseA() {
