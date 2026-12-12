@@ -79,7 +79,7 @@
     'plan.js', 'shuffle_opts.js', 'exam_inapp.js?v=cd72f20a', 'v2_bank.js?v=5c35616a', 'b_geo.js?v=937fe8c6',
     'bank/physics_ch1.js?v=5a19658f', 'bank/physics_ch2.js?v=8569a6c1', 'bank/physics_ch3.js?v=ccf6d101', 'bank/physics_ch4.js?v=d3caf491',
     'bank/physics_ch5.js?v=e89a1eb5', 'bank/physics_ch6.js?v=b35b259d', 'bank/physics_ch7.js?v=25c01a42', 'bank/physics_ch8.js?v=9752cbb5',
-    'game.js?v=dadc8d55'];
+    'game.js?v=b84c5e0b'];
   var loaded = {}, inflight = {}, phaseBDone = false, idleQueue = [];
 
   function loadScript(url) {
