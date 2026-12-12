@@ -1,3 +1,5 @@
+/* keep YouTube videos: snapshot every lesson's yt by title before any block rewrites lessons */
+(function(){try{window.__YTSNAP={};['PH','CH','BI','AR','EN','GEO'].forEach(function(k){var S=window['SUBJ_'+k];if(!S||!S.units)return;var m={};S.units.forEach(function(u){(u.lessons||[]).forEach(function(L){if(L&&L.t&&L.yt&&L.yt.length&&!m[L.t])m[L.t]=L.yt;});});window.__YTSNAP[k]=m;});}catch(e){}})();
 // New in-app sections: lesson files (preview+download), lesson essays, YouTube player, files screen.
 (function(){
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -406,3 +408,6 @@ U.lessons.forEach(function(l){var t=(l.t||"");M.forEach(function(m){if(t.indexOf
 
 // >>> ph ch6 chapter bank
 (function(){try{var B=[{"k": "أسئلة", "t": "بنك أسئلة الباب السادس - أسئلة", "p": "files/فيزياء/الباب السادس/بنك أسئلة الباب/فيزياء - الباب السادس - أسئلة الباب.pdf", "mb": 0.12}, {"k": "إجابات", "t": "بنك أسئلة الباب السادس - إجابات", "p": "files/فيزياء/الباب السادس/بنك أسئلة الباب/فيزياء - الباب السادس - إجابات الباب.pdf", "mb": 0.26}];var S=window.SUBJ_PH;if(!S||!S.units)return;var U=null;S.units.forEach(function(u){if(!U&&(u.t||'').indexOf('الباب السادس')===0)U=u;});if(!U)return;U.lessons=U.lessons||[];var T='بنك أسئلة الباب السادس';var L=null;U.lessons.forEach(function(x){if(x.t===T)L=x;});if(!L){L={t:T,src:null,pdfs:[]};U.lessons.push(L);}L.pdfs=B;}catch(e){console.error('ch6bank',e)}})();
+
+/* keep YouTube videos: give rebuilt lessons back the yt they had before the rewrite */
+(function(){try{['PH','CH','BI','AR','EN','GEO'].forEach(function(k){var S=window['SUBJ_'+k],m=(window.__YTSNAP||{})[k];if(!S||!S.units||!m)return;S.units.forEach(function(u){(u.lessons||[]).forEach(function(L){if(L&&L.t&&(!L.yt||!L.yt.length)&&m[L.t])L.yt=m[L.t];});});});}catch(e){}})();
